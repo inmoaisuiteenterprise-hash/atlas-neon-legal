@@ -1,1 +1,17 @@
-{"lineas": [{"texto": "¿Quieres saber la respuesta? Mira el vídeo completo en el canal y descúbrelo.", "exa": 1.1, "cfg": 0.3, "pausa": 0.2}], "ref": "ref_es_ar_male_07049.wav"}
+{
+ "modo": "clon",
+ "ref": "ref_letra_v1.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "El vídeo completo está en el canal.",
+   "pausa": 0.35
+  },
+  {
+   "texto": "Entra en Letra Pequeña, míralo entero… y suscríbete para que no te la cuelen.",
+   "pausa": 0.4
+  }
+ ]
+}
