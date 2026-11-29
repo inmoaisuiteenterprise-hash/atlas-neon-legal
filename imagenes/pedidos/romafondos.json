@@ -1,0 +1,83 @@
+{
+ "trabajo": "romafondos",
+ "trozos": 15,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse",
+ "imagenes": [
+  {
+   "id": "palacio",
+   "prompt": "throne room of a roman emperor palace in 70 AD, marble columns, purple curtains, bronze braziers, mosaic floor, golden eagle standard, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 700
+  },
+  {
+   "id": "fullonica",
+   "prompt": "ancient roman laundry fullonica workshop, stone vats full of yellow liquid, wool togas hanging to dry on wooden poles, clay jars, steam, narrow and dirty, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 701
+  },
+  {
+   "id": "letrina",
+   "prompt": "ancient roman public latrine, long stone bench with a row of holes side by side, no walls between seats, water channel at the floor, sponges on sticks in a basin, stone arches, dim light, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 702
+  },
+  {
+   "id": "dormitorio",
+   "prompt": "modern teenager bedroom at night, bed with blanket, posters on wall, desk with laptop, window with city lights and moon, cozy dim blue light, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 703
+  },
+  {
+   "id": "insula_calle",
+   "prompt": "narrow street in ancient rome at night, tall cramped roman insula apartment blocks of five floors with wooden balconies and cracks in the walls, laundry hanging, shop doors, torches, mud and garbage, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 704
+  },
+  {
+   "id": "insula_dentro",
+   "prompt": "tiny cramped room on the top floor of an ancient roman insula apartment, cracked plaster walls, wooden beams, straw mattress, clay chamber pot, small window, oil lamp, poor, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 705
+  },
+  {
+   "id": "incendio",
+   "prompt": "ancient roman street on fire at night, burning wooden upper floors of insula apartment blocks, flames and smoke, glowing embers, collapsing balcony, dramatic orange light, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 706
+  },
+  {
+   "id": "domus",
+   "prompt": "atrium of a rich roman house, impluvium pool, red frescoed walls, marble statues, columns, oil lamps, evening light, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 707
+  },
+  {
+   "id": "senado",
+   "prompt": "ancient roman senate curia interior, rows of marble benches, tall walls, statue of victory, light beams from high windows, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 708
+  },
+  {
+   "id": "calle_dia",
+   "prompt": "busy ancient roman street market by day seen from above, stalls with amphorae and bread, aqueduct in the background, roman temples, dusty sunlight, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 709
+  },
+  {
+   "id": "ludus",
+   "prompt": "ancient roman gladiator school training yard, sand ground, wooden training posts, weapon racks with swords and shields, stone cells with iron bars, harsh sunlight, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 710
+  },
+  {
+   "id": "arena",
+   "prompt": "inside the roman colosseum arena seen from the sand floor, huge crowded stands silhouettes, velarium awning, sunlight and dust, wooden trapdoors, dramatic, empty arena floor, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 711
+  },
+  {
+   "id": "via_appia",
+   "prompt": "roman road via appia at sunset, long straight stone road with cypress trees and tombs, many distant wooden crosses in silhouette along the road, red sky, crows, desolate, no bodies, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 712
+  },
+  {
+   "id": "rio",
+   "prompt": "tiber river in ancient rome at dusk, stone bridge, dark water, reeds, distant city lights, fog, ominous, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 713
+  },
+  {
+   "id": "cementerio",
+   "prompt": "ancient roman tombs along a road at dusk, small grave stones and urns, cypress trees, candles, melancholy, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 714
+  }
+ ]
+}

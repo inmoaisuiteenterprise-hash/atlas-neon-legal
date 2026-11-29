@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Los incendios eran tan normales que un hombre se hizo riquísimo con ellos: Marco Craso.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Tenía más de quinientos esclavos albañiles y arquitectos. Cuando una casa ardía, compraba la casa en llamas… y las de al lado, a precio de saldo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según Plutarco, así acabó siendo dueño de buena parte de Roma.",
+   "pausa": 0.45
+  }
+ ]
+}
