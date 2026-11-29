@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.47,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Con todo esto, la esperanza de vida al nacer rondaba los veinte o treinta años.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 5.92,
+  "b": 13.31,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Pero ojo: no es que la gente muriera a los treinta. Es que muchísimos niños morían antes de cumplir diez.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 13.76,
+  "b": 19.66,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Si sobrevivías a la infancia, podías llegar a viejo… si no se te caía la casa encima.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 20.11,
+  "b": 27.04,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Entonces, ¿sobrevivirías en la Antigua Roma? Te leo en los comentarios. Esto es La Raíz de Todo.",
+  "pausa": 0.45
+ }
+]

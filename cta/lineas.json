@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.43,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "texto": "Lo peor de Roma todavía no te lo he contado.",
+  "pausa": 0.4
+ },
+ {
+  "i": 1,
+  "a": 3.83,
+  "b": 9.86,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "texto": "Está en el vídeo completo, en el canal. Entra en La Raíz de Todo… y suscríbete.",
+  "pausa": 0.4
+ }
+]

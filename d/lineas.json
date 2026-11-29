@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.42,
+  "acierto": 0.94,
+  "parecido": 0.937,
+  "texto": "Y si tienes mala suerte, ni siquiera serás libre. En Roma había esclavos por todas partes.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 6.87,
+  "b": 11.87,
+  "acierto": 0.94,
+  "parecido": 0.937,
+  "texto": "En el año sesenta y uno, un esclavo mató a su amo, el prefecto de la ciudad.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 12.32,
+  "b": 16.91,
+  "acierto": 0.94,
+  "parecido": 0.937,
+  "texto": "La ley mandaba ejecutar a todos los esclavos de la casa. Eran cuatrocientos.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 17.36,
+  "b": 24.74,
+  "acierto": 0.94,
+  "parecido": 0.937,
+  "texto": "El pueblo protestó. El Senado votó que sí. Y Nerón sacó a los soldados para que nadie impidiera las ejecuciones.",
+  "pausa": 0.45
+ }
+]

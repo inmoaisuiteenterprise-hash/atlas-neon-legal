@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.52,
+  "acierto": 0.99,
+  "parecido": 0.947,
+  "texto": "Esta noche te duermes en tu cama… y despiertas en Roma, hace dos mil años.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 5.97,
+  "b": 13.47,
+  "acierto": 0.99,
+  "parecido": 0.947,
+  "texto": "Olvida la villa con columnas. Lo más probable es que vivieras en una ínsula: un bloque de pisos barato y abarrotado.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 13.92,
+  "b": 20.85,
+  "acierto": 0.99,
+  "parecido": 0.947,
+  "texto": "El poeta Juvenal se quejaba de que en Roma se vivía con miedo a los incendios… y a que se te cayera la casa encima.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 21.3,
+  "b": 28.98,
+  "acierto": 0.99,
+  "parecido": 0.947,
+  "texto": "Y decía que salir a cenar de noche sin haber hecho testamento era de descuidados: desde las ventanas caían vasijas rotas.",
+  "pausa": 0.45
+ }
+]

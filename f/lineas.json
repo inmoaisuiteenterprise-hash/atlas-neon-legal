@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.81,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "texto": "Para divertirte, el Coliseo. En su inauguración, el emperador Tito organizó cien días de juegos.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 8.26,
+  "b": 13.21,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "texto": "Según el historiador Dion Casio, murieron más de nueve mil animales.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 13.66,
+  "b": 20.75,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "texto": "Y no solo animales: a muchos condenados los echaban a las fieras, delante de miles de personas que aplaudían.",
+  "pausa": 0.45
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.2,
+  "acierto": 0.99,
+  "parecido": 0.959,
+  "texto": "¿Y el baño? Letrinas públicas: una fila de agujeros, uno al lado del otro, sin paredes.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 7.65,
+  "b": 11.66,
+  "acierto": 0.99,
+  "parecido": 0.959,
+  "texto": "Para limpiarse se usaba una esponja atada a un palo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 12.11,
+  "b": 20.59,
+  "acierto": 0.99,
+  "parecido": 0.959,
+  "texto": "Séneca cuenta que un prisionero germano, antes de salir a luchar contra las fieras, se metió esa esponja en la garganta… y se ahogó.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 21.04,
+  "b": 28.79,
+  "acierto": 0.99,
+  "parecido": 0.959,
+  "texto": "¿Y la medicina? Plinio el Viejo cuenta que los epilépticos bebían sangre caliente de gladiadores… directamente de la herida.",
+  "pausa": 0.45
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.79,
+  "acierto": 0.99,
+  "parecido": 0.951,
+  "texto": "¿Y si te rebelabas? Tras la rebelión de Espartaco, Roma crucificó a seis mil esclavos.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 7.24,
+  "b": 12.47,
+  "acierto": 0.99,
+  "parecido": 0.951,
+  "texto": "Los pusieron en cruces a lo largo de la Vía Apia, en el camino de Capua a Roma.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 12.92,
+  "b": 25.42,
+  "acierto": 0.99,
+  "parecido": 0.951,
+  "texto": "¿Y si matabas a tu padre? Las leyes romanas describen el castigo: te cosían en un saco de cuero… con un perro, un gallo, una serpiente y un mono. Y al agua.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 25.87,
+  "b": 30.89,
+  "acierto": 0.99,
+  "parecido": 0.951,
+  "texto": "Los historiadores dudan de que se hiciera muchas veces así. Pero estaba escrito.",
+  "pausa": 0.45
+ }
+]

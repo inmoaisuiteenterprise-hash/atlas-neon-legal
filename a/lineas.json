@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.13,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "texto": "Roma, año setenta. El emperador Vespasiano necesita dinero… y pone un impuesto a la orina.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 7.58,
+  "b": 14.64,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "texto": "Sí: la orina de las letrinas públicas se vendía. Los lavanderos la usaban para blanquear las togas.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 15.09,
+  "b": 22.28,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "texto": "Su hijo Tito le dijo que era asqueroso. Vespasiano le acercó una moneda a la nariz y le preguntó si olía mal.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 22.73,
+  "b": 30.04,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "texto": "El dinero no huele. Bienvenido a la Antigua Roma. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+  "pausa": 0.45
+ }
+]
