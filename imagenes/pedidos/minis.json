@@ -1,0 +1,100 @@
+{
+ "trabajo": "minis",
+ "trozos": 7,
+ "estilo": "",
+ "negativo": "",
+ "imagenes": [
+  {
+   "id": "roma_pj_11",
+   "prompt": "terrified young ancient roman man in a simple beige tunic, wide eyes, mouth open screaming in fear, sweat on forehead, short dark hair, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 11,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "roma_pj_22",
+   "prompt": "terrified young ancient roman man in a simple beige tunic, wide eyes, mouth open screaming in fear, sweat on forehead, short dark hair, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 22,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "roma_pj_33",
+   "prompt": "terrified young ancient roman man in a simple beige tunic, wide eyes, mouth open screaming in fear, sweat on forehead, short dark hair, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 33,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "gris_pj_11",
+   "prompt": "devastated young man in a grey hoodie, both hands grabbing his head, eyes wide in shock, mouth open, face lit by blue smartphone light, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 11,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "gris_pj_22",
+   "prompt": "devastated young man in a grey hoodie, both hands grabbing his head, eyes wide in shock, mouth open, face lit by blue smartphone light, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 22,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "gris_pj_33",
+   "prompt": "devastated young man in a grey hoodie, both hands grabbing his head, eyes wide in shock, mouth open, face lit by blue smartphone light, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 33,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "letra_pj_11",
+   "prompt": "scared young man in a dark green hoodie, shocked face, wide eyes, mouth open, holding a smartphone, red and blue police lights on his face, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 11,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "letra_pj_22",
+   "prompt": "scared young man in a dark green hoodie, shocked face, wide eyes, mouth open, holding a smartphone, red and blue police lights on his face, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 22,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "letra_pj_33",
+   "prompt": "scared young man in a dark green hoodie, shocked face, wide eyes, mouth open, holding a smartphone, red and blue police lights on his face, upper body portrait, looking at camera, plain dark grey background, studio rim light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 33,
+   "w": 896,
+   "h": 1152,
+   "recorte": true
+  },
+  {
+   "id": "roma_bg_1",
+   "prompt": "the roman colosseum on fire at dusk, huge flames and smoke, red orange sky, ancient rome city, epic wide shot, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 5
+  },
+  {
+   "id": "roma_bg_2",
+   "prompt": "ancient rome street at night with tall apartment buildings burning, flames, embers in the air, dramatic orange light, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 6
+  },
+  {
+   "id": "gris_bg_1",
+   "prompt": "dark living room at night, big tv showing a football stadium match, purple and blue light, moody, empty sofa, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 7
+  },
+  {
+   "id": "letra_bg_1",
+   "prompt": "dark city street at night, police car lights flashing red and blue, wet asphalt reflections, rain, moody, empty, digital painting, highly detailed, cinematic dramatic lighting, sharp focus, rich saturated colors, artstation quality",
+   "seed": 8
+  }
+ ]
+}
