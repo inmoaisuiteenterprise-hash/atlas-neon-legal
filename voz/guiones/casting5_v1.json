@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Tono cálido y cercano, ritmo rápido y enérgico, sonrisa en la voz, enfatiza las palabras clave, muy clara y nítida.",
+ "toma_unica": true,
+ "tomas": 2,
+ "lineas": [
+  {
+   "texto": "Egipto, hace tres mil doscientos años. Un obrero no va a trabajar… y el escriba apunta la excusa: «le picó un escorpión».",
+   "pausa": 0.4
+  },
+  {
+   "texto": "Esa lista existe. Y hoy está en el Museo Británico.",
+   "pausa": 0.4
+  },
+  {
+   "texto": "Entonces, ¿sobrevivirías en el Antiguo Egipto? Te leo en los comentarios.",
+   "pausa": 0.4
+  }
+ ]
+}
