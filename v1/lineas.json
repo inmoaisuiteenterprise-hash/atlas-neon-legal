@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.41,
+  "acierto": 0.93,
+  "parecido": 0,
+  "texto": "Egipto, hace tres mil doscientos años. Un obrero no va a trabajar… y el escriba apunta la excusa: «le picó un escorpión».",
+  "pausa": 0.4
+ },
+ {
+  "i": 1,
+  "a": 10.81,
+  "b": 15.67,
+  "acierto": 0.93,
+  "parecido": 0,
+  "texto": "Esa lista existe. Y hoy está en el Museo Británico.",
+  "pausa": 0.4
+ },
+ {
+  "i": 2,
+  "a": 16.07,
+  "b": 22.72,
+  "acierto": 0.93,
+  "parecido": 0,
+  "texto": "Entonces, ¿sobrevivirías en el Antiguo Egipto? Te leo en los comentarios.",
+  "pausa": 0.4
+ }
+]
