@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Las tumbas estaban llenas de oro, y en épocas de hambre la tentación era enorme.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Bajo Ramsés noveno se juzgó a unos ladrones que habían saqueado la pirámide de un rey.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según su confesión, sacaron unos catorce kilos de oro. Las actas de aquel juicio se conservan.",
+   "pausa": 0.45
+  }
+ ]
+}

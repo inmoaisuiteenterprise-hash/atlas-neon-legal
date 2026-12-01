@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Egipto, hace tres mil doscientos años. Un obrero no va a trabajar… y el escriba apunta la excusa: «le picó un escorpión».",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Esa lista existe. Es un registro de faltas de los obreros que hacían las tumbas de los faraones, y hoy está en el Museo Británico.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Otra excusa que se repite: «estaba haciendo cerveza».",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Bienvenido al Antiguo Egipto. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+   "pausa": 0.45
+  }
+ ]
+}

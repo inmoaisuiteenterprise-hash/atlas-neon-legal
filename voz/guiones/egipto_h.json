@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Y si morías con dinero, te esperaba el embalsamamiento.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según Heródoto, primero te sacaban el cerebro por la nariz con un gancho de hierro.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Después, el cuerpo pasaba setenta días cubierto de natrón, una sal que lo secaba por completo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Entonces, ¿sobrevivirías en el Antiguo Egipto? Te leo en los comentarios. Esto es La Raíz de Todo.",
+   "pausa": 0.45
+  }
+ ]
+}

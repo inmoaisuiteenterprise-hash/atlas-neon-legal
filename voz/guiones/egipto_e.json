@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "¿Y si no te pagan? Paras. Año veintinueve de Ramsés tercero: las raciones de grano no llegan.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Los obreros cruzan los puestos de guardia diciendo «tenemos hambre»… y se sientan detrás de un templo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Es la primera huelga registrada de la historia. El papiro que la cuenta está en el Museo Egipcio de Turín.",
+   "pausa": 0.45
+  }
+ ]
+}
