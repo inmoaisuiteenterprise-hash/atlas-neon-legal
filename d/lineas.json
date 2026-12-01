@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.0,
+  "acierto": 0.9,
+  "parecido": 0.948,
+  "texto": "Volvamos al registro de faltas. Cubre doscientos ochenta días de un año de Ramsés segundo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 6.45,
+  "b": 11.92,
+  "acierto": 0.9,
+  "parecido": 0.948,
+  "texto": "Según el Museo Británico, solo unos setenta fueron días de trabajo completos.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 12.37,
+  "b": 21.86,
+  "acierto": 0.9,
+  "parecido": 0.948,
+  "texto": "Las excusas: estar enfermo, embalsamar a un familiar, una picadura de escorpión… y la cerveza. Más de diez obreros faltaron para hacerla.",
+  "pausa": 0.45
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.78,
+  "acierto": 0.98,
+  "parecido": 0.957,
+  "texto": "Y si morías con dinero, te esperaba el embalsamamiento.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 4.23,
+  "b": 10.26,
+  "acierto": 0.98,
+  "parecido": 0.957,
+  "texto": "Según Heródoto, primero te sacaban el cerebro por la nariz con un gancho de hierro.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 10.71,
+  "b": 18.03,
+  "acierto": 0.98,
+  "parecido": 0.957,
+  "texto": "Después, el cuerpo pasaba setenta días cubierto de natrón, una sal que lo secaba por completo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 18.48,
+  "b": 26.35,
+  "acierto": 0.98,
+  "parecido": 0.957,
+  "texto": "Entonces, ¿sobrevivirías en el Antiguo Egipto? Te leo en los comentarios. Esto es La Raíz de Todo.",
+  "pausa": 0.45
+ }
+]

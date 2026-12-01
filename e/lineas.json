@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.52,
+  "acierto": 0.96,
+  "parecido": 0.957,
+  "texto": "¿Y si no te pagan? Paras. Año veintinueve de Ramsés tercero: las raciones de grano no llegan.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 7.97,
+  "b": 14.71,
+  "acierto": 0.96,
+  "parecido": 0.957,
+  "texto": "Los obreros cruzan los puestos de guardia diciendo «tenemos hambre»… y se sientan detrás de un templo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 15.16,
+  "b": 21.44,
+  "acierto": 0.96,
+  "parecido": 0.957,
+  "texto": "Es la primera huelga registrada de la historia. El papiro que la cuenta está en el Museo Egipcio de Turín.",
+  "pausa": 0.45
+ }
+]

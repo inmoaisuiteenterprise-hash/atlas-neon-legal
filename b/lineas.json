@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.01,
+  "acierto": 1.0,
+  "parecido": 0.963,
+  "texto": "Esta noche te duermes en tu cama… y despiertas a orillas del Nilo, hace más de tres mil años.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 7.46,
+  "b": 14.79,
+  "acierto": 1.0,
+  "parecido": 0.963,
+  "texto": "Olvida al faraón y los tesoros. Lo más probable es que trabajaras: en el campo, o en las obras del rey.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 15.24,
+  "b": 20.96,
+  "acierto": 1.0,
+  "parecido": 0.963,
+  "texto": "Y aquí no hay monedas. El sueldo se paga en comida: pan… y cerveza.",
+  "pausa": 0.45
+ }
+]

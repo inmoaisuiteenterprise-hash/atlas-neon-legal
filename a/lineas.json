@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.74,
+  "acierto": 0.96,
+  "parecido": 0.958,
+  "texto": "Egipto, hace tres mil doscientos años. Un obrero no va a trabajar… y el escriba apunta la excusa: «le picó un escorpión».",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 10.19,
+  "b": 18.25,
+  "acierto": 0.96,
+  "parecido": 0.958,
+  "texto": "Esa lista existe. Es un registro de faltas de los obreros que hacían las tumbas de los faraones, y hoy está en el Museo Británico.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 18.7,
+  "b": 22.58,
+  "acierto": 0.96,
+  "parecido": 0.958,
+  "texto": "Otra excusa que se repite: «estaba haciendo cerveza».",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 23.03,
+  "b": 29.4,
+  "acierto": 0.96,
+  "parecido": 0.958,
+  "texto": "Bienvenido al Antiguo Egipto. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+  "pausa": 0.45
+ }
+]

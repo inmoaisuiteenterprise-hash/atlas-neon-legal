@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.73,
+  "acierto": 0.94,
+  "parecido": 0.95,
+  "texto": "¿Y la medicina? El papiro médico más antiguo que se conoce tiene unos tres mil ochocientos años.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 8.18,
+  "b": 13.82,
+  "acierto": 0.94,
+  "parecido": 0.95,
+  "texto": "Y trae una receta para no quedarse embarazada… con excremento de cocodrilo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 14.27,
+  "b": 22.64,
+  "acierto": 0.94,
+  "parecido": 0.95,
+  "texto": "No se sabe bien si se aplicaba en el cuerpo o se quemaba. Pero es la receta anticonceptiva escrita más antigua que conocemos.",
+  "pausa": 0.45
+ }
+]
