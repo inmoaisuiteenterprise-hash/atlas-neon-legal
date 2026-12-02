@@ -1,0 +1,12 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina, español de España, hombre humilde, sudoroso y agotado, con ironía tímida. Tono cómico, natural y expresivo, como en un sketch de humor.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Estaba cargando piedras… para usted, jefe.",
+   "pausa": 0.35
+  }
+ ]
+}

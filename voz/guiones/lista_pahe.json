@@ -1,0 +1,12 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina, español de España, hombre tranquilo y resabido, médico del pueblo, muy seguro de sí mismo. Tono cómico, natural y expresivo, como en un sketch de humor.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Hoy hago de médico. Medio pueblo está malo.",
+   "pausa": 0.35
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina, español de España, hombre joven quejica y dramático, exagera el dolor. Tono cómico, natural y expresivo, como en un sketch de humor.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Me ha picado un escorpión, jefe. Ay.",
+   "pausa": 0.35
+  }
+ ]
+}

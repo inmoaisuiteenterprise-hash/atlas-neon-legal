@@ -1,0 +1,12 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina, español de España, hombre risueño y un poco achispado, con resaca. Tono cómico, natural y expresivo, como en un sketch de humor.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Estaba bebiendo… con Jonsu.",
+   "pausa": 0.35
+  }
+ ]
+}
