@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.96,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Egipto, hace tres mil doscientos años. Es lunes, y el escriba pasa lista a los obreros de las tumbas del faraón.",
+  "pausa": 0.35
+ },
+ {
+  "i": 1,
+  "a": 9.31,
+  "b": 11.58,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "En el registro hay de todo.",
+  "pausa": 0.35
+ },
+ {
+  "i": 2,
+  "a": 11.93,
+  "b": 22.12,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Y esto está escrito de verdad, en una piedra que hoy está en el Museo Británico. De doscientos ochenta días, solo unos setenta fueron de trabajo completo.",
+  "pausa": 0.35
+ },
+ {
+  "i": 3,
+  "a": 22.47,
+  "b": 27.3,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Sígueme: la historia es mucho más rara de lo que te contaron.",
+  "pausa": 0.35
+ }
+]
