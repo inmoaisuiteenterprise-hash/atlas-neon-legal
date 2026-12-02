@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.74,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "Las tumbas estaban llenas de oro, y en épocas de hambre la tentación era enorme.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 6.19,
+  "b": 12.8,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "Bajo Ramsés noveno se juzgó a unos ladrones que habían saqueado la pirámide de un rey.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 13.25,
+  "b": 20.74,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "Según su confesión, sacaron unos catorce kilos de oro. Las actas de aquel juicio se conservan.",
+  "pausa": 0.45
+ }
+]

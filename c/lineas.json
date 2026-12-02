@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.2,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "¿Los que levantaron las pirámides eran esclavos? Las excavaciones junto a Guiza apuntan a otra cosa.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 6.65,
+  "b": 16.23,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "Eran trabajadores con raciones, vivían en un poblado junto a la obra… y los enterraban allí mismo, con jarras de pan y cerveza para el más allá.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 16.68,
+  "b": 20.17,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "Un honor que difícilmente se habría dado a un esclavo.",
+  "pausa": 0.45
+ }
+]
