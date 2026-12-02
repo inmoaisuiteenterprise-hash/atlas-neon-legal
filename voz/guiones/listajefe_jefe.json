@@ -1,0 +1,33 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de hombre mayor, escriba gruñón y cansado, español de España, tono seco e irónico de jefe harto, ritmo medio, muy expresivo y cómico.",
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "¿Seba?",
+   "pausa": 0.35
+  },
+  {
+   "texto": "¿Neferabu?",
+   "pausa": 0.35
+  },
+  {
+   "texto": "¿Paherypedjet?",
+   "pausa": 0.35,
+   "voz": "¿Pajeripedyet?"
+  },
+  {
+   "texto": "¿Hay alguien… que haya venido a trabajar?",
+   "pausa": 0.35
+  },
+  {
+   "texto": "¿Penub?",
+   "pausa": 0.35,
+   "voz": "¿Penub?"
+  },
+  {
+   "texto": "…Presente.",
+   "pausa": 0.35
+  }
+ ]
+}
