@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina grave y pausada de narrador de documental de casos reales y misterio, español de España, hombre de unos cuarenta años, tono serio, íntimo y contenido, con ligera tensión en las frases clave, sin dramatismo exagerado, dicción muy clara, ritmo medio.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Pero hasta ellos lo admiten: hay partes de este misterio que nunca se explicarán, porque nadie sobrevivió para contarlo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Hoy, ese lugar se llama Paso Diátlov, en memoria del grupo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "¿Una avalancha… o algo más? Te leo en los comentarios. Esto es Archivo Frío.",
+   "pausa": 0.55
+  }
+ ]
+}

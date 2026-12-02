@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina grave y pausada de narrador de documental de casos reales y misterio, español de España, hombre de unos cuarenta años, tono serio, íntimo y contenido, con ligera tensión en las frases clave, sin dramatismo exagerado, dicción muy clara, ritmo medio.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "En dos mil veintiuno, dos científicos suizos, Johan Gaume y Alexander Puzrin, publican un estudio en una revista del grupo Nature.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Su hipótesis: para montar la tienda, el grupo cortó la ladera. Horas después, el viento fue acumulando nieve encima… hasta que una placa se desprendió.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una avalancha pequeña, que apenas deja rastro. Y sus simulaciones muestran que el golpe de esa placa puede causar heridas como las que se encontraron.",
+   "pausa": 0.55
+  }
+ ]
+}

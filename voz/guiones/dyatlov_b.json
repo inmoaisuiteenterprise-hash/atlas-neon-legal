@@ -1,0 +1,25 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina grave y pausada de narrador de documental de casos reales y misterio, español de España, hombre de unos cuarenta años, tono serio, íntimo y contenido, con ligera tensión en las frases clave, sin dramatismo exagerado, dicción muy clara, ritmo medio.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "El veintitrés de enero de mil novecientos cincuenta y nueve, diez excursionistas salen a una travesía de invierno por los Urales.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Son estudiantes y titulados del Instituto Politécnico de los Urales, y los guía Ígor Diátlov.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pocos días después, uno de ellos, Yuri Yudin, enferma y se da la vuelta. Será el único que vuelva a casa.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Los otros nueve siguen hacia la montaña Jolat Siajl.",
+   "pausa": 0.55,
+   "voz": "Los otros nueve siguen hacia la montaña Jólat Siájl."
+  }
+ ]
+}
