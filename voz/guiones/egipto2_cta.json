@@ -1,0 +1,16 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Lo peor de Egipto todavía no te lo he contado.",
+   "pausa": 0.4
+  },
+  {
+   "texto": "Está en el vídeo completo, en el canal. Entra en La Raíz de Todo… y suscríbete.",
+   "pausa": 0.4
+  }
+ ]
+}

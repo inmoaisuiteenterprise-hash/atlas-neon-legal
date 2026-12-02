@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "¿Y si no te pagan? Paras. Año veintinueve de Ramsés tercero: las raciones de grano no llegan.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Los obreros cruzan los puestos de guardia diciendo «tenemos hambre»… y se sientan detrás de un templo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Es la primera huelga registrada de la historia. El papiro que la cuenta está en el Museo Egipcio de Turín.",
+   "pausa": 0.45
+  }
+ ]
+}

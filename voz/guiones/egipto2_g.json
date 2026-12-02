@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Las tumbas estaban llenas de oro, y en épocas de hambre la tentación era enorme.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Bajo Ramsés noveno se juzgó a unos ladrones que habían saqueado la pirámide de un rey.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según su confesión, sacaron unos catorce kilos de oro. Las actas de aquel juicio se conservan.",
+   "pausa": 0.45
+  }
+ ]
+}

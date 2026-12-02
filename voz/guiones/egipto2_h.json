@@ -1,0 +1,24 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Y si morías con dinero, te esperaba el embalsamamiento.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según Heródoto, primero te sacaban el cerebro por la nariz con un gancho de hierro.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Después, el cuerpo pasaba setenta días cubierto de natrón, una sal que lo secaba por completo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Entonces, ¿sobrevivirías en el Antiguo Egipto? Te leo en los comentarios. Esto es La Raíz de Todo.",
+   "pausa": 0.45
+  }
+ ]
+}
