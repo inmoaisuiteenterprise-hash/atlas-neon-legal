@@ -1,0 +1,58 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 1.04,
+  "acierto": -0.3,
+  "parecido": 0,
+  "texto": "¿Seba?",
+  "pausa": 0.35
+ },
+ {
+  "i": 1,
+  "a": 1.39,
+  "b": 2.07,
+  "acierto": 0.7,
+  "parecido": 0,
+  "texto": "¿Neferabu?",
+  "pausa": 0.35
+ },
+ {
+  "i": 2,
+  "a": 2.42,
+  "b": 3.5,
+  "acierto": -0.3,
+  "parecido": 0,
+  "texto": "¿Paherypedjet?",
+  "pausa": 0.35,
+  "voz": "¿Pajeripedyet?"
+ },
+ {
+  "i": 3,
+  "a": 3.85,
+  "b": 8.21,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "¿Hay alguien… que haya venido a trabajar?",
+  "pausa": 0.35
+ },
+ {
+  "i": 4,
+  "a": 8.56,
+  "b": 9.1,
+  "acierto": 0.0,
+  "parecido": 0,
+  "texto": "¿Penub?",
+  "pausa": 0.35,
+  "voz": "¿Penub?"
+ },
+ {
+  "i": 5,
+  "a": 9.45,
+  "b": 10.06,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "…Presente.",
+  "pausa": 0.35
+ }
+]
