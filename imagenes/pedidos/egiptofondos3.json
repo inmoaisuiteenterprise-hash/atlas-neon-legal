@@ -1,8 +1,8 @@
 {
  "trabajo": "egiptofondos3",
- "trozos": 2,
+ "trozos": 3,
  "estilo": "",
- "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture, book, books, bookshelf, bookcase, window, glass, sofa, armchair, chair, tablecloth, chandelier, lamp shade, carpet",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture, book, books, bookshelf, bookcase, sofa, armchair, chair, tablecloth, chandelier, carpet",
  "imagenes": [
   {
    "id": "escriba",
@@ -13,6 +13,11 @@
    "id": "medico",
    "prompt": "interior of an ancient Egyptian mud brick healer room, walls painted with hieroglyphs, wooden shelves with clay jars and herb bundles, linen bandages hanging, a low stone bench, oil lamps, doorway open to bright desert, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
    "seed": 2201
+  },
+  {
+   "id": "dormitorio",
+   "prompt": "modern teenager bedroom at night, bed with blanket, desk with a laptop, posters on the wall, moonlight through the curtains, warm desk lamp, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 2301
   }
  ]
 }
