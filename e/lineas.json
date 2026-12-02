@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.24,
+  "acierto": 0.95,
+  "parecido": 0,
+  "texto": "La investigación soviética se cierra hablando de una «fuerza natural irresistible».",
+  "pausa": 0.55
+ },
+ {
+  "i": 1,
+  "a": 5.79,
+  "b": 17.24,
+  "acierto": 0.95,
+  "parecido": 0,
+  "texto": "Y en ese vacío nacen las teorías: un ataque, pruebas militares, el KGB… e incluso extraterrestres.",
+  "pausa": 0.55
+ },
+ {
+  "i": 2,
+  "a": 17.79,
+  "b": 23.28,
+  "acierto": 0.95,
+  "parecido": 0,
+  "texto": "Durante sesenta años, el caso se convierte en el gran misterio de Rusia.",
+  "pausa": 0.55
+ }
+]

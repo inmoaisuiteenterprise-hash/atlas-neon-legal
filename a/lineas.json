@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.75,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Febrero de mil novecientos cincuenta y nueve. Montes Urales.",
+  "pausa": 0.55
+ },
+ {
+  "i": 1,
+  "a": 5.3,
+  "b": 11.46,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Unos rescatadores encuentran una tienda de campaña medio enterrada en la nieve. Está vacía.",
+  "pausa": 0.55
+ },
+ {
+  "i": 2,
+  "a": 12.01,
+  "b": 18.67,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Dentro siguen las botas, la ropa y la comida. Y la lona está rajada… desde dentro.",
+  "pausa": 0.55
+ },
+ {
+  "i": 3,
+  "a": 19.22,
+  "b": 25.56,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Nueve personas salieron a la noche helada sin abrigo. Ninguna volvió. Esto es Archivo Frío.",
+  "pausa": 0.55
+ }
+]

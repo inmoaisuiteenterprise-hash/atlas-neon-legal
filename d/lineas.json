@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.11,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "Desde la tienda, las huellas bajan por la ladera. Huellas de pies descalzos, o en calcetines.",
+  "pausa": 0.55
+ },
+ {
+  "i": 1,
+  "a": 8.66,
+  "b": 17.6,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "Los cuerpos aparecen a lo largo de semanas, algunos hasta a un kilómetro y medio, casi sin ropa, a unos veinticinco grados bajo cero.",
+  "pausa": 0.55
+ },
+ {
+  "i": 2,
+  "a": 18.15,
+  "b": 26.31,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "Algunos murieron de frío. Otros tenían heridas graves, como si los hubiera golpeado una fuerza enorme.",
+  "pausa": 0.55
+ }
+]

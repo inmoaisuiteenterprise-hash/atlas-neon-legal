@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.33,
+  "acierto": 0.98,
+  "parecido": 0,
+  "texto": "A principios de febrero acampan en su ladera. Nunca llegan a enviar el telegrama de vuelta.",
+  "pausa": 0.55
+ },
+ {
+  "i": 1,
+  "a": 6.88,
+  "b": 11.35,
+  "acierto": 0.98,
+  "parecido": 0,
+  "texto": "El veintiséis de febrero, los rescatadores encuentran la tienda.",
+  "pausa": 0.55
+ },
+ {
+  "i": 2,
+  "a": 11.9,
+  "b": 21.12,
+  "acierto": 0.98,
+  "parecido": 0,
+  "texto": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+  "pausa": 0.55
+ }
+]

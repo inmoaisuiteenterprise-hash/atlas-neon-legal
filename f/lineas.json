@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.84,
+  "acierto": 0.86,
+  "parecido": 0,
+  "texto": "En dos mil diecinueve, la Fiscalía rusa reabre el caso, a petición de las familias.",
+  "pausa": 0.55
+ },
+ {
+  "i": 1,
+  "a": 7.39,
+  "b": 16.24,
+  "acierto": 0.86,
+  "parecido": 0,
+  "texto": "En julio de dos mil veinte llega su conclusión: una avalancha… y después, el frío.",
+  "pausa": 0.55
+ },
+ {
+  "i": 2,
+  "a": 16.79,
+  "b": 24.0,
+  "acierto": 0.86,
+  "parecido": 0,
+  "texto": "Pero no dio detalles de cómo pudo ocurrir. Y para muchos, no era suficiente.",
+  "pausa": 0.55
+ }
+]
