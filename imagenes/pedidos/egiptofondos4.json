@@ -1,0 +1,13 @@
+{
+ "trabajo": "egiptofondos4",
+ "trozos": 1,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture, book, books, bookshelf, bookcase, sofa, armchair, chair, tablecloth, chandelier, carpet",
+ "imagenes": [
+  {
+   "id": "dormitorio",
+   "prompt": "modern teenager bedroom at night, bed with blanket, desk with a laptop, posters on the wall, moonlight through the curtains, warm desk lamp, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 2301
+  }
+ ]
+}
