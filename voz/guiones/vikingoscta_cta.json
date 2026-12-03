@@ -1,0 +1,16 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Lo peor de ser vikingo está en el vídeo completo.",
+   "pausa": 0.4
+  },
+  {
+   "texto": "Y si te gusta la historia, suscríbete a La Raíz de Todo.",
+   "pausa": 0.4
+  }
+ ]
+}
