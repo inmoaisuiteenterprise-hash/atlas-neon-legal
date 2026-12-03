@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "¿Y el casco con cuernos? Lo siento: no hay ni uno.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "El único casco vikingo casi completo que se conoce, el de Gjermundbu, en Noruega, es de hierro liso. Sin cuernos.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Los cuernos los dibujó en mil ochocientos setenta y seis un diseñador de vestuario, Carl Emil Doepler, para una ópera de Wagner.",
+   "pausa": 0.45
+  }
+ ]
+}

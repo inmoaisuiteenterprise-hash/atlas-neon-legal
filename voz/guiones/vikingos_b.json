@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Esta noche te duermes en tu cama… y despiertas en Escandinavia, hace más de mil años.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Olvida los barcos y las espadas. Lo más probable es que fueras granjero: la mayoría de los vikingos lo eran.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Vives en una casa larga, con el fuego en el centro, sin chimenea y llena de humo. Y en invierno, las vacas duermen bajo tu mismo techo.",
+   "pausa": 0.45
+  }
+ ]
+}

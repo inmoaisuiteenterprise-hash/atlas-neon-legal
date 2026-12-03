@@ -1,0 +1,24 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Inglaterra, hace unos mil años. Un cronista se queja de los vikingos… porque se lavan demasiado.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según la crónica atribuida a Juan de Wallingford, se peinaban cada día, se bañaban cada sábado y se cambiaban de ropa a menudo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Y así, dice, conquistaban a las mujeres inglesas.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Bienvenido a la Era Vikinga. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+   "pausa": 0.45
+  }
+ ]
+}

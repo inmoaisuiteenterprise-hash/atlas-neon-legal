@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Si querías llamar la atención, había otra opción: limarte los dientes.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "La osteóloga sueca Caroline Arcini estudió quinientos cincuenta y siete esqueletos vikingos. Veinticuatro hombres tenían surcos tallados en los dientes de delante.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Hoy se conocen más de ciento treinta casos. Y nadie sabe con seguridad por qué lo hacían.",
+   "pausa": 0.45
+  }
+ ]
+}

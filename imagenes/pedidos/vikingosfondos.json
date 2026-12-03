@@ -1,0 +1,83 @@
+{
+ "trabajo": "vikingosfondos",
+ "trozos": 15,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture, book, books, bookshelf, horns, helmet with horns, chimney",
+ "imagenes": [
+  {
+   "id": "aldea_ingl",
+   "prompt": "Anglo-Saxon village in England around year 1000, thatched timber houses, muddy path, wooden fence, small stone church, grey overcast sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4100
+  },
+  {
+   "id": "fiordo",
+   "prompt": "Norwegian fjord with a Viking Age farm on the shore, turf-roofed longhouse, steep green mountains, calm water, wooden boat pulled on the beach, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4101
+  },
+  {
+   "id": "casa_int",
+   "prompt": "interior of a Viking longhouse, long central hearth with fire, smoke rising to a hole in the roof, wooden benches along the walls, wooden pillars, cattle stalls at the far end, dim warm light, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4102
+  },
+  {
+   "id": "casa_ext",
+   "prompt": "exterior of a Viking longhouse in winter, curved walls, turf roof covered with snow, smoke coming from the roof, fence, grey sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4103
+  },
+  {
+   "id": "bano",
+   "prompt": "Viking Age bathhouse, small wooden room with a stone hearth and hot stones, steam, wooden buckets and a wooden tub, warm light, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4104
+  },
+  {
+   "id": "museo",
+   "prompt": "dim museum hall at night with one empty glass display case on a pedestal lit by a spotlight, dark walls, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4105
+  },
+  {
+   "id": "teatro",
+   "prompt": "19th century opera house stage with red velvet curtains opening, wooden stage floor, footlights glowing, empty, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4106
+  },
+  {
+   "id": "volga",
+   "prompt": "Viking trading camp on the bank of a wide river, wooden huts and tents, longships moored, birch forest, misty morning, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4107
+  },
+  {
+   "id": "islandia",
+   "prompt": "Icelandic landscape with a lava rock cliff and a green plain, a turf farmhouse, river, dramatic sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4108
+  },
+  {
+   "id": "birka",
+   "prompt": "Viking Age trading town on a lake island in Sweden, wooden houses, jetties with boats, hill fort, birch trees, summer evening, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4109
+  },
+  {
+   "id": "tumba",
+   "prompt": "Viking Age burial mound on a hill at dusk, standing stones in a ship shape, grass, dramatic purple sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4110
+  },
+  {
+   "id": "laboratorio",
+   "prompt": "modern genetics laboratory, white benches, microscopes, test tubes, computer screens with DNA graphs, clean light, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4111
+  },
+  {
+   "id": "playa",
+   "prompt": "Viking longships pulled up on a pebble beach at dawn, misty sea, cliffs, grey light, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4112
+  },
+  {
+   "id": "dorset",
+   "prompt": "chalk hill in southern England at dusk, a deep open pit in the ground with an earth pile, construction stakes, dark cloudy sky, ominous, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4113
+  },
+  {
+   "id": "mar",
+   "prompt": "a Viking longship with a square striped sail on a stormy grey sea, big waves, dark clouds, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4114
+  }
+ ]
+}
