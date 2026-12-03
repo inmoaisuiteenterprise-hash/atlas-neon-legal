@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.88,
+  "acierto": 0.89,
+  "parecido": 0,
+  "texto": "Y si te ibas de saqueo… quizá no volvías.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 4.33,
+  "b": 16.94,
+  "acierto": 0.89,
+  "parecido": 0,
+  "texto": "En dos mil nueve, al construir una carretera en Dorset, en Inglaterra, aparecieron cincuenta y cuatro hombres escandinavos decapitados. Las cabezas, apiladas a un lado.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 17.39,
+  "b": 24.32,
+  "acierto": 0.89,
+  "parecido": 0,
+  "texto": "Eran jóvenes en edad de luchar, ejecutados hace unos mil años, muy lejos de casa.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 24.77,
+  "b": 29.03,
+  "acierto": 0.89,
+  "parecido": 0,
+  "texto": "¿Sobrevivirías como vikingo? Te leo en los comentarios.",
+  "pausa": 0.45
+ }
+]

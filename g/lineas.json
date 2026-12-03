@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.96,
+  "acierto": 0.93,
+  "parecido": 0,
+  "texto": "Durante más de cien años, una tumba de Birka, en Suecia, fue el ejemplo perfecto de guerrero vikingo: espada, lanza, flechas y dos caballos sacrificados.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 12.41,
+  "b": 18.84,
+  "acierto": 0.93,
+  "parecido": 0,
+  "texto": "En dos mil diecisiete, un análisis de ADN dio la sorpresa: era una mujer.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 19.29,
+  "b": 28.67,
+  "acierto": 0.93,
+  "parecido": 0,
+  "texto": "A su lado había un juego de tablero, que los investigadores relacionan con la estrategia. Algunos expertos todavía discuten cómo interpretarlo.",
+  "pausa": 0.45
+ }
+]

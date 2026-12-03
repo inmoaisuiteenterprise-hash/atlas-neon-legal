@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.87,
+  "acierto": 0.97,
+  "parecido": 0,
+  "texto": "¿Y si te casabas mal? En la Islandia de las sagas, divorciarse era sorprendentemente sencillo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 7.32,
+  "b": 16.06,
+  "acierto": 0.97,
+  "parecido": 0,
+  "texto": "Según la saga de Njál, bastaba con nombrar testigos junto a la cama… y otra vez en la puerta de casa, y declararte divorciada.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 16.51,
+  "b": 28.6,
+  "acierto": 0.97,
+  "parecido": 0,
+  "texto": "En la saga de Laxdal, Gudrún le cose a su marido una camisa con un escote enorme… y se divorcia de él por vestir como una mujer. Se quedó con la mitad de los bienes.",
+  "pausa": 0.45
+ }
+]

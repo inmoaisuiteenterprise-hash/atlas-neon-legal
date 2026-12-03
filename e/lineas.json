@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.32,
+  "acierto": 0.84,
+  "parecido": 0,
+  "texto": "Si querías llamar la atención, había otra opción: limarte los dientes.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 5.77,
+  "b": 16.86,
+  "acierto": 0.84,
+  "parecido": 0,
+  "texto": "La osteóloga sueca Caroline Arcini estudió quinientos cincuenta y siete esqueletos vikingos. Veinticuatro hombres tenían surcos tallados en los dientes de delante.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 17.31,
+  "b": 23.47,
+  "acierto": 0.84,
+  "parecido": 0,
+  "texto": "Hoy se conocen más de ciento treinta casos. Y nadie sabe con seguridad por qué lo hacían.",
+  "pausa": 0.45
+ }
+]

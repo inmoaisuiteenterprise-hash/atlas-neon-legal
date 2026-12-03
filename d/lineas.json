@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.48,
+  "acierto": 0.95,
+  "parecido": 0,
+  "texto": "Volvamos al baño. En nórdico antiguo, el sábado se llamaba «laugardagr»: el día del baño. En Escandinavia, el nombre del sábado aún viene de ahí.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 11.93,
+  "b": 23.54,
+  "acierto": 0.95,
+  "parecido": 0,
+  "texto": "Pero no todos los vieron tan limpios. Hacia el año novecientos veintidós, el viajero árabe Ibn Fadlán convivió con los rus, comerciantes escandinavos del río Volga.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 23.99,
+  "b": 33.25,
+  "acierto": 0.95,
+  "parecido": 0,
+  "texto": "Cuenta que cada mañana pasaba una sola palangana de hombre en hombre… y cada uno se lavaba la cara, se peinaba, se sonaba la nariz y escupía en ella.",
+  "pausa": 0.45
+ }
+]
