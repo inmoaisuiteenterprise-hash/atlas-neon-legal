@@ -1,0 +1,78 @@
+{
+ "trabajo": "a536fondos",
+ "trozos": 14,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture, book, books, bookshelf, chimney, glass window, skull, skeleton, corpse",
+ "imagenes": [
+  {
+   "id": "constantinopla",
+   "prompt": "Byzantine Constantinople in the 6th century seen from the sea, domed churches, stone city walls, harbor with wooden ships, pale veiled sun in a hazy grey sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5100
+  },
+  {
+   "id": "calle",
+   "prompt": "street of 6th century Constantinople, stone houses with arches and tiled roofs, columns, market stalls closed, pale dim sun behind haze, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5101
+  },
+  {
+   "id": "campo",
+   "prompt": "wheat field in late antiquity with a small stone farmhouse, wilted grey crops, frost on the ground, a weak pale sun like the moon behind thick haze, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5102
+  },
+  {
+   "id": "scriptorium",
+   "prompt": "late antique study room with a wooden desk, scrolls and an oil lamp, stone walls, no windows, dim warm light, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5103
+  },
+  {
+   "id": "china",
+   "prompt": "ancient Chinese village of the 6th century with wooden houses and curved tiled roofs, green summer trees covered in snow, snow falling, grey sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5104
+  },
+  {
+   "id": "irlanda",
+   "prompt": "early medieval Irish monastery, small round stone beehive huts, stone wall, green hills, grey rain, empty bread baskets, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5105
+  },
+  {
+   "id": "glaciar",
+   "prompt": "snowy glacier saddle high in the Swiss Alps, small drilling tent and ice core drill on the snow, blue sky, mountain peaks, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5106
+  },
+  {
+   "id": "lab_hielo",
+   "prompt": "cold laboratory freezer room, metal shelves with long cylinders of ice in plastic tubes, frosty air, blue light, a laser instrument, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5107
+  },
+  {
+   "id": "volcan",
+   "prompt": "volcano erupting in Iceland, huge dark ash column rising into the sky, black lava fields, ocean, dramatic dark clouds, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5108
+  },
+  {
+   "id": "bosque",
+   "prompt": "dense old larch forest in the mountains in winter, snow, cold mist, one large tree stump showing rings, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5109
+  },
+  {
+   "id": "puerto",
+   "prompt": "ancient Egyptian Mediterranean port of Pelusium, grain ships with sails at a stone quay, sacks of grain, palm trees, hazy sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5110
+  },
+  {
+   "id": "palacio",
+   "prompt": "throne room of a Byzantine palace, golden mosaics, marble columns, empty throne, purple curtains, dim lamps, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5111
+  },
+  {
+   "id": "calle_vacia",
+   "prompt": "deserted street of a Byzantine city at dusk, closed doors, dark sky, smoke in the distance, abandoned carts, eerie and empty, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5112
+  },
+  {
+   "id": "mina",
+   "prompt": "entrance of an early medieval silver mine in a hillside, wooden supports, carts with ore, torches, forest, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5113
+  }
+ ]
+}

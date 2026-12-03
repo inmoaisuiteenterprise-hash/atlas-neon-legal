@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Si pudieras viajar a cualquier año de la historia… hay uno que deberías evitar: el quinientos treinta y seis.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "El historiador de Harvard Michael McCormick lo tiene claro: fue, quizá, el peor año para estar vivo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Y no fue por una guerra. Fue por el cielo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Bienvenido al año quinientos treinta y seis. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+   "pausa": 0.45
+  }
+ ]
+}
