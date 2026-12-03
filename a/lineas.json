@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.84,
+  "acierto": 1.0,
+  "parecido": 0.955,
+  "texto": "Inglaterra, hace unos mil años. Un cronista se queja de los vikingos… porque se lavan demasiado.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 9.29,
+  "b": 18.93,
+  "acierto": 1.0,
+  "parecido": 0.955,
+  "texto": "Según la crónica atribuida a Juan de Wallingford, se peinaban cada día, se bañaban cada sábado y se cambiaban de ropa a menudo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 19.38,
+  "b": 24.14,
+  "acierto": 1.0,
+  "parecido": 0.955,
+  "texto": "Y así, dice, conquistaban a las mujeres inglesas.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 24.59,
+  "b": 31.7,
+  "acierto": 1.0,
+  "parecido": 0.955,
+  "texto": "Bienvenido a la Era Vikinga. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+  "pausa": 0.45
+ }
+]

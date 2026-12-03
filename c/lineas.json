@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.89,
+  "acierto": 0.89,
+  "parecido": 0.945,
+  "texto": "¿Y el casco con cuernos? Lo siento: no hay ni uno.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 5.34,
+  "b": 13.8,
+  "acierto": 0.89,
+  "parecido": 0.945,
+  "texto": "El único casco vikingo casi completo que se conoce, el de Gjermundbu, en Noruega, es de hierro liso. Sin cuernos.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 14.25,
+  "b": 22.55,
+  "acierto": 0.89,
+  "parecido": 0.945,
+  "texto": "Los cuernos los dibujó en mil ochocientos setenta y seis un diseñador de vestuario, Carl Emil Doepler, para una ópera de Wagner.",
+  "pausa": 0.45
+ }
+]

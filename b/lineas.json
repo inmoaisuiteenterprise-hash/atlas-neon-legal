@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.9,
+  "acierto": 1.0,
+  "parecido": 0.949,
+  "texto": "Esta noche te duermes en tu cama… y despiertas en Escandinavia, hace más de mil años.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 6.35,
+  "b": 13.61,
+  "acierto": 1.0,
+  "parecido": 0.949,
+  "texto": "Olvida los barcos y las espadas. Lo más probable es que fueras granjero: la mayoría de los vikingos lo eran.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 14.06,
+  "b": 23.32,
+  "acierto": 1.0,
+  "parecido": 0.949,
+  "texto": "Vives en una casa larga, con el fuego en el centro, sin chimenea y llena de humo. Y en invierno, las vacas duermen bajo tu mismo techo.",
+  "pausa": 0.45
+ }
+]
