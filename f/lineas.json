@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.26,
+  "acierto": 0.89,
+  "parecido": 0.943,
+  "texto": "Y no fue el único volcán. Hubo más erupciones en el quinientos cuarenta y en el quinientos cuarenta y siete.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 6.71,
+  "b": 15.01,
+  "acierto": 0.89,
+  "parecido": 0.943,
+  "texto": "Los anillos de los árboles de los Alpes y de Asia central lo confirman: empezó un frío que duró más de un siglo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 15.46,
+  "b": 19.54,
+  "acierto": 0.89,
+  "parecido": 0.943,
+  "texto": "Hoy se le llama la Pequeña Edad de Hielo de la Antigüedad Tardía.",
+  "pausa": 0.45
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.3,
+  "acierto": 0.98,
+  "parecido": 0.942,
+  "texto": "El historiador Procopio lo vivió: escribió que el sol daba su luz sin brillo, como la luna, durante todo el año.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 8.75,
+  "b": 15.54,
+  "acierto": 0.98,
+  "parecido": 0.942,
+  "texto": "Juan de Éfeso añadió que cada día brillaba unas cuatro horas… y que su luz era apenas una sombra débil.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 15.99,
+  "b": 20.5,
+  "acierto": 0.98,
+  "parecido": 0.942,
+  "texto": "Y todos decían lo mismo: que el sol no volvería a ser como antes.",
+  "pausa": 0.45
+ }
+]

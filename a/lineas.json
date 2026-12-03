@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.06,
+  "acierto": 0.88,
+  "parecido": 0.938,
+  "texto": "Si pudieras viajar a cualquier año de la historia… hay uno que deberías evitar: el quinientos treinta y seis.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 7.51,
+  "b": 15.55,
+  "acierto": 0.88,
+  "parecido": 0.938,
+  "texto": "El historiador de Harvard Michael McCormick lo tiene claro: fue, quizá, el peor año para estar vivo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 16.0,
+  "b": 19.02,
+  "acierto": 0.88,
+  "parecido": 0.938,
+  "texto": "Y no fue por una guerra. Fue por el cielo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 19.47,
+  "b": 26.35,
+  "acierto": 0.88,
+  "parecido": 0.938,
+  "texto": "Bienvenido al año quinientos treinta y seis. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+  "pausa": 0.45
+ }
+]

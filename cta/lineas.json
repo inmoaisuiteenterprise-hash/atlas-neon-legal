@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.25,
+  "acierto": 0.84,
+  "parecido": 0.95,
+  "texto": "Lo peor del año quinientos treinta y seis está en el vídeo completo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 4.7,
+  "b": 8.29,
+  "acierto": 0.84,
+  "parecido": 0.95,
+  "texto": "Y si te gusta la historia, suscríbete a La Raíz de Todo.",
+  "pausa": 0.45
+ }
+]

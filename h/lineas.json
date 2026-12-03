@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.53,
+  "acierto": 0.88,
+  "parecido": 0.94,
+  "texto": "¿Y cómo sabemos que el mundo se recuperó? Por el mismo hielo.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 5.98,
+  "b": 15.46,
+  "acierto": 0.88,
+  "parecido": 0.94,
+  "texto": "Hacia el año seiscientos cuarenta, el glaciar vuelve a guardar plomo del aire: la señal de que las minas de plata… y el dinero… habían vuelto.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 15.91,
+  "b": 20.28,
+  "acierto": 0.88,
+  "parecido": 0.94,
+  "texto": "¿Sobrevivirías al año quinientos treinta y seis? Te leo en los comentarios.",
+  "pausa": 0.45
+ }
+]
