@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Durante más de cien años, una tumba de Birka, en Suecia, fue el ejemplo perfecto de guerrero vikingo: espada, lanza, flechas y dos caballos sacrificados.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "En dos mil diecisiete, un análisis de ADN dio la sorpresa: era una mujer.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A su lado había un juego de tablero, que los investigadores relacionan con la estrategia. Algunos expertos todavía discuten cómo interpretarlo.",
+   "pausa": 0.45
+  }
+ ]
+}

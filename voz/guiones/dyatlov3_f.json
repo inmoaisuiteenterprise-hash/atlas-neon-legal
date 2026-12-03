@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina grave y pausada de narrador de documental de casos reales y misterio, español de España, hombre de unos cuarenta años, tono serio, íntimo y contenido, con ligera tensión en las frases clave, sin dramatismo exagerado, dicción muy clara, ritmo medio.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "En dos mil diecinueve, la Fiscalía rusa reabre el caso, a petición de las familias.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En julio de dos mil veinte llega su conclusión: una avalancha… y después, el frío.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pero no dio detalles de cómo pudo ocurrir. Y para muchos, no era suficiente.",
+   "pausa": 0.55
+  }
+ ]
+}

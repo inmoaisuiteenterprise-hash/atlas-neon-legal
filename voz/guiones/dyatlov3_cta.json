@@ -1,0 +1,16 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina grave y pausada de narrador de documental de casos reales y misterio, español de España, hombre de unos cuarenta años, tono serio, íntimo y contenido, con ligera tensión en las frases clave, sin dramatismo exagerado, dicción muy clara, ritmo medio.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "El caso completo está en el canal.",
+   "pausa": 0.4
+  },
+  {
+   "texto": "Entra en Archivo Frío y suscríbete.",
+   "pausa": 0.3
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Y no fue el único volcán. Hubo más erupciones en el quinientos cuarenta y en el quinientos cuarenta y siete.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Los anillos de los árboles de los Alpes y de Asia central lo confirman: empezó un frío que duró más de un siglo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Hoy se le llama la Pequeña Edad de Hielo de la Antigüedad Tardía.",
+   "pausa": 0.45
+  }
+ ]
+}

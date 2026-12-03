@@ -1,0 +1,24 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina grave y pausada de narrador de documental de casos reales y misterio, español de España, hombre de unos cuarenta años, tono serio, íntimo y contenido, con ligera tensión en las frases clave, sin dramatismo exagerado, dicción muy clara, ritmo medio.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Febrero de mil novecientos cincuenta y nueve. Montes Urales.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Unos rescatadores encuentran una tienda de campaña medio enterrada en la nieve. Está vacía.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Dentro siguen las botas, la ropa y la comida. Y la lona está rajada… desde dentro.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Nueve personas salieron a la noche helada sin abrigo. Ninguna volvió. Esto es Archivo Frío.",
+   "pausa": 0.55
+  }
+ ]
+}

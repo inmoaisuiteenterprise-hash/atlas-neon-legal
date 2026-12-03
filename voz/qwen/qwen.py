@@ -82,12 +82,18 @@ for i, ln in enumerate(g["lineas"]):
         else: wavs, sr = model.generate_voice_clone(text=txt, language="Spanish", voice_clone_prompt=prompt)
         tmp = tempfile.mktemp(suffix=".wav"); sf.write(tmp, wavs[0], sr); post(tmp, w)
         segs, _ = wm.transcribe(w, language="es", word_timestamps=True); ws = [x for s in segs for x in s.words]
-        ref_w = set(norm(ln["texto"]).split()); hyp = set(norm(" ".join(x.word for x in ws)).split())
-        score = len(ref_w & hyp) / max(1, len(ref_w)); d = dur(w); vel = len(ln["texto"].split()) / max(d, 0.1)
-        if vel < 1.6 or vel > 4.2: score -= 0.3          # atascos (muy lenta) o atropellos: se repite
+        import difflib
+        R = norm(ln["texto"]).split(); Hh = norm(" ".join(x.word for x in ws)).split()
+        sm = difflib.SequenceMatcher(None, R, Hh, autojunk=False); ok = sum(bb.size for bb in sm.get_matching_blocks())
+        score = ok / max(1, len(R), len(Hh))                 # castiga palabras que faltan (frase sin terminar) y palabras de más (repeticiones)
+        if R and Hh and R[-1] not in Hh[-2:]: score -= 0.25    # no termina la frase
+        rep = sum(1 for k in range(len(Hh) - 1) if Hh[k] == Hh[k + 1]) + sum(1 for k in range(len(Hh) - 3) if Hh[k:k + 2] == Hh[k + 2:k + 4])
+        score -= 0.2 * rep                                    # «el el», «que vuelva que vuelva»
+        d = dur(w); esperado = len(ln["texto"]) / 14.5
+        if d > esperado * 1.45 or d < esperado * 0.65: score -= 0.3   # atascos, silencios largos o atropellos
         sim = parecido(w); total = score + (2.0 * sim if ENC is not None else 0); print(i, intento, round(score, 2), round(sim, 3), flush=True)
         if best is None or total > best[2]: best = (score, ws, total, sim); subprocess.run(["cp", w, w + ".best"])
-        if ENC is None and score > 0.88: break
+        if ENC is None and score > 0.95: break
     subprocess.run(["mv", w + ".best", w]); d = dur(w)
     lineas.append({"i": i, "a": round(t, 2), "b": round(t + d, 2), "acierto": round(best[0], 2), "parecido": round(best[3], 3) if len(best) > 3 else None, **ln})
     for x in best[1]: palabras.append({"w": x.word.strip(), "a": round(t + x.start, 2), "b": round(t + x.end, 2), "linea": i})
