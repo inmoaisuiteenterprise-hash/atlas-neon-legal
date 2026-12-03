@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.26,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "Lo peor de ser vikingo está en el vídeo completo.",
+  "pausa": 0.4
+ },
+ {
+  "i": 1,
+  "a": 3.66,
+  "b": 8.06,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "Y si te gusta la historia, suscríbete a La Raíz de Todo.",
+  "pausa": 0.4
+ }
+]
