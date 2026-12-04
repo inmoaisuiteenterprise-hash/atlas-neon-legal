@@ -172,7 +172,7 @@
     for (let i = 0; i < 6; i++) { if (rnd(f * 13 + i) > 0.55) continue; const x = rnd(f * 7 + i * 3) * W, y = rnd(f * 11 + i * 5) * H, s = 1 + rnd(f + i) * 3; g.fillRect(x, y, s, s * (1 + rnd(i + f * 2) * 3)); }
     if (rnd(f * 0.37) > 0.82) { g.fillStyle = "rgba(235,230,220,0.10)"; g.fillRect(rnd(f * 1.3) * W, 0, 1.5, H); }
     // grano
-    g.globalAlpha = 0.16; g.globalCompositeOperation = "overlay"; g.drawImage(GRANO[f % GRANO.length], 0, 0, W, H); g.globalCompositeOperation = "source-over"; g.globalAlpha = 1;
+    g.globalAlpha = 0.12; g.globalCompositeOperation = "overlay"; g.drawImage(GRANO[f % GRANO.length], 0, 0, W, H); g.globalCompositeOperation = "source-over"; g.globalAlpha = 1;
     // viñeta
     const v = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.75); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,0.6)"); g.fillStyle = v; g.fillRect(0, 0, W, H);
   }
