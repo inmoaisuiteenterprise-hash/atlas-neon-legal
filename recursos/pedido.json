@@ -1,538 +1,370 @@
 [
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Andree%27s_Station_at_Danskoen_%28i.e.%2C_Dansk%C3%B8ya%29%2C_Spitzbergen%2C_Norway%29_LOC_3174199367.jpg?width=2560",
-  "nombre": "c_00.jpg",
-  "origen": "(Andree's Station at Danskoen (i.e., Danskøya), Spitzbergen, Norway) LOC 3174199367.jpg",
-  "licencia": "No restrictions",
-  "autor": "The Library of Congress"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1896%3B_Noch_ist_Polen.jpg?width=2560",
-  "nombre": "c_01.jpg",
-  "origen": "1896; Noch ist Polen.jpg",
-  "licencia": "Public domain",
-  "autor": ""
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/360_Panorama_of_Eagle_crash_site_by_Nils_Strindberg_%281897%29.jpg?width=4000",
-  "nombre": "c_02.jpg",
-  "origen": "360 Panorama of Eagle crash site by Nils Strindberg (1897).jpg",
-  "licencia": "Public domain",
-  "autor": "Nils Strindberg"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree%27s_station_on_Spitsbergen%2C_Norway%2C_1897.jpg?width=2560",
-  "nombre": "c_03.jpg",
-  "origen": "Andree's station on Spitsbergen, Norway, 1897.jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "oliver beige"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree.balloon_crew.1897.png?width=2560",
-  "nombre": "c_04.jpg",
-  "origen": "Andree.balloon crew.1897.png",
-  "licencia": "Public domain",
-  "autor": "Unknown authorUnknown author"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree.boardgame.png?width=2560",
-  "nombre": "c_05.jpg",
-  "origen": "Andree.boardgame.png",
-  "licencia": "Public domain",
-  "autor": ""
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree.crash.site.jpg?width=2560",
-  "nombre": "c_06.jpg",
-  "origen": "Andree.crash.site.jpg",
-  "licencia": "Public domain",
-  "autor": "Nils Strindberg"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree.launch.02.png?width=2560",
-  "nombre": "c_07.jpg",
-  "origen": "Andree.launch.02.png",
-  "licencia": "Public domain",
-  "autor": "Alexis Machuron"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree.railway.station.png?width=2560",
-  "nombre": "c_08.jpg",
-  "origen": "Andree.railway.station.png",
-  "licencia": "Public domain",
-  "autor": ""
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree.schoolchildren.png?width=2560",
-  "nombre": "c_09.jpg",
-  "origen": "Andree.schoolchildren.png",
-  "licencia": "Public domain",
-  "autor": ""
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree.Svea.jpg?width=2560",
-  "nombre": "c_10.jpg",
-  "origen": "Andree.Svea.jpg",
-  "licencia": "Public domain",
-  "autor": ""
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrees_Station.jpg?width=2560",
-  "nombre": "c_11.jpg",
-  "origen": "Andrees Station.jpg",
-  "licencia": "Public domain",
-  "autor": "Detroit Publishing Co."
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrees_Station3.jpg?width=2560",
-  "nombre": "c_12.jpg",
-  "origen": "Andrees Station3.jpg",
-  "licencia": "Public domain",
-  "autor": "Detroit Publishing Co."
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrees_Station4.jpg?width=2560",
-  "nombre": "c_13.jpg",
-  "origen": "Andrees Station4.jpg",
-  "licencia": "Public domain",
-  "autor": "Detroit Publishing Co."
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9es_Polarexpedition_%2837476554292%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9es_Polarexpedition_%2837476554292%29.jpg",
   "nombre": "c_14.jpg",
   "origen": "Andrées Polarexpedition (37476554292).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Balloon.explorers.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Balloon.explorers.jpg",
   "nombre": "c_15.jpg",
   "origen": "Balloon.explorers.jpg",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Balloon.hangar2.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Balloon.hangar2.jpg",
   "nombre": "c_16.jpg",
   "origen": "Balloon.hangar2.jpg",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Begravning_av_kvarlevorna_av_bes%C3%A4ttningen_p%C3%A5_Andr%C3%A9es_polarexpedition%2C_1930.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Begravning_av_kvarlevorna_av_bes%C3%A4ttningen_p%C3%A5_Andr%C3%A9es_polarexpedition%2C_1930.jpg",
   "nombre": "c_17.jpg",
   "origen": "Begravning av kvarlevorna av besättningen på Andrées polarexpedition, 1930.jpg",
   "licencia": "CC0",
   "autor": "Tekniska Museet, Stockholm"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boat.closeup.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boat.closeup.jpg",
   "nombre": "c_18.jpg",
   "origen": "Boat.closeup.jpg",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brev_fr%C3%A5n_Nils_Ekholm_till_Alfred_Nobel_med_anledning_av_Ekholms_avhopp_fr%C3%A5n_S._A._Andr%C3%A9es_polarexpedition.tif?width=2560",
-  "nombre": "c_19.jpg",
-  "origen": "Brev från Nils Ekholm till Alfred Nobel med anledning av Ekholms avhopp från S. A. Andrées polarexpedition.tif",
-  "licencia": "Public domain",
-  "autor": "Nils Ekholm"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die_Gartenlaube_%281896%29_b_0216_3.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die_Gartenlaube_%281896%29_b_0216_3.jpg",
   "nombre": "c_20.jpg",
   "origen": "Die Gartenlaube (1896) b 0216 3.jpg",
   "licencia": "Public domain",
   "autor": "\nvarious"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle-crashed.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle-crashed.jpg",
   "nombre": "c_21.jpg",
   "origen": "Eagle-crashed.jpg",
   "licencia": "Public domain",
   "autor": "Nils Strindberg"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle.moving.north.png?width=2560",
-  "nombre": "c_22.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eagle.moving.north.png",
+  "nombre": "c_22.png",
   "origen": "Eagle.moving.north.png",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole.jpg",
   "nombre": "c_23.jpg",
   "origen": "Fabric from the Oernen hydrogen balloon of the ill fated 1897 Swedish Andree expedition to the north pole.jpg",
   "licencia": "CC BY 4.0",
   "autor": "R. Henrik Nilsson"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fotografi%2C_photography-Wilhelm_Eurenius_-_G%C3%B6teborgs_stadsmuseum_-_GMA_4311.tif?width=2560",
-  "nombre": "c_24.jpg",
-  "origen": "Fotografi, photography-Wilhelm Eurenius - Göteborgs stadsmuseum - GMA 4311.tif",
-  "licencia": "Public domain",
-  "autor": "\nDaniel Gustaf Wilhelm Eurenius"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fr%C3%A6nkel_and_Strindberg_with_polar_bear.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fr%C3%A6nkel_and_Strindberg_with_polar_bear.jpg",
   "nombre": "c_25.jpg",
   "origen": "Frænkel and Strindberg with polar bear.jpg",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Funeral_of_Salomon_August_Andr%C3%A9e.png?width=2560",
-  "nombre": "c_26.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Funeral_of_Salomon_August_Andr%C3%A9e.png",
+  "nombre": "c_26.png",
   "origen": "Funeral of Salomon August Andrée.png",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hut.sketch.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hut.sketch.jpg",
   "nombre": "c_27.jpg",
   "origen": "Hut.sketch.jpg",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Polarkameran_%2837476554762%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Polarkameran_%2837476554762%29.jpg",
   "nombre": "c_28.jpg",
   "origen": "Polarkameran (37476554762).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ritning%2C_bl%C3%A5kopia%2C_av_luftballongen_%C3%96rnen_till_S._A._Andr%C3%A9es_polarexpedition.tif?width=2560",
-  "nombre": "c_29.jpg",
-  "origen": "Ritning, blåkopia, av luftballongen Örnen till S. A. Andrées polarexpedition.tif",
-  "licencia": "Public domain",
-  "autor": "S. A. Andrée"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S._A._Andr%C3%A9e%27s_North_Pole_expedition_crew_%281896%29.png?width=2560",
-  "nombre": "c_30.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S._A._Andr%C3%A9e%27s_North_Pole_expedition_crew_%281896%29.png",
+  "nombre": "c_30.png",
   "origen": "S. A. Andrée's North Pole expedition crew (1896).png",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719275%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719275%29.jpg",
   "nombre": "c_31.jpg",
   "origen": "S.A. Andrées polarexpedition (6509719275).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719383%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719383%29.jpg",
   "nombre": "c_32.jpg",
   "origen": "S.A. Andrées polarexpedition (6509719383).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719471%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719471%29.jpg",
   "nombre": "c_33.jpg",
   "origen": "S.A. Andrées polarexpedition (6509719471).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719583%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719583%29.jpg",
   "nombre": "c_34.jpg",
   "origen": "S.A. Andrées polarexpedition (6509719583).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719707%29.jpg?width=2560",
-  "nombre": "c_35.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509719707).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719819%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719819%29.jpg",
   "nombre": "c_36.jpg",
   "origen": "S.A. Andrées polarexpedition (6509719819).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Nils Strindberg"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719925%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509719925%29.jpg",
   "nombre": "c_37.jpg",
   "origen": "S.A. Andrées polarexpedition (6509719925).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720025%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720025%29.jpg",
   "nombre": "c_38.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720025).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720127%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720127%29.jpg",
   "nombre": "c_39.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720127).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720255%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720255%29.jpg",
   "nombre": "c_40.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720255).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720369%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720369%29.jpg",
   "nombre": "c_41.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720369).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720491%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720491%29.jpg",
   "nombre": "c_42.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720491).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720607%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720607%29.jpg",
   "nombre": "c_43.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720607).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720713%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720713%29.jpg",
   "nombre": "c_44.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720713).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720809%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720809%29.jpg",
   "nombre": "c_45.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720809).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720927%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720927%29.jpg",
   "nombre": "c_46.jpg",
   "origen": "S.A. Andrées polarexpedition (6509720927).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721015%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721015%29.jpg",
   "nombre": "c_47.jpg",
   "origen": "S.A. Andrées polarexpedition (6509721015).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721115%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721115%29.jpg",
   "nombre": "c_48.jpg",
   "origen": "S.A. Andrées polarexpedition (6509721115).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721243%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721243%29.jpg",
   "nombre": "c_49.jpg",
   "origen": "S.A. Andrées polarexpedition (6509721243).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721347%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721347%29.jpg",
   "nombre": "c_50.jpg",
   "origen": "S.A. Andrées polarexpedition (6509721347).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721545%29.jpg?width=2560",
-  "nombre": "c_51.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509721545).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721659%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721659%29.jpg",
   "nombre": "c_52.jpg",
   "origen": "S.A. Andrées polarexpedition (6509721659).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721799%29.jpg?width=2560",
-  "nombre": "c_53.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509721799).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721919%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721919%29.jpg",
   "nombre": "c_54.jpg",
   "origen": "S.A. Andrées polarexpedition (6509721919).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722059%29.jpg?width=2560",
-  "nombre": "c_55.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509722059).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722179%29.jpg?width=2560",
-  "nombre": "c_56.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509722179).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722305%29.jpg?width=2560",
-  "nombre": "c_57.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509722305).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Hertzberg, John via Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722411%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722411%29.jpg",
   "nombre": "c_58.jpg",
   "origen": "S.A. Andrées polarexpedition (6509722411).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722521%29.jpg?width=2560",
-  "nombre": "c_59.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509722521).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722641%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722641%29.jpg",
   "nombre": "c_60.jpg",
   "origen": "S.A. Andrées polarexpedition (6509722641).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722751%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722751%29.jpg",
   "nombre": "c_61.jpg",
   "origen": "S.A. Andrées polarexpedition (6509722751).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722863%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722863%29.jpg",
   "nombre": "c_62.jpg",
   "origen": "S.A. Andrées polarexpedition (6509722863).jpg",
   "licencia": "CC BY 2.0",
   "autor": "John Hertzberg via Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722965%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722965%29.jpg",
   "nombre": "c_63.jpg",
   "origen": "S.A. Andrées polarexpedition (6509722965).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Hertzberg, John via Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509723079%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509723079%29.jpg",
   "nombre": "c_64.jpg",
   "origen": "S.A. Andrées polarexpedition (6509723079).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509723245%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509723245%29.jpg",
   "nombre": "c_65.jpg",
   "origen": "S.A. Andrées polarexpedition (6509723245).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724523%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724523%29.jpg",
   "nombre": "c_66.jpg",
   "origen": "S.A. Andrées polarexpedition (6509724523).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Gösta Florman"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724621%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724621%29.jpg",
   "nombre": "c_67.jpg",
   "origen": "S.A. Andrées polarexpedition (6509724621).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724751%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724751%29.jpg",
   "nombre": "c_68.jpg",
   "origen": "S.A. Andrées polarexpedition (6509724751).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724877%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724877%29.jpg",
   "nombre": "c_69.jpg",
   "origen": "S.A. Andrées polarexpedition (6509724877).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725001%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725001%29.jpg",
   "nombre": "c_70.jpg",
   "origen": "S.A. Andrées polarexpedition (6509725001).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725121%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725121%29.jpg",
   "nombre": "c_71.jpg",
   "origen": "S.A. Andrées polarexpedition (6509725121).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Tekniska museet"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725261%29.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725261%29.jpg",
   "nombre": "c_72.jpg",
   "origen": "S.A. Andrées polarexpedition (6509725261).jpg",
   "licencia": "CC BY 2.0",
   "autor": "Aron Jonason"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strindberg.sled.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Strindberg.sled.jpg",
   "nombre": "c_73.jpg",
   "origen": "Strindberg.sled.jpg",
   "licencia": "Public domain",
   "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swedenborg%2C_Strindberg%2C_Fraenkel_and_Andr%C3%A9e.PNG?width=2560",
-  "nombre": "c_74.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Swedenborg%2C_Strindberg%2C_Fraenkel_and_Andr%C3%A9e.PNG",
+  "nombre": "c_74.png",
   "origen": "Swedenborg, Strindberg, Fraenkel and Andrée.PNG",
   "licencia": "Public domain",
   "autor": "Gøsta Florman"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Telegram_Nobel-Andree.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Telegram_Nobel-Andree.jpg",
   "nombre": "c_75.jpg",
   "origen": "Telegram Nobel-Andree.jpg",
   "licencia": "Public domain",
   "autor": "S.A. Andrée"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vor_40_Jahren_flog_der_Forscher_Andree_dem_Pol_entgegen_und_blieb_33_Jahre_lang_%2C_Bestanddeelnr_158-0558.jpg?width=2560",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vor_40_Jahren_flog_der_Forscher_Andree_dem_Pol_entgegen_und_blieb_33_Jahre_lang_%2C_Bestanddeelnr_158-0558.jpg",
   "nombre": "c_76.jpg",
   "origen": "Vor 40 Jahren flog der Forscher Andree dem Pol entgegen und blieb 33 Jahre lang , Bestanddeelnr 158-0558.jpg",
   "licencia": "CC0",
