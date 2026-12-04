@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.74,
+  "acierto": 1.0,
+  "parecido": 0.955,
+  "texto": "Esta noche te duermes en tu cama… y despiertas en Constantinopla, la capital del Imperio romano de Oriente.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 8.19,
+  "b": 14.26,
+  "acierto": 1.0,
+  "parecido": 0.919,
+  "texto": "Es primavera, pero algo va mal. El sol está ahí… y casi no calienta.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 14.71,
+  "b": 22.07,
+  "acierto": 1.0,
+  "parecido": 0.923,
+  "texto": "Una niebla extraña cubre Europa, Oriente Medio y parte de Asia. Y no se va a ir en dieciocho meses.",
+  "pausa": 0.45
+ }
+]

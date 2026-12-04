@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.86,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "texto": "¿Qué había pasado? Durante siglos fue un misterio.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 4.31,
+  "b": 11.26,
+  "acierto": 1.0,
+  "parecido": 0.94,
+  "texto": "Hasta que un equipo de científicos analizó el hielo de un glaciar suizo, capa a capa, casi año a año.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 11.71,
+  "b": 20.44,
+  "acierto": 0.81,
+  "parecido": 0.908,
+  "texto": "En el hielo de la primavera del quinientos treinta y seis encontraron dos diminutos fragmentos de vidrio volcánico… llegados desde Islandia.",
+  "pausa": 0.45
+ }
+]

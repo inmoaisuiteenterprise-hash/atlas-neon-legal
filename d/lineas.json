@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.4,
+  "acierto": 0.65,
+  "parecido": 0.935,
+  "texto": "Ese verano, las temperaturas bajaron entre uno coma cinco y dos coma cinco grados. Empezaba la década más fría de los últimos dos mil trescientos años.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 10.85,
+  "b": 15.84,
+  "acierto": 1.0,
+  "parecido": 0.928,
+  "texto": "En China nevó en pleno verano. Las cosechas se perdieron y la gente pasó hambre.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 16.29,
+  "b": 23.73,
+  "acierto": 0.4,
+  "parecido": 0.917,
+  "texto": "Y en Irlanda, los anales hablan de una falta de pan que duró del quinientos treinta y seis al quinientos treinta y nueve.",
+  "pausa": 0.45
+ }
+]

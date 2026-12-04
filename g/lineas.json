@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.78,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "texto": "Y cuando parecía que nada podía ir peor… llegó la peste.",
+  "pausa": 0.45
+ },
+ {
+  "i": 1,
+  "a": 5.23,
+  "b": 12.24,
+  "acierto": 0.75,
+  "parecido": 0.929,
+  "texto": "En el quinientos cuarenta y uno aparece en Pelusio, en Egipto, y viaja en los barcos del grano hasta Constantinopla.",
+  "pausa": 0.45
+ },
+ {
+  "i": 2,
+  "a": 12.69,
+  "b": 24.6,
+  "acierto": 1.0,
+  "parecido": 0.947,
+  "texto": "Procopio escribió que, en los peores días, morían diez mil personas al día. Hoy se duda de esa cifra… pero hasta el emperador Justiniano enfermó. Y sobrevivió.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 25.05,
+  "b": 34.11,
+  "acierto": 0.8,
+  "parecido": 0.955,
+  "texto": "En dos mil trece, el ADN confirmó al culpable: la misma bacteria que, ochocientos años después, causaría la peste negra.",
+  "pausa": 0.45
+ }
+]
