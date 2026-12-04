@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 1.36,
+  "acierto": 1.0,
+  "parecido": 0.821,
+  "texto": "Esto es Vestigia.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 1.86,
+  "b": 7.69,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "texto": "Si quieres más casos reales que el tiempo no ha terminado de revelar, suscríbete a Vestigia.",
+  "pausa": 0.5
+ }
+]
