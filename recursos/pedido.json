@@ -1,128 +1,173 @@
 [
  {
-  "url": "https://www.youtube.com/results?search_query=Criptario&sp=EgIQAg%3D%3D&hl=es",
-  "nombre": "yc_00.html",
-  "licencia": "búsqueda",
-  "origen": "Criptario"
+  "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/specialelite/SpecialElite-Regular.ttf",
+  "nombre": "SpecialElite-Regular.ttf",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Criptario&hl=es",
-  "nombre": "yv_00.html",
-  "licencia": "búsqueda",
-  "origen": "Criptario"
+  "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/PlayfairDisplay%5Bwght%5D.ttf",
+  "nombre": "PlayfairDisplay.ttf",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/@criptario",
-  "nombre": "yh_00.html",
-  "licencia": "handle",
-  "origen": "Criptario"
+  "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/PlayfairDisplay-Italic%5Bwght%5D.ttf",
+  "nombre": "PlayfairDisplay-Italic.ttf",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Cryptario&sp=EgIQAg%3D%3D&hl=es",
-  "nombre": "yc_01.html",
-  "licencia": "búsqueda",
-  "origen": "Cryptario"
+  "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ebgaramond/EBGaramond%5Bwght%5D.ttf",
+  "nombre": "EBGaramond.ttf",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Cryptario&hl=es",
-  "nombre": "yv_01.html",
-  "licencia": "búsqueda",
-  "origen": "Cryptario"
+  "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/courierprime/CourierPrime-Regular.ttf",
+  "nombre": "CourierPrime-Regular.ttf",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/@cryptario",
-  "nombre": "yh_01.html",
-  "licencia": "handle",
-  "origen": "Cryptario"
+  "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/oldstandardtt/OldStandard-Bold.ttf",
+  "nombre": "OldStandard-Bold.ttf",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Gelidia&sp=EgIQAg%3D%3D&hl=es",
-  "nombre": "yc_02.html",
-  "licencia": "búsqueda",
-  "origen": "Gelidia"
+  "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/librecaslontext/LibreCaslonText%5Bwght%5D.ttf",
+  "nombre": "LibreCaslonText.ttf",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Gelidia&hl=es",
-  "nombre": "yv_02.html",
-  "licencia": "búsqueda",
-  "origen": "Gelidia"
+  "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson",
+  "nombre": "ne_10m_land.geojson",
+  "licencia": "OFL / dominio público"
  },
  {
-  "url": "https://www.youtube.com/@gelidia",
-  "nombre": "yh_02.html",
-  "licencia": "handle",
-  "origen": "Gelidia"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9e+1897+OR+Andr%C3%A9e+polar+expedition+OR+Strindberg+1897+OR+Kvit%C3%B8ya+1930&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "commons_busqueda.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Oscurna&sp=EgIQAg%3D%3D&hl=es",
-  "nombre": "yc_03.html",
-  "licencia": "búsqueda",
-  "origen": "Oscurna"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720025%29.jpg",
+  "nombre": "c_38.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720025).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Oscurna&hl=es",
-  "nombre": "yv_03.html",
-  "licencia": "búsqueda",
-  "origen": "Oscurna"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720127%29.jpg",
+  "nombre": "c_39.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720127).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/@oscurna",
-  "nombre": "yh_03.html",
-  "licencia": "handle",
-  "origen": "Oscurna"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720255%29.jpg",
+  "nombre": "c_40.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720255).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Niebrum&sp=EgIQAg%3D%3D&hl=es",
-  "nombre": "yc_04.html",
-  "licencia": "búsqueda",
-  "origen": "Niebrum"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720369%29.jpg",
+  "nombre": "c_41.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720369).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Niebrum&hl=es",
-  "nombre": "yv_04.html",
-  "licencia": "búsqueda",
-  "origen": "Niebrum"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720491%29.jpg",
+  "nombre": "c_42.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720491).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/@niebrum",
-  "nombre": "yh_04.html",
-  "licencia": "handle",
-  "origen": "Niebrum"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720607%29.jpg",
+  "nombre": "c_43.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720607).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Vacuria&sp=EgIQAg%3D%3D&hl=es",
-  "nombre": "yc_05.html",
-  "licencia": "búsqueda",
-  "origen": "Vacuria"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720713%29.jpg",
+  "nombre": "c_44.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720713).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Vacuria&hl=es",
-  "nombre": "yv_05.html",
-  "licencia": "búsqueda",
-  "origen": "Vacuria"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720809%29.jpg",
+  "nombre": "c_45.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720809).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/@vacuria",
-  "nombre": "yh_05.html",
-  "licencia": "handle",
-  "origen": "Vacuria"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509720927%29.jpg",
+  "nombre": "c_46.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509720927).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Umbrion&sp=EgIQAg%3D%3D&hl=es",
-  "nombre": "yc_06.html",
-  "licencia": "búsqueda",
-  "origen": "Umbrion"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721015%29.jpg",
+  "nombre": "c_47.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509721015).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Umbrion&hl=es",
-  "nombre": "yv_06.html",
-  "licencia": "búsqueda",
-  "origen": "Umbrion"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721115%29.jpg",
+  "nombre": "c_48.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509721115).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  },
  {
-  "url": "https://www.youtube.com/@umbrion",
-  "nombre": "yh_06.html",
-  "licencia": "handle",
-  "origen": "Umbrion"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721243%29.jpg",
+  "nombre": "c_49.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509721243).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721347%29.jpg",
+  "nombre": "c_50.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509721347).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721659%29.jpg",
+  "nombre": "c_52.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509721659).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721919%29.jpg",
+  "nombre": "c_54.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509721919).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722411%29.jpg",
+  "nombre": "c_58.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509722411).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722641%29.jpg",
+  "nombre": "c_60.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509722641).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722751%29.jpg",
+  "nombre": "c_61.jpg",
+  "origen": "S.A. Andrées polarexpedition (6509722751).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Tekniska museet"
  }
 ]
