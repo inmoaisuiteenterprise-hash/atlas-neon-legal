@@ -1,0 +1,1 @@
+Fotografías de archivo: Wikimedia Commons (dominio público o CC BY 2.0/4.0, créditos en la descripción del vídeo). Escenas y objetos: generados con SDXL (OpenRAIL++-M). Fuentes: Bebas Neue y DejaVu (OFL / licencia libre).
