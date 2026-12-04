@@ -44,7 +44,7 @@ jobs:
           os.makedirs("fr", exist_ok=True)
           ps = [subprocess.Popen(["node", "render.js", c["pagina"], "fr", str(x), str(y), str(c["fps"]), str(c["w"]), str(c["h"])]) for x, y in ((a, m), (m, b))]
           assert all(p.wait() == 0 for p in ps)
-          subprocess.run(f"ffmpeg -v error -y -framerate {c['fps']} -start_number {a} -i fr/f%06d.jpg -frames:v {b - a} -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p seg_{k:03d}.mp4", shell=True, check=True)
+          subprocess.run(f"ffmpeg -v error -y -framerate {c['fps']} -start_number {a} -i fr/f%06d.jpg -frames:v {b - a} -c:v libx264 -preset veryfast -crf 20 -maxrate 14M -bufsize 28M -pix_fmt yuv420p seg_{k:03d}.mp4", shell=True, check=True)
           PY
           ls -la seg_*.mp4
       - uses: actions/upload-artifact@v4
@@ -57,6 +57,6 @@ jobs:
         with: { pattern: "seg-*", path: s, merge-multiple: true }
       - name: Guardar los trozos en salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}
         run: |
-          cd s && ls -la && git init -q -b salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }} && git add -A
+          cd s && for f in seg_*.mp4; do split -b 90M -d -a 2 $f $f.parte_ && rm $f; done && ls -la && git init -q -b salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }} && git add -A
           git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Trozos de vídeo"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}
