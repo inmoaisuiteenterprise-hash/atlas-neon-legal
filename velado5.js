@@ -69,8 +69,14 @@
       g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = f;
       const s = h * 0.94 / img.height * (p.zv || 1), iw = img.width * s, ih = img.height * s, vy = (p.zv || 1) > 1 ? (ih - h) * 0.12 : 0;
       R = [x + w / 2 - iw / 2, y + h / 2 - ih / 2 + vy, iw, ih]; g.drawImage(img, R[0], R[1], iw, ih); g.restore();
+    } else if (VERT && img && img.width > img.height * 1.05 && !p.cubrir) {
+      // vertical: la foto apaisada entera (recortando poco) sobre un fondo desenfocado de sí misma
+      g.save(); g.filter = "grayscale(0.6) blur(22px) brightness(0.4)"; cover(img, 0, 0, W, H, 1.2, 0.5, 0.5); g.restore();
+      const s = W * 1.22 * z / img.width, iw = img.width * s, ih = img.height * s, px = W / 2 - fx * iw + (0.5 - 0.5) * 0, py = H * 0.44 - fy * ih;
+      const dx = cl(px, W - iw, 0), dy = py; g.save(); g.filter = f; g.drawImage(img, dx, dy, iw, ih); g.restore(); R = [dx, dy, iw, ih];
+      const sh = g.createLinearGradient(0, dy - 40, 0, dy + 60); sh.addColorStop(0, "rgba(0,0,0,0.6)"); sh.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = sh; g.fillRect(0, dy - 40, W, 100);
     } else { g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = f; R = cover(img, x, y, w, h, z, fx, fy); g.restore(); }
-    if (p.foco && R) foco(p.foco, R, lt, [x, y, w, h]);
+    if (p.foco && R) foco(p.foco, R, lt, [0, 0, W, H]);
     if (rev < 1) { g.save(); g.globalCompositeOperation = "multiply"; g.fillStyle = `rgba(160,25,12,${(0.4 * (1 - rev)).toFixed(3)})`; g.fillRect(x, y, w, h); g.restore(); }
     if (p.destello && lt < 0.25) { g.fillStyle = `rgba(255,250,240,${(0.8 * (1 - lt / 0.25)).toFixed(3)})`; g.fillRect(x, y, w, h); }   // flash de cámara
     if (marco) negativo(x, y, w, h, p.etiqueta, lt);
@@ -434,7 +440,32 @@
       }
     }
     g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none"; acabado(t);
+    if (window.SUBS && !["marca", "fecha"].includes(p.tipo)) subtitulos(t);
+    if (window.CAB && !["marca", "mapa"].includes(p.tipo)) cabecera(t);
   };
+  function subtitulos(t) {
+    const S = window.SUBS, c = S.find(c => t >= c.a - 0.05 && t < c.b + 0.25); if (!c) return;
+    const tam = Math.round(W * 0.06), y = H * (window.SUBS_Y || 0.7);
+    g.save(); g.font = SANS(tam, 900); g.textAlign = "left"; g.lineJoin = "round";
+    const sp = g.measureText(" ").width, anch = c.ws.map(o => g.measureText(o.w).width);
+    const lineas = [[]]; let w = 0; c.ws.forEach((o, i) => { if (w + anch[i] > W * 0.86 && lineas[lineas.length - 1].length) { lineas.push([]); w = 0; } lineas[lineas.length - 1].push(i); w += anch[i] + sp; });
+    const ent = expo((t - c.a + 0.05) / 0.18);
+    lineas.forEach((L, j) => {
+      const tw = L.reduce((a, i) => a + anch[i] + sp, -sp); let x = W / 2 - tw / 2; const yy = y + j * tam * 1.18 + (1 - ent) * 20;
+      L.forEach(i => { const o = c.ws[i], activa = t >= o.a && t < o.b + 0.08;
+        g.globalAlpha = ent; g.lineWidth = tam * 0.16; g.strokeStyle = "rgba(0,0,0,0.92)"; g.strokeText(o.w, x, yy);
+        g.fillStyle = activa ? RO : (t >= o.a ? BL : "rgba(236,230,218,0.82)"); g.fillText(o.w, x, yy); x += anch[i] + sp; });
+    });
+    g.restore();
+  }
+  function cabecera(t) {
+    const C0 = window.CAB, k = 1;
+    g.save(); g.textAlign = "center"; g.font = MAQ(Math.round(W * 0.03)); g.fillStyle = "rgba(236,230,218,0.9)"; g.shadowColor = "#000"; g.shadowBlur = 12;
+    const y = H * 0.115; g.fillText(C0.t, W / 2, y);
+    g.shadowBlur = 0; g.font = SANS(Math.round(W * 0.034), 900); const pw = g.measureText(C0.p).width + 34;
+    g.fillStyle = RO; g.fillRect(W / 2 - pw / 2, y + 18, pw, W * 0.05); g.fillStyle = BL; g.fillText(C0.p, W / 2, y + 18 + W * 0.038);
+    g.restore();
+  }
   window.iniciar = async function (w, h) {
     W = w; H = h; VERT = h > w; C = document.getElementById("c"); C.width = W; C.height = H; g = C.getContext("2d"); OFF = document.createElement("canvas"); OFF.width = W; OFF.height = H; og = OFF.getContext("2d"); [B1, B2, B3] = [0, 1, 2].map(() => { const c = document.createElement("canvas"); c.width = W; c.height = H; return c; });
     for (let k = 0; k < 6; k++) { const c = document.createElement("canvas"); c.width = W / 2; c.height = H / 2; const q = c.getContext("2d"), d = q.createImageData(c.width, c.height); for (let i = 0; i < d.data.length; i += 4) { const v = 128 + (Math.random() - 0.5) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } q.putImageData(d, 0, 0); GRANO.push(c); }
