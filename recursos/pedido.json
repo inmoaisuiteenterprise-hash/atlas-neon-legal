@@ -1,27 +1,17 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AAndr%C3%A9e+polar+expedition&gcmlimit=500&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
-  "nombre": "m_cat.json",
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AS.A.+Andr%C3%A9es+polarexpedition+%286509719925%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720025%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720127%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720255%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720369%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720491%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720607%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720713%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720809%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509720927%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721015%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721115%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721243%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721347%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721545%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721659%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721799%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509721919%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722059%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722179%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722305%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722411%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722521%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722641%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722751%29.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "t_1.json",
   "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=%22S.A.+Andr%C3%A9es+polarexpedition%22&gsrnamespace=6&gsrlimit=200&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
-  "nombre": "m_tek.json",
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&titles=File%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722863%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509722965%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509723079%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509723245%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509724523%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509724621%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509724751%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509724877%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509725001%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509725121%29.jpg%7CFile%3AS.A.+Andr%C3%A9es+polarexpedition+%286509725261%29.jpg%7CFile%3A%C3%96rnens+aff%C3%A4rd+11+juli+1897.jpg%7CFile%3ASvenska+unds%C3%A4ttningsexpeditionen+1928-+Andr%C3%A9el%C3%A4mningar+i+Virgohamna-+DIG14158.jpg%7CFile%3AAhlmannexpeditionen+1931-+Monument+till+minne+av+Andr%C3%A9e+p%C3%A5+vit%C3%B6n-+DIG13961.jpg%7CFile%3ASandp%C3%A5se+fr%C3%A5n+Andr%C3%A9es+ballong+-+Sj%C3%B6fartsmuseet+Akvariet+-+SMG2578.jpg%7CFile%3AS+A+Andr%C3%A9es+Polarexpedition+1897.png%7CFile%3AVirgohamna+-+img+30500.jpg%7CFile%3AVirgohamna+-+img+30501.jpg%7CFile%3AVirgohamna+-+img+30504.jpg%7CFile%3AStrindberg.sled.jpg%7CFile%3A%22Eagle%22.crashed2.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "t_2.json",
   "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vit%C3%B6n+1930&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
-  "nombre": "m_viton.json",
-  "licencia": "metadatos"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Bratvaag&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
-  "nombre": "m_bratvaag.json",
-  "licencia": "metadatos"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9expeditionen+OR+Andr%C3%A9efynd+OR+Andr%C3%A9e-expeditionen&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
-  "nombre": "m_sv.json",
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Ahlmannexpeditionen+OR+Andr%C3%A9e+Vit%C3%B6n&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "t_3.json",
   "licencia": "metadatos"
  }
 ]
