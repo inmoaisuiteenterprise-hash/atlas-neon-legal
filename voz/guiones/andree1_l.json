@@ -1,0 +1,57 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Queda una última parte de esta historia.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Anna Charlier esperó. Durante años.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Al final, rehízo su vida. Se casó con un inglés, Gilbert Hawtrey, y se marchó a vivir a Inglaterra.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pero según contó una sobrina de Nils que fue a visitarla, su casa estaba llena de retratos de Strindberg. Y nunca consiguió olvidarlo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cuando aparecieron los restos, en mil novecientos treinta, el hermano de Nils le envió los mensajes que él le había escrito sobre el hielo. Treinta y tres años después.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Anna murió en mil novecientos cuarenta y nueve.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y dejó una petición muy concreta.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Que le sacaran el corazón. Que lo incineraran por separado. Y que lo enterraran junto a la urna de Nils Strindberg, en Estocolmo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y así se hizo.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "En uno de sus diarios, Andrée se preguntaba si los tomarían por locos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Hoy, más de un siglo después, solo sabemos lo que ellos mismos quisieron contarnos. En unos diarios empapados… y en unas fotos que tardaron treinta y tres años en revelarse.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Lo demás se lo llevó el hielo.",
+   "pausa": 0.5
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Para entender esta historia hay que volver a finales del siglo diecinueve.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Por entonces, el mundo entero estaba obsesionado con una sola cosa: llegar al Polo Norte.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Los barcos lo intentaban una y otra vez, y una y otra vez quedaban atrapados en el hielo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y entonces, un ingeniero sueco de la oficina de patentes tuvo una idea que parecía sacada de una novela de Julio Verne.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Se llamaba Salomon August Andrée. Y su plan era sencillo: si el hielo no deja pasar a los barcos… se pasa por encima.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "En globo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Andrée había comprado su primer globo, el Svea, en mil ochocientos noventa y tres. Hizo nueve vuelos con él, y en ellos probó su gran invento: unas cuerdas larguísimas que arrastraban por el suelo para frenar el globo y, según él, poder dirigirlo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En mil ochocientos noventa y cinco presentó la idea ante la Real Academia Sueca de Ciencias. Y la Academia la aprobó.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Le dieron un presupuesto de ciento treinta mil ochocientas coronas. Solo el rey Óscar segundo puso treinta mil de su bolsillo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El globo se fabricó en París, en el taller de Henri Lachambre: seda barnizada en tres capas y más de veinte metros de diámetro.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Lo bautizaron Örnen. En español: el Águila.",
+   "pausa": 0.5
+  }
+ ]
+}

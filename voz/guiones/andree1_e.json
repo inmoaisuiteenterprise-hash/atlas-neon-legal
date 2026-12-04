@@ -1,0 +1,57 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Durante el vuelo, Andrée lanzó boyas con mensajes. Solo se han encontrado dos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La primera, escrita pocas horas después del despegue, decía que volaban a unos doscientos cincuenta metros. Y que el ánimo era excelente.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "También soltaron palomas mensajeras. Días después, un barco noruego abatió una que se había posado en su aparejo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Llevaba una nota fechada el trece de julio. «Todo bien a bordo».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Fue lo último que se supo de ellos.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Lo que pasó después solo lo sabemos por los diarios que se encontraron en mil novecientos treinta.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La niebla y la llovizna fueron cubriendo el globo de hielo. Cada vez pesaba más. Cada vez volaba más bajo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La barquilla empezó a golpear contra el hielo una y otra vez.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y el catorce de julio, después de unas sesenta y cinco horas en el aire, el Águila se posó para siempre sobre la banquisa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A más de ochenta y dos grados de latitud norte. En mitad de ninguna parte.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Strindberg sacó su cámara e hizo una foto del globo caído.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Esa imagen tardaría treinta y tres años en ver la luz.",
+   "pausa": 0.5
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "El primer intento fue en el verano de mil ochocientos noventa y seis, desde una isla del archipiélago de Svalbard.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pero el viento no dejó de soplar del norte, justo en la dirección contraria. Y la expedición tuvo que volver a casa sin despegar.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ese verano dejó algo más preocupante que un retraso.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "El meteorólogo del equipo, Nils Ekholm, había medido el globo día tras día. Y los números no salían.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El Águila perdía gas. Tanto, que según sus cálculos no aguantaría en el aire más de diecisiete días. No los treinta que prometía Andrée.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y en el barco de vuelta, Ekholm descubrió algo peor: Andrée había ordenado en secreto rellenar el globo con más hidrógeno.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ekholm abandonó la expedición.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Su sitio lo ocupó Knut Frænkel, un ingeniero de veintisiete años.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El tercer hombre era Nils Strindberg. Físico, fotógrafo de la expedición, y con veinticuatro años, el más joven.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Unos meses antes se había prometido con una joven profesora de piano llamada Anna Charlier.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Recordad ese nombre. Porque esta historia también es la suya.",
+   "pausa": 0.5
+  }
+ ]
+}
