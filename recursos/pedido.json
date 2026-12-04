@@ -1,152 +1,128 @@
 [
  {
-  "url": "https://www.youtube.com/results?search_query=Oscuria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_00.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Oscuria"
+  "url": "https://www.youtube.com/results?search_query=Criptario&sp=EgIQAg%3D%3D&hl=es",
+  "nombre": "yc_00.html",
+  "licencia": "búsqueda",
+  "origen": "Criptario"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Oscur%C3%ADa&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_01.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Oscuría"
+  "url": "https://www.youtube.com/results?search_query=Criptario&hl=es",
+  "nombre": "yv_00.html",
+  "licencia": "búsqueda",
+  "origen": "Criptario"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Umbrion&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_02.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Umbrion"
+  "url": "https://www.youtube.com/@criptario",
+  "nombre": "yh_00.html",
+  "licencia": "handle",
+  "origen": "Criptario"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Umbri%C3%B3n&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_03.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Umbrión"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Cryptario&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_04.html",
-  "licencia": "búsqueda de canales",
+  "url": "https://www.youtube.com/results?search_query=Cryptario&sp=EgIQAg%3D%3D&hl=es",
+  "nombre": "yc_01.html",
+  "licencia": "búsqueda",
   "origen": "Cryptario"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Kriptario&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_05.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Kriptario"
+  "url": "https://www.youtube.com/results?search_query=Cryptario&hl=es",
+  "nombre": "yv_01.html",
+  "licencia": "búsqueda",
+  "origen": "Cryptario"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Niebrum&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_06.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Niebrum"
+  "url": "https://www.youtube.com/@cryptario",
+  "nombre": "yh_01.html",
+  "licencia": "handle",
+  "origen": "Cryptario"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Kryvela&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_07.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Kryvela"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Ignoria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_08.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Ignoria"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Noctario&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_09.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Noctario"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Sombralia&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_10.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Sombralia"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Vacuria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_11.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Vacuria"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Tenebral&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_12.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Tenebral"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Grisario&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_13.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Grisario"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Ocularia&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_14.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Ocularia"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Silencria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_15.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Silencria"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Brumaria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_16.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Brumaria"
- },
- {
-  "url": "https://www.youtube.com/results?search_query=Gelidia&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_17.html",
-  "licencia": "búsqueda de canales",
+  "url": "https://www.youtube.com/results?search_query=Gelidia&sp=EgIQAg%3D%3D&hl=es",
+  "nombre": "yc_02.html",
+  "licencia": "búsqueda",
   "origen": "Gelidia"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Nivaria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_18.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Nivaria"
+  "url": "https://www.youtube.com/results?search_query=Gelidia&hl=es",
+  "nombre": "yv_02.html",
+  "licencia": "búsqueda",
+  "origen": "Gelidia"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Oscurna&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_19.html",
-  "licencia": "búsqueda de canales",
+  "url": "https://www.youtube.com/@gelidia",
+  "nombre": "yh_02.html",
+  "licencia": "handle",
+  "origen": "Gelidia"
+ },
+ {
+  "url": "https://www.youtube.com/results?search_query=Oscurna&sp=EgIQAg%3D%3D&hl=es",
+  "nombre": "yc_03.html",
+  "licencia": "búsqueda",
   "origen": "Oscurna"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Crypta%20Oscuria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_20.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Crypta Oscuria"
+  "url": "https://www.youtube.com/results?search_query=Oscurna&hl=es",
+  "nombre": "yv_03.html",
+  "licencia": "búsqueda",
+  "origen": "Oscurna"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Umbraria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_21.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Umbraria"
+  "url": "https://www.youtube.com/@oscurna",
+  "nombre": "yh_03.html",
+  "licencia": "handle",
+  "origen": "Oscurna"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Quietaria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_22.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Quietaria"
+  "url": "https://www.youtube.com/results?search_query=Niebrum&sp=EgIQAg%3D%3D&hl=es",
+  "nombre": "yc_04.html",
+  "licencia": "búsqueda",
+  "origen": "Niebrum"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Escarcha%20Negra&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_23.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Escarcha Negra"
+  "url": "https://www.youtube.com/results?search_query=Niebrum&hl=es",
+  "nombre": "yv_04.html",
+  "licencia": "búsqueda",
+  "origen": "Niebrum"
  },
  {
-  "url": "https://www.youtube.com/results?search_query=Penumbria&sp=EgIQAg%253D%253D&hl=es",
-  "nombre": "yt_24.html",
-  "licencia": "búsqueda de canales",
-  "origen": "Penumbria"
+  "url": "https://www.youtube.com/@niebrum",
+  "nombre": "yh_04.html",
+  "licencia": "handle",
+  "origen": "Niebrum"
+ },
+ {
+  "url": "https://www.youtube.com/results?search_query=Vacuria&sp=EgIQAg%3D%3D&hl=es",
+  "nombre": "yc_05.html",
+  "licencia": "búsqueda",
+  "origen": "Vacuria"
+ },
+ {
+  "url": "https://www.youtube.com/results?search_query=Vacuria&hl=es",
+  "nombre": "yv_05.html",
+  "licencia": "búsqueda",
+  "origen": "Vacuria"
+ },
+ {
+  "url": "https://www.youtube.com/@vacuria",
+  "nombre": "yh_05.html",
+  "licencia": "handle",
+  "origen": "Vacuria"
+ },
+ {
+  "url": "https://www.youtube.com/results?search_query=Umbrion&sp=EgIQAg%3D%3D&hl=es",
+  "nombre": "yc_06.html",
+  "licencia": "búsqueda",
+  "origen": "Umbrion"
+ },
+ {
+  "url": "https://www.youtube.com/results?search_query=Umbrion&hl=es",
+  "nombre": "yv_06.html",
+  "licencia": "búsqueda",
+  "origen": "Umbrion"
+ },
+ {
+  "url": "https://www.youtube.com/@umbrion",
+  "nombre": "yh_06.html",
+  "licencia": "handle",
+  "origen": "Umbrion"
  }
 ]
