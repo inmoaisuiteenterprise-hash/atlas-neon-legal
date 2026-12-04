@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.48,
+  "acierto": 0.75,
+  "parecido": 0.925,
+  "texto": "El primer intento fue en el verano de mil ochocientos noventa y seis, desde una isla del archipiélago de Svalbard.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 7.98,
+  "b": 15.93,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "Pero el viento no dejó de soplar del norte, justo en la dirección contraria. Y la expedición tuvo que volver a casa sin despegar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 16.43,
+  "b": 19.4,
+  "acierto": 1.0,
+  "parecido": 0.896,
+  "texto": "Ese verano dejó algo más preocupante que un retraso.",
+  "pausa": 1.0
+ },
+ {
+  "i": 3,
+  "a": 20.4,
+  "b": 27.46,
+  "acierto": 1.0,
+  "parecido": 0.92,
+  "texto": "El meteorólogo del equipo, Nils Ekholm, había medido el globo día tras día. Y los números no salían.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 27.96,
+  "b": 37.57,
+  "acierto": 0.62,
+  "parecido": 0.943,
+  "texto": "El Águila perdía gas. Tanto, que según sus cálculos no aguantaría en el aire más de diecisiete días. No los treinta que prometía Andrée.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 38.07,
+  "b": 46.56,
+  "acierto": 0.9,
+  "parecido": 0.932,
+  "texto": "Y en el barco de vuelta, Ekholm descubrió algo peor: Andrée había ordenado en secreto rellenar el globo con más hidrógeno.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 47.06,
+  "b": 49.37,
+  "acierto": 1.0,
+  "parecido": 0.839,
+  "texto": "Ekholm abandonó la expedición.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 50.37,
+  "b": 54.57,
+  "acierto": 0.82,
+  "parecido": 0.922,
+  "texto": "Su sitio lo ocupó Knut Frænkel, un ingeniero de veintisiete años.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 55.07,
+  "b": 63.86,
+  "acierto": 0.94,
+  "parecido": 0.945,
+  "texto": "El tercer hombre era Nils Strindberg. Físico, fotógrafo de la expedición, y con veinticuatro años, el más joven.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 64.36,
+  "b": 70.61,
+  "acierto": 1.0,
+  "parecido": 0.932,
+  "texto": "Unos meses antes se había prometido con una joven profesora de piano llamada Anna Charlier.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 71.11,
+  "b": 75.31,
+  "acierto": 1.0,
+  "parecido": 0.929,
+  "texto": "Recordad ese nombre. Porque esta historia también es la suya.",
+  "pausa": 0.5
+ }
+]

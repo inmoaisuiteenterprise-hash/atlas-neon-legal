@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.06,
+  "acierto": 0.91,
+  "parecido": 0.913,
+  "texto": "Hacia el cinco de octubre consiguen poner pie en la isla.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 4.56,
+  "b": 14.25,
+  "acierto": 0.94,
+  "parecido": 0.955,
+  "texto": "En el almanaque de Strindberg las anotaciones se vuelven cada vez más cortas. Tormenta de nieve. Reconocimiento. Mudanza.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 14.75,
+  "b": 22.86,
+  "acierto": 0.9,
+  "parecido": 0.928,
+  "texto": "El ocho de octubre, Andrée escribe su última entrada clara. Habla de recoger madera de deriva y huesos de ballena.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 23.36,
+  "b": 25.64,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "texto": "Están pensando en pasar el invierno allí.",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 26.64,
+  "b": 28.69,
+  "acierto": 1.0,
+  "parecido": 0.836,
+  "texto": "Después, el silencio.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 29.19,
+  "b": 38.65,
+  "acierto": 0.88,
+  "parecido": 0.938,
+  "texto": "La última nota conocida de Strindberg es del diecisiete de octubre. Apenas una hora: las siete y media de la mañana… y la palabra casa.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 39.15,
+  "b": 43.36,
+  "acierto": 0.6,
+  "parecido": 0.894,
+  "texto": "Al día siguiente, Andrée habría cumplido cuarenta y tres años.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 44.36,
+  "b": 46.3,
+  "acierto": 1.0,
+  "parecido": 0.846,
+  "texto": "Strindberg fue el primero en morir.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 46.8,
+  "b": 52.02,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "texto": "Sus compañeros lo llevaron a una grieta entre las rocas y lo cubrieron con piedras.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 52.52,
+  "b": 59.92,
+  "acierto": 1.0,
+  "parecido": 0.945,
+  "texto": "Poco después, murieron los otros dos. Cómo y por qué… es la pregunta que nadie ha podido responder.",
+  "pausa": 0.5
+ }
+]

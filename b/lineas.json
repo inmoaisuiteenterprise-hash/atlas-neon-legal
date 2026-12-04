@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.71,
+  "acierto": 0.67,
+  "parecido": 0.912,
+  "texto": "Para entender esta historia hay que volver a finales del siglo diecinueve.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 5.21,
+  "b": 11.43,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "texto": "Por entonces, el mundo entero estaba obsesionado con una sola cosa: llegar al Polo Norte.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 11.93,
+  "b": 17.72,
+  "acierto": 1.0,
+  "parecido": 0.924,
+  "texto": "Los barcos lo intentaban una y otra vez, y una y otra vez quedaban atrapados en el hielo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 18.22,
+  "b": 25.37,
+  "acierto": 1.0,
+  "parecido": 0.94,
+  "texto": "Y entonces, un ingeniero sueco de la oficina de patentes tuvo una idea que parecía sacada de una novela de Julio Verne.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 25.87,
+  "b": 34.64,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "texto": "Se llamaba Salomon August Andrée. Y su plan era sencillo: si el hielo no deja pasar a los barcos… se pasa por encima.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 35.64,
+  "b": 36.22,
+  "acierto": 1.0,
+  "parecido": 0.706,
+  "texto": "En globo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 36.72,
+  "b": 53.83,
+  "acierto": 0.86,
+  "parecido": 0.933,
+  "texto": "Andrée había comprado su primer globo, el Svea, en mil ochocientos noventa y tres. Hizo nueve vuelos con él, y en ellos probó su gran invento: unas cuerdas larguísimas que arrastraban por el suelo para frenar el globo y, según él, poder dirigirlo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 54.33,
+  "b": 62.11,
+  "acierto": 0.76,
+  "parecido": 0.941,
+  "texto": "En mil ochocientos noventa y cinco presentó la idea ante la Real Academia Sueca de Ciencias. Y la Academia la aprobó.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 62.61,
+  "b": 70.24,
+  "acierto": 0.62,
+  "parecido": 0.945,
+  "texto": "Le dieron un presupuesto de ciento treinta mil ochocientas coronas. Solo el rey Óscar segundo puso treinta mil de su bolsillo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 70.74,
+  "b": 78.89,
+  "acierto": 0.96,
+  "parecido": 0.918,
+  "texto": "El globo se fabricó en París, en el taller de Henri Lachambre: seda barnizada en tres capas y más de veinte metros de diámetro.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 79.39,
+  "b": 83.31,
+  "acierto": 0.86,
+  "parecido": 0.864,
+  "texto": "Lo bautizaron Örnen. En español: el Águila.",
+  "pausa": 0.5
+ }
+]

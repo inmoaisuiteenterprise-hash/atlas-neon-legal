@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.92,
+  "acierto": 0.85,
+  "parecido": 0.931,
+  "texto": "Durante el vuelo, Andrée lanzó boyas con mensajes. Solo se han encontrado dos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 6.42,
+  "b": 15.74,
+  "acierto": 0.91,
+  "parecido": 0.954,
+  "texto": "La primera, escrita pocas horas después del despegue, decía que volaban a unos doscientos cincuenta metros. Y que el ánimo era excelente.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 16.24,
+  "b": 23.69,
+  "acierto": 1.0,
+  "parecido": 0.941,
+  "texto": "También soltaron palomas mensajeras. Días después, un barco noruego abatió una que se había posado en su aparejo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 24.19,
+  "b": 28.65,
+  "acierto": 0.92,
+  "parecido": 0.937,
+  "texto": "Llevaba una nota fechada el trece de julio. «Todo bien a bordo».",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 29.15,
+  "b": 31.24,
+  "acierto": 1.0,
+  "parecido": 0.864,
+  "texto": "Fue lo último que se supo de ellos.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 32.24,
+  "b": 37.48,
+  "acierto": 0.57,
+  "parecido": 0.94,
+  "texto": "Lo que pasó después solo lo sabemos por los diarios que se encontraron en mil novecientos treinta.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 37.98,
+  "b": 45.0,
+  "acierto": 1.0,
+  "parecido": 0.918,
+  "texto": "La niebla y la llovizna fueron cubriendo el globo de hielo. Cada vez pesaba más. Cada vez volaba más bajo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 45.5,
+  "b": 49.08,
+  "acierto": 1.0,
+  "parecido": 0.886,
+  "texto": "La barquilla empezó a golpear contra el hielo una y otra vez.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 49.58,
+  "b": 56.79,
+  "acierto": 0.54,
+  "parecido": 0.926,
+  "texto": "Y el catorce de julio, después de unas sesenta y cinco horas en el aire, el Águila se posó para siempre sobre la banquisa.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 57.29,
+  "b": 62.37,
+  "acierto": 0.8,
+  "parecido": 0.93,
+  "texto": "A más de ochenta y dos grados de latitud norte. En mitad de ninguna parte.",
+  "pausa": 1.0
+ },
+ {
+  "i": 10,
+  "a": 63.37,
+  "b": 67.29,
+  "acierto": 0.91,
+  "parecido": 0.9,
+  "texto": "Strindberg sacó su cámara e hizo una foto del globo caído.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 67.79,
+  "b": 71.48,
+  "acierto": 0.73,
+  "parecido": 0.884,
+  "texto": "Esa imagen tardaría treinta y tres años en ver la luz.",
+  "pausa": 0.5
+ }
+]

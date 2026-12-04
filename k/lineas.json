@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.58,
+  "acierto": 0.34,
+  "parecido": 0.944,
+  "texto": "La más famosa la planteó el médico danés Ernst Tryde en mil novecientos cincuenta y dos: triquinosis.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 8.08,
+  "b": 12.41,
+  "acierto": 1.0,
+  "parecido": 0.9,
+  "texto": "Unos parásitos que encontró en restos de carne de oso polar del campamento.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 12.91,
+  "b": 22.36,
+  "acierto": 1.0,
+  "parecido": 0.932,
+  "texto": "Pero hay un problema. Otros exploradores comieron carne de oso durante meses sin enfermar. Y en los diarios no aparece la fiebre que debería haber.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 22.86,
+  "b": 32.56,
+  "acierto": 0.92,
+  "parecido": 0.926,
+  "texto": "Otros apuntan al hornillo. Que se intoxicaran con monóxido de carbono dentro de la tienda. Pero el hornillo apareció con combustible en el depósito.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 33.06,
+  "b": 42.33,
+  "acierto": 1.0,
+  "parecido": 0.955,
+  "texto": "También se ha hablado de botulismo, de escorbuto, de plomo de las latas, de un exceso de vitamina A por comer hígado de foca o de oso.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 42.83,
+  "b": 51.06,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "Y la explicación más sencilla: el frío, el agotamiento y la desesperación, después de tres meses arrastrándose por el hielo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 52.06,
+  "b": 58.2,
+  "acierto": 0.73,
+  "parecido": 0.956,
+  "texto": "Pero en dos mil trece, la investigadora sueca Bea Uusma propuso algo mucho más inquietante.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 58.7,
+  "b": 67.88,
+  "acierto": 0.96,
+  "parecido": 0.937,
+  "texto": "Estudió la ropa de Strindberg que se conserva. Y encontró desgarros que, según ella, solo pueden ser de las garras de un oso polar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 68.38,
+  "b": 79.74,
+  "acierto": 0.88,
+  "parecido": 0.949,
+  "texto": "En su hipótesis, Strindberg murió atacado por un oso. Frænkel, dentro de la tienda. Y Andrée, el último, encontrado sentado fuera, junto a su rifle…",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 80.24,
+  "b": 82.67,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "habría acabado tomando morfina del botiquín.",
+  "pausa": 1.0
+ },
+ {
+  "i": 10,
+  "a": 83.67,
+  "b": 89.71,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "Ninguna teoría se ha podido demostrar. Y sin los cuerpos, probablemente nunca se podrá.",
+  "pausa": 0.5
+ }
+]

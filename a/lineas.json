@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.71,
+  "acierto": 0.84,
+  "parecido": 0.925,
+  "texto": "Agosto de mil novecientos treinta. Una isla helada en mitad del Ártico, tan aislada que casi nunca pisa nadie.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 9.21,
+  "b": 14.67,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "Un barco de cazadores de focas noruegos se acerca, y unos hombres desembarcan en la orilla.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 15.17,
+  "b": 18.48,
+  "acierto": 1.0,
+  "parecido": 0.9,
+  "texto": "Y entre la nieve, ven algo que no debería estar ahí.",
+  "pausa": 1.0
+ },
+ {
+  "i": 3,
+  "a": 19.48,
+  "b": 22.89,
+  "acierto": 1.0,
+  "parecido": 0.891,
+  "texto": "La proa de un bote. Medio enterrado en el hielo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 23.39,
+  "b": 28.18,
+  "acierto": 0.67,
+  "parecido": 0.936,
+  "texto": "Dentro hay un bichero con una inscripción grabada: «Expedición polar de Andrée».",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 28.68,
+  "b": 34.67,
+  "acierto": 0.79,
+  "parecido": 0.933,
+  "texto": "Unos metros más allá, encuentran a dos hombres. Llevaban treinta y tres años muertos.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 35.67,
+  "b": 42.92,
+  "acierto": 1.0,
+  "parecido": 0.945,
+  "texto": "Y semanas después, en esa misma isla, apareció algo todavía más inquietante. Una caja de hojalata.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 43.42,
+  "b": 46.04,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "texto": "Carretes de fotos. Sin revelar.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 47.04,
+  "b": 56.53,
+  "acierto": 1.0,
+  "parecido": 0.94,
+  "texto": "Y cuando los revelaron, el mundo pudo ver por primera vez lo que nadie debía haber visto nunca: los últimos meses de tres hombres que desaparecieron en el cielo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 57.03,
+  "b": 58.5,
+  "acierto": 1.0,
+  "parecido": 0.872,
+  "texto": "Esto es Archivo Velado.",
+  "pausa": 0.5
+ }
+]

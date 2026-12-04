@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.58,
+  "acierto": 0.82,
+  "parecido": 0.927,
+  "texto": "Durante treinta y tres años, el destino del Águila fue uno de los grandes enigmas del Ártico.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 6.08,
+  "b": 8.61,
+  "acierto": 1.0,
+  "parecido": 0.865,
+  "texto": "Y la respuesta llegó por pura casualidad.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 9.11,
+  "b": 18.65,
+  "acierto": 0.82,
+  "parecido": 0.939,
+  "texto": "En agosto de mil novecientos treinta, la expedición noruega del Bratvaag, dirigida por el geólogo Gunnar Horn, desembarcó en la Isla Blanca.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 19.15,
+  "b": 26.43,
+  "acierto": 0.95,
+  "parecido": 0.936,
+  "texto": "Encontraron el bote, el diario y los restos de Andrée. Y, en la grieta de las rocas, a Strindberg.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 26.93,
+  "b": 30.74,
+  "acierto": 1.0,
+  "parecido": 0.847,
+  "texto": "Lo identificaron por el anillo de compromiso que llevaba. El de Anna.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 31.74,
+  "b": 40.18,
+  "acierto": 0.59,
+  "parecido": 0.947,
+  "texto": "Semanas después, un barco fletado por periodistas, el Isbjørn, volvió a la isla. Y encontró el cuerpo de Frænkel.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 40.68,
+  "b": 44.6,
+  "acierto": 1.0,
+  "parecido": 0.877,
+  "texto": "Y junto a él, la caja de hojalata con los carretes de Strindberg.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 45.1,
+  "b": 48.21,
+  "acierto": 0.75,
+  "parecido": 0.893,
+  "texto": "Habían pasado treinta y tres años entre el hielo y el agua.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 48.71,
+  "b": 55.76,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "texto": "Un especialista sueco en fotografía, John Hertzberg, consiguió rescatar decenas de imágenes.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 56.26,
+  "b": 66.99,
+  "acierto": 1.0,
+  "parecido": 0.941,
+  "texto": "El globo derribado sobre el hielo. Los trineos. Un oso abatido. Los tres hombres, pequeños, perdidos en un desierto blanco.",
+  "pausa": 1.0
+ },
+ {
+  "i": 10,
+  "a": 67.99,
+  "b": 70.49,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "Los mensajes de un fotógrafo que ya no estaba.",
+  "pausa": 0.5
+ }
+]

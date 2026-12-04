@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.14,
+  "acierto": 0.57,
+  "parecido": 0.931,
+  "texto": "Once de julio de mil ochocientos noventa y siete. Isla de los Daneses, Svalbard.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 6.64,
+  "b": 9.41,
+  "acierto": 1.0,
+  "parecido": 0.913,
+  "texto": "Esta vez, el viento sopla hacia el norte.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 9.91,
+  "b": 17.79,
+  "acierto": 0.85,
+  "parecido": 0.939,
+  "texto": "Andrée, Strindberg y Frænkel suben a la barquilla. Se sueltan las amarras. Y el Águila se eleva sobre el mar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 18.29,
+  "b": 21.77,
+  "acierto": 1.0,
+  "parecido": 0.936,
+  "texto": "Pero apenas unos minutos después, algo sale mal.",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 22.77,
+  "b": 33.56,
+  "acierto": 1.0,
+  "parecido": 0.952,
+  "texto": "El globo desciende de golpe y la barquilla toca el agua. Las cuerdas de arrastre, las que debían dirigir el globo, se enganchan, se retuercen… y se sueltan.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 34.06,
+  "b": 36.86,
+  "acierto": 1.0,
+  "parecido": 0.886,
+  "texto": "Para no hundirse, tiran lastre por la borda.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 37.36,
+  "b": 44.77,
+  "acierto": 0.8,
+  "parecido": 0.921,
+  "texto": "En pocos minutos pierden casi tres cuartos de tonelada: unos quinientos treinta kilos de cuerda y doscientos diez de arena.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 45.27,
+  "b": 50.46,
+  "acierto": 1.0,
+  "parecido": 0.945,
+  "texto": "El globo sube mucho más de lo previsto. Y ya no hay forma de controlarlo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 51.46,
+  "b": 59.57,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "texto": "Desde tierra, los que se quedaron vieron cómo el Águila se hacía cada vez más pequeña… hasta desaparecer en el horizonte.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 60.07,
+  "b": 62.37,
+  "acierto": 1.0,
+  "parecido": 0.903,
+  "texto": "Fue la última vez que alguien los vio con vida.",
+  "pausa": 0.5
+ }
+]

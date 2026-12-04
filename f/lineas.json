@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.05,
+  "acierto": 1.0,
+  "parecido": 0.921,
+  "texto": "Estaban vivos. Tenían comida, armas, trineos y un pequeño bote.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 6.55,
+  "b": 9.96,
+  "acierto": 1.0,
+  "parecido": 0.895,
+  "texto": "Pero estaban a cientos de kilómetros de cualquier lugar habitado.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 10.46,
+  "b": 16.03,
+  "acierto": 0.93,
+  "parecido": 0.946,
+  "texto": "Cargaron los trineos con más de doscientos kilos cada uno. Y los trineos se rompían.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 16.53,
+  "b": 23.17,
+  "acierto": 0.89,
+  "parecido": 0.935,
+  "texto": "Una semana después tuvieron que dejar atrás comida y equipo, y quedarse con unos ciento treinta kilos por trineo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 23.67,
+  "b": 28.36,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "El plan era llegar a la Tierra de Francisco José, un archipiélago al sudeste.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 28.86,
+  "b": 31.34,
+  "acierto": 1.0,
+  "parecido": 0.921,
+  "texto": "Y aquí empieza lo más cruel de esta historia.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 32.34,
+  "b": 41.72,
+  "acierto": 1.0,
+  "parecido": 0.947,
+  "texto": "Caminaban hacia el sudeste, día tras día, arrastrando los trineos entre bloques de hielo. Pero el hielo sobre el que caminaban también se movía.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 42.22,
+  "b": 43.93,
+  "acierto": 1.0,
+  "parecido": 0.862,
+  "texto": "Y se movía en dirección contraria.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 44.43,
+  "b": 50.82,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Andaban durante horas… y al calcular su posición, descubrían que estaban más lejos que al empezar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 51.32,
+  "b": 60.26,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "A principios de agosto lo asumieron y cambiaron de rumbo, hacia las islas del norte de Svalbard. Pero el viento y las corrientes volvieron a alejarlos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 60.76,
+  "b": 65.6,
+  "acierto": 0.88,
+  "parecido": 0.933,
+  "texto": "Para comer, cazaban focas, morsas y osos polares.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 66.1,
+  "b": 75.0,
+  "acierto": 0.91,
+  "parecido": 0.946,
+  "texto": "Y a pesar de todo, en el diario de Andrée hay momentos casi felices. El seis de agosto escribió una sola palabra: «¡Paraíso!».",
+  "pausa": 0.5
+ }
+]

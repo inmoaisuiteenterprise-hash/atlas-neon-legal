@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.83,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "texto": "Strindberg, en cambio, escribía para otra persona.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 4.33,
+  "b": 12.32,
+  "acierto": 0.95,
+  "parecido": 0.937,
+  "texto": "Su diario son, en realidad, mensajes a Anna. Escritos en taquigrafía, como si fueran cartas que algún día pudiera leer.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 12.82,
+  "b": 20.02,
+  "acierto": 1.0,
+  "parecido": 0.91,
+  "texto": "Antes de despegar, había preparado una lata con unas palabras de despedida para ella, para lanzarla desde el globo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 20.52,
+  "b": 26.15,
+  "acierto": 1.0,
+  "parecido": 0.932,
+  "texto": "En su diario dejó escrito que la lanzó sobre un islote de Svalbard llamado Fuglesongen.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 26.65,
+  "b": 28.67,
+  "acierto": 1.0,
+  "parecido": 0.891,
+  "texto": "Esa lata nunca se ha encontrado.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 29.67,
+  "b": 34.71,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Y en septiembre, con el invierno encima, tomaron una decisión desesperada.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 35.21,
+  "b": 45.5,
+  "acierto": 0.97,
+  "parecido": 0.944,
+  "texto": "Montaron un campamento sobre un gran témpano y se dejaron llevar por la deriva hacia el sur. Construyeron incluso una especie de cabaña de hielo para pasar el invierno.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 46.0,
+  "b": 50.05,
+  "acierto": 0.75,
+  "parecido": 0.93,
+  "texto": "Pero el dos de octubre, de madrugada, el témpano se partió.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 51.05,
+  "b": 57.84,
+  "acierto": 0.95,
+  "parecido": 0.944,
+  "texto": "Andrée lo escribió así: oímos un crujido y un estruendo, y el agua entró a chorros en la cabaña.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 58.34,
+  "b": 64.87,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "texto": "Lo perdieron casi todo. Y la única tierra a la vista era una isla cubierta casi por completo por un glaciar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 65.37,
+  "b": 67.76,
+  "acierto": 0.6,
+  "parecido": 0.85,
+  "texto": "Kvitøya. La Isla Blanca.",
+  "pausa": 0.5
+ }
+]

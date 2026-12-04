@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.87,
+  "acierto": 0.83,
+  "parecido": 0.956,
+  "texto": "El cinco de octubre de mil novecientos treinta, los restos llegaron a Estocolmo. Fue uno de los duelos nacionales más solemnes que recuerda Suecia.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 10.37,
+  "b": 14.31,
+  "acierto": 1.0,
+  "parecido": 0.919,
+  "texto": "Y entonces se cometió el error que todavía hoy persigue a los investigadores.",
+  "pausa": 1.0
+ },
+ {
+  "i": 2,
+  "a": 15.31,
+  "b": 20.76,
+  "acierto": 1.0,
+  "parecido": 0.943,
+  "texto": "Los cuerpos se incineraron. Sin una autopsia a fondo. Sin guardar muestras.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 21.26,
+  "b": 24.71,
+  "acierto": 1.0,
+  "parecido": 0.876,
+  "texto": "Con ellos se perdió la única prueba que podía decir de qué murieron.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 25.21,
+  "b": 32.81,
+  "acierto": 0.95,
+  "parecido": 0.935,
+  "texto": "Porque esto es lo que no encaja: en el campamento había un hornillo con combustible, cerillas, armas y munición.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 33.31,
+  "b": 40.31,
+  "acierto": 0.95,
+  "parecido": 0.942,
+  "texto": "Tenían con qué hacer fuego. Tenían con qué cazar. Y aun así, murieron poco después de llegar a la isla.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 41.31,
+  "b": 44.56,
+  "acierto": 1.0,
+  "parecido": 0.918,
+  "texto": "Desde entonces se han propuesto todo tipo de explicaciones.",
+  "pausa": 0.5
+ }
+]

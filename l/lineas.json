@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.22,
+  "acierto": 1.0,
+  "parecido": 0.893,
+  "texto": "Queda una última parte de esta historia.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 2.72,
+  "b": 5.3,
+  "acierto": 0.8,
+  "parecido": 0.918,
+  "texto": "Anna Charlier esperó. Durante años.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 5.8,
+  "b": 12.84,
+  "acierto": 0.89,
+  "parecido": 0.939,
+  "texto": "Al final, rehízo su vida. Se casó con un inglés, Gilbert Hawtrey, y se marchó a vivir a Inglaterra.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 13.34,
+  "b": 21.53,
+  "acierto": 0.96,
+  "parecido": 0.946,
+  "texto": "Pero según contó una sobrina de Nils que fue a visitarla, su casa estaba llena de retratos de Strindberg. Y nunca consiguió olvidarlo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 22.03,
+  "b": 32.58,
+  "acierto": 0.79,
+  "parecido": 0.949,
+  "texto": "Cuando aparecieron los restos, en mil novecientos treinta, el hermano de Nils le envió los mensajes que él le había escrito sobre el hielo. Treinta y tres años después.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 33.58,
+  "b": 36.14,
+  "acierto": 0.0,
+  "parecido": 0.881,
+  "texto": "Anna murió en mil novecientos cuarenta y nueve.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 36.64,
+  "b": 38.63,
+  "acierto": 1.0,
+  "parecido": 0.91,
+  "texto": "Y dejó una petición muy concreta.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 39.13,
+  "b": 47.19,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "texto": "Que le sacaran el corazón. Que lo incineraran por separado. Y que lo enterraran junto a la urna de Nils Strindberg, en Estocolmo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 47.69,
+  "b": 48.48,
+  "acierto": 1.0,
+  "parecido": 0.793,
+  "texto": "Y así se hizo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 9,
+  "a": 49.48,
+  "b": 53.87,
+  "acierto": 0.92,
+  "parecido": 0.927,
+  "texto": "En uno de sus diarios, Andrée se preguntaba si los tomarían por locos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 54.37,
+  "b": 65.41,
+  "acierto": 0.9,
+  "parecido": 0.947,
+  "texto": "Hoy, más de un siglo después, solo sabemos lo que ellos mismos quisieron contarnos. En unos diarios empapados… y en unas fotos que tardaron treinta y tres años en revelarse.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 65.91,
+  "b": 68.09,
+  "acierto": 1.0,
+  "parecido": 0.848,
+  "texto": "Lo demás se lo llevó el hielo.",
+  "pausa": 0.5
+ }
+]
