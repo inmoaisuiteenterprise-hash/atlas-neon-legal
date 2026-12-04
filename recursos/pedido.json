@@ -1,37 +1,119 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AAndr%C3%A9e%27s+Arctic+balloon+expedition+of+1897&gcmlimit=200&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1920&format=json",
-  "nombre": "commons_0.json",
-  "licencia": "metadatos Commons"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mansportr%C3%A4tt._Andr%C3%A9e%2C_Salomon_August_-_Nordiska_Museet_-_NMA.0033031_%28cropped%29.jpg?width=2560",
+  "nombre": "img_00.jpg",
+  "origen": "Mansporträtt. Andrée, Salomon August - Nordiska Museet - NMA.0033031 (cropped).jpg",
+  "licencia": "Public domain",
+  "autor": "<div class=\"fn value\">\nGösta Florman (1831–1900)</div>"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3APhotographs+by+Nils+Strindberg&gcmlimit=200&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1920&format=json",
-  "nombre": "commons_1.json",
-  "licencia": "metadatos Commons"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree_med_sin_ekspedition%2C_omkring_1896.jpg?width=2560",
+  "nombre": "img_01.jpg",
+  "origen": "Andree med sin ekspedition, omkring 1896.jpg",
+  "licencia": "Public domain",
+  "autor": "Peter Alstrup, Luxuspapirfabrik, Frederica"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3ASalomon+August+Andr%C3%A9e&gcmlimit=200&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1920&format=json",
-  "nombre": "commons_2.json",
-  "licencia": "metadatos Commons"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gruppbild_ombord_VIRGO_-_Sj%C3%B6fartsmuseet_Akvariet_-_SMG6954.tif?width=2560",
+  "nombre": "img_02.jpg",
+  "origen": "Gruppbild ombord VIRGO - Sjöfartsmuseet Akvariet - SMG6954.tif",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3ANils+Strindberg&gcmlimit=200&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1920&format=json",
-  "nombre": "commons_3.json",
-  "licencia": "metadatos Commons"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna_Charlier_and_Nils_Strindberg.jpg?width=2560",
+  "nombre": "img_03.jpg",
+  "origen": "Anna Charlier and Nils Strindberg.jpg",
+  "licencia": "Public domain",
+  "autor": "Unknown author<span style=\"display: none;\">Unknown author</span>"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AKnut+Fr%C3%A6nkel&gcmlimit=200&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1920&format=json",
-  "nombre": "commons_4.json",
-  "licencia": "metadatos Commons"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna.charlier.nils.strindberg.PNG?width=2560",
+  "nombre": "img_04.jpg",
+  "origen": "Anna.charlier.nils.strindberg.PNG",
+  "licencia": "Public domain",
+  "autor": "Gösta Flormans ateljé"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AAnna+Charlier&gcmlimit=200&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1920&format=json",
-  "nombre": "commons_5.json",
-  "licencia": "metadatos Commons"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nils_Strindbergs_stenografiska_brev.jpg?width=2560",
+  "nombre": "img_05.jpg",
+  "origen": "Nils Strindbergs stenografiska brev.jpg",
+  "licencia": "Public domain",
+  "autor": "Nils Strindberg"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AKvit%C3%B8ya&gcmlimit=200&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1920&format=json",
-  "nombre": "commons_6.json",
-  "licencia": "metadatos Commons"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taglibro_de_Nils_Strindberg.jpg?width=2560",
+  "nombre": "img_06.jpg",
+  "origen": "Taglibro de Nils Strindberg.jpg",
+  "licencia": "Public domain",
+  "autor": "Nils Strindberg"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kvitoya.jpg?width=2560",
+  "nombre": "img_07.jpg",
+  "origen": "Kvitoya.jpg",
+  "licencia": "CC0",
+  "autor": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:RichardNeill&amp;action="
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andree_Strindberg_Fraenkel_Memorial_Kvitoya.jpg?width=2560",
+  "nombre": "img_08.jpg",
+  "origen": "Andree Strindberg Fraenkel Memorial Kvitoya.jpg",
+  "licencia": "Public domain",
+  "autor": "Richard Neill"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die_Gartenlaube_%281896%29_b_0596_a_2.jpg?width=2560",
+  "nombre": "img_09.jpg",
+  "origen": "Die Gartenlaube (1896) b 0596 a 2.jpg",
+  "licencia": "Public domain",
+  "autor": "<div class=\"fn value\">\nvarious</div>"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_Andr%C3%A8e_e_il_suo_viaggio_al_polo_in_pallone.jpg?width=2560",
+  "nombre": "img_10.jpg",
+  "origen": "Augusto Andrèe e il suo viaggio al polo in pallone.jpg",
+  "licencia": "Public domain",
+  "autor": "Unknown author<span style=\"display: none;\">Unknown author</span>"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Vanguardia_sobre_Andree.png?width=2560",
+  "nombre": "img_11.jpg",
+  "origen": "La Vanguardia sobre Andree.png",
+  "licencia": "Public domain",
+  "autor": "La Vanguardia, 23 de agosto de 1930"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/CFP_Andr%C3%A9e_%281%29.jpg?width=2560",
+  "nombre": "img_12.jpg",
+  "origen": "CFP Andrée (1).jpg",
+  "licencia": "Public domain",
+  "autor": "Félix Potin et Cie (vers 1900)"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna_Charlier._Nils_Strindbergs_f%C3%A4stm%C3%B6._%C3%85terfunnet_p%C3%A5_Vit%C3%B6n_1930.jpg?width=2560",
+  "nombre": "img_13.jpg",
+  "origen": "Anna Charlier. Nils Strindbergs fästmö. Återfunnet på Vitön 1930.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "<p>Fotografering: 1897 (troligen)\n</p>\nFotograf: Strindberg, Nils säker"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fotografi%2C_photography-ok%C3%A4nd_-_G%C3%B6teborgs_stadsmuseum_-_GhmPK_676.tif?width=2560",
+  "nombre": "img_14.jpg",
+  "origen": "Fotografi, photography-okänd - Göteborgs stadsmuseum - GhmPK 676.tif",
+  "licencia": "Public domain",
+  "autor": "<div class=\"fn value\">\nunknown</div>"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andre%2C_Ballong_Oskar_Bj%C3%B6rk_x_V_Heidenstam.jpg?width=2560",
+  "nombre": "img_15.jpg",
+  "origen": "Andre, Ballong Oskar Björk x V Heidenstam.jpg",
+  "licencia": "Public domain",
+  "autor": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Verner_von_Heidenstam\" class=\"ext"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AAndr%C3%A9e+polar+expedition&gcmlimit=500&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "commons_cat.json",
+  "licencia": "metadatos"
  }
 ]
