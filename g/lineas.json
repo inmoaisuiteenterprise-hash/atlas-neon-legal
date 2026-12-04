@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.67,
+  "acierto": 0.81,
+  "parecido": 0,
+  "texto": "En dos mil veintiuno, dos científicos suizos, Johan Gaume y Alexander Puzrin, publican un estudio en una revista del grupo Nature.",
+  "pausa": 0.55
+ },
+ {
+  "i": 1,
+  "a": 11.22,
+  "b": 24.12,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "Su hipótesis: para montar la tienda, el grupo cortó la ladera. Horas después, el viento fue acumulando nieve encima… hasta que una placa se desprendió.",
+  "pausa": 0.55
+ },
+ {
+  "i": 2,
+  "a": 24.67,
+  "b": 34.77,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "Una avalancha pequeña, que apenas deja rastro. Y sus simulaciones muestran que el golpe de esa placa puede causar heridas como las que se encontraron.",
+  "pausa": 0.55
+ }
+]

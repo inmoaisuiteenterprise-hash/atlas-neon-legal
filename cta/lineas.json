@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.96,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "El caso completo está en el canal.",
+  "pausa": 0.4
+ },
+ {
+  "i": 1,
+  "a": 3.36,
+  "b": 6.77,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "Entra en Archivo Frío y suscríbete.",
+  "pausa": 0.3
+ }
+]

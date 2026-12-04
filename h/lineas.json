@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.28,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "Pero hasta ellos lo admiten: hay partes de este misterio que nunca se explicarán, porque nadie sobrevivió para contarlo.",
+  "pausa": 0.55
+ },
+ {
+  "i": 1,
+  "a": 8.83,
+  "b": 14.32,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Hoy, ese lugar se llama Paso Diátlov, en memoria del grupo.",
+  "pausa": 0.55
+ },
+ {
+  "i": 2,
+  "a": 14.87,
+  "b": 21.61,
+  "acierto": 1.0,
+  "parecido": 0,
+  "texto": "¿Una avalancha… o algo más? Te leo en los comentarios. Esto es Archivo Frío.",
+  "pausa": 0.55
+ }
+]
