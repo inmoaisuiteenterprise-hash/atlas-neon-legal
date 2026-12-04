@@ -1,0 +1,60 @@
+# Renderiza en paralelo una página HTML/canvas (motor propio) a vídeo, por trozos de fotogramas. Sin claves ni coste.
+# Se lanza al subir render/pedidos/<trabajo>.json: {"trabajo","rama","pagina","trozos","fps","w","h","total"}
+# La rama "rama" contiene la página y sus recursos (imágenes de dominio público / CC y generadas). Resultado: artefacto "video-<trabajo>" (sin audio).
+name: "Render · vídeo por trozos"
+on:
+  push:
+    branches: [main]
+    paths: ["render/pedidos/*.json"]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      trozos: ${{ steps.p.outputs.trozos }}
+      cfg: ${{ steps.p.outputs.cfg }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- render/pedidos | tail -1); [ -n "$f" ] || f=$(ls -t render/pedidos/*.json | head -1); cat $f
+          python3 -c "import json;p=json.load(open('$f'));print('trozos='+json.dumps(list(range(p['trozos']))));print('cfg='+json.dumps(p))" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: ${{ fromJSON(needs.plan.outputs.trozos) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ fromJSON(needs.plan.outputs.cfg).rama }}" }
+      - name: Fotogramas del trozo ${{ matrix.trozo }}
+        env: { CFG: "${{ toJSON(fromJSON(needs.plan.outputs.cfg)) }}" }
+        run: |
+          npm i -s playwright-core@1.49.0 >/dev/null
+          python3 - <<'PY'
+          import json, os, subprocess
+          c = json.loads(os.environ["CFG"]); k = int("${{ matrix.trozo }}"); n = c["trozos"]
+          N = int(c["total"] * c["fps"]) + 1; a = N * k // n; b = N * (k + 1) // n; m = (a + b) // 2
+          os.makedirs("fr", exist_ok=True)
+          ps = [subprocess.Popen(["node", "render.js", c["pagina"], "fr", str(x), str(y), str(c["fps"]), str(c["w"]), str(c["h"])]) for x, y in ((a, m), (m, b))]
+          assert all(p.wait() == 0 for p in ps)
+          subprocess.run(f"ffmpeg -v error -y -framerate {c['fps']} -start_number {a} -i fr/f%06d.jpg -frames:v {b - a} -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p seg_{k:03d}.mp4", shell=True, check=True)
+          PY
+          ls -la seg_*.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "seg-${{ matrix.trozo }}", path: "seg_*.mp4", retention-days: 3 }
+  juntar:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: "seg-*", path: s, merge-multiple: true }
+      - run: |
+          cd s && ls seg_*.mp4 | sort | sed "s/^/file '/;s/$/'/" > l.txt && ffmpeg -v error -f concat -safe 0 -i l.txt -c copy ../video.mp4 && ls -la ../video.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "video-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}", path: video.mp4, retention-days: 5 }
