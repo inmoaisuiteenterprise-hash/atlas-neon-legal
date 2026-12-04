@@ -1,3 +1,27 @@
 [
- {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Knut.Fraenkel.png", "nombre": "e_00.png", "origen": "Knut.Fraenkel.png", "licencia": "Public domain", "autor": "autor desconocido"}
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AAndr%C3%A9e+polar+expedition&gcmlimit=500&gcmtype=file%7Csubcat&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
+  "nombre": "m_cat.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=%22S.A.+Andr%C3%A9es+polarexpedition%22&gsrnamespace=6&gsrlimit=200&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
+  "nombre": "m_tek.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vit%C3%B6n+1930&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
+  "nombre": "m_viton.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Bratvaag&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
+  "nombre": "m_bratvaag.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9expeditionen+OR+Andr%C3%A9efynd+OR+Andr%C3%A9e-expeditionen&gsrnamespace=6&gsrlimit=100&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=320&format=json",
+  "nombre": "m_sv.json",
+  "licencia": "metadatos"
+ }
 ]
