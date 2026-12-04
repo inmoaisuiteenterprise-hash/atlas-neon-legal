@@ -1,16 +1,18 @@
-// OSCURNA · motor de documental v2 (canvas 1920x1080 o 1080x1920).
+// OSCURNA · motor v5 (edición «pro»: entradas rápidas, transiciones de empuje/barrido/círculo, texto cinético sincronizado, sin zooms lentos)
+// Basado en el motor v2 (canvas 1920x1080 o 1080x1920).
 // Película: fotos que se revelan, marco de negativo, fugas de luz, grano. Tipografía de documental:
 // «Tit» (Playfair Display) para titulares y frases, «Maq» (Special Elite, máquina de escribir) para fechas y notas.
 // v3: sin zoom de entrada; copias de papel; foco en la foto; documentos con lupa. Novedades v2: texto que se escribe letra a letra al ritmo de la voz, documentos con zoom a lo importante y
 // marcas en rojo, mapa animado con la ruta, y datos de tiempos de corte para los efectos de sonido.
 (function () {
   const BL = "#ece6da", RO = "#c3261c", GR = "#a8a397", PAPEL = "#d9d0bd";
-  let C, g, W, H, IM = {}, GRANO = [], VERT = false, OFF, og;
+  let C, g, W, H, IM = {}, GRANO = [], VERT = false, OFF, og, B1, B2, B3;
   const cl = (x, a, b) => Math.max(a, Math.min(b, x)), ease = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
   const easeOut = x => 1 - Math.pow(1 - cl(x, 0, 1), 3), lerp = (a, b, u) => a + (b - a) * u;
   function rnd(s) { s = Math.sin(s * 127.1) * 43758.5453; return s - Math.floor(s); }
   function cargar(src) { return new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => { console.log("ERR img " + src); r(null); }; i.src = src; }); }
-  const TIT = (t, w) => `${w || 700} ${t}px Tit`, MAQ = t => `${t}px Maq`;
+  const TIT = (t, w) => `${w || 700} ${t}px Tit`, MAQ = t => `${t}px Maq`, SANS = (t, w) => `${w || 900} ${t}px Sans`;
+  const expo = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
 
   function cover(img, x, y, w, h, zoom, fx, fy) {
     if (!img) return null; const s = Math.max(w / img.width, h / img.height) * zoom, iw = img.width * s, ih = img.height * s;
@@ -56,18 +58,17 @@
     return [f, rev];
   }
   function foto(p, lt, dur) {
-    const u = cl(lt / Math.max(dur, 0.1), 0, 1), img = IM[p.img]; let [fx, fy, z] = kb(p, ease(u));
-    if (p.foco && p.cam && img) { const c = p.foco, k = eio((lt - (c.a ?? 0.9) + 0.6) / 1.6), zmax = Math.max(1.15, Math.min(p.cam, 1.9 * Math.min(img.width / W, img.height / H) / 1.0)); fx = lerp(0.5, c.x, k); fy = lerp(0.5, c.y, k); z = lerp(1.0, zmax, k) * (1 + 0.012 * cl(lt - (c.a ?? 0.9), 0, 4)); }
+    const img = IM[p.img], k0 = p.kb || [0.5, 0.5, 1.0]; let fx = k0[0], fy = k0[1], z = Math.max(1, k0[2]);
     g.fillStyle = "#070707"; g.fillRect(0, 0, W, H);
-    const marco = p.marco !== false; let x = 0, y = 0, w = W, h = H;
+    const marco = p.marco === true; let x = 0, y = 0, w = W, h = H;
     if (marco) { const m = VERT ? 60 : 84; x = m; y = VERT ? 260 : 76; w = W - 2 * m; h = H - 2 * y; }
     const [f, rev] = filtroFoto(p, lt); let R = null;
     const vertical = img && img.height > img.width * 0.92 && !p.cubrir;
     if (vertical) {
       g.save(); g.filter = "grayscale(0.7) blur(18px) brightness(0.42)"; cover(img, x, y, w, h, 1.2, 0.5, 0.5); g.restore();
       g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = f;
-      const s = h * 0.94 / img.height * (0.98 + 0.04 * ease(u)) * (p.zv || 1), iw = img.width * s, ih = img.height * s;
-      R = [x + w / 2 - iw / 2, y + h / 2 - ih / 2, iw, ih]; g.drawImage(img, R[0], R[1], iw, ih); g.restore();
+      const s = h * 0.94 / img.height * (p.zv || 1), iw = img.width * s, ih = img.height * s, vy = (p.zv || 1) > 1 ? (ih - h) * 0.12 : 0;
+      R = [x + w / 2 - iw / 2, y + h / 2 - ih / 2 + vy, iw, ih]; g.drawImage(img, R[0], R[1], iw, ih); g.restore();
     } else { g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = f; R = cover(img, x, y, w, h, z, fx, fy); g.restore(); }
     if (p.foco && R) foco(p.foco, R, lt, [x, y, w, h]);
     if (rev < 1) { g.save(); g.globalCompositeOperation = "multiply"; g.fillStyle = `rgba(160,25,12,${(0.4 * (1 - rev)).toFixed(3)})`; g.fillRect(x, y, w, h); g.restore(); }
@@ -77,12 +78,12 @@
   }
   // zona importante de una foto: se oscurece el resto y se dibuja un círculo rojo (coordenadas en fracciones de la imagen)
   function foco(c, R, lt, clip) {
-    const u = easeOut((lt - (c.a ?? 0.9)) / 0.9); if (u <= 0) return;
+    const u = expo((lt - (c.a ?? 0.9)) / 0.35); if (u <= 0) return;
     const cx = R[0] + c.x * R[2], cy = R[1] + c.y * R[3], rx = c.rx * R[2], ry = (c.ry ?? c.rx) * R[3];
     g.save(); g.beginPath(); g.rect(clip[0], clip[1], clip[2], clip[3]); g.clip();
     g.translate(cx, cy); g.scale(1, ry / rx); const vg = g.createRadialGradient(0, 0, rx * 1.05, 0, 0, rx * 2.4); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, `rgba(0,0,0,${(0.62 * u).toFixed(3)})`);
     g.fillStyle = vg; g.fillRect(-W * 3, -H * 6, W * 6, H * 12); g.restore();
-    const q = easeOut((lt - (c.a ?? 0.9) - 0.3) / 0.9); if (q > 0) boli(cx, cy, rx * 1.12, ry * 1.12, q, 3);
+    const q = easeOut((lt - (c.a ?? 0.9) - 0.1) / 0.5); if (q > 0) boli(cx, cy, rx * 1.12, ry * 1.12, q, 3);
     if (c.t && q > 0.6) { g.save(); g.font = MAQ(40); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 14; g.fillText(teclear(c.t, lt, (c.a ?? 0.9) + 0.9, 24), c.tx ?? cx + rx * 1.2 + 30, c.ty ?? cy - ry * 1.1 - 10); g.restore(); }
   }
   // copias de papel sobre la mesa: cada foto cae y se asienta, con borde blanco, sombra y su pie escrito a máquina
@@ -92,10 +93,10 @@
     if (I0) { g.save(); g.globalAlpha = 0.22; g.filter = "grayscale(1) blur(22px) brightness(0.55)"; cover(I0, 0, 0, W, H, 1.15, 0.5, 0.5); g.restore(); }
     const lay = VERT ? [[[0.5, 0.45, 0.86]], [[0.5, 0.29, 0.8], [0.5, 0.66, 0.8]], [[0.5, 0.22, 0.7], [0.5, 0.5, 0.7], [0.5, 0.78, 0.7]]]
                      : [[[0.5, 0.47, 0.6]], [[0.29, 0.47, 0.42], [0.71, 0.5, 0.42]], [[0.19, 0.48, 0.3], [0.5, 0.45, 0.3], [0.81, 0.5, 0.3]]];
-    const deriva = 1 + 0.025 * cl(lt / Math.max(dur, 1), 0, 1);
+    const deriva = 1;
     g.save(); g.translate(W / 2, H / 2); g.scale(deriva, deriva); g.translate(-W / 2, -H / 2);
     its.forEach((o, i) => {
-      const img = IM[o.img]; if (!img) return; const t0 = o.a ?? i * 0.7, a = easeOut((lt - t0) / 0.6); if (a <= 0) return;
+      const img = IM[o.img]; if (!img) return; const t0 = o.a ?? i * 0.7, a = expo((lt - t0) / 0.38); if (a <= 0) return;
       const L = (lay[Math.min(n, 3) - 1] || lay[0])[Math.min(i, 2)], cx = W * (o.x ?? L[0]), cy = H * (o.y ?? L[1]);
       const maxw = W * (o.w ?? L[2]), maxh = H * (VERT ? (n === 1 ? 0.52 : n === 2 ? 0.33 : 0.24) : (n === 1 ? 0.7 : 0.62));
       const s = Math.min(maxw / img.width, maxh / img.height), iw = img.width * s, ih = img.height * s, bd = Math.max(14, iw * 0.035);
@@ -125,8 +126,8 @@
     if (c.t && u > 0.5) { g.save(); g.font = MAQ(40); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 14; g.fillText(teclear(c.t, lt, (c.a || 0.8) + 0.5, 24), c.tx ?? c.x + rx + 30, c.ty ?? c.y - ry - 10); g.restore(); }
   }
   function escena(p, lt, dur) {
-    const u = cl(lt / Math.max(dur, 0.1), 0, 1), [fx, fy, z] = kb(p, ease(u));
-    g.save(); g.filter = "saturate(0.55) contrast(1.15) brightness(0.74)"; cover(IM[p.img], 0, 0, W, H, z, fx, fy); g.restore();
+    const k0 = p.kb || [0.5, 0.5, 1.0];
+    g.save(); g.filter = "saturate(0.55) contrast(1.15) brightness(0.74)"; cover(IM[p.img], 0, 0, W, H, Math.max(1, k0[2]), k0[0], k0[1]); g.restore();
     if (p.nieve !== false) nieve(lt, p.nieve || 1);
     if (p.circulo) circulo(p.circulo, lt);
   }
@@ -194,10 +195,10 @@
     const lamp = g.createRadialGradient(W * 0.3, H * 0.15, 40, W * 0.3, H * 0.2, W * 0.75); lamp.addColorStop(0, "rgba(255,190,120,0.16)"); lamp.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = lamp; g.fillRect(0, 0, W, H);
     const pasos = (p.pasos || [{ t: 0 }]).map(x => Object.assign({}, x, { r: x.r || (x.marca ? [x.marca.r[0] - x.marca.r[2] * 0.35, x.marca.r[1] - x.marca.r[3] * 1.2, x.marca.r[2] * 1.7, x.marca.r[3] * 3.4] : null) }));
     let i = 0; while (i + 1 < pasos.length && lt >= pasos[i + 1].t) i++;
-    const A = pasos[i], V0 = vistaDoc(img, i > 0 ? pasos[i - 1].r : null), V1 = vistaDoc(img, A.r), k = i === 0 ? 1 : eio((lt - A.t) / 1.5);
+    const A = pasos[i], V0 = vistaDoc(img, null), V1 = vistaDoc(img, A.r), k = 1, golpe = i > 0 ? 1 - cl((lt - A.t) / 0.16, 0, 1) : 0, sube = i === 0 ? (1 - expo(lt / 0.42)) * H * 0.75 : 0;
     const ls = Math.exp(lerp(Math.log(V0.s), Math.log(V1.s), k)), cxI = lerp(V0.cx, V1.cx, k), cyI = lerp(V0.cy, V1.cy, k);
-    const deriva = 1 + 0.018 * cl((lt - A.t) / 6, 0, 1), s0 = ls * deriva, rot = (p.rot ?? -0.014) + (i > 0 ? 0.01 * Math.sin(i * 2.1) * k : 0);
-    const ox = W / 2 - cxI * s0, oy = H / 2 - cyI * s0, iw = img.width * s0, ih = img.height * s0;
+    const s0 = ls, rot = (p.rot ?? -0.014) + (i > 0 ? 0.008 * Math.sin(i * 2.1) : 0);
+    const ox = W / 2 - cxI * s0, oy = H / 2 - cyI * s0 + sube, iw = img.width * s0, ih = img.height * s0;
     const filtro = p.color ? "sepia(0.35) contrast(1.08) brightness(0.92)" : "grayscale(1) sepia(0.45) contrast(1.12) brightness(0.9)";
     const pintar = (c, blur) => { c.save(); c.translate(W / 2, H / 2); c.rotate(rot); c.translate(-W / 2, -H / 2);
       c.shadowColor = "rgba(0,0,0,0.85)"; c.shadowBlur = 60; c.shadowOffsetY = 22; c.fillStyle = "#000"; c.fillRect(ox, oy, iw, ih); c.shadowBlur = 0; c.shadowOffsetY = 0;
@@ -206,8 +207,8 @@
       c.fillStyle = "rgba(222,208,170,0.55)"; for (const [tx, ang] of [[ox + iw * 0.06, -0.5], [ox + iw * 0.94, 0.45]]) { c.save(); c.translate(tx, oy + 4); c.rotate(ang); c.fillRect(-Math.max(40, iw * 0.06), -14, Math.max(80, iw * 0.12), 28); c.restore(); }
       c.restore(); };
     // profundidad de campo: hoja desenfocada + zona importante nítida con borde suave
-    const enfoque = i > 0 ? eio((lt - A.t - 0.6) / 1.2) : 0;
-    pintar(g, 5.5 * enfoque);
+    const enfoque = i > 0 ? expo((lt - A.t - 0.12) / 0.35) : 0;
+    pintar(g, Math.max(5.5 * enfoque, 14 * golpe));
     if (enfoque > 0.01 && A.r) {
       og.setTransform(1, 0, 0, 1, 0, 0); og.clearRect(0, 0, W, H); pintar(og, 0);
       const rx = ox + (A.r[0] + A.r[2] / 2) * iw, ry = oy + (A.r[1] + A.r[3] / 2) * ih, ra = Math.max(A.r[2] * iw, 60) * 0.62, rb = Math.max(A.r[3] * ih, 40) * 0.72;
@@ -220,7 +221,7 @@
     // marcas a mano (todas las alcanzadas; la actual más viva)
     g.save(); g.translate(W / 2, H / 2); g.rotate(rot); g.translate(-W / 2, -H / 2);
     for (let j = 1; j <= i; j++) {
-      const m = pasos[j].marca; if (!m) continue; const q = easeOut((lt - pasos[j].t - 1.3) / 0.8); if (q <= 0) continue;
+      const m = pasos[j].marca; if (!m) continue; const q = easeOut((lt - pasos[j].t - 0.3) / 0.45); if (q <= 0) continue;
       const mx = ox + m.r[0] * iw, my = oy + m.r[1] * ih, mw = m.r[2] * iw, mh = m.r[3] * ih; g.save(); g.globalAlpha = j === i ? 0.95 : 0.4;
       if (m.tipo === "sub") rotulador(mx, my, mw, mh, q, j); else if (m.tipo === "circ") boli(mx + mw / 2, my + mh / 2, mw * 0.62, mh * 0.8, q, j); else marcaR(m.tipo, mx, my, mw, mh, q);
       g.restore();
@@ -228,8 +229,8 @@
     g.restore();
     // etiqueta de nota unida a la zona
     const nota = A.nota; if (nota && i > 0 && A.r) {
-      const q = easeOut((lt - A.t - 1.6) / 0.5); if (q > 0) {
-        const tx = teclear(nota, lt, A.t + 1.8, 28); g.save(); g.font = MAQ(VERT ? 34 : 34); const tw = g.measureText(nota).width + 40, th = 58;
+      const q = expo((lt - A.t - 0.55) / 0.3); if (q > 0) {
+        const tx = teclear(nota, lt, A.t + 0.6, 40); g.save(); g.font = MAQ(VERT ? 34 : 34); const tw = g.measureText(nota).width + 40, th = 58;
         const zx = ox + (A.r[0] + A.r[2]) * iw, zy = oy + (A.r[1] + A.r[3]) * ih; let bx = cl(zx + 30, 40, W - tw - 40), by = cl(zy + 40, 60, H - th - 60);
         if (VERT) { bx = cl(W / 2 - tw / 2, 30, W - tw - 30); by = cl(zy + 60, 200, H - 320); }
         g.globalAlpha = q; g.strokeStyle = RO; g.lineWidth = 3; g.beginPath(); g.moveTo(Math.min(zx, bx + tw / 2), zy - 4); g.lineTo(bx + 20, by + th / 2); g.stroke();
@@ -290,7 +291,7 @@
     g.fillStyle = "#050505"; g.fillRect(0, 0, W, H);
     const its = p.items, n = its.length, esp = VERT ? Math.min(W * 0.9 / Math.min(n, 2), 620) : Math.min(W * 0.84 / n, n === 1 ? 780 : n === 2 ? 640 : 520);
     its.forEach((o, i) => {
-      const a = easeOut((lt - (o.a ?? i * 0.5)) / 0.6); if (a <= 0) return;
+      const a = expo((lt - (o.a ?? i * 0.5)) / 0.35); if (a <= 0) return;
       let cx, cy; if (VERT) { const fila = Math.floor(i / 2), col = i % 2, cols = Math.min(n - fila * 2, 2); cx = W / 2 + (col - (cols - 1) / 2) * esp; cy = H / 2 + (fila - (Math.ceil(n / 2) - 1) / 2) * esp * 1.05; } else { cx = W / 2 + (i - (n - 1) / 2) * esp; cy = H / 2 + 10; }
       const gl = g.createRadialGradient(cx, cy, 10, cx, cy, esp * 0.6); gl.addColorStop(0, `rgba(190,120,60,${0.2 * a})`); gl.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = gl; g.fillRect(cx - esp, cy - esp, esp * 2, esp * 2);
       const z = 1 + 0.06 * cl((lt - (o.a ?? i * 0.5)) / 4, 0, 1);
@@ -303,7 +304,7 @@
     if (p.fondo) { g.save(); g.globalAlpha = 0.25; g.filter = "grayscale(1) blur(6px)"; cover(IM[p.fondo], 0, 0, W, H, 1.1, 0.5, 0.5); g.restore(); }
     const its = p.items, n = its.length, cw = VERT ? 300 : (n === 1 ? 470 : n === 2 ? 420 : 360), ch = cw * 1.28, gap = VERT ? 40 : 70;
     its.forEach((o, i) => {
-      const t0 = o.a ?? i * 0.6, a = easeOut((lt - t0) / 0.5); if (a <= 0) return;
+      const t0 = o.a ?? i * 0.6, a = expo((lt - t0) / 0.35); if (a <= 0) return;
       let cx = W / 2 + (i - (n - 1) / 2) * (cw + gap), cy = H / 2 - 40;
       if (VERT) { cx = W / 2 + ((i % 2) - (Math.min(n, 2) - 1) / 2) * (cw + gap); cy = H / 2 - 120 + Math.floor(i / 2) * (ch + 120) - (Math.ceil(n / 2) - 1) * (ch + 120) / 2; }
       g.save(); g.translate(cx, cy + (1 - a) * 40); g.rotate((i % 2 ? 1 : -1) * 0.025); g.globalAlpha = a;
@@ -367,22 +368,79 @@
     g.globalAlpha = 0.11; g.globalCompositeOperation = "overlay"; g.drawImage(GRANO[f % GRANO.length], 0, 0, W, H); g.globalCompositeOperation = "source-over"; g.globalAlpha = 1;
     const v = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.75); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,0.6)"); g.fillStyle = v; g.fillRect(0, 0, W, H);
   }
-  function plano(p, lt, dur) { ({ foto, escena, objetos, retratos, fecha, texto, marca, doc, mapa, copia })[p.tipo](p, lt, dur); for (const o of p.rotulos || []) rotulo(o, lt); }
+
+  // ---------- texto cinético: solo las palabras clave, cada una entra en el instante en que se dice ----------
+  // estilos: s pequeña (sans), m media (sans), G grande cursiva roja (serif), N número gigante, b blanca grande serif
+  function kt(K, lt) {
+    const esc = W / 1920 * (VERT ? 1.35 : 1), T = { s: [SANS(84 * esc, 800), 1.12], m: [SANS(132 * esc, 900), 1.0], G: [TIT(190 * esc, "italic 800"), 1.05], b: [TIT(160 * esc, 800), 1.05], N: [SANS(400 * esc, 900), 0.95] };
+    const lineas = K.lineas, maxw = W * (VERT ? 0.9 : 0.82);
+    const med = lineas.map(L => { let w = 0, h = 0; for (const o of L) { g.font = T[o.s][0]; const m = g.measureText(o.w); o._w = m.width; w += m.width; h = Math.max(h, parseFloat(T[o.s][0].match(/([\d.]+)px/)[1]) * T[o.s][1]); } w += (L.length - 1) * 24 * esc; return [w, h]; });
+    const totalH = med.reduce((a, b) => a + b[1], 0), f = Math.min(1, maxw / Math.max(...med.map(x => x[0])));
+    let y = (K.y != null ? H * K.y : H / 2) - totalH * f / 2;
+    g.save(); g.textBaseline = "alphabetic";
+    lineas.forEach((L, j) => {
+      const [lw, lh] = med[j]; let x = K.izq ? W * 0.08 : W / 2 - lw * f / 2; y += lh * f;
+      for (const o of L) {
+        const e = expo((lt - o.a) / 0.28); if (e > 0) {
+          g.save(); g.font = T[o.s][0]; const ww = o._w * f, base = y - lh * f * 0.18;
+          g.beginPath(); g.rect(x - 20, y - lh * f * 1.05, ww + 60, lh * f * 1.25); g.clip();
+          g.translate(x, base + (1 - e) * lh * f * 0.9); g.scale(f, f);
+          g.fillStyle = (o.s === "G" || o.s === "N") ? RO : BL; g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 30; g.fillText(o.w, 0, 0);
+          if (o.s === "G" && e > 0.6) { const u = easeOut((lt - o.a - 0.2) / 0.35); g.shadowBlur = 0; g.fillRect(0, 18 * esc, o._w * u, 7 * esc); }
+          g.restore();
+        }
+        x += o._w * f + 24 * esc * f;
+      }
+    });
+    g.restore();
+  }
+  function enBuffer(cv, fn) { const g0 = g; g = cv.getContext("2d"); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none"; g.clearRect(0, 0, W, H); fn(); g = g0; }
+  function plano(p, lt, dur) {
+    const base = () => { ({ foto, escena, objetos, retratos, fecha, texto, marca, doc, mapa, copia })[p.tipo](p, lt, dur); for (const o of p.rotulos || []) rotulo(o, lt); };
+    if (p.kt && p.kt.lineas.length) {
+      const a0 = Math.min(...p.kt.lineas.flat().map(o => o.a)), k = expo((lt - a0 + 0.05) / 0.3);
+      if (k > 0) { enBuffer(B3, base); g.save(); g.filter = `blur(${(5 * k).toFixed(1)}px) brightness(${(1 - 0.42 * k).toFixed(3)})`; g.drawImage(B3, 0, 0); g.restore(); kt(p.kt, lt); return; }
+    }
+    base();
+  }
+
+  // transiciones: corte (con «pop» de entrada), empuje vertical, barrido rojo, círculo que se abre, desenfoque
   window.frame = function (t) {
     const P = window.PLAN; let i = P.findIndex(p => t >= p.t0 && t < p.t1); if (i < 0) i = P.length - 1;
-    const p = P[i], lt = t - p.t0, dur = p.t1 - p.t0, gw = Math.sin(t * 9) * 0.6;
-    // entrada con empujón: la imagen nueva entra con un pequeño zoom (como en los montajes con «whoosh»)
-    const sc = 1;
-    g.setTransform(sc, 0, 0, sc, W / 2 * (1 - sc) + gw, H / 2 * (1 - sc)); plano(p, lt, dur);
-    const fd = p.fundido ?? 0.4; if (i > 0 && lt < fd && P[i - 1].tipo !== "marca") { g.setTransform(1, 0, 0, 1, gw, 0); g.globalAlpha = 1 - lt / fd; plano(P[i - 1], t - P[i - 1].t0, P[i - 1].t1 - P[i - 1].t0); g.globalAlpha = 1; }
-    g.setTransform(1, 0, 0, 1, 0, 0); acabado(t);
+    const p = P[i], lt = t - p.t0, dur = p.t1 - p.t0, tr = i > 0 ? (p.tr || "corte") : "corte", prev = P[i - 1];
+    const D = { empuje: 0.3, barrido: 0.42, circulo: 0.34, desenfoque: 0.24, corte: 0.22 }[tr] || 0.22, e = cl(lt / D, 0, 1);
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none";
+    if (tr === "corte" || !prev || e >= 1 || prev.tipo === "marca") {
+      const pop = (tr === "corte" && ["foto", "escena"].includes(p.tipo)) ? 1 + 0.05 * (1 - expo(lt / 0.3)) : 1;
+      if (pop > 1.0005) { enBuffer(B1, () => plano(p, lt, dur)); g.save(); g.translate(W / 2, H / 2); g.scale(pop, pop); g.translate(-W / 2, -H / 2); g.drawImage(B1, 0, 0); g.restore(); }
+      else plano(p, lt, dur);
+    } else {
+      const lp = t - prev.t0, dp = prev.t1 - prev.t0;
+      enBuffer(B1, () => plano(prev, lp, dp)); enBuffer(B2, () => plano(p, lt, dur));
+      if (tr === "empuje") {
+        const k = eio(e), dy = H * k, bl = Math.sin(Math.PI * k) * 18;
+        g.save(); g.filter = `blur(${bl.toFixed(1)}px)`; g.drawImage(B1, 0, -dy); g.drawImage(B2, 0, H - dy); g.restore();
+      } else if (tr === "barrido") {
+        const k = eio(e), px = lerp(-W * 0.45, W * 1.05, k), bw = W * 0.4;
+        g.drawImage(B1, 0, 0); g.save(); g.beginPath(); g.rect(0, 0, Math.max(0, px), H); g.clip(); g.drawImage(B2, 0, 0); g.restore();
+        g.fillStyle = RO; g.fillRect(px, 0, bw, H); g.fillStyle = "#7a130d"; g.fillRect(px + bw * 0.86, 0, bw * 0.14, H);
+      } else if (tr === "circulo") {
+        const k = expo(e), r = k * Math.hypot(W, H) * 0.56;
+        g.drawImage(B1, 0, 0); g.save(); g.beginPath(); g.arc(W / 2, H / 2, r, 0, 7); g.clip(); g.drawImage(B2, 0, 0); g.restore();
+        if (k < 0.98) { g.strokeStyle = RO; g.lineWidth = 10 * (1 - k) + 2; g.beginPath(); g.arc(W / 2, H / 2, r, 0, 7); g.stroke(); }
+      } else {
+        g.save(); g.filter = `blur(${(16 * e).toFixed(1)}px)`; g.globalAlpha = 1 - e; g.drawImage(B1, 0, 0); g.restore();
+        g.save(); g.filter = `blur(${(16 * (1 - e)).toFixed(1)}px)`; g.globalAlpha = e; g.drawImage(B2, 0, 0); g.restore();
+      }
+    }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none"; acabado(t);
   };
   window.iniciar = async function (w, h) {
-    W = w; H = h; VERT = h > w; C = document.getElementById("c"); C.width = W; C.height = H; g = C.getContext("2d"); OFF = document.createElement("canvas"); OFF.width = W; OFF.height = H; og = OFF.getContext("2d");
+    W = w; H = h; VERT = h > w; C = document.getElementById("c"); C.width = W; C.height = H; g = C.getContext("2d"); OFF = document.createElement("canvas"); OFF.width = W; OFF.height = H; og = OFF.getContext("2d"); [B1, B2, B3] = [0, 1, 2].map(() => { const c = document.createElement("canvas"); c.width = W; c.height = H; return c; });
     for (let k = 0; k < 6; k++) { const c = document.createElement("canvas"); c.width = W / 2; c.height = H / 2; const q = c.getContext("2d"), d = q.createImageData(c.width, c.height); for (let i = 0; i < d.data.length; i += 4) { const v = 128 + (Math.random() - 0.5) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } q.putImageData(d, 0, 0); GRANO.push(c); }
     const srcs = new Set(); for (const p of window.PLAN) { for (const k of ["img", "fondo"]) if (p[k]) srcs.add(p[k]); for (const o of p.items || []) if (o.img) srcs.add(o.img); }
     await Promise.all([...srcs].map(async s => { IM[s] = await cargar(window.BASE + s); }));
-    await document.fonts.load("700 90px Tit"); await document.fonts.load("italic 800 90px Tit"); await document.fonts.load("40px Maq");
+    await document.fonts.load("700 90px Tit"); await document.fonts.load("italic 800 90px Tit"); await document.fonts.load("40px Maq"); await document.fonts.load("900 90px Sans"); await document.fonts.load("800 90px Sans");
     window.frame(0); window.done = true;
   };
 })();
