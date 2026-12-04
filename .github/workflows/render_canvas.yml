@@ -1,13 +1,13 @@
 # Renderiza en paralelo una página HTML/canvas (motor propio) a vídeo, por trozos de fotogramas. Sin claves ni coste.
 # Se lanza al subir render/pedidos/<trabajo>.json: {"trabajo","rama","pagina","trozos","fps","w","h","total","solo"?: [índices de trozos a repetir]}
-# La rama "rama" contiene la página y sus recursos (imágenes de dominio público / CC y generadas). Resultado: artefacto "video-<trabajo>" (sin audio).
+# La rama "rama" contiene la página y sus recursos (imágenes de dominio público / CC y generadas). Resultado: trozos seg_NNN.mp4 (sin audio) en la rama salidas-<trabajo>.
 name: "Render · vídeo por trozos"
 on:
   push:
     branches: [main]
     paths: ["render/pedidos/*.json"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -55,8 +55,8 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { pattern: "seg-*", path: s, merge-multiple: true }
-      - run: |
-          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
-          cd s && ls seg_*.mp4 | sort | sed "s/^/file '/;s/$/'/" > l.txt && ffmpeg -v error -f concat -safe 0 -i l.txt -c copy ../video.mp4 && ls -la ../video.mp4
-      - uses: actions/upload-artifact@v4
-        with: { name: "video-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}", path: video.mp4, retention-days: 5 }
+      - name: Guardar los trozos en salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}
+        run: |
+          cd s && ls -la && git init -q -b salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }} && git add -A
+          git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Trozos de vídeo"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}
