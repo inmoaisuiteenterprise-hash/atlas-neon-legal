@@ -1,0 +1,80 @@
+{
+ "trabajo": "andree_img2",
+ "trozos": 12,
+ "estilo": "",
+ "negativo": "",
+ "imagenes": [
+  {
+   "id": "isla_bote",
+   "prompt": "remote arctic island at night, glacier ice cliffs, a small old wooden rowing boat half buried in snow on a rocky beach, falling snow, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "banquisa_noche",
+   "prompt": "arctic pack ice at night under dark sky with stars, cracked ice floes, black water channels, moonlight, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "globo_hielo",
+   "prompt": "huge hydrogen balloon covered with frost and ice crystals in freezing fog, close view of the varnished silk and rope netting, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "cabana_hielo",
+   "prompt": "small improvised snow and ice hut on a large ice floe, arctic night, faint lantern glow inside, storm clouds, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "campamento",
+   "prompt": "abandoned arctic camp on a rocky beach covered in snow, broken tent canvas, wooden crates, rifle leaning on rock, twilight, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "cementerio",
+   "prompt": "old Scandinavian cemetery at dusk in winter, snow covered gravestones, bare trees, mist, solemn, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "o_lata",
+   "prompt": "small old rusty tin box with lid slightly open, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_rifle",
+   "prompt": "antique 1890s hunting rifle lying horizontally, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_brujula",
+   "prompt": "antique brass pocket compass, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_cerillas",
+   "prompt": "antique box of matches, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_anillo2",
+   "prompt": "plain thin simple gold wedding band ring without any stone, old and worn, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_primus",
+   "prompt": "antique 1890s brass primus kerosene camping stove with three folding legs and a small round burner on top, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  }
+ ]
+}
