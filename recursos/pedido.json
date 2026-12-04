@@ -1,75 +1,5 @@
 [
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721659%29.jpg",
-  "nombre": "c_52.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509721659).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509721919%29.jpg",
-  "nombre": "c_54.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509721919).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509722641%29.jpg",
-  "nombre": "c_60.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509722641).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509723079%29.jpg",
-  "nombre": "c_64.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509723079).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509723245%29.jpg",
-  "nombre": "c_65.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509723245).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724523%29.jpg",
-  "nombre": "c_66.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509724523).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509724877%29.jpg",
-  "nombre": "c_69.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509724877).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725001%29.jpg",
-  "nombre": "c_70.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509725001).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Gösta Florman / Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.A._Andr%C3%A9es_polarexpedition_%286509725121%29.jpg",
-  "nombre": "c_71.jpg",
-  "origen": "S.A. Andrées polarexpedition (6509725121).jpg",
-  "licencia": "CC BY 2.0",
-  "autor": "Gösta Florman / Tekniska museet"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna_Charlier._Nils_Strindbergs_f%C3%A4stm%C3%B6._%C3%85terfunnet_p%C3%A5_Vit%C3%B6n_1930.jpg",
-  "nombre": "img_13.jpg",
-  "origen": "Anna Charlier. Nils Strindbergs fästmö. Återfunnet på Vitön 1930.jpg",
-  "licencia": "CC BY-SA 4.0",
-  "autor": "Tekniska museet"
- },
- {
   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Island_-_Norwegian_landing_team_%281930%29.png",
   "nombre": "e_01.png",
   "origen": "Victoria Island - Norwegian landing team (1930).png",
@@ -77,25 +7,11 @@
   "autor": "autor desconocido"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Monument_till_minne_av_Andr%C3%A9e_p%C3%A5_vit%C3%B6n-_DIG13961.tif?width=2200",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Monument_till_minne_av_Andr%C3%A9e_p%C3%A5_vit%C3%B6n-_DIG136275.tif?width=2200",
   "nombre": "e_02.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Monument till minne av Andrée på vitön- DIG13961.tif",
+  "origen": "Ahlmannexpeditionen 1931- Monument till minne av Andrée på vitön- DIG136275.tif",
   "licencia": "Public domain",
   "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_New_York_Times_1930-09-01-_Vol_79_Iss_26518_%28IA_per_new-york-times-magazine_the-new-york-times_1930-09-01_79_26518%29.pdf?width=2400",
-  "nombre": "e_03.jpg",
-  "origen": "The New York Times 1930-09-01- Vol 79 Iss 26518 (IA per new-york-times-magazine the-new-york-times 1930-09-01 79 26518).pdf",
-  "licencia": "Public domain",
-  "autor": "The New York Times"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_New_York_Times_1930-09-02-_Vol_79_Iss_26519_%28IA_per_new-york-times-magazine_the-new-york-times_1930-09-02_79_26519%29.pdf?width=2400",
-  "nombre": "e_04.jpg",
-  "origen": "The New York Times 1930-09-02- Vol 79 Iss 26519 (IA per new-york-times-magazine the-new-york-times 1930-09-02 79 26519).pdf",
-  "licencia": "Public domain",
-  "autor": "The New York Times"
  },
  {
   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96rnens_aff%C3%A4rd_11_juli_1897.jpg",
@@ -126,13 +42,6 @@
   "autor": "Pmau"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreespolarexpeditiontowel.jpg?width=2000",
-  "nombre": "e_09.jpg",
-  "origen": "Andreespolarexpeditiontowel.jpg",
-  "licencia": "CC BY-SA 3.0",
-  "autor": "Bjoertvedt"
- },
- {
   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandp%C3%A5se_fr%C3%A5n_Andr%C3%A9es_ballong_-_Sj%C3%B6fartsmuseet_Akvariet_-_SMG2578.jpg?width=2000",
   "nombre": "e_10.jpg",
   "origen": "Sandpåse från Andrées ballong - Sjöfartsmuseet Akvariet - SMG2578.jpg",
@@ -145,82 +54,5 @@
   "origen": "S A Andrées Polarexpedition 1897.png",
   "licencia": "Public domain",
   "autor": "autor desconocido"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/360_Panorama_of_Eagle_crash_site_by_Nils_Strindberg_%281897%29.jpg?width=6000",
-  "nombre": "e_12.jpg",
-  "origen": "360 Panorama of Eagle crash site by Nils Strindberg (1897).jpg",
-  "licencia": "Public domain",
-  "autor": "Nils Strindberg"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Isberg-_DIG136182.tif?width=2000",
-  "nombre": "h_00.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Isberg- DIG136182.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Ist%C3%A4ckt_landskap-_DIG136176.tif?width=2000",
-  "nombre": "h_01.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Istäckt landskap- DIG136176.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Hav%2C_berg_och_himmel-_DIG136181.tif?width=2000",
-  "nombre": "h_02.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Hav, berg och himmel- DIG136181.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Isberg-_DIG136265.tif?width=2000",
-  "nombre": "h_03.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Isberg- DIG136265.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_L%C3%A4gerplats_p%C3%A5_isen-_DIG136259.tif?width=2000",
-  "nombre": "h_04.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Lägerplats på isen- DIG136259.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Skjuten_isbj%C3%B6rn-_DIG136257.tif?width=2000",
-  "nombre": "h_05.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Skjuten isbjörn- DIG136257.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_M%C3%A4n_och_hundspann-_DIG136258.tif?width=2000",
-  "nombre": "h_06.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Män och hundspann- DIG136258.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Hav_och_berg-_DIG136189.tif?width=2000",
-  "nombre": "h_07.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Hav och berg- DIG136189.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_B%C3%A5t_och_hav-_DIG136187.tif?width=2000",
-  "nombre": "h_08.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Båt och hav- DIG136187.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Hav%2C_berg_och_himmel-_DIG136207.tif?width=2000",
-  "nombre": "h_09.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Hav, berg och himmel- DIG136207.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
  }
 ]
