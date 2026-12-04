@@ -1,1 +1,1 @@
-Fotografías de archivo: Wikimedia Commons (dominio público o CC BY 2.0/4.0, créditos en la descripción del vídeo). Escenas y objetos: generados con SDXL (OpenRAIL++-M). Fuentes: Bebas Neue y DejaVu (OFL / licencia libre).
+Fotografías y documentos de archivo: Wikimedia Commons (dominio público o CC BY 2.0/4.0; créditos en la descripción del vídeo). Escenas de apoyo: generadas con SDXL (OpenRAIL++-M). Costas: Natural Earth (dominio público). Fuentes: Playfair Display y Bebas Neue (OFL), Special Elite (Apache 2.0), DejaVu (licencia libre).
