@@ -417,7 +417,7 @@
     const D = { empuje: 0.3, barrido: 0.42, circulo: 0.34, desenfoque: 0.24, corte: 0.22 }[tr] || 0.22, e = cl(lt / D, 0, 1);
     g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none";
     if (tr === "corte" || !prev || e >= 1 || prev.tipo === "marca") {
-      const pop = (tr === "corte" && ["foto", "escena"].includes(p.tipo)) ? 1 + 0.05 * (1 - expo(lt / 0.3)) : 1;
+      const pop = 1;   // corte seco: sin «golpe» de escala al entrar (al usuario le parecía una transición)
       if (pop > 1.0005) { enBuffer(B1, () => plano(p, lt, dur)); g.save(); g.translate(W / 2, H / 2); g.scale(pop, pop); g.translate(-W / 2, -H / 2); g.drawImage(B1, 0, 0); g.restore(); }
       else plano(p, lt, dur);
     } else {
