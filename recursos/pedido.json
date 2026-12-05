@@ -1,62 +1,72 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=D.+B.+Cooper+sketch&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b1.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D.B._Cooper_FBI_Composite_A.jpg",
+  "nombre": "x_cooper.jpg",
+  "origen": "D.B. Cooper FBI Composite A.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=time+traveller+1941+Gold+Bridge&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b2.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DB_Cooper_Wanted_Poster.jpg",
+  "nombre": "x_cooper_poster.jpg",
+  "origen": "DB Cooper Wanted Poster.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Somerton+Man&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b3.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SomertonMan2.jpg",
+  "nombre": "x_somerton.jpg",
+  "origen": "SomertonMan2.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Voynich+manuscript&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b4.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Actual-tamam-shud.jpg",
+  "nombre": "x_tamam.jpg",
+  "origen": "Actual-tamam-shud.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Mary+Celeste&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b5.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Voynich_Manuscript_%2832%29.jpg",
+  "nombre": "x_voynich.jpg",
+  "origen": "Voynich Manuscript (32).jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Amelia+Earhart+Electra&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b6.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Celeste_engraving.jpg",
+  "nombre": "x_celeste.jpg",
+  "origen": "Mary Celeste engraving.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Zodiac+cipher&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b7.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small.jpg",
+  "nombre": "x_earhart.jpg",
+  "origen": "Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Dyatlov+Pass+tent&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b8.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amelia_earhart_1937.jpg",
+  "nombre": "x_earhart2.jpg",
+  "origen": "Amelia earhart 1937.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Flannan+Isles+lighthouse&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b9.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac_Killer_cipher%2C_San_Francisco_Examiner%2C_July_31st_1969.jpg",
+  "nombre": "x_zodiac.jpg",
+  "origen": "Zodiac Killer cipher, San Francisco Examiner, July 31st 1969.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=John+Titor&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b10.json",
-  "licencia": "metadatos"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Tamam+Shud&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b11.json",
-  "licencia": "metadatos"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Roanoke+Croatoan&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
-  "nombre": "b12.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruins_of_the_English_Settlement_at_Roanoke.jpg",
+  "nombre": "x_roanoke.jpg",
+  "origen": "Ruins of the English Settlement at Roanoke.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  }
 ]
