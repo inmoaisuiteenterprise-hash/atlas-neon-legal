@@ -1,0 +1,29 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Darlín Ferrin tiene veintidós años y trabaja de camarera en un restaurante de la ciudad. Esa noche recoge en su coche a Michael Mashó, de diecinueve.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En agosto de ese año, un detective enseñó a Michael Mashó, el superviviente de Blue Rock Springs, una serie de fotos de carnés de conducir de mil novecientos sesenta y ocho. Mashó señaló una: «Es él». Era Allen.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En mil novecientos setenta y ocho, el inspector Tóski fue apartado del caso. El expediente siguió creciendo sin él: miles de pistas, miles de nombres.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y abre fuego.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Después, el silencio.",
+   "pausa": 0.5
+  }
+ ]
+}
