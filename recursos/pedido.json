@@ -1,122 +1,177 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AZodiac+Killer+letters&gcmlimit=200&gcmtype=file&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y01.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-Killer-Sketches.gif",
+  "nombre": "z_bocetos_policia.png",
+  "origen": "Zodiac-Killer-Sketches.gif",
+  "licencia": "Public domain",
+  "autor": "San Francisco Police Department"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AZodiac+Killer+ciphers&gcmlimit=200&gcmtype=file&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y02.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac_Killer_cipher%2C_San_Francisco_Examiner%2C_July_31st_1969.jpg",
+  "nombre": "z_cifra_examiner.jpg",
+  "origen": "Zodiac Killer cipher, San Francisco Examiner, July 31st 1969.jpg",
+  "licencia": "Public domain",
+  "autor": "Zodiac Killer"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AZodiac+Killer&gcmlimit=200&gcmtype=file&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y03.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Leigh_Allen_Driver%27s_License.jpg",
+  "nombre": "z_allen_licencia.jpg",
+  "origen": "Arthur Leigh Allen Driver's License.jpg",
+  "licencia": "Public domain",
+  "autor": "State of California"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Zodiac+cipher+340&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y04.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exam-3.jpg",
+  "nombre": "z_carta_examiner_p2.jpg",
+  "origen": "Exam-3.jpg",
+  "licencia": "Public domain",
+  "autor": "The Zodiac Killer"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Zodiac+Killer+1969&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y05.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Normal_5abcd_-_San_Francisco_Chronicle_letter_November_9_1969_Page_4.jpg",
+  "nombre": "z_carta_nov69_p3.jpg",
+  "origen": "Normal 5abcd - San Francisco Chronicle letter November 9 1969 Page 4.jpg",
+  "licencia": "Public domain",
+  "autor": "Zodiac Killer"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Blue+Rock+Springs+Vallejo&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y06.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vallejo%2C_California.jpg?width=1800",
+  "nombre": "z_vallejo_aereo.jpg",
+  "origen": "Vallejo, California.jpg",
+  "licencia": "CC BY 4.0",
+  "autor": "Quintin Soloviev"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+California+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y07.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USA-Vallejo-City_Hall_and_County_Building-1.jpg?width=1800",
+  "nombre": "z_vallejo_ayto.jpg",
+  "origen": "USA-Vallejo-City Hall and County Building-1.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Eugene Zelenko"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+California&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y08.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vallejo_Times_Herald_building_in_2022.jpg?width=1800",
+  "nombre": "z_vallejo_timesherald.jpg",
+  "origen": "Vallejo Times Herald building in 2022.jpg",
+  "licencia": "CC0",
+  "autor": "DisorderlyHouse"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Arthur+Leigh+Allen&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y09.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sfpolicebox.jpg",
+  "nombre": "z_sf_caja_policia.jpg",
+  "origen": "Sfpolicebox.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Samhuddy"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=pay+phone+booth+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y10.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Union_cipher_disk.jpg?width=1800",
+  "nombre": "z_disco_cifrado.jpg",
+  "origen": "Union cipher disk.jpg",
+  "licencia": "Public domain",
+  "autor": "Unknown authorUnknown author"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=police+car+1969+California&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y11.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cryptographic_wheel-IMG_0530_cropped.jpg?width=1800",
+  "nombre": "z_rueda_cifrado.jpg",
+  "origen": "Cryptographic wheel-IMG 0530 cropped.jpg",
+  "licencia": "CC BY-SA 2.0 fr",
+  "autor": "User:Rama"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+street+1969&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y12.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IDRIES_SHAH%27S_TYPEWRITER%2C_1960s.jpg?width=1800",
+  "nombre": "z_maquina_escribir.jpg",
+  "origen": "IDRIES SHAH'S TYPEWRITER, 1960s.jpg",
+  "licencia": "CC0",
+  "autor": "Secretum Mundi"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Yellow+Cab+San+Francisco+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y13.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smith-Corona_Galaxie_Typewriter_with_Portuguese_HCESAR_layout%2C_July_2018.jpg?width=1800",
+  "nombre": "z_maquina_escribir2.jpg",
+  "origen": "Smith-Corona Galaxie Typewriter with Portuguese HCESAR layout, July 2018.jpg",
+  "licencia": "CC0",
+  "autor": "Ilja.nieuwland"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=typewriter+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y14.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lino_Deadline_-_Printing_Press_Room_of_the_Key_West_Citizen_newspaper%2C_early_1960s.jpg?width=1800",
+  "nombre": "z_imprenta_periodico.jpg",
+  "origen": "Lino Deadline - Printing Press Room of the Key West Citizen newspaper, early 1960s.jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Florida Keys--Public Libraries from Key West, Fla., USA"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=newspaper+printing+press+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y15.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_press_in_the_printing_house_Kaleva_1961_%28JOKAKAL3B-9309%29.tif?width=1800",
+  "nombre": "z_imprenta_1961.jpg",
+  "origen": "A press in the printing house Kaleva 1961 (JOKAKAL3B-9309).tif",
+  "licencia": "CC BY 4.0",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Modesto+California+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y16.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Television_news_cameras_set_up_in_an_auditorium_%2813106194975%29.jpg?width=1800",
+  "nombre": "z_camaras_tv.jpg",
+  "origen": "Television news cameras set up in an auditorium (13106194975).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "City of Boston Archives from West Roxbury, United States"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Napa+County+California&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y17.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ABC-TV_studio_at_Sandy_Bay_Road%2C_Hobart_%28AB713-1-8232%29.jpg?width=1800",
+  "nombre": "z_estudio_tv.jpg",
+  "origen": "ABC-TV studio at Sandy Bay Road, Hobart (AB713-1-8232).jpg",
+  "licencia": "Public domain",
+  "autor": "Education Department (TA63)"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Washington+Street+Cherry+Street+San+Francisco&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y18.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1968_living_room_with_Telefunken_Opus_Studio_and_Philco_Predicta_Siesta_%281959%29.jpg?width=1800",
+  "nombre": "z_salon_1968_tv.jpg",
+  "origen": "1968 living room with Telefunken Opus Studio and Philco Predicta Siesta (1959).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Yolanda"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cryptography+cipher+wheel&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y19.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Southern_Freeway_construction_at_Balboa_Park%2C_1964.jpg",
+  "nombre": "z_sf_autopista_1964.jpg",
+  "origen": "Southern Freeway construction at Balboa Park, 1964.jpg",
+  "licencia": "Public domain",
+  "autor": "Division of Highways, Department of Public Works, State of California"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Examiner+1969&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y20.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napa_1938.jpg?width=1800",
+  "nombre": "z_napa_mapa_1938.jpg",
+  "origen": "Napa 1938.jpg",
+  "licencia": "Public domain",
+  "autor": "Thomas Brothers"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+Times-Herald&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y21.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napa_City%2C_from_the_Court_House%2C_looking_West%2C_Napa_County_LCCN2002719293.jpg",
+  "nombre": "z_napa_antigua.jpg",
+  "origen": "Napa City, from the Court House, looking West, Napa County LCCN2002719293.jpg",
+  "licencia": "Public domain",
+  "autor": "Lawrence &amp; Houseworth, publisher"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=television+studio+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y22.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napa_County_Criminal_Division_Courthouse_-_Napa%2C_California_-_DSC03174.JPG?width=1800",
+  "nombre": "z_napa_juzgado.jpg",
+  "origen": "Napa County Criminal Division Courthouse - Napa, California - DSC03174.JPG",
+  "licencia": "CC0",
+  "autor": "Daderot"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Police+Department+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y23.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vineyards_of_Napa_Valley_panorama.jpg?width=1800",
+  "nombre": "z_napa_valle_pano.jpg",
+  "origen": "Vineyards of Napa Valley panorama.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Brocken Inaglory"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Interstate+5+California+night&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "y24.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/First_Street_Bridge%2C_Spanning_Napa_River_at_First_Street_between_Soscol%2C_Napa_%28Napa_County%2C_California%29.jpg?width=1800",
+  "nombre": "z_napa_puente.jpg",
+  "origen": "First Street Bridge, Spanning Napa River at First Street between Soscol, Napa (Napa County, California).jpg",
+  "licencia": "Public domain",
+  "autor": "David DeVries, Photographer"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greetings_from_Vallejo%2C_California_-_Large_Letter_Postcard_%286946152123%29.jpg",
+  "nombre": "z_vallejo_postal.jpg",
+  "origen": "Greetings from Vallejo, California - Large Letter Postcard (6946152123).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Steve Shook from Moscow, Idaho, USA"
  }
 ]
