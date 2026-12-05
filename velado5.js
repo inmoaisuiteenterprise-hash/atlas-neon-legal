@@ -1,0 +1,577 @@
+// OSCURNA · motor v5 (edición «pro»: entradas rápidas, transiciones de empuje/barrido/círculo, texto cinético sincronizado, sin zooms lentos)
+// Basado en el motor v2 (canvas 1920x1080 o 1080x1920).
+// Película: fotos que se revelan, marco de negativo, fugas de luz, grano. Tipografía de documental:
+// «Tit» (Playfair Display) para titulares y frases, «Maq» (Special Elite, máquina de escribir) para fechas y notas.
+// v3: sin zoom de entrada; copias de papel; foco en la foto; documentos con lupa. Novedades v2: texto que se escribe letra a letra al ritmo de la voz, documentos con zoom a lo importante y
+// marcas en rojo, mapa animado con la ruta, y datos de tiempos de corte para los efectos de sonido.
+(function () {
+  const BL = "#ece6da", RO = "#c3261c", GR = "#a8a397", PAPEL = "#d9d0bd";
+  let C, g, W, H, IM = {}, GRANO = [], VERT = false, OFF, og, B1, B2, B3;
+  const cl = (x, a, b) => Math.max(a, Math.min(b, x)), ease = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+  const easeOut = x => 1 - Math.pow(1 - cl(x, 0, 1), 3), lerp = (a, b, u) => a + (b - a) * u;
+  function rnd(s) { s = Math.sin(s * 127.1) * 43758.5453; return s - Math.floor(s); }
+  function cargar(src) { return new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => { console.log("ERR img " + src); r(null); }; i.src = src; }); }
+  const TIT = (t, w) => `${w || 700} ${t}px Tit`, MAQ = t => `${t}px Maq`, SANS = (t, w) => `${w || 900} ${t}px Sans`;
+  const expo = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+
+  function cover(img, x, y, w, h, zoom, fx, fy) {
+    if (!img) return null; const s = Math.max(w / img.width, h / img.height) * zoom, iw = img.width * s, ih = img.height * s;
+    const dx = cl(x + w / 2 - fx * iw, x + w - iw, x), dy = cl(y + h / 2 - fy * ih, y + h - ih, y); g.drawImage(img, dx, dy, iw, ih); return [dx, dy, iw, ih];
+  }
+  function contain(img, cx, cy, mw, mh) { if (!img) return [0, 0]; const s = Math.min(mw / img.width, mh / img.height), w = img.width * s, h = img.height * s; g.drawImage(img, cx - w / 2, cy - h / 2, w, h); return [w, h]; }
+
+  // ---------- texto que se escribe al ritmo de la voz ----------
+  function visibles(o, lt) {   // cuántas letras de la palabra se ven: se teclea entre o.a y o.b (lo que dura decirla)
+    const b = o.b != null ? o.b : o.a + Math.max(0.18, o.w.length * 0.055);
+    return Math.floor(o.w.length * cl((lt - o.a) / Math.max(0.12, b - o.a), 0, 1) + 0.0001);
+  }
+  function renderPalabras(ps, lt, cx, cy, tam, maxw) {
+    g.save(); g.font = TIT(tam); g.textBaseline = "alphabetic";
+    const sp = g.measureText(" ").width, lineas = [[]]; let w = 0;
+    ps.forEach(o => { const ww = g.measureText(o.w).width; if (w + ww > maxw && lineas[lineas.length - 1].length) { lineas.push([]); w = 0; } lineas[lineas.length - 1].push([o, ww]); w += ww + sp; });
+    const lh = tam * 1.18, y0 = cy - (lineas.length - 1) * lh / 2 + tam * 0.33;
+    let cursor = null;
+    lineas.forEach((L, j) => {
+      const tw = L.reduce((s, [, ww]) => s + ww + sp, -sp); let x = cx - tw / 2;
+      L.forEach(([o, ww]) => {
+        const n = visibles(o, lt);
+        if (n > 0) {
+          const t = o.w.slice(0, n); g.font = o.r ? TIT(tam, 800).replace("800", "italic 800") : TIT(tam);
+          g.fillStyle = o.r ? RO : BL; g.shadowColor = "rgba(0,0,0,0.9)"; g.shadowBlur = 20; g.fillText(t, x, y0 + j * lh);
+          if (n < o.w.length) cursor = [x + g.measureText(t).width + 4, y0 + j * lh];
+          if (o.r && n === o.w.length) { const k = easeOut((lt - (o.b || o.a + 0.3)) / 0.35); g.shadowBlur = 0; g.fillRect(x, y0 + j * lh + tam * 0.16, ww * k, Math.max(4, tam * 0.06)); }
+        }
+        x += ww + sp;
+      });
+    });
+    if (cursor && Math.floor(lt * 4) % 2 === 0) { g.shadowBlur = 0; g.fillStyle = RO; g.fillRect(cursor[0], cursor[1] - tam * 0.78, Math.max(4, tam * 0.05), tam * 0.9); }
+    g.restore();
+  }
+  function teclear(t, lt, a, cps) { return t.slice(0, Math.floor(cl((lt - a) * (cps || 22), 0, t.length))); }
+
+  // ---------- planos ----------
+  function kb(p, u) { const k = p.kb || [0.5, 0.5, 1.0, 0.5, 0.5, 1.06]; return [lerp(k[0], k[3], u), lerp(k[1], k[4], u), lerp(k[2], k[5], u)]; }
+  function filtroFoto(p, lt) {
+    let f = p.bn ? "grayscale(1) sepia(0.28) contrast(1.15) brightness(0.92)" : "saturate(0.55) contrast(1.12) brightness(0.82)";
+    const rev = p.revelar ? ease(cl((lt - 0.05) / 0.9, 0, 1)) : 1;
+    if (rev < 1) f = `invert(${(1 - rev).toFixed(3)}) ` + f + ` brightness(${(0.6 + 0.4 * rev).toFixed(3)})`;
+    return [f, rev];
+  }
+  function foto(p, lt, dur) {
+    const img = IM[p.img], k0 = p.kb || [0.5, 0.5, 1.0]; let fx = k0[0], fy = k0[1], z = Math.max(1, k0[2]);
+    g.fillStyle = "#070707"; g.fillRect(0, 0, W, H);
+    const marco = p.marco === true; let x = 0, y = 0, w = W, h = H;
+    if (marco) { const m = VERT ? 60 : 84; x = m; y = VERT ? 260 : 76; w = W - 2 * m; h = H - 2 * y; }
+    const [f, rev] = filtroFoto(p, lt); let R = null;
+    const LL = VERT && window.LLENO; const vertical = !LL && img && img.height > img.width * 0.92 && !p.cubrir;
+    if (vertical) {
+      g.save(); g.filter = "grayscale(0.7) blur(18px) brightness(0.42)"; cover(img, x, y, w, h, 1.2, 0.5, 0.5); g.restore();
+      g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = f;
+      const s = h * 0.94 / img.height * (p.zv || 1), iw = img.width * s, ih = img.height * s, vy = (p.zv || 1) > 1 ? (ih - h) * 0.12 : 0;
+      R = [x + w / 2 - iw / 2, y + h / 2 - ih / 2 + vy, iw, ih]; g.drawImage(img, R[0], R[1], iw, ih); g.restore();
+    } else if (!LL && VERT && img && img.width > img.height * 1.05 && !p.cubrir) {
+      // vertical: la foto apaisada entera (recortando poco) sobre un fondo desenfocado de sí misma
+      g.save(); g.filter = "grayscale(0.6) blur(22px) brightness(0.4)"; cover(img, 0, 0, W, H, 1.2, 0.5, 0.5); g.restore();
+      const s = W * 1.22 * z / img.width, iw = img.width * s, ih = img.height * s, px = W / 2 - fx * iw + (0.5 - 0.5) * 0, py = H * 0.44 - fy * ih;
+      const dx = cl(px, W - iw, 0), dy = py; g.save(); g.filter = f; g.drawImage(img, dx, dy, iw, ih); g.restore(); R = [dx, dy, iw, ih];
+      const sh = g.createLinearGradient(0, dy - 40, 0, dy + 60); sh.addColorStop(0, "rgba(0,0,0,0.6)"); sh.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = sh; g.fillRect(0, dy - 40, W, 100);
+    } else {
+      if (LL && img) { const u = eio(cl(lt / Math.max(dur || 4, 0.5), 0, 1)), ap = img.width / img.height;
+        if (ap > 0.6) fx = cl(fx + lerp(-0.14, 0.14, u) * (p._pan || 1), 0.2, 0.8); else fy = cl(fy + lerp(-0.08, 0.08, u), 0.15, 0.85); z = Math.max(z, 1.04); }
+      g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = f; R = cover(img, x, y, w, h, z, fx, fy); g.restore(); }
+    if (p.foco && R) foco(p.foco, R, lt, [0, 0, W, H]);
+    if (rev < 1) { g.save(); g.globalCompositeOperation = "multiply"; g.fillStyle = `rgba(160,25,12,${(0.4 * (1 - rev)).toFixed(3)})`; g.fillRect(x, y, w, h); g.restore(); }
+    if (p.destello && lt < 0.25) { g.fillStyle = `rgba(255,250,240,${(0.8 * (1 - lt / 0.25)).toFixed(3)})`; g.fillRect(x, y, w, h); }   // flash de cámara
+    if (marco) negativo(x, y, w, h, p.etiqueta, lt);
+    if (p.circulo) circulo(p.circulo, lt);
+  }
+  // zona importante de una foto: se oscurece el resto y se dibuja un círculo rojo (coordenadas en fracciones de la imagen)
+  function foco(c, R, lt, clip) {
+    const u = expo((lt - (c.a ?? 0.9)) / 0.35); if (u <= 0) return;
+    const cx = R[0] + c.x * R[2], cy = R[1] + c.y * R[3], rx = c.rx * R[2], ry = (c.ry ?? c.rx) * R[3];
+    g.save(); g.beginPath(); g.rect(clip[0], clip[1], clip[2], clip[3]); g.clip();
+    g.translate(cx, cy); g.scale(1, ry / rx); const vg = g.createRadialGradient(0, 0, rx * 1.05, 0, 0, rx * 2.4); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, `rgba(0,0,0,${(0.62 * u).toFixed(3)})`);
+    g.fillStyle = vg; g.fillRect(-W * 3, -H * 6, W * 6, H * 12); g.restore();
+    const q = easeOut((lt - (c.a ?? 0.9) - 0.1) / 0.5); if (q > 0) boli(cx, cy, rx * 1.12, ry * 1.12, q, 3);
+    if (c.t && q > 0.6) { g.save(); g.font = MAQ(40); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 14; g.fillText(teclear(c.t, lt, (c.a ?? 0.9) + 0.9, 24), c.tx ?? cx + rx * 1.2 + 30, c.ty ?? cy - ry * 1.1 - 10); g.restore(); }
+  }
+  // copias de papel sobre la mesa: cada foto cae y se asienta, con borde blanco, sombra y su pie escrito a máquina
+  function copia(p, lt, dur) {
+    const its = p.items, n = its.length, I0 = IM[its[0].img];
+    g.fillStyle = "#0c0b0a"; g.fillRect(0, 0, W, H);
+    if (I0) { g.save(); g.globalAlpha = 0.22; g.filter = "grayscale(1) blur(22px) brightness(0.55)"; cover(I0, 0, 0, W, H, 1.15, 0.5, 0.5); g.restore(); }
+    const lay = VERT ? [[[0.5, 0.45, 0.86]], [[0.5, 0.29, 0.8], [0.5, 0.66, 0.8]], [[0.5, 0.22, 0.7], [0.5, 0.5, 0.7], [0.5, 0.78, 0.7]]]
+                     : [[[0.5, 0.47, 0.6]], [[0.29, 0.47, 0.42], [0.71, 0.5, 0.42]], [[0.19, 0.48, 0.3], [0.5, 0.45, 0.3], [0.81, 0.5, 0.3]]];
+    const deriva = 1;
+    g.save(); g.translate(W / 2, H / 2); g.scale(deriva, deriva); g.translate(-W / 2, -H / 2);
+    its.forEach((o, i) => {
+      const img = IM[o.img]; if (!img) return; const t0 = o.a ?? i * 0.7, a = expo((lt - t0) / 0.38); if (a <= 0) return;
+      const L = (lay[Math.min(n, 3) - 1] || lay[0])[Math.min(i, 2)], cx = W * (o.x ?? L[0]), cy = H * (o.y ?? L[1]);
+      const maxw = W * (o.w ?? L[2]), maxh = H * (VERT ? (n === 1 ? 0.52 : n === 2 ? 0.33 : 0.24) : (n === 1 ? 0.7 : 0.62));
+      const s = Math.min(maxw / img.width, maxh / img.height), iw = img.width * s, ih = img.height * s, bd = Math.max(14, iw * 0.035);
+      const rot = (o.rot ?? (i % 2 ? 2.2 : -1.8)) * Math.PI / 180;
+      g.save(); g.globalAlpha = Math.min(1, a * 1.4); g.translate(cx + (1 - a) * 160, cy + (1 - a) * 220); g.rotate(rot + (1 - a) * 0.12); const sc0 = 1 + 0.08 * (1 - a); g.scale(sc0, sc0);
+      g.shadowColor = "rgba(0,0,0,0.85)"; g.shadowBlur = 40; g.shadowOffsetY = 16; g.fillStyle = "#e9e2d2"; g.fillRect(-iw / 2 - bd, -ih / 2 - bd, iw + 2 * bd, ih + 2 * bd + (o.etq ? bd * 2.2 : 0));
+      g.shadowBlur = 0; g.shadowOffsetY = 0; g.filter = o.color ? "sepia(0.25) contrast(1.06) brightness(0.95)" : "grayscale(1) sepia(0.3) contrast(1.12) brightness(0.93)"; g.drawImage(img, -iw / 2, -ih / 2, iw, ih); g.filter = "none";
+      if (o.foco) { const c = o.foco, u = easeOut((lt - t0 - (c.a ?? 1.0)) / 0.7); if (u > 0) { g.strokeStyle = RO; g.lineWidth = 6; g.lineCap = "round"; g.beginPath(); for (let z = 0; z <= 60 * u * 1.08; z++) { const an = -1.9 + z / 60 * Math.PI * 2; const px = -iw / 2 + c.x * iw + Math.cos(an) * c.rx * iw, py = -ih / 2 + c.y * ih + Math.sin(an) * (c.ry ?? c.rx) * ih; z ? g.lineTo(px, py) : g.moveTo(px, py); } g.stroke(); } }
+      if (o.etq) { g.font = MAQ(Math.max(20, Math.min(30, iw * 0.034))); g.fillStyle = "#2a2622"; g.textAlign = "center"; g.fillText(teclear(o.etq, lt, t0 + 0.2, 48), 0, ih / 2 + bd * 1.95); }
+      g.restore();
+    });
+    g.restore();
+  }
+  function negativo(x, y, w, h, etq, lt) {
+    g.fillStyle = "#0b0a09"; g.fillRect(0, 0, W, y); g.fillRect(0, y + h, W, H - y - h); g.fillRect(0, y, x, h); g.fillRect(x + w, y, W - x - w, h);
+    g.fillStyle = "#1e1b17"; const pw = 30, ph = 20, n = Math.floor(W / 56);
+    for (let i = 0; i < n; i++) { const px = 12 + i * 56; g.fillRect(px, y - ph - 14, pw, ph); g.fillRect(px, y + h + 14, pw, ph); }
+    g.strokeStyle = "rgba(236,230,218,0.08)"; g.lineWidth = 2; g.strokeRect(x, y, w, h);
+    if (etq) { g.save(); g.font = MAQ(VERT ? 30 : 30); g.fillStyle = "rgba(225,160,90,0.85)"; g.fillText(teclear(etq, lt, 0.4, 26), x + 6, y + h + ph + 58); g.restore(); }
+  }
+  function circulo(c, lt) {
+    const u = easeOut((lt - (c.a || 0.8)) / 0.8); if (u <= 0) return;
+    g.save(); g.strokeStyle = RO; g.lineWidth = 7; g.lineCap = "round"; g.globalAlpha = 0.95; g.beginPath();
+    const n = 60, rx = c.rx, ry = c.ry || c.rx;
+    for (let i = 0; i <= n * u * 1.08; i++) { const a = -1.9 + i / n * Math.PI * 2, j = 1 + 0.05 * Math.sin(i * 0.7); const px = c.x + Math.cos(a) * rx * j, py = c.y + Math.sin(a) * ry * j; i ? g.lineTo(px, py) : g.moveTo(px, py); }
+    g.stroke(); g.restore();
+    if (c.t && u > 0.5) { g.save(); g.font = MAQ(40); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 14; g.fillText(teclear(c.t, lt, (c.a || 0.8) + 0.5, 24), c.tx ?? c.x + rx + 30, c.ty ?? c.y - ry - 10); g.restore(); }
+  }
+  function escena(p, lt, dur) {
+    const k0 = p.kb || [0.5, 0.5, 1.0];
+    g.save(); g.filter = "saturate(0.55) contrast(1.15) brightness(0.74)"; cover(IM[p.img], 0, 0, W, H, Math.max(1, k0[2]), k0[0], k0[1]); g.restore();
+    if (p.nieve !== false) nieve(lt, p.nieve || 1);
+    if (p.circulo) circulo(p.circulo, lt);
+  }
+  function nieve(t, k) {
+    g.save(); g.fillStyle = "rgba(230,236,245,0.75)";
+    for (let i = 0; i < 150 * k; i++) { const s = rnd(i + 1) * 2.4 + 0.8, x = (rnd(i * 3.1) * W + t * (18 + 30 * rnd(i * 7.3)) + Math.sin(t * 0.8 + i) * 12) % W, y = (rnd(i * 5.7) * H + t * (40 + 60 * s)) % H; g.globalAlpha = 0.25 + 0.5 * rnd(i * 9.1); g.fillRect(x, y, s, s); }
+    g.restore();
+  }
+  // documento sobre una mesa oscura: la cámara se acerca a cada zona importante y la marca en rojo
+  function doc(p, lt, dur) { return p.modo === "lupa" ? docLupa(p, lt) : docCam(p, lt, dur); }
+  function docLupa(p, lt) {
+    const img = IM[p.img]; g.fillStyle = "#0a0908"; g.fillRect(0, 0, W, H); if (!img) return;
+    g.save(); g.filter = "blur(26px) brightness(0.26) grayscale(0.6)"; cover(img, 0, 0, W, H, 1.3, 0.5, 0.5); g.restore();
+    const pasos = (p.pasos || [{ t: 0 }]).filter(x => x.marca || x.t === 0 || x.nota); let i = 0; while (i + 1 < pasos.length && lt >= pasos[i + 1].t) i++;
+    const A = pasos[i], hayLupa = !!(A.marca || A.r) && i > 0, kl = hayLupa ? easeOut((lt - A.t) / 0.7) : 0;
+    // la hoja: centrada; cuando sale la lupa se desplaza a un lado
+    const kk = i > 0 ? 1 : 0, mov = ease(cl((lt - (pasos[1] ? pasos[1].t : 1e9)) / 0.7, 0, 1)) * kk;
+    const mh = H * (VERT ? lerp(0.62, 0.42, mov) : 0.84), mw = W * (VERT ? 0.86 : lerp(0.6, 0.4, mov)), s0 = Math.min(mw / img.width, mh / img.height) * (1 + 0.02 * cl(lt / 6, 0, 1));
+    const iw = img.width * s0, ih = img.height * s0, cx = VERT ? W / 2 : lerp(W / 2, W * 0.25, mov), cy = VERT ? lerp(H / 2, H * 0.3, mov) : H / 2;
+    const ox = cx - iw / 2, oy = cy - ih / 2;
+    g.save(); g.translate(cx, cy); g.rotate(p.rot ?? -0.012); g.translate(-cx, -cy);
+    g.shadowColor = "rgba(0,0,0,0.85)"; g.shadowBlur = 50; g.shadowOffsetY = 18; g.fillStyle = "#000"; g.fillRect(ox, oy, iw, ih); g.shadowBlur = 0; g.shadowOffsetY = 0;
+    const filtro = p.color ? "sepia(0.35) contrast(1.08) brightness(0.92)" : "grayscale(1) sepia(0.45) contrast(1.12) brightness(0.9)"; g.filter = filtro; g.drawImage(img, ox, oy, iw, ih); g.filter = "none";
+    for (let j = 1; j <= i; j++) {
+      const m = pasos[j].marca; if (!m) continue; const q = easeOut((lt - pasos[j].t - 0.15) / 0.6); if (q <= 0) continue;
+      const mx = ox + m.r[0] * iw, my = oy + m.r[1] * ih, mw2 = m.r[2] * iw, mh2 = m.r[3] * ih; g.save(); g.globalAlpha = j === i ? 0.95 : 0.45; marcaR(m.tipo, mx, my, mw2, mh2, q); g.restore();
+    }
+    g.restore();
+    if (hayLupa && kl > 0) {   // recuadro ampliado de la zona importante, unido a la hoja por dos líneas rojas
+      const r = A.r || A.marca.r, sw = r[2] * img.width, sh = r[3] * img.height;
+      const bw = VERT ? W * 0.88 : W * 0.48, bh = VERT ? H * 0.3 : H * 0.66, sc = Math.min(bw / sw, bh / sh), dw = sw * sc, dh = sh * sc;
+      const bx = VERT ? W / 2 - dw / 2 : W * 0.73 - dw / 2, by = VERT ? H * 0.68 - dh / 2 : H / 2 - dh / 2;
+      const zx = ox + r[0] * iw, zy = oy + r[1] * ih, zw = r[2] * iw, zh = r[3] * ih;
+      g.save(); g.globalAlpha = kl; g.strokeStyle = "rgba(195,38,28,0.7)"; g.lineWidth = 2.5;
+      g.beginPath(); if (VERT) { g.moveTo(zx, zy + zh); g.lineTo(bx, by); g.moveTo(zx + zw, zy + zh); g.lineTo(bx + dw, by); } else { g.moveTo(zx + zw, zy); g.lineTo(bx, by); g.moveTo(zx + zw, zy + zh); g.lineTo(bx, by + dh); } g.stroke();
+      const s1 = 0.92 + 0.08 * kl; g.translate(bx + dw / 2, by + dh / 2); g.scale(s1, s1); g.translate(-(bx + dw / 2), -(by + dh / 2));
+      g.shadowColor = "rgba(0,0,0,0.9)"; g.shadowBlur = 40; g.fillStyle = "#000"; g.fillRect(bx - 8, by - 8, dw + 16, dh + 16); g.shadowBlur = 0;
+      g.filter = filtro; g.drawImage(img, r[0] * img.width, r[1] * img.height, sw, sh, bx, by, dw, dh); g.filter = "none";
+      g.strokeStyle = RO; g.lineWidth = 6; g.strokeRect(bx - 8, by - 8, dw + 16, dh + 16); g.restore();
+    }
+    const nota = A.nota || p.nota; if (nota) { g.save(); g.font = MAQ(VERT ? 38 : 40); const tx = teclear(nota, lt, (A.nota ? A.t : 0) + 0.6, 26), x = VERT ? 60 : 90, y = VERT ? H - 160 : H - 60; g.fillStyle = "rgba(0,0,0,0.75)"; if (tx) g.fillRect(x - 16, y - 46, g.measureText(nota).width + 32, 66); g.fillStyle = BL; g.fillText(tx, x, y); g.restore(); }
+  }
+  function marcaR(tipo, mx, my, mw, mh, q) {
+    g.strokeStyle = RO; g.fillStyle = RO; g.lineWidth = 6; g.lineCap = "round";
+    if (tipo === "caja") { g.beginPath(); const per = 2 * (mw + mh), L = per * q; let d = 0; const pts = [[mx, my], [mx + mw, my], [mx + mw, my + mh], [mx, my + mh], [mx, my]]; g.moveTo(mx, my); for (let z = 1; z < pts.length && d < L; z++) { const [x0, y0] = pts[z - 1], [x1, y1] = pts[z], sl = Math.hypot(x1 - x0, y1 - y0), f = Math.min(1, (L - d) / sl); g.lineTo(x0 + (x1 - x0) * f, y0 + (y1 - y0) * f); d += sl; } g.stroke(); }
+    else if (tipo === "circ") { g.beginPath(); for (let z = 0; z <= 60 * q * 1.08; z++) { const a = -1.9 + z / 60 * Math.PI * 2; const px = mx + mw / 2 + Math.cos(a) * mw * 0.62, py = my + mh / 2 + Math.sin(a) * mh * 0.75; z ? g.lineTo(px, py) : g.moveTo(px, py); } g.stroke(); }
+    else { g.globalAlpha *= 0.3; g.fillRect(mx, my, mw * q, mh); g.globalAlpha /= 0.3; g.fillRect(mx, my + mh, mw * q, 5); }
+  }
+  // ---------- cámara de documental ----------
+  // Recorrido suave por el documento (curva de aceleración cinematográfica, escala interpolada en logaritmo),
+  // profundidad de campo (todo desenfocado salvo la zona que se explica), luz de flexo, cinta adhesiva,
+  // marcas a mano (rotulador rojo, subrayado de fluorescente) y etiqueta de nota unida a la zona con una línea.
+  const eio = x => x <= 0 ? 0 : x >= 1 ? 1 : (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  function vistaDoc(img, r) {   // escala y centro (en px de la imagen) para encuadrar el rectángulo r
+    const full = (VERT && window.LLENO) ? Math.min(Math.max(W * 1.04 / img.width, H * 0.92 / img.height), W * 1.6 / img.width) : Math.min(W * (VERT ? 0.9 : 0.62) / img.width, H * (VERT ? 0.62 : 0.86) / img.height);
+    if (!r || (r[2] >= 0.98 && r[3] >= 0.98)) return { s: full, cx: img.width / 2, cy: img.height / 2 };
+    let s = (VERT && window.LLENO) ? Math.min(W * 0.95 / (r[2] * img.width), H * 0.6 / (r[3] * img.height)) : Math.min(W * 0.62 / (r[2] * img.width), H * (VERT ? 0.42 : 0.62) / (r[3] * img.height));
+    s = Math.min(s, full * 3.4, 1.7); s = Math.max(s, full * 1.15);   // ni más de lo que aguanta la imagen ni un falso acercamiento
+    return { s, cx: (r[0] + r[2] / 2) * img.width, cy: (r[1] + r[3] / 2) * img.height };
+  }
+  function docCam(p, lt, dur) {
+    const img = IM[p.img]; g.fillStyle = "#0b0a09"; g.fillRect(0, 0, W, H); if (!img) return;
+    // mesa: el propio documento muy desenfocado + luz cálida de flexo
+    g.save(); g.filter = "blur(30px) brightness(0.22) grayscale(0.5)"; cover(img, 0, 0, W, H, 1.35, 0.5, 0.5); g.restore();
+    const lamp = g.createRadialGradient(W * 0.3, H * 0.15, 40, W * 0.3, H * 0.2, W * 0.75); lamp.addColorStop(0, "rgba(255,190,120,0.16)"); lamp.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = lamp; g.fillRect(0, 0, W, H);
+    const pasos = (p.pasos || [{ t: 0 }]).map(x => Object.assign({}, x, { r: x.r || (x.marca ? [x.marca.r[0] - x.marca.r[2] * 0.35, x.marca.r[1] - x.marca.r[3] * 1.2, x.marca.r[2] * 1.7, x.marca.r[3] * 3.4] : null) }));
+    let i = 0; while (i + 1 < pasos.length && lt >= pasos[i + 1].t) i++;
+    const A = pasos[i], V0 = vistaDoc(img, null), V1 = vistaDoc(img, A.r), k = 1, golpe = i > 0 ? 1 - cl((lt - A.t) / 0.16, 0, 1) : 0, sube = i === 0 ? (1 - expo(lt / 0.42)) * H * 0.75 : 0;
+    const ls = Math.exp(lerp(Math.log(V0.s), Math.log(V1.s), k)); let cxI = lerp(V0.cx, V1.cx, k), cyI = lerp(V0.cy, V1.cy, k);
+    if (VERT && window.LLENO && !A.r) { const u = eio(cl(lt / Math.max(dur || 4, 0.5), 0, 1)) - 0.5, sx = Math.max(0, img.width * ls - W) / ls, sy = Math.max(0, img.height * ls - H) / ls; cxI += u * sx * 0.8; cyI += u * sy * 0.8; }
+    const s0 = ls, rot = (p.rot ?? -0.014) + (i > 0 ? 0.008 * Math.sin(i * 2.1) : 0);
+    let ox = W / 2 - cxI * s0, oy = H / 2 - cyI * s0 + sube; const iw = img.width * s0, ih = img.height * s0;
+    if (VERT && window.LLENO) { if (iw >= W) ox = cl(ox, W - iw, 0); if (ih >= H) oy = cl(oy - sube, H - ih, 0) + sube; }
+    const filtro = p.color ? "sepia(0.35) contrast(1.08) brightness(0.92)" : "grayscale(1) sepia(0.45) contrast(1.12) brightness(0.9)";
+    const pintar = (c, blur) => { c.save(); c.translate(W / 2, H / 2); c.rotate(rot); c.translate(-W / 2, -H / 2);
+      c.shadowColor = "rgba(0,0,0,0.85)"; c.shadowBlur = 60; c.shadowOffsetY = 22; c.fillStyle = "#000"; c.fillRect(ox, oy, iw, ih); c.shadowBlur = 0; c.shadowOffsetY = 0;
+      c.filter = filtro + (blur > 0.2 ? ` blur(${blur.toFixed(1)}px)` : ""); c.drawImage(img, ox, oy, iw, ih); c.filter = "none";
+      // cinta adhesiva en las esquinas de arriba
+      c.fillStyle = "rgba(222,208,170,0.55)"; for (const [tx, ang] of [[ox + iw * 0.06, -0.5], [ox + iw * 0.94, 0.45]]) { c.save(); c.translate(tx, oy + 4); c.rotate(ang); c.fillRect(-Math.max(40, iw * 0.06), -14, Math.max(80, iw * 0.12), 28); c.restore(); }
+      c.restore(); };
+    // profundidad de campo: hoja desenfocada + zona importante nítida con borde suave
+    const enfoque = i > 0 ? expo((lt - A.t - 0.12) / 0.35) : 0;
+    pintar(g, Math.max(5.5 * enfoque, 14 * golpe));
+    if (enfoque > 0.01 && A.r) {
+      og.setTransform(1, 0, 0, 1, 0, 0); og.clearRect(0, 0, W, H); pintar(og, 0);
+      const rx = ox + (A.r[0] + A.r[2] / 2) * iw, ry = oy + (A.r[1] + A.r[3] / 2) * ih, ra = Math.max(A.r[2] * iw, 60) * 0.62, rb = Math.max(A.r[3] * ih, 40) * 0.72;
+      og.save(); og.globalCompositeOperation = "destination-in"; og.translate(rx, ry); og.scale(1, rb / ra);
+      const gm = og.createRadialGradient(0, 0, ra * 0.75, 0, 0, ra * 1.35); gm.addColorStop(0, "rgba(0,0,0,1)"); gm.addColorStop(1, "rgba(0,0,0,0)"); og.fillStyle = gm; og.fillRect(-ra * 2, -ra * 2, ra * 4, ra * 4); og.restore();
+      g.drawImage(OFF, 0, 0);
+      // viñeta que dirige la mirada
+      g.save(); g.translate(rx, ry); g.scale(1, rb / ra); const vg = g.createRadialGradient(0, 0, ra * 0.9, 0, 0, ra * 2.6); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, `rgba(0,0,0,${(0.55 * enfoque).toFixed(3)})`); g.fillStyle = vg; g.fillRect(-W * 2, -H * 4, W * 4, H * 8); g.restore();
+    }
+    // marcas a mano (todas las alcanzadas; la actual más viva)
+    g.save(); g.translate(W / 2, H / 2); g.rotate(rot); g.translate(-W / 2, -H / 2);
+    for (let j = 1; j <= i; j++) {
+      const m = pasos[j].marca; if (!m) continue; const q = easeOut((lt - pasos[j].t - 0.3) / 0.45); if (q <= 0) continue;
+      const mx = ox + m.r[0] * iw, my = oy + m.r[1] * ih, mw = m.r[2] * iw, mh = m.r[3] * ih; g.save(); g.globalAlpha = j === i ? 0.95 : 0.4;
+      if (m.tipo === "sub") rotulador(mx, my, mw, mh, q, j); else if (m.tipo === "circ") boli(mx + mw / 2, my + mh / 2, mw * 0.62, mh * 0.8, q, j); else marcaR(m.tipo, mx, my, mw, mh, q);
+      g.restore();
+    }
+    g.restore();
+    // etiqueta de nota unida a la zona
+    const nota = A.nota; if (nota && i > 0 && A.r) {
+      const q = expo((lt - A.t - 0.55) / 0.3); if (q > 0) {
+        const tx = teclear(nota, lt, A.t + 0.6, 40); g.save(); g.font = MAQ(VERT ? 34 : 34); const tw = g.measureText(nota).width + 40, th = 58;
+        const zx = ox + (A.r[0] + A.r[2]) * iw, zy = oy + (A.r[1] + A.r[3]) * ih; let bx = cl(zx + 30, 40, W - tw - 40), by = cl(zy + 40, 60, H - th - 60);
+        if (VERT) { bx = cl(W / 2 - tw / 2, 30, W - tw - 30); by = cl(zy + 60, 200, H - 320); }
+        g.globalAlpha = q; g.strokeStyle = RO; g.lineWidth = 3; g.beginPath(); g.moveTo(Math.min(zx, bx + tw / 2), zy - 4); g.lineTo(bx + 20, by + th / 2); g.stroke();
+        g.shadowColor = "rgba(0,0,0,0.7)"; g.shadowBlur = 20; g.fillStyle = "#e6dcc6"; g.translate(bx, by); g.rotate(-0.015); g.fillRect(0, 0, tw, th); g.shadowBlur = 0;
+        g.fillStyle = RO; g.fillRect(0, 0, 8, th); g.fillStyle = "#1d1a16"; g.fillText(tx, 24, th * 0.68); g.restore();
+      }
+    }
+    if (p.nota && i === 0) { g.save(); g.font = MAQ(VERT ? 38 : 40); const tx = teclear(p.nota, lt, 0.6, 26), x = VERT ? 60 : 90, y = VERT ? H - 160 : H - 60; g.fillStyle = "rgba(0,0,0,0.75)"; if (tx) g.fillRect(x - 16, y - 46, g.measureText(p.nota).width + 32, 66); g.fillStyle = BL; g.fillText(tx, x, y); g.restore(); }
+  }
+  // subrayado de fluorescente rojo, con borde irregular, que se pinta de izquierda a derecha
+  function rotulador(x, y, w, h, q, seed) {
+    g.save(); g.globalCompositeOperation = "multiply"; g.fillStyle = "rgba(225,70,50,0.5)"; g.beginPath();
+    const n = 24, L = w * q; g.moveTo(x, y + h * 0.1);
+    for (let z = 0; z <= n; z++) { const xx = x + L * z / n; g.lineTo(xx, y + h * 0.05 + Math.sin(z * 1.7 + seed) * h * 0.06); }
+    for (let z = n; z >= 0; z--) { const xx = x + L * z / n; g.lineTo(xx, y + h * 1.02 + Math.sin(z * 1.3 + seed * 2) * h * 0.06); }
+    g.closePath(); g.fill(); g.restore();
+  }
+  // círculo de bolígrafo rojo: dos vueltas imperfectas
+  function boli(cx, cy, rx, ry, q, seed) {
+    g.save(); g.strokeStyle = RO; g.lineWidth = Math.max(4, rx * 0.025); g.lineCap = "round"; g.beginPath();
+    const n = 90, tot = 1.85 * q;
+    for (let z = 0; z <= n * tot; z++) { const a = -2.2 + z / n * Math.PI * 2, j = 1 + 0.06 * Math.sin(z * 0.21 + seed) + 0.03 * (z / n); const px = cx + Math.cos(a) * rx * j, py = cy + Math.sin(a) * ry * j * (1 - 0.04 * z / n); z ? g.lineTo(px, py) : g.moveTo(px, py); }
+    g.stroke(); g.restore();
+  }
+  // mapa: costas reales (Natural Earth) en proyección polar, ruta que se dibuja y puntos que se escriben
+  function proy0(lon, lat, M) { const r = (90 - lat) * M.k, a = (lon - M.lon0) * Math.PI / 180; return [r * Math.sin(a), r * Math.cos(a)]; }
+  function proy(lon, lat, M) { const [x, y] = proy0(lon, lat, M), [x0, y0] = proy0(M.lon0, M.latc, M); return [M.cx + x - x0, M.cy + y - y0]; }
+  function mapa(p, lt) {
+    g.fillStyle = "#0b0d10"; g.fillRect(0, 0, W, H);
+    const M = Object.assign({ lon0: 28, latc: 81.3, k: VERT ? 115 : 128, cx: W / 2, cy: H / 2 }, p.vista || {}), Z = 1 + 0.03 * lt;
+    M.k *= Z; if (VERT) M.k *= 0.62;
+    // océano con rejilla
+    g.save(); g.strokeStyle = "rgba(170,180,195,0.10)"; g.lineWidth = 1.2;
+    for (let lat = 74; lat <= 90; lat += 2) { g.beginPath(); for (let lon = -20; lon <= 80; lon += 2) { const [x, y] = proy(lon, lat, M); lon === -20 ? g.moveTo(x, y) : g.lineTo(x, y); } g.stroke(); }
+    for (let lon = -20; lon <= 80; lon += 10) { g.beginPath(); for (let lat = 74; lat <= 90; lat += 1) { const [x, y] = proy(lon, lat, M); lat === 74 ? g.moveTo(x, y) : g.lineTo(x, y); } g.stroke(); }
+    // tierra
+    g.fillStyle = "#2a2723"; g.strokeStyle = "rgba(236,230,218,0.55)"; g.lineWidth = 1.6;
+    for (const pol of window.COSTAS || []) { g.beginPath(); pol.forEach(([lon, lat], i) => { const [x, y] = proy(lon, lat, M); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.closePath(); g.fill(); g.stroke(); }
+    g.restore();
+    // ruta
+    const R = p.ruta || [], tr = p.tr || [0, 1], u = cl((lt - tr[0]) / Math.max(0.1, tr[1] - tr[0]), 0, 1);
+    if (R.length > 1) {
+      const pts = R.map(([lo, la]) => proy(lo, la, M)); let L = 0; const seg = []; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); L += d; }
+      let q = L * ease(u), last = pts[0]; g.save(); g.strokeStyle = RO; g.lineWidth = 6; g.setLineDash(p.discontinua ? [16, 12] : []); g.beginPath(); g.moveTo(...pts[0]);
+      for (let i = 1; i < pts.length && q > 0; i++) { const f = Math.min(1, q / seg[i - 1]); last = [lerp(pts[i - 1][0], pts[i][0], f), lerp(pts[i - 1][1], pts[i][1], f)]; g.lineTo(...last); q -= seg[i - 1]; }
+      g.stroke(); g.setLineDash([]); g.fillStyle = RO; g.beginPath(); g.arc(last[0], last[1], 11 + 3 * Math.sin(lt * 6), 0, 7); g.fill(); g.restore();
+    }
+    for (const e of p.puntos || []) {
+      if (lt < e.a) continue; const [x, y] = proy(e.lon, e.lat, M), k = easeOut((lt - e.a) / 0.4);
+      g.save(); g.fillStyle = e.rojo ? RO : BL; g.globalAlpha = k; g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill();
+      g.font = MAQ(VERT ? 34 : 36); g.textAlign = e.izq ? "right" : "left"; g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 10;
+      g.fillText(teclear(e.t, lt, e.a + 0.15, 24), x + (e.izq ? -20 : 20), y - 14); if (e.sub) { g.font = MAQ(26); g.fillStyle = GR; g.fillText(teclear(e.sub, lt, e.a + 0.6, 30), x + (e.izq ? -20 : 20), y + 22); }
+      g.restore();
+    }
+    if (p.titulo) { g.save(); g.font = MAQ(VERT ? 34 : 34); g.fillStyle = GR; g.fillText(teclear(p.titulo, lt, 0.2, 26), VERT ? 60 : 90, VERT ? 220 : 90); g.restore(); }
+  }
+  function objetos(p, lt) {
+    g.fillStyle = "#050505"; g.fillRect(0, 0, W, H);
+    const its = p.items, n = its.length, esp = VERT ? Math.min(W * 0.9 / Math.min(n, 2), 620) : Math.min(W * 0.84 / n, n === 1 ? 780 : n === 2 ? 640 : 520);
+    its.forEach((o, i) => {
+      const a = expo((lt - (o.a ?? i * 0.5)) / 0.35); if (a <= 0) return;
+      let cx, cy; if (VERT) { const fila = Math.floor(i / 2), col = i % 2, cols = Math.min(n - fila * 2, 2); cx = W / 2 + (col - (cols - 1) / 2) * esp; cy = H / 2 + (fila - (Math.ceil(n / 2) - 1) / 2) * esp * 1.05; } else { cx = W / 2 + (i - (n - 1) / 2) * esp; cy = H / 2 + 10; }
+      const gl = g.createRadialGradient(cx, cy, 10, cx, cy, esp * 0.6); gl.addColorStop(0, `rgba(190,120,60,${0.2 * a})`); gl.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = gl; g.fillRect(cx - esp, cy - esp, esp * 2, esp * 2);
+      const z = 1 + 0.06 * cl((lt - (o.a ?? i * 0.5)) / 4, 0, 1);
+      g.save(); g.globalAlpha = a; g.filter = "saturate(0.7) contrast(1.1)"; contain(IM[o.img], cx, cy + (1 - a) * 30, esp * 0.82 * z, esp * 0.82 * z); g.restore();
+      if (o.t) { g.save(); g.font = MAQ(32); g.fillStyle = BL; g.textAlign = "center"; g.fillText(teclear(o.t, lt, (o.a ?? i * 0.5) + 0.4, 24), cx, cy + esp * 0.52); g.restore(); }
+    });
+  }
+  function retratos(p, lt) {
+    g.fillStyle = "#070707"; g.fillRect(0, 0, W, H);
+    if (p.fondo) { g.save(); g.globalAlpha = 0.25; g.filter = "grayscale(1) blur(6px)"; cover(IM[p.fondo], 0, 0, W, H, 1.1, 0.5, 0.5); g.restore(); }
+    const its = p.items, n = its.length, cw = VERT ? 300 : (n === 1 ? 470 : n === 2 ? 420 : 360), ch = cw * 1.28, gap = VERT ? 40 : 70;
+    its.forEach((o, i) => {
+      const t0 = o.a ?? i * 0.6, a = expo((lt - t0) / 0.35); if (a <= 0) return;
+      let cx = W / 2 + (i - (n - 1) / 2) * (cw + gap), cy = H / 2 - 40;
+      if (VERT) { cx = W / 2 + ((i % 2) - (Math.min(n, 2) - 1) / 2) * (cw + gap); cy = H / 2 - 120 + Math.floor(i / 2) * (ch + 120) - (Math.ceil(n / 2) - 1) * (ch + 120) / 2; }
+      g.save(); g.translate(cx, cy + (1 - a) * 40); g.rotate((i % 2 ? 1 : -1) * 0.025); g.globalAlpha = a;
+      g.fillStyle = PAPEL; g.shadowColor = "rgba(0,0,0,0.8)"; g.shadowBlur = 30; g.fillRect(-cw / 2 - 14, -ch / 2 - 14, cw + 28, ch + 28); g.shadowBlur = 0;
+      g.save(); g.beginPath(); g.rect(-cw / 2, -ch / 2, cw, ch); g.clip(); g.filter = "grayscale(1) contrast(1.15) brightness(0.9)";
+      const img = IM[o.img]; if (img) { const f = o.f || [0.5, 0.3]; const s = Math.max(cw / img.width, ch / img.height) * (o.z || 1) * (1 + 0.04 * cl(lt - t0, 0, 3) / 3), iw = img.width * s, ih = img.height * s; g.drawImage(img, cl(-iw * f[0], cw / 2 - iw, -cw / 2), cl(-ih * f[1], ch / 2 - ih, -ch / 2), iw, ih); }
+      g.restore();
+      g.font = TIT(40); g.fillStyle = BL; g.textAlign = "center"; g.fillText(teclear(o.nombre || "", lt, t0 + 0.3, 26), 0, ch / 2 + 74);
+      if (o.sub) { g.font = MAQ(26); g.fillStyle = GR; g.fillText(teclear(o.sub, lt, t0 + 0.8, 30), 0, ch / 2 + 110); }
+      if (o.cruz && lt > o.cruz) { const k = easeOut((lt - o.cruz) / 0.5); g.strokeStyle = RO; g.lineWidth = 8; g.beginPath(); g.moveTo(-cw / 2, ch / 2); g.lineTo(-cw / 2 + cw * k, ch / 2 - ch * k); g.stroke(); }
+      g.restore();
+    });
+  }
+  function fecha(p, lt) {
+    g.fillStyle = "#060606"; g.fillRect(0, 0, W, H);
+    if (p.fondo) { g.save(); g.globalAlpha = 0.35; g.filter = "grayscale(0.6) brightness(0.6) blur(2px)"; cover(IM[p.fondo], 0, 0, W, H, 1.08 + lt * 0.01, 0.5, 0.5); g.restore(); }
+    const s = teclear(p.t, lt, 0.15, 14);
+    g.save(); g.textAlign = "center"; g.font = MAQ(VERT ? 96 : 130); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 18; g.fillText(s, W / 2, H / 2);
+    if (s.length < p.t.length && Math.floor(lt * 4) % 2 === 0) { const w = g.measureText(s).width; g.fillStyle = RO; g.fillRect(W / 2 + w / 2 + 8, H / 2 - 96, 8, 104); }
+    const a0 = 0.15 + p.t.length / 14 + 0.2;
+    if (p.sub && lt > a0) { g.font = MAQ(VERT ? 34 : 40); g.fillStyle = GR; g.fillText(teclear(p.sub, lt, a0, 26), W / 2, H / 2 + 86); const k = easeOut((lt - a0) / 0.6); g.fillStyle = RO; g.fillRect(W / 2 - 140 * k, H / 2 + 34, 280 * k, 6); }
+    g.restore();
+  }
+  function texto(p, lt) {
+    g.fillStyle = "#050505"; g.fillRect(0, 0, W, H);
+    if (p.fondo) { g.save(); g.globalAlpha = 0.34; g.filter = "grayscale(1) sepia(0.2) blur(2px) brightness(0.8)"; cover(IM[p.fondo], 0, 0, W, H, 1.1 + lt * 0.008, 0.5, 0.5); g.restore(); }
+    renderPalabras(p.palabras, lt, W / 2, H / 2, VERT ? 84 : 96, VERT ? W * 0.84 : W * 0.74);
+  }
+  function rotulo(o, lt) {   // titular encima de la imagen: se escribe al ritmo de la frase
+    const b = o.b != null ? 1 - easeOut((lt - o.b) / 0.4) : 1; if (lt < o.a || b <= 0) return;
+    const cps = o.cps || 20, t = teclear(o.t, lt, o.a, cps);
+    g.save(); g.globalAlpha = b; const tam = o.tam || (VERT ? 70 : 84); g.font = TIT(tam);
+    const x0 = o.x ?? (o.centro ? W / 2 : (VERT ? 70 : 130)), y = o.yf != null ? H * o.yf : (o.y ?? (VERT ? H * 0.72 : H - 175));
+    const full = g.measureText(o.t).width; let xx = o.centro ? x0 - full / 2 : x0;
+    // banda oscura detrás para que se lea sobre cualquier foto
+    const gr = g.createLinearGradient(0, y - tam * 1.6, 0, y + tam); gr.addColorStop(0, "rgba(0,0,0,0)"); gr.addColorStop(1, "rgba(0,0,0,0.55)"); g.fillStyle = gr; g.fillRect(0, y - tam * 1.6, W, tam * 2.8);
+    g.shadowColor = "rgba(0,0,0,0.95)"; g.shadowBlur = 22; let quedan = t.length;
+    for (const w of o.t.split(" ")) {
+      if (quedan <= 0) break; const v = w.slice(0, quedan), rojo = (o.rojo || []).includes(w);
+      g.font = rojo ? TIT(tam, "italic 800") : TIT(tam); g.fillStyle = rojo ? RO : BL; g.fillText(v, xx, y); xx += g.measureText(w + " ").width; quedan -= w.length + 1;
+    }
+    g.shadowBlur = 0; if (!o.centro) { const k = easeOut((lt - o.a) / 0.5); g.fillStyle = RO; g.fillRect(x0, y + 22, 130 * k, 6); }
+    if (o.sub) { const a2 = o.a + o.t.length / cps; g.font = MAQ(VERT ? 30 : 34); g.fillStyle = GR; const sw = g.measureText(o.sub).width; g.fillText(teclear(o.sub, lt, a2, 28), o.centro ? W / 2 - sw / 2 : x0, y + 72); }
+    g.restore();
+  }
+  function marca(p, lt, dur) {
+    g.fillStyle = "#040404"; g.fillRect(0, 0, W, H);
+    const cx = W / 2, cy = H / 2, r = VERT ? 150 : 170, a = easeOut((lt - 0.2) / 1.2);
+    // sol negro que aparece: corona de luz y disco oscuro
+    const cor = g.createRadialGradient(cx, cy - 60, r * 0.9, cx, cy - 60, r * 1.9); cor.addColorStop(0, `rgba(255,236,210,${0.85 * a})`); cor.addColorStop(0.25, `rgba(220,80,40,${0.35 * a})`); cor.addColorStop(1, "rgba(0,0,0,0)");
+    g.fillStyle = cor; g.fillRect(0, 0, W, H); g.fillStyle = "#050506"; g.beginPath(); g.arc(cx, cy - 60, r, 0, 7); g.fill();
+    const b = easeOut((lt - 1.0) / 0.8); g.save(); g.globalAlpha = b; g.textAlign = "center"; g.font = TIT(VERT ? 110 : 140, 800); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 20;
+    g.fillText(p.titulo || "OSCURNA", cx, cy + r + 90); g.shadowBlur = 0; g.font = MAQ(VERT ? 30 : 34); g.fillStyle = GR; g.fillText(teclear(p.sub || "CASOS REALES · LO QUE NADIE EXPLICÓ", lt, 1.6, 30), cx, cy + r + 150); g.restore();
+    const out = ease((lt - dur + 0.5) / 0.5); if (out > 0) { g.fillStyle = `rgba(0,0,0,${out})`; g.fillRect(0, 0, W, H); }
+  }
+  function acabado(t) {
+    const ph = (t * 0.07) % 1, fuga = Math.max(0, Math.sin(ph * Math.PI * 2)) ** 6 * 0.45;
+    if (fuga > 0.01) { const lx = (Math.floor(t * 0.07) % 2) ? W : 0, gr = g.createRadialGradient(lx, H * 0.4, 30, lx, H * 0.4, W * 0.55); gr.addColorStop(0, `rgba(255,120,50,${fuga})`); gr.addColorStop(0.4, `rgba(190,40,20,${fuga * 0.5})`); gr.addColorStop(1, "rgba(0,0,0,0)"); g.globalCompositeOperation = "screen"; g.fillStyle = gr; g.fillRect(0, 0, W, H); g.globalCompositeOperation = "source-over"; }
+    const f = Math.floor(t * 24); g.fillStyle = "rgba(236,230,218,0.5)";
+    for (let i = 0; i < 6; i++) { if (rnd(f * 13 + i) > 0.55) continue; const x = rnd(f * 7 + i * 3) * W, y = rnd(f * 11 + i * 5) * H, s = 1 + rnd(f + i) * 3; g.fillRect(x, y, s, s * (1 + rnd(i + f * 2) * 3)); }
+    g.globalAlpha = 0.11; g.globalCompositeOperation = "overlay"; g.drawImage(GRANO[f % GRANO.length], 0, 0, W, H); g.globalCompositeOperation = "source-over"; g.globalAlpha = 1;
+    const v = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.75); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, window.CINE ? "rgba(0,0,0,0.72)" : "rgba(0,0,0,0.6)"); g.fillStyle = v; g.fillRect(0, 0, W, H);
+  }
+
+  // ---------- texto cinético: solo las palabras clave, cada una entra en el instante en que se dice ----------
+  // estilos: s pequeña (sans), m media (sans), G grande cursiva roja (serif), N número gigante, b blanca grande serif
+  function kt(K, lt) {
+    const esc = W / 1920 * (VERT ? 1.35 : 1), T = { s: [SANS(84 * esc, 800), 1.12], m: [SANS(132 * esc, 900), 1.0], G: [TIT(190 * esc, "italic 800"), 1.05], b: [TIT(160 * esc, 800), 1.05], N: [SANS(400 * esc, 900), 0.95] };
+    const lineas = K.lineas, maxw = W * (VERT ? 0.9 : 0.82);
+    const med = lineas.map(L => { let w = 0, h = 0; for (const o of L) { g.font = T[o.s][0]; const m = g.measureText(o.w); o._w = m.width; w += m.width; h = Math.max(h, parseFloat(T[o.s][0].match(/([\d.]+)px/)[1]) * T[o.s][1]); } w += (L.length - 1) * 24 * esc; return [w, h]; });
+    const totalH = med.reduce((a, b) => a + b[1], 0), f = Math.min(1, maxw / Math.max(...med.map(x => x[0])));
+    let y = (K.y != null ? H * K.y : H / 2) - totalH * f / 2;
+    g.save(); g.textBaseline = "alphabetic";
+    lineas.forEach((L, j) => {
+      const [lw, lh] = med[j]; let x = K.izq ? W * 0.08 : W / 2 - lw * f / 2; y += lh * f;
+      for (const o of L) {
+        const e = expo((lt - o.a) / 0.28); if (e > 0) {
+          g.save(); g.font = T[o.s][0]; const ww = o._w * f, base = y - lh * f * 0.18;
+          g.beginPath(); g.rect(x - 20, y - lh * f * 1.05, ww + 60, lh * f * 1.25); g.clip();
+          g.translate(x, base + (1 - e) * lh * f * 0.9); g.scale(f, f);
+          g.fillStyle = (o.s === "G" || o.s === "N") ? RO : BL; g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 30; g.fillText(o.w, 0, 0);
+          if (o.s === "G" && e > 0.6) { const u = easeOut((lt - o.a - 0.2) / 0.35); g.shadowBlur = 0; g.fillRect(0, 18 * esc, o._w * u, 7 * esc); }
+          g.restore();
+        }
+        x += o._w * f + 24 * esc * f;
+      }
+    });
+    g.restore();
+  }
+  function enBuffer(cv, fn) { const g0 = g; g = cv.getContext("2d"); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none"; g.clearRect(0, 0, W, H); fn(); g = g0; }
+
+  // ================= gráficos de investigación (Zodiaco, 5-12): todo dibujado por código sobre material real =================
+  const ROV = "#ff2a1f";
+  function fondoOscuro() { g.fillStyle = "#0b0c0e"; g.fillRect(0, 0, W, H); g.save(); g.strokeStyle = "rgba(200,205,215,0.05)"; g.lineWidth = 1; const st = VERT ? 54 : 60; for (let x = 0; x < W; x += st) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); } for (let y = 0; y < H; y += st) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); } g.restore(); }
+  // mapa real (imagen) oscurecido, con pines y rutas trazadas: coordenadas en fracción de la imagen
+  function mapa2(p, lt, dur) {
+    const img = IM[p.img]; fondoOscuro(); if (!img) return;
+    const v = p.vista || [0.5, 0.5, 1.0], v2 = p.vista2 || v, u = eio(cl(lt / Math.max(1, dur), 0, 1));
+    const cx = lerp(v[0], v2[0], u), cy = lerp(v[1], v2[1], u), z = lerp(v[2], v2[2], u);
+    const s = Math.max(W / img.width, H / img.height) * z * (VERT ? 1.0 : 1.0), iw = img.width * s, ih = img.height * s;
+    const ox = W / 2 - cx * iw, oy = H / 2 - cy * ih, P = (x, y) => [ox + x * iw, oy + y * ih];
+    g.save(); g.filter = "grayscale(1) sepia(0.35) contrast(1.25) brightness(0.42)"; g.drawImage(img, ox, oy, iw, ih); g.restore();
+    const vg = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.2, W / 2, H / 2, Math.max(W, H) * 0.7); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,0.65)"); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+    for (const r of p.rutas || []) {
+      const k = eio(cl((lt - r.a) / (r.d || 1.2), 0, 1)); if (k <= 0) continue; const [x0, y0] = P(...r.de), [x1, y1] = P(...r.a2);
+      g.save(); g.strokeStyle = ROV; g.lineWidth = VERT ? 6 : 5; g.setLineDash([18, 12]); g.beginPath(); g.moveTo(x0, y0); g.lineTo(lerp(x0, x1, k), lerp(y0, y1, k)); g.stroke(); g.setLineDash([]);
+      if (r.t && k > 0.6) { g.font = MAQ(VERT ? 38 : 34); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 12; g.textAlign = "center"; g.fillText(teclear(r.t, lt, r.a + 0.6 * (r.d || 1.2), 30), (x0 + x1) / 2, (y0 + y1) / 2 - 18); }
+      g.restore();
+    }
+    for (const e of p.puntos || []) {
+      if (lt < e.a) continue; const [x, y] = P(e.x, e.y), k = easeOut((lt - e.a) / 0.35), pul = 1 + 0.25 * Math.max(0, Math.sin((lt - e.a) * 5)) * (lt - e.a < 1.6 ? 1 : 0);
+      g.save(); g.globalAlpha = k; g.strokeStyle = ROV; g.lineWidth = 3; g.beginPath(); g.arc(x, y, 26 * pul, 0, 7); g.stroke();
+      g.fillStyle = ROV; g.shadowColor = ROV; g.shadowBlur = 18; g.beginPath(); g.arc(x, y, 10, 0, 7); g.fill(); g.shadowBlur = 0;
+      const izq = e.izq, fs = VERT ? 44 : 40; g.font = SANS(fs, 900); g.textAlign = izq ? "right" : "left"; g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 14;
+      g.fillText(teclear(e.t.toUpperCase(), lt, e.a + 0.1, 30), x + (izq ? -40 : 40), y - 4);
+      if (e.sub) { g.font = MAQ(VERT ? 32 : 30); g.fillStyle = "#ffcfc8"; g.fillText(teclear(e.sub, lt, e.a + 0.45, 30), x + (izq ? -40 : 40), y + fs * 0.85); }
+      g.restore();
+    }
+    if (p.titulo) { g.save(); g.font = MAQ(VERT ? 34 : 32); g.fillStyle = GR; g.fillText(teclear(p.titulo, lt, 0.1, 30), VERT ? 60 : 80, VERT ? 210 : 80); g.fillStyle = ROV; g.fillRect(VERT ? 60 : 80, VERT ? 226 : 94, 90 * easeOut(lt / 0.6), 4); g.restore(); }
+  }
+  // ficha de expediente: foto real a la izquierda, datos que aparecen al decirse
+  function ficha(p, lt, dur) {
+    fondoOscuro(); const LL = VERT && window.LLENO, img = IM[p.img], cw = LL ? W * 0.92 : VERT ? W * 0.86 : W * 0.74, ch = LL ? H * 0.8 : VERT ? H * 0.62 : H * 0.7, x0 = (W - cw) / 2, y0 = (H - ch) / 2 + (VERT ? 40 : 0);
+    const k = easeOut(lt / 0.45); g.save(); g.globalAlpha = k; g.shadowColor = "rgba(0,0,0,0.9)"; g.shadowBlur = 50; g.fillStyle = "#16171a"; g.fillRect(x0, y0, cw, ch); g.shadowBlur = 0;
+    g.strokeStyle = "rgba(236,230,218,0.25)"; g.lineWidth = 2; g.strokeRect(x0 + 14, y0 + 14, cw - 28, ch - 28);
+    g.font = MAQ(VERT ? 30 : 28); g.fillStyle = GR; g.fillText(p.cab || "EXPEDIENTE · CASO ZODIACO", x0 + 40, y0 + 62); g.fillStyle = ROV; g.fillRect(x0 + 40, y0 + 76, 120, 4);
+    let tx = x0 + 40, ty = y0 + 130;
+    if (img) { const fh = VERT ? ch * 0.42 : ch - 190, fw = Math.min(fh * img.width / img.height, VERT ? cw - 80 : cw * 0.38), fh2 = fw * img.height / img.width;
+      g.save(); g.filter = "grayscale(1) contrast(1.15) brightness(0.95)"; g.drawImage(img, x0 + 40, y0 + 110, fw, Math.min(fh2, fh)); g.restore(); g.strokeStyle = "rgba(236,230,218,0.5)"; g.strokeRect(x0 + 40, y0 + 110, fw, Math.min(fh2, fh));
+      if (VERT) { ty = y0 + 140 + Math.min(fh2, fh); } else { tx = x0 + 80 + fw; } }
+    if (p.nombre) { let fs = LL ? 76 : VERT ? 58 : 66; g.font = SANS(fs, 900); while (fs > 34 && g.measureText(p.nombre.toUpperCase()).width > x0 + cw - 40 - tx) { fs -= 2; g.font = SANS(fs, 900); } g.fillStyle = BL; g.fillText(teclear(p.nombre.toUpperCase(), lt, 0.25, 34), tx, ty + 20); ty += VERT ? 90 : 100; }
+    const LH = LL ? 70 : VERT ? 62 : 64;
+    for (const L of p.lineas || []) { g.font = MAQ(LL ? 46 : 36); let fs2 = LL ? 46 : 36; while (fs2 > 28 && g.measureText(L.t).width > x0 + cw - 40 - tx) { fs2 -= 2; g.font = MAQ(fs2); }
+      if (lt < L.a) { ty += LH; continue; } g.fillStyle = L.rojo ? "#ff6a5f" : "#d9d2c2"; const t = teclear(L.t, lt, L.a, 40); g.fillText(t, tx, ty);
+      if (L.rojo) { const q = easeOut((lt - L.a - 0.3) / 0.5); g.fillStyle = ROV; g.fillRect(tx, ty + 12, g.measureText(L.t).width * q, 4); }
+      ty += LH; }
+    if (p.sello && lt > p.sello.a) { const q = easeOut((lt - p.sello.a) / 0.3); g.save(); g.translate(x0 + cw - (VERT ? 200 : 260), y0 + ch - 110); g.rotate(-0.12); g.scale(1.4 - 0.4 * q, 1.4 - 0.4 * q); g.globalAlpha = q * 0.9; g.strokeStyle = ROV; g.lineWidth = 6; g.font = SANS(VERT ? 44 : 46, 900); const sw = g.measureText(p.sello.t).width + 40; g.strokeRect(-sw / 2, -42, sw, 70); g.fillStyle = ROV; g.textAlign = "center"; g.fillText(p.sello.t, 0, 12); g.restore(); }
+    g.restore();
+  }
+  // línea de tiempo: fechas que se encienden al decirse
+  function crono(p, lt, dur) {
+    if (VERT && window.LLENO) return cronoV(p, lt, dur);
+    fondoOscuro(); const it = p.hitos || [], n = it.length, y = VERT ? H * 0.5 : H * 0.55, x0 = VERT ? 90 : 160, x1 = W - x0;
+    if (p.titulo) { g.font = MAQ(VERT ? 34 : 32); g.fillStyle = GR; g.fillText(teclear(p.titulo, lt, 0.1, 30), x0, VERT ? 260 : 150); }
+    const k = eio(cl(lt / 0.7, 0, 1)); g.strokeStyle = "rgba(236,230,218,0.5)"; g.lineWidth = 3; g.beginPath(); g.moveTo(x0, y); g.lineTo(lerp(x0, x1, k), y); g.stroke();
+    it.forEach((e, i) => { const x = n > 1 ? lerp(x0 + 40, x1 - 40, i / (n - 1)) : W / 2, on = lt >= e.a, q = on ? easeOut((lt - e.a) / 0.35) : 0, act = on && (i === n - 1 || lt < it[i + 1].a);
+      g.save(); g.fillStyle = on ? ROV : "rgba(236,230,218,0.35)"; g.beginPath(); g.arc(x, y, on ? 12 + 6 * q : 9, 0, 7); g.fill();
+      if (on) { g.globalAlpha = q; g.textAlign = "center"; g.font = SANS(VERT ? 46 : (act ? 54 : 44), 900); g.fillStyle = act ? BL : "#bdb6a8"; const up = i % 2 === 0 || VERT; g.fillText(e.fecha, x, up ? y - 44 : y + 76);
+        if (e.t) { g.font = MAQ(VERT ? 28 : 28); g.fillStyle = act ? "#ffcfc8" : GR; const lines = e.t.split("|"); lines.forEach((l, j) => g.fillText(l, x, (up ? y + 60 : y + 120) + j * 34)); } }
+      g.restore(); });
+  }
+  function cronoV(p, lt, dur) {
+    fondoOscuro(); const it = p.hitos || [], n = it.length, x = W * 0.14, ya = H * 0.2, yb = H * 0.86;
+    if (p.titulo) { g.font = MAQ(44); g.fillStyle = GR; g.fillText(teclear(p.titulo, lt, 0.1, 30), x - 40, H * 0.15); }
+    const k = eio(cl(lt / 0.7, 0, 1)); g.strokeStyle = "rgba(236,230,218,0.5)"; g.lineWidth = 4; g.beginPath(); g.moveTo(x, ya); g.lineTo(x, lerp(ya, yb, k)); g.stroke();
+    it.forEach((e, i) => { const y = n > 1 ? lerp(ya + 50, yb - 120, i / (n - 1)) : (ya + yb) / 2, on = lt >= e.a, q = on ? easeOut((lt - e.a) / 0.35) : 0, act = on && (i === n - 1 || lt < it[i + 1].a);
+      g.save(); g.fillStyle = on ? ROV : "rgba(236,230,218,0.35)"; g.beginPath(); g.arc(x, y, on ? 16 + 8 * q : 12, 0, 7); g.fill();
+      if (on) { g.globalAlpha = q; g.font = SANS(act ? 78 : 64, 900); g.fillStyle = act ? BL : "#bdb6a8"; g.fillText(e.fecha, x + 60, y + 24);
+        if (e.t) { g.font = MAQ(40); g.fillStyle = act ? "#ffcfc8" : GR; e.t.split("|").forEach((l, j) => g.fillText(l, x + 62, y + 80 + j * 48)); } }
+      g.restore(); });
+  }
+  // llamada: onda de audio al ritmo de la voz real (tiempos de las palabras) sobre un documento o foto real
+  function llamada(p, lt, dur) {
+    const img = IM[p.img]; fondoOscuro();
+    if (img) { g.save(); g.filter = "grayscale(1) sepia(0.3) brightness(0.32) contrast(1.2)"; cover(img, 0, 0, W, H, 1.08, 0.5, 0.5); g.restore(); }
+    const hablando = (p.voz || []).some(([a, b]) => lt >= a - 0.03 && lt <= b + 0.05), N = VERT ? 46 : 84, bw = (VERT ? W * 0.8 : W * 0.62) / N, cx = W / 2, cy = H * (VERT ? 0.52 : 0.55);
+    g.save(); for (let i = 0; i < N; i++) { const fx = i / (N - 1), env = Math.sin(Math.PI * fx), nz = 0.35 + 0.65 * Math.abs(Math.sin(lt * 17.3 + i * 1.7) * Math.cos(lt * 9.1 + i * 0.6));
+      const a = (hablando ? env * nz : env * 0.05) * (VERT ? 260 : 220); g.fillStyle = i % 7 === 0 ? ROV : "rgba(236,230,218,0.85)"; g.fillRect(cx - N * bw / 2 + i * bw + bw * 0.2, cy - a / 2 - 2, bw * 0.6, a + 4); }
+    g.restore();
+    g.save(); g.textAlign = "center"; g.font = SANS(VERT ? 42 : 44, 900); g.fillStyle = BL; g.shadowColor = "#000"; g.shadowBlur = 12; g.fillText(teclear(p.t || "", lt, 0.15, 30), cx, cy - (VERT ? 230 : 190));
+    if (p.sub) { g.font = MAQ(VERT ? 30 : 30); g.fillStyle = "#ffcfc8"; g.fillText(teclear(p.sub, lt, 0.5, 30), cx, cy - (VERT ? 180 : 140)); }
+    const parp = Math.floor(lt * 2) % 2 === 0; g.fillStyle = parp ? ROV : "rgba(255,42,31,0.3)"; g.beginPath(); g.arc(cx - (VERT ? 210 : 240), cy + (VERT ? 200 : 170), 10, 0, 7); g.fill();
+    g.font = MAQ(VERT ? 28 : 28); g.fillStyle = GR; g.textAlign = "left"; g.fillText("GRABACIÓN NO CONSERVADA · RECREACIÓN GRÁFICA", cx - (VERT ? 190 : 220), cy + (VERT ? 210 : 180)); g.restore();
+  }
+
+  function camara(p, lt, dur, fn) {
+    if (!window.CINE || !["foto", "escena", "copia", "fecha"].includes(p.tipo)) return fn();
+    const u = eio(cl((lt + 0.15) / (dur + 0.45), 0, 1)), h = Math.abs(Math.sin((p.t0 || 0) * 12.9898) * 43758.5453) % 1;
+    const dx = (h < 0.5 ? 1 : -1) * W * 0.014 * (u - 0.5), dy = (h % 0.25 < 0.125 ? 1 : -1) * H * 0.008 * (u - 0.5), s = 1.0 + 0.055 * u;
+    g.save(); g.translate(W / 2 + dx, H / 2 + dy); g.scale(s, s); g.translate(-W / 2, -H / 2); fn(); g.restore();
+  }
+  function plano(p, lt, dur) {
+    const dib = () => ({ foto, escena, objetos, retratos, fecha, texto, marca, doc, mapa, copia, mapa2, ficha, crono, llamada })[p.tipo](p, lt, dur);
+    const base = () => { camara(p, lt, dur, dib); for (const o of p.rotulos || []) rotulo(o, lt); };
+    if (p.kt && p.kt.lineas.length) {
+      const a0 = Math.min(...p.kt.lineas.flat().map(o => o.a)), k = expo((lt - a0 + 0.05) / 0.3);
+      if (k > 0) { enBuffer(B3, base); g.save(); g.filter = `blur(${(5 * k).toFixed(1)}px) brightness(${(1 - 0.42 * k).toFixed(3)})`; g.drawImage(B3, 0, 0); g.restore(); kt(p.kt, lt); return; }
+    }
+    base();
+  }
+
+  // transiciones: corte (con «pop» de entrada), empuje vertical, barrido rojo, círculo que se abre, desenfoque
+  window.frame = function (t) {
+    const P = window.PLAN; let i = P.findIndex(p => t >= p.t0 && t < p.t1); if (i < 0) i = P.length - 1;
+    const p = P[i], lt = t - p.t0, dur = p.t1 - p.t0, tr = i > 0 ? (p.tr || "corte") : "corte", prev = P[i - 1];
+    const D = { empuje: 0.3, barrido: 0.42, circulo: 0.34, desenfoque: 0.24, corte: 0.22, fundido: 0.3 }[tr] || 0.22, e = cl(lt / D, 0, 1);
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none";
+    if (tr === "corte" || !prev || e >= 1 || prev.tipo === "marca") {
+      const pop = 1;   // corte seco: sin «golpe» de escala al entrar (al usuario le parecía una transición)
+      if (pop > 1.0005) { enBuffer(B1, () => plano(p, lt, dur)); g.save(); g.translate(W / 2, H / 2); g.scale(pop, pop); g.translate(-W / 2, -H / 2); g.drawImage(B1, 0, 0); g.restore(); }
+      else plano(p, lt, dur);
+    } else {
+      const lp = t - prev.t0, dp = prev.t1 - prev.t0;
+      enBuffer(B1, () => plano(prev, lp, dp)); enBuffer(B2, () => plano(p, lt, dur));
+      if (tr === "empuje") {
+        const k = eio(e), dy = H * k, bl = Math.sin(Math.PI * k) * 18;
+        g.save(); g.filter = `blur(${bl.toFixed(1)}px)`; g.drawImage(B1, 0, -dy); g.drawImage(B2, 0, H - dy); g.restore();
+      } else if (tr === "barrido") {
+        const k = eio(e), px = lerp(-W * 0.45, W * 1.05, k), bw = W * 0.4;
+        g.drawImage(B1, 0, 0); g.save(); g.beginPath(); g.rect(0, 0, Math.max(0, px), H); g.clip(); g.drawImage(B2, 0, 0); g.restore();
+        g.fillStyle = RO; g.fillRect(px, 0, bw, H); g.fillStyle = "#7a130d"; g.fillRect(px + bw * 0.86, 0, bw * 0.14, H);
+      } else if (tr === "circulo") {
+        const k = expo(e), r = k * Math.hypot(W, H) * 0.56;
+        g.drawImage(B1, 0, 0); g.save(); g.beginPath(); g.arc(W / 2, H / 2, r, 0, 7); g.clip(); g.drawImage(B2, 0, 0); g.restore();
+        if (k < 0.98) { g.strokeStyle = RO; g.lineWidth = 10 * (1 - k) + 2; g.beginPath(); g.arc(W / 2, H / 2, r, 0, 7); g.stroke(); }
+      } else if (tr === "fundido") {
+        g.drawImage(B1, 0, 0); g.save(); g.globalAlpha = eio(e); g.drawImage(B2, 0, 0); g.restore();
+      } else {
+        g.save(); g.filter = `blur(${(16 * e).toFixed(1)}px)`; g.globalAlpha = 1 - e; g.drawImage(B1, 0, 0); g.restore();
+        g.save(); g.filter = `blur(${(16 * (1 - e)).toFixed(1)}px)`; g.globalAlpha = e; g.drawImage(B2, 0, 0); g.restore();
+      }
+    }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = "none"; acabado(t);
+    if (window.SUBS && !["marca", "fecha"].includes(p.tipo)) subtitulos(t);
+    if (window.CAB && !["marca", "mapa"].includes(p.tipo)) cabecera(t);
+  };
+  function subtitulos(t) {
+    const S = window.SUBS, c = S.find(c => t >= c.a - 0.05 && t < c.b + 0.25); if (!c) return;
+    const tam = Math.round(W * 0.06), y = H * (window.SUBS_Y || 0.7);
+    g.save(); g.font = SANS(tam, 900); g.textAlign = "left"; g.lineJoin = "round";
+    const sp = g.measureText(" ").width, anch = c.ws.map(o => g.measureText(o.w).width);
+    const lineas = [[]]; let w = 0; c.ws.forEach((o, i) => { if (w + anch[i] > W * 0.86 && lineas[lineas.length - 1].length) { lineas.push([]); w = 0; } lineas[lineas.length - 1].push(i); w += anch[i] + sp; });
+    const ent = expo((t - c.a + 0.05) / 0.18);
+    lineas.forEach((L, j) => {
+      const tw = L.reduce((a, i) => a + anch[i] + sp, -sp); let x = W / 2 - tw / 2; const yy = y + j * tam * 1.18 + (1 - ent) * 20;
+      L.forEach(i => { const o = c.ws[i], activa = t >= o.a && t < o.b + 0.08;
+        g.globalAlpha = ent; g.lineWidth = tam * 0.16; g.strokeStyle = "rgba(0,0,0,0.92)"; g.strokeText(o.w, x, yy);
+        g.fillStyle = activa ? RO : (t >= o.a ? BL : "rgba(236,230,218,0.82)"); g.fillText(o.w, x, yy); x += anch[i] + sp; });
+    });
+    g.restore();
+  }
+  function cabecera(t) {
+    const C0 = window.CAB, k = 1;
+    if (C0.d) { g.save(); g.textAlign = "center"; g.font = MAQ(Math.round(W * 0.036)); g.fillStyle = "rgba(240,234,222,0.85)"; g.shadowColor = "#000"; g.shadowBlur = 14; g.fillText(C0.p, W / 2, H * 0.065); g.restore(); return; }
+    g.save(); g.textAlign = "center"; g.font = MAQ(Math.round(W * 0.03)); g.fillStyle = "rgba(236,230,218,0.9)"; g.shadowColor = "#000"; g.shadowBlur = 12;
+    const y = H * 0.115; g.fillText(C0.t, W / 2, y);
+    g.shadowBlur = 0; g.font = SANS(Math.round(W * 0.034), 900); const pw = g.measureText(C0.p).width + 34;
+    g.fillStyle = RO; g.fillRect(W / 2 - pw / 2, y + 18, pw, W * 0.05); g.fillStyle = BL; g.fillText(C0.p, W / 2, y + 18 + W * 0.038);
+    g.restore();
+  }
+  window.iniciar = async function (w, h) {
+    W = w; H = h; VERT = h > w; C = document.getElementById("c"); C.width = W; C.height = H; g = C.getContext("2d"); OFF = document.createElement("canvas"); OFF.width = W; OFF.height = H; og = OFF.getContext("2d"); [B1, B2, B3] = [0, 1, 2].map(() => { const c = document.createElement("canvas"); c.width = W; c.height = H; return c; });
+    for (let k = 0; k < 6; k++) { const c = document.createElement("canvas"); c.width = W / 2; c.height = H / 2; const q = c.getContext("2d"), d = q.createImageData(c.width, c.height); for (let i = 0; i < d.data.length; i += 4) { const v = 128 + (Math.random() - 0.5) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } q.putImageData(d, 0, 0); GRANO.push(c); }
+    const srcs = new Set(); for (const p of window.PLAN) { for (const k of ["img", "fondo"]) if (p[k]) srcs.add(p[k]); for (const o of p.items || []) if (o.img) srcs.add(o.img); }
+    await Promise.all([...srcs].map(async s => { IM[s] = await cargar(window.BASE + s); }));
+    await document.fonts.load("700 90px Tit"); await document.fonts.load("italic 800 90px Tit"); await document.fonts.load("40px Maq"); await document.fonts.load("900 90px Sans"); await document.fonts.load("800 90px Sans");
+    window.frame(0); window.done = true;
+  };
+})();
