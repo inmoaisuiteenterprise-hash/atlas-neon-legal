@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.58,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "texto": "Llamó a la policía para presumir de lo que había hecho. Y no fue la última vez.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 6.08,
+  "b": 11.74,
+  "acierto": 1.0,
+  "parecido": 0.943,
+  "texto": "Llevaba una capucha negra, unas gafas sobre los ojos… y su símbolo en el pecho.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 12.24,
+  "b": 18.64,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "Llamó en directo a la televisión. Pidió hablar con un abogado. Y nadie apareció en la cita.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 19.14,
+  "b": 25.75,
+  "acierto": 0.81,
+  "parecido": 0.944,
+  "texto": "Durante cincuenta y un años nadie pudo leer este mensaje. Hasta que tres aficionados lo consiguieron.",
+  "pausa": 0.5
+ }
+]
