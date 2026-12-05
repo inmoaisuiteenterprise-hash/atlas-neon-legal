@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Él se aseguró de que nadie lo encontrara.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A otros tres hombres tardaron treinta y tres años en encontrarlos: despegaron en globo hacia el Polo Norte en mil ochocientos noventa y siete… y dejaron un carrete de fotos sin revelar.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Lo que mostraban esas fotos te lo cuento en este vídeo.",
+   "pausa": 0.5
+  }
+ ]
+}
