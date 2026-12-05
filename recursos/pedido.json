@@ -1,58 +1,122 @@
 [
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Berryessa_in_the_morning_%287065567383%29.jpg?width=1600",
-    "nombre": "z_berryessa_niebla.jpg",
-    "origen": "Lake Berryessa in the morning (7065567383).jpg",
-    "licencia": "CC BY-SA 2.0",
-    "autor": "Bureau of  Reclamation"
-  },
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Berryessa_-_Eric_Statzer.jpg?width=1600",
-    "nombre": "z_berryessa2.jpg",
-    "origen": "Lake Berryessa - Eric Statzer.jpg",
-    "licencia": "CC BY-SA 4.0",
-    "autor": "Eric Statzer"
-  },
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/05694-Benicia-1905-Blick_auf_Benicia%2C_Cal.-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg?width=1600",
-    "nombre": "z_benicia_1905.jpg",
-    "origen": "05694-Benicia-1905-Blick auf Benicia, Cal.-Brück & Sohn Kunstverlag.jpg",
-    "licencia": "CC0",
-    "autor": "Brück & Sohn Kunstverlag Meißen"
-  },
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_from_Twin_Peaks%2C_1969_-_Flickr_-_PhillipC.jpg?width=1600",
-    "nombre": "z_sf_1969.jpg",
-    "origen": "San Francisco from Twin Peaks, 1969 - Flickr - PhillipC.jpg",
-    "licencia": "CC BY 2.0",
-    "autor": "Phillip Capper from Wellington, New Zeal"
-  },
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_High_Rises_1969.jpg?width=1600",
-    "nombre": "z_sf_1969b.jpg",
-    "origen": "San Francisco High Rises 1969.jpg",
-    "licencia": "CC BY 2.0",
-    "autor": "John VanderHaagen"
-  },
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melvin_Belli_1967.jpg?width=1600",
-    "nombre": "z_belli.jpg",
-    "origen": "Melvin Belli 1967.jpg",
-    "licencia": "Public domain",
-    "autor": "Unknown authorUnknown author"
-  },
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Photograph_of_the_West_Front_of_the_New_Chronicle_Building_Showing_Damage_by_the_San_Francisco_Earthquake_of_1906%2C_1906_%286647441421%29.jpg?width=1600",
-    "nombre": "z_chronicle_edificio.jpg",
-    "origen": "Photograph of the West Front of the New Chronicle Building Showing Damage by the San Francisco Earthquake of 1906, 1906 (6647441421).jpg",
-    "licencia": "No restrictions",
-    "autor": "The U.S. National Archives"
-  },
-  {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Normal_5ab_-_San_Francisco_Chronicle_letter_November_9_1969_Page_2.jpg?width=1600",
-    "nombre": "z_carta_nov69_p1.jpg",
-    "origen": "Normal 5ab - San Francisco Chronicle letter November 9 1969 Page 2.jpg",
-    "licencia": "Public domain",
-    "autor": "Zodiac Killer"
-  }
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AZodiac+Killer+letters&gcmlimit=200&gcmtype=file&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y01.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AZodiac+Killer+ciphers&gcmlimit=200&gcmtype=file&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y02.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AZodiac+Killer&gcmlimit=200&gcmtype=file&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y03.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Zodiac+cipher+340&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y04.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Zodiac+Killer+1969&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y05.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Blue+Rock+Springs+Vallejo&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y06.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+California+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y07.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+California&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y08.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Arthur+Leigh+Allen&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y09.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=pay+phone+booth+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y10.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=police+car+1969+California&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y11.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+street+1969&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y12.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Yellow+Cab+San+Francisco+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y13.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=typewriter+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y14.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=newspaper+printing+press+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y15.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Modesto+California+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y16.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Napa+County+California&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y17.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Washington+Street+Cherry+Street+San+Francisco&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y18.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=cryptography+cipher+wheel&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y19.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Examiner+1969&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y20.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+Times-Herald&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y21.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=television+studio+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y22.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Police+Department+1960s&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y23.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Interstate+5+California+night&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "y24.json",
+  "licencia": "metadatos"
+ }
 ]
