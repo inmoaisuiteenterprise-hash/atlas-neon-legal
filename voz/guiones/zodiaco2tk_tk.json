@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Llamó a la policía para presumir de lo que había hecho. Y no fue la última vez.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Llevaba una capucha negra, unas gafas sobre los ojos… y su símbolo en el pecho.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Llamó en directo a la televisión. Pidió hablar con un abogado. Y nadie apareció en la cita.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Durante cincuenta y un años nadie pudo leer este mensaje. Hasta que tres aficionados lo consiguieron.",
+   "pausa": 0.5
+  }
+ ]
+}
