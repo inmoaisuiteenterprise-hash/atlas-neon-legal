@@ -1,102 +1,149 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Patterson+California&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x01.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/11th_and_Central_Tracy_California_14-May-2006.jpg",
+  "nombre": "z_tracy_centro.jpg",
+  "origen": "11th and Central Tracy California 14-May-2006.jpg",
+  "licencia": "Public domain",
+  "autor": "Michael Patrick"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Tracy+California&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x02.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tracy_aerial.jpg?width=1800",
+  "nombre": "z_tracy_aereo.jpg",
+  "origen": "Tracy aerial.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Dicklyon"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Modesto+California+downtown&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x03.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Modesto.png",
+  "nombre": "z_modesto.jpg",
+  "origen": "Downtown Modesto.png",
+  "licencia": "Public domain",
+  "autor": "City of Modesto"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=California+State+Route+132&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x04.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coulterville%2C_California_State_Route_132%2C_2024-07_CN-01.jpg?width=1800",
+  "nombre": "z_carretera_132.jpg",
+  "origen": "Coulterville, California State Route 132, 2024-07 CN-01.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Steffen Schmitz (more photos)"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Blue+Rock+Springs&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x05.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cablecar_tracks_in_San_Francisco%2C_1970.jpg",
+  "nombre": "z_sf_1970_cable.jpg",
+  "origen": "Cablecar tracks in San Francisco, 1970.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "GeorgeLouis"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Lake+Herman&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x06.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moved%2C_Filmore_district_1%2C_San_Francisco%2C_USA%2C_1970.jpg?width=1800",
+  "nombre": "z_sf_1970_fillmore.jpg",
+  "origen": "Moved, Filmore district 1, San Francisco, USA, 1970.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Hartmut Schmidt Heidelberg "
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Daly+City+1960s&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x07.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_foot_sunken_into_the_sand%2C_San_Francisco_beach%2C_1970.jpg?width=1800",
+  "nombre": "z_sf_1970_playa.jpg",
+  "origen": "One foot sunken into the sand, San Francisco beach, 1970.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Hartmut Schmidt Heidelberg"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Presidio+of+San+Francisco+forest&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x08.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tear_sheets_from_San_Francisco_newspaper_1970%27s.jpg?width=1800",
+  "nombre": "z_periodicos_sf.jpg",
+  "origen": "Tear sheets from San Francisco newspaper 1970's.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Nancy Wong"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+1970&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x09.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Law_%26_Order_6c_1968_issue_U.S._stamp.jpg",
+  "nombre": "z_sello_1968.jpg",
+  "origen": "Law & Order 6c 1968 issue U.S. stamp.jpg",
+  "licencia": "Public domain",
+  "autor": "Bureau of Engraving and Printing. Designed by Edward Vebell."
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=United+States+6+cent+stamp+1968&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x10.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_McHenry_Flag_-_Historic_Flag_Series_-_6c_1968_issue_U.S._stamp.jpg",
+  "nombre": "z_sello_1968b.jpg",
+  "origen": "Fort McHenry Flag - Historic Flag Series - 6c 1968 issue U.S. stamp.jpg",
+  "licencia": "Public domain",
+  "autor": "Bureau of Engraving and Printing."
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=FBI+J.+Edgar+Hoover+Building&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x11.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_sequencing.jpg?width=1800",
+  "nombre": "z_adn.jpg",
+  "origen": "DNA sequencing.jpg",
+  "licencia": "Public domain",
+  "autor": "Linda Bartlett (Photographer)"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=DNA+sequencing+laboratory&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x12.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armed_Forces_DNA_Identification_Laboratory_analysts_2018.jpg",
+  "nombre": "z_adn_lab.jpg",
+  "origen": "Armed Forces DNA Identification Laboratory analysts 2018.jpg",
+  "licencia": "Public domain",
+  "autor": "Air Force Staff Sgt. Nicole Leidholm, photographer"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Riverside+California+police&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x13.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J._Edgar_Hoover_Building.png",
+  "nombre": "z_fbi_edificio.jpg",
+  "origen": "J. Edgar Hoover Building.png",
+  "licencia": "Public domain",
+  "autor": "FBI"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=University+of+Melbourne&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x14.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/850bryant.jpg",
+  "nombre": "z_sfpd_850bryant.jpg",
+  "origen": "850bryant.jpg",
+  "licencia": "Public domain",
+  "autor": "Oliverlives at English Wikipedia"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Hall+of+Justice&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x15.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_Hall_of_Justice_2017.jpg?width=1800",
+  "nombre": "z_sf_hall_justicia.jpg",
+  "origen": "San Francisco Hall of Justice 2017.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Dllu"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Napa+California+1960s&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x16.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Quad_lawn_University_of_Melbourne_2018.jpg?width=1800",
+  "nombre": "z_melbourne.jpg",
+  "origen": "Old Quad lawn University of Melbourne 2018.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Gracchus250"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+1960s&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x17.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Left_palm_print_-_1.JPG?width=1800",
+  "nombre": "z_huella_palma.jpg",
+  "origen": "Left palm print - 1.JPG",
+  "licencia": "CC BY-SA 2.5 ar",
+  "autor": "Metrónomo"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+cable+car+1969&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x18.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_Bell_telephone_booth.jpg?width=1800",
+  "nombre": "z_cabina.jpg",
+  "origen": "Pacific Bell telephone booth.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Runner1928"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=fingerprint+palm+print&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x19.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_pay_telephone%2C_Imperial_County%2C_California_-_panoramio.jpg?width=1800",
+  "nombre": "z_telefono_viejo.jpg",
+  "origen": "Old pay telephone, Imperial County, California - panoramio.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "redrockerfan"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=telephone+booth+California&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "x20.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Telephone_Booth_Klamath_California.jpg",
+  "nombre": "z_cabina2.jpg",
+  "origen": "Telephone Booth Klamath California.jpg",
+  "licencia": "Public domain",
+  "autor": "Ellin Beltz"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Daniel_Boone_%28SSBN-629%29_at_Mare_Island_Navy_Yard_1964.jpg?width=1800",
+  "nombre": "z_mare_island_1964.jpg",
+  "origen": "USS Daniel Boone (SSBN-629) at Mare Island Navy Yard 1964.jpg",
+  "licencia": "Public domain",
+  "autor": "U.S. Navy Photo No. 62581"
  }
 ]
