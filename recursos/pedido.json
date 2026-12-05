@@ -1,58 +1,152 @@
 [
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Island_-_Norwegian_landing_team_%281930%29.png",
-  "nombre": "e_01.png",
-  "origen": "Victoria Island - Norwegian landing team (1930).png",
-  "licencia": "Public domain",
-  "autor": "autor desconocido"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9e+1897+balloon&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q01.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahlmannexpeditionen_1931-_Monument_till_minne_av_Andr%C3%A9e_p%C3%A5_vit%C3%B6n-_DIG136275.tif?width=2200",
-  "nombre": "e_02.jpg",
-  "origen": "Ahlmannexpeditionen 1931- Monument till minne av Andrée på vitön- DIG136275.tif",
-  "licencia": "Public domain",
-  "autor": "Ahlmannexpeditionen 1931"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9es+polarexpedition&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q02.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%96rnens_aff%C3%A4rd_11_juli_1897.jpg",
-  "nombre": "e_05.jpg",
-  "origen": "Örnens affärd 11 juli 1897.jpg",
-  "licencia": "CC BY-SA 4.0",
-  "autor": "autor desconocido"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9eexpeditionen&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q03.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgohamna_-_img_30501.jpg",
-  "nombre": "e_06.jpg",
-  "origen": "Virgohamna - img 30501.jpg",
-  "licencia": "CC BY-SA 4.0",
-  "autor": "Pmau"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vit%C3%B6n+1930&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q04.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgohamna_-_img_30504.jpg",
-  "nombre": "e_07.jpg",
-  "origen": "Virgohamna - img 30504.jpg",
-  "licencia": "CC BY-SA 4.0",
-  "autor": "Pmau"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Dansk%C3%B8ya+Virgohamna&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q05.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgohamna_-_img_30500.jpg",
-  "nombre": "e_08.jpg",
-  "origen": "Virgohamna - img 30500.jpg",
-  "licencia": "CC BY-SA 4.0",
-  "autor": "Pmau"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Fram+Nansen+ice+1894&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q06.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandp%C3%A5se_fr%C3%A5n_Andr%C3%A9es_ballong_-_Sj%C3%B6fartsmuseet_Akvariet_-_SMG2578.jpg?width=2000",
-  "nombre": "e_10.jpg",
-  "origen": "Sandpåse från Andrées ballong - Sjöfartsmuseet Akvariet - SMG2578.jpg",
-  "licencia": "CC BY 4.0",
-  "autor": "Sjöfartsmuseet Akvariet"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Jeannette+expedition+1881&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q07.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S_A_Andr%C3%A9es_Polarexpedition_1897.png",
-  "nombre": "e_11.png",
-  "origen": "S A Andrées Polarexpedition 1897.png",
-  "licencia": "Public domain",
-  "autor": "autor desconocido"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Alfred+Nobel+portrait&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q08.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Oscar+II+of+Sweden+portrait&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q09.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Jules+Verne+portrait&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q10.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Cinq+semaines+en+ballon+illustration&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q11.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Henri+Lachambre&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q12.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Svensksund+1930&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q13.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9e+Stockholm+1930&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q14.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9e+grave+Norra+begravningsplatsen&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q15.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Trichinella+spiralis&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q16.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Primus+stove&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q17.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Gunnar+Horn+geolog&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q18.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Bratvaag&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q19.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=carrier+pigeon&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q20.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kvit%C3%B8ya&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q21.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=pack+ice+Arctic+19th+century+photograph&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q22.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Spitsbergen+1896&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q23.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nils+Ekholm+meteorolog&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q24.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Svea+ballong+Andr%C3%A9e+1893&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q25.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Patent-+och+registreringsverket&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q26.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kungliga+Vetenskapsakademien+1890s&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q27.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Anna+Charlier&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q28.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Strindberg+Nils+Andr%C3%A9e&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q29.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nordenski%C3%B6ld+Vega+ice&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "q30.json",
+  "licencia": "metadatos"
  }
 ]
