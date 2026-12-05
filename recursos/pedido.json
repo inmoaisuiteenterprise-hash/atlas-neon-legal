@@ -1,37 +1,62 @@
 [
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primus_Stove%2C_Lockheed_Sirius_%22Tingmissartoq%22%2C_Lindbergh_-_DPLA_-_e573df8697baac322ffe7801a0739f72_%28page_9%29.jpg",
-  "nombre": "n_47.jpg",
-  "origen": "Primus Stove, Lockheed Sirius \"Tingmissartoq\", Lindbergh - DPLA - e573df8697baac322ffe7801a0739f72 (page 9).jpg",
-  "licencia": "CC0",
-  "autor": ""
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=D.+B.+Cooper+sketch&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b1.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pigeon_Messengers_%28Harper%27s_Engraving%29.png?width=2200",
-  "nombre": "n_48.jpg",
-  "origen": "Pigeon Messengers (Harper's Engraving).png",
-  "licencia": "Public domain",
-  "autor": ""
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=time+traveller+1941+Gold+Bridge&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b2.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nils.Ekholm.png?width=2200",
-  "nombre": "n_50.jpg",
-  "origen": "Nils.Ekholm.png",
-  "licencia": "Public domain",
-  "autor": ""
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Somerton+Man&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b3.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salomon_August_Andr%C3%A9e_-_Ingenieur%2C_Polarforscher%2C_Nils_Strindberg_-_Physiker%2C_Fotograf_und_Nils_Gustaf_Ekholm_-_Meteorologe%2C_Inventarnummer_58137.jpg",
-  "nombre": "n_51.jpg",
-  "origen": "Salomon August Andrée - Ingenieur, Polarforscher, Nils Strindberg - Physiker, Fotograf und Nils Gustaf Ekholm - Meteorologe, Inventarnummer 58137.jpg",
-  "licencia": "CC BY 4.0",
-  "autor": ""
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Voynich+manuscript&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b4.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreeexpedition.png?width=2200",
-  "nombre": "n_52.jpg",
-  "origen": "Andreeexpedition.png",
-  "licencia": "CC BY-SA 3.0",
-  "autor": ""
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Mary+Celeste&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b5.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Amelia+Earhart+Electra&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b6.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Zodiac+cipher&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b7.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Dyatlov+Pass+tent&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b8.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Flannan+Isles+lighthouse&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b9.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=John+Titor&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b10.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Tamam+Shud&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b11.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Roanoke+Croatoan&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json",
+  "nombre": "b12.json",
+  "licencia": "metadatos"
  }
 ]
