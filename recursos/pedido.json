@@ -1,107 +1,67 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AZodiac_killer",
-  "nombre": "cat_Zodiac_killer.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|size|extmetadata&titles=File%3ADarlene%20Ferrin%20Zodiac%20Killer%20Ventura%20County%20Star%2019%20October%201969.jpg%7CFile%3AD.A.F.B.LJ.Lake%20Herman%20Road%201968%20A.jpg%7CFile%3ADAVETOSCHI.jpg%7CFile%3AMelvin%20Belli%201967.jpg%7CFile%3AZodiac-MelvinBelli.jpg%7CFile%3AZodiac%20Paul%20Stine%20Washington%20and%20Cherry%20Presidio%20Heights%20October%2011%201969.jpg%7CFile%3ALake%20Berryessa%20Sketch%20of%20the%20Zodiac%20Killer%20as%20described%20by%203%20coeds%20sunbathing%20that%20day.jpg%7CFile%3ALake%20Berryessa%20Napa%20Valley.jpg%7CFile%3ADoor%20of%20Bryan%20Hartnell%27s%20car.jpg%7CFile%3AZodiac-Killer.jpg%7CFile%3AZod-Vallejo.jpg",
+  "nombre": "info.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AZodiac_killer_%28FBI_documents%29",
-  "nombre": "cat_Zodiac_killer_(FBI_documents).json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=100&cmtitle=Category%3ABryan%20Hartnell",
+  "nombre": "cat_hartnell.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AMessages_from_the_Zodiac_killer",
-  "nombre": "cat_Messages_from_the_Zodiac_killer.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darlene%20Ferrin%20Zodiac%20Killer%20Ventura%20County%20Star%2019%20October%201969.jpg",
+  "nombre": "p00_Darlene_Ferrin_Zodiac_Killer_Ventura_County_Star_19_October_1969.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AMelvin_Belli",
-  "nombre": "cat_Melvin_Belli.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D.A.F.B.LJ.Lake%20Herman%20Road%201968%20A.jpg",
+  "nombre": "p01_D.A.F.B.LJ.Lake_Herman_Road_1968_A.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3ADave_Toschi",
-  "nombre": "cat_Dave_Toschi.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DAVETOSCHI.jpg",
+  "nombre": "p02_DAVETOSCHI.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3ARobert_Graysmith",
-  "nombre": "cat_Robert_Graysmith.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melvin%20Belli%201967.jpg",
+  "nombre": "p03_Melvin_Belli_1967.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3APaul_Avery",
-  "nombre": "cat_Paul_Avery.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-MelvinBelli.jpg",
+  "nombre": "p04_Zodiac-MelvinBelli.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Zodiac%20Faraday%20Jensen",
-  "nombre": "bus_Zodiac_Faraday_Jensen.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac%20Paul%20Stine%20Washington%20and%20Cherry%20Presidio%20Heights%20October%2011%201969.jpg",
+  "nombre": "p05_Zodiac_Paul_Stine_Washington_and_Cherry_Presidio_Heights_October_11_1969.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Darlene%20Ferrin",
-  "nombre": "bus_Darlene_Ferrin.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Berryessa%20Sketch%20of%20the%20Zodiac%20Killer%20as%20described%20by%203%20coeds%20sunbathing%20that%20day.jpg",
+  "nombre": "p06_Lake_Berryessa_Sketch_of_the_Zodiac_Killer_as_described_by_3_coeds_sunbathing_that_day.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Cecelia%20Shepard",
-  "nombre": "bus_Cecelia_Shepard.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Berryessa%20Napa%20Valley.jpg",
+  "nombre": "p07_Lake_Berryessa_Napa_Valley.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Paul%20Stine",
-  "nombre": "bus_Paul_Stine.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Door%20of%20Bryan%20Hartnell%27s%20car.jpg",
+  "nombre": "p08_Door_of_Bryan_Hartnells_car.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Bryan%20Hartnell",
-  "nombre": "bus_Bryan_Hartnell.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-Killer.jpg",
+  "nombre": "p09_Zodiac-Killer.jpg",
+  "licencia": "ver info.json"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Michael%20Mageau",
-  "nombre": "bus_Michael_Mageau.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Kathleen%20Johns",
-  "nombre": "bus_Kathleen_Johns.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Arthur%20Leigh%20Allen",
-  "nombre": "bus_Arthur_Leigh_Allen.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Toschi",
-  "nombre": "bus_Toschi.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Paul%20Avery%20Chronicle",
-  "nombre": "bus_Paul_Avery_Chronicle.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Lake%20Berryessa%201960s",
-  "nombre": "bus_Lake_Berryessa_1960s.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Vallejo%201969",
-  "nombre": "bus_Vallejo_1969.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Presidio%20Heights%201960s",
-  "nombre": "bus_Presidio_Heights_1960s.json",
-  "licencia": "API"
- },
- {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=San%20Francisco%20Chronicle%20building%201960s",
-  "nombre": "bus_San_Francisco_Chronicle_building_1960s.json",
-  "licencia": "API"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zod-Vallejo.jpg",
+  "nombre": "p10_Zod-Vallejo.jpg",
+  "licencia": "ver info.json"
  }
 ]
