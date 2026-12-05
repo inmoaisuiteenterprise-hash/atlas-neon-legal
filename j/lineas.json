@@ -1,0 +1,137 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 1.9,
+  "acierto": 1.0,
+  "parecido": 0.876,
+  "texto": "Las cartas siguieron llegando.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 2.4,
+  "b": 17.0,
+  "acierto": 0.85,
+  "parecido": 0.943,
+  "texto": "En junio de mil novecientos setenta, un mapa de carreteras de la bahía, con su símbolo dibujado sobre el monte Diablo. Según la carta, junto con un nuevo cifrado de treinta y dos símbolos, indicaba dónde había escondido una bomba.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 17.5,
+  "b": 21.68,
+  "acierto": 1.0,
+  "parecido": 0.926,
+  "texto": "La bomba nunca apareció. El cifrado tampoco se ha resuelto.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 22.18,
+  "b": 31.7,
+  "acierto": 0.96,
+  "parecido": 0.943,
+  "texto": "En julio, una parodia de una canción de la ópera cómica El Mikado, con una «pequeña lista» de personas que, según él, nadie echaría de menos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 32.2,
+  "b": 38.53,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "En octubre, una tarjeta de Halloween para Paul Avery, el periodista del Chronicle que seguía el caso.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 39.03,
+  "b": 44.68,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "Y en casi todas, un marcador. Su número contra el de la policía de San Francisco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 45.18,
+  "b": 57.64,
+  "acierto": 0.43,
+  "parecido": 0.94,
+  "texto": "En abril escribe: «Zodiaco, diez. Policía, cero». En julio ya son trece. En una carta enviada a Los Ángeles en mil novecientos setenta y uno habla de diecisiete.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 58.14,
+  "b": 64.73,
+  "acierto": 1.0,
+  "parecido": 0.945,
+  "texto": "Las autoridades solo han podido confirmar cinco muertes. Pero el número de sus cartas no dejaba de crecer.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 65.73,
+  "b": 81.58,
+  "acierto": 0.83,
+  "parecido": 0.951,
+  "texto": "Para entonces, el caso ya había salido de los periódicos. En mil novecientos setenta y uno se estrena Harry el Sucio, con Clint Eastwood. Su villano, Scorpio, que se burla de la policía de San Francisco, está inspirado en el Zodiaco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 82.08,
+  "b": 95.45,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "texto": "Y en la redacción del Chronicle, un joven dibujante, Robert Graysmith, empieza a obsesionarse con las cartas que llegan. Años después escribiría el libro en el que se basó la película Zodiac, de David Fincher.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 95.95,
+  "b": 110.04,
+  "acierto": 0.82,
+  "parecido": 0.945,
+  "texto": "El veintinueve de enero de mil novecientos setenta y cuatro llega la última carta que la policía considera auténtica. Elogia la película El exorcista. La llama «la mejor comedia satírica» que ha visto.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 110.54,
+  "b": 117.52,
+  "acierto": 0.8,
+  "parecido": 0.945,
+  "texto": "Y termina con el marcador definitivo: «Yo, treinta y siete. Policía de San Francisco, cero».",
+  "pausa": 1.0
+ },
+ {
+  "i": 12,
+  "a": 118.52,
+  "b": 120.44,
+  "acierto": 1.0,
+  "parecido": 0.828,
+  "texto": "Después, el silencio.",
+  "pausa": 1.0
+ },
+ {
+  "i": 13,
+  "a": 121.44,
+  "b": 131.99,
+  "acierto": 0.76,
+  "parecido": 0.949,
+  "texto": "En mil novecientos setenta y ocho, el inspector Toschi fue apartado del caso. El expediente siguió creciendo sin él: miles de pistas, miles de nombres.",
+  "pausa": 0.5
+ },
+ {
+  "i": 14,
+  "a": 132.49,
+  "b": 136.98,
+  "acierto": 1.0,
+  "parecido": 0.947,
+  "texto": "Pero de entre todos ellos, solo uno llegó a ser señalado en público.",
+  "pausa": 1.0
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.07,
+  "acierto": 0.57,
+  "parecido": 0.947,
+  "texto": "Veinte de diciembre de mil novecientos sesenta y ocho. Faltan cinco días para Navidad.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 6.57,
+  "b": 18.4,
+  "acierto": 0.93,
+  "parecido": 0.938,
+  "texto": "Betty Lou Jensen tiene dieciséis años y estudia en el instituto Hogan, en Vallejo. David Faraday tiene diecisiete y va al instituto de Vallejo. Es su primera cita.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 18.9,
+  "b": 22.17,
+  "acierto": 0.92,
+  "parecido": 0.916,
+  "texto": "Han prometido a los padres de Betty Lou que volverán a las once.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 22.67,
+  "b": 34.39,
+  "acierto": 0.72,
+  "parecido": 0.944,
+  "texto": "Después de pasar por casa de una amiga, David conduce el Rambler de su madre hasta Lake Herman Road: una carretera de colinas, sin farolas, entre Vallejo y Benicia.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 34.89,
+  "b": 42.18,
+  "acierto": 0.95,
+  "parecido": 0.932,
+  "texto": "Junto a la verja de una estación de bombeo hay un ensanche de grava donde las parejas aparcan para hablar a solas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 42.68,
+  "b": 50.42,
+  "acierto": 0.88,
+  "parecido": 0.947,
+  "texto": "Entre las diez y cuarto y las diez y media, un conductor ve el coche aparcado. Hacia las once, alguien más lo vuelve a ver.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 50.92,
+  "b": 53.55,
+  "acierto": 1.0,
+  "parecido": 0.874,
+  "texto": "Poco después, llega un segundo coche.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 54.55,
+  "b": 64.61,
+  "acierto": 0.97,
+  "parecido": 0.942,
+  "texto": "Minutos más tarde, una mujer que conducía hacia Benicia encontró a los dos jóvenes en el suelo, junto al Rambler. Aceleró hasta el pueblo y paró a una patrulla.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 65.11,
+  "b": 69.56,
+  "acierto": 1.0,
+  "parecido": 0.912,
+  "texto": "Betty Lou murió allí mismo. David, de camino al hospital.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 70.06,
+  "b": 75.33,
+  "acierto": 1.0,
+  "parecido": 0.91,
+  "texto": "No se habían llevado nada. No había testigos. No había un motivo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 10,
+  "a": 76.33,
+  "b": 85.27,
+  "acierto": 1.0,
+  "parecido": 0.938,
+  "texto": "Los investigadores del condado de Solano hablaron con familias, compañeros y antiguos novios. Las pistas se agotaron en pocas semanas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 85.77,
+  "b": 96.06,
+  "acierto": 0.97,
+  "parecido": 0.952,
+  "texto": "Durante más de seis meses no ocurrió nada más. Hasta que, la noche del cuatro de julio, alguien decidió que la policía tenía que saber que aquello no había sido un hecho aislado.",
+  "pausa": 1.0
+ }
+]

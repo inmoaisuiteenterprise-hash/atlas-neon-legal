@@ -1,0 +1,83 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.8,
+  "acierto": 0.74,
+  "parecido": 0.944,
+  "texto": "Veinte de julio de mil novecientos sesenta y nueve. Medio mundo mira la televisión: el ser humano pisa la Luna por primera vez.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 9.3,
+  "b": 17.94,
+  "acierto": 0.95,
+  "parecido": 0.922,
+  "texto": "Doce días después, el uno de agosto, tres redacciones de la bahía de San Francisco abren el correo de la mañana.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 18.44,
+  "b": 26.41,
+  "acierto": 0.9,
+  "parecido": 0.93,
+  "texto": "El Vallejo Times-Herald, el San Francisco Chronicle y el San Francisco Examiner reciben cartas casi idénticas, escritas a mano.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 26.91,
+  "b": 37.1,
+  "acierto": 0.93,
+  "parecido": 0.938,
+  "texto": "Todas empiezan igual: «Querido editor, soy el asesino de los dos adolescentes de la Navidad pasada en Lake Herman… y de la chica del cuatro de julio».",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 37.6,
+  "b": 47.82,
+  "acierto": 0.96,
+  "parecido": 0.954,
+  "texto": "Para que nadie dude, el autor enumera detalles que solo conocía la policía: la marca de la munición, el número de disparos, cómo quedó cada escena.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 48.82,
+  "b": 57.54,
+  "acierto": 1.0,
+  "parecido": 0.958,
+  "texto": "Cada carta trae además un tercio de un mensaje cifrado. Filas de símbolos: círculos, triángulos, letras del revés.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 58.04,
+  "b": 66.71,
+  "acierto": 0.91,
+  "parecido": 0.935,
+  "texto": "Y una exigencia: que lo publiquen en primera página. Si no, amenaza con volver a atacar durante todo el fin de semana.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 67.71,
+  "b": 70.07,
+  "acierto": 1.0,
+  "parecido": 0.87,
+  "texto": "Los tres periódicos acaban publicándolo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 70.57,
+  "b": 81.13,
+  "acierto": 0.72,
+  "parecido": 0.916,
+  "texto": "Para entender quién escribía esas cartas, y por qué la policía se las tomó tan en serio, hay que volver ocho meses atrás. A una carretera a las afueras de Benicia.",
+  "pausa": 1.0
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.21,
+  "acierto": 0.68,
+  "parecido": 0.948,
+  "texto": "Veintidós de marzo de mil novecientos setenta. Casi medianoche. Kathleen Johns conduce por la carretera ciento treinta y dos, cerca de Modesto, camino de casa de su madre.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 13.71,
+  "b": 18.57,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "texto": "Lleva a su hija de diez meses en el coche. Está embarazada de siete meses.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 19.07,
+  "b": 27.98,
+  "acierto": 1.0,
+  "parecido": 0.942,
+  "texto": "Un coche detrás de ella le hace señales con las luces. Ella se detiene. El conductor le dice que una de sus ruedas se tambalea y se ofrece a arreglarla.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 28.48,
+  "b": 32.19,
+  "acierto": 1.0,
+  "parecido": 0.913,
+  "texto": "Cuando Kathleen vuelve a arrancar, la rueda se sale.",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 33.19,
+  "b": 38.84,
+  "acierto": 1.0,
+  "parecido": 0.94,
+  "texto": "El mismo hombre se ofrece a llevarla a una gasolinera. Ella sube a su coche con la niña.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 39.34,
+  "b": 44.45,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "texto": "Pasan por delante de varias gasolineras. Él no se detiene. Apenas habla.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 45.45,
+  "b": 49.27,
+  "acierto": 1.0,
+  "parecido": 0.898,
+  "texto": "Durante cerca de dos horas recorren carreteras secundarias del valle.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 49.77,
+  "b": 57.45,
+  "acierto": 1.0,
+  "parecido": 0.942,
+  "texto": "En un cruce, el coche frena. Kathleen salta con su hija en brazos, corre por un campo y se esconde en una acequia.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 57.95,
+  "b": 68.65,
+  "acierto": 1.0,
+  "parecido": 0.936,
+  "texto": "Alguien que pasa la lleva hasta la comisaría de Patterson. Y allí, en la pared, Kathleen ve un cartel de búsqueda. El retrato robot del Zodiaco.",
+  "pausa": 1.0
+ },
+ {
+  "i": 9,
+  "a": 69.65,
+  "b": 75.73,
+  "acierto": 1.0,
+  "parecido": 0.941,
+  "texto": "«Es el hombre que me ha llevado», dice. Su coche, abandonado en la carretera, apareció quemado.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 76.23,
+  "b": 87.0,
+  "acierto": 1.0,
+  "parecido": 0.951,
+  "texto": "Meses después, una carta del Zodiaco hablaría de un viaje «bastante interesante» con una mujer y su bebé. Aun así, todavía se discute si fue él.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 87.5,
+  "b": 97.55,
+  "acierto": 0.87,
+  "parecido": 0.937,
+  "texto": "Lo que sí es seguro es lo que llegó al Chronicle el veinte de abril de mil novecientos setenta. Una carta que empezaba preguntando si ya habían descifrado su último mensaje.",
+  "pausa": 0.5
+ },
+ {
+  "i": 12,
+  "a": 98.05,
+  "b": 104.1,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "texto": "Debajo, una frase: «Mi nombre es…». Y después, trece símbolos.",
+  "pausa": 1.0
+ },
+ {
+  "i": 13,
+  "a": 105.1,
+  "b": 108.96,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "Ese cifrado de trece símbolos no se ha resuelto jamás.",
+  "pausa": 1.0
+ }
+]

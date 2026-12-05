@@ -1,0 +1,155 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.41,
+  "acierto": 0.62,
+  "parecido": 0.931,
+  "texto": "Once de octubre de mil novecientos sesenta y nueve. Sábado por la noche en San Francisco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 6.91,
+  "b": 20.6,
+  "acierto": 0.89,
+  "parecido": 0.932,
+  "texto": "Hacia las nueve y cuarenta, un hombre para un taxi en el centro, cerca de Union Square. Al volante va Paul Stine, de veintinueve años. Estudia un doctorado y conduce el taxi para pagarse los estudios.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 21.1,
+  "b": 27.86,
+  "acierto": 1.0,
+  "parecido": 0.926,
+  "texto": "El pasajero pide ir a Presidio Heights, un barrio residencial y tranquilo junto al gran parque del Presidio.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 28.36,
+  "b": 32.6,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "texto": "En la esquina de las calles Washington y Cherry, el pasajero lo ataca.",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 33.6,
+  "b": 39.9,
+  "acierto": 1.0,
+  "parecido": 0.913,
+  "texto": "Esta vez sí hay testigos: tres adolescentes que miran desde una ventana al otro lado de la calle.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 40.4,
+  "b": 49.71,
+  "acierto": 1.0,
+  "parecido": 0.945,
+  "texto": "Ven al hombre limpiando con calma el interior del taxi. Lo ven cortar un trozo de la camisa del taxista. Y lo ven alejarse caminando, sin prisa.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 50.21,
+  "b": 54.78,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "texto": "Llaman a la policía. Y aquí ocurre el error más famoso del caso.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 55.78,
+  "b": 65.73,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "texto": "La centralita difunde por radio que el sospechoso es un hombre negro. Los chicos habían dicho lo contrario: un hombre blanco, corpulento, con chaqueta oscura.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 66.23,
+  "b": 75.83,
+  "acierto": 0.92,
+  "parecido": 0.936,
+  "texto": "A dos manzanas, dos agentes en un coche patrulla, Donald Fouke y Eric Zelms, se cruzan con un hombre blanco que camina tranquilamente hacia el parque.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 76.33,
+  "b": 80.27,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "No encaja con la descripción que han oído. No lo paran.",
+  "pausa": 1.0
+ },
+ {
+  "i": 10,
+  "a": 81.27,
+  "b": 97.57,
+  "acierto": 0.97,
+  "parecido": 0.948,
+  "texto": "Minutos después, la radio corrige el aviso. Para entonces el hombre ya se ha perdido entre los árboles del Presidio, un recinto militar de casi seiscientas hectáreas. Lo rastrean esa misma noche, con perros. No encuentran a nadie.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 98.07,
+  "b": 107.43,
+  "acierto": 0.71,
+  "parecido": 0.948,
+  "texto": "Dos días después, el Chronicle recibe un sobre. Dentro hay una carta… y un trozo de tela: el que faltaba en la camisa de Paul Stine.",
+  "pausa": 0.5
+ },
+ {
+  "i": 12,
+  "a": 107.93,
+  "b": 116.11,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "texto": "«Soy el asesino del taxista», empieza. Y termina con una amenaza que paraliza la ciudad: atacar un autobús escolar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 13,
+  "a": 116.61,
+  "b": 122.01,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "texto": "Durante semanas, los autobuses escolares de la zona circularon escoltados por la policía.",
+  "pausa": 0.5
+ },
+ {
+  "i": 14,
+  "a": 122.51,
+  "b": 136.6,
+  "acierto": 0.85,
+  "parecido": 0.942,
+  "texto": "Con lo que contaron los testigos y los dos agentes se hizo un retrato robot: hombre blanco, de treinta y cinco a cuarenta y cinco años, pelo corto, gafas. Es el retrato que hoy todo el mundo asocia al Zodiaco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 15,
+  "a": 137.1,
+  "b": 142.86,
+  "acierto": 1.0,
+  "parecido": 0.913,
+  "texto": "El caso pasa a dos inspectores de homicidios de San Francisco, Dave Toschi y Bill Armstrong.",
+  "pausa": 0.5
+ },
+ {
+  "i": 16,
+  "a": 143.36,
+  "b": 155.39,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "texto": "Y entonces llega una carta de siete páginas. En ella, el Zodiaco asegura que aquella noche dos policías hablaron con él, apenas tres minutos después del crimen. Y lo dejaron marchar.",
+  "pausa": 1.0
+ }
+]

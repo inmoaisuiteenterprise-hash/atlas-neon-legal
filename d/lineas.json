@@ -1,0 +1,137 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.37,
+  "acierto": 0.71,
+  "parecido": 0.954,
+  "texto": "Cuatro de julio de mil novecientos sesenta y nueve. Día de la Independencia. Vallejo, a pocos kilómetros de Lake Herman Road.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 9.87,
+  "b": 19.26,
+  "acierto": 0.6,
+  "parecido": 0.925,
+  "texto": "Darlene Ferrin tiene veintidós años y trabaja de camarera en un restaurante de la ciudad. Esa noche recoge en su coche a Michael Mageau, de diecinueve.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 19.76,
+  "b": 23.55,
+  "acierto": 0.92,
+  "parecido": 0.92,
+  "texto": "Al salir de casa de Michael, notan que un coche claro los sigue.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 24.05,
+  "b": 32.63,
+  "acierto": 0.96,
+  "parecido": 0.943,
+  "texto": "Darlene conduce fuera de la ciudad y, poco antes de medianoche, entra en el aparcamiento vacío de Blue Rock Springs, un parque en las colinas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 33.13,
+  "b": 39.25,
+  "acierto": 1.0,
+  "parecido": 0.923,
+  "texto": "El otro coche entra detrás. Se para. Se va… y a los pocos minutos vuelve.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 40.25,
+  "b": 50.23,
+  "acierto": 0.96,
+  "parecido": 0.936,
+  "texto": "Un hombre se baja con una linterna muy potente, como haría un policía de patrulla. Se acerca por el lado del copiloto. La luz los ciega.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 50.73,
+  "b": 51.6,
+  "acierto": 1.0,
+  "parecido": 0.774,
+  "texto": "Y abre fuego.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 52.6,
+  "b": 62.75,
+  "acierto": 0.63,
+  "parecido": 0.947,
+  "texto": "Darlene no sobrevivió. Michael sí, con heridas graves. Desde su asiento solo pudo ver a un hombre corpulento, de cara ancha y pelo corto y rizado.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 63.25,
+  "b": 71.4,
+  "acierto": 0.91,
+  "parecido": 0.935,
+  "texto": "A las doce y cuarenta de la madrugada suena el teléfono en la comisaría de Vallejo. Una voz masculina, tranquila, sin acento.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 71.9,
+  "b": 74.08,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "texto": "«Quiero informar de un doble asesinato».",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 74.58,
+  "b": 79.32,
+  "acierto": 1.0,
+  "parecido": 0.886,
+  "texto": "Da la ubicación exacta del parque. Y antes de colgar, añade:",
+  "pausa": 1.0
+ },
+ {
+  "i": 11,
+  "a": 80.32,
+  "b": 82.97,
+  "acierto": 1.0,
+  "parecido": 0.907,
+  "texto": "«También maté a esos chicos el año pasado».",
+  "pausa": 1.0
+ },
+ {
+  "i": 12,
+  "a": 83.97,
+  "b": 88.0,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+  "pausa": 0.5
+ },
+ {
+  "i": 13,
+  "a": 88.5,
+  "b": 98.6,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "La policía entendió entonces dos cosas. Que Lake Herman y Blue Rock Springs eran obra de la misma persona. Y que esa persona quería que lo supieran.",
+  "pausa": 0.5
+ },
+ {
+  "i": 14,
+  "a": 99.1,
+  "b": 104.83,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "texto": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría.",
+  "pausa": 1.0
+ }
+]

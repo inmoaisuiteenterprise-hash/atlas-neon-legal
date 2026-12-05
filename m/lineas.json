@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.51,
+  "acierto": 1.0,
+  "parecido": 0.941,
+  "texto": "Hoy, el caso sigue abierto. En la policía de San Francisco, en Vallejo, en Napa, en el condado de Solano y en el FBI.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 10.01,
+  "b": 24.68,
+  "acierto": 0.92,
+  "parecido": 0.942,
+  "texto": "Se ha intentado obtener ADN de los sellos y sobres de sus cartas, con las mismas técnicas de genealogía genética que en dos mil dieciocho identificaron al asesino de Golden State. Hasta ahora, sin resultados definitivos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 25.18,
+  "b": 29.43,
+  "acierto": 1.0,
+  "parecido": 0.908,
+  "texto": "Queda una huella de una mano en un teléfono de Napa que nadie ha reclamado.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 29.93,
+  "b": 38.82,
+  "acierto": 1.0,
+  "parecido": 0.952,
+  "texto": "Y quedan dos cifrados sin resolver. Uno debía señalar una bomba que nunca apareció. El otro empieza por «Mi nombre es…».",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 39.82,
+  "b": 46.7,
+  "acierto": 0.77,
+  "parecido": 0.92,
+  "texto": "David, Betty Lou, Darlene, Cecelia y Paul tenían entre dieciséis y veintinueve años.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 47.2,
+  "b": 51.67,
+  "acierto": 0.75,
+  "parecido": 0.924,
+  "texto": "Más de cincuenta y cinco años después, nadie ha respondido por ellos.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 52.67,
+  "b": 56.48,
+  "acierto": 1.0,
+  "parecido": 0.923,
+  "texto": "Y el marcador que él mismo escribió sigue exactamente igual.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 56.98,
+  "b": 65.3,
+  "acierto": 0.82,
+  "parecido": 0.924,
+  "texto": "Quizá la respuesta esté en trece símbolos escritos en una carta de mil novecientos setenta. O quizá no esté en ninguna parte.",
+  "pausa": 1.0
+ }
+]

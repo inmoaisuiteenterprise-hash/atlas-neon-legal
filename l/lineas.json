@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.71,
+  "acierto": 0.83,
+  "parecido": 0.936,
+  "texto": "David Oranchak, un programador de Virginia, llevaba intentando descifrar el cifrado de trescientos cuarenta símbolos desde dos mil seis. Había probado cientos de ideas y compartía sus avances en internet.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 14.21,
+  "b": 24.55,
+  "acierto": 0.89,
+  "parecido": 0.952,
+  "texto": "Con los años se le unió Sam Blake, un matemático de la Universidad de Melbourne, que generó unas seiscientas cincuenta mil formas distintas de leer la cuadrícula.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 25.05,
+  "b": 31.48,
+  "acierto": 0.89,
+  "parecido": 0.924,
+  "texto": "Y Jarl Van Eycke, un programador belga, las pasó por un programa de descifrado creado por él mismo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 31.98,
+  "b": 43.32,
+  "acierto": 0.88,
+  "parecido": 0.934,
+  "texto": "A finales de noviembre de dos mil veinte, entre millones de combinaciones sin sentido, el programa devolvió dos fragmentos legibles: «intentando atraparme» y «cámara de gas».",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 44.32,
+  "b": 59.52,
+  "acierto": 1.0,
+  "parecido": 0.938,
+  "texto": "El truco estaba en el orden. El Zodiaco no había escrito el mensaje en filas, de izquierda a derecha, sino en diagonal, saltando casillas, y dividido en tres bloques. Además, había cometido algunos errores al cifrarlo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 60.02,
+  "b": 69.17,
+  "acierto": 0.78,
+  "parecido": 0.953,
+  "texto": "El cinco de diciembre de dos mil veinte enviaron la solución al FBI. El once de diciembre, el FBI confirmó que era correcta.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 69.67,
+  "b": 72.71,
+  "acierto": 0.62,
+  "parecido": 0.903,
+  "texto": "Cincuenta y un años después, el mensaje decía:",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 73.71,
+  "b": 84.24,
+  "acierto": 1.0,
+  "parecido": 0.931,
+  "texto": "«Espero que os estéis divirtiendo mucho intentando atraparme. Ese no era yo en el programa de televisión. No tengo miedo a la cámara de gas, porque me enviará al paraíso antes».",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 85.24,
+  "b": 88.06,
+  "acierto": 1.0,
+  "parecido": 0.863,
+  "texto": "Ni un nombre. Ni una pista sobre quién era.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 88.56,
+  "b": 98.99,
+  "acierto": 0.77,
+  "parecido": 0.942,
+  "texto": "Solo la confirmación de que, aquella mañana de octubre de mil novecientos sesenta y nueve, el verdadero Zodiaco estaba viendo la televisión… como todos los demás.",
+  "pausa": 1.0
+ },
+ {
+  "i": 10,
+  "a": 99.99,
+  "b": 104.56,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego.",
+  "pausa": 1.0
+ }
+]

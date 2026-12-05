@@ -1,0 +1,119 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.71,
+  "acierto": 0.91,
+  "parecido": 0.946,
+  "texto": "Cuatro semanas después llegan las tres cartas del principio, y con ellas un criptograma de cuatrocientos ocho símbolos repartido en tres trozos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 10.21,
+  "b": 20.93,
+  "acierto": 0.97,
+  "parecido": 0.929,
+  "texto": "El jefe de la policía de Vallejo, Jack Stiltz, responde en público: no está convencido de que el autor de la carta sea el asesino. Le pide más datos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 21.43,
+  "b": 29.6,
+  "acierto": 1.0,
+  "parecido": 0.96,
+  "texto": "Mientras tanto, el cifrado se convierte en un desafío. Lo estudian la Marina, el FBI y cientos de aficionados.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 30.1,
+  "b": 42.96,
+  "acierto": 0.96,
+  "parecido": 0.959,
+  "texto": "Quien lo resuelve, en menos de una semana, es un matrimonio de Salinas: Donald Harden, profesor de instituto, y su mujer, Bettye. Ninguno de los dos es criptógrafo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 43.46,
+  "b": 54.7,
+  "acierto": 0.96,
+  "parecido": 0.922,
+  "texto": "Bettye tiene una intuición. Alguien tan desesperado por llamar la atención empezaría hablando de sí mismo, con la palabra «yo». Y en algún momento usaría la palabra «matar».",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 55.7,
+  "b": 59.24,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "texto": "Buscan esas palabras entre los símbolos. Encajan.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 59.74,
+  "b": 69.51,
+  "acierto": 1.0,
+  "parecido": 0.951,
+  "texto": "Descubren además el truco: el autor usaba varios símbolos distintos para cada letra frecuente, para que nadie pudiera descifrarlo contando repeticiones.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 70.01,
+  "b": 84.76,
+  "acierto": 1.0,
+  "parecido": 0.953,
+  "texto": "El texto, lleno de faltas, decía que para él aquello era un juego. Que el hombre es el animal más peligroso de todos. Y que, cuando muriera, todas sus víctimas le servirían como esclavos en el más allá.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 85.76,
+  "b": 91.77,
+  "acierto": 0.94,
+  "parecido": 0.935,
+  "texto": "Pero el nombre que había prometido no estaba. Las últimas dieciocho letras no formaban ninguna palabra.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 92.27,
+  "b": 102.79,
+  "acierto": 0.96,
+  "parecido": 0.936,
+  "texto": "El cuatro de agosto, el Examiner recibe otra carta. Es la respuesta al jefe Stiltz: tres páginas con más detalles que solo el autor podía conocer.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 103.29,
+  "b": 107.37,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "texto": "Empieza así: «Querido editor, aquí habla el Zodiaco».",
+  "pausa": 1.0
+ },
+ {
+  "i": 11,
+  "a": 108.37,
+  "b": 118.6,
+  "acierto": 1.0,
+  "parecido": 0.95,
+  "texto": "Es la primera vez que usa ese nombre. Y firma con el símbolo que se convertirá en su marca: un círculo atravesado por una cruz, como el punto de mira de un arma.",
+  "pausa": 0.5
+ },
+ {
+  "i": 12,
+  "a": 119.1,
+  "b": 128.42,
+  "acierto": 1.0,
+  "parecido": 0.951,
+  "texto": "Desde ese momento, el caso tenía nombre. Y en septiembre, el hombre que lo firmaba iba a hacer algo que nadie esperaba: dejarse ver.",
+  "pausa": 1.0
+ }
+]
