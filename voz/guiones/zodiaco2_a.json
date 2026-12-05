@@ -1,0 +1,45 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Una carretera sin farolas. Un coche aparcado en la oscuridad. Y, a pocos kilómetros, un teléfono que suena en una comisaría.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "«Quiero informar de un doble asesinato», dice una voz tranquila. «También maté a esos chicos el año pasado».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Semanas después, ese mismo hombre empezó a escribir a los periódicos. Cartas llenas de faltas, firmadas con un círculo atravesado por una cruz… y mensajes cifrados que, según él, contenían su nombre.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Uno de esos mensajes tardó cincuenta y un años en leerse.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Otro, el que empieza por «Mi nombre es», sigue sin descifrarse hoy.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "La policía investigó a miles de personas. Nunca acusó a nadie.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Él mismo llevaba la cuenta en sus cartas. Un marcador: él contra la policía de San Francisco.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y ese marcador sigue sin cambiar.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Esto es Oscurna.",
+   "pausa": 0.5
+  }
+ ]
+}

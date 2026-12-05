@@ -1,0 +1,77 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Veintisiete de septiembre de mil novecientos sesenta y nueve. Sábado por la tarde en Lake Berryessa, un lago rodeado de colinas, unos cincuenta kilómetros al norte de Napa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Bryan Hartnell, de veinte años, y Cecelia Shepard, de veintidós, estudian en el Pacific Union College. Han ido a pasar la tarde a un rincón apartado de la orilla.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cecelia ve a un hombre entre los árboles. Los observa. Desaparece. Y vuelve.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Esta vez se acerca.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Lleva algo que nadie había visto antes: una capucha negra y cuadrada, como la de un verdugo, con unas gafas de sol sujetas sobre los agujeros de los ojos. En el pecho, sobre un babero de tela, el mismo símbolo de las cartas. El círculo y la cruz.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Les apunta con una pistola. Con voz tranquila les cuenta que se ha fugado de una prisión y que necesita su coche y su dinero para llegar a México.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Bryan intenta mantener la calma y le ofrece todo lo que llevan. El encapuchado saca unos trozos de cuerda de tender, cortados de antemano, y obliga a Cecelia a atar a su compañero. Después revisa los nudos y los aprieta.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Habla con ellos durante varios minutos. Y luego, sin cambiar el tono, los ataca.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Bryan sobrevivió. Cecelia murió dos días después en el hospital.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Antes de marcharse, el encapuchado se acercó al coche de Bryan y, con un rotulador negro, dibujó su símbolo en la puerta. Debajo escribió una lista:",
+   "pausa": 1.0
+  },
+  {
+   "texto": "«Vallejo. Doce, veinte, sesenta y ocho. Siete, cuatro, sesenta y nueve. Septiembre, veintisiete, sesenta y nueve, seis y media».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Las fechas de sus ataques. Como quien lleva la cuenta.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A las siete y cuarenta, la oficina del sheriff de Napa recibe una llamada: «Quiero informar de un asesinato… no, de un doble asesinato».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Llamaban desde una cabina de un lavadero de coches del centro de Napa, a pocas manzanas de la propia oficina del sheriff.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Minutos después, un periodista de una radio local encontró el teléfono descolgado. En el auricular quedaba la huella de la palma de una mano. Todavía húmeda.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Esa huella nunca se ha podido atribuir a nadie.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La policía seguía pensando en parejas aisladas y carreteras oscuras. Pero dos semanas después, el Zodiaco cambió de escenario: el centro de San Francisco.",
+   "pausa": 1.0
+  }
+ ]
+}

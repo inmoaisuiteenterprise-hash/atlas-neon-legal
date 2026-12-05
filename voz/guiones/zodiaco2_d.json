@@ -1,0 +1,69 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Cuatro de julio de mil novecientos sesenta y nueve. Día de la Independencia. Vallejo, a pocos kilómetros de Lake Herman Road.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Darlene Ferrin tiene veintidós años y trabaja de camarera en un restaurante de la ciudad. Esa noche recoge en su coche a Michael Mageau, de diecinueve.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Al salir de casa de Michael, notan que un coche claro los sigue.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Darlene conduce fuera de la ciudad y, poco antes de medianoche, entra en el aparcamiento vacío de Blue Rock Springs, un parque en las colinas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El otro coche entra detrás. Se para. Se va… y a los pocos minutos vuelve.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Un hombre se baja con una linterna muy potente, como haría un policía de patrulla. Se acerca por el lado del copiloto. La luz los ciega.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y abre fuego.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Darlene no sobrevivió. Michael sí, con heridas graves. Desde su asiento solo pudo ver a un hombre corpulento, de cara ancha y pelo corto y rizado.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A las doce y cuarenta de la madrugada suena el teléfono en la comisaría de Vallejo. Una voz masculina, tranquila, sin acento.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "«Quiero informar de un doble asesinato».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Da la ubicación exacta del parque. Y antes de colgar, añade:",
+   "pausa": 1.0
+  },
+  {
+   "texto": "«También maté a esos chicos el año pasado».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La policía entendió entonces dos cosas. Que Lake Herman y Blue Rock Springs eran obra de la misma persona. Y que esa persona quería que lo supieran.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría.",
+   "pausa": 1.0
+  }
+ ]
+}
