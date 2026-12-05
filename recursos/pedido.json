@@ -1,16 +1,32 @@
 [
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aldrin_Apollo_11_original.jpg?width=1800",
-  "nombre": "z_luna_aldrin.jpg",
-  "origen": "Aldrin Apollo 11 original.jpg",
-  "licencia": "Public domain",
-  "autor": "NASA / Neil A. Armstrong"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Bay+Area+USGS+map&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "v01.json",
+  "licencia": "metadatos"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_11_first_step.jpg",
-  "nombre": "z_luna_tv.jpg",
-  "origen": "Apollo 11 first step.jpg",
-  "licencia": "Public domain",
-  "autor": "NASA"
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Bay+region+map+1950s&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "v02.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Bay+topographic+map&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "v03.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Zodiac+Killer+newspaper&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "v04.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=San+Francisco+Chronicle+front+page+1969&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "v05.json",
+  "licencia": "metadatos"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vallejo+Times-Herald+1969&gsrnamespace=6&gsrlimit=20&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
+  "nombre": "v06.json",
+  "licencia": "metadatos"
  }
 ]
