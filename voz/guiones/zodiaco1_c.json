@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Cuatro de julio de mil novecientos sesenta y nueve. Día de la Independencia. Vallejo, a pocos kilómetros de Lake Herman Road.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cerca de la medianoche, Darlene Ferrin, de veintidós años, y Michael Mageau, de diecinueve, aparcan en Blue Rock Springs, un parque a las afueras de la ciudad.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un coche se acerca, se va… y vuelve.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Un hombre se baja con una linterna, como si fuera un policía de patrulla. La luz los ciega. Y dispara.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Darlene no sobrevive. Michael, herido, consigue ver al atacante: un hombre corpulento, con el pelo corto y rizado.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cuarenta minutos después, suena el teléfono en la comisaría de Vallejo. Una voz tranquila, sin acento.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "«Quiero informar de un doble asesinato».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Indica el lugar exacto. Y antes de colgar añade una frase que lo cambia todo:",
+   "pausa": 1.0
+  },
+  {
+   "texto": "«También maté a esos chicos el año pasado».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "La llamada se hizo desde una cabina a pocas manzanas de la comisaría.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ahora la policía sabía que no eran dos casos. Era la misma persona. Y quería que lo supieran.",
+   "pausa": 0.5
+  }
+ ]
+}

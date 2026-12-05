@@ -1,0 +1,61 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Para dos mil nueve, la policía de San Francisco había investigado a unos dos mil quinientos sospechosos. Solo uno fue señalado públicamente.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Arthur Leigh Allen. Profesor de primaria despedido en mil novecientos sesenta y ocho, vecino de Vallejo, a poca distancia de donde vivía Darlene Ferrin.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En mil novecientos setenta y uno, un antiguo amigo suyo, Don Cheney, contó a la policía que Allen le había hablado de matar parejas, de llamarse Zodiaco y de ponerle una linterna a una pistola para disparar de noche.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Allen tenía un reloj de la marca Zodiac. Con el mismo símbolo. El círculo y la cruz.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "En mil novecientos noventa y uno, la policía registró su casa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Poco después, Michael Mageau, el superviviente de Blue Rock Springs, vio su foto entre otras y dijo: «Es él».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Parecía el final. Pero su letra no coincidía con la de las cartas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El agente Fouke dijo que Allen pesaba mucho más que el hombre con el que se cruzó aquella noche.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y en dos mil dos, un perfil genético parcial obtenido de los sellos y sobres de las cartas lo descartó.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Allen murió en mil novecientos noventa y dos sin ser acusado de nada.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Desde entonces han aparecido decenas de nombres, libros y documentales que aseguran haberlo resuelto.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El más sonado, en dos mil veintiuno: un grupo de investigadores aficionados señaló a Gary Francis Poste, un hombre fallecido en dos mil dieciocho.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La policía de Riverside dijo que sus pruebas eran, en gran parte, circunstanciales. Y el FBI respondió que el caso seguía abierto y que no tenía nada nuevo que comunicar.",
+   "pausa": 0.5
+  }
+ ]
+}

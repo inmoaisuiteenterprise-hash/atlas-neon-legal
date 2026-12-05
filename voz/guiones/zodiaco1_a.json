@@ -1,0 +1,57 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Uno de agosto de mil novecientos sesenta y nueve. San Francisco.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Tres periódicos reciben el mismo día una carta escrita a mano.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Las tres empiezan igual: «Querido editor, soy el asesino de los dos chicos de la Navidad pasada en Lake Herman Road… y de la chica del cuatro de julio».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y para demostrar que no miente, da detalles que solo la policía conoce: la marca de las balas, cuántos disparos, cómo estaban colocados los cuerpos.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Pero lo inquietante viene al final.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cada carta trae un trozo de un mensaje cifrado. Filas de símbolos: círculos, triángulos, letras del revés.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y una advertencia: «En este cifrado está mi identidad. Si no lo publicáis en primera página antes del viernes, saldré a matar durante todo el fin de semana».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Los periódicos lo publican.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Una pareja de Salinas lo resolvió en menos de una semana.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Otro de sus mensajes tardó cincuenta y un años.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y cuando por fin se leyó, en diciembre de dos mil veinte, lo primero que decía era: «Espero que os estéis divirtiendo intentando atraparme».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Esto es Oscurna.",
+   "pausa": 0.5
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Dos semanas después, el Zodiaco cambia todo lo que la policía creía saber de él.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Once de octubre de mil novecientos sesenta y nueve. San Francisco.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un pasajero sube a un taxi en el centro y pide ir al barrio de Presidio Heights. El taxista se llama Paul Stine. Tiene veintinueve años.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En la esquina de las calles Washington y Cherry, el pasajero le dispara.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Esta vez sí hay testigos: tres adolescentes que lo ven todo desde una ventana al otro lado de la calle. Llaman a la policía mientras el hombre limpia el taxi con calma… y se aleja caminando.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y aquí ocurre el error más famoso del caso.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "La centralita difunde que el sospechoso es un hombre negro.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A dos manzanas de allí, dos agentes en un coche patrulla, Donald Fouke y Eric Zelms, se cruzan con un hombre blanco que camina sin prisa hacia el parque Presidio.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "No lo paran. No encaja con la descripción. Minutos después, la descripción se corrige.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Dos días más tarde, el Chronicle recibe una carta. Dentro hay un trozo de tela manchada de sangre, cortado de la camisa de Paul Stine.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y una amenaza nueva: disparar a las ruedas de un autobús escolar y «cazar a los niños según vayan saliendo».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Durante semanas, los autobuses de la zona circularon escoltados por la policía.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Con lo que contaron los testigos y los dos agentes se hizo el retrato robot que hoy todo el mundo conoce: un hombre blanco, de entre veinticinco y cuarenta y cinco años, pelo corto, gafas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y semanas después llegó otra carta, de siete páginas, en la que el Zodiaco decía que dos policías habían hablado con él apenas tres minutos después del crimen.",
+   "pausa": 1.0
+  }
+ ]
+}

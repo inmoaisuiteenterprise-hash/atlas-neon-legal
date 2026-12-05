@@ -1,0 +1,49 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Para entender quién escribió esas cartas hay que volver ocho meses atrás.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Veinte de diciembre de mil novecientos sesenta y ocho. Lake Herman Road, una carretera sin farolas a las afueras de Benicia, al norte de San Francisco.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Allí, junto a la entrada de una estación de bombeo, las parejas jóvenes aparcaban para estar a solas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Esa noche había un coche aparcado: David Faraday, de diecisiete años, y Betty Lou Jensen, de dieciséis.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Poco después de las once, otro coche se detuvo junto al suyo.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Minutos más tarde, una conductora que pasaba por allí vio a los dos chicos tendidos en la tierra y fue a buscar ayuda.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Betty Lou murió en el lugar. David, de camino al hospital.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "No hubo robo. No hubo testigos. No hubo motivo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La policía habló con familias, compañeros de instituto, antiguos novios. Nada encajaba. El caso se fue enfriando.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Hasta que, siete meses después, alguien llamó a la policía para recordarles que no lo habían resuelto.",
+   "pausa": 1.0
+  }
+ ]
+}
