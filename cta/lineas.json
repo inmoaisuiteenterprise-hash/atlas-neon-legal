@@ -1,0 +1,29 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.57,
+  "acierto": 1.0,
+  "parecido": 0.913,
+  "texto": "Él se aseguró de que nadie lo encontrara.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 4.07,
+  "b": 15.79,
+  "acierto": 0.75,
+  "parecido": 0.936,
+  "texto": "A otros tres hombres tardaron treinta y tres años en encontrarlos: despegaron en globo hacia el Polo Norte en mil ochocientos noventa y siete… y dejaron un carrete de fotos sin revelar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 16.29,
+  "b": 19.29,
+  "acierto": 1.0,
+  "parecido": 0.882,
+  "texto": "Lo que mostraban esas fotos te lo cuento en este vídeo.",
+  "pausa": 0.5
+ }
+]
