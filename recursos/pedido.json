@@ -1,152 +1,373 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9e+1897+balloon&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q01.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fram_March_1894.jpg",
+  "nombre": "n_00.jpg",
+  "origen": "Fram March 1894.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9es+polarexpedition&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q02.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No-nb_bldsa_3c186.jpg?width=2200",
+  "nombre": "n_01.jpg",
+  "origen": "No-nb bldsa 3c186.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9eexpeditionen&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q03.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No-nb_bldsa_3c054.jpg?width=2200",
+  "nombre": "n_02.jpg",
+  "origen": "No-nb bldsa 3c054.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Vit%C3%B6n+1930&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q04.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No-nb_bldsa_3c053.jpg?width=2200",
+  "nombre": "n_03.jpg",
+  "origen": "No-nb bldsa 3c053.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Dansk%C3%B8ya+Virgohamna&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q05.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No-nb_bldsa_q3c083.jpg?width=2200",
+  "nombre": "n_04.jpg",
+  "origen": "No-nb bldsa q3c083.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Fram+Nansen+ice+1894&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q06.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No-nb_bldsa_q3c080_light.jpg?width=2200",
+  "nombre": "n_05.jpg",
+  "origen": "No-nb bldsa q3c080 light.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Jeannette+expedition+1881&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q07.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/No-nb_bldsa_q3c062.jpg?width=2200",
+  "nombre": "n_06.jpg",
+  "origen": "No-nb bldsa q3c062.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Alfred+Nobel+portrait&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q08.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_loss_of_the_Jeannette_Separation_of_the_boats_during_a_gale%2C_seven_P.M_September_12_1881_Illustration_from_the_Graphic_Saturday_May_20%2C_1882_RMG_PV3891.jpg",
+  "nombre": "n_07.jpg",
+  "origen": "The loss of the Jeannette Separation of the boats during a gale, seven P.M September 12 1881 Illustration from the Graphic Saturday May 20, 1882 RMG PV3891.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Oscar+II+of+Sweden+portrait&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q09.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Sinking_of_The_Jeannette%28GN00268%29.jpg?width=2200",
+  "nombre": "n_08.jpg",
+  "origen": "The Sinking of The Jeannette(GN00268).jpg",
+  "licencia": "CC0",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Jules+Verne+portrait&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q10.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27Perilous_position_of_H.M.S._Terror%2C_Captain_Back%2C_in_the_Arctic_Regions_in_the_summer_of_1837%27_RMG_BHC3655.tiff?width=2200",
+  "nombre": "n_09.jpg",
+  "origen": "'Perilous position of H.M.S. Terror, Captain Back, in the Arctic Regions in the summer of 1837' RMG BHC3655.tiff",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Cinq+semaines+en+ballon+illustration&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q11.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS_%27Erebus%27_passing_through_the_chain_of_bergs%2C_1842_RMG_BHC3654.tiff?width=2200",
+  "nombre": "n_10.jpg",
+  "origen": "HMS 'Erebus' passing through the chain of bergs, 1842 RMG BHC3654.tiff",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Henri+Lachambre&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q12.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Return_of_the_Vega_to_Stockholm_24._April_1880.jpg?width=2200",
+  "nombre": "n_11.jpg",
+  "origen": "Return of the Vega to Stockholm 24. April 1880.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Svensksund+1930&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q13.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nordenski%C3%B6ldin_laiva_j%C3%A4iden_saartamana.jpg?width=2200",
+  "nombre": "n_12.jpg",
+  "origen": "Nordenskiöldin laiva jäiden saartamana.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9e+Stockholm+1930&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q14.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nansen-Bilder_Stollwerck%27s_Sammel-Album_No._2_1899_German_chocolate_trade_cards_Norwegian_explorer_Fridtjof_Nansen%27s_Fram_expedition_to_the_North_Pole_1893-96_%C3%98klands_trykksaker_Bergen_Public_Library_Norway.jpg?width=2200",
+  "nombre": "n_13.jpg",
+  "origen": "Nansen-Bilder Stollwerck's Sammel-Album No. 2 1899 German chocolate trade cards Norwegian explorer Fridtjof Nansen's Fram expedition to the North Pole 1893-96 Øklands trykksaker Bergen Public Library Norway.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Andr%C3%A9e+grave+Norra+begravningsplatsen&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q15.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Dutch_Arctic_Expedition_-_ILN-1879-0125-0012.jpg",
+  "nombre": "n_14.jpg",
+  "origen": "The Dutch Arctic Expedition - ILN-1879-0125-0012.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Trichinella+spiralis&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q16.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgohamna_-_img_30508.jpg?width=2200",
+  "nombre": "n_15.jpg",
+  "origen": "Virgohamna - img 30508.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Primus+stove&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q17.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Virgohamna-_DIG136308.tif?width=2200",
+  "nombre": "n_16.jpg",
+  "origen": "Svenska undsättningsexpeditionen 1928- Virgohamna- DIG136308.tif",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Gunnar+Horn+geolog&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q18.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Virgohamna-_DIG136309.tif?width=2200",
+  "nombre": "n_17.jpg",
+  "origen": "Svenska undsättningsexpeditionen 1928- Virgohamna- DIG136309.tif",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Bratvaag&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q19.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Virgohamna-_DIG136310.tif?width=2200",
+  "nombre": "n_18.jpg",
+  "origen": "Svenska undsättningsexpeditionen 1928- Virgohamna- DIG136310.tif",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=carrier+pigeon&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q20.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Andr%C3%A9el%C3%A4mningar_i_Virgohamna-_DIG136311.tif?width=2200",
+  "nombre": "n_19.jpg",
+  "origen": "Svenska undsättningsexpeditionen 1928- Andréelämningar i Virgohamna- DIG136311.tif",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kvit%C3%B8ya&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q21.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Rester_fr%C3%A5n_Andr%C3%A9es_l%C3%A4ger-_DIG136313.tif?width=2200",
+  "nombre": "n_20.jpg",
+  "origen": "Svenska undsättningsexpeditionen 1928- Rester från Andrées läger- DIG136313.tif",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=pack+ice+Arctic+19th+century+photograph&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q22.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Svenska_unds%C3%A4ttningsexpeditionen_1928-_Rester_av_Andr%C3%A9es_l%C3%A4ger-_DIG136312.tif?width=2200",
+  "nombre": "n_21.jpg",
+  "origen": "Svenska undsättningsexpeditionen 1928- Rester av Andrées läger- DIG136312.tif",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Spitsbergen+1896&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q23.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgohavn_1907_-_no-nb_digifoto_20150626_00299_bldsa_HR_H08_26.jpg?width=2200",
+  "nombre": "n_22.jpg",
+  "origen": "Virgohavn 1907 - no-nb digifoto 20150626 00299 bldsa HR H08 26.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nils+Ekholm+meteorolog&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q24.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgohamn_1907_-_no-nb_digifoto_20150626_00304_bldsa_HR_H08_31.jpg?width=2200",
+  "nombre": "n_23.jpg",
+  "origen": "Virgohamn 1907 - no-nb digifoto 20150626 00304 bldsa HR H08 31.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Svea+ballong+Andr%C3%A9e+1893&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q25.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrees_Station_at_Danskoen_Spitzbergen_Norway.jpg",
+  "nombre": "n_24.jpg",
+  "origen": "Andrees Station at Danskoen Spitzbergen Norway.jpg",
+  "licencia": "CC BY-SA 2.0",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Patent-+och+registreringsverket&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q26.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Advent_Bay_Spitsbergen_-_no-nb_digifoto_20160317_00387_bldsa_NGU0293.jpg?width=2200",
+  "nombre": "n_25.jpg",
+  "origen": "Advent Bay Spitsbergen - no-nb digifoto 20160317 00387 bldsa NGU0293.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Kungliga+Vetenskapsakademien+1890s&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q27.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esmarks_glacier_Isfjorden._Spitsbergen_-_no-nb_digifoto_20160317_00383_bldsa_NGU0294.jpg?width=2200",
+  "nombre": "n_26.jpg",
+  "origen": "Esmarks glacier Isfjorden. Spitsbergen - no-nb digifoto 20160317 00383 bldsa NGU0294.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Anna+Charlier&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q28.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isberg_dannes._Kalving._Isfjorden._Spitsbergen_-_no-nb_digifoto_20160317_00385_bldsa_NGU0296.jpg?width=2200",
+  "nombre": "n_27.jpg",
+  "origen": "Isberg dannes. Kalving. Isfjorden. Spitsbergen - no-nb digifoto 20160317 00385 bldsa NGU0296.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Strindberg+Nils+Andr%C3%A9e&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q29.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Tour_du_monde-12-p008.jpg",
+  "nombre": "n_28.jpg",
+  "origen": "Le Tour du monde-12-p008.jpg",
+  "licencia": "Public domain",
+  "autor": ""
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Nordenski%C3%B6ld+Vega+ice&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=300&format=json",
-  "nombre": "q30.json",
-  "licencia": "metadatos"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/W%C5%82odzimierz_Na%C5%82%C4%99cz_-_Noc_polarna_na_Spitsbergenie.jpg?width=2200",
+  "nombre": "n_29.jpg",
+  "origen": "Włodzimierz Nałęcz - Noc polarna na Spitsbergenie.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Nobel_%28Bain%29.png",
+  "nombre": "n_30.png",
+  "origen": "Alfred Nobel (Bain).png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar_II_of_Sweden_1898.jpg",
+  "nombre": "n_31.jpg",
+  "origen": "Oscar II of Sweden 1898.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar_II_of_Sweden.jpg",
+  "nombre": "n_32.jpg",
+  "origen": "Oscar II of Sweden.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules_Verne_by_%C3%89tienne_Carjat.jpg",
+  "nombre": "n_33.jpg",
+  "origen": "Jules Verne by Étienne Carjat.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cinq_Semaines_en_ballon_001.png",
+  "nombre": "n_34.png",
+  "origen": "Cinq Semaines en ballon 001.png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cinq_Semaines_en_ballon_079.png?width=2200",
+  "nombre": "n_35.jpg",
+  "origen": "Cinq Semaines en ballon 079.png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cinq_Semaines_en_ballon_005.png",
+  "nombre": "n_36.png",
+  "origen": "Cinq Semaines en ballon 005.png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Lachambre_by_Nadar.jpg",
+  "nombre": "n_37.jpg",
+  "origen": "Henri Lachambre by Nadar.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lachambre_balloon_factory_02.jpg?width=2200",
+  "nombre": "n_38.jpg",
+  "origen": "Lachambre balloon factory 02.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lachambre.balloon.factory.png?width=2200",
+  "nombre": "n_39.jpg",
+  "origen": "Lachambre.balloon.factory.png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_de_Mr._Lachambre_fabricant_de_ballons_de_baudruche%2C_aerostats%2C_etc.%2C_24_passage_des_favorites%2C_Paris%2C_Vaugirard%2C_aout_1883_LCCN2002735699.tif?width=2200",
+  "nombre": "n_40.jpg",
+  "origen": "Atelier de Mr. Lachambre fabricant de ballons de baudruche, aerostats, etc., 24 passage des favorites, Paris, Vaugirard, aout 1883 LCCN2002735699.tif",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/T5-_d721_-_Fig._539._%E2%80%94_Le_g%C3%A9n%C3%A9rateur_du_gaz_de_M._H._Lachambre.png?width=2200",
+  "nombre": "n_41.jpg",
+  "origen": "T5- d721 - Fig. 539. — Le générateur du gaz de M. H. Lachambre.png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Lachambre%2C_a%C3%A9ronaute-constructeur_brevet%C3%A9%2C_1875-90.jpg",
+  "nombre": "n_42.jpg",
+  "origen": "Henri Lachambre, aéronaute-constructeur breveté, 1875-90.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andre_grav_2009.jpg?width=2200",
+  "nombre": "n_43.jpg",
+  "origen": "Andre grav 2009.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trichinella_spiralis_cysts.tif?width=2200",
+  "nombre": "n_44.jpg",
+  "origen": "Trichinella spiralis cysts.tif",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Trichinella_Spiralis_x.s._%26_l.s._40x.png",
+  "nombre": "n_45.png",
+  "origen": "Trichinella Spiralis x.s. & l.s. 40x.png",
+  "licencia": "CC BY-SA 4.0",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primusk%C3%B6k_annons_1893.jpg",
+  "nombre": "n_46.jpg",
+  "origen": "Primuskök annons 1893.jpg",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Primus_Stove%2C_Lockheed_Sirius_%22Tingmissartoq%22%2C_Lindbergh_-_DPLA_-_e573df8697baac322ffe7801a0739f72_%28page_9%29.jpg",
+  "nombre": "n_47.jpg",
+  "origen": "Primus Stove, Lockheed Sirius \"Tingmissartoq\", Lindbergh - DPLA - e573df8697baac322ffe7801a0739f72 (page 9).jpg",
+  "licencia": "CC0",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pigeon_Messengers_%28Harper%27s_Engraving%29.png?width=2200",
+  "nombre": "n_48.jpg",
+  "origen": "Pigeon Messengers (Harper's Engraving).png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Homing_pigeon.jpg",
+  "nombre": "n_49.jpg",
+  "origen": "Homing pigeon.jpg",
+  "licencia": "CC BY-SA 2.5",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nils.Ekholm.png?width=2200",
+  "nombre": "n_50.jpg",
+  "origen": "Nils.Ekholm.png",
+  "licencia": "Public domain",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salomon_August_Andr%C3%A9e_-_Ingenieur%2C_Polarforscher%2C_Nils_Strindberg_-_Physiker%2C_Fotograf_und_Nils_Gustaf_Ekholm_-_Meteorologe%2C_Inventarnummer_58137.jpg",
+  "nombre": "n_51.jpg",
+  "origen": "Salomon August Andrée - Ingenieur, Polarforscher, Nils Strindberg - Physiker, Fotograf und Nils Gustaf Ekholm - Meteorologe, Inventarnummer 58137.jpg",
+  "licencia": "CC BY 4.0",
+  "autor": ""
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andreeexpedition.png?width=2200",
+  "nombre": "n_52.jpg",
+  "origen": "Andreeexpedition.png",
+  "licencia": "CC BY-SA 3.0",
+  "autor": ""
  }
 ]
