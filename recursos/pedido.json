@@ -1,149 +1,191 @@
 [
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/11th_and_Central_Tracy_California_14-May-2006.jpg",
-  "nombre": "z_tracy_centro.jpg",
-  "origen": "11th and Central Tracy California 14-May-2006.jpg",
-  "licencia": "Public domain",
-  "autor": "Michael Patrick"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Berryessa_Napa_Valley.jpg?width=1800",
+  "nombre": "z_berryessa3.jpg",
+  "origen": "Lake Berryessa Napa Valley.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Haha169"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tracy_aerial.jpg?width=1800",
-  "nombre": "z_tracy_aereo.jpg",
-  "origen": "Tracy aerial.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coyote_Area.jpg?width=1800",
+  "nombre": "z_berryessa4.jpg",
+  "origen": "Coyote Area.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Her93"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spanish_Flat_Outlook.jpg?width=1800",
+  "nombre": "z_berryessa5.jpg",
+  "origen": "Spanish Flat Outlook.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Her93"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Near_Smittle_Creek.jpg?width=1800",
+  "nombre": "z_berryessa6.jpg",
+  "origen": "Near Smittle Creek.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Her93"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Spanish_Flat_Recreational_Area.jpg?width=1800",
+  "nombre": "z_berryessa7.jpg",
+  "origen": "Spanish Flat Recreational Area.jpg",
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Her93"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Berryessa%2C_California%2C_looking_northeast_from_Oak_Shore.jpg?width=1800",
+  "nombre": "z_berryessa8.jpg",
+  "origen": "Lake Berryessa, California, looking northeast from Oak Shore.jpg",
+  "licencia": "CC BY 4.0",
+  "autor": "James Postema"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Berryessa%2C_CA_-_panoramio.jpg?width=1800",
+  "nombre": "z_berryessa9.jpg",
+  "origen": "Lake Berryessa, CA - panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "Jürgen Regel, Marian…"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013%2C_Lake_Berryessa_Sunset_-_panoramio.jpg?width=1800",
+  "nombre": "z_berryessa10.jpg",
+  "origen": "2013, Lake Berryessa Sunset - panoramio.jpg",
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Chris English"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Berryessa_aerial.jpg?width=1800",
+  "nombre": "z_berryessa11.jpg",
+  "origen": "Lake Berryessa aerial.jpg",
   "licencia": "CC BY-SA 4.0",
   "autor": "Dicklyon"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Modesto.png",
-  "nombre": "z_modesto.jpg",
-  "origen": "Downtown Modesto.png",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake_Berryessa_from_Spanish_Flat_Resort%2C_California.jpg",
+  "nombre": "z_berryessa12.jpg",
+  "origen": "Lake Berryessa from Spanish Flat Resort, California.jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Amy"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_Benicia_State_Recreation_Area_2022-04-24_175229_100_4278.jpg?width=1800",
+  "nombre": "z_benicia_area2.jpg",
+  "origen": "View from Benicia State Recreation Area 2022-04-24 175229 100 4278.jpg",
+  "licencia": "CC0",
+  "autor": "Lhimec"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/California_Zephyr_on_Benicia_California_Trestle_-_panoramio.jpg?width=1800",
+  "nombre": "z_benicia_tren.jpg",
+  "origen": "California Zephyr on Benicia California Trestle - panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "Loco Steve"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FMIB_49809_Municipal_Wharf_and_house%2C_Benicia%2C_California_Collapsed_Octgober_7th%2C_1920.jpeg",
+  "nombre": "z_benicia_muelle_viejo.jpg",
+  "origen": "FMIB 49809 Municipal Wharf and house, Benicia, California Collapsed Octgober 7th, 1920.jpeg",
   "licencia": "Public domain",
-  "autor": "City of Modesto"
+  "autor": "San Francisco Bay Marine Piling Committe"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coulterville%2C_California_State_Route_132%2C_2024-07_CN-01.jpg?width=1800",
-  "nombre": "z_carretera_132.jpg",
-  "origen": "Coulterville, California State Route 132, 2024-07 CN-01.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_Benicia_State_Recreation_Area_2022-04-24_175234_100_4279.jpg?width=1800",
+  "nombre": "z_benicia_area3.jpg",
+  "origen": "View from Benicia State Recreation Area 2022-04-24 175234 100 4279.jpg",
+  "licencia": "CC0",
+  "autor": "Lhimec"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Treasure_Island%2C_San_Francisco%2C_1969_%2849715861763%29.jpg",
+  "nombre": "z_sf_1969_ti1.jpg",
+  "origen": "Treasure Island, San Francisco, 1969 (49715861763).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "USMC Archives from Quantico, USA"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Treasure_Island%2C_San_Francisco%2C_1969_%2849715861583%29.jpg",
+  "nombre": "z_sf_1969_ti2.jpg",
+  "origen": "Treasure Island, San Francisco, 1969 (49715861583).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "USMC Archives from Quantico, USA"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Treasure_Island%2C_San_Francisco%2C_1969_%2849716402631%29.jpg",
+  "nombre": "z_sf_1969_ti3.jpg",
+  "origen": "Treasure Island, San Francisco, 1969 (49716402631).jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "USMC Archives from Quantico, USA"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_from_Laurel_Heights%2C_1952.jpg",
+  "nombre": "z_sf_1952_laurel.jpg",
+  "origen": "San Francisco from Laurel Heights, 1952.jpg",
+  "licencia": "CC BY 2.0",
+  "autor": "Cushman, Charles Weever, 1896-1972"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3196_Washington.jpg?width=1800",
+  "nombre": "z_washington_3196.jpg",
+  "origen": "3196 Washington.jpg",
   "licencia": "CC BY-SA 4.0",
-  "autor": "Steffen Schmitz (more photos)"
+  "autor": "Yngvadottir"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cablecar_tracks_in_San_Francisco%2C_1970.jpg",
-  "nombre": "z_sf_1970_cable.jpg",
-  "origen": "Cablecar tracks in San Francisco, 1970.jpg",
-  "licencia": "CC BY-SA 3.0",
-  "autor": "GeorgeLouis"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moved%2C_Filmore_district_1%2C_San_Francisco%2C_USA%2C_1970.jpg?width=1800",
-  "nombre": "z_sf_1970_fillmore.jpg",
-  "origen": "Moved, Filmore district 1, San Francisco, USA, 1970.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Muni_route_2_trolleybus_on_Presidio_Avenue%2C_July_2022.JPG?width=1800",
+  "nombre": "z_presidio_avenida.jpg",
+  "origen": "Muni route 2 trolleybus on Presidio Avenue, July 2022.JPG",
   "licencia": "CC BY-SA 4.0",
-  "autor": "Hartmut Schmidt Heidelberg "
+  "autor": "Pi.1415926535"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/One_foot_sunken_into_the_sand%2C_San_Francisco_beach%2C_1970.jpg?width=1800",
-  "nombre": "z_sf_1970_playa.jpg",
-  "origen": "One foot sunken into the sand, San Francisco beach, 1970.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Gate_Park_Bandshell%2C_San_Francisco%2C_1970.jpg?width=1800",
+  "nombre": "z_sf_1970_parque.jpg",
+  "origen": "Golden Gate Park Bandshell, San Francisco, 1970.jpg",
   "licencia": "CC BY-SA 4.0",
   "autor": "Hartmut Schmidt Heidelberg"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tear_sheets_from_San_Francisco_newspaper_1970%27s.jpg?width=1800",
-  "nombre": "z_periodicos_sf.jpg",
-  "origen": "Tear sheets from San Francisco newspaper 1970's.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Patrick%27s_Day_in_San_Francisco%2C_1970%2C_001.jpg?width=1800",
+  "nombre": "z_sf_1970_calle1.jpg",
+  "origen": "Saint Patrick's Day in San Francisco, 1970, 001.jpg",
   "licencia": "CC BY-SA 4.0",
-  "autor": "Nancy Wong"
+  "autor": "Hartmut Schmidt Heidelberg"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Law_%26_Order_6c_1968_issue_U.S._stamp.jpg",
-  "nombre": "z_sello_1968.jpg",
-  "origen": "Law & Order 6c 1968 issue U.S. stamp.jpg",
-  "licencia": "Public domain",
-  "autor": "Bureau of Engraving and Printing. Designed by Edward Vebell."
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_McHenry_Flag_-_Historic_Flag_Series_-_6c_1968_issue_U.S._stamp.jpg",
-  "nombre": "z_sello_1968b.jpg",
-  "origen": "Fort McHenry Flag - Historic Flag Series - 6c 1968 issue U.S. stamp.jpg",
-  "licencia": "Public domain",
-  "autor": "Bureau of Engraving and Printing."
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DNA_sequencing.jpg?width=1800",
-  "nombre": "z_adn.jpg",
-  "origen": "DNA sequencing.jpg",
-  "licencia": "Public domain",
-  "autor": "Linda Bartlett (Photographer)"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Armed_Forces_DNA_Identification_Laboratory_analysts_2018.jpg",
-  "nombre": "z_adn_lab.jpg",
-  "origen": "Armed Forces DNA Identification Laboratory analysts 2018.jpg",
-  "licencia": "Public domain",
-  "autor": "Air Force Staff Sgt. Nicole Leidholm, photographer"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J._Edgar_Hoover_Building.png",
-  "nombre": "z_fbi_edificio.jpg",
-  "origen": "J. Edgar Hoover Building.png",
-  "licencia": "Public domain",
-  "autor": "FBI"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/850bryant.jpg",
-  "nombre": "z_sfpd_850bryant.jpg",
-  "origen": "850bryant.jpg",
-  "licencia": "Public domain",
-  "autor": "Oliverlives at English Wikipedia"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_Hall_of_Justice_2017.jpg?width=1800",
-  "nombre": "z_sf_hall_justicia.jpg",
-  "origen": "San Francisco Hall of Justice 2017.jpg",
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Patrick%27s_Day_in_San_Francisco%2C_1970%2C_004.jpg?width=1800",
+  "nombre": "z_sf_1970_calle2.jpg",
+  "origen": "Saint Patrick's Day in San Francisco, 1970, 004.jpg",
   "licencia": "CC BY-SA 4.0",
-  "autor": "Dllu"
+  "autor": "Hartmut Schmidt Heidelberg"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Quad_lawn_University_of_Melbourne_2018.jpg?width=1800",
-  "nombre": "z_melbourne.jpg",
-  "origen": "Old Quad lawn University of Melbourne 2018.jpg",
-  "licencia": "CC BY-SA 4.0",
-  "autor": "Gracchus250"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tracy%2C_CA%2C_USA_-_panoramio_%2858%29.jpg?width=1800",
+  "nombre": "z_tracy2.jpg",
+  "origen": "Tracy, CA, USA - panoramio (58).jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "peter boy12qq12"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Left_palm_print_-_1.JPG?width=1800",
-  "nombre": "z_huella_palma.jpg",
-  "origen": "Left palm print - 1.JPG",
-  "licencia": "CC BY-SA 2.5 ar",
-  "autor": "Metrónomo"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tracy%2C_CA%2C_USA_-_panoramio_%2872%29.jpg?width=1800",
+  "nombre": "z_tracy3.jpg",
+  "origen": "Tracy, CA, USA - panoramio (72).jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "peter boy12qq12"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacific_Bell_telephone_booth.jpg?width=1800",
-  "nombre": "z_cabina.jpg",
-  "origen": "Pacific Bell telephone booth.jpg",
-  "licencia": "CC BY-SA 3.0",
-  "autor": "Runner1928"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Modesto%2C_Modesto%2C_CA%2C_USA_-_panoramio.jpg?width=1800",
+  "nombre": "z_modesto2.jpg",
+  "origen": "Downtown Modesto, Modesto, CA, USA - panoramio.jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "peter boy12qq12"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_pay_telephone%2C_Imperial_County%2C_California_-_panoramio.jpg?width=1800",
-  "nombre": "z_telefono_viejo.jpg",
-  "origen": "Old pay telephone, Imperial County, California - panoramio.jpg",
-  "licencia": "CC BY-SA 3.0",
-  "autor": "redrockerfan"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Telephone_Booth_Klamath_California.jpg",
-  "nombre": "z_cabina2.jpg",
-  "origen": "Telephone Booth Klamath California.jpg",
-  "licencia": "Public domain",
-  "autor": "Ellin Beltz"
- },
- {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Daniel_Boone_%28SSBN-629%29_at_Mare_Island_Navy_Yard_1964.jpg?width=1800",
-  "nombre": "z_mare_island_1964.jpg",
-  "origen": "USS Daniel Boone (SSBN-629) at Mare Island Navy Yard 1964.jpg",
-  "licencia": "Public domain",
-  "autor": "U.S. Navy Photo No. 62581"
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Modesto%2C_Modesto%2C_CA%2C_USA_-_panoramio_%282%29.jpg?width=1800",
+  "nombre": "z_modesto3.jpg",
+  "origen": "Downtown Modesto, Modesto, CA, USA - panoramio (2).jpg",
+  "licencia": "CC BY 3.0",
+  "autor": "peter boy12qq12"
  }
 ]
