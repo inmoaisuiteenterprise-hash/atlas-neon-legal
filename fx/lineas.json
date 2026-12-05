@@ -1,0 +1,164 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 12.6,
+  "acierto": 0.93,
+  "parecido": 0.936,
+  "texto": "Betty Lou Jensen tiene dieciséis años y estudia en el instituto Hogan, en Vallejo. David Faraday, de diecisiete, estudia en el instituto público de la ciudad. Es su primera cita.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 13.1,
+  "b": 23.87,
+  "acierto": 0.97,
+  "parecido": 0.952,
+  "texto": "Minutos más tarde, una mujer que conducía hacia Benicia encontró a los dos jóvenes en el suelo, junto al Rambler. Aceleró en busca de ayuda y paró a una patrulla.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 24.37,
+  "b": 34.34,
+  "acierto": 0.6,
+  "parecido": 0.932,
+  "texto": "Darlín Ferrin tiene veintidós años y trabaja de camarera en un restaurante de la ciudad. Esa noche recoge en su coche a Michael Mageau, de diecinueve.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 34.84,
+  "b": 45.44,
+  "acierto": 0.62,
+  "parecido": 0.952,
+  "texto": "Darlín no sobrevivió. Michael sí, con heridas graves. Según su descripción, era un hombre corpulento, de cara ancha y pelo corto y rizado.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 45.94,
+  "b": 58.4,
+  "acierto": 1.0,
+  "parecido": 0.958,
+  "texto": "El texto, lleno de faltas, decía que lo hacía porque le divertía. Que el hombre es el animal más peligroso de todos. Y que, cuando muriera, todas sus víctimas le servirían como esclavos en el más allá.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 58.9,
+  "b": 71.7,
+  "acierto": 1.0,
+  "parecido": 0.96,
+  "texto": "Es la primera vez que usa ese nombre. Y firma, como en todas sus cartas, con el símbolo que se convertirá en su marca: un círculo atravesado por una cruz, como el punto de mira de un arma.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 72.2,
+  "b": 83.65,
+  "acierto": 0.7,
+  "parecido": 0.945,
+  "texto": "Veintisiete de septiembre de mil novecientos sesenta y nueve. Sábado por la tarde en Lake Berryessa, un lago rodeado de colinas, a unos cuarenta kilómetros de Napa.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 84.15,
+  "b": 93.08,
+  "acierto": 1.0,
+  "parecido": 0.947,
+  "texto": "Ven al pasajero limpiando con calma el interior del taxi y rebuscando en la ropa del taxista. Y lo ven alejarse caminando, sin prisa.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 93.58,
+  "b": 103.04,
+  "acierto": 0.93,
+  "parecido": 0.926,
+  "texto": "Muy cerca de allí, dos agentes en un coche patrulla, Donald Fouke y Eric Zelms, se cruzan con un hombre blanco que camina tranquilamente hacia el parque.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 103.54,
+  "b": 109.54,
+  "acierto": 0.93,
+  "parecido": 0.935,
+  "texto": "No encaja con la descripción que han oído. Según contaría Fouke, no llegaron a pararlo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 110.04,
+  "b": 118.79,
+  "acierto": 1.0,
+  "parecido": 0.938,
+  "texto": "«Soy el asesino del taxista», escribe. Y termina con una amenaza que paraliza la ciudad: atacar un autobús escolar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 119.29,
+  "b": 130.55,
+  "acierto": 1.0,
+  "parecido": 0.929,
+  "texto": "Semanas después, en una carta de siete páginas, el Zodiaco asegura que aquella noche dos policías hablaron con él, apenas tres minutos después del crimen. Y lo dejaron marchar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 12,
+  "a": 131.05,
+  "b": 136.37,
+  "acierto": 1.0,
+  "parecido": 0.926,
+  "texto": "Al día siguiente llega aquella carta de siete páginas, con el dibujo de una supuesta bomba.",
+  "pausa": 0.5
+ },
+ {
+  "i": 13,
+  "a": 136.87,
+  "b": 141.96,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "Según su relato, durante cerca de dos horas recorren carreteras secundarias del valle.",
+  "pausa": 0.5
+ },
+ {
+  "i": 14,
+  "a": 142.46,
+  "b": 154.13,
+  "acierto": 0.39,
+  "parecido": 0.949,
+  "texto": "Para dos mil nueve, la policía de San Francisco había investigado a unos dos mil quinientos sospechosos. Solo uno fue señalado públicamente por las autoridades: Árzur Li Álen.",
+  "pausa": 0.5
+ },
+ {
+  "i": 15,
+  "a": 154.63,
+  "b": 166.45,
+  "acierto": 1.0,
+  "parecido": 0.945,
+  "texto": "Según la prensa, la policía de Riverside consideró sus pruebas, en gran parte, circunstanciales. Y el FBI respondió que el caso seguía abierto y que no tenía nada nuevo que comunicar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 16,
+  "a": 166.95,
+  "b": 174.01,
+  "acierto": 0.69,
+  "parecido": 0.927,
+  "texto": "David, Betty Lou, Darlín, Cecelia y Paul tenían entre dieciséis y veintinueve años.",
+  "pausa": 0.5
+ },
+ {
+  "i": 17,
+  "a": 174.51,
+  "b": 186.35,
+  "acierto": 0.75,
+  "parecido": 0.94,
+  "texto": "A otros tres hombres tardaron treinta y tres años en encontrarlos: despegaron en globo hacia el Polo Norte en mil ochocientos noventa y siete… y dejaron varios carretes de fotos sin revelar.",
+  "pausa": 0.5
+ }
+]
