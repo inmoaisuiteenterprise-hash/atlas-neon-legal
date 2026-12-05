@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.81,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "texto": "Para entender quién escribió esas cartas hay que volver ocho meses atrás.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 5.31,
+  "b": 15.07,
+  "acierto": 0.73,
+  "parecido": 0.947,
+  "texto": "Veinte de diciembre de mil novecientos sesenta y ocho. Lake Herman Road, una carretera sin farolas a las afueras de Benicia, al norte de San Francisco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 15.57,
+  "b": 22.37,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "texto": "Allí, junto a la entrada de una estación de bombeo, las parejas jóvenes aparcaban para estar a solas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 22.87,
+  "b": 30.93,
+  "acierto": 0.63,
+  "parecido": 0.946,
+  "texto": "Esa noche había un coche aparcado: David Faraday, de diecisiete años, y Betty Lou Jensen, de dieciséis.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 31.43,
+  "b": 35.71,
+  "acierto": 0.92,
+  "parecido": 0.903,
+  "texto": "Poco después de las once, otro coche se detuvo junto al suyo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 36.71,
+  "b": 44.03,
+  "acierto": 1.0,
+  "parecido": 0.94,
+  "texto": "Minutos más tarde, una conductora que pasaba por allí vio a los dos chicos tendidos en la tierra y fue a buscar ayuda.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 44.53,
+  "b": 48.77,
+  "acierto": 0.91,
+  "parecido": 0.898,
+  "texto": "Betty Lou murió en el lugar. David, de camino al hospital.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 49.27,
+  "b": 53.57,
+  "acierto": 1.0,
+  "parecido": 0.884,
+  "texto": "No hubo robo. No hubo testigos. No hubo motivo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 54.07,
+  "b": 62.48,
+  "acierto": 1.0,
+  "parecido": 0.949,
+  "texto": "La policía habló con familias, compañeros de instituto, antiguos novios. Nada encajaba. El caso se fue enfriando.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 62.98,
+  "b": 69.26,
+  "acierto": 1.0,
+  "parecido": 0.938,
+  "texto": "Hasta que, siete meses después, alguien llamó a la policía para recordarles que no lo habían resuelto.",
+  "pausa": 1.0
+ }
+]

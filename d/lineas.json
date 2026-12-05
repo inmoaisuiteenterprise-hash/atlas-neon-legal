@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.85,
+  "acierto": 1.0,
+  "parecido": 0.903,
+  "texto": "Cuatro semanas después llegan las tres cartas del principio.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 4.35,
+  "b": 14.68,
+  "acierto": 0.88,
+  "parecido": 0.953,
+  "texto": "El Vallejo Times-Herald, el San Francisco Chronicle y el San Francisco Examiner reciben cada uno un tercio de un criptograma de cuatrocientos ocho símbolos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 15.18,
+  "b": 21.31,
+  "acierto": 1.0,
+  "parecido": 0.921,
+  "texto": "La policía pide ayuda a la Marina y al FBI. Pero quien lo resuelve no es ningún experto.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 21.81,
+  "b": 28.05,
+  "acierto": 0.68,
+  "parecido": 0.926,
+  "texto": "Es un profesor de instituto de Salinas, Donald Harden, y sobre todo su mujer, Bettye.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 28.55,
+  "b": 40.61,
+  "acierto": 0.97,
+  "parecido": 0.922,
+  "texto": "Bettye pensó como él. Un hombre que necesita tanta atención empezaría el mensaje hablando de sí mismo, con la palabra «yo». Y en algún momento escribiría la palabra «matar».",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 41.61,
+  "b": 42.52,
+  "acierto": 1.0,
+  "parecido": 0.825,
+  "texto": "Tenía razón.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 43.02,
+  "b": 52.94,
+  "acierto": 0.96,
+  "parecido": 0.938,
+  "texto": "El mensaje, lleno de faltas de ortografía, decía que matar le gustaba más que cazar animales, porque el hombre es el animal más peligroso.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 53.44,
+  "b": 58.48,
+  "acierto": 1.0,
+  "parecido": 0.946,
+  "texto": "Y que, cuando muriera, todas sus víctimas renacerían en el paraíso como sus esclavos.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 59.48,
+  "b": 67.19,
+  "acierto": 0.94,
+  "parecido": 0.943,
+  "texto": "Pero el nombre que había prometido no aparecía. Las últimas dieciocho letras del cifrado no formaban ninguna palabra.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 67.69,
+  "b": 78.01,
+  "acierto": 1.0,
+  "parecido": 0.928,
+  "texto": "Mientras tanto, el Examiner había recibido otra carta. La policía le había pedido que demostrara que era el autor, y él contestó con más detalles de los crímenes.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 78.51,
+  "b": 83.53,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "texto": "La carta empezaba así: «Querido editor, aquí habla el Zodiaco».",
+  "pausa": 1.0
+ },
+ {
+  "i": 11,
+  "a": 84.53,
+  "b": 93.15,
+  "acierto": 1.0,
+  "parecido": 0.929,
+  "texto": "Era la primera vez que usaba ese nombre. Y firmaba con un símbolo: un círculo atravesado por una cruz, como una mira telescópica.",
+  "pausa": 0.5
+ }
+]

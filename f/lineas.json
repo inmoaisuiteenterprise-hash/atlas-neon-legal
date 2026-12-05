@@ -1,0 +1,128 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.44,
+  "acierto": 1.0,
+  "parecido": 0.942,
+  "texto": "Dos semanas después, el Zodiaco cambia todo lo que la policía creía saber de él.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 5.94,
+  "b": 10.52,
+  "acierto": 0.45,
+  "parecido": 0.926,
+  "texto": "Once de octubre de mil novecientos sesenta y nueve. San Francisco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 11.02,
+  "b": 20.91,
+  "acierto": 0.92,
+  "parecido": 0.942,
+  "texto": "Un pasajero sube a un taxi en el centro y pide ir al barrio de Presidio Heights. El taxista se llama Paul Stine. Tiene veintinueve años.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 21.41,
+  "b": 26.04,
+  "acierto": 1.0,
+  "parecido": 0.915,
+  "texto": "En la esquina de las calles Washington y Cherry, el pasajero le dispara.",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 27.04,
+  "b": 39.19,
+  "acierto": 1.0,
+  "parecido": 0.923,
+  "texto": "Esta vez sí hay testigos: tres adolescentes que lo ven todo desde una ventana al otro lado de la calle. Llaman a la policía mientras el hombre limpia el taxi con calma… y se aleja caminando.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 39.69,
+  "b": 42.53,
+  "acierto": 1.0,
+  "parecido": 0.923,
+  "texto": "Y aquí ocurre el error más famoso del caso.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 43.53,
+  "b": 47.05,
+  "acierto": 1.0,
+  "parecido": 0.921,
+  "texto": "La centralita difunde que el sospechoso es un hombre negro.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 47.55,
+  "b": 57.39,
+  "acierto": 0.97,
+  "parecido": 0.918,
+  "texto": "A dos manzanas de allí, dos agentes en un coche patrulla, Donald Fouke y Eric Zelms, se cruzan con un hombre blanco que camina sin prisa hacia el parque Presidio.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 57.89,
+  "b": 64.39,
+  "acierto": 1.0,
+  "parecido": 0.92,
+  "texto": "No lo paran. No encaja con la descripción. Minutos después, la descripción se corrige.",
+  "pausa": 1.0
+ },
+ {
+  "i": 9,
+  "a": 65.39,
+  "b": 74.65,
+  "acierto": 0.71,
+  "parecido": 0.934,
+  "texto": "Dos días más tarde, el Chronicle recibe una carta. Dentro hay un trozo de tela manchada de sangre, cortado de la camisa de Paul Stine.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 75.15,
+  "b": 82.43,
+  "acierto": 0.95,
+  "parecido": 0.945,
+  "texto": "Y una amenaza nueva: disparar a las ruedas de un autobús escolar y «cazar a los niños según vayan saliendo».",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 82.93,
+  "b": 87.96,
+  "acierto": 1.0,
+  "parecido": 0.912,
+  "texto": "Durante semanas, los autobuses de la zona circularon escoltados por la policía.",
+  "pausa": 0.5
+ },
+ {
+  "i": 12,
+  "a": 88.46,
+  "b": 100.26,
+  "acierto": 0.89,
+  "parecido": 0.953,
+  "texto": "Con lo que contaron los testigos y los dos agentes se hizo el retrato robot que hoy todo el mundo conoce: un hombre blanco, de entre veinticinco y cuarenta y cinco años, pelo corto, gafas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 13,
+  "a": 100.76,
+  "b": 110.65,
+  "acierto": 1.0,
+  "parecido": 0.941,
+  "texto": "Y semanas después llegó otra carta, de siete páginas, en la que el Zodiaco decía que dos policías habían hablado con él apenas tres minutos después del crimen.",
+  "pausa": 1.0
+ }
+]

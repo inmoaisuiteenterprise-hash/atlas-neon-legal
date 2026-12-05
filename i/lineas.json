@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.77,
+  "acierto": 1.0,
+  "parecido": 0.901,
+  "texto": "En los meses siguientes llegan más cartas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 3.27,
+  "b": 15.09,
+  "acierto": 0.91,
+  "parecido": 0.943,
+  "texto": "Un mapa de la bahía con un cifrado de treinta y dos símbolos, que según él indicaba dónde había escondido una bomba. La bomba nunca apareció. El cifrado tampoco se ha resuelto.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 15.59,
+  "b": 22.29,
+  "acierto": 0.96,
+  "parecido": 0.94,
+  "texto": "Una parodia de una ópera cómica, El Mikado, con una lista de lo que les haría a sus esclavos en el más allá.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 22.79,
+  "b": 29.44,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Una tarjeta de Halloween al periodista Paul Avery, del Chronicle: «Cucú, estás condenado».",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 29.94,
+  "b": 35.81,
+  "acierto": 1.0,
+  "parecido": 0.943,
+  "texto": "Y en casi todas, un marcador. Su número contra el de la policía de San Francisco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 36.31,
+  "b": 43.7,
+  "acierto": 0.29,
+  "parecido": 0.941,
+  "texto": "En abril de mil novecientos setenta: «Zodiaco, diez. Policía, cero». En julio, trece.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 44.2,
+  "b": 50.12,
+  "acierto": 1.0,
+  "parecido": 0.946,
+  "texto": "Las autoridades solo han podido vincularle cinco muertes. Pero el número seguía subiendo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 51.12,
+  "b": 60.45,
+  "acierto": 0.75,
+  "parecido": 0.908,
+  "texto": "La última carta que la policía considera auténtica llegó el veintinueve de enero de mil novecientos setenta y cuatro. Elogiaba la película El exorcista.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 60.95,
+  "b": 67.81,
+  "acierto": 0.8,
+  "parecido": 0.931,
+  "texto": "Y terminaba con el marcador definitivo: «Yo, treinta y siete. Policía de San Francisco, cero».",
+  "pausa": 1.0
+ },
+ {
+  "i": 9,
+  "a": 68.81,
+  "b": 70.5,
+  "acierto": 1.0,
+  "parecido": 0.847,
+  "texto": "Después, el silencio.",
+  "pausa": 0.5
+ }
+]

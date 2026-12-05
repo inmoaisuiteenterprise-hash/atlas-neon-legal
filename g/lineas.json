@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.42,
+  "acierto": 0.81,
+  "parecido": 0.941,
+  "texto": "Octubre de mil novecientos sesenta y nueve. Un hombre llama en directo a un programa matinal de televisión, el de Jim Dunbar, y dice ser el Zodiaco.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 10.92,
+  "b": 22.21,
+  "acierto": 1.0,
+  "parecido": 0.936,
+  "texto": "Pide hablar con el abogado más famoso de San Francisco, Melvin Belli. Se hace llamar «Sam». Dice que tiene dolores de cabeza. Que no quiere ir a la cámara de gas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 22.71,
+  "b": 26.68,
+  "acierto": 0.8,
+  "parecido": 0.927,
+  "texto": "Belli acude a una cita en Daly City. Nadie aparece.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 27.18,
+  "b": 32.18,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "texto": "Más tarde se supo que aquella llamada la había hecho un paciente de un hospital psiquiátrico.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 32.68,
+  "b": 34.76,
+  "acierto": 1.0,
+  "parecido": 0.902,
+  "texto": "Pero el verdadero Zodiaco estaba mirando.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 35.76,
+  "b": 45.35,
+  "acierto": 0.59,
+  "parecido": 0.952,
+  "texto": "El ocho de noviembre de mil novecientos sesenta y nueve, el Chronicle recibe una tarjeta con un nuevo cifrado: trescientos cuarenta símbolos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 45.85,
+  "b": 55.1,
+  "acierto": 1.0,
+  "parecido": 0.956,
+  "texto": "Esta vez, los Harden no pudieron. Ni la Marina, ni el FBI, ni los criptógrafos aficionados que lo intentaron durante décadas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 55.6,
+  "b": 60.25,
+  "acierto": 1.0,
+  "parecido": 0.932,
+  "texto": "Algunos llegaron a pensar que no significaba nada. Que era una burla.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 61.25,
+  "b": 73.03,
+  "acierto": 0.94,
+  "parecido": 0.935,
+  "texto": "En Navidad, el Zodiaco escribe al propio Belli. Le manda otro trozo de la camisa de Paul Stine… y le pide ayuda. Dice que no puede controlarse, que teme volver a matar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 73.53,
+  "b": 75.7,
+  "acierto": 1.0,
+  "parecido": 0.877,
+  "texto": "Nunca hubo una segunda carta para Belli.",
+  "pausa": 1.0
+ }
+]

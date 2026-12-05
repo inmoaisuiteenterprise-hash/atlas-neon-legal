@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.91,
+  "acierto": 0.8,
+  "parecido": 0.955,
+  "texto": "Veintidós de marzo de mil novecientos setenta. Kathleen Johns conduce de noche cerca de Modesto, con su hija de diez meses y embarazada de siete.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 10.41,
+  "b": 18.3,
+  "acierto": 1.0,
+  "parecido": 0.948,
+  "texto": "Un coche le hace señales con las luces. El conductor le dice que una de sus ruedas se tambalea y se ofrece a arreglarla.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 18.8,
+  "b": 22.27,
+  "acierto": 1.0,
+  "parecido": 0.921,
+  "texto": "Cuando ella reanuda la marcha, la rueda se sale.",
+  "pausa": 1.0
+ },
+ {
+  "i": 3,
+  "a": 23.27,
+  "b": 29.1,
+  "acierto": 1.0,
+  "parecido": 0.952,
+  "texto": "El mismo hombre se ofrece a llevarla a una gasolinera. Ella sube a su coche con su hija.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 29.6,
+  "b": 33.77,
+  "acierto": 1.0,
+  "parecido": 0.942,
+  "texto": "Pasan por delante de varias gasolineras. Él no se detiene.",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 34.77,
+  "b": 38.58,
+  "acierto": 1.0,
+  "parecido": 0.903,
+  "texto": "Durante hora y media recorren carreteras secundarias cerca de Tracy.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 39.08,
+  "b": 44.61,
+  "acierto": 1.0,
+  "parecido": 0.938,
+  "texto": "En un cruce, Kathleen salta con su hija en brazos y corre a esconderse en un campo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 45.11,
+  "b": 52.66,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "texto": "Llega a la comisaría de Patterson. Y allí, en la pared, ve un cartel de búsqueda con el retrato robot del Zodiaco.",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 53.66,
+  "b": 58.24,
+  "acierto": 1.0,
+  "parecido": 0.913,
+  "texto": "Dice que es el hombre que la ha llevado. Su coche apareció quemado.",
+  "pausa": 0.5
+ },
+ {
+  "i": 9,
+  "a": 58.74,
+  "b": 68.98,
+  "acierto": 0.95,
+  "parecido": 0.943,
+  "texto": "Un mes después, el Zodiaco envía una nueva carta, con un cifrado de solo trece símbolos. Delante escribe: «Mi nombre es…».",
+  "pausa": 1.0
+ },
+ {
+  "i": 10,
+  "a": 69.98,
+  "b": 73.83,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "texto": "Ese cifrado, a día de hoy, no se ha resuelto.",
+  "pausa": 0.5
+ }
+]

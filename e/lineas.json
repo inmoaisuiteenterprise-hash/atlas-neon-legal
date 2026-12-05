@@ -1,0 +1,119 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.23,
+  "acierto": 0.56,
+  "parecido": 0.938,
+  "texto": "Veintisiete de septiembre de mil novecientos sesenta y nueve. Lake Berryessa, unos cincuenta kilómetros al norte de Napa.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 8.73,
+  "b": 17.63,
+  "acierto": 0.84,
+  "parecido": 0.928,
+  "texto": "Bryan Hartnell, de veinte años, y Cecelia Shepard, de veintidós, dos estudiantes universitarios, pasan la tarde en la orilla.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 18.13,
+  "b": 23.71,
+  "acierto": 1.0,
+  "parecido": 0.926,
+  "texto": "Cecelia ve a un hombre que los observa entre los árboles. Desaparece. Y vuelve.",
+  "pausa": 1.0
+ },
+ {
+  "i": 3,
+  "a": 24.71,
+  "b": 37.93,
+  "acierto": 1.0,
+  "parecido": 0.951,
+  "texto": "Lleva algo que nadie había visto antes: una capucha negra cuadrada, con gafas de sol sujetas sobre los ojos, y en el pecho, el mismo símbolo de las cartas. El círculo y la cruz.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 38.43,
+  "b": 45.53,
+  "acierto": 1.0,
+  "parecido": 0.943,
+  "texto": "Les apunta con una pistola. Les dice que es un preso fugado, que solo quiere su coche y su dinero para llegar a México.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 46.03,
+  "b": 54.36,
+  "acierto": 0.83,
+  "parecido": 0.934,
+  "texto": "Obliga a Cecelia a atar a Bryan. Habla con calma durante varios minutos. Y entonces saca un cuchillo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 55.36,
+  "b": 61.14,
+  "acierto": 0.92,
+  "parecido": 0.941,
+  "texto": "Bryan sobrevivió haciéndose el muerto. Cecelia murió dos días después en el hospital.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 61.64,
+  "b": 69.05,
+  "acierto": 0.95,
+  "parecido": 0.937,
+  "texto": "Antes de irse, el encapuchado se acercó al coche de Bryan y, con un rotulador, dibujó su símbolo en la puerta.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 69.55,
+  "b": 82.64,
+  "acierto": 0.4,
+  "parecido": 0.945,
+  "texto": "Debajo escribió una lista: «Vallejo. Doce, veinte, sesenta y ocho. Siete, cuatro, sesenta y nueve. Septiembre, veintisiete, sesenta y nueve, seis y media. Con cuchillo».",
+  "pausa": 1.0
+ },
+ {
+  "i": 9,
+  "a": 83.64,
+  "b": 87.13,
+  "acierto": 1.0,
+  "parecido": 0.914,
+  "texto": "Las fechas de todos sus ataques. Como quien lleva la cuenta.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 87.63,
+  "b": 98.35,
+  "acierto": 0.93,
+  "parecido": 0.938,
+  "texto": "A las siete y cuarenta, desde una cabina en el centro de Napa, llamó a la policía: «Quiero informar de un asesinato… no, de un doble asesinato».",
+  "pausa": 0.5
+ },
+ {
+  "i": 11,
+  "a": 98.85,
+  "b": 107.35,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "texto": "Cuando llegaron los agentes, el teléfono seguía descolgado. En el auricular encontraron la huella de la palma de una mano, todavía húmeda.",
+  "pausa": 1.0
+ },
+ {
+  "i": 12,
+  "a": 108.35,
+  "b": 110.71,
+  "acierto": 1.0,
+  "parecido": 0.901,
+  "texto": "Nunca se ha identificado a quién pertenece.",
+  "pausa": 0.5
+ }
+]

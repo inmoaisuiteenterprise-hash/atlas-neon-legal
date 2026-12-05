@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.67,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "texto": "Y entonces, el cifrado que nadie había podido leer.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 4.17,
+  "b": 9.91,
+  "acierto": 0.5,
+  "parecido": 0.942,
+  "texto": "David Oranchak, un programador de Virginia, llevaba intentándolo desde dos mil seis.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 10.41,
+  "b": 19.89,
+  "acierto": 0.88,
+  "parecido": 0.946,
+  "texto": "Años después se le unió Sam Blake, un matemático de la Universidad de Melbourne, que generó unas seiscientas cincuenta mil formas distintas de leer la cuadrícula.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 20.39,
+  "b": 27.33,
+  "acierto": 0.89,
+  "parecido": 0.921,
+  "texto": "Y Jarl Van Eycke, un programador belga, las pasó por un programa de descifrado creado por él mismo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 27.83,
+  "b": 37.96,
+  "acierto": 0.88,
+  "parecido": 0.927,
+  "texto": "A finales de noviembre de dos mil veinte, entre millones de combinaciones sin sentido, el programa escupió dos frases: «intentando atraparme» y «cámara de gas».",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 38.96,
+  "b": 49.33,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "texto": "El truco estaba en el orden: el Zodiaco no había escrito el mensaje en filas, sino en diagonal, saltando casillas, y en tres bloques separados.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 49.83,
+  "b": 58.47,
+  "acierto": 0.78,
+  "parecido": 0.942,
+  "texto": "El cinco de diciembre de dos mil veinte enviaron la solución al FBI. El once de diciembre, el FBI confirmó que era correcta.",
+  "pausa": 0.5
+ },
+ {
+  "i": 7,
+  "a": 58.97,
+  "b": 60.08,
+  "acierto": 1.0,
+  "parecido": 0.844,
+  "texto": "El mensaje decía:",
+  "pausa": 1.0
+ },
+ {
+  "i": 8,
+  "a": 61.08,
+  "b": 72.55,
+  "acierto": 1.0,
+  "parecido": 0.92,
+  "texto": "«Espero que os estéis divirtiendo mucho intentando atraparme. Ese no era yo en el programa de televisión. No tengo miedo a la cámara de gas, porque me enviará al paraíso antes».",
+  "pausa": 1.0
+ },
+ {
+  "i": 9,
+  "a": 73.55,
+  "b": 76.65,
+  "acierto": 1.0,
+  "parecido": 0.927,
+  "texto": "Ni un nombre. Ni una pista sobre quién era.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 77.15,
+  "b": 88.75,
+  "acierto": 0.81,
+  "parecido": 0.949,
+  "texto": "Solo la confirmación de que, aquella mañana de octubre de mil novecientos sesenta y nueve, el verdadero Zodiaco estaba viendo la televisión… como todos los demás.",
+  "pausa": 1.0
+ }
+]
