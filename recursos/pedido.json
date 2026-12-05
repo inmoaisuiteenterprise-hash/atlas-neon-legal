@@ -1,30 +1,107 @@
 [
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1873_Map_of_the_region_adjacent_to_the_bay_of_San_Francisco%2C_by_U.S._Coast_Survey_and_Surveyor_General%27s_Office%2C_C._F._Hoffman%2C_Julius_Bien%2C_from_the_Digital_Commonwealth_-_commonwealth_4m90fc21k.jpg?width=2400",
-  "nombre": "z_mapa_bahia_1873.jpg",
-  "origen": "1873 Map of the region adjacent to the bay of San Francisco, by U.S. Coast Survey and Surveyor General's Office, C. F. Hoffman, Julius Bien, from the Digital Commonwealth - commonwealth 4m90fc21k.jpg",
-  "licencia": "Public domain",
-  "autor": "\nUS. Coast Survey and Surveyor General's Office, C. F. Hoffm"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AZodiac_killer",
+  "nombre": "cat_Zodiac_killer.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SF_Bay_area_USGS.jpg",
-  "nombre": "z_mapa_bahia_sat.jpg",
-  "origen": "SF Bay area USGS.jpg",
-  "licencia": "Public domain",
-  "autor": "USGS"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AZodiac_killer_%28FBI_documents%29",
+  "nombre": "cat_Zodiac_killer_(FBI_documents).json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sfbay_srt_1906108.jpg",
-  "nombre": "z_mapa_bahia_relieve.jpg",
-  "origen": "Sfbay srt 1906108.jpg",
-  "licencia": "Public domain",
-  "autor": "Jesse Allen, Earth Observatory"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AMessages_from_the_Zodiac_killer",
+  "nombre": "cat_Messages_from_the_Zodiac_killer.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/From_San_Francisco_Bay_to_the_northern_boundary_of_California_-_from_explorations_and_surveys_LOC_98688433.jpg?width=2400",
-  "nombre": "z_mapa_norte_1850s.jpg",
-  "origen": "From San Francisco Bay to the northern boundary of California - from explorations and surveys LOC 98688433.jpg",
-  "licencia": "Public domain",
-  "autor": "Williamson, R. S. (Robert Stockton); Davis, Jefferson; Abbot"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3AMelvin_Belli",
+  "nombre": "cat_Melvin_Belli.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3ADave_Toschi",
+  "nombre": "cat_Dave_Toschi.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3ARobert_Graysmith",
+  "nombre": "cat_Robert_Graysmith.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=500&cmtype=file|subcat&cmtitle=Category%3APaul_Avery",
+  "nombre": "cat_Paul_Avery.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Zodiac%20Faraday%20Jensen",
+  "nombre": "bus_Zodiac_Faraday_Jensen.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Darlene%20Ferrin",
+  "nombre": "bus_Darlene_Ferrin.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Cecelia%20Shepard",
+  "nombre": "bus_Cecelia_Shepard.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Paul%20Stine",
+  "nombre": "bus_Paul_Stine.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Bryan%20Hartnell",
+  "nombre": "bus_Bryan_Hartnell.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Michael%20Mageau",
+  "nombre": "bus_Michael_Mageau.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Kathleen%20Johns",
+  "nombre": "bus_Kathleen_Johns.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Arthur%20Leigh%20Allen",
+  "nombre": "bus_Arthur_Leigh_Allen.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Toschi",
+  "nombre": "bus_Toschi.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Paul%20Avery%20Chronicle",
+  "nombre": "bus_Paul_Avery_Chronicle.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Lake%20Berryessa%201960s",
+  "nombre": "bus_Lake_Berryessa_1960s.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Vallejo%201969",
+  "nombre": "bus_Vallejo_1969.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=Presidio%20Heights%201960s",
+  "nombre": "bus_Presidio_Heights_1960s.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=search&srnamespace=6&srlimit=50&srsearch=San%20Francisco%20Chronicle%20building%201960s",
+  "nombre": "bus_San_Francisco_Chronicle_building_1960s.json",
+  "licencia": "API"
  }
 ]
