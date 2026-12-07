@@ -1,67 +1,92 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url|size|extmetadata&titles=File%3ADarlene%20Ferrin%20Zodiac%20Killer%20Ventura%20County%20Star%2019%20October%201969.jpg%7CFile%3AD.A.F.B.LJ.Lake%20Herman%20Road%201968%20A.jpg%7CFile%3ADAVETOSCHI.jpg%7CFile%3AMelvin%20Belli%201967.jpg%7CFile%3AZodiac-MelvinBelli.jpg%7CFile%3AZodiac%20Paul%20Stine%20Washington%20and%20Cherry%20Presidio%20Heights%20October%2011%201969.jpg%7CFile%3ALake%20Berryessa%20Sketch%20of%20the%20Zodiac%20Killer%20as%20described%20by%203%20coeds%20sunbathing%20that%20day.jpg%7CFile%3ALake%20Berryessa%20Napa%20Valley.jpg%7CFile%3ADoor%20of%20Bryan%20Hartnell%27s%20car.jpg%7CFile%3AZodiac-Killer.jpg%7CFile%3AZod-Vallejo.jpg",
-  "nombre": "info.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3ADyatlov%20Pass%20incident&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "cat_Dyatlov_Pass_incident.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&list=categorymembers&cmlimit=100&cmtitle=Category%3ABryan%20Hartnell",
-  "nombre": "cat_hartnell.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3ADyatlov%20Pass&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "cat_Dyatlov_Pass.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Darlene%20Ferrin%20Zodiac%20Killer%20Ventura%20County%20Star%2019%20October%201969.jpg",
-  "nombre": "p00_Darlene_Ferrin_Zodiac_Killer_Ventura_County_Star_19_October_1969.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3AKholat%20Syakhl&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "cat_Kholat_Syakhl.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D.A.F.B.LJ.Lake%20Herman%20Road%201968%20A.jpg",
-  "nombre": "p01_D.A.F.B.LJ.Lake_Herman_Road_1968_A.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3AIgor%20Dyatlov&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "cat_Igor_Dyatlov.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/DAVETOSCHI.jpg",
-  "nombre": "p02_DAVETOSCHI.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3ADyatlov%20group&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "cat_Dyatlov_group.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melvin%20Belli%201967.jpg",
-  "nombre": "p03_Melvin_Belli_1967.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3AOtorten&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "cat_Otorten.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-MelvinBelli.jpg",
-  "nombre": "p04_Zodiac-MelvinBelli.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Dyatlov&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Dyatlov.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac%20Paul%20Stine%20Washington%20and%20Cherry%20Presidio%20Heights%20October%2011%201969.jpg",
-  "nombre": "p05_Zodiac_Paul_Stine_Washington_and_Cherry_Presidio_Heights_October_11_1969.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=%D0%94%D1%8F%D1%82%D0%BB%D0%BE%D0%B2&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Дятлов.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Berryessa%20Sketch%20of%20the%20Zodiac%20Killer%20as%20described%20by%203%20coeds%20sunbathing%20that%20day.jpg",
-  "nombre": "p06_Lake_Berryessa_Sketch_of_the_Zodiac_Killer_as_described_by_3_coeds_sunbathing_that_day.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Dyatlov%20tent%201959&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Dyatlov_tent_1959.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Berryessa%20Napa%20Valley.jpg",
-  "nombre": "p07_Lake_Berryessa_Napa_Valley.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Kholat%20Syakhl&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Kholat_Syakhl.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Door%20of%20Bryan%20Hartnell%27s%20car.jpg",
-  "nombre": "p08_Door_of_Bryan_Hartnells_car.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Otorten&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Otorten.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zodiac-Killer.jpg",
-  "nombre": "p09_Zodiac-Killer.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Ivdel%201959&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Ivdel_1959.json",
+  "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zod-Vallejo.jpg",
-  "nombre": "p10_Zod-Vallejo.jpg",
-  "licencia": "ver info.json"
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Vizhay&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Vizhay.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Ural%20Polytechnic%20Institute%201950s&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Ural_Polytechnic_Institute_1950s.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Northern%20Urals%20winter&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Northern_Urals_winter.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Mansi%20people&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Mansi_people.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Auspiya&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Auspiya.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Lozva%20river&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "bus_Lozva_river.json",
+  "licencia": "API"
  }
 ]
