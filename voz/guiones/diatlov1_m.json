@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Empecemos por las que tienen menos apoyo. La de los mánsi ya la descartó la propia investigación de mil novecientos cincuenta y nueve. Nada en la escena indica la presencia de otras personas.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "La de las pruebas militares se apoya en las esferas de luz y en la radiación. Las esferas son reales, en el sentido de que hubo testigos. Uno de ellos, Vladislav Karélin, que participó en la búsqueda, vio una el diecisiete de febrero y años después la reconoció en las imágenes de un lanzamiento de cohetes. Otros testigos pensaron lo mismo.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Pero ese avistamiento fue dos semanas después de la muerte del grupo. Y no hay ningún documento que sitúe una prueba militar en esa ladera la noche del uno al dos de febrero.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Otra hipótesis propone el infrasonido: un sonido de muy baja frecuencia, producido por el viento al pasar por la cumbre, capaz de provocar ansiedad. Es una idea sugerente. Pero no explica las fracturas, y nadie ha demostrado que esa noche se produjera.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y queda una que muchos rechazaron durante años: la de una avalancha.",
+   "pausa": 0.6
+  }
+ ]
+}

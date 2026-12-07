@@ -1,0 +1,38 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Zinaída Kolmogórova, veintidós años, estudiante de radio. En su diario se nota que es la que anima al grupo. Liudmíla Dubínina, veinte años, estudiante de economía, la más joven. Ya había sobrevivido a otras rutas difíciles.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Iúri Doróshenko, veintiuno. Alexander Kolevátov, veinticuatro, estudiante de física, que antes había trabajado en un instituto secreto de Moscú.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Iúri Krivoníshenko, veintitrés, ingeniero en Cheliábinsk cuarenta, una planta nuclear secreta donde en mil novecientos cincuenta y siete se produjo un grave accidente radiactivo. Él estuvo allí. Volveremos a este detalle.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Rustem Slobodín, veintitrés, ingeniero. Nikolái Tibó-Briñól, veintitrés, hijo de un ingeniero de origen francés que pasó años en un campo de trabajo. El bromista del grupo.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Iúri Iúdin, veintiuno, estudiante de economía. Y un desconocido: Semión Zolotarióv, treinta y siete años, instructor de turismo, veterano de la Segunda Guerra Mundial. Nadie en el grupo lo conocía antes de este viaje.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Ocho hombres y dos mujeres. No son aficionados: casi todos tienen experiencia en rutas de alta montaña y en marchas de invierno.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Y antes de salir, Diátlov se compromete a algo muy concreto: enviar un telegrama al club desde Vishái, la última aldea habitada, en cuanto vuelvan. El plazo es el doce de febrero.",
+   "pausa": 0.42
+  }
+ ]
+}

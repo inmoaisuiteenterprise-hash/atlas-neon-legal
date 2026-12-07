@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Sverdlóvsk, invierno de mil novecientos cincuenta y nueve. Hoy esta ciudad se llama Ekaterimburgo. En el Instituto Politécnico de los Urales, el club de excursionismo es casi una segunda facultad. Sus miembros planean rutas durante meses, se examinan entre ellos y suman categorías, como en un escalafón deportivo.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "La más alta es la tercera. Y para conseguirla en invierno hay que recorrer cientos de kilómetros por zonas deshabitadas, con todo el equipo a la espalda.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Eso es lo que planea Ígor Diátlov. Tiene veintitrés años, estudia ingeniería de radio y ha dirigido ya otras travesías. Sus compañeros lo describen como metódico, exigente, alguien que no improvisa.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Su objetivo es el monte Otortén, en la frontera entre Sverdlóvsk y la república de Komi. Unos trescientos kilómetros en pleno invierno, casi todos por zonas sin un solo pueblo.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "El ocho de enero, la comisión de rutas de la ciudad aprueba el grupo. Son diez.",
+   "pausa": 0.6
+  }
+ ]
+}

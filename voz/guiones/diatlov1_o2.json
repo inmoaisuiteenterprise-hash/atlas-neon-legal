@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Pongamos a prueba las explicaciones con cinco hechos que cualquier respuesta debe cubrir. Uno: la tienda se cortó desde dentro. Dos: el grupo se alejó caminando, no corriendo. Tres: tres personas tenían lesiones graves sin heridas externas. Cuatro: los rescatadores no vieron restos de avalancha. Cinco: no volvieron a la tienda.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Una prueba militar explica la huida, quizá. Pero no explica las lesiones sin heridas, ni deja huella documental. Falla en casi todo.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Un viento catabático explica la huida y quizá la falta de restos. Pero le cuesta explicar fracturas de esa gravedad. La placa de nieve explica la salida por un corte, la huida ordenada con heridos y las fracturas. El punto débil sigue siendo el cuarto: la ausencia de restos visibles tres semanas después.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Y el quinto, el más humano, lo explican casi todas: de noche, con viento y nieve, sin apenas luz y con una visibilidad de pocos metros, volver a encontrar una tienda negra en una ladera blanca es casi imposible.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Ninguna hipótesis cubre los cinco puntos sin dejar dudas. Una cubre más que las otras.",
+   "pausa": 0.6
+  }
+ ]
+}

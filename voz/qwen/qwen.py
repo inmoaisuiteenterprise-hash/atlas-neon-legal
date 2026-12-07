@@ -7,12 +7,24 @@ import torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
 G, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT, exist_ok=True)
 g = json.load(open(G, encoding="utf-8")); modo = g.get("modo", "diseno")
+IDIOMA = g.get("idioma", "Spanish"); WL = "en" if IDIOMA == "English" else "es"   # idioma de la voz y de la transcripción
 torch.set_num_threads(max(1, os.cpu_count() or 1))
 nombre = "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign" if modo == "diseno" else "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 model = Qwen3TTSModel.from_pretrained(nombre, device_map="cpu", dtype=torch.float32)
 from faster_whisper import WhisperModel
 wm = WhisperModel("small", device="cpu", compute_type="int8")
-def norm(s): return re.sub(r"[^a-záéíóúñü0-9 ]", "", s.lower())
+def norm(s): return re.sub(r"[^a-záéíóúñü0-9' ]", "", s.lower())
+def expresividad(p):   # variación de tono (semitonos) de la toma: una voz plana suena a máquina
+    import numpy as _np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+    x = _np.frombuffer(raw, _np.float32); n, h, fo = 640, 160, []
+    for i in range(0, len(x) - n, h):
+        s_ = x[i:i + n] * _np.hanning(n)
+        if _np.sqrt(_np.mean(s_ ** 2)) < 0.01: continue
+        ac = _np.correlate(s_, s_, "full")[n - 1:]; ac /= ac[0] + 1e-9; k = 53 + int(_np.argmax(ac[53:228]))
+        if ac[k] > 0.45: fo.append(16000 / k)
+    if len(fo) < 10: return 0.0
+    fo = _np.array(fo); return float(_np.std(12 * _np.log2(fo / _np.median(fo))))
 def post(i, o):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af",
                     "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
@@ -37,17 +49,17 @@ if g.get("toma_unica"):   # todo el bloque en UNA toma continua (misma voz de pr
     L = g["lineas"]; txt = " ".join(ln.get("voz", ln["texto"]) for ln in L); full = f"{OUT}/_toma.wav"; best = None
     for intento in range(0 if g.get("toma_wav") else g.get("tomas", 3)):
         torch.manual_seed(2000 + intento)
-        if modo == "diseno": wavs, sr = model.generate_voice_design(text=txt, language="Spanish", instruct=g["instruct"])
-        else: wavs, sr = model.generate_voice_clone(text=txt, language="Spanish", voice_clone_prompt=prompt)
+        if modo == "diseno": wavs, sr = model.generate_voice_design(text=txt, language=IDIOMA, instruct=g["instruct"])
+        else: wavs, sr = model.generate_voice_clone(text=txt, language=IDIOMA, voice_clone_prompt=prompt)
         tmp = tempfile.mktemp(suffix=".wav"); sf.write(tmp, wavs[0], sr); post(tmp, full)
-        segs, _ = wm.transcribe(full, language="es", word_timestamps=True); ws = [x for s in segs for x in s.words]
+        segs, _ = wm.transcribe(full, language=WL, word_timestamps=True); ws = [x for s in segs for x in s.words]
         R = [w for ln in L for w in norm(ln["texto"]).split()]; Hn = [norm(x.word).strip() for x in ws]
         sm = difflib.SequenceMatcher(None, R, Hn, autojunk=False); score = sum(b.size for b in sm.get_matching_blocks()) / max(1, len(R))
         sim = parecido(full); total = score + (2.0 * sim if ENC is not None else 0); print("toma", intento, round(score, 2), round(sim, 3), flush=True)
         if best is None or total > best[0]: best = (total, score, sim, ws, sm.get_matching_blocks(), R); subprocess.run(["cp", full, full + ".best"])
     if g.get("toma_wav"):   # reutilizar una toma ya generada (solo se vuelve a alinear y cortar)
         src = os.path.join(os.path.dirname(os.path.abspath(G)), "..", g["toma_wav"]); subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ar", "48000", "-ac", "2", full], check=True)
-        segs, _ = wm.transcribe(full, language="es", word_timestamps=True); ws = [x for s in segs for x in s.words]
+        segs, _ = wm.transcribe(full, language=WL, word_timestamps=True); ws = [x for s in segs for x in s.words]
         R = [w for ln in L for w in norm(ln["texto"]).split()]; Hn = [norm(x.word).strip() for x in ws]
         sm = difflib.SequenceMatcher(None, R, Hn, autojunk=False); score = sum(b.size for b in sm.get_matching_blocks()) / max(1, len(R)); sim = parecido(full) if ENC is not None else 0
         bloques = sm.get_matching_blocks()
@@ -68,7 +80,7 @@ if g.get("toma_unica"):   # todo el bloque en UNA toma continua (misma voz de pr
         a, b = cortes[i], cortes[i + 1]; w = f"{OUT}/l{i:02d}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", full, "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-af",
                         "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,afade=t=in:d=0.015", w], check=True)
-        d = dur(w); seg, _ = wm.transcribe(w, language="es", word_timestamps=True); wl = [x for s in seg for x in s.words]
+        d = dur(w); seg, _ = wm.transcribe(w, language=WL, word_timestamps=True); wl = [x for s in seg for x in s.words]
         lineas.append({"i": i, "a": round(t, 2), "b": round(t + d, 2), "acierto": round(score, 2), "parecido": round(sim, 3), **ln})
         for x in wl: palabras.append({"w": x.word.strip(), "a": round(t + x.start, 2), "b": round(t + x.end, 2), "linea": i})
         t += d + ln.get("pausa", 0.3); print(i, round(d, 1), flush=True)
@@ -78,10 +90,10 @@ for i, ln in enumerate(g["lineas"]):
     for intento in range(g.get("tomas", 3)):
         torch.manual_seed(1000 + i * 17 + intento)
         txt = ln.get("voz", ln["texto"])
-        if modo == "diseno": wavs, sr = model.generate_voice_design(text=txt, language="Spanish", instruct=ln.get("instruct", g["instruct"]))
-        else: wavs, sr = model.generate_voice_clone(text=txt, language="Spanish", voice_clone_prompt=prompt)
+        if modo == "diseno": wavs, sr = model.generate_voice_design(text=txt, language=IDIOMA, instruct=ln.get("instruct", g["instruct"]))
+        else: wavs, sr = model.generate_voice_clone(text=txt, language=IDIOMA, voice_clone_prompt=prompt)
         tmp = tempfile.mktemp(suffix=".wav"); sf.write(tmp, wavs[0], sr); post(tmp, w)
-        segs, _ = wm.transcribe(w, language="es", word_timestamps=True); ws = [x for s in segs for x in s.words]
+        segs, _ = wm.transcribe(w, language=WL, word_timestamps=True); ws = [x for s in segs for x in s.words]
         import difflib
         R = norm(ln["texto"]).split(); Hh = norm(" ".join(x.word for x in ws)).split()
         sm = difflib.SequenceMatcher(None, R, Hh, autojunk=False); ok = sum(bb.size for bb in sm.get_matching_blocks())
@@ -89,9 +101,11 @@ for i, ln in enumerate(g["lineas"]):
         if R and Hh and R[-1] not in Hh[-2:]: score -= 0.25    # no termina la frase
         rep = sum(1 for k in range(len(Hh) - 1) if Hh[k] == Hh[k + 1]) + sum(1 for k in range(len(Hh) - 3) if Hh[k:k + 2] == Hh[k + 2:k + 4])
         score -= 0.2 * rep                                    # «el el», «que vuelva que vuelva»
-        d = dur(w); esperado = len(ln["texto"]) / 14.5
+        d = dur(w); esperado = len(ln["texto"]) / (15.5 if IDIOMA == "English" else 14.5)
         if d > esperado * 1.45 or d < esperado * 0.65: score -= 0.3   # atascos, silencios largos o atropellos
-        sim = parecido(w); total = score + (2.0 * sim if ENC is not None else 0); print(i, intento, round(score, 2), round(sim, 3), flush=True)
+        sim = parecido(w); ex = expresividad(w) if g.get("expresiva") else 0
+        viva = (min(ex, 4.0) - 2.4) * 0.35 if g.get("expresiva") else 0   # +0,56 como máximo; negativo si la toma es monótona
+        total = score + (2.0 * sim if ENC is not None else 0) + viva; print(i, intento, round(score, 2), round(sim, 3), round(ex, 2), flush=True)
         if best is None or total > best[2]: best = (score, ws, total, sim); subprocess.run(["cp", w, w + ".best"])
         if ENC is None and score > 0.95: break
     subprocess.run(["mv", w + ".best", w]); d = dur(w)

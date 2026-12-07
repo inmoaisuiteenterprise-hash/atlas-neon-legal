@@ -1,0 +1,38 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Para comprobar si esa placa podía causar esas lesiones, Gom usó una simulación de nieve basada en la que se utilizó en la película de animación Frózen. Y la comparó con datos de antiguos ensayos de choque realizados con cadáveres para la industria del automóvil.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "El resultado: un bloque del tamaño de un coche grande, cayendo sobre personas tumbadas en el suelo de la tienda, podía producir fracturas graves sin heridas externas. Lesiones serias, pero no siempre mortales al instante.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Y eso encaja con varias cosas: que salieran a toda prisa, cortando la lona. Que caminaran, quizá ayudando a los heridos. Y que se alejaran hacia el bosque buscando refugio, tal vez temiendo que cayera más nieve.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Es una explicación seria. Y tiene un mérito que pocas tienen: no necesita nada extraordinario. Pero tiene puntos débiles, y los propios autores los reconocen.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Los rescatadores no vieron señales de avalancha. Los autores responden que el viento puede borrarlas en horas, y en dos mil veintidós unos guías encontraron dos pequeñas placas desprendidas en esa misma ladera, en condiciones parecidas.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "La pendiente media es de unos veinte grados. Ellos midieron, con un dron, escalones locales de más de treinta.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Y aun así, Púzrin lo resumió con una honestidad poco habitual: la verdad es que nadie sabe realmente lo que pasó esa noche.",
+   "pausa": 0.42
+  }
+ ]
+}
