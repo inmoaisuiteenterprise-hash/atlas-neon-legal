@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.46,
+  "acierto": 0.89,
+  "parecido": 0.949,
+  "texto": "Hay un detalle más, y es el que alimentó buena parte de las teorías posteriores. Ivánov ordenó un análisis radiológico de la ropa. Lo firmó el radiólogo jefe de Sverdlóvsk, Levashóv, el dieciocho de mayo.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 13.88,
+  "b": 21.04,
+  "acierto": 0.95,
+  "parecido": 0.965,
+  "texto": "Encontró contaminación por radiación beta en algunas prendas. El valor más alto, en un jersey marrón que llevaba Dubínina.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 21.52,
+  "b": 27.37,
+  "acierto": 0.93,
+  "parecido": 0.954,
+  "texto": "Recuerde dónde había trabajado Krivoníshenko. Y que entre los cuatro del barranco había ropa suya.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 28.52,
+  "b": 39.15,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "texto": "Una prenda contaminada en una planta nuclear puede explicar ese resultado. Pero que algo pueda explicarlo no demuestra que lo haga: nadie llegó a establecer de dónde procedía.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 39.57,
+  "b": 56.13,
+  "acierto": 0.86,
+  "parecido": 0.956,
+  "texto": "Y hubo otro elemento que Ivánov no incluyó en sus conclusiones. Durante febrero y marzo de mil novecientos cincuenta y nueve, varios testigos en la región, entre ellos otro grupo de excursionistas, describieron esferas luminosas, de color naranja, moviéndose por el cielo nocturno.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 56.61,
+  "b": 64.91,
+  "acierto": 0.81,
+  "parecido": 0.964,
+  "texto": "En mil novecientos noventa, ya jubilado, Ivánov contó en un artículo que sus superiores le habían ordenado dejar fuera esas observaciones.",
+  "pausa": 1.15
+ }
+]

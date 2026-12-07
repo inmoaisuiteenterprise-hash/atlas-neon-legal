@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.91,
+  "acierto": 0.79,
+  "parecido": 0.936,
+  "texto": "El veintiocho de mayo de mil novecientos cincuenta y nueve, Ivánov cierra el caso. Su resolución dice que la causa de la muerte fue una fuerza elemental que los excursionistas no pudieron superar.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 11.33,
+  "b": 31.2,
+  "acierto": 1.0,
+  "parecido": 0.949,
+  "texto": "No hay culpables. El expediente se archiva como reservado, y durante unos años se restringe el acceso a la zona. La frase es extraña, pero conviene leerla con cuidado. No habla de nada sobrenatural. Dice, en el lenguaje burocrático de la época, que lo que ocurrió fue natural… y que no sabían qué.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 32.35,
+  "b": 48.78,
+  "acierto": 0.98,
+  "parecido": 0.961,
+  "texto": "Ese vacío es el que se llenó durante décadas. Cuando a partir de los años noventa empezaron a publicarse los documentos, el caso se convirtió en una leyenda. Hubo de todo: pruebas de armas secretas, explosiones, ataques de animales, ultrasonidos, extraterrestres.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 49.32,
+  "b": 59.35,
+  "acierto": 1.0,
+  "parecido": 0.96,
+  "texto": "Hoy se cuentan decenas de hipótesis. Pero no todas tienen el mismo peso. Y la pregunta no es solo si algo pudo ocurrir… sino si las pruebas permiten afirmar que ocurrió.",
+  "pausa": 0.42
+ }
+]

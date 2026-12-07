@@ -1,0 +1,47 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 19.18,
+  "acierto": 0.91,
+  "parecido": 0.949,
+  "texto": "Las autopsias de los cinco primeros se hacen en marzo. Las firma el forense Borís Vozrozhdióni. Las cinco dicen lo mismo: muerte por hipotermia. Hay congelaciones graves en manos y pies, rasguños, pequeñas heridas, quemaduras en Krivoníshenko, que probablemente estuvo muy cerca del fuego.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 19.6,
+  "b": 25.3,
+  "acierto": 0.93,
+  "parecido": 0.96,
+  "texto": "Slobodín tiene, además, una pequeña fisura en el cráneo. El forense no la consideró mortal.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 26.45,
+  "b": 31.36,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "texto": "Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+  "pausa": 0.85
+ },
+ {
+  "i": 3,
+  "a": 32.21,
+  "b": 45.59,
+  "acierto": 1.0,
+  "parecido": 0.957,
+  "texto": "Hay dos explicaciones compatibles. La primera es médica: en la fase final de la hipotermia, algunas personas sienten un calor intenso y se quitan la ropa. Se llama desvestimiento paradójico, y está bien documentado.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 46.01,
+  "b": 57.05,
+  "acierto": 1.0,
+  "parecido": 0.953,
+  "texto": "La segunda es más sencilla, y la veremos enseguida: parte de su ropa la tenían otros. Ambas son deducciones razonables. Ninguna aparece demostrada en el expediente.",
+  "pausa": 1.15
+ }
+]

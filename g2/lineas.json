@@ -1,0 +1,47 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.4,
+  "acierto": 0.96,
+  "parecido": 0.956,
+  "texto": "Sobre la lona de la tienda, Slobtsóv encuentra una linterna. La enciende: funciona. Debajo de ella hay una capa de nieve de unos centímetros. Encima, ninguna.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 11.82,
+  "b": 27.68,
+  "acierto": 0.95,
+  "parecido": 0.954,
+  "texto": "Dentro, el inventario es casi normal. Las mochilas, nueve pares de botas, chaquetas acolchadas, mantas, comida. La estufa está junto a la entrada, con un hacha y una sierra. Delante de la entrada, un par de esquís atados.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 28.16,
+  "b": 37.34,
+  "acierto": 0.93,
+  "parecido": 0.948,
+  "texto": "El informe de la búsqueda añade un dato técnico: la tienda está montada en una pendiente de unos dieciocho a veinte grados, con la entrada mirando hacia el paso.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 38.49,
+  "b": 53.73,
+  "acierto": 0.98,
+  "parecido": 0.952,
+  "texto": "Es decir: no hay desorden de pelea, ni señales de robo. Hay una tienda montada con cuidado, y abandonada de repente. Más tarde, la tienda se trasladó a Ívdel y volvió a montarse para examinarla. Los carretes de las cámaras se revelaron.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 54.15,
+  "b": 62.11,
+  "acierto": 1.0,
+  "parecido": 0.971,
+  "texto": "Y en esas fotos no hay nada fuera de lo normal: caras cansadas, bosque, nieve, un grupo de amigos haciendo lo que había ido a hacer.",
+  "pausa": 0.48
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.75,
+  "acierto": 0.68,
+  "parecido": 0.948,
+  "texto": "Zolotarióv se unió al grupo casi en el último momento. Era mucho mayor que los demás, había combatido en la guerra y llegaba de fuera de los Urales.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 10.17,
+  "b": 24.49,
+  "acierto": 0.97,
+  "parecido": 0.954,
+  "texto": "Su presencia ha alimentado décadas de especulación. Pero conviene separar los hechos de las sospechas: en las fotos del viaje aparece integrado, bromeando con Tibó-Briñól. Ningún documento del expediente le atribuye otra misión que la de hacer la ruta.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 25.64,
+  "b": 37.88,
+  "acierto": 0.97,
+  "parecido": 0.962,
+  "texto": "El material que llevan es el habitual en estas travesías: esquís, una tienda de lona para todos, mantas, una sierra, hachas, una estufa plegable, comida para unas dos semanas.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 38.42,
+  "b": 50.02,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Y algo que hoy nos resulta valiosísimo: varias cámaras de fotos. Gracias a ellas, y a los diarios, este es uno de los pocos misterios de su época que podemos seguir casi día a día.",
+  "pausa": 0.42
+ }
+]
