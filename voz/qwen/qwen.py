@@ -109,7 +109,9 @@ for i, ln in enumerate(g["lineas"]):
         if best is None or total > best[2]: best = (score, ws, total, sim); subprocess.run(["cp", w, w + ".best"])
         if ENC is None and score > 0.95: break
     subprocess.run(["mv", w + ".best", w]); d = dur(w)
-    lineas.append({"i": i, "a": round(t, 2), "b": round(t + d, 2), "acierto": round(best[0], 2), "parecido": round(best[3], 3) if len(best) > 3 else None, **ln})
+    _, info = wm.transcribe(w, beam_size=1)   # idioma que «oye» Whisper sin pista: mide si el acento suena nativo
+    lineas.append({"i": i, "a": round(t, 2), "b": round(t + d, 2), "acierto": round(best[0], 2), "parecido": round(best[3], 3) if len(best) > 3 else None,
+                   "idioma_oido": info.language, "prob_idioma": round(info.language_probability, 3), "expresividad": round(expresividad(w), 2), **ln})
     for x in best[1]: palabras.append({"w": x.word.strip(), "a": round(t + x.start, 2), "b": round(t + x.end, 2), "linea": i})
     t += d + ln.get("pausa", 0.3); print(i, round(best[0], 2), round(d, 1), flush=True)
 json.dump(lineas, open(f"{OUT}/lineas.json", "w"), ensure_ascii=False, indent=1)
