@@ -1,0 +1,69 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Dentro no hay nadie.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Están las mochilas. La comida. Las botas…",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ladera abajo, en la nieve, empiezan unas huellas. Pies descalzos. Calcetines. Una sola bota.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Ocho o nueve personas salieron de la única protección que tenían, de noche, a unos veinticinco grados bajo cero… y caminaron hacia el bosque.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ninguna volvió.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Pero lo más extraño no llegó con la tienda. Llegó tres meses después, con los últimos cuatro cuerpos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Seis de los nueve habían muerto de frío. Tres tenían fracturas en el cráneo y en el pecho que el forense comparó con las de un accidente de coche… sin apenas heridas por fuera.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "La investigación soviética se cerró con una frase que no explicaba nada.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Sesenta años después, la fiscalía rusa y dos científicos suizos volvieron a abrir el caso.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Esto es Oscurna.",
+   "pausa": 0.5
+  }
+ ]
+}
