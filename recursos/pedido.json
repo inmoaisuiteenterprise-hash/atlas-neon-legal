@@ -1,92 +1,127 @@
 [
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3ADyatlov%20Pass%20incident&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "cat_Dyatlov_Pass_incident.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%91%D0%B0%D1%80%D1%82%D0%BE%D0%BB%D0%BE%D0%BC%D0%B5%D0%B9&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Бартоломей.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3ADyatlov%20Pass&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "cat_Dyatlov_Pass.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=Bartolomey&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Bartolomey.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3AKholat%20Syakhl&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "cat_Kholat_Syakhl.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%9F%D0%BE%D1%85%D0%BE%D0%B4%20%D0%BD%D0%B0%20%D0%9F%D1%80%D0%B8%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B9%20%D0%A3%D1%80%D0%B0%D0%BB&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Поход_на_Приполярный_Урал.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3AIgor%20Dyatlov&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "cat_Igor_Dyatlov.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%9F%D0%BE%D1%85%D0%BE%D0%B4%201958&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Поход_1958.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3ADyatlov%20group&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "cat_Dyatlov_group.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%9F%D0%BE%D1%85%D0%BE%D0%B4%201957%20%D0%A1%D0%B0%D1%8F%D0%BD%D1%8B&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Поход_1957_Саяны.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmlimit=500&gcmtitle=Category%3AOtorten&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "cat_Otorten.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%94%D1%8F%D1%82%D0%BB%D0%BE%D0%B2%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Дятлов_Игорь.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Dyatlov&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Dyatlov.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%9A%D0%BE%D0%BB%D0%BC%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B0&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Колмогорова.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=%D0%94%D1%8F%D1%82%D0%BB%D0%BE%D0%B2&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Дятлов.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%94%D1%83%D0%B1%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Дубинина.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Dyatlov%20tent%201959&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Dyatlov_tent_1959.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8%D0%BD&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Слободин.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Kholat%20Syakhl&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Kholat_Syakhl.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%A2%D0%B8%D0%B1%D0%BE-%D0%91%D1%80%D0%B8%D0%BD%D1%8C%D0%BE%D0%BB%D1%8C&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Тибо-Бриньоль.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Otorten&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Otorten.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D0%BD%D0%B8%D1%89%D0%B5%D0%BD%D0%BA%D0%BE&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Кривонищенко.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Ivdel%201959&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Ivdel_1959.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%80%D1%91%D0%B2%20%D0%A1%D0%B5%D0%BC%D1%91%D0%BD&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Золотарёв_Семён.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Vizhay&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Vizhay.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%AE%D0%B4%D0%B8%D0%BD%20%D0%AE%D1%80%D0%B8%D0%B9&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Юдин_Юрий.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Ural%20Polytechnic%20Institute%201950s&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Ural_Polytechnic_Institute_1950s.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB%20%D0%94%D1%8F%D1%82%D0%BB%D0%BE%D0%B2%D0%B0&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Перевал_Дятлова.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Northern%20Urals%20winter&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Northern_Urals_winter.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%A5%D0%BE%D0%BB%D0%B0%D1%82%D1%87%D0%B0%D1%85%D0%BB%D1%8C&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Холатчахль.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Mansi%20people&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Mansi_people.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%9E%D1%82%D0%BE%D1%80%D1%82%D0%B5%D0%BD&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Отортен.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Auspiya&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Auspiya.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%98%D0%B2%D0%B4%D0%B5%D0%BB%D1%8C&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Ивдель.json",
   "licencia": "API"
  },
  {
-  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=60&gsrsearch=Lozva%20river&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
-  "nombre": "bus_Lozva_river.json",
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%92%D0%B8%D0%B6%D0%B0%D0%B9&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Вижай.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=80&gsrsearch=%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%201950&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "b2_Уральский_политехнический_институт_1950.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmtype=file|subcat&gcmlimit=500&gcmtitle=Category%3APhotographs%20by%20Petr%20Bartolomey&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "c2_Photographs_by_Petr_Bartolomey.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmtype=file|subcat&gcmlimit=500&gcmtitle=Category%3APetr%20Bartolomey&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "c2_Petr_Bartolomey.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmtype=file|subcat&gcmlimit=500&gcmtitle=Category%3ADyatlov%27s%20team%20grave&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "c2_Dyatlov's_team_grave.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmtype=file|subcat&gcmlimit=500&gcmtitle=Category%3AUral%20Federal%20University&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "c2_Ural_Federal_University.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmtype=file|subcat&gcmlimit=500&gcmtitle=Category%3AIvdel&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "c2_Ivdel.json",
+  "licencia": "API"
+ },
+ {
+  "url": "https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmtype=file|subcat&gcmlimit=500&gcmtitle=Category%3AKholatchakhl&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription|Credit",
+  "nombre": "c2_Kholatchakhl.json",
   "licencia": "API"
  }
 ]
