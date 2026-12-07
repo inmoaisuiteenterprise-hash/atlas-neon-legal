@@ -1,0 +1,137 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.36,
+  "acierto": 0.54,
+  "parecido": 0.938,
+  "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 5.86,
+  "b": 15.37,
+  "acierto": 0.96,
+  "parecido": 0.947,
+  "texto": "Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 15.87,
+  "b": 21.24,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 21.74,
+  "b": 23.03,
+  "acierto": 1.0,
+  "parecido": 0.856,
+  "texto": "Dentro no hay nadie.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 23.53,
+  "b": 27.4,
+  "acierto": 1.0,
+  "parecido": 0.915,
+  "texto": "Están las mochilas. La comida. Las botas…",
+  "pausa": 1.0
+ },
+ {
+  "i": 5,
+  "a": 28.4,
+  "b": 39.12,
+  "acierto": 0.89,
+  "parecido": 0.946,
+  "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+  "pausa": 0.5
+ },
+ {
+  "i": 6,
+  "a": 39.62,
+  "b": 47.9,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "texto": "Ladera abajo, en la nieve, empiezan unas huellas. Pies descalzos. Calcetines. Una sola bota.",
+  "pausa": 1.0
+ },
+ {
+  "i": 7,
+  "a": 48.9,
+  "b": 57.61,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "Ocho o nueve personas salieron de la única protección que tenían, de noche, a unos veinticinco grados bajo cero… y caminaron hacia el bosque.",
+  "pausa": 0.5
+ },
+ {
+  "i": 8,
+  "a": 58.11,
+  "b": 59.07,
+  "acierto": 1.0,
+  "parecido": 0.736,
+  "texto": "Ninguna volvió.",
+  "pausa": 1.0
+ },
+ {
+  "i": 9,
+  "a": 60.07,
+  "b": 67.0,
+  "acierto": 1.0,
+  "parecido": 0.946,
+  "texto": "Pero lo más extraño no llegó con la tienda. Llegó tres meses después, con los últimos cuatro cuerpos.",
+  "pausa": 0.5
+ },
+ {
+  "i": 10,
+  "a": 67.5,
+  "b": 78.95,
+  "acierto": 1.0,
+  "parecido": 0.936,
+  "texto": "Seis de los nueve habían muerto de frío. Tres tenían fracturas en el cráneo y en el pecho que el forense comparó con las de un accidente de coche… sin apenas heridas por fuera.",
+  "pausa": 1.0
+ },
+ {
+  "i": 11,
+  "a": 79.95,
+  "b": 84.68,
+  "acierto": 1.0,
+  "parecido": 0.93,
+  "texto": "La investigación soviética se cerró con una frase que no explicaba nada.",
+  "pausa": 0.5
+ },
+ {
+  "i": 12,
+  "a": 85.18,
+  "b": 91.4,
+  "acierto": 0.93,
+  "parecido": 0.949,
+  "texto": "Sesenta años después, la fiscalía rusa y dos científicos suizos volvieron a abrir el caso.",
+  "pausa": 0.5
+ },
+ {
+  "i": 13,
+  "a": 91.9,
+  "b": 96.79,
+  "acierto": 1.0,
+  "parecido": 0.931,
+  "texto": "Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta.",
+  "pausa": 1.0
+ },
+ {
+  "i": 14,
+  "a": 97.79,
+  "b": 99.28,
+  "acierto": 1.0,
+  "parecido": 0.846,
+  "texto": "Esto es Oscurna.",
+  "pausa": 0.5
+ }
+]

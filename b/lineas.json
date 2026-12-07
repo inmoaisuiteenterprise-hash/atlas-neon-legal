@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.26,
+  "acierto": 0.25,
+  "parecido": 0.945,
+  "texto": "Sverdlóvsk, invierno de mil novecientos cincuenta y nueve. Hoy esta ciudad se llama Ekaterimburgo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 7.76,
+  "b": 23.46,
+  "acierto": 1.0,
+  "parecido": 0.945,
+  "texto": "En el Instituto Politécnico de los Urales, el club de excursionismo es casi una segunda facultad. Sus miembros planean rutas durante meses, se examinan entre ellos y suman categorías, como en un escalafón deportivo.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 23.96,
+  "b": 33.28,
+  "acierto": 1.0,
+  "parecido": 0.936,
+  "texto": "La más alta es la tercera. Y para conseguirla en invierno hay que recorrer cientos de kilómetros por zonas deshabitadas, con todo el equipo a la espalda.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 33.78,
+  "b": 35.91,
+  "acierto": 0.46,
+  "parecido": 0.884,
+  "texto": "Eso es lo que planea Ígor Diátlov.",
+  "pausa": 0.5
+ },
+ {
+  "i": 4,
+  "a": 36.41,
+  "b": 47.19,
+  "acierto": 0.96,
+  "parecido": 0.94,
+  "texto": "Tiene veintitrés años, estudia ingeniería de radio y ha dirigido ya otras travesías. Sus compañeros lo describen como metódico, exigente, alguien que no improvisa.",
+  "pausa": 0.5
+ },
+ {
+  "i": 5,
+  "a": 47.69,
+  "b": 58.63,
+  "acierto": 0.93,
+  "parecido": 0.927,
+  "texto": "Su objetivo es el monte Otortén, en la frontera entre Sverdlóvsk y la república de Komi. Unos trescientos kilómetros en pleno invierno, casi todos por zonas sin un solo pueblo.",
+  "pausa": 1.0
+ },
+ {
+  "i": 6,
+  "a": 59.63,
+  "b": 64.97,
+  "acierto": 0.62,
+  "parecido": 0.937,
+  "texto": "El ocho de enero, la comisión de rutas de la ciudad aprueba el grupo. Son diez.",
+  "pausa": 0.5
+ }
+]
