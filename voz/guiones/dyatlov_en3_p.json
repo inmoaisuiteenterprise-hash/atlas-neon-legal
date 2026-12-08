@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "So let's separate what we know from what we assume. We know the group pitched their tent by digging into the slope. That they opened it from the inside. That they walked down toward the forest, badly dressed, at around twenty-five or thirty degrees below zero. That they lit a fire. That some tried to go back. And that six died of hypothermia.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "We know that three suffered severe injuries, without significant external wounds. And we know there was radiation on some of the clothing, without anyone ever proving where it came from.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "What we don't know is exactly when those injuries happened. What made them leave in such a hurry. Or why they never returned to the tent once it was over.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "The snow-slab hypothesis explains more of the facts than any other, with fewer assumptions. It is, probably, the best explanation we have.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "But the best explanation is not the same as what happened. And in this case, no one survived to tell us.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Perhaps that's the most unsettling thing about this story. Not that there's something impossible in it. But that a chain of reasonable decisions, made by well-prepared people, in the dark and with very little time, may have been enough.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Yuri Yoodin, the one who turned back, spent the rest of his life asking the same questions. He identified his friends' belongings for the investigation, and he died in twenty thirteen, aged seventy-five, without a definitive answer.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Igor, Zinaida, Lyudmila, Yuri, Alexander, Yuri, Rustem, Nikolai and Semyon. The mountain where they died hasn't changed. And the pass beside it has carried the name of the first of them ever since.",
+   "pausa": 1.15
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

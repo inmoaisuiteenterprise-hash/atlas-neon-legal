@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The case is opened by the Ivdel prosecutor, Vasily Tempalov, on February the twenty-sixth itself. Soon afterwards it's taken over by Lev Ivanov, the region's criminal prosecutor.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "The first suspicion falls on the Mansi. The mountain was on their land, and there was talk of sacred places. Several hunters are questioned.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "But the suspicion doesn't hold: there are no other people's footprints, and no signs of a struggle. The Mansi themselves had helped with the search.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "The canvas is examined. On April the sixteenth, the forensic expert Genrietta Choorkina signs her report: three of the tears are cuts made with a knife… from the inside.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In other words: nobody cut their way in. They cut their way out of their own tent, without the time, or the chance, to use the entrance.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "And then comes May.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

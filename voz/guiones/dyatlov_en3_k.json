@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "There's one more detail, and it's the one that fuelled many of the later theories. Ivanov ordered a radiological test of the clothing. It was signed by Sverdlovsk's chief radiologist, Levashov, on May the eighteenth.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "He found beta radiation contamination on some of the garments. The highest reading was on a brown sweater worn by Dubinina.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Remember where Krivonishchenko had worked. And that some of his clothes were among the four in the ravine.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "A garment contaminated at a nuclear plant could explain that result. But something that could explain it doesn't prove that it does: no one ever established where it came from.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "And there was another element that Ivanov left out of his conclusions. During February and March of nineteen fifty-nine, several witnesses in the region, including another group of hikers, described glowing orange spheres moving across the night sky.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "In nineteen ninety, long retired, Ivanov wrote in an article that his superiors had ordered him to leave those sightings out.",
+   "pausa": 1.15
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

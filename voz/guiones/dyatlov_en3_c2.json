@@ -1,0 +1,27 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Zolotaryov joined the group almost at the last moment. He was much older than the others, he had fought in the war, and he came from outside the Urals.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "His presence has fuelled decades of speculation. But it's worth separating fact from suspicion: in the expedition photos he looks completely at ease, joking with Tee-bo Breen-yol. Nothing in the case file assigns him any role other than hiking the route.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Their equipment is standard for this kind of trek: skis, one large canvas tent for everyone, blankets, a saw, axes, a folding stove, food for about two weeks.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "And something that is priceless to us today: several cameras. Thanks to them, and to the diaries, this is one of the few mysteries of its era that we can follow almost day by day.",
+   "pausa": 0.42
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

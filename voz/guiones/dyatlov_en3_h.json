@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Following that direction, a kilometre and a half from the tent, at the edge of the forest, stands a large Siberian pine. In Russian reports it's simply called the cedar.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "At the foot of the tree are the remains of a small fire. And two bodies: Yuri Doroshenko and Yuri Krivonishchenko. They're wearing very little. Almost only their underwear.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Branches on the pine are broken up to about five metres high. As if someone had climbed it to get firewood… or to look back toward the tent.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Between the tree and the tent, the next ones are found. Igor Dyatlov, about three hundred metres away. Zinaida Kolmogorova, about six hundred and thirty. And on March the fifth, under the snow, Rustem Slobodin, about four hundred and eighty.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "All three lie on the line between the forest and the tent. The way they were lying made investigators believe they had been trying to get back.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Four are still missing. For weeks, searchers probe snow that in places is several metres deep.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "And in the meantime, the prosecutors start asking questions.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

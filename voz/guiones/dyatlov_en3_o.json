@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "To test whether such a slab could cause these injuries, Gome used a snow simulation based on the one used in the animated film Frozen. And he compared it with data from old crash tests carried out on cadavers for the car industry.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "The result: a block the size of a large car, falling on people lying on the floor of the tent, could produce severe fractures without external wounds. Serious injuries, but not always immediately fatal.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "And that fits several things: that they left in a hurry, cutting through the canvas. That they walked, perhaps helping the injured. And that they headed for the forest looking for shelter, perhaps afraid more snow would come down.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "It's a serious explanation. And it has a merit few others have: it doesn't need anything extraordinary. But it has weak points, and the authors themselves acknowledge them.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "The rescuers saw no signs of an avalanche. The authors reply that wind can erase them within hours, and in twenty twenty-two guides found two small slabs that had broken away on that same slope, in similar conditions.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "The average slope is about twenty degrees. Using a drone, they measured local steps of more than thirty.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And even so, Poozrin summed it up with unusual honesty: the truth is, no one really knows what happened that night.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}
