@@ -1,0 +1,60 @@
+# Recursos 3D libres (CC0) para los mundos de Obscurna: texturas PBR, cielos HDR y modelos de Poly Haven (polyhaven.com, CC0)
+# y los maniquíes animados de los ejemplos de three.js (MIT). Sin secretos ni coste. Resultado en la rama "recursos3d".
+name: "Recursos 3D (CC0)"
+on:
+  push:
+    branches: [main]
+    paths: ["recursos3d/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p /tmp/r && cd /tmp/r
+          python3 - <<'PY'
+          import json, os, urllib.request, concurrent.futures as cf
+          Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/recursos3d/pedido.json"))
+          UA = {"User-Agent": "AtlasNeonBot/1.0 (github.com/inmoaisuiteenterprise-hash/atlas-neon-legal)"}
+          def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+          def js(u): return json.loads(get(u))
+          cat = {t: js(f"https://api.polyhaven.com/assets?t={t}") for t in ("textures", "hdris", "models")}
+          json.dump({t: {k: dict(name=v.get("name"), cats=v.get("categories"), tags=v.get("tags"), dims=v.get("dimensions")) for k, v in d.items()} for t, d in cat.items()}, open("catalogo.json", "w"))
+          def elige(d, claves, maxi):
+              out = []
+              for k, v in d.items():
+                  txt = " ".join([k] + v.get("tags", []) + v.get("categories", [])).lower()
+                  if any(c in txt for c in claves): out.append(k)
+              return out[:maxi]
+          sel = dict(textures=elige(cat["textures"], Q["texturas"], 260), hdris=elige(cat["hdris"], Q["hdris"], 120), models=elige(cat["models"], Q["modelos"], 160))
+          tareas = []
+          for k in sel["textures"]:
+              f = js(f"https://api.polyhaven.com/files/{k}")
+              for m, mk in (("Diffuse", "diff"), ("nor_gl", "nor"), ("Rough", "rough"), ("AO", "ao")):
+                  try: tareas.append((f[m]["1k"]["jpg"]["url"], f"tex/{k}/{mk}.jpg"))
+                  except Exception: pass
+          for k in sel["hdris"]:
+              f = js(f"https://api.polyhaven.com/files/{k}")
+              try: tareas.append((f["hdri"]["1k"]["hdr"]["url"], f"hdri/{k}.hdr"))
+              except Exception: pass
+              tareas.append((f"https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/{k}.jpg", f"hdri/{k}.jpg"))
+          for k in sel["models"]:
+              f = js(f"https://api.polyhaven.com/files/{k}")
+              try:
+                  g = f["gltf"]["1k"]["gltf"]; tareas.append((g["url"], f"mod/{k}/{k}.gltf"))
+                  for rel, inc in g.get("include", {}).items(): tareas.append((inc["url"], f"mod/{k}/{rel}"))
+              except Exception: pass
+          for m in Q.get("three_modelos", []): tareas.append((f"https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/{m}", f"three/{m}"))
+          def baja(t):
+              u, p = t
+              try: os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "wb").write(get(u)); return 0
+              except Exception as e: return 1
+          with cf.ThreadPoolExecutor(16) as ex: rc = list(ex.map(baja, tareas))
+          json.dump(sel, open("seleccion.json", "w"), indent=0)
+          print("tareas", len(tareas), "fallos", sum(rc), {k: len(v) for k, v in sel.items()})
+          PY
+          du -sh /tmp/r; printf "Poly Haven: CC0 (https://polyhaven.com/license). three.js models: MIT (Xbot/Soldier/Michelle from Mixamo, as distributed in three.js examples).\n" > LICENCIAS.txt
+          git init -q -b recursos3d && git add -A && git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Recursos 3D CC0"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" recursos3d
