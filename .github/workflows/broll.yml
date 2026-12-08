@@ -21,7 +21,7 @@ jobs:
           def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180).read()
           def js(u): return json.loads(get(u))
           OKL = re.compile(r"(public domain|cc0|cc[- ]by(-sa)?[- ]?[0-9.]*$|cc[- ]by(-sa)? [0-9.]+|pd-|^pd$)", re.I)
-          def commons(q, n=6):
+          def commons(q, n=8):
               u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:video", "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mediatype", "iiextmetadatafilter": "LicenseShortName|Artist|UsageTerms"})
               out = []
               for p in (js(u).get("query", {}).get("pages", {}) or {}).values():
@@ -40,12 +40,12 @@ jobs:
                   mp4.sort(key=lambda f: (0 if "~medium" in f else 1 if "~small" in f else 2))
                   if mp4: out.append(dict(src="nasa", t=d.get("title"), url=mp4[0].replace("http://", "https://"), lic="NASA (public domain)", autor=d.get("center", "NASA"), pag=f"https://images.nasa.gov/details/{urllib.parse.quote(nid)}"))
               return out
-          def ia(q, n=3):
+          def ia(q, n=4):
               if re.fullmatch(r"[A-Za-z0-9_]+", q) and not " " in q: ids = [q]
               else: ids = [d["identifier"] for d in js("https://archive.org/advancedsearch.php?" + urllib.parse.urlencode({"q": f"collection:prelinger AND ({q}) AND licenseurl:*publicdomain*", "fl[]": "identifier", "rows": n, "output": "json"}))["response"]["docs"]]
               out = []
               for i in ids:
-                  m = js(f"https://archive.org/metadata/{i}"); fs = sorted([f for f in m.get("files", []) if f["name"].lower().endswith(".mp4")], key=lambda f: int(f.get("size", 9e12)))
+                  m = js(f"https://archive.org/metadata/{i}"); fs = sorted([f for f in m.get("files", []) if f["name"].lower().endswith(".mp4")], key=lambda f: -int(f.get("size", 0)) if int(f.get("size", 0)) < 2e9 else 0)
                   if fs: out.append(dict(src="ia", t=m["metadata"].get("title"), url=f"https://archive.org/download/{i}/{urllib.parse.quote(fs[0]['name'])}", lic="Public Domain (Prelinger Archives)", autor="Prelinger Archives / Internet Archive", pag=f"https://archive.org/details/{i}"))
               return out
           if Q["fase"] == "catalogo":
@@ -55,10 +55,10 @@ jobs:
                   for f, q in fuentes.items():
                       try: cands += {"commons": commons, "nasa": nasa, "ia": ia}[f](q)
                       except Exception as e: print("fallo", tema, f, e)
-                  for j, c in enumerate(cands[:8]):
+                  for j, c in enumerate(cands[:10]):
                       k = f"{tema}_{j}"; c["k"] = k
-                      r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", c["url"], "-vf", "fps=1/3,scale=200:-2,tile=6x3", "-frames:v", "1", f"hojas/{k}.jpg"], timeout=300, capture_output=True)
-                      p = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=width,height", "-of", "json", c["url"]], capture_output=True, text=True, timeout=120)
+                      r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-i", c["url"], "-vf", "fps=1/3,scale=200:-2,tile=6x3", "-frames:v", "1", f"hojas/{k}.jpg"], timeout=300, capture_output=True)
+                      p = subprocess.run(["ffprobe", "-v", "error", "-user_agent", UA["User-Agent"], "-show_entries", "format=duration:stream=width,height", "-of", "json", c["url"]], capture_output=True, text=True, timeout=120)
                       try: pj = json.loads(p.stdout); c["dur"] = float(pj["format"]["duration"]); c["wh"] = [s.get("width") for s in pj["streams"] if s.get("width")][:1] + [s.get("height") for s in pj["streams"] if s.get("height")][:1]
                       except Exception: pass
                       cat[k] = c
@@ -69,7 +69,7 @@ jobs:
                   # gradación noir unificada + grano sutil; 15 fps en JPG para el render por fotogramas
                   os.makedirs(f"clips/{c['n']}", exist_ok=True)
                   vf = "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,eq=saturation=0.25:contrast=1.12:brightness=-0.04,curves=preset=darker,noise=alls=8:allf=t,fps=15"
-                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["a"]), "-t", str(c["d"]), "-i", c["url"], "-vf", vf, "-q:v", "5", f"clips/{c['n']}/%04d.jpg"], timeout=900)
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-ss", str(c["a"]), "-t", str(c["d"]), "-i", c["url"], "-vf", vf, "-q:v", "5", f"clips/{c['n']}/%04d.jpg"], timeout=900)
               json.dump(Q["cortes"], open("clips/cortes.json", "w"), indent=1)
           PY
           du -sh /tmp/r; cd /tmp/r; git init -q -b broll; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com

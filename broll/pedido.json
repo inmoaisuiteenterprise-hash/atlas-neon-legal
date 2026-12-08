@@ -1,28 +1,145 @@
-{"fase": "catalogo",
+{
+ "fase": "catalogo",
  "temas": {
-  "luna_tv": {"commons": "Apollo 11 television broadcast", "nasa": "Apollo 11 moonwalk"},
-  "imprenta": {"commons": "newspaper printing press video", "ia": "Printing1947"},
-  "telefono": {"commons": "rotary telephone dial video", "ia": "Operator1949"},
-  "maquina": {"commons": "typewriter typing video"},
-  "policia_noche": {"commons": "police car night lights video"},
-  "carretera_noche": {"commons": "night road driving headlights video"},
-  "san_francisco": {"commons": "San Francisco 1960s film", "ia": "san francisco 1960s"},
-  "autobus": {"commons": "school bus 1960s film"},
-  "tv_estudio": {"commons": "television studio 1960s film"},
-  "archivo": {"commons": "archive filing cabinet documents video"},
-  "reloj": {"commons": "clock ticking video"},
-  "rompehielos": {"commons": "icebreaker ship sea ice video", "nasa": "icebreaker sea ice"},
-  "banquisa": {"nasa": "Arctic sea ice", "commons": "Arctic sea ice floating video"},
-  "niebla_mar": {"commons": "fog sea video"},
-  "globo": {"commons": "hydrogen balloon ascent historical film"},
-  "osos": {"commons": "polar bear video", "nasa": "polar bear"},
-  "morsas": {"commons": "walrus video"},
-  "glaciar": {"nasa": "glacier calving", "commons": "glacier ice cap video"},
-  "estocolmo": {"commons": "Stockholm 1930 film"},
-  "revelado": {"commons": "film developing darkroom video"},
-  "ventisca": {"commons": "snowstorm blizzard video"},
-  "bosque_noche": {"commons": "snowy forest night video"},
-  "esqui": {"commons": "cross-country skiing snow video"},
-  "tormenta": {"nasa": "storm clouds", "commons": "storm clouds timelapse video"},
-  "submarino": {"nasa": "under sea ice", "commons": "underwater dark ocean video"}
- }}
+  "z_luna": {
+   "nasa": "Apollo 11 moonwalk"
+  },
+  "z_imprenta": {
+   "ia": "printing press newspaper",
+   "commons": "printing press newspaper 1940s film"
+  },
+  "z_redaccion": {
+   "ia": "newspaper newsroom reporters",
+   "commons": "newsroom 1950s film"
+  },
+  "z_telefono": {
+   "ia": "telephone operator dial",
+   "commons": "telephone switchboard operator film"
+  },
+  "z_cabina": {
+   "ia": "pay telephone booth",
+   "commons": "telephone booth film"
+  },
+  "z_policia": {
+   "ia": "police patrol car radio",
+   "commons": "police car 1960s film"
+  },
+  "z_detective": {
+   "ia": "detective fingerprints crime laboratory",
+   "commons": "crime laboratory fingerprint film"
+  },
+  "z_coche_noche": {
+   "ia": "driving at night headlights",
+   "commons": "car headlights night road film"
+  },
+  "z_criptografia": {
+   "ia": "code cryptography",
+   "commons": "cryptanalysis film"
+  },
+  "z_maquina": {
+   "ia": "typewriter typing office",
+   "commons": "typewriter typing film"
+  },
+  "z_sf": {
+   "ia": "San Francisco cable car street",
+   "commons": "San Francisco 1960s street film"
+  },
+  "z_tv": {
+   "ia": "television studio broadcast",
+   "commons": "1960s television broadcast film"
+  },
+  "z_buzon": {
+   "ia": "mail sorting post office letters",
+   "commons": "post office mail sorting film"
+  },
+  "z_autobus": {
+   "ia": "school bus children",
+   "commons": "school bus film 1960s"
+  },
+  "a_hielo_barco": {
+   "ia": "icebreaker arctic ship ice",
+   "commons": "ship sailing through sea ice video"
+  },
+  "a_oso": {
+   "commons": "polar bear walking video",
+   "nasa": "polar bear"
+  },
+  "a_morsa": {
+   "commons": "walrus herd video"
+  },
+  "a_banquisa": {
+   "commons": "pack ice drifting Arctic video",
+   "nasa": "Operation IceBridge sea ice"
+  },
+  "a_globo": {
+   "commons": "gas balloon launch film",
+   "ia": "balloon ascension"
+  },
+  "a_svalbard": {
+   "commons": "Svalbard glacier video",
+   "nasa": "Svalbard"
+  },
+  "a_niebla": {
+   "commons": "fog over sea video",
+   "nasa": "fog"
+  },
+  "a_revelado": {
+   "ia": "photographic film developing darkroom",
+   "commons": "darkroom film developing video"
+  },
+  "a_trineo": {
+   "commons": "sledge hauling snow expedition film",
+   "ia": "arctic expedition sledge"
+  },
+  "a_estocolmo": {
+   "commons": "Stockholm 1930 film",
+   "ia": "Stockholm"
+  },
+  "a_tormenta": {
+   "commons": "snow storm wind video",
+   "nasa": "Arctic storm"
+  },
+  "d_bosque_nieve": {
+   "commons": "snowy forest winter video",
+   "ia": "winter forest snow"
+  },
+  "d_esqui": {
+   "commons": "cross-country skiing film",
+   "ia": "skiing cross country"
+  },
+  "d_ventisca": {
+   "commons": "blizzard snow wind video"
+  },
+  "d_montana": {
+   "commons": "Ural mountains winter video",
+   "nasa": "Ural mountains"
+  },
+  "d_tren": {
+   "ia": "steam train winter",
+   "commons": "steam locomotive snow film"
+  },
+  "d_tienda": {
+   "commons": "winter camping tent snow video"
+  },
+  "d_noche_estrellas": {
+   "commons": "night sky stars timelapse video",
+   "nasa": "night sky timelapse"
+  },
+  "d_autopsia_lab": {
+   "ia": "hospital laboratory microscope",
+   "commons": "laboratory microscope 1950s film"
+  },
+  "d_archivo": {
+   "ia": "filing cabinet office records",
+   "commons": "archive records film"
+  },
+  "d_radio": {
+   "ia": "radio operator transmitter",
+   "commons": "radio operator 1950s film"
+  },
+  "d_helicoptero": {
+   "ia": "helicopter search rescue snow",
+   "commons": "helicopter snow rescue film"
+  }
+ }
+}
