@@ -57,6 +57,6 @@ jobs:
           json.dump(sel, open("seleccion.json", "w"), indent=0)
           print("tareas", len(tareas), "fallos", sum(rc), {k: len(v) for k, v in sel.items()})
           PY
-          du -sh /tmp/r; printf "Poly Haven: CC0 (https://polyhaven.com/license). three.js models: MIT (Xbot/Soldier/Michelle from Mixamo, as distributed in three.js examples).\n" > LICENCIAS.txt
-          git init -q -b recursos3d && git add -A && git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Recursos 3D CC0"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" recursos3d
+          du -sh /tmp/r/*/* | sort -h | tail -40; du -sh /tmp/r
+      - uses: actions/upload-artifact@v4
+        with: { name: recursos3d, path: /tmp/r, retention-days: 7, compression-level: 0 }
