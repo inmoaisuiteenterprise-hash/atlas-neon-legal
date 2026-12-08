@@ -1,0 +1,52 @@
+# Metraje de archivo de DOMINIO PÚBLICO (Prelinger Archives en archive.org, licencia Public Domain Mark). Nada de películas o series comerciales.
+# fase «catalogo»: busca y genera hojas de contacto (1 fotograma cada 6 s) para elegir planos. fase «cortes»: corta los planos elegidos a 1280x720.
+name: "Archivo PD"
+on:
+  push:
+    branches: [main]
+    paths: ["archivo_pd/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - run: |
+          mkdir -p /tmp/r && cd /tmp/r
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.request, urllib.parse
+          Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/archivo_pd/pedido.json")); UA = {"User-Agent": "AtlasNeonBot/1.0"}
+          def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180).read()
+          def meta(i): return json.loads(get(f"https://archive.org/metadata/{i}"))
+          def pd(m): l = (m.get("metadata", {}).get("licenseurl") or "").lower(); return "publicdomain" in l or "/mark/" in l
+          def mp4(m):
+              fs = [f for f in m.get("files", []) if f["name"].lower().endswith(".mp4")]; fs.sort(key=lambda f: int(f.get("size", 9e12)))
+              return fs[0]["name"] if fs else None
+          ids = list(Q.get("fijos", []))
+          if Q["fase"] == "catalogo":
+              for b in Q["busquedas"]:
+                  q = f'collection:prelinger AND ({b}) AND licenseurl:*publicdomain*'
+                  u = "https://archive.org/advancedsearch.php?" + urllib.parse.urlencode({"q": q, "fl[]": "identifier", "rows": Q["por_busqueda"], "output": "json", "sort[]": "downloads desc"})
+                  try: ids += [d["identifier"] for d in json.loads(get(u))["response"]["docs"]]
+                  except Exception as e: print("busqueda", b, e)
+              cat = {}
+              for i in dict.fromkeys(ids):
+                  try:
+                      m = meta(i); f = mp4(m)
+                      if not pd(m) or not f: print("salto", i); continue
+                      os.makedirs("hojas", exist_ok=True); url = f"https://archive.org/download/{i}/{urllib.parse.quote(f)}"
+                      r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", url, "-vf", "fps=1/6,scale=240:-2,tile=8x8", "-frames:v", "4", f"hojas/{i}_%d.jpg"], timeout=900)
+                      cat[i] = dict(t=m["metadata"].get("title"), f=f, lic=m["metadata"].get("licenseurl"), dur=m["metadata"].get("runtime"), rc=r.returncode)
+                  except Exception as e: print("fallo", i, e)
+              json.dump(cat, open("catalogo.json", "w"), indent=1)
+          else:
+              os.makedirs("clips", exist_ok=True)
+              for c in Q["cortes"]:
+                  m = meta(c["id"]); assert pd(m), c["id"]; url = f"https://archive.org/download/{c['id']}/{urllib.parse.quote(mp4(m))}"
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["a"]), "-t", str(c["d"]), "-i", url, "-an", "-vf", "scale=1280:-2", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", f"clips/{c['n']}.mp4"], timeout=900)
+              json.dump(Q["cortes"], open("clips/cortes.json", "w"), indent=1)
+          PY
+          du -sh /tmp/r; cd /tmp/r; git init -q -b archivo-pd; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com
+          git add -A && git commit -qm "Archivo PD (Prelinger, dominio público)" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" archivo-pd
