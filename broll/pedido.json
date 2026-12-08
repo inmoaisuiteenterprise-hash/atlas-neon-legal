@@ -1,145 +1,429 @@
 {
- "fase": "catalogo",
- "temas": {
-  "z_luna": {
-   "nasa": "Apollo 11 moonwalk"
+ "fase": "revisar",
+ "revisar": {
+  "z_luna_0": {
+   "url": "https://images-assets.nasa.gov/video/Apollo_11_moonwalk_montage_720p/Apollo_11_moonwalk_montage_720p~medium.mp4",
+   "dur": 120.171,
+   "lic": "NASA (public domain)",
+   "autor": "HQ",
+   "pag": "https://images.nasa.gov/details/Apollo_11_moonwalk_montage_720p",
+   "t": "Apollo_11_moonwalk_montage_720p"
   },
-  "z_imprenta": {
-   "ia": "printing press newspaper",
-   "commons": "printing press newspaper 1940s film"
+  "z_imprenta_0": {
+   "url": "https://archive.org/download/Journali1940/Journali1940_edit.mp4",
+   "dur": 638.204233,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Journali1940",
+   "t": "Journalism"
   },
-  "z_redaccion": {
-   "ia": "newspaper newsroom reporters",
-   "commons": "newsroom 1950s film"
+  "z_imprenta_2": {
+   "url": "https://archive.org/download/NewspaperSto/NewspaperSto_edit.mp4",
+   "dur": 988.437333,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/NewspaperSto",
+   "t": "Newspaper Story"
   },
-  "z_telefono": {
-   "ia": "telephone operator dial",
-   "commons": "telephone switchboard operator film"
+  "z_imprenta_3": {
+   "url": "https://archive.org/download/Printing1947/Printing1947_edit.mp4",
+   "dur": 640.806833,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Printing1947",
+   "t": "Printing"
   },
-  "z_cabina": {
-   "ia": "pay telephone booth",
-   "commons": "telephone booth film"
+  "z_redaccion_0": {
+   "url": "https://archive.org/download/SpotNews1937/SpotNews1937_edit.mp4",
+   "dur": 555.1546,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/SpotNews1937",
+   "t": "Spot News"
   },
-  "z_policia": {
-   "ia": "police patrol car radio",
-   "commons": "police car 1960s film"
+  "z_telefono_0": {
+   "url": "https://archive.org/download/Operator1949_2/Operator1949_2_edit.mp4",
+   "dur": 378.745033,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Operator1949_2",
+   "t": "Operator Toll Dialing: Dialing"
   },
-  "z_detective": {
-   "ia": "detective fingerprints crime laboratory",
-   "commons": "crime laboratory fingerprint film"
+  "z_telefono_1": {
+   "url": "https://archive.org/download/Speeding1950/Speeding1950_edit.mp4",
+   "dur": 606.4058,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Speeding1950",
+   "t": "Speeding Speech"
   },
-  "z_coche_noche": {
-   "ia": "driving at night headlights",
-   "commons": "car headlights night road film"
+  "z_telefono_3": {
+   "url": "https://archive.org/download/HowtoUse1927/HowtoUse1927_edit.mp4",
+   "dur": 426.893133,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/HowtoUse1927",
+   "t": "How to Use the Dial Phone"
   },
-  "z_criptografia": {
-   "ia": "code cryptography",
-   "commons": "cryptanalysis film"
+  "z_cabina_0": {
+   "url": "https://archive.org/download/Century21964/Century21964_edit.mp4",
+   "dur": 836.4356,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Century21964",
+   "t": "Century 21 Calling"
   },
-  "z_maquina": {
-   "ia": "typewriter typing office",
-   "commons": "typewriter typing film"
+  "z_cabina_1": {
+   "url": "https://archive.org/download/Townandt1950/Townandt1950_edit.mp4",
+   "dur": 1642.107133,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Townandt1950",
+   "t": "Town and the Telephone, The"
   },
-  "z_sf": {
-   "ia": "San Francisco cable car street",
-   "commons": "San Francisco 1960s street film"
+  "z_policia_0": {
+   "url": "https://archive.org/download/Freedomo1955/Freedomo1955_edit.mp4",
+   "dur": 964.630333,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Freedomo1955",
+   "t": "Freedom of the American Road (Part I)"
   },
-  "z_tv": {
-   "ia": "television studio broadcast",
-   "commons": "1960s television broadcast film"
+  "z_policia_2": {
+   "url": "https://archive.org/download/Signal301959/Signal301959_edit.mp4",
+   "dur": 782.948833,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Signal301959",
+   "t": "Signal 30 (Part I)"
   },
-  "z_buzon": {
-   "ia": "mail sorting post office letters",
-   "commons": "post office mail sorting film"
+  "z_coche_noche_0": {
+   "url": "https://archive.org/download/WeDriver1936/WeDriver1936_edit.mp4",
+   "dur": 630.4298,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/WeDriver1936",
+   "t": "We Drivers (1935 edition)"
   },
-  "z_autobus": {
-   "ia": "school bus children",
-   "commons": "school bus film 1960s"
+  "z_coche_noche_1": {
+   "url": "https://archive.org/download/Knightso1938/Knightso1938_edit.mp4",
+   "dur": 537.7372,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Knightso1938",
+   "t": "Knights on the Highway"
   },
-  "a_hielo_barco": {
-   "ia": "icebreaker arctic ship ice",
-   "commons": "ship sailing through sea ice video"
+  "z_maquina_0": {
+   "url": "https://archive.org/download/HomeEcon1951/HomeEcon1951_edit.mp4",
+   "dur": 748.2475,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/HomeEcon1951",
+   "t": "Home Economics Story, The (Part I)"
   },
-  "a_oso": {
-   "commons": "polar bear walking video",
-   "nasa": "polar bear"
+  "z_maquina_1": {
+   "url": "https://archive.org/download/Consumer1960/Consumer1960_edit.mp4",
+   "dur": 864.5637,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Consumer1960",
+   "t": "Consumers Want to Know (Part I)"
   },
-  "a_morsa": {
-   "commons": "walrus herd video"
+  "z_sf_3": {
+   "url": "https://archive.org/download/TripDown1905/TripDown1905.mp4",
+   "dur": 832.798633,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/TripDown1905",
+   "t": "[Trip Down Market Street Before the Fire, A]"
   },
-  "a_banquisa": {
-   "commons": "pack ice drifting Arctic video",
-   "nasa": "Operation IceBridge sea ice"
+  "z_sf_1": {
+   "url": "https://archive.org/download/FreedomH1956/FreedomH1956_edit.mp4",
+   "dur": 1265.230633,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/FreedomH1956",
+   "t": "Freedom Highway (Part I)"
   },
-  "a_globo": {
-   "commons": "gas balloon launch film",
-   "ia": "balloon ascension"
+  "z_tv_1": {
+   "url": "https://archive.org/download/Backofth1938/Backofth1938_edit.mp4",
+   "dur": 555.421533,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Backofth1938",
+   "t": "Back of the Mike"
   },
-  "a_svalbard": {
-   "commons": "Svalbard glacier video",
-   "nasa": "Svalbard"
+  "z_tv_3": {
+   "url": "https://archive.org/download/HearandN1958/HearandN1958_edit.mp4",
+   "dur": 1084.817067,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/HearandN1958",
+   "t": "Hear and Now"
   },
-  "a_niebla": {
-   "commons": "fog over sea video",
-   "nasa": "fog"
+  "z_buzon_0": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Routing_mail%2C_U.S._Post_Office_%281903%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "Public domain",
+   "autor": "A. E. Weed (camera), American Mutoscope &amp; Biograph Company (production)",
+   "pag": "https://commons.wikimedia.org/wiki/File%3ARouting%20mail%2C%20U.S.%20Post%20Office%20%281903%29.webm",
+   "t": "File:Routing mail, U.S. Post Office (1903).webm"
   },
-  "a_revelado": {
-   "ia": "photographic film developing darkroom",
-   "commons": "darkroom film developing video"
+  "z_buzon_1": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Throwing_mail_into_bags%2C_U.S._Post_Office_%281903%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "Public domain",
+   "autor": "A. E. Weed (camera), American Mutoscope &amp; Biograph Company (production)",
+   "pag": "https://commons.wikimedia.org/wiki/File%3AThrowing%20mail%20into%20bags%2C%20U.S.%20Post%20Office%20%281903%29.webm",
+   "t": "File:Throwing mail into bags, U.S. Post Office (1903).webm"
   },
-  "a_trineo": {
-   "commons": "sledge hauling snow expedition film",
-   "ia": "arctic expedition sledge"
+  "z_autobus_3": {
+   "url": "https://archive.org/download/more_dangerous_then_dynamite/more_dangerous_then_dynamite.mp4",
+   "dur": 589.271995,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/more_dangerous_then_dynamite",
+   "t": "More Dangerous Than Dynamite"
   },
-  "a_estocolmo": {
-   "commons": "Stockholm 1930 film",
-   "ia": "Stockholm"
+  "a_banquisa_0": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20150326_OIB_m11827_Ice_Bound_Rendezvous/GSFC_20150326_OIB_m11827_Ice_Bound_Rendezvous~medium.mp4",
+   "dur": 81.856,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20150326_OIB_m11827_Ice_Bound_Rendezvous",
+   "t": "IceBridge Rendezvous with an Ice-Bound Vessel"
   },
-  "a_tormenta": {
-   "commons": "snow storm wind video",
-   "nasa": "Arctic storm"
+  "a_banquisa_1": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20140731_OIB_m11621_Across_the_Ross/GSFC_20140731_OIB_m11621_Across_the_Ross~medium.mp4",
+   "dur": 125.739,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20140731_OIB_m11621_Across_the_Ross",
+   "t": "OIB: Across the Ross"
   },
-  "d_bosque_nieve": {
-   "commons": "snowy forest winter video",
-   "ia": "winter forest snow"
+  "a_banquisa_2": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20160826_Arctic_m12353_SeaIce/GSFC_20160826_Arctic_m12353_SeaIce~medium.mp4",
+   "dur": 70.233333,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20160826_Arctic_m12353_SeaIce",
+   "t": "Measuring Sea Ice at the Peak of Melt"
   },
-  "d_esqui": {
-   "commons": "cross-country skiing film",
-   "ia": "skiing cross country"
+  "a_banquisa_4": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20180323_ThuleSupport_m12904/GSFC_20180323_ThuleSupport_m12904~medium.mp4",
+   "dur": 170.566667,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20180323_ThuleSupport_m12904",
+   "t": "Operation IceBridge: What (and Who) it Takes to Keep a Mission Flying"
   },
-  "d_ventisca": {
-   "commons": "blizzard snow wind video"
+  "a_svalbard_0": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20170517_Zigzag_m12608_East/GSFC_20170517_Zigzag_m12608_East~medium.mp4",
+   "dur": 198.08,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20170517_Zigzag_m12608_East",
+   "t": "IceBridge tackles Svalbard, North Pole, and Greenland in One Day"
   },
-  "d_montana": {
-   "commons": "Ural mountains winter video",
-   "nasa": "Ural mountains"
+  "a_svalbard_1": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20180213_Big_Year_OIB_m12860_2017/GSFC_20180213_Big_Year_OIB_m12860_2017~medium.mp4",
+   "dur": 173.733333,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20180213_Big_Year_OIB_m12860_2017",
+   "t": "Big Year for NASA\u2019s IceBridge in 2017"
   },
-  "d_tren": {
-   "ia": "steam train winter",
-   "commons": "steam locomotive snow film"
+  "a_niebla_8": {
+   "url": "https://images-assets.nasa.gov/video/KSC-20200713-MH-JBS01-0001-Creative_Videography_Fog_Rolling_Over_VAB_Timelapse-3254205/KSC-20200713-MH-JBS01-0001-Creative_Videography_Fog_Rolling_Over_VAB_Timelapse-3254205~medium.mp4",
+   "dur": 100.8,
+   "lic": "NASA (public domain)",
+   "autor": "KSC",
+   "pag": "https://images.nasa.gov/details/KSC-20200713-MH-JBS01-0001-Creative_Videography_Fog_Rolling_Over_VAB_Timelapse-3254205",
+   "t": "Creative Videography - Fog Rolling Over VAB"
   },
-  "d_tienda": {
-   "commons": "winter camping tent snow video"
+  "a_revelado_1": {
+   "url": "https://archive.org/download/Alchemis1940/Alchemis1940_edit.mp4",
+   "dur": 875.207667,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Alchemis1940",
+   "t": "Alchemist In Hollywood, The (Part I)"
   },
-  "d_noche_estrellas": {
-   "commons": "night sky stars timelapse video",
-   "nasa": "night sky timelapse"
+  "a_tormenta_8": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20121018_Petermann_m11114_Ice_Island/GSFC_20121018_Petermann_m11114_Ice_Island~medium.mp4",
+   "dur": 80.021,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20121018_Petermann_m11114_Ice_Island",
+   "t": "Petermann Ice Island 2012"
   },
-  "d_autopsia_lab": {
-   "ia": "hospital laboratory microscope",
-   "commons": "laboratory microscope 1950s film"
+  "a_hielo_barco_0": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ross_Ice_Shelf%2C_Antarctica_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "CC BY 3.0",
+   "autor": "Blagoj Klincharski",
+   "pag": "https://commons.wikimedia.org/wiki/File%3ARoss%20Ice%20Shelf%2C%20Antarctica%202.webm",
+   "t": "File:Ross Ice Shelf, Antarctica 2.webm"
   },
-  "d_archivo": {
-   "ia": "filing cabinet office records",
-   "commons": "archive records film"
+  "a_morsa_0": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Estimating-Age-Ratios-and-Size-of-Pacific-Walrus-Herds-on-Coastal-Haulouts-using-Video-Imaging-pone.0069806.s001.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "CC BY 2.5",
+   "autor": "Monson D, Udevitz M, Jay C",
+   "pag": "https://commons.wikimedia.org/wiki/File%3AEstimating-Age-Ratios-and-Size-of-Pacific-Walrus-Herds-on-Coastal-Haulouts-using-Video-Imaging-pone.0069806.s001.ogv",
+   "t": "File:Estimating-Age-Ratios-and-Size-of-Pacific-Walrus-Herds-on-Coastal-Haulouts-using-Video-Imaging-pone.0069806.s001.ogv"
   },
-  "d_radio": {
-   "ia": "radio operator transmitter",
-   "commons": "radio operator 1950s film"
+  "d_bosque_nieve_0": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Grand_Canyon_National_Park-_North_Rim_Forest_-_Snow_%288622560566%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": 26.068,
+   "lic": "Public domain",
+   "autor": "Grand Canyon NPS",
+   "pag": "https://commons.wikimedia.org/wiki/File%3AGrand%20Canyon%20National%20Park-%20North%20Rim%20Forest%20-%20Snow%20%288622560566%29.webm",
+   "t": "File:Grand Canyon National Park- North Rim Forest - Snow (8622560566).webm"
   },
-  "d_helicoptero": {
-   "ia": "helicopter search rescue snow",
-   "commons": "helicopter snow rescue film"
+  "d_bosque_nieve_4": {
+   "url": "https://archive.org/download/AlaskaAM1948/AlaskaAM1948_edit.mp4",
+   "dur": 619.0184,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/AlaskaAM1948",
+   "t": "Alaska: A Modern Frontier (Revised edition)"
+  },
+  "d_esqui_0": {
+   "url": "https://archive.org/download/PlayInTheSno/PlayInTheSno_edit.mp4",
+   "dur": 620.074667,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/PlayInTheSno",
+   "t": "Play In The Snow"
+  },
+  "d_tren_0": {
+   "url": "https://archive.org/download/American1953_2/American1953_2_edit.mp4",
+   "dur": 71.7717,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/American1953_2",
+   "t": "American Frontier (Part II)"
+  },
+  "d_tren_2": {
+   "url": "https://archive.org/download/American1953/American1953_edit.mp4",
+   "dur": 805.5047,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/American1953",
+   "t": "American Frontier (Part I)"
+  },
+  "d_noche_estrellas_2": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Milky_Way_over_a_Joshua_tree_%2830865856965%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "Public domain",
+   "autor": "Joshua Tree National Park",
+   "pag": "https://commons.wikimedia.org/wiki/File%3AMilky%20Way%20over%20a%20Joshua%20tree%20%2830865856965%29.webm",
+   "t": "File:Milky Way over a Joshua tree (30865856965).webm"
+  },
+  "d_noche_estrellas_4": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Stars_and_Clouds_Over_Headstone_Rock_%2830230087163%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "Public domain",
+   "autor": "Joshua Tree National Park",
+   "pag": "https://commons.wikimedia.org/wiki/File%3AStars%20and%20Clouds%20Over%20Headstone%20Rock%20%2830230087163%29.webm",
+   "t": "File:Stars and Clouds Over Headstone Rock (30230087163).webm"
+  },
+  "d_radio_0": {
+   "url": "https://archive.org/download/VoiceofV1944/VoiceofV1944_edit.mp4",
+   "dur": 842.975467,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/VoiceofV1944",
+   "t": "Voice of Victory (Part I)"
+  },
+  "d_radio_1": {
+   "url": "https://archive.org/download/LargestR1950/LargestR1950.mp4",
+   "dur": 53.393991,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/LargestR1950",
+   "t": "[Largest Radio Transmitter Is Dedicated]"
+  },
+  "d_autopsia_lab_0": {
+   "url": "https://archive.org/download/Pharmaci1946/Pharmaci1946_edit.mp4",
+   "dur": 580.046133,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Pharmaci1946",
+   "t": "Pharmacist, The"
+  },
+  "d_archivo_0": {
+   "url": "https://archive.org/download/BrightYo1958/BrightYo1958_edit.mp4",
+   "dur": 397.4971,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/BrightYo1958",
+   "t": "Bright Young Newcomer, The"
+  },
+  "d_ventisca_2": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Corner_of_Main_and_Laurel_Streets_during_December_2022_Buffalo%2C_New_York_blizzard_-_20221223_-_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "CC BY-SA 4.0",
+   "autor": "Andre Carrotflower",
+   "pag": "https://commons.wikimedia.org/wiki/File%3ACorner%20of%20Main%20and%20Laurel%20Streets%20during%20December%202022%20Buffalo%2C%20New%20York%20blizzard%20-%2020221223%20-%2002.webm",
+   "t": "File:Corner of Main and Laurel Streets during December 2022 Buffalo, New York blizzard - 20221223 - 02.webm"
+  },
+  "d_ventisca_4": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Laurel_Street_during_December_2022_Buffalo%2C_New_York_blizzard_-_20221223_-_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "CC BY-SA 4.0",
+   "autor": "Andre Carrotflower",
+   "pag": "https://commons.wikimedia.org/wiki/File%3ALaurel%20Street%20during%20December%202022%20Buffalo%2C%20New%20York%20blizzard%20-%2020221223%20-%2002.webm",
+   "t": "File:Laurel Street during December 2022 Buffalo, New York blizzard - 20221223 - 02.webm"
+  },
+  "d_bosque_nieve_2": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Nevada_en_La_Rosilla.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "dur": null,
+   "lic": "CC BY-SA 4.0",
+   "autor": "El Clima en Durango",
+   "pag": "https://commons.wikimedia.org/wiki/File%3ANevada%20en%20La%20Rosilla.webm",
+   "t": "File:Nevada en La Rosilla.webm"
+  },
+  "x_glaciar_4": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20161208_Larsen_m12449_Scenic_nadirs/GSFC_20161208_Larsen_m12449_Scenic_nadirs~medium.mp4",
+   "dur": 256.533333,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20161208_Larsen_m12449_Scenic_nadirs",
+   "t": "IceBridge images of crack in Larsen C Ice Shelf Nadir"
+  },
+  "x_glaciar_0": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20181108_PIG_m13110_Iceberg/GSFC_20181108_PIG_m13110_Iceberg~medium.mp4",
+   "dur": 46.891,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20181108_PIG_m13110_Iceberg",
+   "t": "NASA's View of Pine Island Glacier's Latest Iceberg"
+  },
+  "x_glaciar_3": {
+   "url": "https://images-assets.nasa.gov/video/GSFC_20161208_Larsen_m12449_Second_Pass/GSFC_20161208_Larsen_m12449_Second_Pass~medium.mp4",
+   "dur": 102.656,
+   "lic": "NASA (public domain)",
+   "autor": "GSFC",
+   "pag": "https://images.nasa.gov/details/GSFC_20161208_Larsen_m12449_Second_Pass",
+   "t": "IceBridge images of crack in Larsen C Ice Shelf Second Pass"
+  },
+  "x_photogra1946": {
+   "url": "https://archive.org/download/Photogra1946/Photogra1946_512kb.mp4",
+   "dur": 582,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/Photogra1946",
+   "t": "Photography (1946)"
+  },
+  "x_yourperm1951": {
+   "url": "https://archive.org/download/YourPerm1951/YourPerm1951_512kb.mp4",
+   "dur": 617,
+   "lic": "Public Domain (Prelinger Archives)",
+   "autor": "Prelinger Archives / Internet Archive",
+   "pag": "https://archive.org/details/YourPerm1951",
+   "t": "Your Permit to Drive (1951)"
   }
  }
 }

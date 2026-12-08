@@ -13,7 +13,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
-      - run: |
+      - env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
           mkdir -p /tmp/r && cd /tmp/r
           python3 - <<'PY'
           import json, os, re, subprocess, urllib.request, urllib.parse
@@ -48,12 +51,28 @@ jobs:
                   m = js(f"https://archive.org/metadata/{i}"); fs = sorted([f for f in m.get("files", []) if f["name"].lower().endswith(".mp4")], key=lambda f: -int(f.get("size", 0)) if int(f.get("size", 0)) < 2e9 else 0)
                   if fs: out.append(dict(src="ia", t=m["metadata"].get("title"), url=f"https://archive.org/download/{i}/{urllib.parse.quote(fs[0]['name'])}", lic="Public Domain (Prelinger Archives)", autor="Prelinger Archives / Internet Archive", pag=f"https://archive.org/details/{i}"))
               return out
+          def pexels(q, n=6):
+              k = os.environ.get("PEXELS_API_KEY"); out = []
+              if not k: return out
+              r = json.loads(urllib.request.urlopen(urllib.request.Request("https://api.pexels.com/videos/search?" + urllib.parse.urlencode({"query": q, "per_page": n, "size": "medium"}), headers={"Authorization": k, **UA}), timeout=60).read())
+              for v in r.get("videos", []):
+                  fs = sorted([f for f in v["video_files"] if (f.get("height") or 0) >= 1080 and f.get("file_type") == "video/mp4"], key=lambda f: f["height"])
+                  if fs: out.append(dict(src="pexels", t=v["url"].rstrip("/").split("/")[-1], url=fs[0]["link"], lic="Pexels License (free use)", autor=v["user"]["name"], pag=v["url"]))
+              return out
+          def pixabay(q, n=6):
+              k = os.environ.get("PIXABAY_API_KEY"); out = []
+              if not k: return out
+              r = js("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": k, "q": q, "per_page": max(3, n)}))
+              for v in r.get("hits", []):
+                  f = v["videos"].get("large") or v["videos"].get("medium")
+                  if f and f.get("url") and (f.get("height") or 0) >= 1080: out.append(dict(src="pixabay", t=v["tags"], url=f["url"], lic="Pixabay Content License", autor=v["user"], pag=v["pageURL"]))
+              return out
           if Q["fase"] == "catalogo":
               cat = {}; os.makedirs("hojas", exist_ok=True)
               for tema, fuentes in Q["temas"].items():
                   cands = []
                   for f, q in fuentes.items():
-                      try: cands += {"commons": commons, "nasa": nasa, "ia": ia}[f](q)
+                      try: cands += {"commons": commons, "nasa": nasa, "ia": ia, "pexels": pexels, "pixabay": pixabay}[f](q)
                       except Exception as e: print("fallo", tema, f, e)
                   for j, c in enumerate(cands[:10]):
                       k = f"{tema}_{j}"; c["k"] = k
@@ -63,6 +82,16 @@ jobs:
                       except Exception: pass
                       cat[k] = c
               json.dump(cat, open("catalogo.json", "w"), indent=1)
+          elif Q["fase"] == "revisar":   # hojas de contacto repartidas por toda la duración (24 fotogramas con su segundo)
+              os.makedirs("hojas", exist_ok=True)
+              for k, c in Q["revisar"].items():
+                  d = c.get("dur") or 600; ts = [round(d * (i + 0.5) / 24, 1) for i in range(24)]; fr = []
+                  for j, t in enumerate(ts):
+                      f = f"/tmp/fr_{j}.jpg"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-ss", str(t), "-i", c["url"], "-frames:v", "1", "-vf", f"scale=240:-2,drawtext=text='{t}':x=4:y=4:fontsize=14:fontcolor=yellow:box=1:boxcolor=black", f], timeout=120)
+                      if os.path.exists(f): fr.append(f)
+                  if fr: subprocess.run(["ffmpeg", "-v", "error", "-y"] + sum([["-i", f] for f in fr], []) + ["-filter_complex", "".join(f"[{i}:v]scale=240:180,setsar=1[v{i}];" for i in range(len(fr))) + "".join(f"[v{i}]" for i in range(len(fr))) + f"xstack=inputs={len(fr)}:layout=" + "|".join(f"{(i % 6) * 240}_{(i // 6) * 180}" for i in range(len(fr))), f"hojas/{k}.jpg"], timeout=120)
+                  for f in fr: os.remove(f)
+              json.dump(Q["revisar"], open("catalogo.json", "w"), indent=1)
           else:
               os.makedirs("clips", exist_ok=True)
               for c in Q["cortes"]:
