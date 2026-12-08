@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Today, the case is still open.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "With the San Francisco police, in Vallejo, in Napa, in Solano County, and at the FBI.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "There have been attempts to get DNA from the stamps and envelopes of his letters, using the same genetic genealogy techniques that identified the Golden State Killer in twenty eighteen.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "So far, with no definitive results.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "There's still a palm print on a phone in Napa that no one has ever claimed.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And there are still two unsolved ciphers.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "One was supposed to point to a bomb that never turned up.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The other begins with “My name is…”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "David, Betty Lou, Darlene, Cecelia and Paul were between sixteen and twenty-nine years old.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "More than fifty-five years later, no one has answered for them.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And the score he wrote himself stays exactly the same.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Maybe the answer is in thirteen symbols written in a letter in nineteen seventy.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Or maybe it isn't anywhere at all.",
+   "pausa": 1.15
+  }
+ ]
+}

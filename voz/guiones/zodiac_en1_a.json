@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "A road with no streetlights.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A car parked in the dark.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And a few miles away, a phone ringing at a police station.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "“I want to report a double murder,” says a calm voice.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "“I also killed those kids last year.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Weeks later, the same man started writing to newspapers.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Letters full of misspellings, signed with a circle crossed by a cross… and coded messages that, he claimed, contained his name.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "One of those messages took fifty-one years to read.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Another, the one that begins “My name is,” has never been solved.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Police investigated thousands of people.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "They never charged anyone.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He kept score himself, in his letters.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A scoreboard: him against the San Francisco police.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And that score has never changed.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "This is Obscurna.",
+   "pausa": 0.6
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "July twentieth, nineteen sixty-nine.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Half the world is watching television: a human being walks on the Moon for the first time.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Twelve days later, on August first, three newsrooms around San Francisco Bay open the morning mail.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The Vallejo Times-Herald, the San Francisco Chronicle and the San Francisco Examiner each receive an almost identical handwritten letter.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They all begin the same way: “Dear Editor, this is the murderer of the two teenagers last Christmas at Lake Herman… and the girl on the Fourth of July.”",
+   "pausa": 0.6
+  },
+  {
+   "texto": "So no one can doubt him, the writer lists details only the police knew: the brand of ammunition, the number of shots, how each scene was left.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Each letter also carries one third of a coded message.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Rows of symbols: circles, triangles, letters written backwards.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And a demand: print it on the front page.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "If not, he threatens to kill again all weekend long.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "All three newspapers end up printing it.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "To understand who was writing those letters, and why the police took them so seriously, we have to go back eight months.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "To a road on the edge of Benicia.",
+   "pausa": 1.15
+  }
+ ]
+}

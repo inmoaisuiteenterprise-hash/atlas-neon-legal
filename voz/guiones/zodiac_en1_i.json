@@ -1,0 +1,127 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "March twenty-second, nineteen seventy.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Almost midnight.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Kathleen Johns is driving on Highway one thirty-two, near Modesto, on her way to her mother's house.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Her ten-month-old daughter is in the car.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "She's seven months pregnant.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A car behind her flashes its lights.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "She pulls over.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The driver tells her one of her wheels is wobbling and offers to fix it.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "When Kathleen pulls away again, the wheel comes off.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The same man offers to drive her to a gas station.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "She gets into his car with her baby.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They pass several gas stations.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He doesn't stop.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He barely speaks.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "By her account, for nearly two hours they drive the back roads of the valley.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "At an intersection, the car slows down.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Kathleen jumps out with her daughter in her arms, runs across a field and hides in an irrigation ditch.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A passing driver takes her to the police station in Patterson.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And there, on the wall, Kathleen sees a wanted poster.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The Zodiac's composite sketch.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "“That's the man who was driving me,” she says.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Her car, abandoned by the road, was found burned.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Months later, a Zodiac letter would mention a “rather interesting” ride with a woman and her baby.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Even so, it's still debated whether it was him.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "What is certain is what reached the Chronicle on April twentieth, nineteen seventy.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A letter that opened by asking whether they had cracked his last message yet.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Below it, a line: “My name is…”",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And then, thirteen symbols.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "That thirteen-symbol cipher has never been solved.",
+   "pausa": 1.15
+  }
+ ]
+}

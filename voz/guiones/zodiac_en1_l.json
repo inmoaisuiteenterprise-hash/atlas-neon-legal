@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "David Oran-chak, a software developer from Virginia, had been trying to crack the three-hundred-forty-symbol cipher since two thousand six.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He'd tested hundreds of ideas and shared his progress online.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Over the years he was joined by Sam Blake, a mathematician at the University of Melbourne, who generated some six hundred fifty thousand different ways of reading the grid.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And Jarl Van Eye-kuh, a Belgian programmer, ran them through code-breaking software he had written himself.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In late November twenty twenty, among millions of meaningless combinations, the program spat out two readable fragments: “trying to catch me” and “gas chamber.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The trick was in the order.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The Zodiac hadn't written the message in rows, left to right, but diagonally, skipping squares, and split into three blocks.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He had also made a few mistakes while encoding it.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On December fifth, twenty twenty, they sent the solution to the FBI.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "On December eleventh, the FBI confirmed it was correct.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Fifty-one years later, the message read:",
+   "pausa": 1.15
+  },
+  {
+   "texto": "“I hope you are having lots of fun in trying to catch me.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "That wasn't me on the TV show.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "I am not afraid of the gas chamber, because it will send me to paradise all the sooner.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Not a name.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Not a single clue to who he was.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Only confirmation that, that October morning in nineteen sixty-nine, the real Zodiac was watching television… just like everyone else.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And that, while the whole city was hunting him, he was enjoying the game.",
+   "pausa": 1.15
+  }
+ ]
+}
