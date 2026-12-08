@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.52,
+  "acierto": 0.96,
+  "parecido": 0.886,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 2.47,
+  "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 10.94,
+  "b": 16.64,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 4.04,
+  "texto": "Downhill, in the snow, there are footprints. Bare feet. Socks. A single boot.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 17.14,
+  "b": 24.0,
+  "acierto": 0.96,
+  "parecido": 0.871,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 2.19,
+  "texto": "Eight or nine people left the only shelter they had, at night, in temperatures around twenty-five below zero… and walked toward the forest.",
+  "pausa": 0.45
+ },
+ {
+  "i": 3,
+  "a": 24.45,
+  "b": 25.52,
+  "acierto": 1.0,
+  "parecido": 0.797,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 2.57,
+  "texto": "None of them came back.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 26.12,
+  "b": 31.34,
+  "acierto": 1.0,
+  "parecido": 0.889,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 1.89,
+  "texto": "But the tent wasn't the strangest part. That came three months later, with the last four bodies.",
+  "pausa": 0.5
+ }
+]

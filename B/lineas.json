@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.64,
+  "acierto": 1.0,
+  "parecido": 0.817,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 2.58,
+  "texto": "And along one side of the canvas, long slashes.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 4.34,
+  "b": 10.37,
+  "acierto": 1.0,
+  "parecido": 0.807,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.23,
+  "texto": "A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+  "pausa": 0.9
+ },
+ {
+  "i": 2,
+  "a": 11.27,
+  "b": 13.69,
+  "acierto": 1.0,
+  "parecido": 0.844,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 3.13,
+  "texto": "Downhill, in the snow, there are footprints.",
+  "pausa": 0.6
+ },
+ {
+  "i": 3,
+  "a": 14.29,
+  "b": 16.54,
+  "acierto": 1.0,
+  "parecido": 0.844,
+  "idioma_oido": "en",
+  "prob_idioma": 0.989,
+  "expresividad": 3.34,
+  "texto": "Bare feet. Socks. A single boot.",
+  "pausa": 1.0
+ },
+ {
+  "i": 4,
+  "a": 17.54,
+  "b": 23.7,
+  "acierto": 0.96,
+  "parecido": 0.834,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.76,
+  "texto": "Eight or nine people left the only shelter they had, at night, in temperatures around twenty-five below zero… and walked toward the forest.",
+  "pausa": 0.9
+ },
+ {
+  "i": 5,
+  "a": 24.6,
+  "b": 25.71,
+  "acierto": 1.0,
+  "parecido": 0.812,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 2.13,
+  "texto": "None of them came back.",
+  "pausa": 1.3
+ },
+ {
+  "i": 6,
+  "a": 27.01,
+  "b": 29.29,
+  "acierto": 1.0,
+  "parecido": 0.794,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.52,
+  "texto": "But the tent wasn't the strangest part.",
+  "pausa": 0.75
+ },
+ {
+  "i": 7,
+  "a": 30.04,
+  "b": 33.04,
+  "acierto": 1.0,
+  "parecido": 0.846,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 2.62,
+  "texto": "That came three months later, with the last four bodies.",
+  "pausa": 0.6
+ }
+]
