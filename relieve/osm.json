@@ -1,0 +1,56 @@
+{
+"zod_vallejo": {
+"bb": [
+38.07,
+-122.225,
+38.145,
+-122.12
+],
+"q": "way[\"highway\"];way[\"natural\"=\"water\"];way[\"waterway\"];way[\"landuse\"];way[\"leisure\"=\"park\"];way[\"amenity\"=\"parking\"];"
+},
+"zod_berryessa": {
+"bb": [
+38.545,
+-122.255,
+38.585,
+-122.21
+],
+"q": "way[\"highway\"];way[\"natural\"=\"water\"];relation[\"natural\"=\"water\"];way[\"natural\"=\"wood\"];way[\"landuse\"];"
+},
+"zod_sf": {
+"bb": [
+37.783,
+-122.465,
+37.795,
+-122.448
+],
+"q": "way[\"highway\"];way[\"building\"];way[\"leisure\"=\"park\"];"
+},
+"zod_ruta_sf": {
+"bb": [
+37.78,
+-122.465,
+37.795,
+-122.405
+],
+"q": "way[\"highway\"~\"primary|secondary|tertiary|residential|trunk\"];"
+},
+"and_dansk": {
+"bb": [
+79.69,
+10.75,
+79.76,
+11.05
+],
+"q": "way[\"natural\"=\"coastline\"];"
+},
+"and_kvitoya": {
+"bb": [
+80.0,
+30.9,
+80.3,
+33.8
+],
+"q": "way[\"natural\"=\"coastline\"];way[\"natural\"=\"glacier\"];relation[\"natural\"=\"glacier\"];"
+}
+}
