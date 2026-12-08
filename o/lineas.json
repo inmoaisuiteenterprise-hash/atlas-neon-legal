@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.51,
+  "acierto": 0.79,
+  "parecido": 0.867,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 3.08,
+  "texto": "In twenty fourteen, the Swedish researcher Bea Oos-ma published a book after more than a decade studying the case.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 7.11,
+  "b": 14.3,
+  "acierto": 0.95,
+  "parecido": 0.883,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.47,
+  "texto": "She examined what survives of Strindberg's clothing. And she found tears that, in her view, fit a polar bear attack.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 14.9,
+  "b": 24.61,
+  "acierto": 0.93,
+  "parecido": 0.882,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.43,
+  "texto": "In her hypothesis, Strindberg was killed by a bear. Frenkel died inside the tent. And Ahn-dray, the last one, may have ended up taking morphine from the medical kit.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 25.76,
+  "b": 27.43,
+  "acierto": 1.0,
+  "parecido": 0.793,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.9,
+  "texto": "No theory has ever been proven.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 28.03,
+  "b": 31.39,
+  "acierto": 1.0,
+  "parecido": 0.824,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 4.29,
+  "texto": "Each one explains part of it. None of them explains everything.",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 31.99,
+  "b": 34.19,
+  "acierto": 1.0,
+  "parecido": 0.813,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.13,
+  "texto": "And without the bodies, we will probably never know.",
+  "pausa": 0.6
+ }
+]

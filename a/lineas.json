@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.27,
+  "acierto": 0.91,
+  "parecido": 0.886,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.18,
+  "texto": "August, nineteen thirty. An icy island in the middle of the Arctic, so remote that almost no one ever sets foot on it.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 7.87,
+  "b": 11.57,
+  "acierto": 0.86,
+  "parecido": 0.869,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.24,
+  "texto": "A Norwegian sealing ship edges toward the shore, and a few men go ashore.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 12.17,
+  "b": 14.75,
+  "acierto": 1.0,
+  "parecido": 0.856,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 1.94,
+  "texto": "In the snow, they see something that shouldn't be there.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 15.9,
+  "b": 18.18,
+  "acierto": 1.0,
+  "parecido": 0.875,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.16,
+  "texto": "The bow of a boat. Half buried in the ice.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 18.78,
+  "b": 23.14,
+  "acierto": 0.91,
+  "parecido": 0.885,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.07,
+  "texto": "Inside is a boat hook with an engraving: “Ahn-dray's Polar Expedition.”",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 23.74,
+  "b": 28.24,
+  "acierto": 0.93,
+  "parecido": 0.839,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 2.69,
+  "texto": "A few yards away, they find two men. They had been dead for thirty-three years.",
+  "pausa": 1.15
+ },
+ {
+  "i": 6,
+  "a": 29.39,
+  "b": 37.56,
+  "acierto": 0.95,
+  "parecido": 0.878,
+  "idioma_oido": "en",
+  "prob_idioma": 0.989,
+  "expresividad": 3.21,
+  "texto": "Weeks later, on the same island, something even more unsettling turns up. A tin box. Rolls of film. Never developed.",
+  "pausa": 0.6
+ },
+ {
+  "i": 7,
+  "a": 38.16,
+  "b": 44.73,
+  "acierto": 1.0,
+  "parecido": 0.858,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.91,
+  "texto": "When they were developed, the world finally saw what had happened up there: the last months of three men who had vanished into the sky.",
+  "pausa": 0.6
+ },
+ {
+  "i": 8,
+  "a": 45.33,
+  "b": 49.54,
+  "acierto": 1.0,
+  "parecido": 0.86,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.84,
+  "texto": "What those photos show, we know. What they don't show… is still a mystery.",
+  "pausa": 1.15
+ },
+ {
+  "i": 9,
+  "a": 50.69,
+  "b": 51.83,
+  "acierto": 1.0,
+  "parecido": 0.761,
+  "idioma_oido": "en",
+  "prob_idioma": 0.983,
+  "expresividad": 2.3,
+  "texto": "This is Obscurna.",
+  "pausa": 0.6
+ }
+]
