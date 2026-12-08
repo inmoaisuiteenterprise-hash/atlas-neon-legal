@@ -1,0 +1,27 @@
+# Descarga teselas de elevación libres (Terrarium, AWS Open Data · Mapzen/Tilezen, licencias en LICENSE de tilezen/joerd) a la rama "relieve". Sin secretos ni coste.
+name: "Relieve (DEM)"
+on:
+  push:
+    branches: [main]
+    paths: ["relieve/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p /tmp/r && cd /tmp/r
+          python3 - <<'PY'
+          import json, os, subprocess, concurrent.futures as cf
+          P = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/relieve/pedido.json"))
+          def baja(p):
+              os.makedirs(p["d"], exist_ok=True); dst = f'{p["d"]}/t{p["z"]}_{p["x"]}_{p["y"]}.png'
+              r = subprocess.run(["curl", "-fsSL", "--retry", "3", f'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{p["z"]}/{p["x"]}/{p["y"]}.png', "-o", dst]); return r.returncode
+          with cf.ThreadPoolExecutor(16) as ex: rc = list(ex.map(baja, P))
+          print("fallos:", sum(1 for r in rc if r), "de", len(P))
+          PY
+          du -sh /tmp/r; git init -q -b relieve && git add -A
+          git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Relieve DEM"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" relieve
