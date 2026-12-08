@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.35,
+  "acierto": 0.67,
+  "parecido": 0,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 4.28,
+  "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 6.95,
+  "b": 18.93,
+  "acierto": 1.0,
+  "parecido": 0,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.64,
+  "texto": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 19.53,
+  "b": 24.62,
+  "acierto": 1.0,
+  "parecido": 0,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 4.61,
+  "texto": "And then they see it. A tent. Half collapsed, half buried in snow.",
+  "pausa": 0.6
+ },
+ {
+  "i": 3,
+  "a": 25.22,
+  "b": 26.68,
+  "acierto": 1.0,
+  "parecido": 0,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.55,
+  "texto": "There's no one inside.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 27.28,
+  "b": 31.26,
+  "acierto": 1.0,
+  "parecido": 0,
+  "idioma_oido": "en",
+  "prob_idioma": 0.98,
+  "expresividad": 5.25,
+  "texto": "The backpacks are still there. The food. Their boots…",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 31.86,
+  "b": 45.69,
+  "acierto": 0.96,
+  "parecido": 0,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.07,
+  "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+  "pausa": 0.6
+ }
+]

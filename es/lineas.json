@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.95,
+  "acierto": 0.54,
+  "parecido": 0,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 3.4,
+  "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 6.55,
+  "b": 21.02,
+  "acierto": 0.96,
+  "parecido": 0,
+  "idioma_oido": "es",
+  "prob_idioma": 0.989,
+  "expresividad": 2.33,
+  "texto": "Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 21.62,
+  "b": 27.1,
+  "acierto": 1.0,
+  "parecido": 0,
+  "idioma_oido": "es",
+  "prob_idioma": 0.994,
+  "expresividad": 1.75,
+  "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve.",
+  "pausa": 0.6
+ },
+ {
+  "i": 3,
+  "a": 27.7,
+  "b": 29.16,
+  "acierto": 1.0,
+  "parecido": 0,
+  "idioma_oido": "es",
+  "prob_idioma": 0.978,
+  "expresividad": 2.09,
+  "texto": "Dentro no hay nadie.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 29.76,
+  "b": 34.21,
+  "acierto": 0.7,
+  "parecido": 0,
+  "idioma_oido": "es",
+  "prob_idioma": 0.982,
+  "expresividad": 5.34,
+  "texto": "Están las mochilas. La comida. Las botas…",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 34.81,
+  "b": 48.1,
+  "acierto": 0.89,
+  "parecido": 0,
+  "idioma_oido": "es",
+  "prob_idioma": 0.992,
+  "expresividad": 3.82,
+  "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlovsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+  "pausa": 0.6
+ }
+]
