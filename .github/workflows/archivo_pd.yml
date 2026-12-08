@@ -41,6 +41,20 @@ jobs:
                       cat[i] = dict(t=m["metadata"].get("title"), f=f, lic=m["metadata"].get("licenseurl"), dur=m["metadata"].get("runtime"), rc=r.returncode)
                   except Exception as e: print("fallo", i, e)
               json.dump(cat, open("catalogo.json", "w"), indent=1)
+              # sonidos CC0 de BigSoundBank (licencia comprobada en la página de cada sonido)
+              import re; os.makedirs("sonidos", exist_ok=True); son = {}
+              for b in Q.get("sonidos", []):
+                  try: html = get("https://bigsoundbank.com/search?q=" + urllib.parse.quote(b)).decode("utf-8", "ignore")
+                  except Exception as e: print("son", b, e); continue
+                  for pag in list(dict.fromkeys(re.findall(r'href="(?:https://bigsoundbank\.com)?/?([a-z0-9\-]+-s(\d{4})\.html)"', html)))[:4]:
+                      try:
+                          h = get("https://bigsoundbank.com/" + pag[0]).decode("utf-8", "ignore")
+                          if "CC0" not in h: continue
+                          for ext in ("mp3", "wav"):
+                              try: open(f"sonidos/{pag[1]}.{ext}", "wb").write(get(f"https://bigsoundbank.com/UPLOAD/{ext}/{pag[1]}.{ext}")); son[pag[1]] = dict(q=b, pag=pag[0], ext=ext); break
+                              except Exception: pass
+                      except Exception as e: print("son", pag, e)
+              json.dump(son, open("sonidos/sonidos.json", "w"), indent=1)
           else:
               os.makedirs("clips", exist_ok=True)
               for c in Q["cortes"]:
