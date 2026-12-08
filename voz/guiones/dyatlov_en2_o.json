@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "To test whether such a slab could cause these injuries, Gome used a snow simulation based on the one used in the animated film Frozen.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And he compared it with data from old crash tests carried out on cadavers for the car industry.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The result: a block the size of a large car, falling on people lying on the floor of the tent, could produce severe fractures without external wounds.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Serious injuries, but not always immediately fatal.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "And that fits several things: that they left in a hurry, cutting through the canvas.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That they walked, perhaps helping the injured.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And that they headed for the forest looking for shelter, perhaps afraid more snow would come down.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "It's a serious explanation.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "And it has a merit few others have: it doesn't need anything extraordinary.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But it has weak points, and the authors themselves acknowledge them.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The rescuers saw no signs of an avalanche.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The authors reply that wind can erase them within hours, and in twenty twenty-two guides found two small slabs that had broken away on that same slope, in similar conditions.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The average slope is about twenty degrees.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Using a drone, they measured local steps of more than thirty.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And even so, Poozrin summed it up with unusual honesty: the truth is, no one really knows what happened that night.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

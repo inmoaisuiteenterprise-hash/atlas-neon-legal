@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Let's start with the ones with the least support.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The Mansi theory had already been ruled out by the nineteen fifty-nine investigation itself.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Nothing at the scene points to anyone else being there.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The military-test theory rests on the lights in the sky and the radiation.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The spheres are real, in the sense that there were witnesses.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "One of them, Vladislav Karelin, who took part in the search, saw one on February the seventeenth and years later recognised it in footage of a rocket launch.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Other witnesses thought the same.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "But that sighting was two weeks after the group died.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And there is no document placing any military test on that slope on the night of February the first.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Another hypothesis points to infrasound: very low-frequency sound, produced by wind passing over the summit, that can cause anxiety.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "It's an intriguing idea.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "But it doesn't explain the fractures, and no one has shown that it happened that night.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Which leaves one that many people rejected for years: an avalanche.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

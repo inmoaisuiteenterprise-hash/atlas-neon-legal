@@ -1,0 +1,27 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Here, nature left questions behind.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "In San Francisco, someone left letters.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A man who signed with a circle and a cross, who sent ciphers to the newspapers… and whom no one has ever named.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "His story is in this video.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

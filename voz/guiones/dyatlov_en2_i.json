@@ -1,0 +1,59 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The case is opened by the Ivdel prosecutor, Vasily Tempalov, on February the twenty-sixth itself.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Soon afterwards it's taken over by Lev Ivanov, the region's criminal prosecutor.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The first suspicion falls on the Mansi.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The mountain was on their land, and there was talk of sacred places.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Several hunters are questioned.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "But the suspicion doesn't hold: there are no other people's footprints, and no signs of a struggle.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The Mansi themselves had helped with the search.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The canvas is examined.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "On April the sixteenth, the forensic expert Genrietta Choorkina signs her report: three of the tears are cuts made with a knife… from the inside.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In other words: nobody cut their way in.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They cut their way out of their own tent, without the time, or the chance, to use the entrance.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "And then comes May.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

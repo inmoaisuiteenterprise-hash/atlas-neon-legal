@@ -1,0 +1,87 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Zinaida Kolmogorova, twenty-two, a radio engineering student.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In her diary, she's the one keeping everyone's spirits up.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Lyudmila Dubinina, twenty, an economics student.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The youngest, and no stranger to hard routes.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Yuri Doroshenko, twenty-one.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Alexander Kolevatov, twenty-four, a physics student who had previously worked at a secret institute in Moscow.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Yuri Krivonishchenko, twenty-three, an engineer at Chelyabinsk Forty, a secret nuclear plant where a serious radioactive accident had happened in nineteen fifty-seven.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He was there.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Remember that detail.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Rustem Slobodin, twenty-three, an engineer.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Nikolai Tee-bo Breen-yol, twenty-three, the son of an engineer of French descent who spent years in a labour camp.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The joker of the group.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Yuri Yoodin, twenty-one, an economics student.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And a stranger: Semyon Zolotaryov, thirty-seven, a hiking instructor and a veteran of the Second World War.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Nobody in the group had known him before this trip.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Eight men, two women.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Not amateurs: nearly all of them had experience on difficult mountain routes and winter treks.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Before leaving, Dyatlov promises something very specific: to send a telegram to the club from Vizhai, the last inhabited village, as soon as they're back.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The deadline is February the twelfth.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}
