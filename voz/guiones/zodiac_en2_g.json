@@ -1,0 +1,139 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "October eleventh, nineteen sixty-nine.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Saturday night in San Francisco.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Around nine forty, a man hails a cab downtown, near Union Square.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "At the wheel is Paul Stine, twenty-nine.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He's a doctoral student who drives a taxi to pay his way through school.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The passenger asks to go to Presidio Heights, a quiet residential neighborhood next to the vast Presidio park.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "At the corner of Washington and Cherry streets, the passenger attacks him.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "This time there are witnesses: three teenagers watching from a window across the street.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They see the passenger calmly wiping down the inside of the cab and going through the driver's clothes.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Then they watch him walk away, unhurried.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They call the police.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And this is where the most famous mistake in the case happens.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The dispatcher broadcasts that the suspect is a Black man.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The kids had said the opposite: a white man, heavyset, in a dark jacket.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Close by, two officers in a patrol car, Donald Fowk and Eric Zelms, pass a white man walking calmly toward the park.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He doesn't match the description they've heard.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "According to Fowk, they never stopped him.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Minutes later, the radio corrects the alert.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "By then the man has vanished among the trees of the Presidio, a military post of nearly fifteen hundred acres.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "They search it that same night, with dogs.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "They find no one.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Two days later, the Chronicle receives an envelope.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Inside is a letter… and a piece of fabric: the one missing from Paul Stine's shirt.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "“This is the Zodiac speaking.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "I am the murderer of the taxi driver,” he writes.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And he ends with a threat that paralyzes the city: to attack a school bus.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For weeks, school buses in the area ran with police escorts.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "From what the witnesses and the two officers described, a composite sketch was made: a white man, thirty-five to forty-five, short hair, glasses.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "It's the face everyone links to the Zodiac today.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The case goes to two San Francisco homicide inspectors, Dave Toss-key and Bill Armstrong.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Weeks later, in a seven-page letter, the Zodiac claims that two police officers spoke to him that night, barely three minutes after the crime.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And let him go.",
+   "pausa": 1.15
+  }
+ ]
+}
