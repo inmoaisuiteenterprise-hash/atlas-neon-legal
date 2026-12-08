@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.39,
+  "acierto": 0.6,
+  "parecido": 0.904,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.0,
+  "texto": "What happened next, we only know from the diaries found in nineteen thirty.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 4.99,
+  "b": 8.92,
+  "acierto": 0.92,
+  "parecido": 0.9,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.43,
+  "texto": "For the first ten and a half hours, the balloon flew free.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 9.52,
+  "b": 16.43,
+  "acierto": 1.0,
+  "parecido": 0.931,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.28,
+  "texto": "Then fog and drizzle began coating it with ice. It grew heavier and heavier. It flew lower and lower.",
+  "pausa": 0.6
+ },
+ {
+  "i": 3,
+  "a": 17.03,
+  "b": 22.14,
+  "acierto": 0.94,
+  "parecido": 0.927,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.72,
+  "texto": "For about forty more hours, the basket kept slamming into the pack ice, again and again.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 22.74,
+  "b": 29.96,
+  "acierto": 0.95,
+  "parecido": 0.937,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.46,
+  "texto": "Until, on July fourteenth, after a little over two days in the air, the Eagle came down on the ice for good.",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 30.56,
+  "b": 36.51,
+  "acierto": 0.83,
+  "parecido": 0.923,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.91,
+  "texto": "Eighty-two degrees, fifty-six minutes north. Hundreds of kilometers from any inhabited land.",
+  "pausa": 1.15
+ },
+ {
+  "i": 6,
+  "a": 37.66,
+  "b": 41.17,
+  "acierto": 0.9,
+  "parecido": 0.839,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.58,
+  "texto": "Strindberg took out his camera and photographed the fallen balloon.",
+  "pausa": 0.6
+ },
+ {
+  "i": 7,
+  "a": 41.77,
+  "b": 44.98,
+  "acierto": 0.9,
+  "parecido": 0.885,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.71,
+  "texto": "That picture would take thirty-three years to see the light.",
+  "pausa": 0.6
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.65,
+  "acierto": 0.88,
+  "parecido": 0.928,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 4.45,
+  "texto": "In Sweden, the summer of eighteen ninety-seven passed without news. Then the fall. Then the winter.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 8.25,
+  "b": 11.77,
+  "acierto": 1.0,
+  "parecido": 0.878,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.05,
+  "texto": "Searches were organized. Rumors arrived from everywhere.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 12.37,
+  "b": 19.37,
+  "acierto": 1.0,
+  "parecido": 0.912,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.49,
+  "texto": "A telegram from Krasno-yarsk, in Siberia, claimed a balloon had been seen in September over the Yenisei region.",
+  "pausa": 0.6
+ },
+ {
+  "i": 3,
+  "a": 19.97,
+  "b": 21.6,
+  "acierto": 1.0,
+  "parecido": 0.866,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.97,
+  "texto": "Nothing was ever confirmed.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 22.2,
+  "b": 33.64,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.68,
+  "texto": "An American explorer, Evelyn Baldwin, who had tried to reach the base to offer himself as a crew member, would later say that if he had arrived in time, he would have been in that basket with them.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 34.79,
+  "b": 39.34,
+  "acierto": 0.94,
+  "parecido": 0.89,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.11,
+  "texto": "For thirty-three years, the fate of the Eagle was one of the great mysteries of the Arctic.",
+  "pausa": 0.6
+ },
+ {
+  "i": 6,
+  "a": 39.94,
+  "b": 41.65,
+  "acierto": 1.0,
+  "parecido": 0.882,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.11,
+  "texto": "And the answer came by chance.",
+  "pausa": 0.6
+ }
+]

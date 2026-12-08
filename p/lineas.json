@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.5,
+  "acierto": 1.0,
+  "parecido": 0.899,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.19,
+  "texto": "There's one last part to this story.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 3.1,
+  "b": 6.12,
+  "acierto": 0.8,
+  "parecido": 0.867,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.38,
+  "texto": "Anna Shar-lee-ay waited. For years.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 6.72,
+  "b": 13.66,
+  "acierto": 0.93,
+  "parecido": 0.928,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 3.47,
+  "texto": "Eventually, she rebuilt her life. She married an Englishman, Gilbert Hawtrey, and moved to England.",
+  "pausa": 0.6
+ },
+ {
+  "i": 3,
+  "a": 14.26,
+  "b": 22.31,
+  "acierto": 0.87,
+  "parecido": 0.939,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.91,
+  "texto": "When the remains were found in nineteen thirty, she received the messages Nils had written to her on the ice. Thirty-three years later.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 23.46,
+  "b": 28.1,
+  "acierto": 0.83,
+  "parecido": 0.907,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.22,
+  "texto": "Anna died in nineteen forty-nine. And she left a very specific request.",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 28.7,
+  "b": 36.87,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.31,
+  "texto": "That her heart be removed. That it be cremated separately. And that it be buried next to Nils Strindberg, in Stockholm.",
+  "pausa": 0.6
+ },
+ {
+  "i": 6,
+  "a": 37.47,
+  "b": 38.63,
+  "acierto": 1.0,
+  "parecido": 0.879,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.08,
+  "texto": "And so it was.",
+  "pausa": 1.15
+ },
+ {
+  "i": 7,
+  "a": 39.78,
+  "b": 44.88,
+  "acierto": 0.93,
+  "parecido": 0.897,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.71,
+  "texto": "Before he died, Ahn-dray wondered in his diary whether people would think they were mad.",
+  "pausa": 0.6
+ },
+ {
+  "i": 8,
+  "a": 45.48,
+  "b": 56.07,
+  "acierto": 0.97,
+  "parecido": 0.935,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 2.94,
+  "texto": "Today, more than a century later, all we know is what they themselves chose to tell us. In waterlogged diaries. And in photographs that took thirty-three years to develop.",
+  "pausa": 0.6
+ },
+ {
+  "i": 9,
+  "a": 56.67,
+  "b": 58.45,
+  "acierto": 1.0,
+  "parecido": 0.901,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.74,
+  "texto": "The rest was taken by the ice.",
+  "pausa": 0.6
+ }
+]

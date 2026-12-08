@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.33,
+  "acierto": 0.88,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.33,
+  "texto": "In the summer of nineteen thirty, a small Norwegian sealing ship, the Brat-vog, was carrying a scientific expedition led by the geologist Gunnar Horn.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 10.93,
+  "b": 15.75,
+  "acierto": 1.0,
+  "parecido": 0.89,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.01,
+  "texto": "And the ship managed to get close to White Island, which is almost always surrounded by ice.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 16.35,
+  "b": 24.62,
+  "acierto": 0.89,
+  "parecido": 0.921,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.84,
+  "texto": "While they were hunting, two of the sailors, Olav Salen and Karl Toos-vik, saw a piece of metal sticking out of the snow. It was the boat.",
+  "pausa": 0.6
+ },
+ {
+  "i": 3,
+  "a": 25.22,
+  "b": 31.51,
+  "acierto": 0.94,
+  "parecido": 0.951,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.17,
+  "texto": "Next to it lay Ahn-dray's diary and his remains. And in the crevice in the rocks, Strindberg.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 32.66,
+  "b": 46.31,
+  "acierto": 0.63,
+  "parecido": 0.935,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.68,
+  "texto": "In a pile of stones, Horn left a note: “In this place, the Norwegian expedition to Franz Josef Land found the remains of the Swedish Ahn-dray expedition. White Island, August sixth, nineteen thirty.”",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 46.91,
+  "b": 51.17,
+  "acierto": 1.0,
+  "parecido": 0.898,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.6,
+  "texto": "The news went around the world. And a race to reach the island began.",
+  "pausa": 0.6
+ },
+ {
+  "i": 6,
+  "a": 51.77,
+  "b": 59.97,
+  "acierto": 0.46,
+  "parecido": 0.928,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.44,
+  "texto": "The Swedish newspaper Dah-gens Nee-heter chartered another ship, the Ees-byurn, and sent the journalist Knut Stoobendorf.",
+  "pausa": 0.6
+ },
+ {
+  "i": 7,
+  "a": 60.57,
+  "b": 69.58,
+  "acierto": 0.87,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.55,
+  "texto": "On September fifth they landed. They found Frenkel's body. And the tin box with Strindberg's rolls of film, his notebook and his maps.",
+  "pausa": 0.6
+ }
+]

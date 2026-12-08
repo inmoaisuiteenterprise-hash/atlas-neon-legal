@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.31,
+  "acierto": 1.0,
+  "parecido": 0.869,
+  "idioma_oido": "en",
+  "prob_idioma": 1.0,
+  "expresividad": 2.93,
+  "texto": "Because this is what doesn't fit.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 2.91,
+  "b": 11.17,
+  "acierto": 1.0,
+  "parecido": 0.912,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.14,
+  "texto": "In the last camp there was food, fuel, rifles and ammunition. They had what they needed to make a fire. They had what they needed to hunt.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 11.77,
+  "b": 16.58,
+  "acierto": 1.0,
+  "parecido": 0.919,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.76,
+  "texto": "And yet, everything suggests they died very soon after reaching the island.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 17.73,
+  "b": 26.74,
+  "acierto": 0.79,
+  "parecido": 0.938,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.63,
+  "texto": "In nineteen thirty-nine, the explorer Vilhjalmur Stefansson suggested the stove had poisoned them with carbon monoxide inside the tent.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 27.34,
+  "b": 41.9,
+  "acierto": 0.91,
+  "parecido": 0.93,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.19,
+  "texto": "In nineteen fifty-two, the Danish doctor Ernst Tryde proposed the most famous theory: trichinosis, parasites from undercooked polar bear meat. He found traces of the parasite in bear meat collected at the camp.",
+  "pausa": 0.6
+ },
+ {
+  "i": 5,
+  "a": 42.5,
+  "b": 49.47,
+  "acierto": 1.0,
+  "parecido": 0.913,
+  "idioma_oido": "en",
+  "prob_idioma": 1.0,
+  "expresividad": 3.83,
+  "texto": "But other explorers ate bear for months without getting sick. And the diaries don't show the symptoms you'd expect.",
+  "pausa": 0.6
+ },
+ {
+  "i": 6,
+  "a": 50.07,
+  "b": 54.44,
+  "acierto": 0.67,
+  "parecido": 0.875,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.93,
+  "texto": "In two thousand, the toxicologist Mark Personne proposed botulism.",
+  "pausa": 0.6
+ },
+ {
+  "i": 7,
+  "a": 55.04,
+  "b": 67.0,
+  "acierto": 0.96,
+  "parecido": 0.922,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.66,
+  "texto": "And for others, like the historian Rolf Shell-strum, the explanation is the simplest one: cold, exhaustion and dehydration, after almost three months of dragging themselves across the ice.",
+  "pausa": 0.6
+ }
+]
