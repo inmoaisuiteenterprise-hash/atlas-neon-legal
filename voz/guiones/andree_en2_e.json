@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The first attempt came in the summer of eighteen ninety-six.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But for weeks, the wind blew from the north. Exactly the wrong way.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In the end, they had to empty the balloon and go home without ever taking off.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And that summer left behind something more worrying than a delay.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Nils Ek-holm, the meteorologist who had led that eighteen eighty-two expedition, was now part of Ahn-dray's team.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Day after day, he measured the balloon. And the numbers didn't work.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The Eagle was losing lift: about sixty-eight kilos a day.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "By his calculations, it wouldn't stay in the air for more than seventeen days. Not the thirty Ahn-dray was promising.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Ek-holm quit the expedition.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "His place went to Knut Frenkel, a twenty-seven-year-old engineer.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The third man was Nils Strindberg. A physicist, the expedition's photographer, and the youngest of the three. He was a second cousin of the playwright August Strindberg.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A few months earlier, he had gotten engaged to a young woman named Anna Shar-lee-ay.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Remember that name. Because this is her story too.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Years later, the Swedish writer Per Olof Sundman raised an uncomfortable idea: that by then, Ahn-dray could no longer back out.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He had promised too much. To the Academy, to the King, to the press, and to an entire country.",
+   "pausa": 0.6
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "What happened next, we only know from the diaries found in nineteen thirty.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For the first ten and a half hours, the balloon flew free.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Then fog and drizzle began coating it with ice. It grew heavier and heavier. It flew lower and lower.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For about forty more hours, the basket kept slamming into the pack ice, again and again.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Until, on July fourteenth, after a little over two days in the air, the Eagle came down on the ice for good.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Eighty-two degrees, fifty-six minutes north. Hundreds of kilometers from any inhabited land.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Strindberg took out his camera and photographed the fallen balloon.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That picture would take thirty-three years to see the light.",
+   "pausa": 0.6
+  }
+ ]
+}
