@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 16.96,
+  "acierto": 0.98,
+  "parecido": 0.836,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.38,
+  "texto": "The autopsies of the first five are carried out in March, by the pathologist Boris Vozrozhdenny. All five say the same thing: death by hypothermia. There's severe frostbite on hands and feet, scrapes, small wounds, and burns on Krivonishchenko, who was probably very close to the fire.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 17.38,
+  "b": 22.29,
+  "acierto": 1.0,
+  "parecido": 0.861,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.07,
+  "texto": "Slobodin also has a small fracture in his skull. The pathologist didn't consider it fatal.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 23.44,
+  "b": 27.02,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.55,
+  "texto": "So why were two of them almost in their underwear, in that cold?",
+  "pausa": 0.85
+ },
+ {
+  "i": 3,
+  "a": 27.87,
+  "b": 40.31,
+  "acierto": 1.0,
+  "parecido": 0.869,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 2.92,
+  "texto": "There are two compatible explanations. The first is medical: in the final stage of hypothermia, some people feel an intense heat and take their clothes off. It's called paradoxical undressing, and it's well documented.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 40.73,
+  "b": 49.84,
+  "acierto": 0.97,
+  "parecido": 0.858,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 3.06,
+  "texto": "The second is simpler, and we'll see it shortly: some of their clothes were being worn by others. Both are reasonable deductions. Neither is proven in the case file.",
+  "pausa": 1.15
+ }
+]

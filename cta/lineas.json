@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.42,
+  "acierto": 0.97,
+  "parecido": 0.835,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 3.56,
+  "texto": "Here, nature left questions behind. In San Francisco, someone left letters. A man who signed with a circle and a cross, who sent ciphers to the newspapers… and whom no one has ever named.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 10.84,
+  "b": 12.17,
+  "acierto": 1.0,
+  "parecido": 0.805,
+  "idioma_oido": "en",
+  "prob_idioma": 0.989,
+  "expresividad": 4.16,
+  "texto": "His story is in this video.",
+  "pausa": 0.6
+ }
+]

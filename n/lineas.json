@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.17,
+  "acierto": 1.0,
+  "parecido": 0.886,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.48,
+  "texto": "The problem with the avalanche seemed obvious. The slope above the tent is gentle. The rescuers saw no avalanche debris. And the tent was still partly standing.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 10.59,
+  "b": 23.75,
+  "acierto": 0.86,
+  "parecido": 0.824,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.06,
+  "texto": "In twenty nineteen, Russian prosecutors reopened the case. In July twenty twenty, prosecutor Andrei Kuryakov presented the conclusion: an avalanche forced the group out of the tent, and almost zero visibility stopped them finding their way back.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 24.23,
+  "b": 28.36,
+  "acierto": 0.57,
+  "parecido": 0.816,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 3.32,
+  "texto": "According to his reconstruction, visibility that night was about sixteen metres.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 29.51,
+  "b": 43.0,
+  "acierto": 0.83,
+  "parecido": 0.851,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 3.3,
+  "texto": "A few months later, in January twenty twenty-one, two Swiss researchers published a peer-reviewed study of the mechanism: Johan Gome, of the Swiss Federal Institute of Technology in Lausanne, and Alexander Poozrin, of ETH Zurich.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 43.42,
+  "b": 59.49,
+  "acierto": 1.0,
+  "parecido": 0.877,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 2.12,
+  "texto": "Their idea starts with that photograph: the group cut into the slope to make a platform for the tent. That cut weakened the snow above it. Then, for hours, wind blowing down the slope kept depositing more snow higher up. Until a relatively small slab broke loose… and fell onto the tent.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 60.64,
+  "b": 68.06,
+  "acierto": 0.96,
+  "parecido": 0.879,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.71,
+  "texto": "Not a huge avalanche you'd see from far away. A slab of compacted snow, that could slide a few metres and crush part of the tent.",
+  "pausa": 0.54
+ }
+]

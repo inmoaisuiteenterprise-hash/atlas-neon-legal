@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.22,
+  "acierto": 0.89,
+  "parecido": 0.855,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.06,
+  "texto": "The case is opened by the Ivdel prosecutor, Vasily Tempalov, on February the twenty-sixth itself. Soon afterwards it's taken over by Lev Ivanov, the region's criminal prosecutor.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 11.64,
+  "b": 19.04,
+  "acierto": 1.0,
+  "parecido": 0.852,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.79,
+  "texto": "The first suspicion falls on the Mansi. The mountain was on their land, and there was talk of sacred places. Several hunters are questioned.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 19.52,
+  "b": 27.89,
+  "acierto": 1.0,
+  "parecido": 0.855,
+  "idioma_oido": "en",
+  "prob_idioma": 0.981,
+  "expresividad": 3.45,
+  "texto": "But the suspicion doesn't hold: there are no other people's footprints, and no signs of a struggle. The Mansi themselves had helped with the search.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 28.43,
+  "b": 38.15,
+  "acierto": 0.9,
+  "parecido": 0.845,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 3.42,
+  "texto": "The canvas is examined. On April the sixteenth, the forensic expert Genrietta Choorkina signs her report: three of the tears are cuts made with a knife… from the inside.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 39.3,
+  "b": 47.28,
+  "acierto": 1.0,
+  "parecido": 0.854,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 2.87,
+  "texto": "In other words: nobody cut their way in. They cut their way out of their own tent, without the time, or the chance, to use the entrance.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 47.76,
+  "b": 48.74,
+  "acierto": 1.0,
+  "parecido": 0.807,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 2.72,
+  "texto": "And then comes May.",
+  "pausa": 0.6
+ }
+]

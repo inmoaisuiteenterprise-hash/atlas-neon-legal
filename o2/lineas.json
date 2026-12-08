@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 19.37,
+  "acierto": 0.8,
+  "parecido": 0.844,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.4,
+  "texto": "Let's put the explanations to the test against five facts any answer has to cover. One: the tent was cut from the inside. Two: the group walked away, they didn't run. Three: three people had severe injuries with no external wounds. Four: the rescuers saw no avalanche debris. Five: they never went back to the tent.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 19.79,
+  "b": 27.99,
+  "acierto": 1.0,
+  "parecido": 0.845,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.96,
+  "texto": "A military test might explain the flight. But it doesn't explain injuries without wounds, and it leaves no paper trail. It fails almost everywhere.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 29.14,
+  "b": 36.0,
+  "acierto": 0.95,
+  "parecido": 0.874,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 2.37,
+  "texto": "A katabatic wind explains the flight, and perhaps the missing debris. But it struggles to explain fractures that severe.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 36.54,
+  "b": 46.61,
+  "acierto": 0.97,
+  "parecido": 0.879,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 2.98,
+  "texto": "The snow slab explains leaving through a cut, an orderly retreat with injured people, and the fractures. Its weak point is still number four: no visible debris three weeks later.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 47.03,
+  "b": 60.61,
+  "acierto": 0.97,
+  "parecido": 0.919,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 2.82,
+  "texto": "And number five, the most human one, almost all of them explain: at night, in wind and snow, with barely any light and visibility of a few metres, finding a dark tent on a white slope again is almost impossible.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 61.76,
+  "b": 67.32,
+  "acierto": 1.0,
+  "parecido": 0.837,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.24,
+  "texto": "No hypothesis covers all five points without leaving doubts. One covers more than the others.",
+  "pausa": 0.6
+ }
+]

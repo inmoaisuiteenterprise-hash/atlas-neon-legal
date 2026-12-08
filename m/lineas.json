@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.34,
+  "acierto": 0.94,
+  "parecido": 0.86,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 2.6,
+  "texto": "Let's start with the ones with the least support. The Mansi theory had already been ruled out by the nineteen fifty-nine investigation itself. Nothing at the scene points to anyone else being there.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 9.76,
+  "b": 27.54,
+  "acierto": 0.93,
+  "parecido": 0.843,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.02,
+  "texto": "The military-test theory rests on the lights in the sky and the radiation. The spheres are real, in the sense that there were witnesses. One of them, Vladislav Karelin, who took part in the search, saw one on February the seventeenth and years later recognised it in footage of a rocket launch. Other witnesses thought the same.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 28.02,
+  "b": 35.5,
+  "acierto": 1.0,
+  "parecido": 0.845,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 2.14,
+  "texto": "But that sighting was two weeks after the group died. And there is no document placing any military test on that slope on the night of February the first.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 36.65,
+  "b": 50.47,
+  "acierto": 0.95,
+  "parecido": 0.857,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.08,
+  "texto": "Another hypothesis points to infrasound: very low-frequency sound, produced by wind passing over the summit, that can cause anxiety. It's an intriguing idea. But it doesn't explain the fractures, and no one has shown that it happened that night.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 50.89,
+  "b": 54.72,
+  "acierto": 1.0,
+  "parecido": 0.785,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.44,
+  "texto": "Which leaves one that many people rejected for years: an avalanche.",
+  "pausa": 0.6
+ }
+]

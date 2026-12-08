@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.77,
+  "acierto": 0.64,
+  "parecido": 0.893,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.88,
+  "texto": "There's one more detail, and it's the one that fuelled many of the later theories. Ivanov ordered a radiological test of the clothing. It was signed by Sverdlovsk's chief radiologist, Levashov, on May the eighteenth.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 14.19,
+  "b": 20.48,
+  "acierto": 0.7,
+  "parecido": 0.768,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.95,
+  "texto": "He found beta radiation contamination on some of the garments. The highest reading was on a brown sweater worn by Dubinina.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 20.96,
+  "b": 26.18,
+  "acierto": 0.94,
+  "parecido": 0.829,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 3.04,
+  "texto": "Remember where Krivonishchenko had worked. And that some of his clothes were among the four in the ravine.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 27.33,
+  "b": 35.97,
+  "acierto": 1.0,
+  "parecido": 0.84,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 2.96,
+  "texto": "A garment contaminated at a nuclear plant could explain that result. But something that could explain it doesn't prove that it does: no one ever established where it came from.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 36.39,
+  "b": 48.41,
+  "acierto": 0.95,
+  "parecido": 0.813,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.4,
+  "texto": "And there was another element that Ivanov left out of his conclusions. During February and March of nineteen fifty-nine, several witnesses in the region, including another group of hikers, described glowing orange spheres moving across the night sky.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 48.89,
+  "b": 55.08,
+  "acierto": 0.9,
+  "parecido": 0.798,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 2.85,
+  "texto": "In nineteen ninety, long retired, Ivanov wrote in an article that his superiors had ordered him to leave those sightings out.",
+  "pausa": 1.15
+ }
+]
