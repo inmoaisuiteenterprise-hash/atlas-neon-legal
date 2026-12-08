@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Let's start with the ones with the least support. The Mansi theory had already been ruled out by the nineteen fifty-nine investigation itself. Nothing at the scene points to anyone else being there.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "The military-test theory rests on the lights in the sky and the radiation. The spheres are real, in the sense that there were witnesses. One of them, Vladislav Karelin, who took part in the search, saw one on February the seventeenth and years later recognised it in footage of a rocket launch. Other witnesses thought the same.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "But that sighting was two weeks after the group died. And there is no document placing any military test on that slope on the night of February the first.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Another hypothesis points to infrasound: very low-frequency sound, produced by wind passing over the summit, that can cause anxiety. It's an intriguing idea. But it doesn't explain the fractures, and no one has shown that it happened that night.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Which leaves one that many people rejected for years: an avalanche.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots… May the fourth, nineteen fifty-nine. The snow is starting to melt."
+}

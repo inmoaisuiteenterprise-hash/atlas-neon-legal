@@ -1,0 +1,55 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains. A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "The backpacks are still there. The food. Their boots…",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Downhill, in the snow, there are footprints. Bare feet. Socks. A single boot.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Eight or nine people left the only shelter they had, at night, in temperatures around twenty-five below zero… and walked toward the forest.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "None of them came back.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "But the tent wasn't the strangest part. That came three months later, with the last four bodies. Six of the nine had died of the cold. Three had fractures to the skull and chest that the pathologist compared to a car crash… with almost no external wounds.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The Soviet investigation closed with a sentence that explained nothing. Sixty years later, Russian prosecutors and two Swiss scientists reopened the case.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "This is what we know. What we think we know… and what still has no answer.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "This is Obscurna.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots… May the fourth, nineteen fifty-nine. The snow is starting to melt."
+}

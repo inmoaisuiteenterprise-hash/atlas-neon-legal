@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Sverdlovsk, winter of nineteen fifty-nine. Today, the city is called Yekaterinburg. At the Ural Polytechnic Institute, the hiking club is almost a second faculty. Its members plan routes for months, test each other, and work their way up a ladder of difficulty grades, like a sporting rank.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "The highest is Category Three. To earn it in winter, you have to cover hundreds of kilometres through uninhabited country, carrying everything on your back.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "That is what Igor Dyatlov is planning. He's twenty-three, a radio engineering student, and he has already led other expeditions. Friends described him as methodical and demanding. Not someone who improvised.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "His goal is Mount Otorten, on the border between the Sverdlovsk region and the Komi Republic. Around three hundred kilometres in deep winter, almost all of it far from any village.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "On January the eighth, the city's route commission approves the group. There are ten of them.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots… May the fourth, nineteen fifty-nine. The snow is starting to melt."
+}

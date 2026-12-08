@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The other nine head north, along the valley of the Lozva river and then the Auspiya. They take turns breaking trail through deep, soft snow, covering only a few kilometres a day. At night they pitch one big tent, two tents sewn together, and light a small metal stove.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "On January the thirty-first they reach the edge of the forest. Above it, there are no more trees: only snow, rock and wind.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "There they build a storage cache, a depot of food and gear they won't need for the climb, to collect on the way back. The group diary's last entry, written that day, talks about exhaustion, strong wind, and how hard it was to find a place to sleep.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "February the first. They set off late. They cover two or three kilometres. And at around five in the afternoon, they pitch the tent on the eastern slope of a mountain that Soviet maps of the time simply called Height ten seventy-nine. The Mansi, the indigenous people of the region, call it Kholat Syakhl, a name usually translated as dead mountain.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The photographs from that afternoon were developed later. In one of the last, several members of the group are digging into the snow of the slope, cutting a flat platform to pitch the tent on.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Hold on to that image. Sixty-two years later, it became the centre of the most serious scientific explanation of the case.",
+   "pausa": 0.54
+  }
+ ],
+ "ref": "ref_obscurna_en.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots… May the fourth, nineteen fifty-nine. The snow is starting to melt."
+}

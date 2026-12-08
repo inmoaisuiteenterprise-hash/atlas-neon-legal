@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Zinaida Kolmogorova, twenty-two, a radio engineering student. In her diary, she's the one keeping everyone's spirits up.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Lyudmila Dubinina, twenty, an economics student. The youngest, and no stranger to hard routes. Yuri Doroshenko, twenty-one. Alexander Kolevatov, twenty-four, a physics student who had previously worked at a secret institute in Moscow.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Yuri Krivonishchenko, twenty-three, an engineer at Chelyabinsk Forty, a secret nuclear plant where a serious radioactive accident had happened in nineteen fifty-seven. He was there. Remember that detail.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Rustem Slobodin, twenty-three, an engineer. Nikolai Tee-bo Breen-yol, twenty-three, the son of an engineer of French descent who spent years in a labour camp. The joker of the group.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Yuri Yoodin, twenty-one, an economics student. And a stranger: Semyon Zolotaryov, thirty-seven, a hiking instructor and a veteran of the Second World War. Nobody in the group had known him before this trip.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Eight men, two women. Not amateurs: nearly all of them had experience on difficult mountain routes and winter treks.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Before leaving, Dyatlov promises something very specific: to send a telegram to the club from Vizhai, the last inhabited village, as soon as they're back. The deadline is February the twelfth.",
+   "pausa": 0.42
+  }
+ ],
+ "ref": "ref_obscurna_en.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots… May the fourth, nineteen fifty-nine. The snow is starting to melt."
+}
