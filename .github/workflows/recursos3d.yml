@@ -57,6 +57,17 @@ jobs:
           json.dump(sel, open("seleccion.json", "w"), indent=0)
           print("tareas", len(tareas), "fallos", sum(rc), {k: len(v) for k, v in sel.items()})
           PY
-          du -sh /tmp/r/*/* | sort -h | tail -40; du -sh /tmp/r
-      - uses: actions/upload-artifact@v4
-        with: { name: recursos3d, path: /tmp/r, retention-days: 7, compression-level: 0 }
+          rm -rf /tmp/r/mod/pine_tree_01 /tmp/r/mod/fir_tree_01; pip install -q pillow
+          python3 -c "
+          import glob
+          from PIL import Image
+          Image.MAX_IMAGE_PIXELS=None
+          for f in glob.glob('/tmp/r/hdri/*.jpg'):
+              im=Image.open(f).convert('RGB'); im.thumbnail((4096,2048)); im.save(f,quality=88)
+          "
+          du -sh /tmp/r/*; cd /tmp/r; printf "Poly Haven: CC0 (https://polyhaven.com/license). Xbot: three.js examples (MIT).\n" > LICENCIAS.txt
+          git init -q -b recursos3d; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com
+          R="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          git add LICENCIAS.txt catalogo.json seleccion.json tex three && git commit -qm "texturas" && git push -qf "$R" recursos3d
+          git add hdri && git commit -qm "cielos" && git push -q "$R" recursos3d
+          for d in mod/*; do git add "$d"; done; git commit -qm "modelos" && git push -q "$R" recursos3d
