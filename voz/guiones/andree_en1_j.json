@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "In September, with winter closing in, they made a desperate decision.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On September twelfth they settled on a large ice floe and let the current carry them south.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On the ice they built a kind of hut to get through the winter.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For the first time, the drift was on their side. They were getting closer to land.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "But on October second, the floe split apart. Right beneath the hut.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Ahn-dray described it in his diary: a crack, a roar, and water pouring in.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They saved what they could. And the only land in sight was an island almost entirely covered by a glacier.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Kveet-oya. White Island.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "On October fifth they managed to set foot on it. Eighty-eight days had passed since they started walking.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In Strindberg's diary, the entries keep getting shorter. The last one, from October seventh, is a single word: “Moving.”",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The next day, the eighth, Ahn-dray writes his last entry. He mentions gathering driftwood and whale bones to build something.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They seemed to be getting ready for winter.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And then, silence.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Strindberg was the first to die. His companions carried him to a crevice in the rocks and covered him with stones.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Soon after, the other two died. How, and why, is the question no one has been able to answer.",
+   "pausa": 0.6
+  }
+ ]
+}

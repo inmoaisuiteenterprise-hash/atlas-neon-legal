@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "In twenty fourteen, the Swedish researcher Bea Oos-ma published a book after more than a decade studying the case.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "She examined what survives of Strindberg's clothing. And she found tears that, in her view, fit a polar bear attack.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In her hypothesis, Strindberg was killed by a bear. Frenkel died inside the tent. And Ahn-dray, the last one, may have ended up taking morphine from the medical kit.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "No theory has ever been proven.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Each one explains part of it. None of them explains everything.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And without the bodies, we will probably never know.",
+   "pausa": 0.6
+  }
+ ]
+}

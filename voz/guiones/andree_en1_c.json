@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "In eighteen ninety-three, Ahn-dray bought a balloon of his own. He named it Svay-ah.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He made nine flights in it, taking off from Gothenburg or Stockholm, and covered about fifteen hundred kilometers in all.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Not all of them went well. With the westerly winds, Svay-ah kept drifting out to sea, over the Baltic. On one of those flights it crossed the sea, and Ahn-dray had to make a desperate landing among the rocky islands off the coast of Finland.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But on those flights he tested the idea that would define his life.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Extremely long ropes that hung from the balloon and dragged along the ground. They slowed the balloon, held it at a steady height and, he claimed, let him steer it off the wind.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Ahn-dray went as far as saying that, with his ropes and a sail, Svay-ah was practically an airship.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Balloonists today don't believe it.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "On February thirteenth, eighteen ninety-five, he presented his plan to the Royal Swedish Academy of Sciences.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "If the ice won't let ships through, he said… go over it.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "By balloon, from Svalbard. With a favorable wind, it would cross the Arctic to Russia or to Canada. And with some luck, pass right over the Pole.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The Academy approved the budget: one hundred thirty thousand eight hundred kronor.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The money followed. King Oscar the Second put in thirty thousand out of his own pocket. Alfred Nobel, the inventor of dynamite, backed the project too.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And newspapers around the world started following the Swedish engineer's every move.",
+   "pausa": 0.6
+  }
+ ]
+}
