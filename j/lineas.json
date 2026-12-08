@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 15.62,
+  "acierto": 0.9,
+  "parecido": 0.871,
+  "idioma_oido": "en",
+  "prob_idioma": 0.986,
+  "expresividad": 3.51,
+  "texto": "May the fourth, nineteen fifty-nine. The snow is starting to melt. Seventy-five metres beyond the pine, in a ravine with a stream running through it, the searchers first find cut branches and pieces of clothing. Someone had laid a kind of floor of branches there, to keep off the snow.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 16.04,
+  "b": 27.09,
+  "acierto": 0.83,
+  "parecido": 0.926,
+  "idioma_oido": "en",
+  "prob_idioma": 0.5,
+  "expresividad": 3.23,
+  "texto": "And very close by, under about four metres of snow, the last four: Lyudmila Dubinina, Semyon Zolotaryov, Nikolai Tee-bo Breen-yol and Alexander Kolevatov.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 27.57,
+  "b": 37.31,
+  "acierto": 0.92,
+  "parecido": 0.9,
+  "idioma_oido": "en",
+  "prob_idioma": 0.922,
+  "expresividad": 3.15,
+  "texto": "They're better dressed than the others. And some are wearing clothes that aren't theirs: pieces of Krivonishchenko's and Doroshenko's clothing, cut from their bodies.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 37.85,
+  "b": 48.36,
+  "acierto": 0.97,
+  "parecido": 0.907,
+  "idioma_oido": "en",
+  "prob_idioma": 0.839,
+  "expresividad": 3.72,
+  "texto": "That tells us something important: those who reached the ravine were still alive after the two at the pine had died. They were thinking, making decisions, trying to survive.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 49.51,
+  "b": 62.97,
+  "acierto": 0.88,
+  "parecido": 0.892,
+  "idioma_oido": "en",
+  "prob_idioma": 0.808,
+  "expresividad": 3.39,
+  "texto": "The autopsies of these four are what changed the case. Kolevatov died of the cold, like the first five. But Tee-bo Breen-yol had a severe skull fracture. Dubinina and Zolotaryov had multiple broken ribs.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 63.45,
+  "b": 71.71,
+  "acierto": 0.96,
+  "parecido": 0.911,
+  "idioma_oido": "en",
+  "prob_idioma": 0.726,
+  "expresividad": 2.92,
+  "texto": "The pathologist, Boris Vozrozhdenny, wrote that the force involved was comparable to a car crash. And that there were hardly any external wounds.",
+  "pausa": 0.54
+ },
+ {
+  "i": 6,
+  "a": 72.25,
+  "b": 81.26,
+  "acierto": 0.92,
+  "parecido": 0.9,
+  "idioma_oido": "es",
+  "prob_idioma": 0.493,
+  "expresividad": 3.54,
+  "texto": "Some soft tissue was also missing from some of the faces. He himself attributed this to decomposition, after weeks under the water of the stream.",
+  "pausa": 1.15
+ }
+]
