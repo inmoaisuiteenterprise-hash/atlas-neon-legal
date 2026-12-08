@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Lo que pasó después solo lo sabemos por los diarios que aparecieron en mil novecientos treinta. Las primeras diez horas y media, el globo voló libre.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Después, la niebla y la llovizna fueron cubriéndolo de hielo. Cada vez pesaba más. Cada vez volaba más bajo. Durante unas cuarenta horas más, la barquilla fue golpeando contra la banquisa, una y otra vez.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Hasta que el catorce de julio, después de algo más de dos días en el aire, el Águila se posó para siempre sobre el hielo.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Ochenta y dos grados y cincuenta y seis minutos de latitud norte. A cientos de kilómetros de cualquier tierra habitada.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Strindberg sacó su cámara e hizo una foto del globo caído. Esa imagen tardaría treinta y tres años en ver la luz.",
+   "pausa": 0.48
+  }
+ ]
+}

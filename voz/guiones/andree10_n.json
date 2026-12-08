@@ -1,0 +1,34 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Porque esto es lo que no encaja. En el último campamento había comida, combustible, armas y munición. Tenían con qué hacer fuego. Tenían con qué cazar.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y aun así, todo indica que murieron muy poco después de llegar a la isla.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "En mil novecientos treinta y nueve, el explorador Vilhjalmur Stéfanson propuso que el hornillo los había intoxicado con monóxido de carbono dentro de la tienda.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "En mil novecientos cincuenta y dos, el médico danés Ernst Tríde planteó la más famosa: triquinosis, unos parásitos de la carne de oso polar poco cocinada. Encontró restos del parásito en carne de oso recogida en el campamento.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Pero otros exploradores comieron oso durante meses sin enfermar. Y en los diarios no aparecen los síntomas que cabría esperar.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "En el año dos mil, el toxicólogo Mark Persón propuso el botulismo. Y para otros, como el historiador Rolf Shélstrom, la explicación es la más sencilla: el frío, el agotamiento y la deshidratación, después de casi tres meses arrastrándose por el hielo.",
+   "pausa": 0.54
+  }
+ ]
+}

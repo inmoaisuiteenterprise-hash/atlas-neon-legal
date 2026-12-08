@@ -1,0 +1,46 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "El primer intento fue en el verano de mil ochocientos noventa y seis. Pero durante semanas, el viento sopló del norte. Justo en la dirección contraria.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Al final tuvieron que vaciar el globo y volver a casa sin despegar.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Y ese verano dejó algo más preocupante que un retraso. Nils Ékolm, el meteorólogo que había dirigido aquella expedición de mil ochocientos ochenta y dos, formaba ahora parte del equipo de Andrée.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Día tras día midió el globo. Y los números no salían. El Águila perdía fuerza de sustentación: unos sesenta y ocho kilos al día.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Según sus cálculos, no aguantaría en el aire más de diecisiete días. No los treinta que prometía Andrée. Ékolm dejó la expedición.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Su sitio lo ocupó Knut Frénkel, un ingeniero de veintisiete años. El tercer hombre era Nils Strindberg. Físico, fotógrafo de la expedición y el más joven de los tres. Era primo segundo del escritor August Strindberg.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Unos meses antes se había prometido con una joven llamada Anna Sharlié. Recuerda ese nombre. Porque esta historia también es la suya.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Años después, el escritor sueco Per Olof Súndman planteó una idea incómoda: que para entonces, Andrée ya no podía echarse atrás.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Había prometido demasiado. A la Academia, al rey, a la prensa y a todo un país.",
+   "pausa": 0.6
+  }
+ ]
+}

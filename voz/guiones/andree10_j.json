@@ -1,0 +1,42 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En septiembre, con el invierno encima, tomaron una decisión desesperada. El doce de septiembre se instalaron sobre un gran témpano y dejaron que la corriente los llevara hacia el sur.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Sobre el hielo construyeron una especie de cabaña para pasar el invierno. La deriva, por primera vez, jugaba a su favor. Se iban acercando a tierra.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Pero el dos de octubre, el témpano se partió. Justo por debajo de la cabaña. Andrée lo describió en su diario: un crujido, un estruendo, y el agua entrando dentro.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Salvaron lo que pudieron. Y la única tierra a la vista era una isla cubierta casi por completo por un glaciar. Kvítoia. La Isla Blanca.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "El cinco de octubre consiguieron pisarla. Habían pasado ochenta y ocho días desde que echaron a andar. En el diario de Strindberg, las anotaciones se vuelven cada vez más cortas. La última, del siete de octubre, es una sola palabra: «Mudanza».",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Al día siguiente, el ocho, Andrée escribe su última entrada. Habla de recoger madera de deriva y huesos de ballena para construir algo.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Parecían prepararse para pasar el invierno. Y después, el silencio.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Strindberg fue el primero en morir. Sus compañeros lo llevaron a una grieta entre las rocas y lo cubrieron con piedras. Poco después, murieron los otros dos. Cómo, y por qué, es la pregunta que nadie ha podido responder.",
+   "pausa": 0.48
+  }
+ ]
+}

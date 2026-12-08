@@ -1,0 +1,34 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En el verano de mil novecientos treinta, un pequeño barco foquero noruego, el Brátvog, llevaba una expedición científica dirigida por el geólogo Gunnar Horn.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y el barco consiguió acercarse a la Isla Blanca, rodeada casi siempre de hielo. Mientras cazaban, dos de los marineros, Olav Sálen y Karl Túsvik, vieron un trozo de metal asomando entre la nieve. Era el bote.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Junto a él aparecieron el diario de Andrée y sus restos. Y en la grieta de las rocas, a Strindberg.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "En un montón de piedras, Horn dejó una nota: «En este lugar, la expedición noruega a la Tierra de Francisco José encontró los restos de la expedición sueca de Andrée. Isla Blanca, seis de agosto de mil novecientos treinta».",
+   "pausa": 0.42
+  },
+  {
+   "texto": "La noticia dio la vuelta al mundo. Y empezó una carrera para llegar a la isla. El periódico sueco Dáguens Níjeter fletó otro barco, el Ísbiorn, y envió al periodista Knut Stúbendorf.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "El cinco de septiembre desembarcaron. Encontraron el cuerpo de Frénkel. Y la caja de hojalata con los carretes de Strindberg, su cuaderno y sus mapas.",
+   "pausa": 0.54
+  }
+ ]
+}

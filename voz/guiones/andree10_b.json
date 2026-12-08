@@ -1,0 +1,50 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Para entender esta historia hay que volver a finales del siglo diecinueve. Por entonces, el mundo entero estaba obsesionado con una sola cosa: llegar al Polo Norte.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Los barcos lo intentaban una y otra vez, y una y otra vez quedaban atrapados en el hielo. El noruego Fridtjof Nánsen había llegado a dejar que su barco, el Fram, quedara atrapado a propósito, para que el hielo lo arrastrara hacia el norte.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "En mil ochocientos noventa y cinco, Nánsen y su compañero Hjalmar Johansen abandonaron el barco y alcanzaron los ochenta y seis grados de latitud. Nadie había llegado tan lejos.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Pero el Polo seguía sin conquistar. Y para Suecia, aquello también era una cuestión de orgullo. Y en Estocolmo, un ingeniero de la oficina de patentes pensaba que todos lo estaban haciendo mal.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Se llamaba Salomon August Andrée. Había nacido en mil ochocientos cincuenta y cuatro en Grena, una pequeña ciudad de Suecia, hijo de un boticario.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "A los veintidós años visitó la Exposición Universal de Filadelfia. Y allí, entre máquinas y novedades, se quedó fascinado con los globos.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Esa fascinación ya no lo abandonó.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Andrée no era un aventurero sin experiencia. Entre mil ochocientos ochenta y dos y mil ochocientos ochenta y tres pasó un invierno entero en Spitsbérguen, en el archipiélago de Svalbard.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Formaba parte de una expedición científica sueca del primer Año Polar Internacional, dirigida por el meteorólogo Nils Ékolm.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Su trabajo allí era medir la electricidad del aire. Recuerda ese nombre, Ékolm. Porque años después, sería el primero en advertir que algo no cuadraba.",
+   "pausa": 0.42
+  }
+ ]
+}

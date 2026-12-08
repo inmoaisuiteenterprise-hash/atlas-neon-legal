@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En Suecia, el verano de mil ochocientos noventa y siete pasó sin noticias. Y después el otoño. Y el invierno. Se organizaron búsquedas. Llegaron rumores de todas partes.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Un telegrama desde Krasnoiarsk, en Siberia, aseguró que un globo había sido visto en septiembre sobre la provincia del Ienisséi.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Nunca se confirmó nada. Un explorador estadounidense, Evelyn Baldwin, que había intentado llegar a la base para ofrecerse como tripulante, contaría después que, de haber llegado a tiempo, habría ido con ellos en la barquilla.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Durante treinta y tres años, el destino del Águila fue uno de los grandes enigmas del Ártico. Y la respuesta llegó por casualidad.",
+   "pausa": 0.42
+  }
+ ]
+}

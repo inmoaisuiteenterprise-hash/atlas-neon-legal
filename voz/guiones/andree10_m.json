@@ -1,0 +1,42 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Los carretes habían pasado treinta y tres años entre el hielo y el agua. Un especialista en fotografía del Instituto Real de Tecnología de Estocolmo, John Hértsberg, se encargó de revelarlos.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Había doscientos cuarenta fotogramas expuestos. Consiguió salvar noventa y tres.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "El globo derribado sobre el hielo. Las tiendas. Los trineos volcados. Un oso abatido. Y tres hombres, diminutos, en un desierto blanco.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Los mensajes de un fotógrafo que ya no estaba.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "El cinco de octubre de mil novecientos treinta, los restos llegaron a Estocolmo. Fue uno de los duelos nacionales más solemnes que recuerda Suecia.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Hubo una ceremonia en la catedral de Estocolmo, la Storkyrkan. Hoy, los tres descansan juntos en el cementerio Norra, al norte de la ciudad.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Y entonces se tomó la decisión que todavía hoy persigue a los investigadores. Los cuerpos se incineraron. Sin un examen a fondo. Sin guardar muestras.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Con ellos se perdió la prueba que podía decir de qué murieron.",
+   "pausa": 0.6
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Agosto de mil novecientos treinta. Una isla helada en mitad del Ártico, tan aislada que casi nadie la pisa. Un barco noruego de cazadores de focas se acerca a la costa, y unos hombres bajan a tierra.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Entre la nieve ven algo que no debería estar ahí.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "La proa de un bote. Medio enterrado en el hielo. Dentro hay un bichero con una inscripción grabada: «Expedición polar de Andrée».",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Unos metros más allá, encuentran a dos hombres. Llevaban treinta y tres años muertos.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Semanas después, en esa misma isla, aparece algo todavía más inquietante. Una caja de hojalata. Carretes de fotos. Sin revelar.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Cuando los revelaron, el mundo pudo ver por primera vez lo que había pasado ahí arriba: los últimos meses de tres hombres que habían desaparecido en el cielo.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Lo que muestran esas fotos se sabe. Lo que no muestran… sigue sin saberse.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Esto es Oscurna.",
+   "pausa": 0.6
+  }
+ ]
+}

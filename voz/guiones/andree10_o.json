@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En dos mil catorce, la investigadora sueca Bea Úusma publicó un libro después de más de una década estudiando el caso. Examinó lo que se conserva de la ropa de Strindberg. Y encontró desgarros que, según ella, encajan con un ataque de oso polar.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "En su hipótesis, Strindberg murió por un oso. Frénkel, dentro de la tienda. Y Andrée, el último, habría acabado tomando morfina del botiquín.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Ninguna teoría se ha podido demostrar. Cada una explica una parte. Ninguna lo explica todo.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Y sin los cuerpos, probablemente nunca se podrá saber.",
+   "pausa": 0.6
+  }
+ ]
+}
