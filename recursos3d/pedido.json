@@ -1,5 +1,1 @@
-{"catalogo": true,
- "texturas": ["asphalt", "gravel", "road", "dry", "grass", "dirt", "rock", "snow", "ice", "wood", "plank", "fabric", "canvas", "leather", "plaster", "siding", "car", "paint", "metal", "sand", "soil", "moss", "bark"],
- "hdris": ["night", "dusk", "sunset", "overcast", "snow", "winter", "moon", "evening", "cloudy", "arctic"],
- "modelos": ["grass", "tree", "rock", "bush", "shrub", "plant", "boulder", "stone", "branch", "log", "weed", "fern", "dry"],
- "three_modelos": ["Xbot.glb", "Soldier.glb", "Michelle.glb"]}
+{"catalogo": true, "texturas": ["asphalt", "gravel", "road", "dry", "grass", "dirt", "rock", "snow", "ice", "wood", "plank", "fabric", "canvas", "leather", "plaster", "siding", "car", "paint", "metal", "sand", "soil", "moss", "bark"], "hdris": ["night", "dusk", "sunset", "overcast", "snow", "winter", "moon", "evening", "cloudy", "arctic"], "modelos": ["grass", "tree", "rock", "bush", "shrub", "plant", "boulder", "stone", "branch", "log", "weed", "fern", "dry"], "three_modelos": ["Xbot.glb", "Soldier.glb", "Michelle.glb"], "solo_catalogo": true}

@@ -28,7 +28,9 @@ jobs:
                   txt = " ".join([k] + v.get("tags", []) + v.get("categories", [])).lower()
                   if any(c in txt for c in claves): out.append(k)
               return out[:maxi]
-          sel = dict(textures=elige(cat["textures"], Q["texturas"], 260), hdris=elige(cat["hdris"], Q["hdris"], 120), models=elige(cat["models"], Q["modelos"], 160))
+          if Q.get("solo_catalogo"):
+              json.dump({}, open("seleccion.json", "w")); raise SystemExit(0)
+          sel = Q.get("ids") or dict(textures=elige(cat["textures"], Q["texturas"], 260), hdris=elige(cat["hdris"], Q["hdris"], 120), models=elige(cat["models"], Q["modelos"], 160))
           tareas = []
           for k in sel["textures"]:
               f = js(f"https://api.polyhaven.com/files/{k}")
