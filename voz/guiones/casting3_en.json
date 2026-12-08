@@ -1,0 +1,34 @@
+{
+ "modo": "diseno",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "instruct": "A male mystery-documentary narrator with a deep, warm baritone voice, mid-thirties, very close to the microphone. He tells the story like someone sharing a secret he has investigated deeply: slow, deliberate pacing, frequent pauses before key facts, very lively and varied intonation that rises with the intrigue and drops for the revelations, clear emphasis on key words. Gripping and serious, never theatrical or movie-trailer, no whispering.",
+ "lineas": [
+  {
+   "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And then they see it. A tent. Half collapsed, half buried in snow.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "There's no one inside.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The backpacks are still there. The food. Their boots…",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+   "pausa": 0.6
+  }
+ ]
+}
