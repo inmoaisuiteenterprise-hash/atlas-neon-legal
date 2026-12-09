@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.05,
+  "acierto": 0.68,
+  "parecido": 0.948,
+  "idioma_oido": "es",
+  "prob_idioma": 0.989,
+  "expresividad": 3.96,
+  "tono_hz": 128,
+  "ganancia_db": 0.0,
+  "lufs": -16.6,
+  "texto": "Zolotarióv se unió al grupo casi en el último momento. Era mucho mayor que los demás, había combatido en la guerra y llegaba de fuera de los Urales.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 9.47,
+  "b": 22.95,
+  "acierto": 0.95,
+  "parecido": 0.937,
+  "idioma_oido": "es",
+  "prob_idioma": 0.981,
+  "expresividad": 3.7,
+  "tono_hz": 122,
+  "ganancia_db": 0.0,
+  "lufs": -16.1,
+  "texto": "Su presencia ha alimentado décadas de especulación. Pero conviene separar los hechos de las sospechas: en las fotos del viaje aparece integrado, bromeando con Tibó-Briñól. Ningún documento del expediente le atribuye otra misión que la de hacer la ruta.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 24.1,
+  "b": 35.71,
+  "acierto": 0.97,
+  "parecido": 0.95,
+  "idioma_oido": "es",
+  "prob_idioma": 0.971,
+  "expresividad": 3.72,
+  "tono_hz": 126,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "El material que llevan es el habitual en estas travesías: esquís, una tienda de lona para todos, mantas, una sierra, hachas, una estufa plegable, comida para unas dos semanas.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 36.25,
+  "b": 47.25,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "idioma_oido": "es",
+  "prob_idioma": 0.987,
+  "expresividad": 3.47,
+  "tono_hz": 122,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Y algo que hoy nos resulta valiosísimo: varias cámaras de fotos. Gracias a ellas, y a los diarios, este es uno de los pocos misterios de su época que podemos seguir casi día a día.",
+  "pausa": 0.42
+ }
+]
