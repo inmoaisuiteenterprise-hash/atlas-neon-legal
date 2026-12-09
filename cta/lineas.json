@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 12.59,
+  "acierto": 1.0,
+  "parecido": 0.938,
+  "idioma_oido": "es",
+  "prob_idioma": 0.972,
+  "expresividad": 4.02,
+  "tono_hz": 125,
+  "ganancia_db": 0.0,
+  "lufs": -15.7,
+  "texto": "Aquí la naturaleza dejó preguntas. En San Francisco, alguien dejó cartas. Un hombre que firmaba con un círculo y una cruz, que envió cifrados a los periódicos… y al que nunca nadie puso nombre.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 13.01,
+  "b": 14.95,
+  "acierto": 1.0,
+  "parecido": 0.891,
+  "idioma_oido": "es",
+  "prob_idioma": 0.993,
+  "expresividad": 4.55,
+  "tono_hz": 120,
+  "ganancia_db": 1.4,
+  "lufs": -16.0,
+  "texto": "Su historia te la cuento en este vídeo.",
+  "pausa": 0.6
+ }
+]
