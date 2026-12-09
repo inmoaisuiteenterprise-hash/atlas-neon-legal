@@ -9,10 +9,10 @@ def componer(vin, planos, out, clips="/tmp/broll_clips", vertical=False, desde=0
     for i, p in enumerate(P, 1):
         a, b = p["t0"] - desde, p["t1"] - desde; d = b - a
         ins += ["-i", f'{clips}/{p["broll"]["mp4"]}']
-        sc = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+        sc = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}" if not vertical else "scale=1080:-2"   # en vertical: banda 16:9 centrada (titular y subtítulos siguen visibles)
         fc += (f"[{i}:v]trim=0:{d:.3f},setpts=PTS-STARTPTS,{sc},fps=30,format=yuva420p,"
                f"fade=t=in:st=0:d=0.25:alpha=1,fade=t=out:st={max(0, d - 0.25):.3f}:d=0.25:alpha=1,setpts=PTS+{a:.3f}/TB[b{i}];"
-               f"{prev}[b{i}]overlay=eof_action=pass:enable='between(t,{a:.3f},{b:.3f})'[v{i}];")
+               f"{prev}[b{i}]overlay=x=0:y={'(H-h)/2' if vertical else 0}:eof_action=pass:enable='between(t,{a:.3f},{b:.3f})'[v{i}];")
         prev = f"[v{i}]"
     fc = fc.rstrip(";")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", prev, "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
