@@ -82,6 +82,13 @@ jobs:
                       except Exception: pass
                       cat[k] = c
               json.dump(cat, open("catalogo.json", "w"), indent=1)
+          elif Q["fase"] == "verificar":   # descarga oficial de un archivo y huella (md5, duración, huella de audio) para comprobar licencias
+              os.makedirs("verif", exist_ok=True); R = {}
+              for k, u in Q["urls"].items():
+                  f = f"verif/{k}"; open(f, "wb").write(get(u)); import hashlib
+                  R[k] = dict(url=u, bytes=os.path.getsize(f), md5=hashlib.md5(open(f, "rb").read()).hexdigest(),
+                              ffprobe=subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:format_tags", "-of", "json", f], capture_output=True, text=True).stdout)
+              json.dump(R, open("verif/verificacion.json", "w"), indent=1); json.dump(R, open("catalogo.json", "w"), indent=1)
           elif Q["fase"] == "revisar":   # hojas de contacto repartidas por toda la duración (24 fotogramas con su segundo)
               os.makedirs("hojas", exist_ok=True)
               for k, c in Q["revisar"].items():
