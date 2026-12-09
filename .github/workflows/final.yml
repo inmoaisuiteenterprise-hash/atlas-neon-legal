@@ -1,0 +1,33 @@
+# Montaje final en la nube (sin gastar disco local): une los trozos renderizados, compone el B-roll real envejecido sobre los planos «broll»,
+# mezcla el audio final (AAC 48 kHz) y deja el vídeo 1920x1080 30 fps + copia ligera para iPhone en la rama salidas-final-<trabajo>, en partes de 90 MB.
+name: "Montaje final"
+on:
+  push:
+    branches: [main]
+    paths: ["final/pedidos/*.json"]
+permissions:
+  contents: write
+jobs:
+  final:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: montar
+        run: |
+          set -e
+          F=$(git diff --name-only HEAD~1 HEAD -- final/pedidos | head -1); echo "$F"; T=$(python3 -c "import json;print(json.load(open('$F'))['trabajo'])")
+          SRC=$(python3 -c "import json;print(json.load(open('$F'))['render'])"); MAT=$(python3 -c "import json;print(json.load(open('$F'))['material'])")
+          W=/tmp/w; mkdir -p $W/seg $W/mat; U="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone -q --depth 1 -b salidas-$SRC "$U" $W/seg; git clone -q --depth 1 -b $MAT "$U" $W/mat
+          cd $W/seg; for b in $(ls | grep parte | sed 's/\.parte_.*//' | sort -u); do cat $b.parte_* > $W/$b; done; cd $W
+          ls seg_*.mp4 | sort | sed "s/.*/file '&'/" > l.txt; ffmpeg -v error -y -f concat -safe 0 -i l.txt -c copy render.mp4
+          cat mat/audio.m4a.parte_* > audio.m4a 2>/dev/null || true
+          python3 mat/broll_overlay.py render.mp4 mat/planos.json comp.mp4 mat/clips $(python3 -c "import json;print('vertical' if json.load(open('$OLDPWD/$F')).get('vertical') else '')")
+          ffmpeg -v error -y -i comp.mp4 -i audio.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -r 30 -c:a aac -b:a 256k -ar 48000 -movflags +faststart -shortest $T.mp4
+          if [ "$(python3 -c "import json;print(json.load(open('$OLDPWD/$F')).get('vertical',0))")" = "0" ]; then
+            ffmpeg -v error -y -i $T.mp4 -c:v libx264 -preset medium -crf 26 -maxrate 6M -bufsize 12M -profile:v high -level 4.1 -c:a aac -b:a 160k -movflags +faststart ${T}_iphone.mp4; fi
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate:format=duration -of compact $T.mp4 > ${T}_ffprobe.txt; cat ${T}_ffprobe.txt
+          mkdir out; for f in $T.mp4 ${T}_iphone.mp4; do [ -f $f ] && split -b 90m -d -a 2 $f out/$f.parte_; done; cp ${T}_ffprobe.txt out/
+          cd out; git init -q -b salidas-final-$T; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com; git add -A; git commit -qm "Final $T"; git push -qf "$U" salidas-final-$T
