@@ -29,5 +29,12 @@ jobs:
           if [ "$(python3 -c "import json;print(json.load(open('$GITHUB_WORKSPACE/$F')).get('vertical',0))")" = "0" ]; then
             ffmpeg -v error -y -i $T.mp4 -c:v libx264 -preset medium -crf 26 -maxrate 6M -bufsize 12M -profile:v high -level 4.1 -c:a aac -b:a 160k -movflags +faststart ${T}_iphone.mp4; fi
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate:format=duration -of compact $T.mp4 > ${T}_ffprobe.txt; cat ${T}_ffprobe.txt
-          mkdir out; for f in $T.mp4 ${T}_iphone.mp4; do [ -f $f ] && split -b 90m -d -a 2 $f out/$f.parte_; done; cp ${T}_ffprobe.txt out/
+          mkdir -p out/qc   # control de calidad sobre el MP4 exportado entero: negros, congelados, silencios, sonoridad y un fotograma cada 2 s
+          ffmpeg -nostats -hide_banner -i $T.mp4 -vf "blackdetect=d=0.4:pix_th=0.10,freezedetect=n=0.002:d=3" -af "silencedetect=noise=-45dB:d=2.5,ebur128=peak=true" -f null - 2> out/qc/analisis.txt || true
+          grep -E "black_start|freeze_start|freeze_end|silence_start|silence_end" out/qc/analisis.txt > out/qc/eventos.txt || true
+          sed -n '/Summary:/,$p' out/qc/analisis.txt > out/qc/sonoridad.txt; grep -oE "t: *[0-9.]+ .*S: *-?[0-9.]+ " out/qc/analisis.txt | awk 'NR%10==0' > out/qc/corto_plazo.txt || true
+          rm out/qc/analisis.txt
+          FN=$(fc-match -f '%{file}' DejaVuSans 2>/dev/null || echo /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf)
+          ffmpeg -v error -y -i $T.mp4 -vf "fps=1/2,scale=480:270,drawtext=fontfile=$FN:text='%{pts\:hms}':x=6:y=6:fontsize=18:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=6x6" -q:v 4 out/qc/hoja_%02d.jpg
+          for f in $T.mp4 ${T}_iphone.mp4; do [ -f $f ] && split -b 90m -d -a 2 $f out/$f.parte_; done; cp ${T}_ffprobe.txt out/
           cd out; git init -q -b salidas-final-$T; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com; git add -A; git commit -qm "Final $T"; git push -qf "$U" salidas-final-$T
