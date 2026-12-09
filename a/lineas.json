@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.0,
+  "acierto": 0.7,
+  "parecido": 0.857,
+  "idioma_oido": "es",
+  "prob_idioma": 0.979,
+  "expresividad": 3.38,
+  "tono_hz": 130,
+  "ganancia_db": 0.0,
+  "lufs": -17.0,
+  "texto": "Esto es Oscurna.",
+  "pausa": 0.6
+ }
+]
