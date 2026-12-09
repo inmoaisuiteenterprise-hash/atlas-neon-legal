@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Sobre la lona de la tienda, Slobtsóv encuentra una linterna. La enciende: funciona. Debajo de ella hay una capa de nieve de unos centímetros. Encima, ninguna.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Dentro, el inventario es casi normal. Las mochilas, nueve pares de botas, chaquetas acolchadas, mantas, comida. La estufa está junto a la entrada, con un hacha y una sierra. Delante de la entrada, un par de esquís atados.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "El informe de la búsqueda añade un dato técnico: la tienda está montada en una pendiente de unos dieciocho a veinte grados, con la entrada mirando hacia el paso.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Es decir: no hay desorden de pelea, ni señales de robo. Hay una tienda montada con cuidado, y abandonada de repente. Más tarde, la tienda se trasladó a Ívdel y volvió a montarse para examinarla. Los carretes de las cámaras se revelaron.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y en esas fotos no hay nada fuera de lo normal: caras cansadas, bosque, nieve, un grupo de amigos haciendo lo que había ido a hacer.",
+   "pausa": 0.48
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

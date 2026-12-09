@@ -2,7 +2,7 @@
 # Modo "diseno": la voz se describe con texto (instruct). Modo "clon": se clona una voz de referencia ya diseñada.
 # Uso: python qwen.py <guion.json> <salida_dir>
 #   guion: {"modo": "diseno"|"clon", "instruct": "...", "ref": "ruta.wav", "ref_text": "...", "lineas": [{"texto", "voz"?, "pausa"?}]}
-import sys, os, json, re, subprocess, tempfile
+import math, sys, os, json, re, subprocess, tempfile
 import torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
 G, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT, exist_ok=True)
@@ -29,7 +29,17 @@ def expresividad(p):   # variación de tono (semitonos) de la toma: una voz plan
         ac = _np.correlate(s_, s_, "full")[n - 1:]; ac /= ac[0] + 1e-9; k = 53 + int(_np.argmax(ac[53:228]))
         if ac[k] > 0.45: fo.append(16000 / k)
     if len(fo) < 10: return 0.0
-    fo = _np.array(fo); return float(_np.std(12 * _np.log2(fo / _np.median(fo))))
+    fo = _np.array(fo); MEDIANA[p] = float(_np.median(fo)); return float(_np.std(12 * _np.log2(fo / _np.median(fo))))
+MEDIANA = {}
+def lufs(p):   # sonoridad integrada de una frase (EBU R128)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", p, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    v = re.findall(r"I:\s+(-?[0-9.]+) LUFS", r); return float(v[-1]) if v else -16.0
+def ganancia(p, objetivo=-16.0, tol=1.0):   # ganancia fija (sin compresión): solo corrige frases fuera de ±1 LU, conserva la dinámica natural
+    l = lufs(p); g_ = objetivo - l
+    if abs(g_) <= tol: return 0.0
+    g_ = max(-6.0, min(6.0, g_)); tmp = p + ".g.wav"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", p, "-af", f"volume={g_:.2f}dB,alimiter=limit=0.79:level=false", tmp], check=True)
+    os.replace(tmp, p); return round(g_, 2)
 def post(i, o):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af",
                     "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
@@ -90,6 +100,8 @@ if g.get("toma_unica"):   # todo el bloque en UNA toma continua (misma voz de pr
         for x in wl: palabras.append({"w": x.word.strip(), "a": round(t + x.start, 2), "b": round(t + x.end, 2), "linea": i})
         t += d + ln.get("pausa", 0.3); print(i, round(d, 1), flush=True)
     json.dump(lineas, open(f"{OUT}/lineas.json", "w"), ensure_ascii=False, indent=1); json.dump(palabras, open(f"{OUT}/timing.json", "w"), ensure_ascii=False); sys.exit(0)
+import statistics
+TONOS, AVISOS = [], []   # mediana de tono de las tomas generadas: referencia del narrador para detectar tomas anómalas
 for i, ln in enumerate(g["lineas"]):
     w = f"{OUT}/l{i:02d}.wav"; best = None
     for intento in range(g.get("tomas", 3)):
@@ -112,14 +124,21 @@ for i, ln in enumerate(g["lineas"]):
         if d > esperado * 1.45 or d < esperado * 0.65: score -= 0.3   # atascos, silencios largos o atropellos
         sim = parecido(w); ex = expresividad(w) if g.get("expresiva") else 0
         viva = (min(ex, g.get("expr_obj", 4.0)) - g.get("expr_base", 2.4)) * g.get("expr_peso", 0.35) if g.get("expresiva") else 0   # premia la variación de tono hasta el objetivo; negativo si la toma es monótona
-        total = score + (2.0 * sim if ENC is not None else 0) + viva; print(i, intento, round(score, 2), round(sim, 3), round(ex, 2), flush=True)
-        if best is None or total > best[2]: best = (score, ws, total, sim); subprocess.run(["cp", w, w + ".best"])
+        f0 = MEDIANA.get(w, 0); desv = abs(12 * math.log2(f0 / statistics.median(TONOS))) if f0 and len(TONOS) >= 8 else 0
+        anomala = (g.get("anomalas") and ENC is not None) and (desv > g["anomalas"].get("st", 2.5) or sim < g["anomalas"].get("sim", 0.88))
+        if anomala: total_pen = 0.6   # penalización suave, no descarte ciego: si todas las tomas son raras, gana la mejor y queda anotada para revisión
+        else: total_pen = 0
+        if f0: TONOS.append(f0)
+        total = score + (2.0 * sim if ENC is not None else 0) + viva - total_pen; print(i, intento, round(score, 2), round(sim, 3), round(ex, 2), round(desv, 1), "ANOMALA" if anomala else "", flush=True)
+        if best is None or total > best[2]: best = (score, ws, total, sim, anomala, round(desv, 1)); subprocess.run(["cp", w, w + ".best"])
         if ENC is None and score > 0.95: break
-    subprocess.run(["mv", w + ".best", w]); d = dur(w)
+    subprocess.run(["mv", w + ".best", w]); gan = ganancia(w) if g.get("sonoridad") else 0.0; d = dur(w)
+    if len(best) > 4 and best[4]: AVISOS.append({"i": i, "desv_st": best[5], "parecido": round(best[3], 3), "texto": ln["texto"][:80]})
     _, info = wm.transcribe(w, beam_size=1)   # idioma que «oye» Whisper sin pista: mide si el acento suena nativo
     lineas.append({"i": i, "a": round(t, 2), "b": round(t + d, 2), "acierto": round(best[0], 2), "parecido": round(best[3], 3) if len(best) > 3 else None,
-                   "idioma_oido": info.language, "prob_idioma": round(info.language_probability, 3), "expresividad": round(expresividad(w), 2), **ln})
+                   "idioma_oido": info.language, "prob_idioma": round(info.language_probability, 3), "expresividad": round(expresividad(w), 2), "tono_hz": round(MEDIANA.get(w, 0)), "ganancia_db": gan, "lufs": round(lufs(w), 1), **ln})
     for x in best[1]: palabras.append({"w": x.word.strip(), "a": round(t + x.start, 2), "b": round(t + x.end, 2), "linea": i})
     t += d + ln.get("pausa", 0.3); print(i, round(best[0], 2), round(d, 1), flush=True)
 json.dump(lineas, open(f"{OUT}/lineas.json", "w"), ensure_ascii=False, indent=1)
 json.dump(palabras, open(f"{OUT}/timing.json", "w"), ensure_ascii=False)
+json.dump(AVISOS, open(f"{OUT}/avisos.json", "w"), ensure_ascii=False, indent=1)

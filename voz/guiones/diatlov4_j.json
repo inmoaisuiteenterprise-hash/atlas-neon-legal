@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Cuatro de mayo de mil novecientos cincuenta y nueve. La nieve empieza a fundirse. Setenta y cinco metros más allá del pino, en un barranco por donde corre un arroyo, aparecen primero ramas cortadas y prendas de ropa. Alguien había preparado allí una especie de suelo con ramas, para no estar sobre la nieve.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y muy cerca, bajo unos cuatro metros de nieve, los últimos cuatro: Liudmíla Dubínina, Semión Zolotarióv, Nikolái Tibó-Briñól y Alexander Kolevátov.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Van mejor abrigados que los demás. Y algunos llevan ropa que no es suya: prendas de Krivoníshenko y de Doróshenko, cortadas de sus cuerpos.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Eso nos dice algo importante: quienes llegaron al barranco seguían vivos después de que murieran los dos del pino. Pensaban, decidían, intentaban sobrevivir.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Las autopsias de estos cuatro son las que cambiaron el caso. Kolevátov murió de frío, como los cinco primeros. Pero Tibó-Briñól tenía una fractura grave en el cráneo. Dubínina y Zolotarióv, fracturas múltiples de costillas.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "El forense, Borís Vozrozhdióni, escribió que la fuerza necesaria era comparable a la de un accidente de coche. Y que apenas había heridas externas.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Faltaban, además, tejidos blandos del rostro de algunos cuerpos. Él mismo lo atribuyó a la descomposición, tras semanas bajo el agua del arroyo.",
+   "pausa": 1.15
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "What happened next, we only know from the diaries found in nineteen thirty.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For the first ten and a half hours, the balloon flew free.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Then fog and drizzle began coating it with ice. It grew heavier and heavier. It flew lower and lower.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For about forty more hours, the basket kept slamming into the pack ice, again and again.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Until, on July fourteenth, after a little over two days in the air, the Eagle came down on the ice for good.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Eighty-two degrees, fifty-six minutes north. Hundreds of kilometers from any inhabited land.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Strindberg took out his camera and photographed the fallen balloon.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That picture would take thirty-three years to see the light.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

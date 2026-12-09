@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Esa noche escribieron algo más. No un diario: un periódico de broma, a mano. Lo titularon «Otortén Vespertino, número uno».",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Anuncia, por ejemplo, un nuevo récord mundial: montar la estufa en una hora, dos minutos y veintisiete segundos. Es el último documento escrito por el grupo que se conoce. Y conviene decirlo todo: el original nunca se ha publicado, solo una copia mecanografiada que quedó en el expediente.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "No hay en él ningún indicio de miedo. Al contrario. Y aun así, unas horas más tarde, nueve personas que sabían perfectamente lo que significa salir sin ropa a esa temperatura… cortaron la tienda y salieron.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "¿Por qué?",
+   "pausa": 0.85
+  },
+  {
+   "texto": "Para acercarnos a una respuesta no basta con las teorías. Hay que mirar exactamente qué encontraron los que fueron a buscarlos. Y en qué orden.",
+   "pausa": 0.48
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

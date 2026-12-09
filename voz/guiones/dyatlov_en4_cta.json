@@ -1,0 +1,28 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Here, nature left questions behind. In San Francisco, someone left letters. A man who signed with a circle and a cross, who sent ciphers to the newspapers… and whom no one has ever named.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "His story is in this video.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

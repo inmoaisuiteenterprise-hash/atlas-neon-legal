@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Because this is what doesn't fit.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In the last camp there was food, fuel, rifles and ammunition. They had what they needed to make a fire. They had what they needed to hunt.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And yet, everything suggests they died very soon after reaching the island.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In nineteen thirty-nine, the explorer Vilhjalmur Stefansson suggested the stove had poisoned them with carbon monoxide inside the tent.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In nineteen fifty-two, the Danish doctor Ernst Tryde proposed the most famous theory: trichinosis, parasites from undercooked polar bear meat. He found traces of the parasite in bear meat collected at the camp.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But other explorers ate bear for months without getting sick. And the diaries don't show the symptoms you'd expect.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In two thousand, the toxicologist Mark Personne proposed botulism.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And for others, like the historian Rolf Shell-strum, the explanation is the simplest one: cold, exhaustion and dehydration, after almost three months of dragging themselves across the ice.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

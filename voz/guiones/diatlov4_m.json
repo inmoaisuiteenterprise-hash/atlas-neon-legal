@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Empecemos por las que tienen menos apoyo. La de los mánsi ya la descartó la propia investigación de mil novecientos cincuenta y nueve. Nada en la escena indica la presencia de otras personas.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "La de las pruebas militares se apoya en las esferas de luz y en la radiación. Las esferas son reales, en el sentido de que hubo testigos. Uno de ellos, Vladislav Karélin, que participó en la búsqueda, vio una el diecisiete de febrero y años después la reconoció en las imágenes de un lanzamiento de cohetes. Otros testigos pensaron lo mismo.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Pero ese avistamiento fue dos semanas después de la muerte del grupo. Y no hay ningún documento que sitúe una prueba militar en esa ladera la noche del uno al dos de febrero.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Otra hipótesis propone el infrasonido: un sonido de muy baja frecuencia, producido por el viento al pasar por la cumbre, capaz de provocar ansiedad. Es una idea sugerente. Pero no explica las fracturas, y nadie ha demostrado que esa noche se produjera.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y queda una que muchos rechazaron durante años: la de una avalancha.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

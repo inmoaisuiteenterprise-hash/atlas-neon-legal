@@ -1,0 +1,44 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Let's put the explanations to the test against five facts any answer has to cover. One: the tent was cut from the inside. Two: the group walked away, they didn't run. Three: three people had severe injuries with no external wounds. Four: the rescuers saw no avalanche debris. Five: they never went back to the tent.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "A military test might explain the flight. But it doesn't explain injuries without wounds, and it leaves no paper trail. It fails almost everywhere.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "A katabatic wind explains the flight, and perhaps the missing debris. But it struggles to explain fractures that severe.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "The snow slab explains leaving through a cut, an orderly retreat with injured people, and the fractures. Its weak point is still number four: no visible debris three weeks later.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "And number five, the most human one, almost all of them explain: at night, in wind and snow, with barely any light and visibility of a few metres, finding a dark tent on a white slope again is almost impossible.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "No hypothesis covers all five points without leaving doubts. One covers more than the others.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

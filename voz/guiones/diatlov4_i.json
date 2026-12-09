@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "El caso lo abre el fiscal de Ívdel, Vasili Tempálov, el mismo veintiséis de febrero. Poco después lo asume Lev Ivánov, fiscal criminalista de la región.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "La primera sospecha recae sobre los mánsi. La montaña estaba en su territorio, y alguien habló de lugares sagrados. Se interroga a varios cazadores.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Pero la sospecha no se sostiene: no hay huellas de otras personas ni señales de lucha. Los propios mánsi ayudaron en la búsqueda.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Se examina la lona. El dieciséis de abril, la experta forense Genrietta Chúrkina firma su informe: tres de los desgarros son cortes hechos con un cuchillo… desde el interior.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Es decir: no los atacó alguien desde fuera para entrar. Salieron ellos, abriendo su propia tienda, sin tiempo, o sin posibilidad, de usar la entrada.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Y entonces llega mayo.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}
