@@ -10,7 +10,12 @@ g = json.load(open(G, encoding="utf-8")); modo = g.get("modo", "diseno")
 IDIOMA = g.get("idioma", "Spanish"); WL = "en" if IDIOMA == "English" else "es"   # idioma de la voz y de la transcripción
 torch.set_num_threads(max(1, os.cpu_count() or 1))
 nombre = "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign" if modo == "diseno" else "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
-model = Qwen3TTSModel.from_pretrained(nombre, device_map="cpu", dtype=torch.float32)
+import time as _t
+for _k in range(8):   # Hugging Face limita descargas simultáneas (429): reintentar con espera creciente
+    try: model = Qwen3TTSModel.from_pretrained(nombre, device_map="cpu", dtype=torch.float32); break
+    except Exception as _e:
+        if _k == 7: raise
+        print("reintento descarga modelo", _k, str(_e)[:120], flush=True); _t.sleep(60 * (_k + 1))
 from faster_whisper import WhisperModel
 wm = WhisperModel("small", device="cpu", compute_type="int8")
 def norm(s): return re.sub(r"[^a-záéíóúñü0-9' ]", "", s.lower())
