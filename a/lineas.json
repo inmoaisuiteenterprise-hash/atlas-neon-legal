@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.35,
+  "acierto": 0.82,
+  "parecido": 0.956,
+  "idioma_oido": "es",
+  "prob_idioma": 0.989,
+  "expresividad": 4.22,
+  "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 13.77,
+  "b": 19.89,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "idioma_oido": "es",
+  "prob_idioma": 0.984,
+  "expresividad": 4.43,
+  "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 20.37,
+  "b": 24.14,
+  "acierto": 1.0,
+  "parecido": 0.915,
+  "idioma_oido": "es",
+  "prob_idioma": 0.951,
+  "expresividad": 4.16,
+  "texto": "Están las mochilas. La comida. Las botas…",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 25.29,
+  "b": 36.32,
+  "acierto": 0.89,
+  "parecido": 0.939,
+  "idioma_oido": "es",
+  "prob_idioma": 0.987,
+  "expresividad": 4.35,
+  "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 36.74,
+  "b": 44.05,
+  "acierto": 1.0,
+  "parecido": 0.912,
+  "idioma_oido": "es",
+  "prob_idioma": 0.993,
+  "expresividad": 4.33,
+  "texto": "Ladera abajo, en la nieve, empiezan unas huellas. Pies descalzos. Calcetines. Una sola bota.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 45.2,
+  "b": 53.07,
+  "acierto": 0.88,
+  "parecido": 0.941,
+  "idioma_oido": "es",
+  "prob_idioma": 0.991,
+  "expresividad": 3.61,
+  "texto": "Ocho o nueve personas salieron de la única protección que tenían, de noche, a unos veinticinco grados bajo cero… y caminaron hacia el bosque.",
+  "pausa": 0.54
+ }
+]
