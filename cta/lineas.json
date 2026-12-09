@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.13,
+  "acierto": 0.95,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.984,
+  "expresividad": 4.15,
+  "tono_hz": 104,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Sixty-two years later, in another frozen corner of the world, nine young hikers left their tent in the middle of the night.",
+  "pausa": 0.6
+ },
+ {
+  "i": 1,
+  "a": 8.73,
+  "b": 13.01,
+  "acierto": 1.0,
+  "parecido": 0.912,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 4.0,
+  "tono_hz": 94,
+  "ganancia_db": 0.0,
+  "lufs": -15.8,
+  "texto": "They never came back. That investigation is in this video.",
+  "pausa": 0.6
+ }
+]
