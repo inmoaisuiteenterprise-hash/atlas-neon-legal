@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 1.97,
+  "acierto": 1.0,
+  "parecido": 0.865,
+  "idioma_oido": "es",
+  "prob_idioma": 0.984,
+  "expresividad": 4.59,
+  "tono_hz": 125,
+  "ganancia_db": 0.0,
+  "lufs": -16.1,
+  "texto": "La pregunta es por qué.",
+  "pausa": 0.85
+ }
+]
