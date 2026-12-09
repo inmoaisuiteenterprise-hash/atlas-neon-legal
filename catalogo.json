@@ -1,0 +1,8 @@
+{
+ "sb_nightfall.mp3": {
+  "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2019/05/sb_nightfall.mp3",
+  "bytes": 10540076,
+  "md5": "db09c139fb639fd1cc23bb97fc5c75db",
+  "ffprobe": "{\n    \"format\": {\n        \"duration\": \"263.398435\",\n        \"tags\": {\n            \"title\": \"Nightfall\",\n            \"album\": \"www.scottbuckley.com.au/library\",\n            \"genre\": \"Soundtrack\",\n            \"artist\": \"Scott Buckley\",\n            \"date\": \"2019\"\n        }\n    }\n}\n"
+ }
+}
