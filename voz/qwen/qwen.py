@@ -124,9 +124,9 @@ for i, ln in enumerate(g["lineas"]):
         if d > esperado * 1.45 or d < esperado * 0.65: score -= 0.3   # atascos, silencios largos o atropellos
         sim = parecido(w); ex = expresividad(w) if g.get("expresiva") else 0
         viva = (min(ex, g.get("expr_obj", 4.0)) - g.get("expr_base", 2.4)) * g.get("expr_peso", 0.35) if g.get("expresiva") else 0   # premia la variación de tono hasta el objetivo; negativo si la toma es monótona
-        f0 = MEDIANA.get(w, 0); desv = abs(12 * math.log2(f0 / statistics.median(TONOS))) if f0 and len(TONOS) >= 8 else 0
+        f0 = MEDIANA.get(w, 0); ref0 = g.get("tono_ref") or (statistics.median(TONOS) if len(TONOS) >= 8 else 0); desv = abs(12 * math.log2(f0 / ref0)) if f0 and ref0 else 0
         anomala = (g.get("anomalas") and ENC is not None) and (desv > g["anomalas"].get("st", 2.5) or sim < g["anomalas"].get("sim", 0.88))
-        if anomala: total_pen = 0.6   # penalización suave, no descarte ciego: si todas las tomas son raras, gana la mejor y queda anotada para revisión
+        if anomala: total_pen = g["anomalas"].get("pen", 0.6)   # penalización suave, no descarte ciego: si todas las tomas son raras, gana la mejor y queda anotada para revisión
         else: total_pen = 0
         if f0: TONOS.append(f0)
         total = score + (2.0 * sim if ENC is not None else 0) + viva - total_pen; print(i, intento, round(score, 2), round(sim, 3), round(ex, 2), round(desv, 1), "ANOMALA" if anomala else "", flush=True)
