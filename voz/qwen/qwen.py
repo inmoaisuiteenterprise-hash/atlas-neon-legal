@@ -91,7 +91,9 @@ for i, ln in enumerate(g["lineas"]):
         torch.manual_seed(1000 + i * 17 + intento)
         txt = ln.get("voz", ln["texto"])
         if modo == "diseno": wavs, sr = model.generate_voice_design(text=txt, language=IDIOMA, instruct=ln.get("instruct", g["instruct"]))
-        else: wavs, sr = model.generate_voice_clone(text=txt, language=IDIOMA, voice_clone_prompt=prompt)
+        else:
+            try: wavs, sr = model.generate_voice_clone(text=txt, language=IDIOMA, voice_clone_prompt=prompt, **g.get("gen", {}))
+            except TypeError: wavs, sr = model.generate_voice_clone(text=txt, language=IDIOMA, voice_clone_prompt=prompt)
         tmp = tempfile.mktemp(suffix=".wav"); sf.write(tmp, wavs[0], sr); post(tmp, w)
         segs, _ = wm.transcribe(w, language=WL, word_timestamps=True); ws = [x for s in segs for x in s.words]
         import difflib
@@ -104,7 +106,7 @@ for i, ln in enumerate(g["lineas"]):
         d = dur(w); esperado = len(ln["texto"]) / (15.5 if IDIOMA == "English" else 14.5)
         if d > esperado * 1.45 or d < esperado * 0.65: score -= 0.3   # atascos, silencios largos o atropellos
         sim = parecido(w); ex = expresividad(w) if g.get("expresiva") else 0
-        viva = (min(ex, 4.0) - 2.4) * 0.35 if g.get("expresiva") else 0   # +0,56 como máximo; negativo si la toma es monótona
+        viva = (min(ex, g.get("expr_obj", 4.0)) - g.get("expr_base", 2.4)) * g.get("expr_peso", 0.35) if g.get("expresiva") else 0   # premia la variación de tono hasta el objetivo; negativo si la toma es monótona
         total = score + (2.0 * sim if ENC is not None else 0) + viva; print(i, intento, round(score, 2), round(sim, 3), round(ex, 2), flush=True)
         if best is None or total > best[2]: best = (score, ws, total, sim); subprocess.run(["cp", w, w + ".best"])
         if ENC is None and score > 0.95: break

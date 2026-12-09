@@ -1,0 +1,78 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "A road with no streetlights.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A car parked in the dark.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And a few miles away, a phone ringing at a police station.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "“I want to report a double murder,” says a calm voice.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "“I also killed those kids last year.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Weeks later, the same man started writing to newspapers.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Letters full of misspellings, signed with a circle crossed by a cross… and coded messages that, he claimed, contained his name.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "One of those messages took fifty-one years to read.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Another, the one that begins “My name is,” has never been solved.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Police investigated thousands of people.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "They never charged anyone.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He kept score himself, in his letters.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A scoreboard: him against the San Francisco police.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And that score has never changed.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "This is Obscurna.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {
+  "temperature": 1.05,
+  "top_p": 0.95
+ }
+}

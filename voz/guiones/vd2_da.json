@@ -1,0 +1,42 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains. A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "The backpacks are still there. The food. Their boots…",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Downhill, in the snow, there are footprints. Bare feet. Socks. A single boot.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Eight or nine people left the only shelter they had, at night, in temperatures around twenty-five below zero… and walked toward the forest.",
+   "pausa": 0.54
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {
+  "temperature": 1.05,
+  "top_p": 0.95
+ }
+}
