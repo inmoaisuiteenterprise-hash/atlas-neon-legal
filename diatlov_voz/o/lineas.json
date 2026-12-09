@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 14.64,
+  "acierto": 0.98,
+  "parecido": 0.93,
+  "texto": "Para comprobar si esa placa podía causar esas lesiones, Gom usó una simulación de nieve basada en la que se utilizó en la película de animación Frózen. Y la comparó con datos de antiguos ensayos de choque realizados con cadáveres para la industria del automóvil.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 15.06,
+  "b": 28.63,
+  "acierto": 1.0,
+  "parecido": 0.966,
+  "texto": "El resultado: un bloque del tamaño de un coche grande, cayendo sobre personas tumbadas en el suelo de la tienda, podía producir fracturas graves sin heridas externas. Lesiones serias, pero no siempre mortales al instante.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 29.11,
+  "b": 41.52,
+  "acierto": 1.0,
+  "parecido": 0.958,
+  "texto": "Y eso encaja con varias cosas: que salieran a toda prisa, cortando la lona. Que caminaran, quizá ayudando a los heridos. Y que se alejaran hacia el bosque buscando refugio, tal vez temiendo que cayera más nieve.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 42.67,
+  "b": 53.06,
+  "acierto": 1.0,
+  "parecido": 0.942,
+  "texto": "Es una explicación seria. Y tiene un mérito que pocas tienen: no necesita nada extraordinario. Pero tiene puntos débiles, y los propios autores los reconocen.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 53.48,
+  "b": 67.59,
+  "acierto": 0.83,
+  "parecido": 0.954,
+  "texto": "Los rescatadores no vieron señales de avalancha. Los autores responden que el viento puede borrarlas en horas, y en dos mil veintidós unos guías encontraron dos pequeñas placas desprendidas en esa misma ladera, en condiciones parecidas.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 68.07,
+  "b": 74.91,
+  "acierto": 0.64,
+  "parecido": 0.941,
+  "texto": "La pendiente media es de unos veinte grados. Ellos midieron, con un dron, escalones locales de más de treinta.",
+  "pausa": 1.15
+ },
+ {
+  "i": 6,
+  "a": 76.06,
+  "b": 83.29,
+  "acierto": 0.91,
+  "parecido": 0.951,
+  "texto": "Y aun así, Púzrin lo resumió con una honestidad poco habitual: la verdad es que nadie sabe realmente lo que pasó esa noche.",
+  "pausa": 0.42
+ }
+]

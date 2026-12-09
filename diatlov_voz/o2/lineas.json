@@ -1,0 +1,47 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 22.03,
+  "acierto": 0.9,
+  "parecido": 0.956,
+  "texto": "Pongamos a prueba las explicaciones con cinco hechos que cualquier respuesta debe cubrir. Uno: la tienda se cortó desde dentro. Dos: el grupo se alejó caminando, no corriendo. Tres: tres personas tenían lesiones graves sin heridas externas. Cuatro: los rescatadores no vieron restos de avalancha. Cinco: no volvieron a la tienda.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 22.45,
+  "b": 30.81,
+  "acierto": 1.0,
+  "parecido": 0.958,
+  "texto": "Una prueba militar explica la huida, quizá. Pero no explica las lesiones sin heridas, ni deja huella documental. Falla en casi todo.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 31.96,
+  "b": 50.22,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "texto": "Un viento catabático explica la huida y quizá la falta de restos. Pero le cuesta explicar fracturas de esa gravedad. La placa de nieve explica la salida por un corte, la huida ordenada con heridos y las fracturas. El punto débil sigue siendo el cuarto: la ausencia de restos visibles tres semanas después.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 50.76,
+  "b": 64.48,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "texto": "Y el quinto, el más humano, lo explican casi todas: de noche, con viento y nieve, sin apenas luz y con una visibilidad de pocos metros, volver a encontrar una tienda negra en una ladera blanca es casi imposible.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 65.63,
+  "b": 71.73,
+  "acierto": 1.0,
+  "parecido": 0.93,
+  "texto": "Ninguna hipótesis cubre los cinco puntos sin dejar dudas. Una cubre más que las otras.",
+  "pausa": 0.6
+ }
+]

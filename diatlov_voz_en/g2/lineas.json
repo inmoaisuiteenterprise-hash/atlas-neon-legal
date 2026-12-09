@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.02,
+  "acierto": 0.9,
+  "parecido": 0.933,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.39,
+  "texto": "On top of the tent's canvas, Slobtsov finds a flashlight. He switches it on. It works. Underneath it there's a few centimetres of snow. On top of it, none.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 11.44,
+  "b": 27.24,
+  "acierto": 0.97,
+  "parecido": 0.943,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.83,
+  "texto": "Inside, the inventory is almost normal. The backpacks, nine pairs of boots, padded jackets, blankets, food. The stove is near the entrance, with an axe and a saw. In front of the entrance, a pair of skis tied together.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 27.72,
+  "b": 36.58,
+  "acierto": 0.93,
+  "parecido": 0.889,
+  "idioma_oido": "en",
+  "prob_idioma": 1.0,
+  "expresividad": 3.78,
+  "texto": "The search report adds a technical detail: the tent had been pitched on a slope of about eighteen to twenty degrees, with the entrance facing the pass.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 37.73,
+  "b": 52.22,
+  "acierto": 0.98,
+  "parecido": 0.917,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.4,
+  "texto": "In other words: no sign of a fight, no sign of theft. A tent pitched with care, and abandoned all at once. Later, the tent was taken to Ivdel and set up again to be examined. The film from the cameras was developed.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 52.64,
+  "b": 60.82,
+  "acierto": 1.0,
+  "parecido": 0.927,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.39,
+  "texto": "And there's nothing unusual in those photos. Tired faces, forest, snow. A group of friends doing exactly what they'd set out to do.",
+  "pausa": 0.48
+ }
+]

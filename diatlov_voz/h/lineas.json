@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.2,
+  "acierto": 0.68,
+  "parecido": 0.963,
+  "texto": "Siguiendo esa dirección, a un kilómetro y medio de la tienda, en el borde del bosque, hay un gran pino siberiano. En los informes rusos lo llaman «el cedro».",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 10.62,
+  "b": 22.14,
+  "acierto": 0.81,
+  "parecido": 0.946,
+  "texto": "Al pie del árbol, los restos de una pequeña hoguera. Y dos cuerpos: Iúri Doróshenko y Iúri Krivoníshenko. Llevan poca ropa, casi la ropa interior.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 22.62,
+  "b": 30.81,
+  "acierto": 0.96,
+  "parecido": 0.954,
+  "texto": "En el pino hay ramas rotas hasta unos cinco metros de altura. Como si alguien hubiera trepado para conseguir leña… o para mirar hacia la tienda.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 31.35,
+  "b": 47.5,
+  "acierto": 0.44,
+  "parecido": 0.951,
+  "texto": "Entre el árbol y la tienda aparecen los siguientes. Ígor Diátlov, a unos trescientos metros. Zinaída Kolmogórova, a unos seiscientos treinta. Y el cinco de marzo, bajo la nieve, Rustem Slobodín, a unos cuatrocientos ochenta.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 47.92,
+  "b": 55.24,
+  "acierto": 1.0,
+  "parecido": 0.95,
+  "texto": "Los tres en la línea entre el bosque y la tienda. La posición de los cuerpos hizo pensar a los investigadores que intentaban volver.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 56.39,
+  "b": 63.69,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "texto": "Faltan cuatro. Durante semanas los buscan con sondas, en una nieve que en algunos puntos tiene varios metros de profundidad.",
+  "pausa": 0.54
+ },
+ {
+  "i": 6,
+  "a": 64.23,
+  "b": 67.67,
+  "acierto": 1.0,
+  "parecido": 0.926,
+  "texto": "Y mientras tanto, la fiscalía empieza a hacer preguntas.",
+  "pausa": 0.6
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 12.52,
+  "acierto": 1.0,
+  "parecido": 0.954,
+  "texto": "Aquí la naturaleza dejó preguntas. En San Francisco, alguien dejó cartas. Un hombre que firmaba con un círculo y una cruz, que envió cifrados a los periódicos… y al que nunca nadie puso nombre.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 12.94,
+  "b": 14.93,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "texto": "Su historia te la cuento en este vídeo.",
+  "pausa": 0.6
+ }
+]

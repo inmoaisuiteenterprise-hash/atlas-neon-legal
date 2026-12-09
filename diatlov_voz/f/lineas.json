@@ -1,0 +1,47 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.4,
+  "acierto": 0.65,
+  "parecido": 0.95,
+  "texto": "Esa noche escribieron algo más. No un diario: un periódico de broma, a mano. Lo titularon «Otortén Vespertino, número uno».",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 9.82,
+  "b": 28.31,
+  "acierto": 0.96,
+  "parecido": 0.93,
+  "texto": "Anuncia, por ejemplo, un nuevo récord mundial: montar la estufa en una hora, dos minutos y veintisiete segundos. Es el último documento escrito por el grupo que se conoce. Y conviene decirlo todo: el original nunca se ha publicado, solo una copia mecanografiada que quedó en el expediente.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 28.79,
+  "b": 41.46,
+  "acierto": 0.97,
+  "parecido": 0.958,
+  "texto": "No hay en él ningún indicio de miedo. Al contrario. Y aun así, unas horas más tarde, nueve personas que sabían perfectamente lo que significa salir sin ropa a esa temperatura… cortaron la tienda y salieron.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 42.61,
+  "b": 43.0,
+  "acierto": 0.7,
+  "parecido": 0.629,
+  "texto": "¿Por qué?",
+  "pausa": 0.85
+ },
+ {
+  "i": 4,
+  "a": 43.85,
+  "b": 52.84,
+  "acierto": 1.0,
+  "parecido": 0.959,
+  "texto": "Para acercarnos a una respuesta no basta con las teorías. Hay que mirar exactamente qué encontraron los que fueron a buscarlos. Y en qué orden.",
+  "pausa": 0.48
+ }
+]

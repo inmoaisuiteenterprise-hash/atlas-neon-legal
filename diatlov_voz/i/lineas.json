@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.98,
+  "acierto": 0.81,
+  "parecido": 0.944,
+  "texto": "El caso lo abre el fiscal de Ívdel, Vasili Tempálov, el mismo veintiséis de febrero. Poco después lo asume Lev Ivánov, fiscal criminalista de la región.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 11.4,
+  "b": 20.34,
+  "acierto": 0.96,
+  "parecido": 0.93,
+  "texto": "La primera sospecha recae sobre los mánsi. La montaña estaba en su territorio, y alguien habló de lugares sagrados. Se interroga a varios cazadores.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 20.82,
+  "b": 28.83,
+  "acierto": 0.96,
+  "parecido": 0.957,
+  "texto": "Pero la sospecha no se sostiene: no hay huellas de otras personas ni señales de lucha. Los propios mánsi ayudaron en la búsqueda.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 29.37,
+  "b": 40.13,
+  "acierto": 0.89,
+  "parecido": 0.96,
+  "texto": "Se examina la lona. El dieciséis de abril, la perito Genrietta Chúrkina firma su informe: tres de los desgarros son cortes hechos con un cuchillo… desde el interior.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 41.28,
+  "b": 51.62,
+  "acierto": 1.0,
+  "parecido": 0.962,
+  "texto": "Es decir: no los atacó alguien desde fuera para entrar. Salieron ellos, abriendo su propia tienda, sin tiempo, o sin posibilidad, de usar la entrada.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 52.1,
+  "b": 53.74,
+  "acierto": 1.0,
+  "parecido": 0.891,
+  "texto": "Y entonces llega mayo.",
+  "pausa": 0.6
+ }
+]

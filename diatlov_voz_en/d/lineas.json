@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.11,
+  "acierto": 0.95,
+  "parecido": 0.917,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 2.98,
+  "texto": "January the twenty-third. That night, the group boards a train in Sverdlovsk, with their route book and the approved itinerary.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 8.53,
+  "b": 20.51,
+  "acierto": 0.97,
+  "parecido": 0.9,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.69,
+  "texto": "The diaries they kept along the way survive. And what you read in them is the opposite of a premonition: conversations with lumberjacks around a stove, jokes, arguments about their favourite films.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 20.99,
+  "b": 30.82,
+  "acierto": 0.9,
+  "parecido": 0.894,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.24,
+  "texto": "On the twenty-fifth they reach Ivdel. The next day, a truck takes them to Vizhai. From there they continue to an abandoned logging settlement known as the Second Northern.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 31.36,
+  "b": 41.6,
+  "acierto": 0.93,
+  "parecido": 0.94,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.19,
+  "texto": "On January the twenty-eighth, the first thing goes wrong. Yuri Yoodin can't go on. He has severe pain in his leg and back. He decides to turn back.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 42.02,
+  "b": 56.82,
+  "acierto": 0.92,
+  "parecido": 0.94,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 3.02,
+  "texto": "There's a photograph of that goodbye: Lyudmila Dubinina hugs him while Dyatlov looks on. Kolmogorova writes in her diary: Yoora Yoodin is leaving us today. Such a pity. We shared out his load among our backpacks.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 57.97,
+  "b": 62.29,
+  "acierto": 0.87,
+  "parecido": 0.882,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 4.05,
+  "texto": "Yoodin would make it home. He was the only one of the ten who did.",
+  "pausa": 0.6
+ }
+]

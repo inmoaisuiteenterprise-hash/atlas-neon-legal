@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.58,
+  "acierto": 0.86,
+  "parecido": 0.937,
+  "texto": "Veintitrés de enero. Esa noche, el grupo sube a un tren en Sverdlóvsk. Reciben su libro de ruta, con el itinerario aprobado.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 10.0,
+  "b": 22.99,
+  "acierto": 1.0,
+  "parecido": 0.953,
+  "texto": "Los diarios que escribieron durante el viaje se conservan. Y lo que se lee en ellos es lo contrario de un presentimiento: conversaciones con leñadores junto a una estufa, bromas, discusiones sobre sus películas favoritas.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 23.47,
+  "b": 34.15,
+  "acierto": 0.88,
+  "parecido": 0.96,
+  "texto": "El veinticinco llegan a Ívdel. Al día siguiente, un camión los lleva a Vishái. Desde allí siguen hasta un asentamiento de leñadores abandonado: el Segundo Norte.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 34.69,
+  "b": 44.36,
+  "acierto": 0.87,
+  "parecido": 0.94,
+  "texto": "El veintiocho de enero ocurre lo primero que nadie había previsto. Iúri Iúdin no puede seguir. Tiene un fuerte dolor en la pierna y en la espalda. Decide volver.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 44.78,
+  "b": 59.31,
+  "acierto": 0.82,
+  "parecido": 0.947,
+  "texto": "Hay una foto de esa despedida: Liudmíla Dubínina lo abraza, Diátlov mira a un lado. Kolmogórova lo anota en su diario: «Iúra Iúdin nos deja hoy. Qué pena. Repartimos su carga en nuestras mochilas».",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 60.46,
+  "b": 64.16,
+  "acierto": 0.85,
+  "parecido": 0.929,
+  "texto": "Iúdin volverá a casa. Será el único de los diez que lo haga.",
+  "pausa": 0.6
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.68,
+  "acierto": 0.97,
+  "parecido": 0.96,
+  "texto": "El problema de la avalancha parecía evidente. La pendiente sobre la tienda es suave. Los rescatadores no vieron restos de una avalancha. Y la tienda seguía en parte en pie.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 12.1,
+  "b": 28.22,
+  "acierto": 0.81,
+  "parecido": 0.946,
+  "texto": "En dos mil diecinueve, la fiscalía rusa reabrió el caso. En julio de dos mil veinte, el fiscal Andréi Kuriákov presentó su conclusión: una avalancha obligó al grupo a salir de la tienda, y una visibilidad casi nula les impidió volver a encontrarla.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 28.7,
+  "b": 33.17,
+  "acierto": 0.91,
+  "parecido": 0.948,
+  "texto": "Según su reconstrucción, esa noche se veía a unos dieciséis metros.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 34.32,
+  "b": 51.59,
+  "acierto": 0.6,
+  "parecido": 0.949,
+  "texto": "Unos meses después, en enero de dos mil veintiuno, dos investigadores suizos publicaron en una revista científica revisada por expertos un estudio sobre el mecanismo: Johan Gom, de la Escuela Politécnica Federal de Lausana, y Alexander Púzrin, del Politécnico de Zúrich.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 52.01,
+  "b": 72.21,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "texto": "Su planteamiento parte de aquella foto: el grupo cortó la ladera para hacer la plataforma de la tienda. Ese corte debilitó la nieve que había por encima. Después, durante horas, el viento que bajaba por la ladera fue depositando más nieve arriba. Hasta que una placa relativamente pequeña se soltó… y cayó sobre la tienda.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 73.36,
+  "b": 81.79,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "texto": "No una gran avalancha visible desde lejos. Una placa de nieve compacta, que pudo deslizarse unos metros y aplastar parte de la tienda.",
+  "pausa": 0.54
+ }
+]

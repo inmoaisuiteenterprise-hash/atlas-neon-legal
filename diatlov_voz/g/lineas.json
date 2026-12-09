@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 16.56,
+  "acierto": 0.93,
+  "parecido": 0.954,
+  "texto": "El doce de febrero no llega ningún telegrama. Al principio nadie se alarma. Iúdin contó después que, al despedirse, Diátlov le había dicho que probablemente volverían unos días más tarde de lo previsto. Pero pasan los días, y los familiares empiezan a presionar.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 16.98,
+  "b": 30.99,
+  "acierto": 0.93,
+  "parecido": 0.953,
+  "texto": "El veinte de febrero, el instituto organiza una búsqueda: primero estudiantes y profesores voluntarios. Después se suman militares, la policía, aviones, helicópteros, y cazadores mánsi que conocen la zona.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 31.47,
+  "b": 41.72,
+  "acierto": 0.72,
+  "parecido": 0.958,
+  "texto": "El veinticinco, el grupo del estudiante Borís Slobtsóv encuentra un rastro de esquís. Al día siguiente, el veintiséis, él y Mijaíl Sharávin encuentran la tienda.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 42.87,
+  "b": 51.34,
+  "acierto": 0.95,
+  "parecido": 0.958,
+  "texto": "Sharávin lo contó así: estaba medio derribada, cubierta de nieve y vacía. Dentro seguían todas sus cosas… y sus zapatos.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 51.76,
+  "b": 66.6,
+  "acierto": 0.89,
+  "parecido": 0.968,
+  "texto": "Cerca de la tienda, los rescatadores encuentran huellas de ocho o nueve personas. Se conservaron porque la nieve, apisonada por los pasos, se endureció y el viento barrió la de alrededor. Quedaron en relieve, como pequeños pedestales.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 67.08,
+  "b": 75.98,
+  "acierto": 1.0,
+  "parecido": 0.968,
+  "texto": "Bajan en dirección al bosque. Y según los testigos, no son huellas de una carrera: los pasos son normales, muy juntos, casi en fila.",
+  "pausa": 1.15
+ },
+ {
+  "i": 6,
+  "a": 77.13,
+  "b": 80.76,
+  "acierto": 0.89,
+  "parecido": 0.949,
+  "texto": "Unos quinientos metros más abajo, desaparecen bajo la nieve.",
+  "pausa": 0.6
+ }
+]

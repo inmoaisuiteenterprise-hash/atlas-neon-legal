@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 16.75,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 2.97,
+  "texto": "February the twelfth comes and goes. No telegram. At first, nobody is alarmed. Yoodin later said that, when they parted, Dyatlov had told him they would probably be back a few days later than planned. But the days pass, and the families start to push.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 17.17,
+  "b": 29.54,
+  "acierto": 0.88,
+  "parecido": 0.941,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.49,
+  "texto": "On February the twentieth, the institute organises a search: first volunteer students and teachers. Then soldiers, police, planes, helicopters, and Mansi hunters who know the terrain.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 30.02,
+  "b": 40.56,
+  "acierto": 0.85,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.13,
+  "texto": "On the twenty-fifth, a team led by the student Boris Slobtsov finds ski tracks. The next day, the twenty-sixth, he and Mikhail Sharavin find the tent.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 41.71,
+  "b": 50.0,
+  "acierto": 0.95,
+  "parecido": 0.936,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.2,
+  "texto": "Sharavin described it like this: half torn down, covered with snow, and empty. All their things were still inside… and their shoes.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 50.42,
+  "b": 63.27,
+  "acierto": 1.0,
+  "parecido": 0.942,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.02,
+  "texto": "Near the tent, the rescuers find the footprints of eight or nine people. Some survived in relief, like little pedestals: the snow packed down by their feet had hardened, and the wind had blown away the snow around it.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 63.75,
+  "b": 74.07,
+  "acierto": 0.96,
+  "parecido": 0.927,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.49,
+  "texto": "They lead downhill, toward the forest. And according to the witnesses, they're not the prints of people running. The steps are normal, close together, almost in single file.",
+  "pausa": 1.15
+ },
+ {
+  "i": 6,
+  "a": 75.22,
+  "b": 79.43,
+  "acierto": 0.7,
+  "parecido": 0.894,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.72,
+  "texto": "About five hundred metres down, they disappear under the snow.",
+  "pausa": 0.6
+ }
+]

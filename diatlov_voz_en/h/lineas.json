@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.28,
+  "acierto": 0.97,
+  "parecido": 0.933,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.41,
+  "texto": "Following that direction, a kilometre and a half from the tent, at the edge of the forest, stands a large Siberian pine. In Russian reports it's simply called the cedar.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 11.7,
+  "b": 22.62,
+  "acierto": 1.0,
+  "parecido": 0.91,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.06,
+  "texto": "At the foot of the tree are the remains of a small fire. And two bodies: Yuri Doroshenko and Yuri Krivonishchenko. They're wearing very little. Almost only their underwear.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 23.1,
+  "b": 31.19,
+  "acierto": 0.93,
+  "parecido": 0.915,
+  "idioma_oido": "en",
+  "prob_idioma": 1.0,
+  "expresividad": 3.57,
+  "texto": "Branches on the pine are broken up to about five metres high. As if someone had climbed it to get firewood… or to look back toward the tent.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 31.73,
+  "b": 48.43,
+  "acierto": 0.4,
+  "parecido": 0.936,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.44,
+  "texto": "Between the tree and the tent, the next ones are found. Igor Dyatlov, about three hundred metres away. Zinaida Kolmogorova, about six hundred and thirty. And on March the fifth, under the snow, Rustem Slobodin, about four hundred and eighty.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 48.85,
+  "b": 56.88,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.41,
+  "texto": "All three lie on the line between the forest and the tent. The way they were lying made investigators believe they had been trying to get back.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 58.03,
+  "b": 64.75,
+  "acierto": 0.94,
+  "parecido": 0.93,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.09,
+  "texto": "Four are still missing. For weeks, searchers probe snow that in places is several metres deep.",
+  "pausa": 0.54
+ },
+ {
+  "i": 6,
+  "a": 65.29,
+  "b": 68.77,
+  "acierto": 1.0,
+  "parecido": 0.908,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.89,
+  "texto": "And in the meantime, the prosecutors start asking questions.",
+  "pausa": 0.6
+ }
+]

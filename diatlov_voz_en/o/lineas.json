@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 14.32,
+  "acierto": 0.98,
+  "parecido": 0.929,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.61,
+  "texto": "To test whether such a slab could cause these injuries, Gome used a snow simulation based on the one used in the animated film Frozen. And he compared it with data from old crash tests carried out on cadavers for the car industry.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 14.74,
+  "b": 27.8,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.0,
+  "texto": "The result: a block the size of a large car, falling on people lying on the floor of the tent, could produce severe fractures without external wounds. Serious injuries, but not always immediately fatal.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 28.28,
+  "b": 41.73,
+  "acierto": 1.0,
+  "parecido": 0.921,
+  "idioma_oido": "en",
+  "prob_idioma": 1.0,
+  "expresividad": 3.19,
+  "texto": "And that fits several things: that they left in a hurry, cutting through the canvas. That they walked, perhaps helping the injured. And that they headed for the forest looking for shelter, perhaps afraid more snow would come down.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 42.88,
+  "b": 53.69,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.27,
+  "texto": "It's a serious explanation. And it has a merit few others have: it doesn't need anything extraordinary. But it has weak points, and the authors themselves acknowledge them.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 54.11,
+  "b": 68.18,
+  "acierto": 0.95,
+  "parecido": 0.923,
+  "idioma_oido": "en",
+  "prob_idioma": 1.0,
+  "expresividad": 3.11,
+  "texto": "The rescuers saw no signs of an avalanche. The authors reply that wind can erase them within hours, and in twenty twenty-two guides found two small slabs that had broken away on that same slope, in similar conditions.",
+  "pausa": 0.48
+ },
+ {
+  "i": 5,
+  "a": 68.66,
+  "b": 75.0,
+  "acierto": 0.64,
+  "parecido": 0.934,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.66,
+  "texto": "The average slope is about twenty degrees. Using a drone, they measured local steps of more than thirty.",
+  "pausa": 1.15
+ },
+ {
+  "i": 6,
+  "a": 76.15,
+  "b": 84.36,
+  "acierto": 0.95,
+  "parecido": 0.933,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.07,
+  "texto": "And even so, Poozrin summed it up with unusual honesty: the truth is, no one really knows what happened that night.",
+  "pausa": 0.6
+ }
+]

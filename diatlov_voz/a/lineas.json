@@ -1,0 +1,101 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 15.11,
+  "acierto": 0.82,
+  "parecido": 0.958,
+  "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 15.53,
+  "b": 22.11,
+  "acierto": 1.0,
+  "parecido": 0.948,
+  "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 22.59,
+  "b": 26.0,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "texto": "Están las mochilas. La comida. Las botas…",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 27.15,
+  "b": 37.6,
+  "acierto": 0.89,
+  "parecido": 0.953,
+  "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 38.02,
+  "b": 45.15,
+  "acierto": 1.0,
+  "parecido": 0.938,
+  "texto": "Ladera abajo, en la nieve, empiezan unas huellas. Pies descalzos. Calcetines. Una sola bota.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 46.3,
+  "b": 55.26,
+  "acierto": 0.88,
+  "parecido": 0.962,
+  "texto": "Ocho o nueve personas salieron de la única protección que tenían, de noche, a unos veinticinco grados bajo cero… y caminaron hacia el bosque.",
+  "pausa": 0.54
+ },
+ {
+  "i": 6,
+  "a": 55.8,
+  "b": 56.72,
+  "acierto": 1.0,
+  "parecido": 0.736,
+  "texto": "Ninguna volvió.",
+  "pausa": 1.15
+ },
+ {
+  "i": 7,
+  "a": 57.87,
+  "b": 75.3,
+  "acierto": 1.0,
+  "parecido": 0.956,
+  "texto": "Pero lo más extraño no llegó con la tienda. Llegó tres meses después, con los últimos cuatro cuerpos. Seis de los nueve habían muerto de frío. Tres tenían fracturas en el cráneo y en el pecho que el forense comparó con las de un accidente de coche… sin apenas heridas por fuera.",
+  "pausa": 1.15
+ },
+ {
+  "i": 8,
+  "a": 76.45,
+  "b": 86.16,
+  "acierto": 0.96,
+  "parecido": 0.948,
+  "texto": "La investigación soviética se cerró con una frase que no explicaba nada. Sesenta años después, la fiscalía rusa y dos científicos suizos volvieron a abrir el caso.",
+  "pausa": 0.54
+ },
+ {
+  "i": 9,
+  "a": 86.7,
+  "b": 91.34,
+  "acierto": 1.0,
+  "parecido": 0.922,
+  "texto": "Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta.",
+  "pausa": 1.15
+ },
+ {
+  "i": 10,
+  "a": 92.49,
+  "b": 93.75,
+  "acierto": 1.0,
+  "parecido": 0.845,
+  "texto": "Esto es Oscurna.",
+  "pausa": 0.6
+ }
+]
