@@ -24,9 +24,9 @@ jobs:
           cd $W/seg; for b in $(ls | grep parte | sed 's/\.parte_.*//' | sort -u); do cat $b.parte_* > $W/$b; done; cd $W
           ls seg_*.mp4 | sort | sed "s/.*/file '&'/" > l.txt; ffmpeg -v error -y -f concat -safe 0 -i l.txt -c copy render.mp4
           cat mat/audio.m4a.parte_* > audio.m4a 2>/dev/null || true
-          python3 mat/broll_overlay.py render.mp4 mat/planos.json comp.mp4 mat/clips $(python3 -c "import json;print('vertical' if json.load(open('$OLDPWD/$F')).get('vertical') else '')")
+          python3 mat/broll_overlay.py render.mp4 mat/planos.json comp.mp4 mat/clips $(python3 -c "import json;print('vertical' if json.load(open('$GITHUB_WORKSPACE/$F')).get('vertical') else '')")
           ffmpeg -v error -y -i comp.mp4 -i audio.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -r 30 -c:a aac -b:a 256k -ar 48000 -movflags +faststart -shortest $T.mp4
-          if [ "$(python3 -c "import json;print(json.load(open('$OLDPWD/$F')).get('vertical',0))")" = "0" ]; then
+          if [ "$(python3 -c "import json;print(json.load(open('$GITHUB_WORKSPACE/$F')).get('vertical',0))")" = "0" ]; then
             ffmpeg -v error -y -i $T.mp4 -c:v libx264 -preset medium -crf 26 -maxrate 6M -bufsize 12M -profile:v high -level 4.1 -c:a aac -b:a 160k -movflags +faststart ${T}_iphone.mp4; fi
           ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate:format=duration -of compact $T.mp4 > ${T}_ffprobe.txt; cat ${T}_ffprobe.txt
           mkdir out; for f in $T.mp4 ${T}_iphone.mp4; do [ -f $f ] && split -b 90m -d -a 2 $f out/$f.parte_; done; cp ${T}_ffprobe.txt out/
