@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.79,
+  "acierto": 0.86,
+  "parecido": 0.931,
+  "idioma_oido": "en",
+  "prob_idioma": 0.992,
+  "expresividad": 4.19,
+  "tono_hz": 110,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "On May the twenty-eighth, nineteen fifty-nine, Ivanov closes the case. His ruling states that the cause of death was an elemental force which the hikers were unable to overcome.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 12.21,
+  "b": 30.74,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "idioma_oido": "en",
+  "prob_idioma": 0.985,
+  "expresividad": 4.0,
+  "tono_hz": 96,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "No one is to blame. The file is classified, and for a few years access to the area is restricted. It's a strange sentence, but it's worth reading carefully. It says nothing supernatural. In the bureaucratic language of the time, it says that what happened was natural… and that they didn't know what it was.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 31.89,
+  "b": 47.82,
+  "acierto": 0.97,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.988,
+  "expresividad": 4.04,
+  "tono_hz": 100,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "That gap is what was filled over the following decades. When the documents began to be published in the nineteen-nineties, the case became a legend. Every idea imaginable appeared: secret weapons tests, explosions, animal attacks, infrasound, aliens.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 48.36,
+  "b": 59.49,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.42,
+  "tono_hz": 111,
+  "ganancia_db": 0.0,
+  "lufs": -16.6,
+  "texto": "Today there are dozens of hypotheses. But they don't all carry the same weight. And the question isn't just whether something could have happened… but whether the evidence allows us to say that it did.",
+  "pausa": 0.42
+ }
+]

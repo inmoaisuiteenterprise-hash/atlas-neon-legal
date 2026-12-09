@@ -1,0 +1,20 @@
+[
+ {
+  "i": 2,
+  "desv_st": 0.0,
+  "parecido": 0.852,
+  "texto": "The backpacks are still there. The food. Their boots…"
+ },
+ {
+  "i": 6,
+  "desv_st": 2.5,
+  "parecido": 0.807,
+  "texto": "None of them came back."
+ },
+ {
+  "i": 10,
+  "desv_st": 2.7,
+  "parecido": 0.85,
+  "texto": "This is Obscurna."
+ }
+]
