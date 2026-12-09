@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 14.97,
+  "acierto": 0.92,
+  "parecido": 0.93,
+  "idioma_oido": "en",
+  "prob_idioma": 0.985,
+  "expresividad": 4.61,
+  "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains. A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 15.39,
+  "b": 22.06,
+  "acierto": 1.0,
+  "parecido": 0.918,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.48,
+  "texto": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 22.54,
+  "b": 26.71,
+  "acierto": 1.0,
+  "parecido": 0.853,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 3.59,
+  "texto": "The backpacks are still there. The food. Their boots…",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 27.86,
+  "b": 38.58,
+  "acierto": 0.96,
+  "parecido": 0.918,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.7,
+  "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 39.0,
+  "b": 44.98,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.92,
+  "texto": "Downhill, in the snow, there are footprints. Bare feet. Socks. A single boot.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 46.13,
+  "b": 54.94,
+  "acierto": 0.96,
+  "parecido": 0.943,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.59,
+  "texto": "Eight or nine people left the only shelter they had, at night, in temperatures around twenty-five below zero… and walked toward the forest.",
+  "pausa": 0.54
+ }
+]
