@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.94,
+  "acierto": 0.92,
+  "parecido": 0.938,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.57,
+  "texto": "That night they wrote something else. Not a diary, but a joke newspaper, by hand. They called it The Evening Otorten, issue number one.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 10.36,
+  "b": 18.54,
+  "acierto": 0.95,
+  "parecido": 0.929,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.3,
+  "texto": "Among other things, it announces a new world record: assembling the stove in one hour, two minutes and twenty-seven seconds.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 19.02,
+  "b": 29.34,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.65,
+  "texto": "It's the last known document written by the group. And to be completely honest about it: the original has never been published. Only a typed copy survives, in the case file.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 29.88,
+  "b": 43.57,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.0,
+  "texto": "There's no hint of fear in it. Quite the opposite. And yet, a few hours later, nine people who knew exactly what it meant to go outside without proper clothes at that temperature… cut open the tent and went out.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 44.72,
+  "b": 45.18,
+  "acierto": 0.7,
+  "parecido": 0.56,
+  "idioma_oido": "en",
+  "prob_idioma": 0.985,
+  "expresividad": 4.01,
+  "texto": "Why?",
+  "pausa": 0.85
+ },
+ {
+  "i": 5,
+  "a": 46.03,
+  "b": 53.4,
+  "acierto": 1.0,
+  "parecido": 0.915,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.33,
+  "texto": "To get closer to an answer, theories aren't enough. We have to look at exactly what the searchers found. And in what order.",
+  "pausa": 0.54
+ }
+]

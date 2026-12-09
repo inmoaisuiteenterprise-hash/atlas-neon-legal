@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 18.91,
+  "acierto": 0.96,
+  "parecido": 0.904,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.77,
+  "texto": "Sverdlovsk, winter of nineteen fifty-nine. Today, the city is called Yekaterinburg. At the Ural Polytechnic Institute, the hiking club is almost a second faculty. Its members plan routes for months, test each other, and work their way up a ladder of difficulty grades, like a sporting rank.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 19.33,
+  "b": 27.99,
+  "acierto": 0.96,
+  "parecido": 0.887,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.57,
+  "texto": "The highest is Category Three. To earn it in winter, you have to cover hundreds of kilometres through uninhabited country, carrying everything on your back.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 28.47,
+  "b": 41.14,
+  "acierto": 0.97,
+  "parecido": 0.919,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.23,
+  "texto": "That is what Igor Dyatlov is planning. He's twenty-three, a radio engineering student, and he has already led other expeditions. Friends described him as methodical and demanding. Not someone who improvised.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 41.68,
+  "b": 52.96,
+  "acierto": 0.87,
+  "parecido": 0.924,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.46,
+  "texto": "His goal is Mount Otorten, on the border between the Sverdlovsk region and the Komi Republic. Around three hundred kilometres in deep winter, almost all of it far from any village.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 54.11,
+  "b": 59.43,
+  "acierto": 0.94,
+  "parecido": 0.891,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 4.63,
+  "texto": "On January the eighth, the city's route commission approves the group. There are ten of them.",
+  "pausa": 0.6
+ }
+]

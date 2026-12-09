@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 17.84,
+  "acierto": 0.96,
+  "parecido": 0.918,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.4,
+  "texto": "Not everyone who has studied the case accepts this idea. Vladislav Karelin, that searcher from nineteen fifty-nine, never believed in the avalanche. Other critics point out that the slope is gentle, and that across more than a hundred later expeditions, hardly anyone had described avalanches there.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 18.26,
+  "b": 38.98,
+  "acierto": 0.92,
+  "parecido": 0.93,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.59,
+  "texto": "And in twenty nineteen, a Swedish-Russian expedition repeated the route in winter. One of its members, the archaeologist Richard Holmgren, argues for a different natural explanation: katabatic winds, freezing air rushing down the slope with enormous force, strong enough on their own to wreck the tent and drive the group out.",
+  "pausa": 1.15
+ },
+ {
+  "i": 2,
+  "a": 40.13,
+  "b": 47.89,
+  "acierto": 1.0,
+  "parecido": 0.922,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.18,
+  "texto": "In other words, today's debate is no longer between the natural and the mysterious. It's between different natural explanations.",
+  "pausa": 0.54
+ },
+ {
+  "i": 3,
+  "a": 48.43,
+  "b": 60.17,
+  "acierto": 0.9,
+  "parecido": 0.938,
+  "idioma_oido": "en",
+  "prob_idioma": 1.0,
+  "expresividad": 3.14,
+  "texto": "When prosecutors reopened the case, they counted seventy-five different versions. And they narrowed the serious ones down to three: an avalanche, a snow slab, or a hurricane-force wind.",
+  "pausa": 0.42
+ },
+ {
+  "i": 4,
+  "a": 60.59,
+  "b": 73.04,
+  "acierto": 1.0,
+  "parecido": 0.929,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 3.0,
+  "texto": "At his press conference, Kuryakov said something else. That it was a heroic struggle. That there was no panic. And that, in those conditions, they had no chance of saving themselves.",
+  "pausa": 0.48
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 18.08,
+  "acierto": 0.94,
+  "parecido": 0.927,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.16,
+  "texto": "The other nine head north, along the valley of the Lozva river and then the Auspiya. They take turns breaking trail through deep, soft snow, covering only a few kilometres a day. At night they pitch one big tent, two tents sewn together, and light a small metal stove.",
+  "pausa": 0.42
+ },
+ {
+  "i": 1,
+  "a": 18.5,
+  "b": 26.9,
+  "acierto": 0.96,
+  "parecido": 0.949,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.26,
+  "texto": "On January the thirty-first they reach the edge of the forest. Above it, there are no more trees: only snow, rock and wind.",
+  "pausa": 0.48
+ },
+ {
+  "i": 2,
+  "a": 27.38,
+  "b": 42.4,
+  "acierto": 1.0,
+  "parecido": 0.917,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.24,
+  "texto": "There they build a storage cache, a depot of food and gear they won't need for the climb, to collect on the way back. The group diary's last entry, written that day, talks about exhaustion, strong wind, and how hard it was to find a place to sleep.",
+  "pausa": 1.15
+ },
+ {
+  "i": 3,
+  "a": 43.55,
+  "b": 65.52,
+  "acierto": 0.89,
+  "parecido": 0.924,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.23,
+  "texto": "February the first. They set off late. They cover two or three kilometres. And at around five in the afternoon, they pitch the tent on the eastern slope of a mountain that Soviet maps of the time simply called Height ten seventy-nine. The Mansi, the indigenous people of the region, call it Kholat Syakhl, a name usually translated as dead mountain.",
+  "pausa": 1.15
+ },
+ {
+  "i": 4,
+  "a": 66.67,
+  "b": 78.16,
+  "acierto": 1.0,
+  "parecido": 0.923,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.96,
+  "texto": "The photographs from that afternoon were developed later. In one of the last, several members of the group are digging into the snow of the slope, cutting a flat platform to pitch the tent on.",
+  "pausa": 1.15
+ },
+ {
+  "i": 5,
+  "a": 79.31,
+  "b": 86.61,
+  "acierto": 0.9,
+  "parecido": 0.904,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.65,
+  "texto": "Hold on to that image. Sixty-two years later, it became the centre of the most serious scientific explanation of the case.",
+  "pausa": 0.54
+ }
+]
