@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.69,
+  "acierto": 1.0,
+  "parecido": 0.875,
+  "idioma_oido": "en",
+  "prob_idioma": 0.989,
+  "expresividad": 5.93,
+  "tono_hz": 100,
+  "ganancia_db": 0.0,
+  "lufs": -16.2,
+  "texto": "And three men, tiny, in a white desert.",
+  "pausa": 0.6
+ }
+]
