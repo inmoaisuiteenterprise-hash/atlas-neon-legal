@@ -1,0 +1,38 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Están las mochilas. La comida. Las botas…",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Ladera abajo, en la nieve, empiezan unas huellas. Pies descalzos. Calcetines. Una sola bota.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Ocho o nueve personas salieron de la única protección que tenían, de noche, a unos veinticinco grados bajo cero… y caminaron hacia el bosque.",
+   "pausa": 0.54
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {}
+}
