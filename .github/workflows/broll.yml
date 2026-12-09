@@ -92,14 +92,23 @@ jobs:
                   if fr: subprocess.run(["ffmpeg", "-v", "error", "-y"] + sum([["-i", f] for f in fr], []) + ["-filter_complex", "".join(f"[{i}:v]scale=240:180,setsar=1[v{i}];" for i in range(len(fr))) + "".join(f"[v{i}]" for i in range(len(fr))) + f"xstack=inputs={len(fr)}:layout=" + "|".join(f"{(i % 6) * 240}_{(i // 6) * 180}" for i in range(len(fr))), f"hojas/{k}.jpg"], timeout=120)
                   for f in fr: os.remove(f)
               json.dump(Q["revisar"], open("catalogo.json", "w"), indent=1)
-          else:
+          else:   # cortes: fragmentos de 4-6 s envejecidos (noir, negros levantados, tinte por época, grano móvil, viñeta, zoom 100→106 %, sin audio)
               os.makedirs("clips", exist_ok=True)
-              for c in Q["cortes"]:
-                  # gradación noir unificada + grano sutil; 15 fps en JPG para el render por fotogramas
-                  os.makedirs(f"clips/{c['n']}", exist_ok=True)
-                  vf = "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,eq=saturation=0.25:contrast=1.12:brightness=-0.04,curves=preset=darker,noise=alls=8:allf=t,fps=15"
-                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-ss", str(c["a"]), "-t", str(c["d"]), "-i", c["url"], "-vf", vf, "-q:v", "5", f"clips/{c['n']}/%04d.jpg"], timeout=900)
-              json.dump(Q["cortes"], open("clips/cortes.json", "w"), indent=1)
+              TINTE = {"frio": "colorbalance=rs=-0.05:gs=-0.01:bs=0.08:rm=-0.02:bm=0.03:rh=0.01", "sepia": "colorbalance=rs=-0.02:bs=0.05:rh=0.06:gh=0.03:bh=-0.05", "moderno": "colorbalance=rs=-0.04:bs=0.06:bm=0.02"}
+              for c in Q.get("cortes", []):
+                  n = int(c["d"] * 24); hist = c.get("epoca", "frio") != "moderno"
+                  vf = ("scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,fps=24," f"zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps=24,"
+                        "hue=s=0.36,curves=all='0/0.065 0.25/0.21 0.5/0.5 0.75/0.79 1/0.95'," + TINTE[c.get("epoca", "frio")] + "," + ("gblur=sigma=0.3,fps=20,fps=24," if hist else "") + "noise=alls=9:allf=t+u,vignette=angle=PI/4.4,format=yuv420p")
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-ss", str(c["a"]), "-t", str(c["d"]), "-i", c["url"], "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", f"clips/{c['n']}.mp4"], timeout=900)
+              os.makedirs("sonidos", exist_ok=True); son = []
+              for q in Q.get("sonidos", []):   # Openverse: solo CC0 / dominio público
+                  try: r = js("https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode({"q": q, "license": "cc0,pdm", "page_size": 3}))
+                  except Exception as e: print("openverse", q, e); continue
+                  for k, a in enumerate(r.get("results", [])[:2]):
+                      f = f"sonidos/{re.sub('[^a-z0-9]+', '_', q.lower())}_{k}.mp3"
+                      try: open(f, "wb").write(get(a["url"])); son.append(dict(f=f, q=q, t=a.get("title"), lic=a.get("license"), autor=a.get("creator"), pag=a.get("foreign_landing_url")))
+                      except Exception as e: print("descarga", q, e)
+              json.dump(dict(cortes=Q.get("cortes", []), sonidos=son), open("clips/creditos.json", "w"), indent=1, ensure_ascii=False)
           PY
           du -sh /tmp/r; cd /tmp/r; git init -q -b broll; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com
           git add -A && git commit -qm "B-roll libre" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" broll
