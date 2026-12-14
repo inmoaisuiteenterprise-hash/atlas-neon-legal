@@ -48,15 +48,19 @@ jobs:
           PY
           ls -la seg_*.mp4
       - uses: actions/upload-artifact@v4
-        with: { name: "seg-${{ matrix.trozo }}", path: "seg_*.mp4", retention-days: 3 }
+        with: { name: "seg-${{ matrix.trozo }}", path: "seg_*.mp4", retention-days: 14 }
   juntar:
     needs: [plan, render]
+    if: ${{ always() && needs.plan.result == 'success' }}   # guarda los trozos terminados aunque alguno falle; «solo» repite los que faltan y se suman
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
         with: { pattern: "seg-*", path: s, merge-multiple: true }
       - name: Guardar los trozos en salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}
         run: |
-          cd s && for f in seg_*.mp4; do split -b 90M -d -a 2 $f $f.parte_ && rm $f; done && ls -la && git init -q -b salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }} && git add -A
+          B=salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}; U="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"; mkdir -p s
+          if git ls-remote --exit-code "$U" $B >/dev/null 2>&1; then git clone -q --depth 1 -b $B "$U" prev && cp -n prev/seg_* s/ 2>/dev/null || true; fi
+          cd s && for f in seg_*.mp4; do [ -f "$f" ] || continue; rm -f $f.parte_*; split -b 90M -d -a 2 $f $f.parte_ && rm $f; done && ls -la && git init -q -b $B && git add -A
+          N=$(ls seg_*.parte_00 | wc -l); echo "trozos guardados: $N de ${{ fromJSON(needs.plan.outputs.cfg).trozos }}"; ls seg_*.parte_00 | sed 's/seg_0*\([0-9]*\).*/\1/' | tr '\n' ' ' > ../hechos.txt; echo; cat ../hechos.txt
           git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Trozos de vídeo"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}
