@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.25,
+  "acierto": 0.93,
+  "parecido": 0.93,
+  "idioma_oido": "es",
+  "prob_idioma": 0.983,
+  "expresividad": 3.69,
+  "tono_hz": 134,
+  "ganancia_db": 0.0,
+  "lufs": -15.9,
+  "texto": "Van mejor abrigados que los demás. Y algunos llevan ropa que no es suya: prendas de Krivoníshenko y de Doróshenko, tomadas cuando los dos del cedro ya habían muerto.",
+  "pausa": 0.54
+ },
+ {
+  "i": 1,
+  "a": 10.79,
+  "b": 19.42,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "idioma_oido": "es",
+  "prob_idioma": 0.996,
+  "expresividad": 4.01,
+  "tono_hz": 121,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Otros detalles de aquellos informes han alimentado décadas de especulación. El propio forense los atribuyó a las semanas bajo el agua del arroyo.",
+  "pausa": 1.15
+ }
+]

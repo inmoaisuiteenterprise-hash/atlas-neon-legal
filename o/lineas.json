@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.51,
+  "acierto": 0.98,
+  "parecido": 0.946,
+  "idioma_oido": "es",
+  "prob_idioma": 0.988,
+  "expresividad": 3.52,
+  "tono_hz": 118,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "Para comprobar si esa placa podía causar esas lesiones, Gom usó una simulación de nieve basada en la que se utilizó en la película de animación Frózen. Y la comparó con datos de antiguos ensayos de choque de la industria del automóvil.",
+  "pausa": 0.42
+ }
+]
