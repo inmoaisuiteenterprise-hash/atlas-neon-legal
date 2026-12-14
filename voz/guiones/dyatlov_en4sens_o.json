@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 8,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "To test whether such a slab could cause these injuries, Gome used a snow simulation based on the one used in the animated film Frozen. And he compared it with data from old car-industry crash tests.",
+   "pausa": 0.42
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "tono_ref": 102
+}
