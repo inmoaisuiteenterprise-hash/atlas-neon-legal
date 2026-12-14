@@ -1,0 +1,19 @@
+{
+ "cortes": [
+  {
+   "n": "d_avalancha_1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Avalanche_on_Mount_Rainier.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "a": 1.0,
+   "d": 5.5,
+   "epoca": "frio"
+  },
+  {
+   "n": "d_avalancha_2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Avalanche_on_Mount_Rainier.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "a": 8.0,
+   "d": 5.5,
+   "epoca": "frio"
+  }
+ ],
+ "sonidos": []
+}
