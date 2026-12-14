@@ -16,7 +16,7 @@ jobs:
       - run: |
           mkdir -p /tmp/o/img && cd /tmp/o
           python3 - <<'PY'
-          import json, os, re, urllib.request, urllib.parse, time
+          import json, os, re, urllib.request, urllib.parse, urllib.error, time
           from PIL import Image, ImageDraw
           Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/fotos/pedido.json")); UA = {"User-Agent": "AtlasNeonBot/1.0 (github.com/inmoaisuiteenterprise-hash)"}
           API = "https://commons.wikimedia.org/w/api.php?"
@@ -34,7 +34,22 @@ jobs:
                       elif m["ns"] == 6 and re.search(r"\.(jpe?g|png|tiff?)$", m["title"], re.I): archivos.append((m["title"], c))
                   if "continue" not in r: break
                   cont = r["continue"]
+          for q in Q.get("busquedas", []):
+              cont = {}
+              for _ in range(6):
+                  r = js(dict(action="query", list="search", srsearch=q, srnamespace=6, srlimit=100, **cont))
+                  archivos += [(m["title"], "busqueda:" + q) for m in r["query"]["search"] if re.search(r"\.(jpe?g|png|tiff?)$", m["title"], re.I)]
+                  if "continue" not in r: break
+                  cont = r["continue"]
+          vist = set(); archivos = [a for a in archivos if not (a[0] in vist or vist.add(a[0]))]
           print(len(archivos), "archivos en", len(vistos), "categorías")
+          def baja(u):
+              for k in range(6):
+                  try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+                  except urllib.error.HTTPError as e:
+                      if e.code != 429: raise
+                      time.sleep(15 * (k + 1))
+              raise RuntimeError("429 persistente")
           cred = {}; n = 0
           for i in range(0, len(archivos), 40):
               lote = archivos[i:i + 40]
@@ -45,12 +60,12 @@ jobs:
                   if n >= Q.get("max", 200): break
                   k = f"c{n:03d}"; u = ii.get("thumburl") or ii.get("url")
                   try:
-                      open(f"img/{k}.jpg", "wb").write(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read())
+                      open(f"img/{k}.jpg", "wb").write(baja(u))
                       im = Image.open(f"img/{k}.jpg").convert("RGB"); im.save(f"img/{k}.jpg", quality=90)
                   except Exception as e: print("fallo", p["title"], e); continue
                   cred[k] = dict(titulo=p["title"], licencia=lic, autor=re.sub("<[^>]+>", "", (em.get("Artist") or {}).get("value", ""))[:200], fecha=re.sub("<[^>]+>", "", (em.get("DateTimeOriginal") or {}).get("value", ""))[:60],
                                  desc=re.sub("<[^>]+>", "", (em.get("ImageDescription") or {}).get("value", ""))[:400], pagina="https://commons.wikimedia.org/wiki/" + urllib.parse.quote(p["title"].replace(" ", "_")), w=im.width, h=im.height)
-                  n += 1; time.sleep(0.3)
+                  n += 1; time.sleep(1.5)
           json.dump(cred, open("creditos.json", "w"), indent=1, ensure_ascii=False)
           ks = sorted(cred); T = 240
           for s in range(0, len(ks), 48):
