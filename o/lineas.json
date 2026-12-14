@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.03,
+  "acierto": 0.86,
+  "parecido": 0.937,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 5.02,
+  "tono_hz": 94,
+  "ganancia_db": 0.0,
+  "lufs": -16.8,
+  "texto": "In her hypothesis, Strindberg was killed by a bear. Frenkel died inside the tent. And Ahn-dray was the last one left, alone.",
+  "pausa": 1.15
+ }
+]
