@@ -1,0 +1,62 @@
+{
+ "c000": {
+  "titulo": "File:Dyatlov.Volume 1.Original cover.jpg",
+  "licencia": "Public domain",
+  "autor": "Прокуратура Свердловской области, СССР",
+  "fecha": "1959",
+  "desc": "The original cover of the criminal case on the occasion of the \"Dyatlov Pass incident\"",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADyatlov.Volume_1.Original_cover.jpg",
+  "w": 431,
+  "h": 651
+ },
+ "c001": {
+  "titulo": "File:Dyatlov.Volume 1.Page 1.jpg",
+  "licencia": "Public domain",
+  "autor": "Василий Иванович Темпалов, прокурор города Ивдель",
+  "fecha": "1959-02-26",
+  "desc": "Decision on the initiation of a criminal case on the occasion of the \"Dyatlov Pass incident\"",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADyatlov.Volume_1.Page_1.jpg",
+  "w": 2280,
+  "h": 3731
+ },
+ "c002": {
+  "titulo": "File:Dyatlov.Volume 1.Page 1 verso.jpg",
+  "licencia": "Public domain",
+  "autor": "Василий Иванович Темпалов, прокурор города Ивдель",
+  "fecha": "1959-02-26",
+  "desc": "Decision on the initiation of a criminal case on the occasion of the \"Dyatlov Pass incident\", verso",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADyatlov.Volume_1.Page_1_verso.jpg",
+  "w": 2199,
+  "h": 3728
+ },
+ "c003": {
+  "titulo": "File:Dyatlov.Volume 1.Page 301.jpg",
+  "licencia": "Public domain",
+  "autor": "Лев Никитич Иванов, прокурор-криминалист Свердловской областной прокуратуры",
+  "fecha": "1959-03-16",
+  "desc": "Decision on the appointment of forensic expertise in the case of the \"Dyatlov Pass incident\"",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADyatlov.Volume_1.Page_301.jpg",
+  "w": 2327,
+  "h": 3667
+ },
+ "c004": {
+  "titulo": "File:Dyatlov.Volume 1.Page 386.jpg",
+  "licencia": "Public domain",
+  "autor": "Лев Никитич Иванов, прокурор-криминалист Свердловской областной прокуратуры",
+  "fecha": "1959-05-28",
+  "desc": "Decision on the termination of the criminal case on the occasion of the \"Dyatlov Pass incident\", page 3",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADyatlov.Volume_1.Page_386.jpg",
+  "w": 2290,
+  "h": 3796
+ },
+ "c005": {
+  "titulo": "File:Dyatlov.Volume 1.Page 387.jpg",
+  "licencia": "Public domain",
+  "autor": "Лев Никитич Иванов, прокурор-криминалист Свердловской областной прокуратуры",
+  "fecha": "1959-05-28",
+  "desc": "Decision on the termination of the criminal case on the occasion of the \"Dyatlov Pass incident\", page 4",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADyatlov.Volume_1.Page_387.jpg",
+  "w": 2325,
+  "h": 3796
+ }
+}
