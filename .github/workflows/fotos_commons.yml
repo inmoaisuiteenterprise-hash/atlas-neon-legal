@@ -29,6 +29,7 @@ jobs:
               vistos.add(c); cont = {}
               while True:
                   r = js(dict(action="query", list="categorymembers", cmtitle="Category:" + c, cmlimit=500, cmtype="file|subcat", **cont))
+                  if "query" not in r: print("categoría sin resultado", c, str(r)[:300]); break
                   for m in r["query"]["categorymembers"]:
                       if m["ns"] == 14 and d < Q.get("profundidad", 1): cats.append((m["title"].split(":", 1)[1], d + 1))
                       elif m["ns"] == 6 and re.search(r"\.(jpe?g|png|tiff?)$", m["title"], re.I): archivos.append((m["title"], c))
@@ -38,6 +39,7 @@ jobs:
               cont = {}
               for _ in range(6):
                   r = js(dict(action="query", list="search", srsearch=q, srnamespace=6, srlimit=100, **cont))
+                  if "query" not in r: print("búsqueda sin resultado", q, str(r)[:300]); time.sleep(5); break
                   archivos += [(m["title"], "busqueda:" + q) for m in r["query"]["search"] if re.search(r"\.(jpe?g|png|tiff?)$", m["title"], re.I)]
                   if "continue" not in r: break
                   cont = r["continue"]
@@ -54,6 +56,7 @@ jobs:
           for i in range(0, len(archivos), 40):
               lote = archivos[i:i + 40]
               r = js(dict(action="query", titles="|".join(t for t, _ in lote), prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=Q.get("ancho", 2000)))
+              if "query" not in r: print("lote sin resultado", str(r)[:300]); time.sleep(10); continue
               for p in r["query"]["pages"].values():
                   ii = (p.get("imageinfo") or [{}])[0]; em = ii.get("extmetadata") or {}; lic = (em.get("LicenseShortName") or {}).get("value", "")
                   if not OK.match(lic.strip()): print("descartada", p["title"], "·", lic); continue
