@@ -1,70 +1,20 @@
 {
-"fase": "catalogo",
-"temas": {
-"ventisca": {
-"commons": "blizzard snow storm",
-"ia": "snow storm blizzard"
+"fase": "cortes",
+"cortes": [
+{
+"n": "d_avalancha_1",
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Avalanche_on_Mount_Rainier.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"a": 1.0,
+"d": 5.5,
+"epoca": "frio"
 },
-"bosque_nieve": {
-"commons": "snowy forest winter taiga",
-"ia": "winter forest snow"
-},
-"esqui": {
-"commons": "cross-country skiing",
-"ia": "skiing 1950s"
-},
-"esqui_marcha": {
-"commons": "ski touring expedition",
-"ia": "ski troops winter"
-},
-"montana_invierno": {
-"commons": "winter mountains snow ridge wind",
-"nasa": "snow mountains"
-},
-"tren": {
-"commons": "steam train winter",
-"ia": "train 1950s winter"
-},
-"avion_nieve": {
-"commons": "Antonov An-2 snow",
-"ia": "airplane snow arctic"
-},
-"helicoptero": {
-"commons": "helicopter snow",
-"ia": "helicopter rescue 1950s"
-},
-"noche_nieve": {
-"commons": "snowfall night",
-"ia": "snow night"
-},
-"rio_hielo": {
-"commons": "frozen river ice",
-"ia": "ice river winter"
-},
-"avalancha": {
-"commons": "avalanche",
-"ia": "avalanche"
-},
-"viento_cresta": {
-"commons": "wind blowing snow ridge",
-"nasa": "blowing snow"
-},
-"maquina": {
-"ia": "typewriter",
-"commons": "typewriter typing"
-},
-"archivo": {
-"ia": "filing cabinet documents",
-"commons": "archive documents papers"
-},
-"fuego": {
-"commons": "campfire night",
-"ia": "campfire"
-},
-"estrellas": {
-"commons": "night sky stars timelapse",
-"nasa": "night sky timelapse"
+{
+"n": "d_avalancha_2",
+"url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Avalanche_on_Mount_Rainier.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"a": 8.0,
+"d": 5.5,
+"epoca": "frio"
 }
-},
-"nota": "reintento"
+],
+"sonidos": []
 }
