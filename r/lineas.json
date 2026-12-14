@@ -1,0 +1,47 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.59,
+  "acierto": 1.0,
+  "parecido": 0.896,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 4.19,
+  "tono_hz": 113,
+  "ganancia_db": 0.0,
+  "lufs": -15.5,
+  "texto": "And yet, on this route, experience would not be enough.",
+  "pausa": 1.0
+ },
+ {
+  "i": 1,
+  "a": 4.59,
+  "b": 7.86,
+  "acierto": 1.0,
+  "parecido": 0.887,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 5.49,
+  "tono_hz": 115,
+  "ganancia_db": 0.0,
+  "lufs": -15.1,
+  "texto": "Ten of them. But only nine would reach the mountain.",
+  "pausa": 1.0
+ },
+ {
+  "i": 2,
+  "a": 8.86,
+  "b": 11.31,
+  "acierto": 1.0,
+  "parecido": 0.896,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 4.34,
+  "tono_hz": 104,
+  "ganancia_db": 2.2,
+  "lufs": -16.0,
+  "texto": "That telegram was never sent.",
+  "pausa": 1.0
+ }
+]
