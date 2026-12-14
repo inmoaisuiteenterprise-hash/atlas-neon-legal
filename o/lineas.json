@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.93,
+  "acierto": 0.92,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 4.09,
+  "tono_hz": 100,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "To test whether such a slab could cause these injuries, Gome used a snow simulation based on the one used in the animated film Frozen. And he compared it with data from old car-industry crash tests.",
+  "pausa": 0.42
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.25,
+  "acierto": 0.93,
+  "parecido": 0.904,
+  "idioma_oido": "en",
+  "prob_idioma": 0.98,
+  "expresividad": 4.0,
+  "tono_hz": 103,
+  "ganancia_db": 0.0,
+  "lufs": -16.2,
+  "texto": "They're better dressed than the others. And some are wearing clothes that aren't theirs: pieces of Krivonishchenko's and Doroshenko's clothing, taken after the two men by the cedar had died.",
+  "pausa": 0.54
+ },
+ {
+  "i": 1,
+  "a": 11.79,
+  "b": 20.35,
+  "acierto": 1.0,
+  "parecido": 0.921,
+  "idioma_oido": "en",
+  "prob_idioma": 0.992,
+  "expresividad": 4.5,
+  "tono_hz": 98,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Other details in those reports have fed speculation for decades. The pathologist himself put them down to weeks under the water of the stream.",
+  "pausa": 1.15
+ }
+]
