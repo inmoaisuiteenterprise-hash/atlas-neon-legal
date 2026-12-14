@@ -1,0 +1,78 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 8,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "But the tent wasn't the strangest part. That came three months later, with the last four. Six of the nine had died of the cold. In the other three, the pathologist described severe internal injuries, comparable to a traffic accident… with almost no outward marks.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "At the foot of the tree are the remains of a small fire. And two of the group: Yuri Doroshenko and Yuri Krivonishchenko. They're dressed far too lightly for that cold.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "The forensic reports on the first five are signed in March, by the pathologist Boris Vozrozhdenny. All five reach the same conclusion: hypothermia. They note frostbite and minor injuries, and that Krivonishchenko had probably been very close to the fire.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "For Slobodin, the pathologist also noted a head injury that he did not consider fatal.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "So why were two of them dressed so lightly, in that cold?",
+   "pausa": 0.9
+  },
+  {
+   "texto": "The forensic reports on these four are what changed the case. Kolevatov died of the cold, like the first five. But in the other three, the pathologist described severe internal injuries.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "According to the pathologist, Boris Vozrozhdenny, the force involved was comparable to a traffic accident. And there were hardly any outward marks.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Another hypothesis points to infrasound: very low-frequency sound, produced by wind passing over the summit, that can cause anxiety. It's an intriguing idea. But it doesn't explain the internal injuries, and no one has shown that it happened that night.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "The result: a block the size of a large car, falling on people lying on the floor of the tent, could cause severe internal injuries with almost no outward marks. Serious injuries, but not always immediately fatal.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Let's put the explanations to the test against five facts any answer has to cover. One: the tent was cut from the inside. Two: the group walked away, they didn't run. Three: three people had severe internal injuries with almost no outward marks. Four: the rescuers saw no avalanche debris. Five: they never went back to the tent.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "A military test might explain the flight. But it doesn't explain the internal injuries, and it leaves no paper trail. It fails almost everywhere.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "A katabatic wind explains the flight, and perhaps the missing debris. But it struggles to explain injuries that severe.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "The snow slab explains leaving through a cut, an orderly retreat with injured people, and the injuries. Its weak point is still number four: no visible debris three weeks later.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "We know that three suffered severe internal injuries, with almost no outward marks. And we know there was radiation on some of the clothing, without anyone ever proving where it came from.",
+   "pausa": 0.9
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "tono_ref": 102
+}
