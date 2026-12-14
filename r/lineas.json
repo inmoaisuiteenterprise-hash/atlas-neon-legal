@@ -1,0 +1,47 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.73,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 4.17,
+  "tono_hz": 130,
+  "ganancia_db": 0.0,
+  "lufs": -15.4,
+  "texto": "Y sin embargo, en esta ruta, la experiencia no iba a ser suficiente.",
+  "pausa": 1.0
+ },
+ {
+  "i": 1,
+  "a": 5.73,
+  "b": 8.74,
+  "acierto": 0.38,
+  "parecido": 0.925,
+  "idioma_oido": "es",
+  "prob_idioma": 0.995,
+  "expresividad": 3.99,
+  "tono_hz": 121,
+  "ganancia_db": 0.0,
+  "lufs": -15.6,
+  "texto": "Diez. Pero a la montaña solo llegarían nueve.",
+  "pausa": 1.0
+ },
+ {
+  "i": 2,
+  "a": 9.74,
+  "b": 11.48,
+  "acierto": 1.0,
+  "parecido": 0.909,
+  "idioma_oido": "es",
+  "prob_idioma": 0.993,
+  "expresividad": 4.41,
+  "tono_hz": 130,
+  "ganancia_db": 0.0,
+  "lufs": -16.9,
+  "texto": "Ese telegrama nunca se envió.",
+  "pausa": 1.0
+ }
+]
