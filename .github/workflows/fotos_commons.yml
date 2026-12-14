@@ -1,0 +1,64 @@
+# Fotos reales de Wikimedia Commons por categoría, SOLO dominio público / CC0 (licencia comprobada en los metadatos de cada archivo).
+# fotos/pedido.json: {"rama", "categorias": [...], "profundidad": 1, "max": 200, "ancho": 2000}. Resultado: rama <rama> con img/*.jpg, creditos.json y hoja de contacto.
+name: "Fotos Commons (PD/CC0)"
+on:
+  push:
+    branches: [main]
+    paths: ["fotos/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p /tmp/o/img && cd /tmp/o
+          python3 - <<'PY'
+          import json, os, re, urllib.request, urllib.parse, time
+          from PIL import Image, ImageDraw
+          Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/fotos/pedido.json")); UA = {"User-Agent": "AtlasNeonBot/1.0 (github.com/inmoaisuiteenterprise-hash)"}
+          API = "https://commons.wikimedia.org/w/api.php?"
+          def js(p): return json.loads(urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(dict(p, format="json")), headers=UA), timeout=120).read())
+          OK = re.compile(r"^(public domain|pd[- ].*|cc0.*|cc-zero|no restrictions)$", re.I)
+          vistos, cats, archivos = set(), [(c, 0) for c in Q["categorias"]], []
+          while cats:
+              c, d = cats.pop(0)
+              if c in vistos: continue
+              vistos.add(c); cont = {}
+              while True:
+                  r = js(dict(action="query", list="categorymembers", cmtitle="Category:" + c, cmlimit=500, cmtype="file|subcat", **cont))
+                  for m in r["query"]["categorymembers"]:
+                      if m["ns"] == 14 and d < Q.get("profundidad", 1): cats.append((m["title"].split(":", 1)[1], d + 1))
+                      elif m["ns"] == 6 and re.search(r"\.(jpe?g|png|tiff?)$", m["title"], re.I): archivos.append((m["title"], c))
+                  if "continue" not in r: break
+                  cont = r["continue"]
+          print(len(archivos), "archivos en", len(vistos), "categorías")
+          cred = {}; n = 0
+          for i in range(0, len(archivos), 40):
+              lote = archivos[i:i + 40]
+              r = js(dict(action="query", titles="|".join(t for t, _ in lote), prop="imageinfo", iiprop="url|extmetadata|size", iiurlwidth=Q.get("ancho", 2000)))
+              for p in r["query"]["pages"].values():
+                  ii = (p.get("imageinfo") or [{}])[0]; em = ii.get("extmetadata") or {}; lic = (em.get("LicenseShortName") or {}).get("value", "")
+                  if not OK.match(lic.strip()): print("descartada", p["title"], "·", lic); continue
+                  if n >= Q.get("max", 200): break
+                  k = f"c{n:03d}"; u = ii.get("thumburl") or ii.get("url")
+                  try:
+                      open(f"img/{k}.jpg", "wb").write(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read())
+                      im = Image.open(f"img/{k}.jpg").convert("RGB"); im.save(f"img/{k}.jpg", quality=90)
+                  except Exception as e: print("fallo", p["title"], e); continue
+                  cred[k] = dict(titulo=p["title"], licencia=lic, autor=re.sub("<[^>]+>", "", (em.get("Artist") or {}).get("value", ""))[:200], fecha=re.sub("<[^>]+>", "", (em.get("DateTimeOriginal") or {}).get("value", ""))[:60],
+                                 desc=re.sub("<[^>]+>", "", (em.get("ImageDescription") or {}).get("value", ""))[:400], pagina="https://commons.wikimedia.org/wiki/" + urllib.parse.quote(p["title"].replace(" ", "_")), w=im.width, h=im.height)
+                  n += 1; time.sleep(0.3)
+          json.dump(cred, open("creditos.json", "w"), indent=1, ensure_ascii=False)
+          ks = sorted(cred); T = 240
+          for s in range(0, len(ks), 48):
+              hoja = Image.new("RGB", (T * 8, (T + 20) * 6), "black"); dr = ImageDraw.Draw(hoja)
+              for j, k in enumerate(ks[s:s + 48]):
+                  im = Image.open(f"img/{k}.jpg"); im.thumbnail((T, T)); x, y = (j % 8) * T, (j // 8) * (T + 20); hoja.paste(im, (x, y)); dr.text((x + 3, y + T + 3), k + " " + cred[k]["licencia"][:20], fill="yellow")
+              hoja.save(f"hoja_{s // 48}.jpg", quality=80)
+          PY
+          git init -q -b ${{ github.run_id }}; R=$(python3 -c "import json;print(json.load(open('$GITHUB_WORKSPACE/fotos/pedido.json'))['rama'])")
+          git checkout -q -b $R; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com; git add -A; git commit -qm "Fotos Commons PD/CC0"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" $R
