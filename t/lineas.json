@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.78,
+  "acierto": 1.0,
+  "parecido": 0.841,
+  "idioma_oido": "es",
+  "prob_idioma": 0.998,
+  "expresividad": 2.77,
+  "tono_hz": 92,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "Si te está gustando esta investigación, considera suscribirte a Oscurna. Es lo que nos permite seguir abriendo expedientes como este… y seguir las pruebas hasta donde nos lleven.",
+  "pausa": 0.5
+ }
+]
