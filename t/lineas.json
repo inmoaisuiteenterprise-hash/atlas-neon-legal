@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.48,
+  "acierto": 0.96,
+  "parecido": 0.814,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.86,
+  "tono_hz": 94,
+  "ganancia_db": 1.2,
+  "lufs": -16.0,
+  "texto": "If you're enjoying this investigation, consider subscribing to Obscurna. It's what allows us to keep opening files like this one… and to follow the evidence, wherever it leads.",
+  "pausa": 0.5
+ }
+]
