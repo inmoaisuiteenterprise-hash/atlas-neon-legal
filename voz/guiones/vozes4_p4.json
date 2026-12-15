@@ -1,0 +1,24 @@
+{
+ "modo": "diseno",
+ "instruct": "Hombre de España, castellano peninsular sin acento regional. No lee: cuenta una historia real que le obsesiona, con personalidad propia y emoción contenida. Unos cuarenta y cinco años, barítono con carisma de cine documental. Seguro, envolvente, con gravedad y un punto de inquietud en la voz. Construye la tensión frase a frase, alarga las palabras importantes, contrasta frases rápidas con silencios.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Están las mochilas. La comida. Las botas…",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una experta forense del laboratorio de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+   "pausa": 0.7
+  }
+ ]
+}
