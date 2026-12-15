@@ -1,0 +1,50 @@
+[
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.835,
+  "texto": "February, nineteen fifty-nine. The northern Ural Mountains. A group of students "
+ },
+ {
+  "i": 3,
+  "desv_st": 1.1,
+  "parecido": 0.871,
+  "texto": "Outside, footprints led downhill. Socks. Bare feet. A single boot."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.1,
+  "parecido": 0.861,
+  "texto": "Eight or nine people, walking, not running, toward the forest, a mile away."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.3,
+  "parecido": 0.853,
+  "texto": "Two were found beside a small fire under a cedar. Three more on the slope in bet"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.6,
+  "parecido": 0.849,
+  "texto": "Three of them had severe internal injuries… with almost no external marks. The e"
+ },
+ {
+  "i": 8,
+  "desv_st": 1.5,
+  "parecido": 0.832,
+  "texto": "The Soviet investigation closed the case with a single phrase: an irresistible n"
+ },
+ {
+  "i": 10,
+  "desv_st": 2.5,
+  "parecido": 0.823,
+  "texto": "So what made nine people leave the only shelter they had?"
+ },
+ {
+  "i": 11,
+  "desv_st": 1.7,
+  "parecido": 0.808,
+  "texto": "The full investigation is on OBSCURNA."
+ }
+]
