@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.62,
+  "acierto": 0.91,
+  "parecido": 0.949,
+  "idioma_oido": "es",
+  "prob_idioma": 0.992,
+  "expresividad": 3.96,
+  "tono_hz": 125,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Según el forense, Borís Vozrozhdióni, la fuerza necesaria era comparable a la de un accidente de tráfico. Y apenas había marcas externas.",
+  "pausa": 0.9
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 22.09,
+  "acierto": 0.91,
+  "parecido": 0.936,
+  "idioma_oido": "es",
+  "prob_idioma": 0.98,
+  "expresividad": 3.81,
+  "tono_hz": 120,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "Pongamos a prueba las explicaciones con cinco hechos que cualquier respuesta debe cubrir. Uno: la tienda se cortó desde dentro. Dos: el grupo se alejó caminando, no corriendo. Tres: tres personas tenían lesiones internas graves casi sin marcas externas. Cuatro: los rescatadores no vieron restos de avalancha. Cinco: no volvieron a la tienda.",
+  "pausa": 0.9
+ }
+]

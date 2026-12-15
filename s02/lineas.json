@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 14.85,
+  "acierto": 0.84,
+  "parecido": 0.944,
+  "idioma_oido": "es",
+  "prob_idioma": 0.975,
+  "expresividad": 3.85,
+  "tono_hz": 121,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Los informes forenses de los cinco primeros se firman en marzo, por el forense Borís Vozrozhdióni. Los cinco concluyen lo mismo: hipotermia. Señalan congelaciones y lesiones leves, y que Krivoníshenko probablemente estuvo muy cerca del fuego.",
+  "pausa": 0.9
+ }
+]

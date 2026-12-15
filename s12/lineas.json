@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.72,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "idioma_oido": "es",
+  "prob_idioma": 0.991,
+  "expresividad": 3.9,
+  "tono_hz": 123,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Sabemos que tres sufrieron lesiones internas graves, casi sin marcas externas. Y sabemos que había radiación en algunas prendas, sin que nadie llegara a demostrar su origen.",
+  "pausa": 0.9
+ }
+]

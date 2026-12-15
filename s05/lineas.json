@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.79,
+  "acierto": 0.94,
+  "parecido": 0.934,
+  "idioma_oido": "es",
+  "prob_idioma": 0.985,
+  "expresividad": 3.71,
+  "tono_hz": 118,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "Los informes forenses de estos cuatro son los que cambiaron el caso. Kolevátov murió de frío, como los cinco primeros. Pero en los otros tres, el forense describió lesiones internas graves.",
+  "pausa": 0.9
+ }
+]

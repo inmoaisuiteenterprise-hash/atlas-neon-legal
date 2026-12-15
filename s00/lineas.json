@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 17.69,
+  "acierto": 1.0,
+  "parecido": 0.944,
+  "idioma_oido": "es",
+  "prob_idioma": 0.981,
+  "expresividad": 3.98,
+  "tono_hz": 125,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "Pero lo más extraño no llegó con la tienda. Llegó tres meses después, con los últimos cuatro. Seis de los nueve habían muerto de frío. En otros tres, el forense describió lesiones internas graves, comparables a las de un accidente de tráfico… casi sin marcas por fuera.",
+  "pausa": 0.9
+ }
+]

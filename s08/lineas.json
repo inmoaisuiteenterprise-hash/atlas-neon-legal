@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 14.2,
+  "acierto": 1.0,
+  "parecido": 0.951,
+  "idioma_oido": "es",
+  "prob_idioma": 0.98,
+  "expresividad": 4.05,
+  "tono_hz": 122,
+  "ganancia_db": 0.0,
+  "lufs": -16.6,
+  "texto": "El resultado: un bloque del tamaño de un coche grande, cayendo sobre personas tumbadas en el suelo de la tienda, podía causar lesiones internas graves casi sin marcas externas. Lesiones serias, pero no siempre mortales al instante.",
+  "pausa": 0.9
+ }
+]

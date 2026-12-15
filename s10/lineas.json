@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.67,
+  "acierto": 1.0,
+  "parecido": 0.941,
+  "idioma_oido": "es",
+  "prob_idioma": 0.974,
+  "expresividad": 4.36,
+  "tono_hz": 123,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Una prueba militar explica la huida, quizá. Pero no explica las lesiones internas, ni deja huella documental. Falla en casi todo.",
+  "pausa": 0.9
+ }
+]

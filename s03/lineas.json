@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.66,
+  "acierto": 0.93,
+  "parecido": 0.917,
+  "idioma_oido": "es",
+  "prob_idioma": 0.928,
+  "expresividad": 3.35,
+  "tono_hz": 123,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "En Slobodín, el forense anotó además una lesión en la cabeza que no consideró mortal.",
+  "pausa": 0.9
+ }
+]

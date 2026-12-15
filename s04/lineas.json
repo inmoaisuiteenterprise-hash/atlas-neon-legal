@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.72,
+  "acierto": 1.0,
+  "parecido": 0.928,
+  "idioma_oido": "es",
+  "prob_idioma": 0.985,
+  "expresividad": 4.48,
+  "tono_hz": 136,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "Ahora bien: ¿por qué dos de ellos iban tan poco abrigados, a esa temperatura?",
+  "pausa": 0.9
+ }
+]
