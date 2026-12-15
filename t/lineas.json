@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.24,
+  "acierto": 0.86,
+  "parecido": 0.803,
+  "idioma_oido": "es",
+  "prob_idioma": 0.998,
+  "expresividad": 2.38,
+  "tono_hz": 88,
+  "ganancia_db": 1.4,
+  "lufs": -16.0,
+  "texto": "Quédate con esa imagen. Sesenta y dos años después, se convirtió en el centro de la explicación científica más seria del caso.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 8.74,
+  "b": 15.31,
+  "acierto": 0.88,
+  "parecido": 0.822,
+  "idioma_oido": "es",
+  "prob_idioma": 0.985,
+  "expresividad": 3.14,
+  "tono_hz": 90,
+  "ganancia_db": 1.2,
+  "lufs": -16.0,
+  "texto": "Recuerda dónde había trabajado Krivoníshenko. Y que entre los cuatro del barranco había ropa suya.",
+  "pausa": 0.5
+ }
+]
