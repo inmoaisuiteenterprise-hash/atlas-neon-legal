@@ -1,0 +1,49 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Following that direction, a kilometre and a half from the tent, at the edge of the forest, stands a large Siberian pine. In Russian reports it's simply called the cedar.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "At the foot of the tree are the remains of a small fire. And two of the group: Yuri Doroshenko and Yuri Krivonishchenko. They're dressed far too lightly for that cold.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Branches on the pine are broken up to about five metres high. As if someone had climbed it to get firewood… or to look back toward the tent.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Between the tree and the tent, the next ones are found. Igor Dyatlov, about three hundred metres away. Zinaida Kolmogorova, about six hundred and thirty. And on March the fifth, under the snow, Rustem Slobodin, about four hundred and eighty.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "All three lie on the line between the forest and the tent. The way they were lying made investigators believe they had been trying to get back.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Four are still missing. For weeks, searchers probe snow that in places is several metres deep.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "And in the meantime, the prosecutors start asking questions.",
+   "pausa": 0.5
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}
