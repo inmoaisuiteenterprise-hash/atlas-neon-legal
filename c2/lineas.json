@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.91,
+  "acierto": 1.0,
+  "parecido": 0.872,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 2.82,
+  "tono_hz": 97,
+  "ganancia_db": 0.0,
+  "lufs": -15.9,
+  "texto": "Zolotaryov joined the group almost at the last moment. He was much older than the others, he had fought in the war, and he came from outside the Urals.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 9.41,
+  "b": 23.32,
+  "acierto": 0.93,
+  "parecido": 0.882,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 2.68,
+  "tono_hz": 96,
+  "ganancia_db": 0.0,
+  "lufs": -16.1,
+  "texto": "His presence has fuelled decades of speculation. But it's worth separating fact from suspicion: in the expedition photos he looks completely at ease, joking with Tee-bo Breen-yol. Nothing in the case file assigns him any role other than hiking the route.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 23.82,
+  "b": 34.29,
+  "acierto": 1.0,
+  "parecido": 0.866,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 4.5,
+  "tono_hz": 100,
+  "ganancia_db": 0.0,
+  "lufs": -16.9,
+  "texto": "Their equipment is standard for this kind of trek: skis, one large canvas tent for everyone, blankets, a saw, axes, a folding stove, food for about two weeks.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 34.79,
+  "b": 45.19,
+  "acierto": 1.0,
+  "parecido": 0.895,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 2.46,
+  "tono_hz": 103,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "And something that is priceless to us today: several cameras. Thanks to them, and to the diaries, this is one of the few mysteries of its era that we can follow almost day by day.",
+  "pausa": 0.5
+ }
+]

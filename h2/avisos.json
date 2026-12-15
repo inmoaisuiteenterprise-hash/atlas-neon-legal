@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.87,
+  "texto": "The forensic reports on the first five are signed in March, by the pathologist B"
+ },
+ {
+  "i": 1,
+  "desv_st": 1.5,
+  "parecido": 0.84,
+  "texto": "For Slobodin, the pathologist also noted a head injury that he did not consider "
+ },
+ {
+  "i": 3,
+  "desv_st": 0.5,
+  "parecido": 0.869,
+  "texto": "There are two compatible explanations. The first is medical: in the final stage "
+ }
+]

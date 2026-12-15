@@ -1,0 +1,26 @@
+[
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.768,
+  "texto": "He found beta radiation contamination on some of the garments. The highest readi"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.2,
+  "parecido": 0.829,
+  "texto": "Remember where Krivonishchenko had worked. And that some of his clothes were amo"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.6,
+  "parecido": 0.84,
+  "texto": "A garment contaminated at a nuclear plant could explain that result. But somethi"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.2,
+  "parecido": 0.813,
+  "texto": "And there was another element that Ivanov left out of his conclusions. During Fe"
+ }
+]

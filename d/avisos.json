@@ -1,0 +1,20 @@
+[
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.838,
+  "texto": "The diaries they kept along the way survive. And what you read in them is the op"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.9,
+  "parecido": 0.834,
+  "texto": "On the twenty-fifth they reach Ivdel. The next day, a truck takes them to Vizhai"
+ },
+ {
+  "i": 5,
+  "desv_st": 1.4,
+  "parecido": 0.811,
+  "texto": "Yoodin would make it home. He was the only one of the ten who did."
+ }
+]

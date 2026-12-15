@@ -1,0 +1,26 @@
+[
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.833,
+  "texto": "On February the twentieth, the institute organises a search: first volunteer stu"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.839,
+  "texto": "On the twenty-fifth, a team led by the student Boris Slobtsov finds ski tracks. "
+ },
+ {
+  "i": 4,
+  "desv_st": 1.6,
+  "parecido": 0.864,
+  "texto": "Near the tent, the rescuers find the footprints of eight or nine people. Some su"
+ },
+ {
+  "i": 6,
+  "desv_st": 1.2,
+  "parecido": 0.829,
+  "texto": "About five hundred metres down, they disappear under the snow."
+ }
+]

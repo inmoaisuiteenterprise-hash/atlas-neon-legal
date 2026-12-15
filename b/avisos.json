@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.815,
+  "texto": "Sverdlovsk, winter of nineteen fifty-nine. Today, the city is called Yekaterinbu"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.859,
+  "texto": "The highest is Category Three. To earn it in winter, you have to cover hundreds "
+ },
+ {
+  "i": 2,
+  "desv_st": 1.5,
+  "parecido": 0.876,
+  "texto": "And yet, on this route, experience would not be enough."
+ },
+ {
+  "i": 4,
+  "desv_st": 1.2,
+  "parecido": 0.874,
+  "texto": "His goal is Mount Otorten, on the border between the Sverdlovsk region and the K"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.7,
+  "parecido": 0.839,
+  "texto": "On January the eighth, the city's route commission approves the group. There are"
+ },
+ {
+  "i": 6,
+  "desv_st": 1.8,
+  "parecido": 0.771,
+  "texto": "Ten of them. But only nine would reach the mountain."
+ }
+]

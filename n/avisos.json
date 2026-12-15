@@ -1,0 +1,32 @@
+[
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.85,
+  "texto": "In twenty nineteen, Russian prosecutors reopened the case. In July twenty twenty"
+ },
+ {
+  "i": 2,
+  "desv_st": 1.7,
+  "parecido": 0.816,
+  "texto": "According to his reconstruction, visibility that night was about sixteen metres."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.4,
+  "parecido": 0.851,
+  "texto": "A few months later, in January twenty twenty-one, two Swiss researchers publishe"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.836,
+  "texto": "Their idea starts with that photograph: the group cut into the slope to make a p"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.5,
+  "parecido": 0.848,
+  "texto": "Not a huge avalanche you'd see from far away. A slab of compacted snow, that cou"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.855,
+  "texto": "The case is opened by the Ivdel prosecutor, Vasily Tempalov, on February the twe"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.9,
+  "parecido": 0.855,
+  "texto": "But the suspicion doesn't hold: there are no other people's footprints, and no s"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.8,
+  "parecido": 0.845,
+  "texto": "The canvas is examined. On April the sixteenth, the forensic expert Genrietta Ch"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.8,
+  "parecido": 0.854,
+  "texto": "In other words: nobody cut their way in. They cut their way out of their own ten"
+ },
+ {
+  "i": 5,
+  "desv_st": 1.5,
+  "parecido": 0.807,
+  "texto": "And then comes May."
+ }
+]

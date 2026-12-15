@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.861,
+  "texto": "So let's separate what we know from what we assume. We know the group pitched th"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.822,
+  "texto": "We know that three suffered severe internal injuries, with almost no outward mar"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.3,
+  "parecido": 0.841,
+  "texto": "What we don't know is exactly when those injuries happened. What made them leave"
+ },
+ {
+  "i": 5,
+  "desv_st": 1.0,
+  "parecido": 0.871,
+  "texto": "Perhaps that's the most unsettling thing about this story. Not that there's some"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.9,
+  "parecido": 0.805,
+  "texto": "Yuri Yoodin, the one who turned back, spent the rest of his life asking the same"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.7,
+  "parecido": 0.82,
+  "texto": "Igor, Zinaida, Lyudmila, Yuri, Alexander, Yuri, Rustem, Nikolai and Semyon. The "
+ }
+]

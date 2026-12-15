@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.854,
+  "texto": "To test whether such a slab could cause these injuries, Gome used a snow simulat"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.856,
+  "texto": "The result: a block the size of a large car, falling on people lying on the floo"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.1,
+  "parecido": 0.835,
+  "texto": "The rescuers saw no signs of an avalanche. The authors reply that wind can erase"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.7,
+  "parecido": 0.81,
+  "texto": "The average slope is about twenty degrees. Using a drone, they measured local st"
+ }
+]

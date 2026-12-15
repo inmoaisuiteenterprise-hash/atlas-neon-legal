@@ -1,0 +1,20 @@
+[
+ {
+  "i": 1,
+  "desv_st": 1.1,
+  "parecido": 0.836,
+  "texto": "Among other things, it announces a new world record: assembling the stove in one"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.0,
+  "parecido": 0.866,
+  "texto": "It's the last known document written by the group. And to be completely honest a"
+ },
+ {
+  "i": 4,
+  "desv_st": 5.2,
+  "parecido": 0.652,
+  "texto": "Why?"
+ }
+]
