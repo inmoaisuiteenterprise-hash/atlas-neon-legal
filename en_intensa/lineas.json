@@ -1,0 +1,41 @@
+{
+ "variante": {
+  "id": "en_intensa",
+  "lang": "en",
+  "ref": "ref_obscurna_en_b.wav",
+  "exag": 0.85,
+  "cfg": 0.3,
+  "lineas": [
+   "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+   "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+   "Weeks later, searchers found it half-buried. Their backpacks were inside. Their food. Their boots.",
+   "Outside, footprints led downhill. Socks. Bare feet. A single boot."
+  ]
+ },
+ "lineas": [
+  {
+   "i": 0,
+   "texto": "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+   "dur": 7.76,
+   "oido": "Nine experienced hikers cut open their own tent from the inside and walked out into the  snow barely dressed."
+  },
+  {
+   "i": 1,
+   "texto": "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+   "dur": 9.6,
+   "oido": "February, 1959, the Northern Ural Mountains, a group of students led by Igor Dyatlov pitched  their tent on a bare open slope."
+  },
+  {
+   "i": 2,
+   "texto": "Weeks later, searchers found it half-buried. Their backpacks were inside. Their food. Their boots.",
+   "dur": 6.76,
+   "oido": "Weeks later, searchers found it half-buried.  Their backpacks were inside, their food, their boots."
+  },
+  {
+   "i": 3,
+   "texto": "Outside, footprints led downhill. Socks. Bare feet. A single boot.",
+   "dur": 6.16,
+   "oido": "Outside footprints led downhill. Socks bare feet. A single boot."
+  }
+ ]
+}

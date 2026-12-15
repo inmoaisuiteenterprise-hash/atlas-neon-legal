@@ -1,0 +1,41 @@
+{
+ "variante": {
+  "id": "es_intensa",
+  "lang": "es",
+  "ref": "ref_vox4_l2.wav",
+  "exag": 0.85,
+  "cfg": 0.3,
+  "lineas": [
+   "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+   "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+   "Semanas después, los rescatadores la encuentran medio enterrada. Dentro siguen sus mochilas. Su comida. Sus botas.",
+   "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota."
+  ]
+ },
+ "lineas": [
+  {
+   "i": 0,
+   "texto": "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+   "dur": 8.64,
+   "oido": "Nueve montañeros expertos rejaron su propia tienda desde dentro y salieron a la nieve casi sin ropa."
+  },
+  {
+   "i": 1,
+   "texto": "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+   "dur": 13.4,
+   "oido": "Febrero de 1959, Norte de los Urales, un grupo de estudiantes dirigido por Igor Dyatlov  monta su quienda en una ladera abierta, sin árboles."
+  },
+  {
+   "i": 2,
+   "texto": "Semanas después, los rescatadores la encuentran medio enterrada. Dentro siguen sus mochilas. Su comida. Sus botas.",
+   "dur": 10.52,
+   "oido": "semanas después los rescatadores la encuentran medio enterrada dentro siguen sus mochilas su comida sus botas"
+  },
+  {
+   "i": 3,
+   "texto": "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota.",
+   "dur": 6.52,
+   "oido": "Fuera, unas huellas bajan por la ladera, calcetines, diez descalzos, una sola bota."
+  }
+ ]
+}
