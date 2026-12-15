@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 14.46,
+  "acierto": 1.0,
+  "parecido": 0.802,
+  "idioma_oido": "es",
+  "prob_idioma": 0.995,
+  "expresividad": 3.86,
+  "tono_hz": 89,
+  "ganancia_db": 0.0,
+  "lufs": -16.9,
+  "texto": "Pero hay expedientes donde el silencio no viene de una montaña helada, sino del espacio profundo… y la pregunta ya no es qué ocurrió en el pasado, sino qué pasaría si respondieran. Ese archivo se abre muy pronto en Oscurna.",
+  "pausa": 0.5
+ }
+]
