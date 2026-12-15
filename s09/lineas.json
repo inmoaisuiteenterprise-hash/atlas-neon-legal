@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 22.14,
+  "acierto": 0.8,
+  "parecido": 0.918,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.04,
+  "tono_hz": 95,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Let's put the explanations to the test against five facts any answer has to cover. One: the tent was cut from the inside. Two: the group walked away, they didn't run. Three: three people had severe internal injuries with almost no outward marks. Four: the rescuers saw no avalanche debris. Five: they never went back to the tent.",
+  "pausa": 0.9
+ }
+]

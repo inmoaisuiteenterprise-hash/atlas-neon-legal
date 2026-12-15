@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 12.17,
+  "acierto": 1.0,
+  "parecido": 0.915,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.39,
+  "tono_hz": 103,
+  "ganancia_db": 0.0,
+  "lufs": -15.9,
+  "texto": "The snow slab explains leaving through a cut, an orderly retreat with injured people, and the injuries. Its weak point is still number four: no visible debris three weeks later.",
+  "pausa": 0.9
+ }
+]

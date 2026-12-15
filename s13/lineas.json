@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.56,
+  "acierto": 1.0,
+  "parecido": 0.935,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 3.68,
+  "tono_hz": 113,
+  "ganancia_db": 0.0,
+  "lufs": -15.8,
+  "texto": "We know that three suffered severe internal injuries, with almost no outward marks. And we know there was radiation on some of the clothing, without anyone ever proving where it came from.",
+  "pausa": 0.9
+ }
+]

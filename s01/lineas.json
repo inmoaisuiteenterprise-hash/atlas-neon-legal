@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.99,
+  "acierto": 0.97,
+  "parecido": 0.919,
+  "idioma_oido": "en",
+  "prob_idioma": 0.983,
+  "expresividad": 3.75,
+  "tono_hz": 99,
+  "ganancia_db": 0.0,
+  "lufs": -16.2,
+  "texto": "At the foot of the tree are the remains of a small fire. And two of the group: Yuri Doroshenko and Yuri Krivonishchenko. They're dressed far too lightly for that cold.",
+  "pausa": 0.9
+ }
+]

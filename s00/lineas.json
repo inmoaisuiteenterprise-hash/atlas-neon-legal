@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 15.8,
+  "acierto": 1.0,
+  "parecido": 0.915,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.77,
+  "tono_hz": 107,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "But the tent wasn't the strangest part. That came three months later, with the last four. Six of the nine had died of the cold. In the other three, the pathologist described severe internal injuries, comparable to a traffic accident… with almost no outward marks.",
+  "pausa": 0.9
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 12.89,
+  "acierto": 1.0,
+  "parecido": 0.927,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 3.15,
+  "tono_hz": 97,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "The result: a block the size of a large car, falling on people lying on the floor of the tent, could cause severe internal injuries with almost no outward marks. Serious injuries, but not always immediately fatal.",
+  "pausa": 0.9
+ }
+]

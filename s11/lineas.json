@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.6,
+  "acierto": 0.95,
+  "parecido": 0.908,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 4.32,
+  "tono_hz": 109,
+  "ganancia_db": 0.0,
+  "lufs": -15.8,
+  "texto": "A katabatic wind explains the flight, and perhaps the missing debris. But it struggles to explain injuries that severe.",
+  "pausa": 0.9
+ }
+]

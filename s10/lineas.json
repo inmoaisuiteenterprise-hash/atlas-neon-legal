@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.29,
+  "acierto": 1.0,
+  "parecido": 0.916,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 4.04,
+  "tono_hz": 108,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "A military test might explain the flight. But it doesn't explain the internal injuries, and it leaves no paper trail. It fails almost everywhere.",
+  "pausa": 0.9
+ }
+]

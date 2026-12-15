@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.55,
+  "acierto": 1.0,
+  "parecido": 0.922,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.08,
+  "tono_hz": 98,
+  "ganancia_db": 0.0,
+  "lufs": -17.0,
+  "texto": "For Slobodin, the pathologist also noted a head injury that he did not consider fatal.",
+  "pausa": 0.9
+ }
+]

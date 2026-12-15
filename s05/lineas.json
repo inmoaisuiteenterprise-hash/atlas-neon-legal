@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.79,
+  "acierto": 0.97,
+  "parecido": 0.919,
+  "idioma_oido": "en",
+  "prob_idioma": 0.99,
+  "expresividad": 4.34,
+  "tono_hz": 105,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "The forensic reports on these four are what changed the case. Kolevatov died of the cold, like the first five. But in the other three, the pathologist described severe internal injuries.",
+  "pausa": 0.9
+ }
+]

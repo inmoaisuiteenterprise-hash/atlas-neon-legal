@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.46,
+  "acierto": 1.0,
+  "parecido": 0.939,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 4.33,
+  "tono_hz": 96,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "So why were two of them dressed so lightly, in that cold?",
+  "pausa": 0.9
+ }
+]

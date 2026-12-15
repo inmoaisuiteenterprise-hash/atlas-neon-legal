@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 15.24,
+  "acierto": 0.93,
+  "parecido": 0.928,
+  "idioma_oido": "en",
+  "prob_idioma": 0.992,
+  "expresividad": 5.07,
+  "tono_hz": 102,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Another hypothesis points to infrasound: very low-frequency sound, produced by wind passing over the summit, that can cause anxiety. It's an intriguing idea. But it doesn't explain the internal injuries, and no one has shown that it happened that night.",
+  "pausa": 0.9
+ }
+]

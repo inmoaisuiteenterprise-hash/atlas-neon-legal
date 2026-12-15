@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.41,
+  "acierto": 0.95,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 4.1,
+  "tono_hz": 104,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "According to the pathologist, Boris Vozrozhdenny, the force involved was comparable to a traffic accident. And there were hardly any outward marks.",
+  "pausa": 0.9
+ }
+]
