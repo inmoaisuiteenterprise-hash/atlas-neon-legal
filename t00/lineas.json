@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.23,
+  "acierto": 1.0,
+  "parecido": 0.91,
+  "idioma_oido": "es",
+  "prob_idioma": 0.972,
+  "expresividad": 4.33,
+  "tono_hz": 124,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "Nueve montañeros expertos cortaron su propia tienda desde dentro.",
+  "pausa": 0.7
+ }
+]

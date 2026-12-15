@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.64,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "idioma_oido": "es",
+  "prob_idioma": 0.98,
+  "expresividad": 4.61,
+  "tono_hz": 122,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Algunas quedaron en relieve, como pequeños pedestales.",
+  "pausa": 0.7
+ }
+]

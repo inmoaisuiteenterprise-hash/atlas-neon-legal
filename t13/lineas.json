@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.88,
+  "acierto": 1.0,
+  "parecido": 0.88,
+  "idioma_oido": "es",
+  "prob_idioma": 0.985,
+  "expresividad": 2.95,
+  "tono_hz": 125,
+  "ganancia_db": 0.0,
+  "lufs": -16.9,
+  "texto": "La investigación completa está en Oscurna.",
+  "pausa": 0.7
+ }
+]

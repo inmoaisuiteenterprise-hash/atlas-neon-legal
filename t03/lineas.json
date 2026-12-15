@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.56,
+  "acierto": 1.0,
+  "parecido": 0.931,
+  "idioma_oido": "es",
+  "prob_idioma": 0.993,
+  "expresividad": 4.34,
+  "tono_hz": 124,
+  "ganancia_db": 0.0,
+  "lufs": -16.2,
+  "texto": "Fuera, sin refugio, eso es casi imposible de sobrevivir. Y ellos lo sabían mejor que nadie.",
+  "pausa": 0.7
+ }
+]

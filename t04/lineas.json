@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.62,
+  "acierto": 1.0,
+  "parecido": 0.934,
+  "idioma_oido": "es",
+  "prob_idioma": 0.994,
+  "expresividad": 3.14,
+  "tono_hz": 119,
+  "ganancia_db": 0.0,
+  "lufs": -15.7,
+  "texto": "Los rescatadores encontraron sus huellas, conservadas en la nieve endurecida.",
+  "pausa": 0.7
+ }
+]

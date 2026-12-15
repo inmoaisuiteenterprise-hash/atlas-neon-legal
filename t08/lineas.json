@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.97,
+  "acierto": 1.0,
+  "parecido": 0.93,
+  "idioma_oido": "es",
+  "prob_idioma": 0.99,
+  "expresividad": 3.88,
+  "tono_hz": 122,
+  "ganancia_db": 0.0,
+  "lufs": -16.1,
+  "texto": "Caminan así un kilómetro y medio, ladera abajo, hasta el borde del bosque.",
+  "pausa": 0.7
+ }
+]

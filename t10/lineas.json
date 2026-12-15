@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.77,
+  "acierto": 1.0,
+  "parecido": 0.926,
+  "idioma_oido": "es",
+  "prob_idioma": 0.972,
+  "expresividad": 3.97,
+  "tono_hz": 119,
+  "ganancia_db": 0.0,
+  "lufs": -16.8,
+  "texto": "Meses después, tres de ellos aparecieron con lesiones como las de un accidente de coche… casi sin heridas por fuera.",
+  "pausa": 0.7
+ }
+]

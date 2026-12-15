@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.82,
+  "acierto": 1.0,
+  "parecido": 0.925,
+  "idioma_oido": "es",
+  "prob_idioma": 0.981,
+  "expresividad": 4.06,
+  "tono_hz": 127,
+  "ganancia_db": 0.0,
+  "lufs": -15.3,
+  "texto": "¿Qué los obligó a abandonar su único refugio, en mitad de la noche?",
+  "pausa": 0.7
+ }
+]

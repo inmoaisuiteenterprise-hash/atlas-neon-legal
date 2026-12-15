@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.62,
+  "acierto": 1.0,
+  "parecido": 0.958,
+  "idioma_oido": "es",
+  "prob_idioma": 0.991,
+  "expresividad": 3.84,
+  "tono_hz": 127,
+  "ganancia_db": 0.0,
+  "lufs": -15.8,
+  "texto": "Dejaron dentro las botas, los abrigos y la comida. Y salieron a la nieve casi descalzos.",
+  "pausa": 0.7
+ }
+]

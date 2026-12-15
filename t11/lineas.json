@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.77,
+  "acierto": 1.0,
+  "parecido": 0.923,
+  "idioma_oido": "es",
+  "prob_idioma": 0.991,
+  "expresividad": 3.0,
+  "tono_hz": 119,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "Y el expediente soviético se cerró hablando de una fuerza natural irresistible.",
+  "pausa": 0.7
+ }
+]

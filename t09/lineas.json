@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.89,
+  "acierto": 1.0,
+  "parecido": 0.936,
+  "idioma_oido": "es",
+  "prob_idioma": 0.996,
+  "expresividad": 3.86,
+  "tono_hz": 120,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Si algo los hubiera aterrorizado, se habrían dispersado. Pero caminaron.",
+  "pausa": 0.7
+ }
+]

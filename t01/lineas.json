@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.33,
+  "acierto": 0.71,
+  "parecido": 0.946,
+  "idioma_oido": "es",
+  "prob_idioma": 0.987,
+  "expresividad": 4.38,
+  "tono_hz": 127,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "Norte de los Urales, febrero de mil novecientos cincuenta y nueve. Era de noche, y hacía unos veinticinco grados bajo cero.",
+  "pausa": 0.7
+ }
+]
