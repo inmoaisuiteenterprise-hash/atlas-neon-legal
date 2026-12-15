@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.22,
+  "acierto": 1.0,
+  "parecido": 0.881,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.8,
+  "tono_hz": 95,
+  "ganancia_db": 0.0,
+  "lufs": -16.6,
+  "texto": "Some stood out in relief, like little pedestals.",
+  "pausa": 0.7
+ }
+]

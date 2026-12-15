@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.26,
+  "acierto": 1.0,
+  "parecido": 0.894,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 4.85,
+  "tono_hz": 108,
+  "ganancia_db": 0.0,
+  "lufs": -15.9,
+  "texto": "If something had terrified them, they would have scattered. But they walked.",
+  "pausa": 0.7
+ }
+]

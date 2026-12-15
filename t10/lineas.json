@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.99,
+  "acierto": 1.0,
+  "parecido": 0.92,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.68,
+  "tono_hz": 94,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "Months later, three of them were found with injuries like those from a car crash… with almost no external wounds.",
+  "pausa": 0.7
+ }
+]

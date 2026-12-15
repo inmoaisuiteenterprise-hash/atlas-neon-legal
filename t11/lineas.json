@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.25,
+  "acierto": 1.0,
+  "parecido": 0.93,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.06,
+  "tono_hz": 104,
+  "ganancia_db": 0.0,
+  "lufs": -16.1,
+  "texto": "And the Soviet case file was closed citing an overwhelming force of nature.",
+  "pausa": 0.7
+ }
+]

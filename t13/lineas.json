@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.33,
+  "acierto": 1.0,
+  "parecido": 0.906,
+  "idioma_oido": "en",
+  "prob_idioma": 0.987,
+  "expresividad": 5.18,
+  "tono_hz": 104,
+  "ganancia_db": 1.4,
+  "lufs": -16.0,
+  "texto": "The full investigation is on Obscurna.",
+  "pausa": 0.7
+ }
+]

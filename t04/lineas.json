@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.09,
+  "acierto": 1.0,
+  "parecido": 0.899,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.03,
+  "tono_hz": 99,
+  "ganancia_db": 0.0,
+  "lufs": -15.8,
+  "texto": "The rescuers found their footprints, preserved in the hardened snow.",
+  "pausa": 0.7
+ }
+]

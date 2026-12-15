@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.58,
+  "acierto": 0.94,
+  "parecido": 0.905,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 3.73,
+  "tono_hz": 100,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "They walk like that for a kilometre and a half, down to the edge of the forest.",
+  "pausa": 0.7
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.26,
+  "acierto": 1.0,
+  "parecido": 0.898,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 3.7,
+  "tono_hz": 113,
+  "ganancia_db": 0.0,
+  "lufs": -16.2,
+  "texto": "Nine experienced hikers cut their way out of their own tent.",
+  "pausa": 0.7
+ }
+]

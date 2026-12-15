@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.91,
+  "acierto": 1.0,
+  "parecido": 0.933,
+  "idioma_oido": "en",
+  "prob_idioma": 0.996,
+  "expresividad": 3.61,
+  "tono_hz": 107,
+  "ganancia_db": 0.0,
+  "lufs": -15.6,
+  "texto": "Out there, without shelter, that is almost impossible to survive. And they knew it better than anyone.",
+  "pausa": 0.7
+ }
+]

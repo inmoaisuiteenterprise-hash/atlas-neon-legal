@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.57,
+  "acierto": 0.79,
+  "parecido": 0.926,
+  "idioma_oido": "en",
+  "prob_idioma": 0.991,
+  "expresividad": 3.5,
+  "tono_hz": 104,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "The northern Urals, February nineteen fifty-nine. It was night, and around twenty-five below zero.",
+  "pausa": 0.7
+ }
+]

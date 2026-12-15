@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.14,
+  "acierto": 0.7,
+  "parecido": 0.877,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 3.73,
+  "tono_hz": 111,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "Bare feet. Socks. A single boot.",
+  "pausa": 0.7
+ }
+]

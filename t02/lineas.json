@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.89,
+  "acierto": 1.0,
+  "parecido": 0.928,
+  "idioma_oido": "en",
+  "prob_idioma": 0.988,
+  "expresividad": 3.58,
+  "tono_hz": 92,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "They left their boots, their coats and their food inside. And they walked out into the snow almost barefoot.",
+  "pausa": 0.7
+ }
+]
