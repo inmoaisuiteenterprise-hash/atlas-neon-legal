@@ -1,0 +1,53 @@
+{
+ "variante": {
+  "id": "en_dinamica",
+  "lang": "en",
+  "ref": "ref_obscurna_en_b.wav",
+  "lineas": [
+   "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+   "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+   "Outside, footprints led downhill. Socks. Bare feet. A single boot.",
+   "Three of them had severe internal injuries… with almost no external marks. The examiner compared the force to a car crash.",
+   "So what made nine people leave the only shelter they had?"
+  ],
+  "animo": [
+   "tension",
+   "contexto",
+   "tension",
+   "revelacion",
+   "calma"
+  ]
+ },
+ "lineas": [
+  {
+   "i": 0,
+   "texto": "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+   "dur": 7.76,
+   "oido": "Nine experienced hikers cut open their own tent from the inside and walked out into the  snow, barely dressed."
+  },
+  {
+   "i": 1,
+   "texto": "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+   "dur": 9.56,
+   "oido": "February, 1959, the Northern Euro Mountains, a group of students led by Igor Dyatlov pitched  their tent on a bare open slope."
+  },
+  {
+   "i": 2,
+   "texto": "Outside, footprints led downhill. Socks. Bare feet. A single boot.",
+   "dur": 7.04,
+   "oido": "Outside, footprints led downhill, socks, bare feet, a single boot."
+  },
+  {
+   "i": 3,
+   "texto": "Three of them had severe internal injuries… with almost no external marks. The examiner compared the force to a car crash.",
+   "dur": 8.08,
+   "oido": "Three of them had severe internal injuries, with almost no external marks.  The examiner compared the force to a car crash."
+  },
+  {
+   "i": 4,
+   "texto": "So what made nine people leave the only shelter they had?",
+   "dur": 2.64,
+   "oido": "So what made nine people leave the only shelter they had?"
+  }
+ ]
+}

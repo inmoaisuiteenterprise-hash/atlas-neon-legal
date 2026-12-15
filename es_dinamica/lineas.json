@@ -1,0 +1,53 @@
+{
+ "variante": {
+  "id": "es_dinamica",
+  "lang": "es",
+  "ref": "ref_vox4_l2.wav",
+  "lineas": [
+   "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+   "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+   "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota.",
+   "Tres de ellos tienen lesiones internas graves… casi sin marcas externas. El forense comparó la fuerza con la de un accidente de tráfico.",
+   "Entonces, ¿qué hizo que nueve personas abandonaran el único refugio que tenían?"
+  ],
+  "animo": [
+   "tension",
+   "contexto",
+   "tension",
+   "revelacion",
+   "calma"
+  ]
+ },
+ "lineas": [
+  {
+   "i": 0,
+   "texto": "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+   "dur": 8.64,
+   "oido": "Nueve montañeros expertos rejaron su propia tienda desde dentro y salieron a la nieve casi sin ropa."
+  },
+  {
+   "i": 1,
+   "texto": "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+   "dur": 10.88,
+   "oido": "Febrero de 1959, Norte de los Urales, un grupo de estudiantes dirigido por Igor Dyatlov  monta su tienda en una ladera abierta, sin árboles."
+  },
+  {
+   "i": 2,
+   "texto": "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota.",
+   "dur": 7.52,
+   "oido": "Fuera, unas huesas bajan por la ladera, calcetines, pies descalzos, una sola bota."
+  },
+  {
+   "i": 3,
+   "texto": "Tres de ellos tienen lesiones internas graves… casi sin marcas externas. El forense comparó la fuerza con la de un accidente de tráfico.",
+   "dur": 10.72,
+   "oido": "Tres de ellos tienen lesiones internas graves, casi sin marcas externas.  El forense comparó la fuerza con la de un accidente de tráfico."
+  },
+  {
+   "i": 4,
+   "texto": "Entonces, ¿qué hizo que nueve personas abandonaran el único refugio que tenían?",
+   "dur": 5.96,
+   "oido": "Entonces, ¿qué hizo que nueve personas abandonaran el único refugio que tenían?"
+  }
+ ]
+}
