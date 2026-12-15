@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.75,
+  "acierto": 1.0,
+  "parecido": 0.928,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 4.62,
+  "tono_hz": 98,
+  "ganancia_db": 0.0,
+  "lufs": -16.0,
+  "texto": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside.",
+  "pausa": 0.5
+ }
+]

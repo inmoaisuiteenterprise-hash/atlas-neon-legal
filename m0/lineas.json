@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 15.07,
+  "acierto": 0.92,
+  "parecido": 0.932,
+  "idioma_oido": "en",
+  "prob_idioma": 0.988,
+  "expresividad": 4.05,
+  "tono_hz": 98,
+  "ganancia_db": 0.0,
+  "lufs": -16.2,
+  "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains. A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+  "pausa": 0.5
+ }
+]

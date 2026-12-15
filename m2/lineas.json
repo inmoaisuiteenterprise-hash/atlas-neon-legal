@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.24,
+  "acierto": 1.0,
+  "parecido": 0.853,
+  "idioma_oido": "en",
+  "prob_idioma": 0.989,
+  "expresividad": 3.91,
+  "tono_hz": 106,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "The backpacks are still there. The food. Their boots…",
+  "pausa": 0.5
+ }
+]

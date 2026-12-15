@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.23,
+  "acierto": 1.0,
+  "parecido": 0.937,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 3.94,
+  "tono_hz": 100,
+  "ganancia_db": 0.0,
+  "lufs": -16.1,
+  "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+  "pausa": 0.5
+ }
+]
