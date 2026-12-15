@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.45,
+  "acierto": 1.0,
+  "parecido": 0.903,
+  "idioma_oido": "es",
+  "prob_idioma": 0.984,
+  "expresividad": 3.68,
+  "tono_hz": 103,
+  "ganancia_db": 1.1,
+  "lufs": -16.0,
+  "texto": "Están las mochilas. La comida. Las botas…",
+  "pausa": 0.5
+ }
+]
