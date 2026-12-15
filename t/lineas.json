@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.22,
+  "acierto": 1.0,
+  "parecido": 0.782,
+  "idioma_oido": "en",
+  "prob_idioma": 0.993,
+  "expresividad": 3.08,
+  "tono_hz": 98,
+  "ganancia_db": 1.7,
+  "lufs": -16.0,
+  "texto": "The full investigation is on Obscurna.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 2.92,
+  "b": 8.1,
+  "acierto": 1.0,
+  "parecido": 0.843,
+  "idioma_oido": "en",
+  "prob_idioma": 0.999,
+  "expresividad": 3.95,
+  "tono_hz": 104,
+  "ganancia_db": 0.0,
+  "lufs": -15.9,
+  "texto": "So what made nine people leave the only shelter they had? The full investigation is on Obscurna.",
+  "pausa": 0.7
+ }
+]
