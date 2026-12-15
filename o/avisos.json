@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.829,
+  "texto": "Para comprobar si esa placa podía causar esas lesiones, Gom usó una simulación d"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.814,
+  "texto": "El resultado: un bloque del tamaño de un coche grande, cayendo sobre personas tu"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.8,
+  "parecido": 0.787,
+  "texto": "Y eso encaja con varias cosas: que salieran a toda prisa, cortando la lona. Que "
+ },
+ {
+  "i": 3,
+  "desv_st": 1.0,
+  "parecido": 0.814,
+  "texto": "Es una explicación seria. Y tiene un mérito que pocas tienen: no necesita nada e"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.827,
+  "texto": "Los rescatadores no vieron señales de avalancha. Los autores responden que el vi"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.4,
+  "parecido": 0.802,
+  "texto": "La pendiente media es de unos veinte grados. Ellos midieron, con un dron, escalo"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.2,
+  "parecido": 0.799,
+  "texto": "Y aun así, Púzrin lo resumió con una honestidad poco habitual: la verdad es que "
+ }
+]

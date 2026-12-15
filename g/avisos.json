@@ -1,0 +1,38 @@
+[
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.818,
+  "texto": "El veinte de febrero, el instituto organiza una búsqueda: primero estudiantes y "
+ },
+ {
+  "i": 2,
+  "desv_st": 0.1,
+  "parecido": 0.804,
+  "texto": "El veinticinco, el grupo del estudiante Borís Slobtsóv encuentra un rastro de es"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.1,
+  "parecido": 0.813,
+  "texto": "Sharávin lo contó así: estaba medio derribada, cubierta de nieve y vacía. Dentro"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.7,
+  "parecido": 0.854,
+  "texto": "Cerca de la tienda, los rescatadores encuentran huellas de ocho o nueve personas"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.1,
+  "parecido": 0.818,
+  "texto": "Bajan en dirección al bosque. Y según los testigos, no son huellas de una carrer"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.1,
+  "parecido": 0.76,
+  "texto": "Unos quinientos metros más abajo, desaparecen bajo la nieve."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.829,
+  "texto": "Así que separemos lo que sabemos de lo que suponemos. Sabemos que el grupo montó"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.826,
+  "texto": "Sabemos que tres sufrieron lesiones internas graves, casi sin marcas externas. Y"
+ },
+ {
+  "i": 2,
+  "desv_st": 5.1,
+  "parecido": 0.888,
+  "texto": "Lo que no sabemos es el momento exacto en que se produjeron esas lesiones. Ni qu"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.3,
+  "parecido": 0.82,
+  "texto": "La hipótesis de la placa de nieve explica más hechos que ninguna otra, y con men"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.806,
+  "texto": "Pero «la mejor explicación» no es lo mismo que «lo que pasó». Y en este caso, na"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.6,
+  "parecido": 0.812,
+  "texto": "Quizá eso es lo más inquietante de esta historia. No que haya algo imposible en "
+ },
+ {
+  "i": 6,
+  "desv_st": 0.2,
+  "parecido": 0.814,
+  "texto": "Iúri Iúdin, el que se volvió, pasó el resto de su vida haciéndose las mismas pre"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.0,
+  "parecido": 0.794,
+  "texto": "Ígor, Zinaída, Liudmíla, Iúri, Alexander, Iúri, Rustem, Nikolái y Semión. La mon"
+ }
+]

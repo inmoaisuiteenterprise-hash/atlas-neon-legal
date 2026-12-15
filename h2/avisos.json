@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.844,
+  "texto": "Los informes forenses de los cinco primeros se firman en marzo, por el forense B"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.798,
+  "texto": "En Slobodín, el forense anotó además una lesión en la cabeza que no consideró mo"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.3,
+  "parecido": 0.778,
+  "texto": "Ahora bien: ¿por qué dos de ellos iban tan poco abrigados, a esa temperatura?"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.1,
+  "parecido": 0.805,
+  "texto": "Hay dos explicaciones compatibles. La primera es médica: en la fase final de la "
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.812,
+  "texto": "La segunda es más sencilla, y la veremos enseguida: parte de su ropa la tenían o"
+ }
+]

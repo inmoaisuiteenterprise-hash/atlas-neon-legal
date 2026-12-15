@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.814,
+  "texto": "Sobre la lona de la tienda, Slobtsóv encuentra una linterna. La enciende: funcio"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.803,
+  "texto": "Dentro, el inventario es casi normal. Las mochilas, nueve pares de botas, chaque"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.806,
+  "texto": "El informe de la búsqueda añade un dato técnico: la tienda está montada en una p"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.0,
+  "parecido": 0.807,
+  "texto": "Es decir: no hay desorden de pelea, ni señales de robo. Hay una tienda montada c"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.2,
+  "parecido": 0.808,
+  "texto": "Y en esas fotos no hay nada fuera de lo normal: caras cansadas, bosque, nieve, u"
+ }
+]

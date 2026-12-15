@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.827,
+  "texto": "Hay un detalle más, y es el que alimentó buena parte de las teorías posteriores."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.797,
+  "texto": "Encontró contaminación por radiación beta en algunas prendas. El valor más alto,"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.1,
+  "parecido": 0.823,
+  "texto": "Recuerde dónde había trabajado Krivoníshenko. Y que entre los cuatro del barranc"
+ },
+ {
+  "i": 3,
+  "desv_st": 1.0,
+  "parecido": 0.789,
+  "texto": "Una prenda contaminada en una planta nuclear puede explicar ese resultado. Pero "
+ },
+ {
+  "i": 5,
+  "desv_st": 0.0,
+  "parecido": 0.82,
+  "texto": "En mil novecientos noventa, ya jubilado, Ivánov contó en un artículo que sus sup"
+ }
+]

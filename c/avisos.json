@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.821,
+  "texto": "Zinaída Kolmogórova, veintidós años, estudiante de radio. En su diario se nota q"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.808,
+  "texto": "Iúri Doróshenko, veintiuno. Alexander Kolevátov, veinticuatro, estudiante de fís"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.8,
+  "parecido": 0.823,
+  "texto": "Iúri Krivoníshenko, veintitrés, ingeniero en Cheliábinsk cuarenta, una planta nu"
+ },
+ {
+  "i": 3,
+  "desv_st": 1.3,
+  "parecido": 0.828,
+  "texto": "Rustem Slobodín, veintitrés, ingeniero. Nikolái Tibó-Briñól, veintitrés, hijo de"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.2,
+  "parecido": 0.788,
+  "texto": "Iúri Iúdin, veintiuno, estudiante de economía. Y un desconocido: Semión Zolotari"
+ },
+ {
+  "i": 5,
+  "desv_st": 1.0,
+  "parecido": 0.795,
+  "texto": "Ocho hombres y dos mujeres. No son aficionados: casi todos tienen experiencia en"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.4,
+  "parecido": 0.832,
+  "texto": "Y antes de salir, Diátlov se compromete a algo muy concreto: enviar un telegrama"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.1,
+  "parecido": 0.792,
+  "texto": "Ese telegrama nunca se envió."
+ }
+]

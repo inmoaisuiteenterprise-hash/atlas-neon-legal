@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.829,
+  "texto": "Veintitrés de enero. Esa noche, el grupo sube a un tren en Sverdlóvsk. Reciben s"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.809,
+  "texto": "Los diarios que escribieron durante el viaje se conservan. Y lo que se lee en el"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.8,
+  "parecido": 0.759,
+  "texto": "El veinticinco llegan a Ívdel. Al día siguiente, un camión los lleva a Vishái. D"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.1,
+  "parecido": 0.849,
+  "texto": "El veintiocho de enero ocurre lo primero que nadie había previsto. Iúri Iúdin no"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.7,
+  "parecido": 0.811,
+  "texto": "Hay una foto de esa despedida: Liudmíla Dubínina lo abraza, Diátlov mira a un la"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.5,
+  "parecido": 0.787,
+  "texto": "Iúdin volverá a casa. Será el único de los diez que lo haga."
+ }
+]

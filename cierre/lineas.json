@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 12.17,
+  "acierto": 0.74,
+  "parecido": 0.86,
+  "idioma_oido": "es",
+  "prob_idioma": 0.999,
+  "expresividad": 2.5,
+  "tono_hz": 110,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "El próximo expediente nos lleva al Ártico, en mil ochocientos noventa y siete. Tres hombres, un globo de hidrógeno… y unas fotografías que esperaron treinta y tres años a ser reveladas.",
+  "pausa": 0.5
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.828,
+  "texto": "Esa noche escribieron algo más. No un diario: un periódico de broma, a mano. Lo "
+ },
+ {
+  "i": 1,
+  "desv_st": 1.1,
+  "parecido": 0.803,
+  "texto": "Anuncia, por ejemplo, un nuevo récord mundial: montar la estufa en una hora, dos"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.1,
+  "parecido": 0.816,
+  "texto": "No hay en él ningún indicio de miedo. Al contrario. Y aun así, unas horas más ta"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.8,
+  "parecido": 0.785,
+  "texto": "La pregunta es por qué."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.2,
+  "parecido": 0.829,
+  "texto": "Para acercarnos a una respuesta no basta con las teorías. Hay que mirar exactame"
+ }
+]

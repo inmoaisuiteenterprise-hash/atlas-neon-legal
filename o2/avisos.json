@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.847,
+  "texto": "Pongamos a prueba las explicaciones con cinco hechos que cualquier respuesta deb"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.806,
+  "texto": "Una prueba militar explica la huida, quizá. Pero no explica las lesiones interna"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.3,
+  "parecido": 0.797,
+  "texto": "Un viento catabático explica la huida y quizá la falta de restos. Pero le cuesta"
+ },
+ {
+  "i": 3,
+  "desv_st": 1.0,
+  "parecido": 0.796,
+  "texto": "Y el quinto, el más humano, lo explican casi todas: de noche, con viento y nieve"
+ },
+ {
+  "i": 4,
+  "desv_st": 1.4,
+  "parecido": 0.809,
+  "texto": "Ninguna hipótesis cubre los cinco puntos sin dejar dudas. Una cubre más que las "
+ }
+]

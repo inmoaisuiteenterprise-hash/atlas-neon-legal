@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 11.84,
+  "acierto": 0.79,
+  "parecido": 0.832,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 2.78,
+  "tono_hz": 98,
+  "ganancia_db": 1.1,
+  "lufs": -16.0,
+  "texto": "El veintiocho de mayo de mil novecientos cincuenta y nueve, Ivánov cierra el caso. Su resolución dice que la causa de la muerte fue una fuerza elemental que los excursionistas no pudieron superar.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 12.34,
+  "b": 32.3,
+  "acierto": 1.0,
+  "parecido": 0.842,
+  "idioma_oido": "es",
+  "prob_idioma": 0.995,
+  "expresividad": 2.03,
+  "tono_hz": 92,
+  "ganancia_db": 1.3,
+  "lufs": -16.0,
+  "texto": "No hay culpables. El expediente se archiva como reservado, y durante unos años se restringe el acceso a la zona. La frase es extraña, pero conviene leerla con cuidado. No habla de nada sobrenatural. Dice, en el lenguaje burocrático de la época, que lo que ocurrió fue natural… y que no sabían qué.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 32.8,
+  "b": 50.26,
+  "acierto": 0.98,
+  "parecido": 0.818,
+  "idioma_oido": "es",
+  "prob_idioma": 0.996,
+  "expresividad": 2.55,
+  "tono_hz": 86,
+  "ganancia_db": 1.6,
+  "lufs": -16.0,
+  "texto": "Ese vacío es el que se llenó durante décadas. Cuando a partir de los años noventa empezaron a publicarse los documentos, el caso se convirtió en una leyenda. Hubo de todo: pruebas de armas secretas, explosiones, ataques de animales, ultrasonidos, extraterrestres.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 50.76,
+  "b": 62.17,
+  "acierto": 1.0,
+  "parecido": 0.835,
+  "idioma_oido": "es",
+  "prob_idioma": 0.998,
+  "expresividad": 2.6,
+  "tono_hz": 90,
+  "ganancia_db": 0.0,
+  "lufs": -17.0,
+  "texto": "Hoy se cuentan decenas de hipótesis. Pero no todas tienen el mismo peso. Y la pregunta no es solo si algo pudo ocurrir… sino si las pruebas permiten afirmar que ocurrió.",
+  "pausa": 0.5
+ }
+]

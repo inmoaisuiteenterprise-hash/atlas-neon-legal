@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.832,
+  "texto": "El veintiocho de mayo de mil novecientos cincuenta y nueve, Ivánov cierra el cas"
+ },
+ {
+  "i": 1,
+  "desv_st": 0.1,
+  "parecido": 0.842,
+  "texto": "No hay culpables. El expediente se archiva como reservado, y durante unos años s"
+ },
+ {
+  "i": 2,
+  "desv_st": 1.0,
+  "parecido": 0.818,
+  "texto": "Ese vacío es el que se llenó durante décadas. Cuando a partir de los años novent"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.2,
+  "parecido": 0.835,
+  "texto": "Hoy se cuentan decenas de hipótesis. Pero no todas tienen el mismo peso. Y la pr"
+ }
+]

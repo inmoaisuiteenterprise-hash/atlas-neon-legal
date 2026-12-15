@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 19.59,
+  "acierto": 0.88,
+  "parecido": 0.811,
+  "idioma_oido": "es",
+  "prob_idioma": 0.996,
+  "expresividad": 2.49,
+  "tono_hz": 92,
+  "ganancia_db": 1.3,
+  "lufs": -16.0,
+  "texto": "No todos los que han estudiado el caso aceptan esta idea. Vladislav Karélin, aquel buscador de mil novecientos cincuenta y nueve, nunca creyó en la avalancha. Otros críticos recuerdan que la pendiente es suave y que, en más de un centenar de expediciones posteriores, casi nadie había descrito allí avalanchas.",
+  "pausa": 0.5
+ },
+ {
+  "i": 1,
+  "a": 20.09,
+  "b": 39.9,
+  "acierto": 0.92,
+  "parecido": 0.834,
+  "idioma_oido": "es",
+  "prob_idioma": 0.996,
+  "expresividad": 2.86,
+  "tono_hz": 92,
+  "ganancia_db": 1.3,
+  "lufs": -16.0,
+  "texto": "Y en dos mil diecinueve, una expedición sueco-rusa repitió la ruta en invierno. Uno de sus miembros, el arqueólogo Richard Holmgren, defiende otra explicación natural: vientos catabáticos, el aire helado que cae ladera abajo con mucha fuerza, capaces por sí solos de destrozar la tienda y empujar al grupo a huir.",
+  "pausa": 0.5
+ },
+ {
+  "i": 2,
+  "a": 40.4,
+  "b": 60.16,
+  "acierto": 0.88,
+  "parecido": 0.806,
+  "idioma_oido": "es",
+  "prob_idioma": 0.998,
+  "expresividad": 2.46,
+  "tono_hz": 89,
+  "ganancia_db": 1.3,
+  "lufs": -16.0,
+  "texto": "Es decir: el debate actual ya no es entre lo natural y lo misterioso. Es entre distintas explicaciones naturales. La propia fiscalía, al reabrir el caso, llegó a contar setenta y cinco versiones distintas. Y redujo las serias a tres: una avalancha, una placa de nieve o un viento huracanado.",
+  "pausa": 0.5
+ },
+ {
+  "i": 3,
+  "a": 60.66,
+  "b": 73.18,
+  "acierto": 0.97,
+  "parecido": 0.816,
+  "idioma_oido": "es",
+  "prob_idioma": 0.99,
+  "expresividad": 2.48,
+  "tono_hz": 90,
+  "ganancia_db": 0.0,
+  "lufs": -16.8,
+  "texto": "En su rueda de prensa, Kuriákov dijo algo más. Que fue una lucha heroica. Que no hubo pánico. Y que, en esas circunstancias, no tenían ninguna posibilidad de salvarse.",
+  "pausa": 0.5
+ }
+]
