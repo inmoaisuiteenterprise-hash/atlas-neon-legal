@@ -1,0 +1,68 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Semanas después, los rescatadores la encuentran medio enterrada. Dentro siguen sus mochilas. Su comida. Sus botas.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Ocho o nueve personas, caminando, no corriendo, hacia el bosque, a kilómetro y medio.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "A dos los encuentran junto a una pequeña hoguera, bajo un cedro. A otros tres, en la ladera… como si hubieran intentado volver a la tienda.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "En mayo, la nieve se funde. Los últimos cuatro están en un barranco.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Tres de ellos tienen lesiones internas graves… casi sin marcas externas. El forense comparó la fuerza con la de un accidente de tráfico.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "La investigación soviética cerró el caso con una sola frase: una fuerza natural irresistible.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Sesenta años después, dos científicos suizos propusieron una respuesta. Y hasta uno de ellos lo admitió: nadie sabe realmente lo que pasó esa noche.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Entonces, ¿qué hizo que nueve personas abandonaran el único refugio que tenían?",
+   "pausa": 0.7
+  },
+  {
+   "texto": "La investigación completa está en Oscurna.",
+   "pausa": 0.7
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}
