@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 16.4,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains. A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 17.1,
+  "b": 25.03,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside.",
+  "pausa": 0.7
+ },
+ {
+  "i": 2,
+  "a": 25.73,
+  "b": 29.77,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "The backpacks are still there. The food. Their boots…",
+  "pausa": 0.7
+ },
+ {
+  "i": 3,
+  "a": 30.47,
+  "b": 42.55,
+  "acierto": 0.96,
+  "parecido": 0,
+  "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+  "pausa": 0.7
+ }
+]

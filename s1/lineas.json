@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 15.97,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 16.67,
+  "b": 23.64,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+  "pausa": 0.7
+ },
+ {
+  "i": 2,
+  "a": 24.34,
+  "b": 28.39,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Están las mochilas. La comida. Las botas…",
+  "pausa": 0.7
+ },
+ {
+  "i": 3,
+  "a": 29.09,
+  "b": 42.01,
+  "acierto": 0.91,
+  "parecido": 0,
+  "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una experta forense del laboratorio de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+  "pausa": 0.7
+ }
+]
