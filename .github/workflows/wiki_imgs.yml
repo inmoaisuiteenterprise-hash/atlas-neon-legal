@@ -18,23 +18,28 @@ jobs:
           import json, os, urllib.request, urllib.parse, time, re
           Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/wiki/pedido.json"))
           UA = {"User-Agent": "AtlasNeonDocBot/1.0 (github.com/inmoaisuiteenterprise-hash/atlas-neon-legal)"}
+          def get(u):
+              for k in range(8):
+                  try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+                  except Exception as e:
+                      print("reintento", k, str(e)[:80], flush=True); time.sleep(20 * (k + 1))
+              raise RuntimeError("sin respuesta " + u)
           def js(lang, p):
-              u = f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(dict(p, format="json"))
-              return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read())
+              return json.loads(get(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(dict(p, format="json"))))
           out = []
           for lang, title in Q["paginas"]:
               r = js(lang, dict(action="query", titles=title, prop="images", imlimit=500, redirects=1))
               ims = [i["title"] for p in r["query"]["pages"].values() for i in p.get("images", [])]
               for t in ims:
                   if not re.search(r"\.(jpe?g|png)$", t, re.I): continue
-                  time.sleep(1)
+                  time.sleep(3)
                   ii = js(lang, dict(action="query", titles=t, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=Q.get("ancho", 1600)))
                   for p in ii["query"]["pages"].values():
                       for x in p.get("imageinfo", []):
                           em = x.get("extmetadata", {}); g = lambda k: re.sub("<[^>]+>", "", em.get(k, {}).get("value", ""))[:400]
                           n = f"{lang}_{len(out):03d}.jpg"; url = x.get("thumburl") or x["url"]
                           try:
-                              data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read(); open("img/" + n, "wb").write(data)
+                              data = get(url); open("img/" + n, "wb").write(data)
                           except Exception as e: n = None; print("fallo", t, e)
                           out.append(dict(archivo=n, titulo=t, wiki=lang, pagina=title, url=x.get("descriptionurl"), licencia=g("LicenseShortName"), autor=g("Artist"), fecha=g("DateTimeOriginal"), desc=g("ImageDescription"), uso=g("UsageTerms"), w=x.get("width"), h=x.get("height")))
                           print(n, t, out[-1]["licencia"])
