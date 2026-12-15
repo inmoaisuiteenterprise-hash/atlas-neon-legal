@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.97,
+  "acierto": 0.96,
+  "parecido": 0.834,
+  "idioma_oido": "es",
+  "prob_idioma": 0.999,
+  "expresividad": 2.46,
+  "tono_hz": 90,
+  "ganancia_db": 2.0,
+  "lufs": -15.9,
+  "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una experta forense del laboratorio de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+  "pausa": 0.5
+ }
+]

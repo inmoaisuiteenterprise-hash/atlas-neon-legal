@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.28,
+  "acierto": 1.0,
+  "parecido": 0.791,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 2.72,
+  "tono_hz": 82,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+  "pausa": 0.5
+ }
+]
