@@ -1,0 +1,44 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "El caso lo abre el fiscal de Ívdel, Vasili Tempálov, el mismo veintiséis de febrero. Poco después lo asume Lev Ivánov, fiscal criminalista de la región.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La primera sospecha recae sobre los mánsi. La montaña estaba en su territorio, y alguien habló de lugares sagrados. Se interroga a varios cazadores.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pero la sospecha no se sostiene: no hay huellas de otras personas ni señales de lucha. Los propios mánsi ayudaron en la búsqueda.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Se examina la lona. El dieciséis de abril, la experta forense Genrietta Chúrkina firma su informe: tres de los desgarros son cortes hechos con un cuchillo… desde el interior.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Es decir: no los atacó alguien desde fuera para entrar. Salieron ellos, abriendo su propia tienda, sin tiempo, o sin posibilidad, de usar la entrada.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y entonces llega mayo.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

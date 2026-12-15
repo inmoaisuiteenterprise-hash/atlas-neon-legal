@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Sverdlóvsk, invierno de mil novecientos cincuenta y nueve. Hoy esta ciudad se llama Ekaterimburgo. En el Instituto Politécnico de los Urales, el club de excursionismo es casi una segunda facultad. Sus miembros planean rutas durante meses, se examinan entre ellos y suman categorías, como en un escalafón deportivo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La más alta es la tercera. Y para conseguirla en invierno hay que recorrer cientos de kilómetros por zonas deshabitadas, con todo el equipo a la espalda.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y sin embargo, en esta ruta, la experiencia no iba a ser suficiente.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Eso es lo que planea Ígor Diátlov. Tiene veintitrés años, estudia ingeniería de radio y ha dirigido ya otras travesías. Sus compañeros lo describen como metódico, exigente, alguien que no improvisa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Su objetivo es el monte Otortén, en la frontera entre Sverdlóvsk y la república de Komi. Unos trescientos kilómetros en pleno invierno, casi todos por zonas sin un solo pueblo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El ocho de enero, la comisión de rutas de la ciudad aprueba el grupo. Son diez.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Diez. Pero a la montaña solo llegarían nueve.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

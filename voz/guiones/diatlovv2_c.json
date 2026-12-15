@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Zinaída Kolmogórova, veintidós años, estudiante de radio. En su diario se nota que es la que anima al grupo. Liudmíla Dubínina, veinte años, estudiante de economía, la más joven. Ya había sobrevivido a otras rutas difíciles.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Iúri Doróshenko, veintiuno. Alexander Kolevátov, veinticuatro, estudiante de física, que antes había trabajado en un instituto secreto de Moscú.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Iúri Krivoníshenko, veintitrés, ingeniero en Cheliábinsk cuarenta, una planta nuclear secreta donde en mil novecientos cincuenta y siete se produjo un grave accidente radiactivo. Él estuvo allí. Volveremos a este detalle.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Rustem Slobodín, veintitrés, ingeniero. Nikolái Tibó-Briñól, veintitrés, hijo de un ingeniero de origen francés que pasó años en un campo de trabajo. El bromista del grupo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Iúri Iúdin, veintiuno, estudiante de economía. Y un desconocido: Semión Zolotarióv, treinta y siete años, instructor de turismo, veterano de la Segunda Guerra Mundial. Nadie en el grupo lo conocía antes de este viaje.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ocho hombres y dos mujeres. No son aficionados: casi todos tienen experiencia en rutas de alta montaña y en marchas de invierno.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y antes de salir, Diátlov se compromete a algo muy concreto: enviar un telegrama al club desde Vishái, la última aldea habitada, en cuanto vuelvan. El plazo es el doce de febrero.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ese telegrama nunca se envió.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

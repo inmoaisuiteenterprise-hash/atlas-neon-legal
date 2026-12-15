@@ -1,0 +1,40 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Empecemos por las que tienen menos apoyo. La de los mánsi ya la descartó la propia investigación de mil novecientos cincuenta y nueve. Nada en la escena indica la presencia de otras personas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La de las pruebas militares se apoya en las esferas de luz y en la radiación. Las esferas son reales, en el sentido de que hubo testigos. Uno de ellos, Vladislav Karélin, que participó en la búsqueda, vio una el diecisiete de febrero y años después la reconoció en las imágenes de un lanzamiento de cohetes. Otros testigos pensaron lo mismo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pero ese avistamiento fue dos semanas después de la muerte del grupo. Y no hay ningún documento que sitúe una prueba militar en esa ladera la noche del uno al dos de febrero.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Otra hipótesis propone el infrasonido: un sonido de muy baja frecuencia, producido por el viento al pasar por la cumbre, capaz de provocar ansiedad. Es una idea sugerente. Pero no explica las lesiones internas, y nadie ha demostrado que esa noche se produjera.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y queda una que muchos rechazaron durante años: la de una avalancha.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

@@ -1,0 +1,40 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Pongamos a prueba las explicaciones con cinco hechos que cualquier respuesta debe cubrir. Uno: la tienda se cortó desde dentro. Dos: el grupo se alejó caminando, no corriendo. Tres: tres personas tenían lesiones internas graves casi sin marcas externas. Cuatro: los rescatadores no vieron restos de avalancha. Cinco: no volvieron a la tienda.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Una prueba militar explica la huida, quizá. Pero no explica las lesiones internas, ni deja huella documental. Falla en casi todo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un viento catabático explica la huida y quizá la falta de restos. Pero le cuesta explicar lesiones de esa gravedad. La placa de nieve explica la salida por un corte, la huida ordenada con heridos y las lesiones. El punto débil sigue siendo el cuarto: la ausencia de restos visibles tres semanas después.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y el quinto, el más humano, lo explican casi todas: de noche, con viento y nieve, sin apenas luz y con una visibilidad de pocos metros, volver a encontrar una tienda negra en una ladera blanca es casi imposible.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ninguna hipótesis cubre los cinco puntos sin dejar dudas. Una cubre más que las otras.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}
