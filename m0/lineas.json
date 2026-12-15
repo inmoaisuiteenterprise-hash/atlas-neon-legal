@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 14.45,
+  "acierto": 0.82,
+  "parecido": 0.921,
+  "idioma_oido": "es",
+  "prob_idioma": 0.992,
+  "expresividad": 2.7,
+  "tono_hz": 98,
+  "ganancia_db": 0.0,
+  "lufs": -16.4,
+  "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+  "pausa": 0.5
+ }
+]
