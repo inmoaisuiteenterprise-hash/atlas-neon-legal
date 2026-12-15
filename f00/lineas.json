@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.68,
+  "acierto": 1.0,
+  "parecido": 0.915,
+  "idioma_oido": "en",
+  "prob_idioma": 0.988,
+  "expresividad": 4.06,
+  "tono_hz": 107,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "If you're enjoying this investigation and want to keep uncovering real files like this, subscribe to the channel so you don't miss the upcoming cases.",
+  "pausa": 0.8
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 10.58,
+  "acierto": 0.88,
+  "parecido": 0.931,
+  "idioma_oido": "en",
+  "prob_idioma": 0.994,
+  "expresividad": 4.16,
+  "tono_hz": 101,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "The next file takes us into the Arctic, in eighteen ninety-seven. Three men, a hydrogen balloon… and photographs that waited thirty-three years to be developed.",
+  "pausa": 0.8
+ }
+]
