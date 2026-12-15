@@ -1,0 +1,28 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Quédate con esa imagen. Sesenta y dos años después, se convirtió en el centro de la explicación científica más seria del caso.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Recuerda dónde había trabajado Krivoníshenko. Y que entre los cuatro del barranco había ropa suya.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}
