@@ -1,0 +1,25 @@
+{
+ "modo": "diseno",
+ "idioma": "English",
+ "instruct": "Man in his mid forties, soft neutral British accent, low smooth voice with a little texture, steady and thoughtful. Sounds like a real person narrating his own documentary, not reading: natural and conversational, as if telling it from memory to one attentive listener. Slightly deep with real depth, never forced. Conveys intrigue subtly, never theatrical or trailer-like. Natural pauses and conversational changes in intonation; the pace varies a little. Warm, clean, pleasant to listen to for thirty minutes.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "February the twenty-sixth, nineteen fifty-nine. The northern Ural Mountains. A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "The backpacks are still there. The food. Their boots…",
+   "pausa": 0.7
+  },
+  {
+   "texto": "And along one side of the canvas, long slashes. A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+   "pausa": 0.7
+  }
+ ]
+}
