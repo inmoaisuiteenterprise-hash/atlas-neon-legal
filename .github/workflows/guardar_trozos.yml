@@ -1,0 +1,38 @@
+# Guarda en salidas-<trabajo> los trozos (artefactos seg-*) de una ejecución de render ya terminada, subiéndolos en tandas
+# para no pasar el límite de 2 GB por push de GitHub. Se lanza al subir render/guardar/<trabajo>.json: {"trabajo", "run_id"}
+name: "Render · guardar trozos en tandas"
+on:
+  push:
+    branches: [main]
+    paths: ["render/guardar/*.json"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  guardar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- 'render/guardar/*.json' | head -1)
+          python3 -c "import json;p=json.load(open('$f'));print('trabajo='+p['trabajo']);print('run_id='+str(p['run_id']))" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        with: { pattern: "seg-*", path: s, merge-multiple: true, run-id: "${{ steps.p.outputs.run_id }}", github-token: "${{ github.token }}" }
+      - name: Subir en tandas
+        run: |
+          B=salidas-${{ steps.p.outputs.trabajo }}; U="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          cd s && for f in seg_*.mp4; do split -b 90M -d -a 2 $f $f.parte_ && rm $f; done
+          git init -q -b $B; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com
+          ls seg_*.parte_* | sort > ../todas.txt; N=$(ls seg_*.parte_00 | wc -l); echo "trozos: $N"
+          split -l 12 ../todas.txt ../tanda_; primera=1
+          for t in ../tanda_*; do
+            git add $(cat $t) && git commit -qm "Trozos de vídeo ($(basename $t))"
+            for i in 1 2 3 4; do
+              if [ $primera = 1 ]; then git push -qf "$U" $B && break; else git push -q "$U" $B && break; fi
+              sleep $((i * 20))
+            done
+            primera=0
+          done
+          git ls-remote "$U" $B
