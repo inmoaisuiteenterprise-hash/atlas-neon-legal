@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.56,
+  "acierto": 1.0,
+  "parecido": 0.936,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 4.04,
+  "tono_hz": 115,
+  "ganancia_db": 0.0,
+  "lufs": -16.9,
+  "texto": "Si te está gustando esta investigación y quieres seguir descubriendo expedientes reales como este, suscríbete al canal para no perderte los próximos casos.",
+  "pausa": 0.8
+ }
+]
