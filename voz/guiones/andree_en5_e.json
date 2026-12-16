@@ -1,0 +1,89 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "The first attempt came in the summer of eighteen ninety-six.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "But for weeks, the wind blew from the north. Exactly the wrong way.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "In the end, they had to empty the balloon and go home without ever taking off.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "And that summer left behind something more worrying than a delay.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Nils Ek-holm, the meteorologist who had led the station on Spitsbergen, was now part of Ahn-dray's team.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Day after day, he measured the balloon. And the numbers didn't work.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "The Eagle was losing lift: about sixty-eight kilos a day.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "By his calculations, it would stay in the air for seventeen days at most. Not the thirty Ahn-dray was promising.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ek-holm withdrew from the expedition.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "His place went to Knut Frenkel. Twenty-seven years old, a civil engineer who had grown up among the mountains of Yemt-land. Strong, athletic, at home outdoors.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "On the ice, Frenkel would keep the meteorological journal and run the daily work of the camp.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "The third man was Nils Strindberg. Twenty-four, a physicist who taught at Stockholm University, and the son of a cousin of the playwright August Strindberg.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "He would be the expedition's photographer.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A few months earlier, he had become engaged to a young woman named Anna Shar-lee-ay.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Remember that name. Because this is her story too.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Decades later, the Swedish novelist Per Olof Sundman, in a novel built on the expedition's documents, explored an uncomfortable idea: that by then, Ahn-dray could no longer back out.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "He had promised too much. To the Academy, to the King, to the press, and to an entire country.",
+   "pausa": 0.5
+  }
+ ]
+}

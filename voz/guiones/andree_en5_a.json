@@ -1,0 +1,65 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "On a remote Arctic island, almost entirely buried under a glacier, there is a boat that should not be there.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "It lies on its side, half full of ice. Inside are folded clothes, scientific instruments, and a Swedish flag, still rolled up.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "August, nineteen thirty. The men who find it are Norwegian sealers. They came to this island to hunt, not to solve a mystery.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "In the boat there is a boat hook. Engraved on it are a few words and a year: “Ahn-dray's Polar Expedition, eighteen ninety-six.”",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A few yards away lie the remains of two members of that expedition. They had been missing for thirty-three years.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Weeks later, a second ship reaches the same rocks. Its crew finds the third man. And a small metal box.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Inside are rolls of film. Exposed in eighteen ninety-seven. Never developed.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "When those negatives were finally printed, the world saw the last weeks of three men who had flown off toward the North Pole and never come back.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "But the photographs stop. The diaries stop. And between the last written word and the moment the ice closed over that camp, there is a silence no one has ever managed to fill.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "How did three men vanish into the Arctic? And what really happened in their final days?",
+   "pausa": 0.5
+  },
+  {
+   "texto": "This is Obscurna.",
+   "pausa": 0.5
+  }
+ ]
+}

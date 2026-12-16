@@ -1,0 +1,85 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "They were unhurt. They had food, rifles, sledges and the boat.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "They spent a week by the balloon, preparing for the march. At first, they loaded the sledges with more than two hundred kilos each.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "The sledges broke and the men wore themselves out. They had to leave food and gear behind, until they were down to about one hundred thirty kilos per sledge.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "On July twenty-second they started walking. Their goal was Franz Josef Land, an archipelago to the southeast, where supplies had been left by earlier expeditions.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "They hauled the sledges over pressure ridges, across channels of open water, between blocks of ice the size of houses.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge. They loaded the sledges into it and rowed to the next floe.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "But the ice they were walking on was moving too.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "In twenty nineteen, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's own position fixes, in a study published in the journal Polar Record.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "His estimate: in their first three weeks on the ice, they marched about three kilometers a day toward the southeast. Meanwhile, the ice carried them about five kilometers a day toward the southwest.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "They walked for hours. And when they worked out their position, they were farther from their goal than before.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "On August fourth they accepted it and changed course: toward the Seven Islands, north of Svalbard. By Lantz's estimate, they were still about two hundred twenty kilometers away.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "And then the drift changed. Now the ice ran toward the southeast. Away from the islands.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A later paper by Lantz suggests why Ahn-dray misjudged it. Sea ice does not drift straight downwind. Because of the Earth's rotation, in the Northern Hemisphere it tends to drift at an angle to the right of the wind.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ahn-dray, the study concludes, was probably unaware of how large that deflection could be.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Through all of it, they kept working like scientists. Frenkel recorded the weather. Ahn-dray kept his diary and took their position. They hunted seals and polar bears for food.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Strindberg, meanwhile, was writing for someone else. Many of his notes are messages to Anna. Letters she could only read if he came home.",
+   "pausa": 0.5
+  }
+ ]
+}

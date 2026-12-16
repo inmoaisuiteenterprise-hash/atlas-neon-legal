@@ -1,0 +1,69 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "Strindberg had prepared something before takeoff: a small tin with a few words of farewell for Anna.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "His plan was to drop it over an island near the base. But in a letter he wrote later, on the ice, he admitted that he forgot.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "By his own account, he dropped it a little farther on, over a small island called Foogle-song-en.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "But a recent study in Polar Record, by a team of Swedish researchers, combined a spectator's sketch of the takeoff, Strindberg's flight notes and a modern weather analysis.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Their conclusion: the balloon was probably flying inside thick cloud, and the tin may have fallen on a neighboring island, Klov-ning-en.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "That tin has never been found.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "During the flight, Ahn-dray dropped buoys with messages. Only two have ever been recovered.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "The first, dropped a few hours after takeoff, said the journey was going well and that they were flying at about two hundred fifty meters. The second gave a height of six hundred meters.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "They also released carrier pigeons. A Norwegian sealing ship shot one that had landed in its rigging.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "It carried a note dated July thirteenth, twelve thirty. Eighty-two degrees north. “All well on board.”",
+   "pausa": 0.5
+  },
+  {
+   "texto": "It said nothing about the lost ropes.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "It was the last message anyone received from them for thirty-three years.",
+   "pausa": 0.5
+  }
+ ]
+}
