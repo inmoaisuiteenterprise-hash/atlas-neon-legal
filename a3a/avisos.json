@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.814,
+  "texto": "Lo que sigue no ha ocurrido. Pero se basa en cómo trabajan hoy los equipos que b"
+ },
+ {
+  "i": 1,
+  "desv_st": 3.9,
+  "parecido": 0.879,
+  "texto": "Paso uno. Un algoritmo marca algo en los datos de un radiotelescopio: una línea "
+ },
+ {
+  "i": 2,
+  "desv_st": 0.5,
+  "parecido": 0.801,
+  "texto": "Esa deriva importa: es lo que se esperaría de un transmisor que se mueve respect"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.3,
+  "parecido": 0.835,
+  "texto": "Paso dos. Se vuelve a los datos en bruto, no a los resúmenes. ¿Está en el archiv"
+ },
+ {
+  "i": 4,
+  "desv_st": 1.3,
+  "parecido": 0.837,
+  "texto": "Paso tres. Se revisa el instrumento: receptores, cables, relojes, todo lo que po"
+ },
+ {
+  "i": 5,
+  "desv_st": 1.4,
+  "parecido": 0.826,
+  "texto": "Ha pasado antes. En dos mil quince, unas señales misteriosas captadas en Parks, "
+ },
+ {
+  "i": 6,
+  "desv_st": 0.1,
+  "parecido": 0.789,
+  "texto": "Paso cuatro: interferencias terrestres. Paso cinco: satélites, aviones, cualquie"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.5,
+  "parecido": 0.766,
+  "texto": "El método más simple es apartar la mirada."
+ },
+ {
+  "i": 8,
+  "desv_st": 0.5,
+  "parecido": 0.76,
+  "texto": "Si la señal sigue ahí cuando el telescopio deja de apuntar a la estrella, viene "
+ },
+ {
+  "i": 9,
+  "desv_st": 0.5,
+  "parecido": 0.733,
+  "texto": "Paso seis: descartar la naturaleza."
+ },
+ {
+  "i": 10,
+  "desv_st": 0.5,
+  "parecido": 0.83,
+  "texto": "En mil novecientos sesenta y siete, Yóselin Bel detectó pulsos tan regulares que"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.2,
+  "parecido": 0.797,
+  "texto": "Lo extraordinario no basta. Hay que demostrar que nada natural puede explicarlo."
+ },
+ {
+  "i": 12,
+  "desv_st": 0.5,
+  "parecido": 0.805,
+  "texto": "Pasos siete y ocho: otros instrumentos. Y aquí está la palabra clave del protoco"
+ },
+ {
+  "i": 13,
+  "desv_st": 0.1,
+  "parecido": 0.817,
+  "texto": "No basta con que otra antena vea lo mismo. Tiene que ser otra instalación, de ot"
+ }
+]

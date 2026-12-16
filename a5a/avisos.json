@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.778,
+  "texto": "En mil novecientos cincuenta, en Los Álamos, el físico Enrico Fermi hizo durante"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.792,
+  "texto": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.797,
+  "texto": "Se ha propuesto de todo."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.4,
+  "parecido": 0.833,
+  "texto": "Que la vida inteligente sea muy rara. Que las civilizaciones duren poco. Que use"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.1,
+  "parecido": 0.8,
+  "texto": "O, sencillamente, que apenas hemos empezado a buscar."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.3,
+  "parecido": 0.835,
+  "texto": "Un estudio de dos mil dieciocho calculó que lo explorado hasta entonces equivalí"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.4,
+  "parecido": 0.782,
+  "texto": "Y hay una idea más oscura, que conviene presentar como lo que es."
+ },
+ {
+  "i": 7,
+  "desv_st": 1.2,
+  "parecido": 0.813,
+  "texto": "En dos mil ocho, el escritor chino Liu Tsishin publicó una novela titulada El bo"
+ },
+ {
+  "i": 8,
+  "desv_st": 1.8,
+  "parecido": 0.821,
+  "texto": "En ella, el universo es un bosque de noche donde cada civilización se esconde, p"
+ },
+ {
+  "i": 9,
+  "desv_st": 0.4,
+  "parecido": 0.832,
+  "texto": "Es una especulación filosófica y literaria. No es un hecho científico, ni hay ni"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.5,
+  "parecido": 0.809,
+  "texto": "Pero plantea la misma pregunta que el principio siete: ¿es prudente contestar?"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.6,
+  "parecido": 0.786,
+  "texto": "Ahora, la condición que no se negocia: nada viaja más rápido que la luz."
+ },
+ {
+  "i": 12,
+  "desv_st": 0.2,
+  "parecido": 0.825,
+  "texto": "Próxima Centauri está a cuatro años luz y cuarto. Una pregunta tarda más de cuat"
+ },
+ {
+  "i": 13,
+  "desv_st": 0.1,
+  "parecido": 0.793,
+  "texto": "Quien preguntara, todavía estaría ahí para escuchar."
+ }
+]

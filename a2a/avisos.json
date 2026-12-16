@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.816,
+  "texto": "En un campo de Delaware, Ohio, la Universidad Estatal de Ohio tenía un radiotele"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.77,
+  "texto": "Lo llamaban Big Ir, la Gran Oreja."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.824,
+  "texto": "Un reflector plano y otro curvo, del tamaño de varios campos de fútbol, que espe"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.5,
+  "parecido": 0.823,
+  "texto": "Cada punto del firmamento tardaba unos setenta y dos segundos en cruzar su campo"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.6,
+  "parecido": 0.81,
+  "texto": "Una fuente real debía subir de intensidad y luego bajar, como una campana."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.1,
+  "parecido": 0.804,
+  "texto": "Un ordenador imprimía, columna a columna, la intensidad de cincuenta canales de "
+ },
+ {
+  "i": 6,
+  "desv_st": 1.6,
+  "parecido": 0.804,
+  "texto": "Del uno al nueve, números. A partir del diez, letras."
+ },
+ {
+  "i": 7,
+  "desv_st": 0.0,
+  "parecido": 0.812,
+  "texto": "La noche del quince de agosto de mil novecientos setenta y siete, uno de esos ca"
+ },
+ {
+  "i": 8,
+  "desv_st": 0.4,
+  "parecido": 0.735,
+  "texto": "Seis. E. Cu. U. Jota. Cinco."
+ },
+ {
+  "i": 9,
+  "desv_st": 0.4,
+  "parecido": 0.767,
+  "texto": "No es un mensaje. Es una medida."
+ },
+ {
+  "i": 10,
+  "desv_st": 1.0,
+  "parecido": 0.771,
+  "texto": "Cuánto destacaba la señal sobre el ruido del cielo, segundo a segundo."
+ },
+ {
+  "i": 11,
+  "desv_st": 0.6,
+  "parecido": 0.822,
+  "texto": "La U significa unas treinta veces por encima de la fluctuación normal del fondo."
+ }
+]

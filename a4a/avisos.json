@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.803,
+  "texto": "Existe un documento para ese momento. No es secreto, y no es una ley."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.805,
+  "texto": "Lo redacta el comité SETI de la Academia Internacional de Astronáutica."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.1,
+  "parecido": 0.786,
+  "texto": "La primera versión es de mil novecientos ochenta y nueve. La segunda, de dos mil"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.9,
+  "parecido": 0.708,
+  "texto": "Son ocho principios."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.818,
+  "texto": "El primero, ya lo hemos visto: verificar con observaciones independientes, de va"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.2,
+  "parecido": 0.833,
+  "texto": "El segundo regula cómo se habla mientras tanto: los investigadores pueden compar"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.3,
+  "parecido": 0.828,
+  "texto": "El tercero dice qué pasa tras una confirmación: informar con prontitud al públic"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.6,
+  "parecido": 0.826,
+  "texto": "Y reserva a los descubridores el derecho a hacer el primer anuncio."
+ },
+ {
+  "i": 8,
+  "desv_st": 1.1,
+  "parecido": 0.836,
+  "texto": "El cuarto y el quinto protegen la prueba: guardar los datos y el código en al me"
+ },
+ {
+  "i": 9,
+  "desv_st": 0.2,
+  "parecido": 0.814,
+  "texto": "Y pedir, a través de la Unión Internacional de Telecomunicaciones, que se protej"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.2,
+  "parecido": 0.824,
+  "texto": "Porque si la Tierra llena esa frecuencia de ruido, podríamos perder la única con"
+ },
+ {
+  "i": 12,
+  "desv_st": 1.0,
+  "parecido": 0.815,
+  "texto": "El octavo pide ética, consulta con juristas y responsabilidad."
+ },
+ {
+  "i": 13,
+  "desv_st": 0.1,
+  "parecido": 0.781,
+  "texto": "Y el séptimo es el más corto, y el más importante."
+ },
+ {
+  "i": 14,
+  "desv_st": 2.1,
+  "parecido": 0.843,
+  "texto": "Las consultas sobre si responder, y cómo, deberían hacerse a través de las Nacio"
+ }
+]

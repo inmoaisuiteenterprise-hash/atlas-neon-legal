@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.84,
+  "texto": "Si comparten software, o el mismo satélite les interfiere a todos, la confirmaci"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.796,
+  "texto": "No existe un número mágico. Dos observatorios no demuestran nada si fallan de la"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.3,
+  "parecido": 0.817,
+  "texto": "Paso nueve: la comunidad científica examina los datos, los reproduce e intenta d"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.5,
+  "parecido": 0.781,
+  "texto": "Paso diez: solo entonces, la comunicación."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.4,
+  "parecido": 0.824,
+  "texto": "Esto no es teoría. En dos mil diecinueve, el telescopio Parks registró una señal"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.3,
+  "parecido": 0.822,
+  "texto": "Duró horas. Tenía algunas de las características que se esperarían de una transm"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.3,
+  "parecido": 0.783,
+  "texto": "Antes de que terminara el análisis, la noticia se filtró a la prensa."
+ },
+ {
+  "i": 7,
+  "desv_st": 1.2,
+  "parecido": 0.782,
+  "texto": "Meses después, los artículos científicos concluyeron que era una interferencia d"
+ },
+ {
+  "i": 8,
+  "desv_st": 1.0,
+  "parecido": 0.803,
+  "texto": "El sistema funcionó. Pero mostró lo frágil que es el silencio mientras se verifi"
+ },
+ {
+  "i": 9,
+  "desv_st": 0.2,
+  "parecido": 0.773,
+  "texto": "Por eso conviene separar tres cosas que a menudo se confunden."
+ },
+ {
+  "i": 10,
+  "desv_st": 0.4,
+  "parecido": 0.797,
+  "texto": "Una señal inexplicada. Una tecnofirma candidata. Y un origen extraterrestre demo"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.8,
+  "parecido": 0.789,
+  "texto": "Hasta hoy, ninguna señal ha pasado del segundo escalón."
+ },
+ {
+  "i": 12,
+  "desv_st": 0.4,
+  "parecido": 0.832,
+  "texto": "Pero supongamos que esta sí. Supongamos que todo se confirma."
+ },
+ {
+  "i": 13,
+  "desv_st": 0.6,
+  "parecido": 0.79,
+  "texto": "La pregunta deja de ser científica. ¿Quién decide qué hacemos ahora?"
+ }
+]

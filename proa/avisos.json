@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.838,
+  "texto": "Alrededor de la Tierra hay una esfera que nadie ha visto nunca."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.752,
+  "texto": "No es una nube, ni un campo magnético."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.9,
+  "parecido": 0.71,
+  "texto": "Es ruido. Es nuestro ruido."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.3,
+  "parecido": 0.797,
+  "texto": "Cada emisión de radio y cada pulso de radar que ha salido de este planeta sigue "
+ },
+ {
+  "i": 4,
+  "desv_st": 0.4,
+  "parecido": 0.812,
+  "texto": "Su borde está hoy a unos ciento veinticinco años luz."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.3,
+  "parecido": 0.794,
+  "texto": "Dentro caben miles de estrellas."
+ },
+ {
+  "i": 6,
+  "desv_st": 0.7,
+  "parecido": 0.773,
+  "texto": "Y alrededor de algunas sabemos que hay planetas."
+ },
+ {
+  "i": 7,
+  "desv_st": 0.4,
+  "parecido": 0.794,
+  "texto": "Si alguien, en uno de esos mundos, hubiera captado algo nuestro y hubiera contes"
+ },
+ {
+  "i": 8,
+  "desv_st": 0.4,
+  "parecido": 0.79,
+  "texto": "su respuesta podría estar ya de camino."
+ },
+ {
+  "i": 9,
+  "desv_st": 0.2,
+  "parecido": 0.762,
+  "texto": "Viajando hacia nosotros. Todavía sin llegar."
+ },
+ {
+  "i": 10,
+  "desv_st": 1.1,
+  "parecido": 0.79,
+  "texto": "Pero hay algo que casi nunca se cuenta."
+ },
+ {
+  "i": 11,
+  "desv_st": 0.4,
+  "parecido": 0.797,
+  "texto": "Que una señal viaje no significa que alguien pueda oírla."
+ }
+]

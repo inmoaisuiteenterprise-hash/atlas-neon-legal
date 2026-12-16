@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.822,
+  "texto": "El radiotelescopio que envió el mensaje de mil novecientos setenta y cuatro ya n"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.807,
+  "texto": "Big Ir, la antena que escuchó el Uau, fue desmontada en mil novecientos noventa "
+ },
+ {
+  "i": 2,
+  "desv_st": 0.0,
+  "parecido": 0.815,
+  "texto": "La Paionír diez envió su última señal en enero de dos mil tres. Según la NASA, s"
+ },
+ {
+  "i": 3,
+  "desv_st": 1.5,
+  "parecido": 0.805,
+  "texto": "Las Vóyayer siguen hablando, cada vez más débiles. Dentro de pocos años ya no te"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.6,
+  "parecido": 0.832,
+  "texto": "Lo que enviamos ya no nos pertenece. Y lo que podría venir de vuelta tampoco lo "
+ },
+ {
+  "i": 5,
+  "desv_st": 0.2,
+  "parecido": 0.803,
+  "texto": "Quizá el acontecimiento más importante no sería recibir una señal."
+ },
+ {
+  "i": 6,
+  "desv_st": 0.4,
+  "parecido": 0.795,
+  "texto": "Sería demostrar que es real, entender qué contiene… y decidir qué hacemos con el"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.3,
+  "parecido": 0.801,
+  "texto": "Porque contestar no sería un gesto técnico. Sería la primera decisión tomada en "
+ },
+ {
+  "i": 8,
+  "desv_st": 0.1,
+  "parecido": 0.788,
+  "texto": "Una decisión cuyas consecuencias no veríamos nosotros."
+ },
+ {
+  "i": 9,
+  "desv_st": 0.6,
+  "parecido": 0.8,
+  "texto": "Ahí fuera, ahora mismo, nuestra voz sigue alejándose a trescientos mil kilómetro"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.3,
+  "parecido": 0.75,
+  "texto": "Y si algún día llega algo de vuelta, alguien, en algún lugar, tendrá que decidir"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.9,
+  "parecido": 0.786,
+  "texto": "¿Responderíamos?"
+ }
+]

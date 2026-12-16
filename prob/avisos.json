@@ -1,0 +1,68 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.811,
+  "texto": "Con antenas como las nuestras, las fugas de nuestra telefonía móvil apenas se di"
+ },
+ {
+  "i": 1,
+  "desv_st": 2.5,
+  "parecido": 0.895,
+  "texto": "Los haces de radar apuntados a otros planetas, breves y estrechos, llegarían muc"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.9,
+  "parecido": 0.785,
+  "texto": "Así que la pregunta no es solo si alguien nos ha oído."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.4,
+  "parecido": 0.805,
+  "texto": "Es qué hemos enviado a propósito, a quién, y qué haríamos si un día llegara algo"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.6,
+  "parecido": 0.81,
+  "texto": "Hace menos de un mes, uno de esos objetos cruzó una frontera."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.7,
+  "parecido": 0.816,
+  "texto": "El dieciocho de noviembre de dos mil veintiséis, la Vóyayer uno llegó a un día l"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.5,
+  "parecido": 0.821,
+  "texto": "Una orden enviada desde aquí tarda ahora un día entero en alcanzarla. Y otro día"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.2,
+  "parecido": 0.814,
+  "texto": "Cuarenta y nueve años de viaje, para alejarse un solo día luz."
+ },
+ {
+  "i": 8,
+  "desv_st": 0.4,
+  "parecido": 0.774,
+  "texto": "La estrella más cercana está a más de cuatro años luz."
+ },
+ {
+  "i": 9,
+  "desv_st": 0.1,
+  "parecido": 0.828,
+  "texto": "Esto es Oscurna. Y este expediente empieza con una pregunta que nadie puede resp"
+ },
+ {
+  "i": 10,
+  "desv_st": 1.1,
+  "parecido": 0.786,
+  "texto": "¿Y si alguien ya nos hubiera respondido… pero su mensaje siguiera viajando hacia"
+ }
+]

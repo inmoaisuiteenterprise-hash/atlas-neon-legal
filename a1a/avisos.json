@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.795,
+  "texto": "dieciséis de noviembre de mil novecientos setenta y cuatro. Colinas cársticas de"
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.824,
+  "texto": "En el fondo de una dolina, un plato de trescientos cinco metros acababa de estre"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.3,
+  "parecido": 0.824,
+  "texto": "Para celebrarlo, sus responsables hicieron algo que nunca se había hecho con esa"
+ },
+ {
+  "i": 3,
+  "desv_st": 1.5,
+  "parecido": 0.771,
+  "texto": "Apuntaron al cielo y emitieron un mensaje."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.799,
+  "texto": "Duró unos tres minutos. Se emitió una sola vez."
+ },
+ {
+  "i": 5,
+  "desv_st": 1.0,
+  "parecido": 0.805,
+  "texto": "Todo su contenido cabía en mil seiscientos setenta y nueve bits."
+ },
+ {
+  "i": 6,
+  "desv_st": 0.2,
+  "parecido": 0.796,
+  "texto": "Unos y ceros, codificados como pequeños saltos de frecuencia."
+ },
+ {
+  "i": 7,
+  "desv_st": 0.1,
+  "parecido": 0.793,
+  "texto": "El número no es casual. Mil seiscientos setenta y nueve solo se obtiene multipli"
+ },
+ {
+  "i": 8,
+  "desv_st": 0.5,
+  "parecido": 0.815,
+  "texto": "Si alguien colocaba los bits en setenta y tres filas de veintitrés columnas, apa"
+ },
+ {
+  "i": 9,
+  "desv_st": 0.5,
+  "parecido": 0.806,
+  "texto": "Los números del uno al diez. Los elementos de los que estamos hechos. La forma d"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.1,
+  "parecido": 0.806,
+  "texto": "Una figura humana, nuestra estatura y nuestra población. El sistema solar, con l"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.2,
+  "parecido": 0.824,
+  "texto": "Lo diseñaron Frank Dreik y su equipo en Cornell, con aportaciones de Carl Sagan."
+ }
+]
