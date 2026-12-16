@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.96,
+  "acierto": 1.0,
+  "parecido": 0.819,
+  "idioma_oido": "es",
+  "prob_idioma": 0.998,
+  "expresividad": 3.29,
+  "tono_hz": 89,
+  "ganancia_db": 1.1,
+  "lufs": -16.0,
+  "texto": "Si te interesan las historias que nos obligan a mirar un poco más allá de lo que creemos saber, puedes suscribirte a Oscurna. Todavía quedan muchas preguntas por explorar.",
+  "pausa": 0.6
+ }
+]
