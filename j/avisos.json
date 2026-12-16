@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.802,
+  "texto": "In September, with winter closing in, they made a different decision."
+ },
+ {
+  "i": 1,
+  "desv_st": 0.3,
+  "parecido": 0.801,
+  "texto": "On September twelfth they settled on a large ice floe and let the current carry "
+ },
+ {
+  "i": 2,
+  "desv_st": 0.2,
+  "parecido": 0.799,
+  "texto": "On the floe they began building a shelter of snow and ice, to get through the wi"
+ },
+ {
+  "i": 3,
+  "desv_st": 1.1,
+  "parecido": 0.86,
+  "texto": "For the first time, the drift was on their side. They were moving toward land."
+ },
+ {
+  "i": 4,
+  "desv_st": 1.1,
+  "parecido": 0.873,
+  "texto": "But on October second, the floe split apart. Right beneath the shelter."
+ },
+ {
+  "i": 6,
+  "desv_st": 0.6,
+  "parecido": 0.796,
+  "texto": "Kveet-oya. White Island."
+ },
+ {
+  "i": 7,
+  "desv_st": 0.5,
+  "parecido": 0.872,
+  "texto": "On October fifth they set foot on it. Eighty-three days after the Eagle came dow"
+ }
+]

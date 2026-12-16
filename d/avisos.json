@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.835,
+  "texto": "The balloon was ordered in Paris, from the workshop of Henri La-shahm-bruh."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.84,
+  "texto": "It was made of varnished silk, three layers thick, about twenty meters across. F"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.87,
+  "texto": "Beneath it hung a wicker basket with everything they would need for months: food"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.1,
+  "parecido": 0.796,
+  "texto": "Because hydrogen burns, cooking on board was out of the question. They carried a"
+ },
+ {
+  "i": 4,
+  "desv_st": 2.9,
+  "parecido": 0.784,
+  "texto": "The steering system was the heart of the whole idea."
+ },
+ {
+  "i": 5,
+  "desv_st": 1.3,
+  "parecido": 0.851,
+  "texto": "The heavy ropes would trail beneath the basket across the ice. Their friction wo"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.7,
+  "parecido": 0.851,
+  "texto": "The base was on Danes Island, in the northwest of Svalbard."
+ },
+ {
+  "i": 12,
+  "desv_st": 1.2,
+  "parecido": 0.855,
+  "texto": "They made the hydrogen right there, pouring sulfuric acid over iron filings."
+ },
+ {
+  "i": 13,
+  "desv_st": 0.5,
+  "parecido": 0.849,
+  "texto": "The remains of that base can still be seen today, in the bay of Veer-go-hamna."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.867,
+  "texto": "In twenty fourteen, the Swedish researcher Bea Oos-ma published a book after mor"
+ },
+ {
+  "i": 1,
+  "desv_st": 0.8,
+  "parecido": 0.865,
+  "texto": "She examined what survives of Strindberg's clothing, and found tears that, in he"
+ },
+ {
+  "i": 2,
+  "desv_st": 1.0,
+  "parecido": 0.814,
+  "texto": "In her hypothesis, that encounter came first. Frenkel died inside the tent. And "
+ },
+ {
+  "i": 3,
+  "desv_st": 1.0,
+  "parecido": 0.793,
+  "texto": "No theory has ever been proven."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.9,
+  "parecido": 0.87,
+  "texto": "Each one explains part of what was found. None of them explains everything."
+ },
+ {
+  "i": 5,
+  "desv_st": 1.0,
+  "parecido": 0.817,
+  "texto": "And as we'll see, the best evidence was lost a long time ago."
+ }
+]

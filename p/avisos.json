@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.798,
+  "texto": "There's one last part to this story."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.835,
+  "texto": "Anna Shar-lee-ay waited. For years."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.8,
+  "parecido": 0.866,
+  "texto": "When the expedition was found in nineteen thirty, she received the messages Nils"
+ },
+ {
+  "i": 5,
+  "desv_st": 2.6,
+  "parecido": 0.779,
+  "texto": "And so it was."
+ },
+ {
+  "i": 7,
+  "desv_st": 1.2,
+  "parecido": 0.838,
+  "texto": "All three failed. And none of those failures was hidden."
+ },
+ {
+  "i": 8,
+  "desv_st": 0.2,
+  "parecido": 0.85,
+  "texto": "Ek-holm had measured the first. The second came undone within minutes of takeoff"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.6,
+  "parecido": 0.78,
+  "texto": "The rest was taken by the ice."
+ }
+]

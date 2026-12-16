@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.838,
+  "texto": "Strindberg had prepared something before takeoff: a small tin with a few words o"
+ },
+ {
+  "i": 1,
+  "desv_st": 0.2,
+  "parecido": 0.857,
+  "texto": "His plan was to drop it over an island near the base. But in a letter he wrote l"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.6,
+  "parecido": 0.785,
+  "texto": "By his own account, he dropped it a little farther on, over a small island calle"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.9,
+  "parecido": 0.844,
+  "texto": "That tin has never been found."
+ },
+ {
+  "i": 6,
+  "desv_st": 0.6,
+  "parecido": 0.838,
+  "texto": "During the flight, Ahn-dray dropped buoys with messages. Only two have ever been"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.7,
+  "parecido": 0.854,
+  "texto": "The first, dropped a few hours after takeoff, said the journey was going well an"
+ },
+ {
+  "i": 8,
+  "desv_st": 0.5,
+  "parecido": 0.842,
+  "texto": "They also released carrier pigeons. A Norwegian sealing ship shot one that had l"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.9,
+  "parecido": 0.795,
+  "texto": "It said nothing about the lost ropes."
+ },
+ {
+  "i": 11,
+  "desv_st": 1.2,
+  "parecido": 0.872,
+  "texto": "It was the last message anyone received from them for thirty-three years."
+ }
+]

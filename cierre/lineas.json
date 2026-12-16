@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.26,
+  "acierto": 1.0,
+  "parecido": 0.891,
+  "idioma_oido": "en",
+  "prob_idioma": 0.995,
+  "expresividad": 1.99,
+  "tono_hz": 96,
+  "ganancia_db": 0.0,
+  "lufs": -15.9,
+  "texto": "This file stays open. Somewhere in the archive, the next one is already waiting.",
+  "pausa": 0.5
+ }
+]

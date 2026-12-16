@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.868,
+  "texto": "What happened next, we only know from the diaries found in nineteen thirty."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.819,
+  "texto": "They give us times, positions, and short observations. The path drawn between th"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.85,
+  "texto": "For the first ten and a half hours, the balloon flew free."
+ },
+ {
+  "i": 5,
+  "desv_st": 1.0,
+  "parecido": 0.837,
+  "texto": "For about forty more hours, the basket kept striking the pack ice, again and aga"
+ },
+ {
+  "i": 7,
+  "desv_st": 5.5,
+  "parecido": 0.844,
+  "texto": "Eighty-two degrees, fifty-six minutes north. Hundreds of kilometers from any inh"
+ },
+ {
+  "i": 8,
+  "desv_st": 1.0,
+  "parecido": 0.82,
+  "texto": "Strindberg took out his camera and photographed the grounded balloon."
+ },
+ {
+  "i": 9,
+  "desv_st": 0.1,
+  "parecido": 0.804,
+  "texto": "That picture would take thirty-three years to see the light."
+ }
+]

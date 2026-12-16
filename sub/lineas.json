@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.35,
+  "acierto": 0.97,
+  "parecido": 0.881,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.67,
+  "tono_hz": 101,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "If this is the kind of investigation you look for, subscribing to Obscurna is the simplest way to follow the next file we open. Now, back to Danes Island.",
+  "pausa": 0.5
+ }
+]

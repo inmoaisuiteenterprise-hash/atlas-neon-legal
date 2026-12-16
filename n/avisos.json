@@ -1,0 +1,68 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.806,
+  "texto": "They moved their equipment onto a narrow strip of rock and gravel at the edge of"
+ },
+ {
+  "i": 1,
+  "desv_st": 0.2,
+  "parecido": 0.866,
+  "texto": "In Strindberg's diary, the entries keep getting shorter. The last one, from Octo"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.822,
+  "texto": "The next day, the eighth, Ahn-dray writes his last legible entry. He mentions ga"
+ },
+ {
+  "i": 3,
+  "desv_st": 1.4,
+  "parecido": 0.777,
+  "texto": "They seemed to be preparing for winter."
+ },
+ {
+  "i": 4,
+  "desv_st": 1.8,
+  "parecido": 0.808,
+  "texto": "And then, silence."
+ },
+ {
+  "i": 5,
+  "desv_st": 1.3,
+  "parecido": 0.849,
+  "texto": "Strindberg appears to have been the first to die. His companions laid him in a c"
+ },
+ {
+  "i": 7,
+  "desv_st": 4.5,
+  "parecido": 0.81,
+  "texto": "And this is what doesn't fit."
+ },
+ {
+  "i": 9,
+  "desv_st": 1.0,
+  "parecido": 0.786,
+  "texto": "The explorer Vilhjalmur Stefansson suggested carbon monoxide from the stove, ins"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.0,
+  "parecido": 0.85,
+  "texto": "In nineteen fifty-two, the Danish doctor Ernst Tryde proposed the best-known the"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.9,
+  "parecido": 0.855,
+  "texto": "But the diaries do not describe the fever that infection usually brings. And oth"
+ },
+ {
+  "i": 12,
+  "desv_st": 0.9,
+  "parecido": 0.864,
+  "texto": "In two thousand, the toxicologist Mark Personne proposed botulism. Others have s"
+ }
+]
