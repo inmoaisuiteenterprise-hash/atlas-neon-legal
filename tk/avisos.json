@@ -1,0 +1,80 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.723,
+  "texto": "Alrededor de la Tierra hay una esfera invisible."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.692,
+  "texto": "Y no deja de crecer."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.801,
+  "texto": "Es nuestro ruido: cada emisión de radio y cada radar que ha salido de este plane"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.2,
+  "parecido": 0.818,
+  "texto": "Su borde ya está a unos ciento veinticinco años luz."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.8,
+  "parecido": 0.807,
+  "texto": "En mil novecientos setenta y cuatro apuntamos un radiotelescopio a las estrellas"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.1,
+  "parecido": 0.792,
+  "texto": "Tres años después, una antena de Ohio captó setenta y dos segundos que nadie ha "
+ },
+ {
+  "i": 6,
+  "desv_st": 2.3,
+  "parecido": 0.682,
+  "texto": "Nunca se repitió."
+ },
+ {
+  "i": 7,
+  "desv_st": 0.1,
+  "parecido": 0.777,
+  "texto": "Pero la física impone una regla."
+ },
+ {
+  "i": 8,
+  "desv_st": 0.1,
+  "parecido": 0.821,
+  "texto": "Si alguien a más de sesenta años luz nos hubiera oído y contestado al instante, "
+ },
+ {
+  "i": 9,
+  "desv_st": 1.3,
+  "parecido": 0.755,
+  "texto": "Solo puede estar de camino."
+ },
+ {
+  "i": 10,
+  "desv_st": 0.2,
+  "parecido": 0.804,
+  "texto": "Y hay un protocolo internacional que, para ese día, recomienda algo inesperado: "
+ },
+ {
+  "i": 11,
+  "desv_st": 0.7,
+  "parecido": 0.783,
+  "texto": "¿Y si ya nos hubieran contestado… y todavía no lo sabemos?"
+ },
+ {
+  "i": 12,
+  "desv_st": 0.4,
+  "parecido": 0.767,
+  "texto": "La investigación completa está en Oscurna."
+ }
+]
