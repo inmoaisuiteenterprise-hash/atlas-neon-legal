@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.68,
+  "acierto": 0.91,
+  "parecido": 0.836,
+  "idioma_oido": "es",
+  "prob_idioma": 0.996,
+  "expresividad": 2.52,
+  "tono_hz": 87,
+  "ganancia_db": 1.2,
+  "lufs": -16.0,
+  "texto": "Hay un detalle más, y es el que alimentó buena parte de las teorías posteriores. Ivánov ordenó un análisis radiológico de la ropa. Lo firmó el radiólogo jefe de Sverdlóvsk, Levashóv, a finales de mayo.",
+  "pausa": 0.5
+ }
+]
