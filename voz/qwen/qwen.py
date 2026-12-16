@@ -3,6 +3,7 @@
 # Uso: python qwen.py <guion.json> <salida_dir>
 #   guion: {"modo": "diseno"|"clon", "instruct": "...", "ref": "ruta.wav", "ref_text": "...", "lineas": [{"texto", "voz"?, "pausa"?}]}
 import math, sys, os, json, re, subprocess, tempfile
+os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")  # resemblyzer: pesos antiguos (no zip) con torch>=2.6
 import torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
 G, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT, exist_ok=True)
