@@ -1,0 +1,64 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Con antenas como las nuestras, las fugas de nuestra telefonía móvil apenas se distinguirían a unos cuatro años luz.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Los haces de radar apuntados a otros planetas, breves y estrechos, llegarían mucho más lejos: hasta unos doce mil.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Así que la pregunta no es solo si alguien nos ha oído.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Es qué hemos enviado a propósito, a quién, y qué haríamos si un día llegara algo de vuelta.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Hace menos de un mes, uno de esos objetos cruzó una frontera.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "El dieciocho de noviembre de dos mil veintiséis, la Vóyayer uno llegó a un día luz de la Tierra.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una orden enviada desde aquí tarda ahora un día entero en alcanzarla. Y otro día en volver.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Cuarenta y nueve años de viaje, para alejarse un solo día luz.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La estrella más cercana está a más de cuatro años luz.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Esto es Oscurna. Y este expediente empieza con una pregunta que nadie puede responder todavía.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "¿Y si alguien ya nos hubiera respondido… pero su mensaje siguiera viajando hacia nosotros?",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

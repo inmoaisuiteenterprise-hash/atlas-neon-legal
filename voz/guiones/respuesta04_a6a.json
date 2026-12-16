@@ -1,0 +1,68 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "El radiotelescopio que envió el mensaje de mil novecientos setenta y cuatro ya no existe. En diciembre de dos mil veinte su plataforma se desplomó sobre el plato.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Big Ir, la antena que escuchó el Uau, fue desmontada en mil novecientos noventa y ocho. En su lugar hay un campo de golf.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La Paionír diez envió su última señal en enero de dos mil tres. Según la NASA, se dirige hacia Aldebarán y tardaría más de dos millones de años en llegar.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Las Vóyayer siguen hablando, cada vez más débiles. Dentro de pocos años ya no tendrán energía para hacerlo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo que enviamos ya no nos pertenece. Y lo que podría venir de vuelta tampoco lo controlamos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Quizá el acontecimiento más importante no sería recibir una señal.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Sería demostrar que es real, entender qué contiene… y decidir qué hacemos con ella.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "Porque contestar no sería un gesto técnico. Sería la primera decisión tomada en nombre de toda la especie.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una decisión cuyas consecuencias no veríamos nosotros.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Ahí fuera, ahora mismo, nuestra voz sigue alejándose a trescientos mil kilómetros por segundo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y si algún día llega algo de vuelta, alguien, en algún lugar, tendrá que decidir.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "¿Responderíamos?",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

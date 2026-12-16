@@ -1,0 +1,76 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "A cuarenta años luz, la distancia de Trápist uno, una conversación de una sola frase dura ochenta años.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Quien envía la pregunta ya no escucha la respuesta. La escuchan sus nietos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "A mil años luz, ida y vuelta: dos mil años.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Si alguien hubiera enviado una pregunta así en la época del Imperio romano, la respuesta llegaría ahora.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y todas estas cifras son el mejor caso posible: suponen que la otra parte responde en el mismo instante, sin dudar, sin consultar a nadie.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Nosotros mismos, según nuestro propio protocolo, no lo haríamos.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y ahora volvamos a la pregunta del principio.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Nuestras primeras emisiones de radio salieron a comienzos del siglo veinte.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Para que una respuesta a ellas haya llegado ya, tendría que venir de alguien a menos de la mitad de esa distancia: unos sesenta años luz.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Cualquier respuesta que venga de más lejos no ha podido llegar todavía. Es físicamente imposible.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Solo puede estar de camino.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "Y una respuesta al mensaje de Arecibo, si existiera, tardaría al menos cincuenta mil años.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Para entonces, nadie que lo enviara, ni sus idiomas, ni quizá sus países, seguirían existiendo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una conversación entre estrellas no se mantiene entre personas. Se mantiene entre civilizaciones.",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

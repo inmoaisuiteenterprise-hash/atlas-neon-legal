@@ -1,0 +1,68 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En un campo de Delaware, Ohio, la Universidad Estatal de Ohio tenía un radiotelescopio que no se movía.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo llamaban Big Ir, la Gran Oreja.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Un reflector plano y otro curvo, del tamaño de varios campos de fútbol, que esperaban a que la rotación de la Tierra les trajera el cielo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Cada punto del firmamento tardaba unos setenta y dos segundos en cruzar su campo de visión.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una fuente real debía subir de intensidad y luego bajar, como una campana.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Un ordenador imprimía, columna a columna, la intensidad de cincuenta canales de radio estrechos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Del uno al nueve, números. A partir del diez, letras.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La noche del quince de agosto de mil novecientos setenta y siete, uno de esos canales imprimió seis caracteres seguidos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Seis. E. Cu. U. Jota. Cinco.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "No es un mensaje. Es una medida.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Cuánto destacaba la señal sobre el ruido del cielo, segundo a segundo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La U significa unas treinta veces por encima de la fluctuación normal del fondo.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

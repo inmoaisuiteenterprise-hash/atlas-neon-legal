@@ -1,0 +1,76 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En mil novecientos cincuenta, en Los Álamos, el físico Enrico Fermi hizo durante una comida una pregunta que todavía no tiene respuesta.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Se ha propuesto de todo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Que la vida inteligente sea muy rara. Que las civilizaciones duren poco. Que usen señales que no sabemos buscar.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "O, sencillamente, que apenas hemos empezado a buscar.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Un estudio de dos mil dieciocho calculó que lo explorado hasta entonces equivalía a buscar peces en un yacusi grande… comparado con todos los océanos de la Tierra.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y hay una idea más oscura, que conviene presentar como lo que es.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En dos mil ocho, el escritor chino Liu Tsishin publicó una novela titulada El bosque oscuro.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En ella, el universo es un bosque de noche donde cada civilización se esconde, porque revelar su posición sería peligroso.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Es una especulación filosófica y literaria. No es un hecho científico, ni hay ninguna prueba de que el universo funcione así.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pero plantea la misma pregunta que el principio siete: ¿es prudente contestar?",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Ahora, la condición que no se negocia: nada viaja más rápido que la luz.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "Próxima Centauri está a cuatro años luz y cuarto. Una pregunta tarda más de cuatro años en llegar. La respuesta, más de ocho en volver.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Quien preguntara, todavía estaría ahí para escuchar.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

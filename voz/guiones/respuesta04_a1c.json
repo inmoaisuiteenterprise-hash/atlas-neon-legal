@@ -1,0 +1,64 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En la funda, grabadas, las instrucciones para reproducirlo, y el mismo mapa de púlsares.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Las trayectorias de las Vóyayer se separaron en el sistema solar exterior.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Hoy las dos han cruzado la frontera del viento solar.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pero aquí está la diferencia que importa. Una señal de radio viaja a la velocidad de la luz y se debilita al expandirse.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Un objeto viaja miles de veces más despacio, pero no se apaga. Solo envejece.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "A su velocidad actual, a la Vóyayer uno le costaría decenas de miles de años recorrer la distancia hasta la estrella más cercana.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y luego está todo lo que nunca quisimos enviar.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Un siglo de radio, de televisión y de radares militares.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo que más lejos llegaría no son nuestras emisoras, sino nuestros haces de radar más potentes, apuntados durante minutos a un punto concreto del cielo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Durante décadas, todo esto fue en una sola dirección: nosotros hablando, el universo callado.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Hasta una noche de agosto de mil novecientos setenta y siete. Cinco días antes de que despegara la primera Vóyayer.",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}
