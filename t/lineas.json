@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 13.06,
+  "acierto": 0.91,
+  "parecido": 0.892,
+  "idioma_oido": "en",
+  "prob_idioma": 0.997,
+  "expresividad": 3.42,
+  "tono_hz": 111,
+  "ganancia_db": 0.0,
+  "lufs": -16.8,
+  "texto": "There's one more detail, and it's the one that fuelled many of the later theories. Ivanov ordered a radiological test of the clothing. It was signed by Sverdlovsk's chief radiologist, Levashov, in late May.",
+  "pausa": 0.5
+ }
+]
