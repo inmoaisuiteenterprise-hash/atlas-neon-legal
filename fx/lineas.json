@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.18,
+  "acierto": 0.95,
+  "parecido": 0.817,
+  "idioma_oido": "es",
+  "prob_idioma": 0.998,
+  "expresividad": 2.92,
+  "tono_hz": 93,
+  "ganancia_db": 1.3,
+  "lufs": -16.0,
+  "texto": "Los haces de radar apuntados a otros planetas, breves y estrechos, llegarían mucho más lejos: hasta unos doce mil años luz.",
+  "pausa": 0.55
+ }
+]
