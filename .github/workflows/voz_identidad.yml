@@ -1,0 +1,75 @@
+# Casting de la identidad vocal común OSCURNA/OBSCURNA (Qwen3-TTS, Apache 2.0, CPU). Sin secretos y sin coste.
+# Se lanza al subir voz/pedidos_identidad/<trabajo>.json:
+#   {"trabajo": "idv1", "guiones": ["A_en_cast", ...], "comparar": {"etiqueta": "ruta.wav o rama:ruta.wav", ...}}
+# Lee voz/identidad/<trabajo>/<guion>.json (script voz/qwen/identidad.py) y deja todo en la rama salidas-identidad-<trabajo>.
+# No toca qwen.py ni la producción de los documentales.
+name: "Voz identidad · casting"
+on:
+  push:
+    branches: [main]
+    paths: ["voz/pedidos_identidad/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      guiones: ${{ steps.p.outputs.guiones }}
+      trabajo: ${{ steps.p.outputs.trabajo }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- voz/pedidos_identidad | tail -1); [ -n "$f" ] || f=$(ls -t voz/pedidos_identidad/*.json | head -1); cat $f
+          python3 -c "import json;p=json.load(open('$f'));print('guiones='+json.dumps(p['guiones']));print('trabajo='+p['trabajo'])" >> $GITHUB_OUTPUT
+          echo "$f" > pedido.txt
+  voz:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        guion: ${{ fromJSON(needs.plan.outputs.guiones) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts faster-whisper soundfile librosa --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Guion ${{ matrix.guion }}
+        run: python voz/qwen/identidad.py voz/identidad/${{ needs.plan.outputs.trabajo }}/${{ matrix.guion }}.json out/${{ matrix.guion }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "id-${{ matrix.guion }}", path: out }
+  juntar:
+    needs: [plan, voz]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "id-*", path: salida, merge-multiple: true }
+      - name: Matriz de identidad
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile librosa --extra-index-url https://download.pytorch.org/whl/cpu
+          f=voz/pedidos_identidad/${{ needs.plan.outputs.trabajo }}.json
+          args=$(python3 voz/qwen/prepara_comparar.py "$f" salida)
+          python voz/qwen/comparar.py salida/identidad_matriz.json $args | tee salida/identidad_matriz.txt
+      - name: Guardar en salidas-identidad-${{ needs.plan.outputs.trabajo }}
+        run: |
+          cd salida && ls
+          git init -q -b salidas-identidad-${{ needs.plan.outputs.trabajo }} && git add -A
+          git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Identidad vocal ${{ needs.plan.outputs.trabajo }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" salidas-identidad-${{ needs.plan.outputs.trabajo }}
