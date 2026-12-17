@@ -1,1 +1,83 @@
-{"fin_relieve": 10.0, "estimado": true}
+{
+ "lineas": [
+  [
+   1.0,
+   7.36
+  ],
+  [
+   7.98,
+   10.22
+  ],
+  [
+   10.76,
+   16.64
+  ],
+  [
+   17.32,
+   22.72
+  ],
+  [
+   23.18,
+   28.25
+  ],
+  [
+   29.0,
+   36.04
+  ],
+  [
+   36.42,
+   43.34
+  ],
+  [
+   43.8,
+   48.04
+  ],
+  [
+   48.64,
+   54.92
+  ]
+ ],
+ "palabras": {
+  "hablo": [
+   22.36,
+   22.72
+  ],
+  "filas": [
+   33.62,
+   34.74
+  ],
+  "numeros": [
+   38.46,
+   38.74
+  ],
+  "moleculas": [
+   39.2,
+   39.78
+  ],
+  "figura": [
+   40.04,
+   40.98
+  ],
+  "solar": [
+   41.22,
+   41.94
+  ],
+  "telescopio": [
+   42.34,
+   43.34
+  ],
+  "recorrido": [
+   51.66,
+   52.86
+  ],
+  "diametro": [
+   11.62,
+   12.72
+  ]
+ },
+ "fin_relieve": 10.66,
+ "anillo": 8.38,
+ "inicio_2d": 16.72,
+ "fin": 57.12,
+ "nota": "L4/L5 corregidas a mano: el ASR no reconoci\u00f3 \u00abtres minutos. Mil seiscientos setenta y nueve\u00bb; l\u00edmites por energ\u00eda (voz 27,25 s y 28,0 s de la toma)."
+}
