@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 2.48,
+  "acierto": 0.83,
+  "parecido": 0.948,
+  "texto": "Once de julio de mil ochocientos noventa y siete.",
+  "pausa": 1.0
+ },
+ {
+  "i": 1,
+  "a": 3.48,
+  "b": 7.81,
+  "acierto": 0.83,
+  "parecido": 0.948,
+  "texto": "Tres hombres suben a la barquilla de un globo de hidrógeno.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 8.41,
+  "b": 10.96,
+  "acierto": 0.83,
+  "parecido": 0.948,
+  "texto": "Quieren cruzar el Polo Norte por el aire.",
+  "pausa": 1.0
+ },
+ {
+  "i": 3,
+  "a": 11.96,
+  "b": 15.47,
+  "acierto": 0.83,
+  "parecido": 0.948,
+  "texto": "Durante los primeros minutos, todo parece funcionar.",
+  "pausa": 0.8
+ },
+ {
+  "i": 4,
+  "a": 16.27,
+  "b": 19.17,
+  "acierto": 0.83,
+  "parecido": 0.948,
+  "texto": "Después, el globo desaparece en el horizonte.",
+  "pausa": 1.2
+ },
+ {
+  "i": 5,
+  "a": 20.37,
+  "b": 23.81,
+  "acierto": 0.83,
+  "parecido": 0.948,
+  "texto": "Pasarían treinta y tres años antes de que alguien supiera qué ocurrió.",
+  "pausa": 0.8
+ }
+]
