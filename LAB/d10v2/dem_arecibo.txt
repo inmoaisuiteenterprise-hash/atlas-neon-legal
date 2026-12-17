@@ -1,0 +1,1 @@
+Terrain Tiles terrarium z13 (USGS 3DEP/NED + SRTM, dominio público; AWS Open Data). Recorte filas 0:1700, columnas 287:2787 del mosaico tx0=2571 ty0=3667; 18,14 m/px (Web Mercator a 18,3° N). Telescopio en (fila 1087, col 1250) del recorte.
