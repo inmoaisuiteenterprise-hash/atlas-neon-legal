@@ -40,7 +40,14 @@ jobs:
           c = json.loads(os.environ["CFG"]); k = int(os.environ["K"]); n = c["trozos"]; f0, f1 = c["f0"], c["f1"]
           per = math.ceil((f1 - f0 + 1) / n); a = f0 + k * per; b = min(f1, a + per - 1)
           out = "/tmp/fr"; os.makedirs(out, exist_ok=True)
-          subprocess.run(["python3", c["script"], out, str(a), str(b), "--muestras", str(c.get("muestras", 20))] + c.get("args", []), check=True)
+          if c.get("por_fotograma"):   # un proceso por fotograma (evita fallos acumulados de Blender) y hasta 3 reintentos
+              for f in range(a, b + 1):
+                  for intento in range(3):
+                      r = subprocess.run(["python3", c["script"], out, str(f), str(f), "--muestras", str(c.get("muestras", 20)), "--fotogramas", str(f)] + c.get("args", []))
+                      if os.path.exists(f"{out}/f{f:04d}.png"): break
+                  else: raise SystemExit(f"fotograma {f} fallido")
+          else:
+              subprocess.run(["python3", c["script"], out, str(a), str(b), "--muestras", str(c.get("muestras", 20))] + c.get("args", []), check=True)
           os.makedirs("/tmp/o", exist_ok=True)
           subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "30", "-start_number", str(a), "-i", f"{out}/f%04d.png", "-frames:v", str(b - a + 1),
                           "-c:v", "libx264", "-crf", "12", "-preset", "slow", "-pix_fmt", "yuv420p", f"/tmp/o/seg_{k:02d}.mp4"], check=True)
