@@ -1,0 +1,60 @@
+# Laboratorio OSCURNA: render Blender (bpy de PyPI, Cycles CPU + OIDN) por trozos en paralelo. Sin claves ni coste (repositorio público).
+# Pedido LAB/pedidos/<trabajo>.json: {"trabajo","script","args":[...],"f0","f1","trozos","muestras","rama"}. Resultado: rama <rama> con seg_NN.mp4 (CRF 12, sin audio) + anclas.json.
+name: "Laboratorio · Blender por trozos"
+on:
+  push:
+    branches: [lab-blender]
+    paths: ["LAB/pedidos/*.json"]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      trozos: ${{ steps.p.outputs.trozos }}
+      cfg: ${{ steps.p.outputs.cfg }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- LAB/pedidos 2>/dev/null | tail -1); [ -n "$f" ] || f=$(ls -t LAB/pedidos/*.json | head -1); cat $f
+          python3 -c "import json;p=json.load(open('$f'));print('trozos='+json.dumps(p.get('solo') or list(range(p['trozos']))));print('cfg='+json.dumps(p))" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: ${{ fromJson(needs.plan.outputs.trozos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: sudo apt-get install -y -qq libxi6 libxkbcommon0 libxxf86vm1 libxfixes3 libxrender1 libsm6 ffmpeg >/dev/null; pip install -q bpy==5.3.1 numpy
+      - env: { CFG: "${{ needs.plan.outputs.cfg }}", K: "${{ matrix.trozo }}" }
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, math
+          c = json.loads(os.environ["CFG"]); k = int(os.environ["K"]); n = c["trozos"]; f0, f1 = c["f0"], c["f1"]
+          per = math.ceil((f1 - f0 + 1) / n); a = f0 + k * per; b = min(f1, a + per - 1)
+          out = "/tmp/fr"; os.makedirs(out, exist_ok=True)
+          subprocess.run(["python3", c["script"], out, str(a), str(b), "--muestras", str(c.get("muestras", 20))] + c.get("args", []), check=True)
+          os.makedirs("/tmp/o", exist_ok=True)
+          subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-framerate", "30", "-start_number", str(a), "-i", f"{out}/f%04d.png", "-frames:v", str(b - a + 1),
+                          "-c:v", "libx264", "-crf", "12", "-preset", "slow", "-pix_fmt", "yuv420p", f"/tmp/o/seg_{k:02d}.mp4"], check=True)
+          if k == 0:
+              for x in os.listdir(out):
+                  if x.endswith(".json"): subprocess.run(["cp", f"{out}/{x}", "/tmp/o/"])
+          open(f"/tmp/o/seg_{k:02d}.txt", "w").write(f"{a} {b}\n")
+          PY
+      - env: { CFG: "${{ needs.plan.outputs.cfg }}", K: "${{ matrix.trozo }}" }
+        run: |
+          R=$(python3 -c "import json,os;print(json.loads(os.environ['CFG'])['rama'])")
+          cd /tmp/o && git init -q -b x && git config user.name atlas-bot && git config user.email atlas-bot@users.noreply.github.com
+          git add -A && git commit -qm "trozo $K"
+          for i in 1 2 3 4 5 6 7 8; do
+            if git fetch -q "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" "$R" 2>/dev/null; then git rebase -q FETCH_HEAD || { git rebase --abort; git reset -q --soft FETCH_HEAD; git commit -qm "trozo $K"; }; fi
+            git push -q "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$R" && break; sleep $((RANDOM % 20 + 5))
+          done
