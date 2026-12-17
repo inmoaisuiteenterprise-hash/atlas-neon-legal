@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.861,
+  "texto": "París, veintisiete de noviembre de mil ochocientos noventa y cinco."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.786,
+  "texto": "Alfred Nobel firma un documento de cuatro páginas que decidirá el destino de su "
+ },
+ {
+  "i": 2,
+  "desv_st": 0.5,
+  "parecido": 0.809,
+  "texto": "Empieza con una frase solemne: «Yo, el abajo firmante, Alfred Bernhard Nobel, de"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.9,
+  "parecido": 0.774,
+  "texto": "Y termina con el lugar, la fecha y su nombre completo."
+ }
+]

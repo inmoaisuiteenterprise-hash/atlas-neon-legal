@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.0,
+  "acierto": 0.15,
+  "parecido": 0.861,
+  "idioma_oido": "es",
+  "prob_idioma": 0.98,
+  "expresividad": 3.15,
+  "tono_hz": 108,
+  "ganancia_db": 1.1,
+  "lufs": -16.0,
+  "texto": "París, veintisiete de noviembre de mil ochocientos noventa y cinco.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 4.7,
+  "b": 9.93,
+  "acierto": 1.0,
+  "parecido": 0.786,
+  "idioma_oido": "es",
+  "prob_idioma": 0.996,
+  "expresividad": 3.73,
+  "tono_hz": 86,
+  "ganancia_db": 1.6,
+  "lufs": -16.0,
+  "texto": "Alfred Nobel firma un documento de cuatro páginas que decidirá el destino de su fortuna.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 10.53,
+  "b": 19.22,
+  "acierto": 1.0,
+  "parecido": 0.809,
+  "idioma_oido": "es",
+  "prob_idioma": 0.98,
+  "expresividad": 2.95,
+  "tono_hz": 87,
+  "ganancia_db": 1.1,
+  "lufs": -16.0,
+  "texto": "Empieza con una frase solemne: «Yo, el abajo firmante, Alfred Bernhard Nobel, declaro por la presente…»",
+  "pausa": 0.8
+ },
+ {
+  "i": 3,
+  "a": 20.02,
+  "b": 24.49,
+  "acierto": 1.0,
+  "parecido": 0.774,
+  "idioma_oido": "it",
+  "prob_idioma": 0.537,
+  "expresividad": 3.96,
+  "tono_hz": 86,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "Y termina con el lugar, la fecha y su nombre completo.",
+  "pausa": 0.8
+ }
+]
