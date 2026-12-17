@@ -1,0 +1,412 @@
+{
+ "guion": "A3_es_prueba.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "p01",
+   "texto": "El 11 de julio de 1897, tres hombres despegaron de la isla de Danes, en el archipiélago de Svalbard, a bordo de un globo de hidrógeno llamado Örnen: el Águila. Su objetivo era cruzar el Polo Norte por el aire.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.32,
+     "dur_s": 14.72,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.727,
+     "transcripcion": "El 11 de julio de 1897, tres hombres despegaron de la isla de Danes, en el archipiélago de  Svalbard, a bordo de un globo de hidrógeno llamado Ernen, el Águila.  Su objetivo era cruzar el polo norte por el aire."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.74,
+     "dur_s": 14.72,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.683,
+     "transcripcion": "El 11 de julio de 1897, tres hombres despegaron de la isla de Danes, en el archipiélago de  Svalbard, a bordo de un globo de hidrógeno llamado Ernen, el Águila. Su objetivo era cruzar  el polo norte por el aire."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 3.12,
+     "dur_s": 15.36,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.713,
+     "transcripcion": "El 11 de julio de 1897, tres hombres despegaron de la isla de Danes, en el archipiélago de Svalbard,  a bordo de un globo de hidrógeno llamado Ernen, el Águila. Su objetivo era cruzar el polo norte por el aire."
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "texto": "Nadie volvió a verlos. Entonces, ¿cómo puede desaparecer una expedición entera… y reaparecer treinta y tres años después?",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.833,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 2.97,
+     "dur_s": 9.36,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.559,
+     "transcripcion": "Nadie volvió a verlos. Entonces, ¿cómo puede desaparecer una expedición entera?  Y reaparecer 33 años después."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.833,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.68,
+     "dur_s": 8.64,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.537,
+     "transcripcion": "Nadie volvió a verlos. Entonces, ¿cómo puede desaparecer una expedición entera y  reaparecer 33 años después?"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.833,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 2.56,
+     "dur_s": 8.72,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.527,
+     "transcripcion": "Nadie volvió a verlos. Entonces, ¿cómo puede desaparecer una expedición entera y  reaparecer 33 años después?"
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "texto": "Una señal de radio no se debilita porque se canse. Se debilita porque se reparte: cada vez que se duplica la distancia, su energía se extiende sobre una superficie cuatro veces mayor. Por eso, a casi veintiséis mil millones de kilómetros, la Voyager 1 llega a la Tierra con una diminuta fracción de una billonésima de vatio.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.747,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.99,
+     "dur_s": 19.44,
+     "vocales_s": 5.61,
+     "atasco": false,
+     "total": 2.475,
+     "transcripcion": "Una señal de radio no se debilita porque se canse. Se debilita porque se reparte. Cada  vez que se duplica la distancia, su energía se extiende sobre una superficie cuatro veces  mayor. Por eso, a casi 26 mil millones de kilómetros, la Voyager 1 llega a la tierra  con una diminuta fracción de una billonésima debatio."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.695,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.02,
+     "dur_s": 20.24,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.424,
+     "transcripcion": "Una señal de radio no se debilita porque se canse. Se debilita porque se reparte. Cada vez que se  duplica la distancia, su energía se extiende sobre una superficie cuatro veces mayor. Por eso,  a casi 26 mil millones de kilómetros, la boya yeruno llega a la tierra con una diminuta  fracción de una billonesima debatio."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.73,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.63,
+     "dur_s": 19.28,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 2.427,
+     "transcripcion": "Una señal de radio no se debilita porque se canse. Se debilita porque se reparte. Cada  vez que se duplica la distancia, su energía se extiende sobre una superficie cuatro veces  mayor. Por eso, a casi 26 mil millones de kilómetros, la Voyager 1 llega a la tierra  con una diminuta fracción de una billonesima debatio."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "texto": "En agosto de 1930, la tripulación de un barco noruego desembarcó en Kvitøya, una isla casi siempre cercada por el hielo. Junto a una roca, encontraron un bote. Era el bote de la expedición de Andrée.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.744,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 2.99,
+     "dur_s": 13.52,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.473,
+     "transcripcion": "En agosto de 1930, la tripulación de un barco noruego desembarcó en Quitoya,  una isla casi siempre cercada por el hielo. Junto a una roca, encontraron un bote. Era el bote de la  expedición de André."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.744,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 3.02,
+     "dur_s": 14.24,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.476,
+     "transcripcion": "En agosto de 1930, la tripulación de un barco noruego desembarcó en Quitoya, una isla casi  siempre cercada por el hielo. Junto a una roca, encontraron un bote. Era el bote de la expedición  de André."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.744,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 98,
+     "expr_st": 2.3,
+     "dur_s": 12.96,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.418,
+     "transcripcion": "En agosto de 1930, la tripulación de un barco noruego desembarcó en Quitoya,  una isla casi siempre cercada por el hielo. Junto a una roca, encontraron un bote. Era el bote de la  expedición de André."
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "texto": "Entre los objetos recuperados había diarios. Sus últimas anotaciones son breves, casi fragmentos. No hablan de grandes descubrimientos. Hablan del frío, del cansancio… y de tres personas que, a pesar de todo, siguieron escribiendo lo que veían.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 101,
+     "expr_st": 3.31,
+     "dur_s": 16.08,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.755,
+     "transcripcion": "Entre los objetos recuperados había diarios. Sus últimas anotaciones son breves, casi fragmentos, no hablan de grandes descubrimientos, hablan del frío, del cansancio y de tres personas que, a pesar de todo, siguieron escribiendo lo que veían."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 16.72,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.734,
+     "transcripcion": "Entre los objetos recuperados había diarios. Sus últimas anotaciones son breves, casi fragmentos.  No hablan de grandes descubrimientos. Hablan del frío, del cansancio y de tres personas que,  a pesar de todo, siguieron escribiendo lo que veían."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 102,
+     "expr_st": 3.48,
+     "dur_s": 16.32,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "Entre los objetos recuperados había diarios. Sus últimas anotaciones son  breves, casi fragmentos. No hablan de grandes descubrimientos. Hablan del frío,  del cansancio y de tres personas que, a pesar de todo, siguieron escribiendo lo que veían."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "texto": "Durante décadas, investigadores, periodistas y familiares revisaron una y otra vez las mismas fotografías, los mismos diarios y los mismos registros meteorológicos, convencidos de que en algún detalle aparentemente insignificante, una fecha, una sombra, una anotación al margen, seguía escondida la explicación que nadie había conseguido ver.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.84,
+     "dur_s": 21.04,
+     "vocales_s": 5.61,
+     "atasco": false,
+     "total": 2.717,
+     "transcripcion": "Durante décadas, investigadores, periodistas y familiares revisaron una y otra vez las mismas fotografías,  los mismos diarios y los mismos registros meteorológicos, convencidos de que en algún detalle aparentemente insignificante,  una fecha, una sombra, una anotación al margen, seguía escondida la explicación que nadie había conseguido ver."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.58,
+     "dur_s": 20.8,
+     "vocales_s": 5.67,
+     "atasco": false,
+     "total": 2.653,
+     "transcripcion": "Durante décadas, investigadores, periodistas y familiares revisaron una y otra vez las mismas  fotografías, los mismos diarios y los mismos registros meteorológicos, convencidos de que  en algún detalle aparentemente insignificante, una fecha, una sombra, una anotacional margen,  seguía escondida la explicación que nadie había conseguido ver."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.26,
+     "dur_s": 21.04,
+     "vocales_s": 5.61,
+     "atasco": false,
+     "total": 2.671,
+     "transcripcion": "Durante décadas, investigadores, periodistas y familiares revisaron una y otra vez las mismas  fotografías, los mismos diarios y los mismos registros meteorológicos, convencidos de que  en algún detalle aparentemente insignificante, una fecha, una sombra, una anotación al margen,  seguía escondida la explicación que nadie había conseguido ver."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "texto": "Salomon August Andrée, Nils Strindberg y Knut Frænkel partieron desde Spitsbergen. Sesenta y dos años después, en los Urales, el grupo de Ígor Diátlov salió de Sverdlovsk. Y en 1977, en Ohio, el astrónomo Jerry Ehman rodeó con tinta roja seis caracteres: 6EQUJ5.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.467,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 105,
+     "expr_st": 3.05,
+     "dur_s": 23.28,
+     "vocales_s": 3.26,
+     "atasco": false,
+     "total": 2.199,
+     "transcripcion": "Salomon Augustandré, Nils Stringberg y Knut Frenkel partieron desde Spitzbergen.  62 años después, en Los Urales, el grupo de Igor Dyatlov salió de Sberdlovsk.  Y en 1977, en Ohio, el astrónomo Jerry Iman rodeó con tinta roja seis caracteres.  Seis, E, Q, U, J, cinco."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.521,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 22.08,
+     "vocales_s": 3.44,
+     "atasco": false,
+     "total": 2.253,
+     "transcripcion": "Salomon Augustandré, Nils Strindberg y Knut Frenkel partieron desde Spitzbergen.  62 años después, en Los Urales, el grupo de Igor Dyatlov salió de Sberdlovsk, y en 1977,  en Ohio, el astrónomo Jerry Iman rodeó con tinta roja seis caracteres, seis EQUJ5."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.498,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.65,
+     "dur_s": 21.68,
+     "vocales_s": 3.51,
+     "atasco": false,
+     "total": 2.198,
+     "transcripcion": "Salomon Augustandré, Nils Strindberg y Knut Frenkel partieron desde Spitzbergen.  62 años después, en Los Urales, el grupo de Igor Dyatlov salió de Sberdlovsk, y  en 1977, en Ohio, el astrónomo Jerry Iman rodeó con tinta roja 6 caracteres, 6 EQJ-5."
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "texto": "Quizá nunca sepamos con certeza qué ocurrió en cada uno de esos lugares. Pero cada documento que sobrevive es una pregunta que alguien decidió no olvidar. Y mientras exista esa pregunta, el expediente sigue abierto.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 95,
+     "expr_st": 3.35,
+     "dur_s": 13.6,
+     "vocales_s": 5.59,
+     "atasco": false,
+     "total": 2.729,
+     "transcripcion": "Quizá nunca sepamos con certeza que ocurrió en cada uno de esos lugares,  pero cada documento que sobrevive es una pregunta que alguien decidió no olvidar.  Y mientras exista esa pregunta, el expediente sigue abierto."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 3.38,
+     "dur_s": 12.64,
+     "vocales_s": 6.01,
+     "atasco": false,
+     "total": 2.761,
+     "transcripcion": "Quizá nunca sepamos con certeza qué ocurrió en cada uno de esos lugares, pero cada documento  que sobrevive, es una pregunta que alguien decidió no olvidar.  Y mientras exista esa pregunta, el expediente sigue abierto."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.71,
+     "dur_s": 13.36,
+     "vocales_s": 5.69,
+     "atasco": false,
+     "total": 2.707,
+     "transcripcion": "Quizá nunca sepamos con certeza qué ocurrió en cada uno de esos lugares, pero cada documento  que sobrevive es una pregunta que alguien decidió no olvidar.  Y mientras exista esa pregunta, el expediente sigue abierto."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.7,
+  "duracion_s": 129.94,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.853,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.129,
+ "media_f0_hz": 98.375
+}

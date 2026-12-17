@@ -1,0 +1,27 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Loaded the voice encoder model on cpu in 0.03 seconds.
+	A2_es_cast	A2_es_prue	A3_es_cast	A3_es_prue	ref_en_b	ref_a_es	ref_a_es_e	prod_en_an	prod_es_ex
+A2_es_cast	1.000	0.999	0.999	0.998	0.982	0.993	0.992	0.991	0.979
+A2_es_prueba	0.999	1.000	0.998	0.999	0.981	0.992	0.991	0.992	0.982
+A3_es_cast	0.999	0.998	1.000	0.999	0.983	0.993	0.994	0.992	0.979
+A3_es_prueba	0.998	0.999	0.999	1.000	0.982	0.992	0.992	0.993	0.981
+ref_en_b	0.982	0.981	0.983	0.982	1.000	0.989	0.989	0.989	0.956
+ref_a_es	0.993	0.992	0.993	0.992	0.989	1.000	0.999	0.988	0.967
+ref_a_es_eq	0.992	0.991	0.994	0.992	0.989	0.999	1.000	0.988	0.966
+prod_en_andr	0.991	0.992	0.992	0.993	0.989	0.988	0.988	1.000	0.975
+prod_es_exp0	0.979	0.982	0.979	0.981	0.956	0.967	0.966	0.975	1.000
+Resemblyzer
+	A2_es_cast	A2_es_prue	A3_es_cast	A3_es_prue	ref_en_b	ref_a_es	ref_a_es_e	prod_en_an	prod_es_ex
+A2_es_cast	1.000	0.987	0.988	0.985	0.812	0.967	0.966	0.872	0.752
+A2_es_prueba	0.987	1.000	0.980	0.993	0.803	0.955	0.952	0.871	0.773
+A3_es_cast	0.988	0.980	1.000	0.988	0.818	0.960	0.967	0.880	0.724
+A3_es_prueba	0.985	0.993	0.988	1.000	0.812	0.954	0.959	0.876	0.754
+ref_en_b	0.812	0.803	0.818	0.812	1.000	0.823	0.830	0.898	0.631
+ref_a_es	0.967	0.955	0.960	0.954	0.823	1.000	0.988	0.846	0.715
+ref_a_es_eq	0.966	0.952	0.967	0.959	0.830	0.988	1.000	0.849	0.709
+prod_en_andr	0.872	0.871	0.880	0.876	0.898	0.846	0.849	1.000	0.665
+prod_es_exp0	0.752	0.773	0.724	0.754	0.631	0.715	0.709	0.665	1.000
