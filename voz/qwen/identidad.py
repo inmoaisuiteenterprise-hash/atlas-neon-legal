@@ -18,7 +18,7 @@ from qwen_tts import Qwen3TTSModel
 G, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT + "/tomas", exist_ok=True)
 g = json.load(open(G, encoding="utf-8")); modo = g.get("modo", "clon"); IDI = g.get("idioma", "Spanish"); WL = "en" if IDI == "English" else "es"
 torch.set_num_threads(max(1, os.cpu_count() or 1))
-RAIZ = os.path.join(os.path.dirname(os.path.abspath(G)), "..")
+RAIZ = os.path.join(os.path.dirname(os.path.abspath(G)), "..", "..")   # voz/
 
 def carga(nombre):
     import time
