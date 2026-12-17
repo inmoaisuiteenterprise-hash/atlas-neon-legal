@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 4.91,
+  "acierto": 0.93,
+  "parecido": 0.933,
+  "texto": "Este es el testamento de Alfred Nobel, escrito a mano, en sueco.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 5.61,
+  "b": 16.46,
+  "acierto": 0.93,
+  "parecido": 0.933,
+  "texto": "Empieza con una fórmula legal: «Yo, el abajo firmante, Alfred Bernhard Nobel, declaro, tras madura reflexión, mi última voluntad».",
+  "pausa": 0.8
+ },
+ {
+  "i": 2,
+  "a": 17.26,
+  "b": 24.38,
+  "acierto": 0.93,
+  "parecido": 0.933,
+  "texto": "En la última página, una frase deja claro que este es el único testamento válido, y que anula todos los anteriores.",
+  "pausa": 0.7
+ },
+ {
+  "i": 3,
+  "a": 25.08,
+  "b": 30.54,
+  "acierto": 0.93,
+  "parecido": 0.933,
+  "texto": "Después, el lugar y la fecha: París, veintisiete de noviembre de mil ochocientos noventa y cinco.",
+  "pausa": 0.6
+ },
+ {
+  "i": 4,
+  "a": 31.14,
+  "b": 33.23,
+  "acierto": 0.93,
+  "parecido": 0.933,
+  "texto": "Y la firma.",
+  "pausa": 0.7
+ },
+ {
+  "i": 5,
+  "a": 33.93,
+  "b": 38.86,
+  "acierto": 0.93,
+  "parecido": 0.933,
+  "texto": "Debajo, cuatro testigos declaran que firmó con pleno juicio y por libre voluntad.",
+  "pausa": 1.0
+ }
+]

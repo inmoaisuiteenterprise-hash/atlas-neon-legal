@@ -1,0 +1,83 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 7.02,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "Puerto Rico. Al norte de la isla, entre colinas de piedra caliza, hay un valle con forma de cuenco.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 7.72,
+  "b": 10.54,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "Ahí se construyó el radiotelescopio de Arecibo.",
+  "pausa": 0.6
+ },
+ {
+  "i": 2,
+  "a": 11.14,
+  "b": 17.63,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "Su plato medía trescientos cinco metros de diámetro. Durante más de cincuenta años fue el mayor del mundo.",
+  "pausa": 0.9
+ },
+ {
+  "i": 3,
+  "a": 18.53,
+  "b": 24.5,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "El dieciséis de noviembre de mil novecientos setenta y cuatro, el telescopio no escuchó. Habló.",
+  "pausa": 1.1
+ },
+ {
+  "i": 4,
+  "a": 25.6,
+  "b": 31.68,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "Emitió un mensaje de mil seiscientos setenta y nueve unos y ceros, en menos de tres minutos.",
+  "pausa": 0.7
+ },
+ {
+  "i": 5,
+  "a": 32.38,
+  "b": 39.58,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "Mil seiscientos setenta y nueve solo se puede repartir en un rectángulo de una forma: setenta y tres filas por veintitrés columnas.",
+  "pausa": 0.7
+ },
+ {
+  "i": 6,
+  "a": 40.28,
+  "b": 47.62,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "Ordenados así, los bits dibujan números, moléculas, una figura humana, el sistema solar, y el propio telescopio.",
+  "pausa": 0.9
+ },
+ {
+  "i": 7,
+  "a": 48.52,
+  "b": 53.29,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "El destino era el cúmulo de estrellas M13, a unos veinticinco mil años luz.",
+  "pausa": 0.7
+ },
+ {
+  "i": 8,
+  "a": 53.99,
+  "b": 60.85,
+  "acierto": 0.76,
+  "parecido": 0.944,
+  "texto": "Desde mil novecientos setenta y cuatro, la señal ha recorrido cincuenta y dos años luz. Le falta casi todo el camino.",
+  "pausa": 1.2
+ }
+]
