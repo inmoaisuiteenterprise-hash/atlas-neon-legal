@@ -1,0 +1,265 @@
+{
+ "guion": "B_es_cast.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_vox4_l2.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c01",
+   "texto": "A veces, los acontecimientos más importantes no empiezan con una explosión, ni con una advertencia. Empiezan con algo mucho más pequeño.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 88,
+     "expr_st": 1.65,
+     "dur_s": 9.84,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.602,
+     "transcripcion": "A veces, los acontecimientos más importantes no empiezan con una explosión, ni con una  advertencia, empiezan con algo mucho más pequeño."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 91,
+     "expr_st": 2.13,
+     "dur_s": 9.52,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.641,
+     "transcripcion": "A veces, los acontecimientos más importantes no empiezan con una explosión, ni con una  advertencia, empiezan con algo mucho más pequeño."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 1.7,
+     "dur_s": 10.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.606,
+     "transcripcion": "A veces, los acontecimientos más importantes no empiezan con una explosión, ni con una  advertencia. Empiezan con algo mucho más pequeño."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "Una fotografía. Una señal. Un documento que nadie volvió a mirar durante décadas.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 89,
+     "expr_st": 2.26,
+     "dur_s": 6.56,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.65,
+     "transcripcion": "una fotografía, una señal, un documento que nadie volvió a mirar durante décadas."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.978,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 87,
+     "expr_st": 1.81,
+     "dur_s": 6.72,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.612,
+     "transcripcion": "una fotografía, una señal, un documento que nadie volvió a mirar durante décadas."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.978,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 88,
+     "expr_st": 1.6,
+     "dur_s": 6.96,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.596,
+     "transcripcion": "una fotografía, una señal, un documento que nadie volvió a mirar durante décadas."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "Pero hay una pregunta que permanece. ¿Qué ocurrió realmente?",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 87,
+     "expr_st": 2.11,
+     "dur_s": 4.24,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.638,
+     "transcripcion": "pero hay una pregunta que permanece ¿Qué ocurrió realmente?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.977,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 85,
+     "expr_st": 1.17,
+     "dur_s": 5.12,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 2.558,
+     "transcripcion": "Pero hay una pregunta que permanece ¿Qué ocurrió realmente?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 104,
+     "expr_st": 2.63,
+     "dur_s": 4.32,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.685,
+     "transcripcion": "Pero hay una pregunta que permanece ¿Qué ocurrió realmente?"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 90,
+     "expr_st": 2.17,
+     "dur_s": 10.32,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.647,
+     "transcripcion": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron  respuestas, otras descubrieron nuevas contradicciones."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 93,
+     "expr_st": 2.24,
+     "dur_s": 11.44,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.653,
+     "transcripcion": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron  respuestas. Otras descubrieron nuevas contradicciones."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 93,
+     "expr_st": 1.85,
+     "dur_s": 10.72,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.619,
+     "transcripcion": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron  respuestas. Otras descubrieron nuevas contradicciones."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "Y quizá lo más inquietante no sea lo que sabemos. Sino aquello que todavía no hemos conseguido explicar.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.978,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 89,
+     "expr_st": 1.78,
+     "dur_s": 6.64,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.609,
+     "transcripcion": "Y quizá lo más inquietante no sea lo que sabemos, sino aquello que todavía no hemos  conseguido explicar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.978,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 87,
+     "expr_st": 1.75,
+     "dur_s": 6.72,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.607,
+     "transcripcion": "Y quizá lo más inquietante no sea lo que sabemos, sino aquello que todavía no hemos  conseguido explicar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 86,
+     "expr_st": 1.38,
+     "dur_s": 6.56,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.578,
+     "transcripcion": "y quizá lo más inquietante no sea lo que sabemos, sino aquello que todavía no hemos conseguido explicar."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -21.0,
+  "ganancia_global_db": 1.2,
+  "duracion_s": 40.5,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.981,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.208,
+ "media_f0_hz": 93.2
+}
