@@ -1,0 +1,412 @@
+{
+ "guion": "C_en_prueba.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_c3.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "p01",
+   "texto": "On the 11th of July, 1897, three men lifted off from Danes Island, in the Svalbard archipelago, aboard a hydrogen balloon called the Örnen: the Eagle. Their goal was to cross the North Pole by air.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 104,
+     "expr_st": 3.6,
+     "dur_s": 16.0,
+     "vocales_s": 3.12,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "On the 11th of July, 1897, three men lifted off from Danes Island in the Svalbard archipelago aboard a hydrogen balloon called the Ernan, the Eagle.  Their goal was to cross the North Pole by air."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.972,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.58,
+     "dur_s": 15.76,
+     "vocales_s": 3.17,
+     "atasco": false,
+     "total": 2.666,
+     "transcripcion": "On the 11th of July, 1897, three men lifted off from Danes Island in the Svalbard archipelago aboard a hydrogen balloon called the Ernan, the Eagle.  Their goal was to cross the North Pole by air."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.972,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 107,
+     "expr_st": 3.31,
+     "dur_s": 14.24,
+     "vocales_s": 3.51,
+     "atasco": false,
+     "total": 2.725,
+     "transcripcion": "On the 11th of July, 1897, three men lifted off from Danes Island in the Svalbard Archipelago aboard a hydrogen balloon called the Ernan, the Eagle.  Their goal was to cross the North Pole by air."
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "texto": "No one saw them again. So how does an entire expedition vanish… and then reappear thirty-three years later?",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.895,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 116,
+     "expr_st": 3.14,
+     "dur_s": 8.08,
+     "vocales_s": 3.71,
+     "atasco": false,
+     "total": 2.636,
+     "transcripcion": "No one saw them again, so how does an entire expedition vanish, and then reappear 33 years later?"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.24,
+     "dur_s": 8.24,
+     "vocales_s": 3.64,
+     "atasco": false,
+     "total": 2.561,
+     "transcripcion": "No one saw them again. So how does an entire expedition vanish and then reappear 33 years later?"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.895,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 113,
+     "expr_st": 3.56,
+     "dur_s": 8.56,
+     "vocales_s": 3.5,
+     "atasco": false,
+     "total": 2.668,
+     "transcripcion": "No one saw them again.  So how does an entire expedition vanish  and then reappear 33 years later?"
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "texto": "A radio signal doesn't fade because it gets tired. It fades because it spreads out: every time the distance doubles, its energy is stretched across an area four times larger. That's why, from nearly twenty-six billion kilometres away, Voyager 1 reaches Earth with a tiny fraction of a trillionth of a watt.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 119,
+     "expr_st": 3.45,
+     "dur_s": 21.04,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.71,
+     "transcripcion": "A radio signal doesn't fade because it gets tired.  It fades because it spreads out.  Every time the distance doubles, its energy is stretched across an area four times larger.  That's why, from nearly 26 billion kilometers away, Voyager 1 reaches Earth with a tiny  fraction of a trillionth of a watt."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.65,
+     "dur_s": 19.12,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.646,
+     "transcripcion": "A radio signal doesn't fade because it gets tired.  It fades because it spreads out.  Every time the distance doubles, its energy is stretched across an area four times larger.  That's why, from nearly 26 billion kilometers away, Voyager 1 reaches Earth with a tiny  fraction of a trillionth of a watt."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 103,
+     "expr_st": 3.05,
+     "dur_s": 19.44,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.677,
+     "transcripcion": "A radio signal doesn't fade because it gets tired, it fades because it spreads out.  Every time the distance doubles, its energy is stretched across an area four times larger.  That's why from nearly 26 billion kilometers away, Voyager 1 reaches Earth with a tiny  fraction of a trillionth of a watt."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "texto": "In August 1930, the crew of a Norwegian ship went ashore on Kvitøya, an island almost always locked in by ice. Beside a rock, they found a boat. It was the boat of the Andrée expedition.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.972,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 1.81,
+     "dur_s": 13.84,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.605,
+     "transcripcion": "In August 1930, the crew of a Norwegian ship went ashore on Kvitøya, an island almost always locked in by ice.  Beside a rock, they found a boat. It was the boat of the André expedition."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 106,
+     "expr_st": 2.86,
+     "dur_s": 14.08,
+     "vocales_s": 3.69,
+     "atasco": false,
+     "total": 2.691,
+     "transcripcion": "In August 1930, the crew of a Norwegian ship went ashore on Kvitøya, an island almost always locked in by ice.  Beside a rock, they found a boat. It was the boat of the André expedition."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.919,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.15,
+     "dur_s": 13.76,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.579,
+     "transcripcion": "In August 1930, the crew of a Norwegian ship went ashore on Kevit Toya, an island almost always locked in by ice.  Beside a rock, they found a boat. It was the boat of the André expedition."
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "texto": "Among the objects recovered were diaries. The last entries are short, almost fragments. They don't speak of great discoveries. They speak of the cold, of exhaustion… and of three people who, despite everything, kept writing down what they saw.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 3.47,
+     "dur_s": 16.24,
+     "vocales_s": 3.82,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "Among the objects recovered were diaries.  The last entries are short, almost fragments.  They don't speak of great discoveries.  They speak of the cold of exhaustion,  and of three people who, despite everything,  kept writing down what they saw."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 3.11,
+     "dur_s": 16.4,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.74,
+     "transcripcion": "Among the objects recovered were diaries.  The last entries are short, almost fragments.  They don't speak of great discoveries.  They speak of the cold, of exhaustion,  and of three people who despite everything  kept writing down what they saw."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.45,
+     "dur_s": 17.44,
+     "vocales_s": 3.56,
+     "atasco": false,
+     "total": 2.766,
+     "transcripcion": "Among the objects recovered were diaries.  The last entries are short, almost fragments.  They don't speak of great discoveries, they speak of the cold, of exhaustion,  and of three people who, despite everything, kept writing down what they saw."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "texto": "For decades, researchers, journalists and relatives went back again and again to the same photographs, the same diaries and the same weather records, convinced that somewhere in an apparently insignificant detail, a date, a shadow, a note in the margin, the explanation no one had managed to see was still hiding.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.18,
+     "dur_s": 18.72,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.664,
+     "transcripcion": "For decades, researchers, journalists and relatives went back again and again to the same photographs,  the same diaries and the same weather records, convinced that somewhere in an apparently insignificant detail,  a date, a shadow, a note in the margin, the explanation no one had managed to see was still hiding."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 2.25,
+     "dur_s": 19.68,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.671,
+     "transcripcion": "For decades, researchers, journalists and relatives went back again and again to the same photographs.  The same diaries and the same weather records convinced that somewhere in an apparently insignificant detail,  a date, a shadow, a note in the margin, the explanation no one had managed to see was still hiding."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.32,
+     "dur_s": 19.2,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.676,
+     "transcripcion": "For decades, researchers, journalists and relatives went back again and again to the same photographs,  the same diaries and the same weather records, convinced that somewhere in an apparently insignificant detail,  a date, a shadow, a note in the margin, the explanation no one had managed to see was still hiding."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "texto": "Salomon August Andrée, Nils Strindberg and Knut Frænkel set off from Spitsbergen. Sixty-two years later, in the Urals, Igor Dyatlov's group left Sverdlovsk. And in 1977, in Ohio, the astronomer Jerry Ehman circled six characters in red ink: 6EQUJ5.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.578,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 2.04,
+     "dur_s": 22.48,
+     "vocales_s": 2.76,
+     "atasco": false,
+     "total": 2.228,
+     "transcripcion": "Salomon August, Andre, Nils Strindberg, and Knut Frenkel set off from Spitzbergen.  Sixty-two years later in the Urals, Igor Dyatlov's group left Sverdlovsk, and in 1977 in Ohio,  the astronomer Jerry Eamon circled six characters in Red Ink.  Six, E, Q, U, J, five."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.629,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.48,
+     "dur_s": 22.0,
+     "vocales_s": 2.82,
+     "atasco": false,
+     "total": 2.316,
+     "transcripcion": "Salomon August André, Nils Strindberg and Knut Frenkel set off from Spitzbergen.  Sixty-two years later in the Urals, Igor Dyatlov's group left Sferdlovsk, and in 1977, in Ohio,  the astronomer Jerry Eamon circled six characters in Red Ink, six E.Q.U.J.5."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.562,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.84,
+     "dur_s": 20.4,
+     "vocales_s": 3.04,
+     "atasco": false,
+     "total": 2.279,
+     "transcripcion": "Salomon August André, Nils Strinberg and Knut Frenkel set off from Spitzbergen.  Sixty-two years later in the Urals, Igor Dyatlov's group left Sferdlovsk.  And in 1977 in Ohio, the astronomer Jerry Eamon circled six characters in Red Inc.  Six EQUJ-5."
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "texto": "Perhaps we will never know for certain what happened in each of those places. But every document that survives is a question someone chose not to forget. And as long as that question exists, the case remains open.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 102,
+     "expr_st": 3.17,
+     "dur_s": 13.2,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "Perhaps we will never know for certain what happened in each of those places,  but every document that survives is a question someone chose not to forget.  And as long as that question exists, the case remains open."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 103,
+     "expr_st": 3.04,
+     "dur_s": 13.92,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.734,
+     "transcripcion": "Perhaps we will never know for certain what happened in each of those places.  But every document that survives is a question someone chose not to forget.  And as long as that question exists, the case remains open."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 120,
+     "expr_st": 3.74,
+     "dur_s": 13.76,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.79,
+     "transcripcion": "Perhaps we will never know for certain what happened in each of those places,  but every document that survives is a question someone chose not to forget,  and as long as that question exists, the case remains open."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -23.3,
+  "ganancia_global_db": 2.5,
+  "duracion_s": 132.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.926,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.185,
+ "media_f0_hz": 108.0
+}

@@ -1,0 +1,265 @@
+{
+ "guion": "C_en_cast.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_c3.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c01",
+   "texto": "Sometimes, the most important events do not begin with an explosion or a warning. They begin with something much smaller.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 105,
+     "expr_st": 3.09,
+     "dur_s": 8.4,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 2.736,
+     "transcripcion": "Sometimes, the most important events do not begin with an explosion or a warning, they  begin with something much smaller."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 119,
+     "expr_st": 3.24,
+     "dur_s": 8.0,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.748,
+     "transcripcion": "Sometimes, the most important events do not begin with an explosion or a warning.  They begin with something much smaller."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 115,
+     "expr_st": 3.01,
+     "dur_s": 8.32,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.73,
+     "transcripcion": "Sometimes, the most important events do not begin with an explosion or a warning.  They begin with something much smaller."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "A photograph. A signal. A document that no one looked at again for decades.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 105,
+     "expr_st": 3.44,
+     "dur_s": 5.76,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.761,
+     "transcripcion": "A photograph, a signal, a document that no one looked at again for decades."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 110,
+     "expr_st": 2.92,
+     "dur_s": 5.6,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.722,
+     "transcripcion": "A photograph, a signal, a document that no one looked at again for decades."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 90,
+     "expr_st": 2.26,
+     "dur_s": 6.24,
+     "vocales_s": 3.85,
+     "atasco": false,
+     "total": 2.665,
+     "transcripcion": "A photograph, a signal, a document that no one looked at again for decades."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "But one question remains. What really happened?",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.68,
+     "dur_s": 3.84,
+     "vocales_s": 3.39,
+     "atasco": false,
+     "total": 2.777,
+     "transcripcion": "But one question remains, what really happened?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 110,
+     "expr_st": 3.23,
+     "dur_s": 4.32,
+     "vocales_s": 3.01,
+     "atasco": false,
+     "total": 2.742,
+     "transcripcion": "But one question remains, what really happened?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 125,
+     "expr_st": 3.97,
+     "dur_s": 3.92,
+     "vocales_s": 3.32,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "But one question remains, what really happened?"
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "For years, different people tried to reconstruct the events. Some found answers. Others uncovered new contradictions.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.06,
+     "dur_s": 8.96,
+     "vocales_s": 3.46,
+     "atasco": false,
+     "total": 2.732,
+     "transcripcion": "For years, different people tried to reconstruct the events.  Some found answers, others uncovered new contradictions."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.42,
+     "dur_s": 8.16,
+     "vocales_s": 3.8,
+     "atasco": false,
+     "total": 2.683,
+     "transcripcion": "For years, different people tried to reconstruct the events.  Some found answers, others uncovered new contradictions."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 107,
+     "expr_st": 2.49,
+     "dur_s": 8.24,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.686,
+     "transcripcion": "For years, different people tried to reconstruct the events.  Some found answers, others uncovered new contradictions."
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "And perhaps the most unsettling part is not what we know. But what we still cannot explain.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 107,
+     "expr_st": 3.22,
+     "dur_s": 6.72,
+     "vocales_s": 3.27,
+     "atasco": false,
+     "total": 2.747,
+     "transcripcion": "And perhaps the most unsettling part is not what we know, but what we still cannot explain."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 106,
+     "expr_st": 3.47,
+     "dur_s": 6.72,
+     "vocales_s": 3.27,
+     "atasco": false,
+     "total": 2.767,
+     "transcripcion": "And perhaps the most unsettling part is not what we know, but what we still cannot explain."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 129,
+     "expr_st": 2.9,
+     "dur_s": 6.56,
+     "vocales_s": 3.35,
+     "atasco": false,
+     "total": 2.719,
+     "transcripcion": "And perhaps the most unsettling part is not what we know, but what we still cannot explain."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -23.0,
+  "ganancia_global_db": 3.6,
+  "duracion_s": 33.52,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.436,
+ "media_f0_hz": 110.8
+}
