@@ -1,0 +1,72 @@
+{
+ "C_en": {
+  "nombre": "C_en",
+  "idioma": "en",
+  "frases": 13,
+  "segundos": 164.2,
+  "f0_mediana_hz": 102.7,
+  "f0_p10_p90_hz": [
+   78.3,
+   140.0
+  ],
+  "rango_st_p10_p90": 10.06,
+  "variacion_st_media_por_frase": 3.63,
+  "variacion_st_entre_frases": 1.47,
+  "jitter_pct": 2.61,
+  "shimmer_pct": 8.33,
+  "hnr_db": 13.3,
+  "formantes_med_hz": [
+   354,
+   1514,
+   2504,
+   3521
+  ],
+  "bandas_db_rel": {
+   "60-250": -2.4,
+   "250-1k": -4.3,
+   "1k-4k": -15.0,
+   "4k-8k": -21.7,
+   "8k-12k": -31.6
+  },
+  "centroide_hz": 339,
+  "sibilancia_db": -8.6,
+  "lufs_concat": -23.1,
+  "lra": 4.7,
+  "pico_dbfs": -4.5
+ },
+ "C_es": {
+  "nombre": "C_es",
+  "idioma": "es",
+  "frases": 13,
+  "segundos": 177.7,
+  "f0_mediana_hz": 109.3,
+  "f0_p10_p90_hz": [
+   82.1,
+   150.1
+  ],
+  "rango_st_p10_p90": 10.44,
+  "variacion_st_media_por_frase": 4.06,
+  "variacion_st_entre_frases": 0.92,
+  "jitter_pct": 3.15,
+  "shimmer_pct": 9.59,
+  "hnr_db": 12.4,
+  "formantes_med_hz": [
+   329,
+   1568,
+   2455,
+   3574
+  ],
+  "bandas_db_rel": {
+   "60-250": -1.8,
+   "250-1k": -5.4,
+   "1k-4k": -16.2,
+   "4k-8k": -21.9,
+   "8k-12k": -30.2
+  },
+  "centroide_hz": 308,
+  "sibilancia_db": -6.7,
+  "lufs_concat": -22.6,
+  "lra": 3.4,
+  "pico_dbfs": -2.9
+ }
+}
