@@ -1,7 +1,7 @@
 # Prepara los argumentos de comparar.py: muestras generadas (salida/<guion>/muestra.wav) + referencias y narraciones de producción.
 # Una entrada "rama:carpeta" concatena las primeras frases (lNN.wav) de esa carpeta de una rama salidas-* (≈40 s).
 import json, os, sys, subprocess, glob
-p = json.load(open(sys.argv[1])); S = sys.argv[2]; args = []
+p = json.load(open(sys.argv[1])); S = sys.argv[2]; args = []; os.makedirs(S, exist_ok=True)
 for d in sorted(glob.glob(f"{S}/*/muestra.wav")): args.append(f"{d.split('/')[-2]}={d}")
 for k, v in p.get("comparar", {}).items():
     if ":" in v and v.endswith(".wav"):   # rama:ruta/archivo.wav
