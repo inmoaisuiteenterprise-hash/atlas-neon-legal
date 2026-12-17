@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Así que imaginemos que un día llega. Y que esta vez, la señal no se va.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Lo que sigue no ha ocurrido. Pero se basa en cómo trabajan hoy los equipos que buscan tecnofirmas.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "El proceso tiene diez pasos. Estos son los que importan.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Paso uno. Un algoritmo marca algo en los datos de un radiotelescopio: una línea estrecha que deriva lentamente en frecuencia.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso tres. Se revisa el instrumento: receptores, cables, relojes, todo lo que podría fabricar una señal falsa.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Ha pasado antes. En dos mil quince, unas señales misteriosas captadas en Parks, en Australia, resultaron venir de un microondas del propio observatorio, abierto antes de tiempo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "El método más simple es apartar la mirada.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Si la señal sigue ahí cuando el telescopio deja de apuntar a la estrella, viene de aquí.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

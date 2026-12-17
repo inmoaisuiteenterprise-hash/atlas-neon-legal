@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Después, sus instituciones. Y muchas dependen de gobiernos o de agencias del Estado.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "¿Podría un gobierno pedir tiempo? ¿O silencio? Ninguna ley internacional regula ese momento.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Pero confirmar una señal exige que otros observatorios, en otros países, apunten al mismo lugar.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y cada persona que lo sabe hace el secreto más difícil. Con bé, ele, cé, uno, la noticia llegó a la prensa antes que el análisis.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Quizá el riesgo real no sería el secreto, sino la carrera: quién lo anuncia primero, quién controla las antenas, quién decide si se contesta.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Existe un documento para ese momento. No es secreto, y no es una ley.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo redacta el comité SETI de la Academia Internacional de Astronáutica.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La primera versión es de mil novecientos ochenta y nueve. La segunda, de dos mil diez. La vigente está fechada el uno de junio de dos mil veintiséis.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

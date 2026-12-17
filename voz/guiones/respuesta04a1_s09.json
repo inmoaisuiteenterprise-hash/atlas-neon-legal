@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "No vería ciudades. Pero podría notar oxígeno, metano… y quizá gases que solo fabrica la industria.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Es una hipótesis. Pero apunta a algo inquietante: quizá esconderse ya no sea una opción.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Durante décadas, todo esto fue en una sola dirección: nosotros hablando, el universo callado.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Hasta una noche de agosto de mil novecientos setenta y siete. Cinco días antes de que despegara la primera Vóyayer.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "En un campo de Delaware, Ohio, la Universidad Estatal de Ohio tenía un radiotelescopio que no se movía.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo llamaban Big Ir, la Gran Oreja.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Cada punto del firmamento tardaba unos setenta y dos segundos en cruzar su campo de visión.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una fuente real debía subir de intensidad y luego bajar, como una campana.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

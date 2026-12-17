@@ -1,0 +1,44 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Ahí fuera, ahora mismo, nuestra voz sigue alejándose a trescientos mil kilómetros por segundo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y si algún día llega algo de vuelta, alguien, en algún lugar, tendrá que decidir.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "Llevamos un siglo preguntando si hay alguien ahí.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Quizá la pregunta de verdad sea otra.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "¿Y si alguien, en algún lugar, ya nos hubiera escuchado… y estuviera decidiendo qué hacer?",
+   "pausa": 1.2
+  },
+  {
+   "texto": "¿Responderíamos?",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

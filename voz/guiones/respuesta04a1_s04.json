@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Duró unos tres minutos. Se emitió una sola vez.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Todo su contenido cabía en mil seiscientos setenta y nueve bits.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Unos y ceros, codificados como pequeños saltos de frecuencia.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Si alguien colocaba los bits en setenta y tres filas de veintitrés columnas, aparecía un dibujo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Los números del uno al diez. Los elementos de los que estamos hechos. La forma de nuestro ADN.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una figura humana, nuestra estatura y nuestra población. El sistema solar, con la Tierra desplazada para señalarla. Y el propio telescopio.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo diseñaron Frank Dreik y su equipo en Cornell, con aportaciones de Carl Sagan.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Su destino era el cúmulo globular eme trece, en Hércules: cientos de miles de estrellas a unos veinticinco mil años luz.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En mil novecientos sesenta y siete, Yóselin Bel detectó pulsos tan regulares que su equipo los apodó, medio en broma, ele ge eme uno: hombrecitos verdes. Eran púlsares, estrellas de neutrones que giran.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo extraordinario no basta. Hay que demostrar que nada natural puede explicarlo.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Pasos siete y ocho: otros instrumentos. Y aquí está la palabra clave del protocolo: independencia.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "No basta con que otra antena vea lo mismo. Tiene que ser otra instalación, de otra organización, con otros instrumentos y otros métodos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso nueve: la comunidad científica examina los datos, los reproduce e intenta destruir la conclusión.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso diez: solo entonces, la comunicación.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Esto no es teoría. En dos mil diecinueve, el telescopio Parks registró una señal estrecha procedente de la dirección de Próxima Centauri.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Duró horas. Tenía algunas de las características que se esperarían de una transmisión artificial. La bautizaron be ele ce uno.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}
