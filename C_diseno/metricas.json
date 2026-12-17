@@ -1,0 +1,111 @@
+{
+ "guion": "C_diseno.json",
+ "idioma": "English",
+ "modo": "diseno",
+ "ref": null,
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "ref",
+   "texto": "The first thing you notice is how ordinary it looks. A page of handwritten notes, a date in the corner, a few words crossed out. Nothing about it suggests that anyone would still be asking questions about it a century later.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.0,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 126,
+     "expr_st": 4.47,
+     "dur_s": 14.32,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 1.357,
+     "transcripcion": "The first thing you notice is how ordinary it looks.  A page of handwritten notes, a date in the corner, a few words crossed out.  Nothing about it suggests that anyone would still be asking questions about it a century later."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.0,
+     "idioma_oido": "en",
+     "prob_idioma": 1.0,
+     "f0_hz": 91,
+     "expr_st": 2.93,
+     "dur_s": 14.0,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 1.234,
+     "transcripcion": "The first thing you notice is how ordinary it looks.  A page of handwritten notes, a date in the corner,  a few words crossed out.  Nothing about it suggests that anyone would still be asking  questions about it a century later."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.0,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 101,
+     "expr_st": 3.91,
+     "dur_s": 13.12,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 1.313,
+     "transcripcion": "The first thing you notice is how ordinary it looks.  A page of handwritten notes, a date in the corner,  a few words crossed out.  Nothing about it suggests that anyone would still be asking  questions about it a century later."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.0,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 109,
+     "expr_st": 3.41,
+     "dur_s": 15.12,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 1.273,
+     "transcripcion": "The first thing you notice is how ordinary it looks.  A page of handwritten notes, a date in the corner,  a few words crossed out.  Nothing about it suggests that anyone  would still be asking questions  about it a century later."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.0,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 119,
+     "expr_st": 4.42,
+     "dur_s": 14.32,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 1.353,
+     "transcripcion": "The first thing you notice is how ordinary it looks.  A page of handwritten notes, a date in the corner,  a few words crossed out.  Nothing about it suggests that anyone would still be asking  questions about it a century later."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.0,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 110,
+     "expr_st": 3.54,
+     "dur_s": 12.16,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 1.283,
+     "transcripcion": "The first thing you notice is how ordinary it looks.  A page of handwritten notes, a date in the corner,  a few words crossed out.  Nothing about it suggests that anyone would still be asking  questions about it a century later."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.9,
+  "ganancia_global_db": 0.9,
+  "duracion_s": 14.18,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.0,
+ "media_prob_idioma": 0.998,
+ "media_expr_st": 4.47,
+ "media_f0_hz": 126.0
+}
