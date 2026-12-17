@@ -1,0 +1,36 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Queda una condición que nadie puede negociar: nada viaja más rápido que la luz.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Llevamos un siglo preguntando si hay alguien ahí.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Quizá la pregunta de verdad sea otra.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "¿Y si alguien, en algún lugar, ya nos hubiera escuchado… y estuviera decidiendo qué hacer?",
+   "pausa": 1.2
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

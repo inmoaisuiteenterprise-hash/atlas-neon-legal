@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Dicho de otro modo: grabamos en metal nuestra dirección.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y no todos los mensajes son de hace medio siglo.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "En dos mil quince, un grupo de científicos y empresarios, entre ellos Elon Musk y el escritor David Brin, firmó una declaración contra este tipo de envíos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Antes de enviar ningún mensaje, decían, debe haber un debate mundial: científico, político y humanitario.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Otros responden que ya es tarde para esconderse: llevamos un siglo emitiendo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y que una civilización capaz de hacernos daño no necesitaría nuestros mensajes para encontrarnos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pero el fondo del problema no es técnico. ¿Quién tiene derecho a decidir qué le decimos al universo en nombre de todos?",
+   "pausa": 1.6
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

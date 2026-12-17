@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Pero hay otra forma de que nos vean. Sin escuchar nada.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Cuando un planeta pasa por delante de su estrella, la luz de esa estrella baja un poco. Así hemos descubierto miles de mundos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En dos mil veintiuno, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol?",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Encontraron mil setecientas quince estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Desde allí, alguien con telescopios algo mejores que los nuestros podría analizar el aire de la Tierra a través de esa luz.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "No vería ciudades. Pero podría notar oxígeno, metano… y quizá gases que solo fabrica la industria.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Es una hipótesis. Pero apunta a algo inquietante: quizá esconderse ya no sea una opción.",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

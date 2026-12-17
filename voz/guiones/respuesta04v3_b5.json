@@ -1,0 +1,68 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Su punto de partida son dos premisas que el propio libro llama axiomas.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Toda civilización quiere, ante todo, sobrevivir. Y toda civilización crece, pero la materia del universo no.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico, ni si lo seguirá siendo cuando llegue su respuesta.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y la tecnología da saltos: quien hoy parece inofensivo, dentro de unos siglos quizá ya no lo sea.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La conclusión de la novela es fría. En ese bosque, lo más seguro es callar. Y quien se deja ver, corre peligro.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y tiene objeciones serias.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Supone que todas las civilizaciones piensan igual, y que todas llegan a la misma conclusión.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Supone que actuar a través de años luz es fácil y barato. Nada de lo que sabemos lo indica.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y, como acabamos de ver, quizá esconderse ni siquiera sea posible: la atmósfera de un planeta vivo ya delata que está ahí.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Sobre todo, no se puede comprobar. Un universo en silencio encaja con un bosque oscuro… y también con un universo casi vacío.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Aun así, el temor no es solo literario. En dos mil diez, Stephen Hawking comparó una posible visita extraterrestre con la llegada de Colón a América, que no salió nada bien para quienes ya vivían allí.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y eso nos devuelve a la pregunta de verdad. Si un día llega una señal, ¿es prudente contestar?",
+   "pausa": 1.6
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}
