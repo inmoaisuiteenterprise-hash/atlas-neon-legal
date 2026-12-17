@@ -156,11 +156,15 @@ def proyecta(S, cam, punto):
     from bpy_extras.object_utils import world_to_camera_view
     v = world_to_camera_view(S, cam, Vector(punto)); return [round(v.x * S.render.resolution_x, 1), round((1 - v.y) * S.render.resolution_y, 1), round(v.z, 3)]
 
-def bucle(S, OUT, F0, F1, opt, preparar, anclas=None):
+def bucle(S, OUT, F0, F1, opt, preparar, anclas=None, secuencial=False):
     """Recorre fotogramas: preparar(t) coloca todo; si opt['anclas'] solo exporta anclas (rápido, sin render)."""
     F1 = F1 or S.frame_end; filas = {}
     rango = range(1, S.frame_end + 1) if opt["anclas"] else (opt["sueltos"] or range(F0, F1 + 1))
+    hecho = 0
     for f in rango:
+        if secuencial:   # simulaciones (tela, cuerpos rígidos): avanzar fotograma a fotograma desde el principio
+            for k in range(hecho + 1, f): S.frame_set(k)
+        hecho = f
         t = (f - 1) / FPS; S.frame_set(f); preparar(t)
         bpy.context.view_layer.update()
         if anclas: filas[f] = anclas(t)
