@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": true,
+ "tomas": 4,
+ "gen": {},
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "Puerto Rico. Al norte de la isla, entre colinas de piedra caliza, hay un valle con forma de cuenco.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Ahí se construyó el radiotelescopio de Arecibo.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Su plato medía trescientos cinco metros de diámetro. Durante más de cincuenta años fue el mayor del mundo.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "El dieciséis de noviembre de mil novecientos setenta y cuatro, el telescopio no escuchó. Habló.",
+   "pausa": 1.1
+  },
+  {
+   "texto": "Emitió un mensaje de mil seiscientos setenta y nueve unos y ceros, en menos de tres minutos.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Mil seiscientos setenta y nueve solo se puede repartir en un rectángulo de una forma: setenta y tres filas por veintitrés columnas.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Ordenados así, los bits dibujan números, moléculas, una figura humana, el sistema solar, y el propio telescopio.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "El destino era el cúmulo de estrellas M13, a unos veinticinco mil años luz.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Desde mil novecientos setenta y cuatro, la señal ha recorrido cincuenta y dos años luz. Le falta casi todo el camino.",
+   "pausa": 1.2
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": true,
+ "tomas": 4,
+ "gen": {},
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "Este es el testamento de Alfred Nobel, escrito a mano, en sueco.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Empieza con una fórmula legal: «Yo, el abajo firmante, Alfred Bernhard Nobel, declaro, tras madura reflexión, mi última voluntad».",
+   "pausa": 0.8
+  },
+  {
+   "texto": "En la última página, una frase deja claro que este es el único testamento válido, y que anula todos los anteriores.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Después, el lugar y la fecha: París, veintisiete de noviembre de mil ochocientos noventa y cinco.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Y la firma.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Debajo, cuatro testigos declaran que firmó con pleno juicio y por libre voluntad.",
+   "pausa": 1.0
+  }
+ ]
+}
