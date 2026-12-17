@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.77,
+  "acierto": 1.0,
+  "parecido": 0.836,
+  "idioma_oido": "en",
+  "prob_idioma": 0.992,
+  "expresividad": 3.72,
+  "tono_hz": 95,
+  "ganancia_db": 0.0,
+  "lufs": -16.0,
+  "texto": "Remember that name, Ek-holm. Because years later, he would warn that the numbers didn't add up.",
+  "pausa": 0.5
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 8.57,
+  "acierto": 0.95,
+  "parecido": 0.905,
+  "idioma_oido": "en",
+  "prob_idioma": 0.97,
+  "expresividad": 2.86,
+  "tono_hz": 99,
+  "ganancia_db": 0.0,
+  "lufs": -16.7,
+  "texto": "In Sundman's reading, he had promised too much. To the Academy, to the King, to the press, and to an entire country.",
+  "pausa": 0.5
+ }
+]

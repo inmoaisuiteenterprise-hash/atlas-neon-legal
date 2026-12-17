@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 6.76,
+  "acierto": 1.0,
+  "parecido": 0.875,
+  "idioma_oido": "en",
+  "prob_idioma": 0.998,
+  "expresividad": 2.97,
+  "tono_hz": 107,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "Critics note that the diaries describe no clear fever. And other Arctic travelers ate bear for months without falling ill.",
+  "pausa": 0.5
+ }
+]
