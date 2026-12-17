@@ -1,6 +1,6 @@
 # Ficha técnica permanente: identidad vocal «NARRADOR-A1»
 OSCURNA (castellano peninsular) y OBSCURNA (inglés) · versión 1 · 17-12-2026
-**Estado: candidata. Falta que Ilias la apruebe de oído.** Mientras no la apruebe, la producción sigue con las voces que ya están aprobadas.
+**Estado: APROBADA por Ilias el 17-12-2026 a las 06:31 (Madrid), tras escuchar las muestras 01 (inglés) y 02 (español A3): «1-2 son las mejores».** Se usa en los documentales nuevos. Las narraciones ya hechas (Andrée v6 EN y Exp04 ES) solo cambian si Ilias lo pide.
 
 ## 1. Identidad
 - **Identificador:** NARRADOR-A1
