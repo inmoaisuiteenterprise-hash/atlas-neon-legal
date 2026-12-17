@@ -134,7 +134,8 @@ def hermite(claves, t):
 
 class Camara:
     """Cámara física: posición, objetivo, focal (mm) y distancia de foco animadas por claves; f/ y sensor fijos por plano."""
-    def __init__(self, S, claves, fstop=2.8, sensor=36.0):
+    def __init__(self, S, claves, fstop=2.8, sensor=36.0, arriba=None):
+        self.arriba = Vector(arriba).normalized() if arriba else None   # pista de «arriba» para planos cenitales (evita giros)
         # claves: [(t, pos(3), objetivo(3), focal, foco(3) o None, parada)]
         self.claves = claves; d = bpy.data.cameras.new("cam"); d.sensor_width = sensor; d.clip_start = 0.01; d.clip_end = 400
         d.dof.use_dof = True; d.dof.aperture_fstop = fstop; d.dof.aperture_blades = 7; d.dof.aperture_ratio = 1.0
@@ -149,7 +150,12 @@ class Camara:
         p, a, f, fo = self.en(t)
         if temblor:   # «cámara en mano» muy leve (ruido suave de baja frecuencia), opcional
             p = p + Vector((math.sin(t * 0.9) * temblor, math.sin(t * 0.7 + 1) * temblor * 0.6, math.sin(t * 1.1 + 2) * temblor * 0.5))
-        self.o.location = p; self.o.rotation_euler = (a - p).to_track_quat("-Z", "Y").to_euler(); self.d.lens = f
+        self.o.location = p; self.d.lens = f
+        if self.arriba is None: self.o.rotation_euler = (a - p).to_track_quat("-Z", "Y").to_euler()
+        else:
+            from mathutils import Matrix
+            fw = (a - p).normalized(); r = fw.cross(self.arriba).normalized(); u = r.cross(fw)
+            self.o.rotation_euler = Matrix(((r.x, u.x, -fw.x), (r.y, u.y, -fw.y), (r.z, u.z, -fw.z))).to_euler()
         self.d.dof.focus_distance = max(0.05, (fo - p).dot((a - p).normalized()))
 
 def proyecta(S, cam, punto):
