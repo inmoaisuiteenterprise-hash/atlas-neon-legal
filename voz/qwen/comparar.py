@@ -14,7 +14,19 @@ for a in sys.argv[2:]:
     w, sr = sf.read(p, dtype="float32"); w = w.mean(1) if w.ndim > 1 else w
     if sr != sre: w = librosa.resample(w, orig_sr=sr, target_sr=sre)
     e = m.model.extract_speaker_embedding(audio=w, sr=sre).float().cpu().numpy().reshape(-1); E[k] = e / np.linalg.norm(e)
+R = {}   # segunda medida independiente: Resemblyzer (Apache 2.0), otro codificador de hablante
+try:
+    from resemblyzer import VoiceEncoder, preprocess_wav
+    enc = VoiceEncoder("cpu")
+    for a in sys.argv[2:]:
+        k, p = a.split("=", 1)
+        if os.path.exists(p): R[k] = enc.embed_utterance(preprocess_wav(p))
+except Exception as ex: print("resemblyzer no disponible:", ex)
 K = list(E); M = {a: {b: round(float(np.dot(E[a], E[b])), 3) for b in K} for a in K}
-json.dump({"etiquetas": K, "coseno": M}, open(sys.argv[1], "w"), indent=1)
+MR = {a: {b: round(float(np.dot(R[a], R[b]) / (np.linalg.norm(R[a]) * np.linalg.norm(R[b]))), 3) for b in R} for a in R}
+json.dump({"etiquetas": K, "coseno": M, "coseno_resemblyzer": MR}, open(sys.argv[1], "w"), indent=1)
 print("\t" + "\t".join(k[:10] for k in K))
 for a in K: print(a[:12] + "\t" + "\t".join(f"{M[a][b]:.3f}" for b in K))
+if MR:
+    print("Resemblyzer"); print("\t" + "\t".join(k[:10] for k in MR))
+    for a in MR: print(a[:12] + "\t" + "\t".join(f"{MR[a][b]:.3f}" for b in MR))

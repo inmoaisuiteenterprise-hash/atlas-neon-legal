@@ -1,0 +1,36 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "xvec": false,
+ "tomas": 3,
+ "semilla": 3000,
+ "bloques": [
+  {
+   "id": "c01",
+   "texto": "Sometimes, the most important events do not begin with an explosion or a warning. They begin with something much smaller.",
+   "pausa": 0.75
+  },
+  {
+   "id": "c02",
+   "texto": "A photograph. A signal. A document that no one looked at again for decades.",
+   "pausa": 0.85
+  },
+  {
+   "id": "c03",
+   "texto": "But one question remains. What really happened?",
+   "pausa": 0.9
+  },
+  {
+   "id": "c04",
+   "texto": "For years, different people tried to reconstruct the events. Some found answers. Others uncovered new contradictions.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c05",
+   "texto": "And perhaps the most unsettling part is not what we know. But what we still cannot explain.",
+   "pausa": 0.0
+  }
+ ],
+ "ref": "refs/ref_identidad_c3.wav",
+ "ref_text": "The first thing you notice is how ordinary it looks. A page of handwritten notes, a date in the corner, a few words crossed out. Nothing about it suggests that anyone would still be asking questions about it a century later."
+}
