@@ -24,7 +24,7 @@ S.render.image_settings.file_format = "PNG"; S.render.image_settings.color_depth
 W = bpy.data.worlds.new("w"); S.world = W; W.use_nodes = True; W.node_tree.nodes["Background"].inputs[0].default_value = (0.003, 0.0035, 0.004, 1)
 
 # ---------- suelo de madera (procedural, tablas) ----------
-bpy.ops.mesh.primitive_plane_add(size=60); suelo = bpy.context.object; suelo.name = "suelo"
+bpy.ops.mesh.primitive_plane_add(size=600); suelo = bpy.context.object; suelo.name = "suelo"
 m = bpy.data.materials.new("madera"); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]
 tc = nt.nodes.new("ShaderNodeTexCoord"); mp = nt.nodes.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = (0.12, 1.0, 1.0)
 nt.links.new(tc.outputs["Object"], mp.inputs[0])
@@ -64,10 +64,11 @@ rect = box(-AX, -AY, AX, AY); celdas = []
 for i in range(len(pts)):
     reg = vor.regions[vor.point_region[i]]
     if -1 in reg or not reg: continue
-    pol = Polygon(vor.vertices[reg]).intersection(rect)
-    if pol.area > 1e-4: celdas.append(pol)
-piezas = []
-for k, pol in enumerate(celdas):
+    full = Polygon(vor.vertices[reg]).intersection(rect)
+    pol = full.buffer(-0.004, join_style=2)          # junta de 0,8 mm reales: sin solapes que empujen piezas al empezar
+    if pol.area > 1e-4: celdas.append((pol, full))
+piezas = []; bordes = []
+for k, (pol, full) in enumerate(celdas):
     c = np.array(pol.centroid.coords[0]); xy = np.array(pol.exterior.coords[:-1]) - c
     me = bpy.data.meshes.new(f"p{k}"); bm = bmesh.new()
     vb = [bm.verts.new((x, y, -T / 2)) for x, y in xy]; vt = [bm.verts.new((x, y, T / 2)) for x, y in xy]
@@ -77,11 +78,17 @@ for k, pol in enumerate(celdas):
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
     o = bpy.data.objects.new(f"pieza{k:02d}", me); bpy.context.collection.objects.link(o); o.data.materials.append(vid)
     bv = o.modifiers.new("bisel", "BEVEL"); bv.width = 0.004; bv.segments = 1
-    piezas.append((o, c, pol))
+    piezas.append((o, c, pol)); bordes.append(full)
 # placa colocada: inclinada, cayendo desde 6 u sobre el suelo, la esquina de impacto más baja
 PIV = Vector((0, 0, 6.2)); ROT = Matrix.Rotation(math.radians(-24), 4, "X") @ Matrix.Rotation(math.radians(20), 4, "Y") @ Matrix.Rotation(math.radians(28), 4, "Z")
 for o, c, pol in piezas:
     o.matrix_world = Matrix.Translation(PIV) @ ROT @ Matrix.Translation((c[0], c[1], 0))
+# placa entera (solo se ve hasta el primer contacto; así no se ven las juntas de la fractura antes de romperse)
+bpy.ops.mesh.primitive_cube_add(size=1); entera = bpy.context.object; entera.name = "placa_entera"
+entera.scale = (2 * AX, 2 * AY, T); bpy.ops.object.transform_apply(scale=True); entera.data.materials.append(vid)
+bve = entera.modifiers.new("bisel", "BEVEL"); bve.width = 0.004; bve.segments = 1
+M_ENTERA0 = Matrix.Translation(PIV) @ ROT; entera.matrix_world = M_ENTERA0
+REF = piezas[0][0]; M_REF0 = REF.matrix_world.copy()
 # ---------- cuerpos rígidos ----------
 bpy.ops.rigidbody.world_add(); RW = S.rigidbody_world
 RW.time_scale = ESC; RW.substeps_per_frame = 40; RW.solver_iterations = 40; RW.point_cache.frame_start = 1; RW.point_cache.frame_end = NF
@@ -99,14 +106,14 @@ for o, c, pol in piezas: rb(o, "ACTIVE", "CONVEX_HULL", masa=max(0.02, pol.area 
 cons = bpy.data.collections.new("cons"); S.collection.children.link(cons); RW.constraints = cons; nc = 0
 for i in range(len(piezas)):
     for j in range(i + 1, len(piezas)):
-        inter = piezas[i][2].exterior.intersection(piezas[j][2].exterior)
+        inter = bordes[i].exterior.intersection(bordes[j].exterior)
         if inter.length > 0.02:
             m_ = np.array(inter.centroid.coords[0])
             e = bpy.data.objects.new(f"c{i}_{j}", None); cons.objects.link(e)
             e.matrix_world = Matrix.Translation(PIV) @ ROT @ Matrix.Translation((m_[0], m_[1], 0))
             bpy.context.view_layer.objects.active = e; e.select_set(True); bpy.ops.rigidbody.constraint_add(); e.select_set(False)
             rc = e.rigid_body_constraint; rc.type = "FIXED"; rc.object1 = piezas[i][0]; rc.object2 = piezas[j][0]
-            rc.use_breaking = True; rc.breaking_threshold = 4.0 * inter.length; nc += 1
+            rc.use_breaking = True; rc.breaking_threshold = 1.2 * inter.length; nc += 1
 
 # ---------- luz y cámara ----------
 def luz(n, e, loc, mira, col, tam):
@@ -115,10 +122,10 @@ def luz(n, e, loc, mira, col, tam):
     o.rotation_euler = (Vector(mira) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
 luz("clave", 1500, (-7, 6, 9), (0, 0, 0), (1.0, 0.88, 0.72), 4.0)       # cálida, a contraluz: brillos en los cantos
 luz("recorte", 700, (8, 7, 5.5), (0, 0, 0.5), (0.72, 0.82, 1.0), 3.0)
-luz("ventana", 520, (0.5, 10, 3.2), (0.5, 0, 0), (0.9, 0.95, 1.0), 9.0)   # se refleja en el vidrio tumbado: da forma a los cantos
+luz("ventana", 170, (0.5, 10, 3.2), (0.5, 0, 0), (0.9, 0.95, 1.0), 9.0)   # se refleja en el vidrio tumbado: da forma a los cantos
 luz("relleno", 70, (2, -9, 5), (0, 0, 0.5), (0.85, 0.9, 1.0), 6.0)
 cd = bpy.data.cameras.new("cam"); cam = bpy.data.objects.new("cam", cd); bpy.context.collection.objects.link(cam); S.camera = cam
-cd.lens = 42; cd.dof.use_dof = True; cd.dof.aperture_fstop = 4.0
+cd.lens = 42; cd.clip_end = 3000; cd.dof.use_dof = True; cd.dof.aperture_fstop = 4.0
 foco = bpy.data.objects.new("foco", None); bpy.context.collection.objects.link(foco); cd.dof.focus_object = foco
 def eio_(x): return 0.5 - 0.5 * math.cos(math.pi * x)
 def camara(t):
@@ -129,7 +136,7 @@ def camara(t):
 foco_p = lambda t: Vector((0.6, -0.15, 0.1)) if t > 2.6 else Vector((0.4, 0, 2.6)).lerp(Vector((0.6, -0.15, 0.1)), t / 2.6)
 
 # ---------- simulación paso a paso + eventos de choque ----------
-ev = []; prev = {}
+ev = []; prev = {}; contacto = False
 print("piezas", len(piezas), "restricciones", nc, flush=True)
 for f in range(1, F1 + 1):
     S.frame_set(f); t = (f - 1) / FPS
@@ -142,11 +149,21 @@ for f in range(1, F1 + 1):
                 if dv > 2.5 and f > 2: ev.append({"t": round(t, 3), "pieza": o.name, "dv": round(dv, 2), "z": round(pos.z, 3), "area": round(pol.area, 4)})
                 prev[o.name] = (pos, v)
             else: prev[o.name] = (pos, None)
+    if not contacto and min((o.matrix_world @ Vector(b)).z for o, c, pol in piezas for b in o.bound_box) < 0.004: contacto = True   # primer contacto real con el suelo
+    entera.hide_render = contacto
+    for o, c, pol in piezas: o.hide_render = not contacto
+    if not contacto: entera.matrix_world = REF.matrix_world @ M_REF0.inverted() @ M_ENTERA0
+    if "--diag" in args and f % 5 == 0:
+        P0 = np.array([list(o.matrix_world.translation) for o, c, pol in piezas]); 
+        if f == 5: ref = P0.copy()
+        from scipy.spatial.distance import pdist
+        d = np.abs(pdist(P0) - pdist(ref)).max() if f > 5 else 0          # invariante a giros: >0 solo si la placa se rompe
+        print("diag", f, round(t, 2), "zmin", round(P0[:, 2].min(), 2), "deform", round(float(d), 3), flush=True)
     if SOLO_SIM or f < F0 or (SUELTOS and f not in SUELTOS): continue
     ruta = os.path.join(OUT, f"f{f:04d}.png")
     if os.path.exists(ruta): continue
     S.render.filepath = ruta; bpy.ops.render.render(write_still=True); print("fotograma", f, flush=True)
 if F0 == 1: json.dump({"fps": FPS, "escala_tiempo": ESC, "eventos": ev}, open(os.path.join(OUT, "eventos.json"), "w"), indent=0)
 print("ok", len(ev), "eventos")
-if SOLO_SIM:
+if SOLO_SIM and "--diag" not in args:
     for o, c, pol in piezas: print("fin", o.name, tuple(round(x, 2) for x in o.matrix_world.translation), round(pol.area, 3))
