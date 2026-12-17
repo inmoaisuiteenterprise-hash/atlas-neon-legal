@@ -104,8 +104,8 @@ BASE = {o: o.data.energy for o in (clave, recorte, charco, relleno, foco_lam)}
 L = T["lineas"]; W = T["palabras"]
 t2, t3, t4, t5 = L[1][0], L[2][0], L[3][0], L[4][0]
 w_motor, w_dep, w_gas, w_ox, w_esc = W["motor"], W["depositos"], W["gasolina"], W["oxigeno"], W["escudo"]
-t_rosca = L[3][1] + 0.3                       # el depósito de oxígeno se desenrosca en la pausa tras la línea 4
-t_monta = t5 + 0.4                            # vuelta a montar mientras se habla del vuelo
+t_rosca = L[3][1] - 0.6                       # el depósito de oxígeno se desenrosca al final de la frase del escudo
+t_monta = t5 + 2.6                            # vuelta a montar mientras se habla del vuelo (después de «dos segundos y medio»)
 def montaje(t, a, b, vuelta, dv=1.3): return bl.tramo(t, a, b) * (1 - bl.tramo(t, vuelta, vuelta + dv))
 
 def preparar(t):
