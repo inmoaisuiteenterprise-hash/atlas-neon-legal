@@ -27,6 +27,7 @@ jobs:
           echo "$f" > pedido.txt
   voz:
     needs: plan
+    if: needs.plan.outputs.guiones != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:

@@ -4,7 +4,11 @@ import json, os, sys, subprocess, glob
 p = json.load(open(sys.argv[1])); S = sys.argv[2]; args = []
 for d in sorted(glob.glob(f"{S}/*/muestra.wav")): args.append(f"{d.split('/')[-2]}={d}")
 for k, v in p.get("comparar", {}).items():
-    if ":" in v:
+    if ":" in v and v.endswith(".wav"):   # rama:ruta/archivo.wav
+        rama, ruta = v.split(":", 1); subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", rama], check=True)
+        o = f"{S}/_cmp_{k}.wav"; open(o, "wb").write(subprocess.run(["git", "show", f"FETCH_HEAD:{ruta}"], capture_output=True, check=True).stdout)
+        args.append(f"{k}={o}")
+    elif ":" in v:
         rama, carpeta = v.split(":", 1); dst = f"/tmp/cmp_{k}"; os.makedirs(dst, exist_ok=True)
         subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", rama], check=True)
         for i in range(8):
