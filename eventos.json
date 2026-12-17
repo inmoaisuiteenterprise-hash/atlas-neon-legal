@@ -1,0 +1,13 @@
+{
+"fps": 30,
+"escala_tiempo": 0.14,
+"eventos": [
+{
+"t": 0.133,
+"pieza": "pieza14",
+"dv": 2.99,
+"z": 5.73,
+"area": 0.0216
+}
+]
+}
