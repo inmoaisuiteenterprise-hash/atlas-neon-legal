@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.777,
+  "texto": "Así que imaginemos que un día llega. Y que esta vez, la señal no se va."
+ },
+ {
+  "i": 1,
+  "desv_st": 0.3,
+  "parecido": 0.783,
+  "texto": "El proceso tiene diez pasos. Estos son los que importan."
+ },
+ {
+  "i": 2,
+  "desv_st": 1.5,
+  "parecido": 0.805,
+  "texto": "Y antes de cualquier norma, hay una pregunta incómoda: ¿quién se enteraría prime"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.3,
+  "parecido": 0.806,
+  "texto": "Lo que sigue es un escenario. No hay ninguna prueba de que algo así haya ocurrid"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.8,
+  "parecido": 0.808,
+  "texto": "Los primeros serían unas pocas personas delante de una pantalla, en un observato"
+ },
+ {
+  "i": 5,
+  "desv_st": 1.4,
+  "parecido": 0.848,
+  "texto": "Después, sus instituciones. Y muchas dependen de gobiernos o de agencias del Est"
+ },
+ {
+  "i": 6,
+  "desv_st": 1.0,
+  "parecido": 0.811,
+  "texto": "¿Podría un gobierno pedir tiempo? ¿O silencio? Ninguna ley internacional regula "
+ },
+ {
+  "i": 7,
+  "desv_st": 0.0,
+  "parecido": 0.817,
+  "texto": "Pero confirmar una señal exige que otros observatorios, en otros países, apunten"
+ },
+ {
+  "i": 8,
+  "desv_st": 1.0,
+  "parecido": 0.809,
+  "texto": "Y cada persona que lo sabe hace el secreto más difícil. Con bé, ele, cé, uno, la"
+ },
+ {
+  "i": 9,
+  "desv_st": 2.2,
+  "parecido": 0.817,
+  "texto": "Quizá el riesgo real no sería el secreto, sino la carrera: quién lo anuncia prim"
+ },
+ {
+  "i": 10,
+  "desv_st": 0.3,
+  "parecido": 0.83,
+  "texto": "Y aunque llegáramos a un acuerdo, una respuesta no vendría con instrucciones."
+ },
+ {
+  "i": 11,
+  "desv_st": 1.0,
+  "parecido": 0.77,
+  "texto": "No sabríamos quién la envió."
+ },
+ {
+  "i": 12,
+  "desv_st": 0.1,
+  "parecido": 0.777,
+  "texto": "Ni cuándo: podría haber salido hace siglos."
+ },
+ {
+  "i": 13,
+  "desv_st": 0.8,
+  "parecido": 0.772,
+  "texto": "Ni si quien la envió sigue existiendo."
+ },
+ {
+  "i": 14,
+  "desv_st": 0.4,
+  "parecido": 0.796,
+  "texto": "Ni siquiera si iba dirigida a nosotros. Podría ser una conversación ajena… o un "
+ },
+ {
+  "i": 15,
+  "desv_st": 0.7,
+  "parecido": 0.8,
+  "texto": "Y quizá no sabríamos leerla. En Creta hay una escritura, el lineal A, que seguim"
+ }
+]

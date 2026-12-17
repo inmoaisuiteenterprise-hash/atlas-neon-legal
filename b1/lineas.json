@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 3.07,
+  "acierto": 1.0,
+  "parecido": 0.822,
+  "idioma_oido": "es",
+  "prob_idioma": 0.98,
+  "expresividad": 5.01,
+  "tono_hz": 89,
+  "ganancia_db": 4.5,
+  "lufs": -16.1,
+  "texto": "Pero hay una posibilidad todavía más incómoda.",
+  "pausa": 0.7
+ },
+ {
+  "i": 1,
+  "a": 3.77,
+  "b": 8.28,
+  "acierto": 1.0,
+  "parecido": 0.768,
+  "idioma_oido": "es",
+  "prob_idioma": 0.995,
+  "expresividad": 3.86,
+  "tono_hz": 85,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "Que alguien ya nos haya oído… y haya decidido no contestar.",
+  "pausa": 1.0
+ },
+ {
+  "i": 2,
+  "a": 9.28,
+  "b": 16.56,
+  "acierto": 1.0,
+  "parecido": 0.825,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 2.88,
+  "tono_hz": 88,
+  "ganancia_db": 1.5,
+  "lufs": -16.0,
+  "texto": "No hay ninguna prueba de que haya ocurrido. Pero, con lo que sabemos hoy, tampoco se puede descartar.",
+  "pausa": 1.0
+ },
+ {
+  "i": 3,
+  "a": 17.56,
+  "b": 21.92,
+  "acierto": 0.82,
+  "parecido": 0.813,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 2.12,
+  "tono_hz": 100,
+  "ganancia_db": 0.0,
+  "lufs": -16.3,
+  "texto": "¿Y si alguien, en algún lugar, ya nos hubiera escuchado?",
+  "pausa": 1.6
+ }
+]

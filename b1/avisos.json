@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.822,
+  "texto": "Pero hay una posibilidad todavía más incómoda."
+ },
+ {
+  "i": 1,
+  "desv_st": 0.7,
+  "parecido": 0.768,
+  "texto": "Que alguien ya nos haya oído… y haya decidido no contestar."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.2,
+  "parecido": 0.825,
+  "texto": "No hay ninguna prueba de que haya ocurrido. Pero, con lo que sabemos hoy, tampoc"
+ },
+ {
+  "i": 3,
+  "desv_st": 2.2,
+  "parecido": 0.813,
+  "texto": "¿Y si alguien, en algún lugar, ya nos hubiera escuchado?"
+ }
+]

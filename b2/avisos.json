@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.814,
+  "texto": "Dicho de otro modo: grabamos en metal nuestra dirección."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.778,
+  "texto": "Y no todos los mensajes son de hace medio siglo."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.4,
+  "parecido": 0.819,
+  "texto": "En dos mil quince, un grupo de científicos y empresarios, entre ellos Elon Musk "
+ },
+ {
+  "i": 3,
+  "desv_st": 0.2,
+  "parecido": 0.793,
+  "texto": "Antes de enviar ningún mensaje, decían, debe haber un debate mundial: científico"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.1,
+  "parecido": 0.811,
+  "texto": "Otros responden que ya es tarde para esconderse: llevamos un siglo emitiendo."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.6,
+  "parecido": 0.798,
+  "texto": "Y que una civilización capaz de hacernos daño no necesitaría nuestros mensajes p"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.6,
+  "parecido": 0.823,
+  "texto": "Pero el fondo del problema no es técnico. ¿Quién tiene derecho a decidir qué le "
+ }
+]

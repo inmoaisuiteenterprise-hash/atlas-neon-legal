@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 5.36,
+  "acierto": 1.0,
+  "parecido": 0.799,
+  "idioma_oido": "es",
+  "prob_idioma": 0.989,
+  "expresividad": 3.09,
+  "tono_hz": 87,
+  "ganancia_db": 1.2,
+  "lufs": -16.1,
+  "texto": "Queda una condición que nadie puede negociar: nada viaja más rápido que la luz.",
+  "pausa": 1.0
+ },
+ {
+  "i": 1,
+  "a": 6.36,
+  "b": 9.14,
+  "acierto": 1.0,
+  "parecido": 0.817,
+  "idioma_oido": "es",
+  "prob_idioma": 0.992,
+  "expresividad": 2.78,
+  "tono_hz": 90,
+  "ganancia_db": 3.0,
+  "lufs": -16.0,
+  "texto": "Llevamos un siglo preguntando si hay alguien ahí.",
+  "pausa": 0.8
+ },
+ {
+  "i": 2,
+  "a": 9.94,
+  "b": 12.08,
+  "acierto": 1.0,
+  "parecido": 0.799,
+  "idioma_oido": "it",
+  "prob_idioma": 0.962,
+  "expresividad": 1.93,
+  "tono_hz": 87,
+  "ganancia_db": 3.7,
+  "lufs": -16.1,
+  "texto": "Quizá la pregunta de verdad sea otra.",
+  "pausa": 1.0
+ },
+ {
+  "i": 3,
+  "a": 13.08,
+  "b": 19.63,
+  "acierto": 1.0,
+  "parecido": 0.793,
+  "idioma_oido": "es",
+  "prob_idioma": 0.997,
+  "expresividad": 1.87,
+  "tono_hz": 91,
+  "ganancia_db": 1.1,
+  "lufs": -16.0,
+  "texto": "¿Y si alguien, en algún lugar, ya nos hubiera escuchado… y estuviera decidiendo qué hacer?",
+  "pausa": 1.2
+ }
+]

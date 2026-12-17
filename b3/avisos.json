@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.818,
+  "texto": "Pero hay otra forma de que nos vean. Sin escuchar nada."
+ },
+ {
+  "i": 2,
+  "desv_st": 1.0,
+  "parecido": 0.807,
+  "texto": "En dos mil veintiuno, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron "
+ },
+ {
+  "i": 3,
+  "desv_st": 0.8,
+  "parecido": 0.804,
+  "texto": "Encontraron mil setecientas quince estrellas, a menos de trescientos veintiséis "
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.783,
+  "texto": "Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las ha"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.6,
+  "parecido": 0.815,
+  "texto": "Desde allí, alguien con telescopios algo mejores que los nuestros podría analiza"
+ },
+ {
+  "i": 6,
+  "desv_st": 0.5,
+  "parecido": 0.823,
+  "texto": "No vería ciudades. Pero podría notar oxígeno, metano… y quizá gases que solo fab"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.3,
+  "parecido": 0.812,
+  "texto": "Es una hipótesis. Pero apunta a algo inquietante: quizá esconderse ya no sea una"
+ }
+]

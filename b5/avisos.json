@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.806,
+  "texto": "Su punto de partida son dos premisas que el propio libro llama axiomas."
+ },
+ {
+  "i": 1,
+  "desv_st": 0.2,
+  "parecido": 0.806,
+  "texto": "Toda civilización quiere, ante todo, sobrevivir. Y toda civilización crece, pero"
+ },
+ {
+  "i": 2,
+  "desv_st": 0.3,
+  "parecido": 0.792,
+  "texto": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacíf"
+ },
+ {
+  "i": 3,
+  "desv_st": 0.3,
+  "parecido": 0.821,
+  "texto": "Y la tecnología da saltos: quien hoy parece inofensivo, dentro de unos siglos qu"
+ },
+ {
+  "i": 4,
+  "desv_st": 0.1,
+  "parecido": 0.806,
+  "texto": "La conclusión de la novela es fría. En ese bosque, lo más seguro es callar. Y qu"
+ },
+ {
+  "i": 5,
+  "desv_st": 0.6,
+  "parecido": 0.735,
+  "texto": "Y tiene objeciones serias."
+ },
+ {
+  "i": 6,
+  "desv_st": 0.1,
+  "parecido": 0.786,
+  "texto": "Supone que todas las civilizaciones piensan igual, y que todas llegan a la misma"
+ },
+ {
+  "i": 7,
+  "desv_st": 0.2,
+  "parecido": 0.811,
+  "texto": "Supone que actuar a través de años luz es fácil y barato. Nada de lo que sabemos"
+ },
+ {
+  "i": 8,
+  "desv_st": 0.1,
+  "parecido": 0.828,
+  "texto": "Y, como acabamos de ver, quizá esconderse ni siquiera sea posible: la atmósfera "
+ },
+ {
+  "i": 9,
+  "desv_st": 0.7,
+  "parecido": 0.837,
+  "texto": "Sobre todo, no se puede comprobar. Un universo en silencio encaja con un bosque "
+ },
+ {
+  "i": 10,
+  "desv_st": 0.4,
+  "parecido": 0.822,
+  "texto": "Aun así, el temor no es solo literario. En dos mil diez, Stephen Hawking comparó"
+ },
+ {
+  "i": 11,
+  "desv_st": 0.4,
+  "parecido": 0.788,
+  "texto": "Y eso nos devuelve a la pregunta de verdad. Si un día llega una señal, ¿es prude"
+ }
+]

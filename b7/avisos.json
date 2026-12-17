@@ -1,0 +1,26 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.799,
+  "texto": "Queda una condición que nadie puede negociar: nada viaja más rápido que la luz."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.817,
+  "texto": "Llevamos un siglo preguntando si hay alguien ahí."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.5,
+  "parecido": 0.799,
+  "texto": "Quizá la pregunta de verdad sea otra."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.4,
+  "parecido": 0.793,
+  "texto": "¿Y si alguien, en algún lugar, ya nos hubiera escuchado… y estuviera decidiendo "
+ }
+]
