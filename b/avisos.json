@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.806,
+  "texto": "Durante medio siglo hemos enviado mensajes al espacio."
+ },
+ {
+  "i": 1,
+  "desv_st": 0.4,
+  "parecido": 0.827,
+  "texto": "Placas grabadas. Discos de oro. Señales de radio."
+ },
+ {
+  "i": 2,
+  "desv_st": 1.4,
+  "parecido": 0.819,
+  "texto": "Y hemos construido oídos cada vez más grandes para escuchar la respuesta."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.2,
+  "parecido": 0.814,
+  "texto": "Desde fuera, todo ese esfuerzo cabe en un punto."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.5,
+  "parecido": 0.737,
+  "texto": "Un punto que lleva décadas hablando."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.1,
+  "parecido": 0.828,
+  "texto": "Y que, hasta hoy, no ha recibido ninguna respuesta."
+ }
+]

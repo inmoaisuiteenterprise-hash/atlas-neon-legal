@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "desv_st": 0,
+  "parecido": 0.804,
+  "texto": "Once de julio de mil ochocientos noventa y siete."
+ },
+ {
+  "i": 1,
+  "desv_st": 0,
+  "parecido": 0.83,
+  "texto": "Tres hombres suben a la barquilla de un globo de hidrógeno."
+ },
+ {
+  "i": 2,
+  "desv_st": 0.9,
+  "parecido": 0.777,
+  "texto": "Quieren cruzar el Polo Norte por el aire."
+ },
+ {
+  "i": 3,
+  "desv_st": 0.7,
+  "parecido": 0.789,
+  "texto": "Durante los primeros minutos, todo parece funcionar."
+ },
+ {
+  "i": 4,
+  "desv_st": 0.1,
+  "parecido": 0.761,
+  "texto": "Después, el globo desaparece en el horizonte."
+ },
+ {
+  "i": 5,
+  "desv_st": 0.9,
+  "parecido": 0.815,
+  "texto": "Pasarían treinta y tres años antes de que alguien supiera qué ocurrió."
+ }
+]
