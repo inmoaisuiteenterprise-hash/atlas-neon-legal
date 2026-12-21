@@ -1,0 +1,13 @@
+{
+ "trabajo": "expr3",
+ "guiones": [
+  "M1_en_i",
+  "M2_en_i",
+  "M1_en_n",
+  "M2_en_n"
+ ],
+ "comparar": {
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav",
+  "prod_en_a": "salidas-andree_en5:a"
+ }
+}

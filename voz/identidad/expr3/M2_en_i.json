@@ -1,0 +1,86 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "bloques": [
+  {
+   "id": "i1",
+   "texto": "They were unhurt. They had food, rifles, sledges and the boat. On July twenty-second they started walking. Their goal was Franz Josef Land, an archipelago to the southeast, where supplies had been left by earlier expeditions.",
+   "voz": "They were unhurt. They had food, rifles, sledges and the boat. On July twenty-second they started walking. Their goal was Franz Josef Land, an archipelago to the southeast, where supplies had been left by earlier expeditions.",
+   "pausa": 0.55,
+   "lineas": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": "i2",
+   "texto": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge. They loaded the sledges into it and rowed to the next floe. But the ice they were walking on was moving too.",
+   "voz": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge. They loaded the sledges into it and rowed to the next floe. But the ice they were walking on was moving too.",
+   "pausa": 0.9,
+   "lineas": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "i3",
+   "texto": "In twenty nineteen, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's own position fixes, in a study published in the journal Polar Record. His estimate: in their first three weeks on the ice, they marched about three kilometers a day toward the southeast. Meanwhile, the ice carried them about five kilometers a day toward the southwest.",
+   "voz": "In twenty nineteen, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's own position fixes, in a study published in the journal Polar Record. His estimate: in their first three weeks on the ice, they marched about three kilometers a day toward the southeast. Meanwhile, the ice carried them about five kilometers a day toward the southwest.",
+   "pausa": 0.5,
+   "lineas": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "i4",
+   "texto": "They walked for hours. And when they worked out their position, they were farther from their goal than before.",
+   "voz": "They walked for hours. And when they worked out their position, they were farther from their goal than before.",
+   "pausa": 0.95,
+   "lineas": [
+    9
+   ]
+  },
+  {
+   "id": "i5",
+   "texto": "On August fourth they accepted it and changed course: toward the Seven Islands, north of Svalbard. By Lantz's estimate, they were still about two hundred twenty kilometers away. And then the drift changed. Now the ice ran toward the southeast. Away from the islands.",
+   "voz": "On August fourth they accepted it and changed course: toward the Seven Islands, north of Svalbard. By Lantz's estimate, they were still about two hundred twenty kilometers away. And then the drift changed. Now the ice ran toward the southeast. Away from the islands.",
+   "pausa": 0.7,
+   "lineas": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "i6",
+   "texto": "A later paper by Lantz suggests why Ahn-dray misjudged it. Sea ice does not drift straight downwind. Because of the Earth's rotation, in the Northern Hemisphere it tends to drift at an angle to the right of the wind. Ahn-dray, the study concludes, was probably unaware of how large that deflection could be.",
+   "voz": "A later paper by Lantz suggests why Ahn-dray misjudged it. Sea ice does not drift straight downwind. Because of the Earth's rotation, in the Northern Hemisphere it tends to drift at an angle to the right of the wind. Ahn-dray, the study concludes, was probably unaware of how large that deflection could be.",
+   "pausa": 0.85,
+   "lineas": [
+    12,
+    13
+   ]
+  },
+  {
+   "id": "i7",
+   "texto": "Through all of it, they kept working like scientists. Frenkel recorded the weather. Ahn-dray kept his diary and took their position. They hunted seals and polar bears for food. Strindberg, meanwhile, was writing for someone else. Many of his notes are messages to Anna. Letters she could only read if he came home.",
+   "voz": "Through all of it, they kept working like scientists. Frenkel recorded the weather. Ahn-dray kept his diary and took their position. They hunted seals and polar bears for food. Strindberg, meanwhile, was writing for someone else. Many of his notes are messages to Anna. Letters she could only read if he came home.",
+   "pausa": 0.0,
+   "lineas": [
+    14,
+    15
+   ]
+  }
+ ],
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 5100,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97
+}
