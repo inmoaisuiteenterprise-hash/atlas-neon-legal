@@ -1,0 +1,17 @@
+[
+ {
+  "i": 0,
+  "a": 0.35,
+  "b": 9.95,
+  "acierto": 0.91,
+  "parecido": 0.823,
+  "idioma_oido": "en",
+  "prob_idioma": 0.986,
+  "expresividad": 2.87,
+  "tono_hz": 97,
+  "ganancia_db": 0.0,
+  "lufs": -16.5,
+  "texto": "Among what was recovered that year were diaries, and rolls of film from eighteen ninety-seven. When they were finally developed, the world saw the last weeks of three men who never came back.",
+  "pausa": 0.5
+ }
+]
