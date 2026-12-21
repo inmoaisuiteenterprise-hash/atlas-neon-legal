@@ -1,0 +1,17 @@
+{
+ "trabajo": "expr1",
+ "guiones": [
+  "V1_es",
+  "V1_en",
+  "V1t_es",
+  "V1t_en",
+  "boot_es",
+  "boot_en"
+ ],
+ "comparar": {
+  "ref_es_l2": "voz/refs/ref_vox4_l2.wav",
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav",
+  "prod_es_b3": "salidas-respuesta04v3:b3",
+  "prod_en_a": "salidas-andree_en5:a"
+ }
+}

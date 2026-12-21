@@ -60,7 +60,7 @@ prompt, REF = None, None
 if modo == "clon":
     ref = os.path.join(RAIZ, g["ref"]) if not os.path.isabs(g["ref"]) else g["ref"]
     prompt = base.create_voice_clone_prompt(ref_audio=ref, ref_text=g.get("ref_text"), x_vector_only_mode=bool(g.get("xvec")))
-    REF = huella(ref)
+    REF = huella(os.path.join(RAIZ, g["ref_huella"]) if g.get("ref_huella") else ref)   # parecido medido contra la voz original aprobada
 
 met = {"guion": os.path.basename(G), "idioma": IDI, "modo": modo, "ref": g.get("ref"), "xvec": bool(g.get("xvec")), "bloques": []}
 elegidos = []
@@ -81,7 +81,8 @@ for bi, b in enumerate(g["bloques"]):
         f0, expr = f0_stats(raw)
         sim = float(np.dot(huella(raw), REF)) if REF is not None else 0.0
         atasco = d > len(b["texto"]) / (15.5 if WL == "en" else 14.5) * 1.5
-        total = acierto + (1.5 * sim if REF is not None else 0) + 0.08 * min(expr, 4.5) - (0.4 if atasco else 0)
+        total = acierto + (1.5 * sim if REF is not None else 0) + g.get("peso_expr", 0.08) * min(expr, g.get("expr_tope", 4.5)) - (0.4 if atasco else 0)
+        if REF is not None and sim < g.get("sim_min", 0.0): total -= 1.0   # protege la identidad: no gana una toma que ya no es la misma voz
         r = dict(toma=t, acierto=round(acierto, 3), parecido_ref=round(sim, 3), idioma_oido=li.language, prob_idioma=round(li.language_probability, 3),
                  f0_hz=round(f0), expr_st=round(expr, 2), dur_s=round(d, 2), vocales_s=round(vel, 2), atasco=atasco, total=round(total, 3), transcripcion=hyp.strip())
         print(b["id"], r, flush=True)

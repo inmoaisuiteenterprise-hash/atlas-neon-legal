@@ -1,0 +1,34 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "tomas": 3,
+ "semilla": 4000,
+ "bloques": [
+  {
+   "id": "p1",
+   "texto": "On a remote Arctic island, almost entirely buried under a glacier, there is a boat that should not be there. It lies on its side, half full of ice. Inside are folded clothes, scientific instruments, and a Swedish flag, still rolled up.",
+   "voz": "On a remote Arctic island, almost entirely buried under a glacier, there is a boat that should not be there. It lies on its side, half full of ice. Inside are folded clothes, scientific instruments, and a Swedish flag, still rolled up.",
+   "pausa": 0.7
+  },
+  {
+   "id": "p2",
+   "texto": "August, nineteen thirty. The men who find it are Norwegian sealers. They came to this island to hunt, not to solve a mystery. In the boat there is a boat hook. Engraved on it are a few words and a year: “Ahn-dray's Polar Expedition, eighteen ninety-six.” A few yards away lie the remains of two members of that expedition. They had been missing for thirty-three years.",
+   "voz": "August, nineteen thirty. The men who find it are Norwegian sealers. They came to this island to hunt, not to solve a mystery. In the boat there is a boat hook. Engraved on it are a few words and a year: “Ahn-dray's Polar Expedition, eighteen ninety-six.” A few yards away lie the remains of two members of that expedition. They had been missing for thirty-three years.",
+   "pausa": 0.8
+  },
+  {
+   "id": "p3",
+   "texto": "Weeks later, a second ship reaches the same rocks. Its crew finds the third man. And a small metal box. Inside are rolls of film. Exposed in eighteen ninety-seven. Never developed. When those negatives were finally printed, the world saw the last weeks of three men who had flown off toward the North Pole and never come back.",
+   "voz": "Weeks later, a second ship reaches the same rocks. Its crew finds the third man. And a small metal box. Inside are rolls of film. Exposed in eighteen ninety-seven. Never developed. When those negatives were finally printed, the world saw the last weeks of three men who had flown off toward the North Pole and never come back.",
+   "pausa": 0.9
+  },
+  {
+   "id": "p4",
+   "texto": "But the photographs stop. The diaries stop. And between the last written word and the moment the ice closed over that camp, there is a silence no one has ever managed to fill. How did three men vanish into the Arctic? And what really happened in their final days?",
+   "voz": "But the photographs stop. The diaries stop. And between the last written word and the moment the ice closed over that camp, there is a silence no one has ever managed to fill. How did three men vanish into the Arctic? And what really happened in their final days?",
+   "pausa": 0.0
+  }
+ ],
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}
