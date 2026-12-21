@@ -1,0 +1,60 @@
+{
+ "etiquetas": [
+  "ref_es_l2",
+  "ref_en_b",
+  "prod_es_b3",
+  "prod_en_a"
+ ],
+ "coseno": {
+  "ref_es_l2": {
+   "ref_es_l2": 1.0,
+   "ref_en_b": 0.967,
+   "prod_es_b3": 0.985,
+   "prod_en_a": 0.977
+  },
+  "ref_en_b": {
+   "ref_es_l2": 0.967,
+   "ref_en_b": 1.0,
+   "prod_es_b3": 0.958,
+   "prod_en_a": 0.989
+  },
+  "prod_es_b3": {
+   "ref_es_l2": 0.985,
+   "ref_en_b": 0.958,
+   "prod_es_b3": 1.0,
+   "prod_en_a": 0.976
+  },
+  "prod_en_a": {
+   "ref_es_l2": 0.977,
+   "ref_en_b": 0.989,
+   "prod_es_b3": 0.976,
+   "prod_en_a": 1.0
+  }
+ },
+ "coseno_resemblyzer": {
+  "ref_es_l2": {
+   "ref_es_l2": 1.0,
+   "ref_en_b": 0.691,
+   "prod_es_b3": 0.862,
+   "prod_en_a": 0.677
+  },
+  "ref_en_b": {
+   "ref_es_l2": 0.691,
+   "ref_en_b": 1.0,
+   "prod_es_b3": 0.645,
+   "prod_en_a": 0.898
+  },
+  "prod_es_b3": {
+   "ref_es_l2": 0.862,
+   "ref_en_b": 0.645,
+   "prod_es_b3": 1.0,
+   "prod_en_a": 0.686
+  },
+  "prod_en_a": {
+   "ref_es_l2": 0.677,
+   "ref_en_b": 0.898,
+   "prod_es_b3": 0.686,
+   "prod_en_a": 1.0
+  }
+ }
+}
