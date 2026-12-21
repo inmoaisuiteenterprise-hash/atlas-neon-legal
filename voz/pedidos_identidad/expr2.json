@@ -1,0 +1,13 @@
+{
+ "trabajo": "expr2",
+ "guiones": [
+  "M1_es_a",
+  "M2_es_a",
+  "M1_es_b",
+  "M2_es_b"
+ ],
+ "comparar": {
+  "ref_es_l2": "voz/refs/ref_vox4_l2.wav",
+  "prod_es_b3": "salidas-respuesta04v3:b3"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "bloques": [
+  {
+   "id": "f06",
+   "texto": "Y eso nos devuelve a la pregunta de verdad. Si un día llega una señal, ¿es prudente contestar? Así que imaginemos que un día llega. Y que esta vez, la señal no se va.",
+   "voz": "Y eso nos devuelve a la pregunta de verdad. Si un día llega una señal, ¿es prudente contestar? Así que imaginemos que un día llega. Y que esta vez, la señal no se va.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f07",
+   "texto": "Antes de que terminara el análisis, la noticia se filtró a la prensa. Meses después, los artículos científicos concluyeron que era una interferencia de tecnología humana. El sistema funcionó. Pero mostró lo frágil que es el silencio mientras se verifica.",
+   "voz": "Antes de que terminara el análisis, la noticia se filtró a la prensa. Meses después, los artículos científicos concluyeron que era una interferencia de tecnología humana. El sistema funcionó. Pero mostró lo frágil que es el silencio mientras se verifica.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f08",
+   "texto": "Y el séptimo es el más corto, y el más importante. Las consultas sobre si responder, y cómo, deberían hacerse a través de las Naciones Unidas y de otros organismos internacionales. Y mientras esas consultas no concluyan, dice el texto: no debería enviarse ninguna respuesta.",
+   "voz": "Y el séptimo es el más corto, y el más importante. Las consultas sobre si responder, y cómo, deberían hacerse a través de las Naciones Unidas y de otros organismos internacionales. Y mientras esas consultas no concluyan, dice el texto: no debería enviarse ninguna respuesta.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f09",
+   "texto": "A cuarenta años luz, la distancia de TRAPPIST-1, una conversación de una sola frase dura ochenta años. Quien envía la pregunta ya no escucha la respuesta. La escuchan sus nietos.",
+   "voz": "A cuarenta años luz, la distancia de Trápist uno, una conversación de una sola frase dura ochenta años. Quien envía la pregunta ya no escucha la respuesta. La escuchan sus nietos.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f10",
+   "texto": "Porque contestar no sería un gesto técnico. Sería la primera decisión tomada en nombre de toda la especie. Ahí fuera, ahora mismo, nuestra voz sigue alejándose a trescientos mil kilómetros por segundo. ¿Y si alguien, en algún lugar, ya nos hubiera escuchado… y estuviera decidiendo qué hacer? ¿Responderíamos?",
+   "voz": "Porque contestar no sería un gesto técnico. Sería la primera decisión tomada en nombre de toda la especie. Ahí fuera, ahora mismo, nuestra voz sigue alejándose a trescientos mil kilómetros por segundo. ¿Y si alguien, en algún lugar, ya nos hubiera escuchado… y estuviera decidiendo qué hacer? ¿Responderíamos?",
+   "pausa": 1.0
+  }
+ ],
+ "ref": "refs/ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "tomas": 4,
+ "semilla": 5100,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97
+}
