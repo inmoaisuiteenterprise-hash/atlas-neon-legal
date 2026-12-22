@@ -1,0 +1,110 @@
+{
+ "etiquetas": [
+  "M1_en_i",
+  "M1_en_n",
+  "M2_en_i",
+  "M2_en_n",
+  "ref_en_b",
+  "prod_en_a"
+ ],
+ "coseno": {
+  "M1_en_i": {
+   "M1_en_i": 1.0,
+   "M1_en_n": 0.999,
+   "M2_en_i": 0.999,
+   "M2_en_n": 0.999,
+   "ref_en_b": 0.987,
+   "prod_en_a": 0.998
+  },
+  "M1_en_n": {
+   "M1_en_i": 0.999,
+   "M1_en_n": 1.0,
+   "M2_en_i": 0.999,
+   "M2_en_n": 0.999,
+   "ref_en_b": 0.988,
+   "prod_en_a": 0.999
+  },
+  "M2_en_i": {
+   "M1_en_i": 0.999,
+   "M1_en_n": 0.999,
+   "M2_en_i": 1.0,
+   "M2_en_n": 0.999,
+   "ref_en_b": 0.988,
+   "prod_en_a": 0.999
+  },
+  "M2_en_n": {
+   "M1_en_i": 0.999,
+   "M1_en_n": 0.999,
+   "M2_en_i": 0.999,
+   "M2_en_n": 1.0,
+   "ref_en_b": 0.989,
+   "prod_en_a": 0.998
+  },
+  "ref_en_b": {
+   "M1_en_i": 0.987,
+   "M1_en_n": 0.988,
+   "M2_en_i": 0.988,
+   "M2_en_n": 0.989,
+   "ref_en_b": 1.0,
+   "prod_en_a": 0.989
+  },
+  "prod_en_a": {
+   "M1_en_i": 0.998,
+   "M1_en_n": 0.999,
+   "M2_en_i": 0.999,
+   "M2_en_n": 0.998,
+   "ref_en_b": 0.989,
+   "prod_en_a": 1.0
+  }
+ },
+ "coseno_resemblyzer": {
+  "M1_en_i": {
+   "M1_en_i": 1.0,
+   "M1_en_n": 0.988,
+   "M2_en_i": 0.995,
+   "M2_en_n": 0.987,
+   "ref_en_b": 0.883,
+   "prod_en_a": 0.989
+  },
+  "M1_en_n": {
+   "M1_en_i": 0.988,
+   "M1_en_n": 1.0,
+   "M2_en_i": 0.99,
+   "M2_en_n": 0.994,
+   "ref_en_b": 0.889,
+   "prod_en_a": 0.986
+  },
+  "M2_en_i": {
+   "M1_en_i": 0.995,
+   "M1_en_n": 0.99,
+   "M2_en_i": 1.0,
+   "M2_en_n": 0.991,
+   "ref_en_b": 0.886,
+   "prod_en_a": 0.991
+  },
+  "M2_en_n": {
+   "M1_en_i": 0.987,
+   "M1_en_n": 0.994,
+   "M2_en_i": 0.991,
+   "M2_en_n": 1.0,
+   "ref_en_b": 0.902,
+   "prod_en_a": 0.986
+  },
+  "ref_en_b": {
+   "M1_en_i": 0.883,
+   "M1_en_n": 0.889,
+   "M2_en_i": 0.886,
+   "M2_en_n": 0.902,
+   "ref_en_b": 1.0,
+   "prod_en_a": 0.898
+  },
+  "prod_en_a": {
+   "M1_en_i": 0.989,
+   "M1_en_n": 0.986,
+   "M2_en_i": 0.991,
+   "M2_en_n": 0.986,
+   "ref_en_b": 0.898,
+   "prod_en_a": 1.0
+  }
+ }
+}

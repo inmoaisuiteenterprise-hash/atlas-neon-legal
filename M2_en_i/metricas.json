@@ -1,0 +1,461 @@
+{
+ "guion": "M2_en_i.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "i1",
+   "texto": "They were unhurt. They had food, rifles, sledges and the boat. On July twenty-second they started walking. Their goal was Franz Josef Land, an archipelago to the southeast, where supplies had been left by earlier expeditions.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.919,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 1.99,
+     "dur_s": 12.96,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.795,
+     "transcripcion": "They were unhurt. They had food, rifles, sledges in the boat.  On July 22nd, they started walking.  Their goal was Franz Josef Land, an archipelago to the southeast, where supplies had been left by earlier expeditions."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.919,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.13,
+     "dur_s": 14.08,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.826,
+     "transcripcion": "They were unhurt. They had food, rifles, sledges and the boat.  On July 22nd they started walking. Their goal was Franz Joseph Land, an archipelago to the southeast, where supplies had been left by earlier expeditions."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.946,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.14,
+     "dur_s": 12.8,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "They were unhurt, they had food, rifles, sledges and the boat.  On July 22nd they started walking.  Their goal was Franz Josef Land, an archipelago to the southeast,  where supplies had been left by earlier expeditions."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.892,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.06,
+     "dur_s": 12.08,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "They were unhurt. They had food, rifles, sledges and the boat.  On July 22nd, they started walking.  Their goal was Franz Josefland, an archipelago to the southeast,  where supplies had been left by earlier expeditions."
+    }
+   ]
+  },
+  {
+   "id": "i2",
+   "texto": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge. They loaded the sledges into it and rowed to the next floe. But the ice they were walking on was moving too.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.951,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.67,
+     "dur_s": 11.36,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge.  They loaded the sledges into it and rode to the next flow, but the ice they were walking on was moving too."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.951,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 1.55,
+     "dur_s": 10.4,
+     "vocales_s": 5.48,
+     "atasco": false,
+     "total": 2.743,
+     "transcripcion": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge.  They loaded the sledges into it and rode to the next flow. But the ice they were walking on was moving too."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.951,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.94,
+     "dur_s": 11.68,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 3.019,
+     "transcripcion": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge.  They loaded the sledges into it and rode to the next flow.  But the ice they were walking on was moving too."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.951,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.67,
+     "dur_s": 11.52,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "When a channel of open water was too wide to cross on foot, the folding boat became their bridge.  They loaded the sledges into it and rode to the next flow, but the ice they were walking on was moving too."
+    }
+   ]
+  },
+  {
+   "id": "i3",
+   "texto": "In twenty nineteen, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's own position fixes, in a study published in the journal Polar Record. His estimate: in their first three weeks on the ice, they marched about three kilometers a day toward the southeast. Meanwhile, the ice carried them about five kilometers a day toward the southwest.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.966,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 3.09,
+     "dur_s": 20.0,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 3.062,
+     "transcripcion": "In 2019, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's  own position fixes in a study published in the journal Polar Record.  His estimate, in their first three weeks on the ice, they marched about three kilometers  a day toward the southeast.  Meanwhile, the ice carried them about five kilometers a day toward the southwest."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.966,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.53,
+     "dur_s": 20.08,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "In 2019, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's own  position fixes in a study published in the journal Polar Record. His estimate, in their first three  weeks on the ice, they marched about three kilometers a day toward the southeast. Meanwhile,  the ice carried them about five kilometers a day toward the southwest."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.966,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 91,
+     "expr_st": 1.6,
+     "dur_s": 17.52,
+     "vocales_s": 5.76,
+     "atasco": false,
+     "total": 2.764,
+     "transcripcion": "In 2019, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's  own position fixes in a study published in the journal Polar Record. His estimate,  in their first three weeks on the ice, they marched about three kilometers a day toward  the southeast. Meanwhile, the ice carried them about five kilometers a day toward the southwest."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.966,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 2.67,
+     "dur_s": 19.44,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.978,
+     "transcripcion": "In 2019, the Swedish researcher Björn Lantz reconstructed that drift from the expedition's  own position fixes in a study published in the journal Polar Record.  His estimate, in their first three weeks on the ice, they marched about three kilometers  a day toward the southeast.  Meanwhile, the ice carried them about five kilometers a day toward the southwest."
+    }
+   ]
+  },
+  {
+   "id": "i4",
+   "texto": "They walked for hours. And when they worked out their position, they were farther from their goal than before.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 93,
+     "expr_st": 2.99,
+     "dur_s": 5.52,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 3.077,
+     "transcripcion": "They walked for hours, and when they worked out their position they were farther from their goal than before."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.38,
+     "dur_s": 5.76,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "They walked for hours, and when they worked out their position, they were farther from  their goal than before."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.84,
+     "dur_s": 5.68,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.987,
+     "transcripcion": "They walked for hours, and when they worked out their position, they were farther from their gold than before."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 91,
+     "expr_st": 2.05,
+     "dur_s": 4.96,
+     "vocales_s": 5.44,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "They walked for hours, and when they worked out their position,  they were farther from their goal than before."
+    }
+   ]
+  },
+  {
+   "id": "i5",
+   "texto": "On August fourth they accepted it and changed course: toward the Seven Islands, north of Svalbard. By Lantz's estimate, they were still about two hundred twenty kilometers away. And then the drift changed. Now the ice ran toward the southeast. Away from the islands.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.886,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 90,
+     "expr_st": 2.19,
+     "dur_s": 16.24,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "On August 4th, they accepted it and changed course toward the seven islands north of Svalbard.  By Lance's estimate, they were still about 220 kilometers away, and then the drift changed.  Now the ice ran toward the southeast, away from the islands."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.886,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.64,
+     "dur_s": 14.8,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "On August 4th, they accepted it and changed course toward the seven islands north of Svalbard.  By Lance's estimate, they were still about 220 kilometers away, and then the drift changed.  Now the ice ran toward the southeast, away from the islands."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.886,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.11,
+     "dur_s": 14.64,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "On August 4th they accepted it and changed course toward the seven islands north of Svalbard by Lance's estimate  They were still about 220 kilometers away, and then the drift changed now the ice ran toward the southeast away from the islands"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.886,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.26,
+     "dur_s": 14.64,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "On August 4th, they accepted it and changed course toward the seven islands north of Svalbard.  By Lance's estimate, they were still about 220 kilometers away, and then the drift changed.  Now the ice ran toward the southeast, away from the islands."
+    }
+   ]
+  },
+  {
+   "id": "i6",
+   "texto": "A later paper by Lantz suggests why Ahn-dray misjudged it. Sea ice does not drift straight downwind. Because of the Earth's rotation, in the Northern Hemisphere it tends to drift at an angle to the right of the wind. Ahn-dray, the study concludes, was probably unaware of how large that deflection could be.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.891,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 101,
+     "expr_st": 3.06,
+     "dur_s": 17.36,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.98,
+     "transcripcion": "A later paper by Lance suggests why André misjudged it.  Sea ice does not drift straight down wind.  Because of the Earth's rotation, in the northern hemisphere it tends to drift at an angle to the right of the wind.  André, the study concludes, was probably unaware of how large that deflection could be."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.909,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.52,
+     "dur_s": 17.6,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "A later paper by Lantz suggests why André misjudged it.  Sea ice does not drift straight down wind.  Because of the Earth's rotation, in the Northern Hemisphere it tends to drift at an angle to the right of the wind.  André, the study concludes, was probably unaware of how large that deflection could be."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.891,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 94,
+     "expr_st": 2.8,
+     "dur_s": 17.52,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "A later paper by Lance suggests why André misjudged it.  Sea ice does not drift straight down wind because of the Earth's rotation.  In the northern hemisphere, it tends to drift at an angle to the right of the wind.  André, the study concludes, was probably unaware of how large that deflection could be."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.909,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.45,
+     "dur_s": 17.04,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.879,
+     "transcripcion": "A later paper by Lantz suggests why André misjudged it.  Sea ice does not drift straight down wind.  Because of the Earth's rotation, in the Northern Hemisphere it tends to drift at an angle to the right of the wind.  André, the study concludes, was probably unaware of how large that deflection could be."
+    }
+   ]
+  },
+  {
+   "id": "i7",
+   "texto": "Through all of it, they kept working like scientists. Frenkel recorded the weather. Ahn-dray kept his diary and took their position. They hunted seals and polar bears for food. Strindberg, meanwhile, was writing for someone else. Many of his notes are messages to Anna. Letters she could only read if he came home.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.926,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 101,
+     "expr_st": 2.52,
+     "dur_s": 17.2,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "Through all of it, they kept working like scientists.  Frankel recorded the weather.  Andre kept his diary and took their position.  They hunted seals and polar bears for food.  Streinberg, meanwhile, was writing for someone else.  Many of his notes are messages to Anna.  Letters she could only read if he came home."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.926,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 89,
+     "expr_st": 2.73,
+     "dur_s": 18.0,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "Through all of it, they kept working like scientists.  Frankel recorded the weather.  Andre kept his diary and took their position.  They hunted seals and polar bears for food.  Streinberg, meanwhile, was writing for someone else.  Many of his notes are messages to Anna.  Letters she could only read if he came home."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.926,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 89,
+     "expr_st": 2.7,
+     "dur_s": 19.2,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "Through all of it, they kept working like scientists.  Frankel recorded the weather.  Andre kept his diary and took their position.  They hunted seals and polar bears for food.  Streinberg, meanwhile, was writing for someone else.  Many of his notes are messages to Anna.  Letters she could only read if he came home."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.926,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 87,
+     "expr_st": 2.47,
+     "dur_s": 16.56,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.9,
+     "transcripcion": "Through all of it, they kept working like scientists.  Frankel recorded the weather.  Andre kept his diary and took their position.  They hunted seals and polar bears for food.  Streinberg, meanwhile, was writing for someone else.  Many of his notes are messages to Anna.  Letters she could only read if he came home."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 101.84,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.938,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 2.799,
+ "media_f0_hz": 96.143
+}
