@@ -178,7 +178,7 @@ PUNTOS = {"motor": (camara, (0.036, 0, 0)), "c_gas": (c_gas, (xg, 0, Z(380))), "
           "venteo": (tapa_v, (0, 0, 0.003)), "quemador": (quemador, (0.016, 0, 0)), "cordon": (cordon, (0.30, -0.08, 0.008)),
           "retencion": (retencion, (0, 0, 0.015)), "manguera": (manguera, (0.55, -0.20, 0.012)), "cil_ox": (cil_ox, (0, 0, 0.075)),
           "varilla": (varilla, (0.09 + 0.33 * 0.40, 0.06, Z(410) * 0.40)),
-          "motor2": (camara, (0.034, 0, 0)), "ga2": (c_gas, (xg, 0, Z(300))), "ox2": (c_ox, (xo, 0, Z(300))), "escudo2": (escudo, (-0.02, 0, 0)),
+          "rosca": (cuello, (-0.022, 0, 0)), "motor2": (camara, (0.034, 0, 0)), "ga2": (c_gas, (xg, 0, Z(300))), "ox2": (c_ox, (xo, 0, Z(300))), "escudo2": (escudo, (-0.02, 0, 0)),
           "dep_ox2": (dep_ox, (-0.075, 0, 0.04)), "dep_ga2": (dep_ga, (-0.060, 0, -0.06))}
 def anclas(t):
     f = {}
