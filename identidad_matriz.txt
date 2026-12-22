@@ -1,0 +1,17 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Loaded the voice encoder model on cpu in 0.01 seconds.
+	ref_es_l2	ref_en_b	prod_es_b3	prod_en_a
+ref_es_l2	1.000	0.967	0.985	0.977
+ref_en_b	0.967	1.000	0.958	0.989
+prod_es_b3	0.985	0.958	1.000	0.976
+prod_en_a	0.977	0.989	0.976	1.000
+Resemblyzer
+	ref_es_l2	ref_en_b	prod_es_b3	prod_en_a
+ref_es_l2	1.000	0.691	0.862	0.677
+ref_en_b	0.691	1.000	0.645	0.898
+prod_es_b3	0.862	0.645	1.000	0.686
+prod_en_a	0.677	0.898	0.686	1.000
