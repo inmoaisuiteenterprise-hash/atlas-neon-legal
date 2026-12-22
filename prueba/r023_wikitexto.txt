@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Frank Drake was a Harvard-trained radio astronomer who came to NRAO in 1958 as one of our first astronomers in Green Bank, West Virginia}}
+|date=c. 1960s
+|source=https://public.nrao.edu/gallery/frank-drake/
+|author=NRAO/AUI/NSF
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{NRAO}}
+
+[[Category:Frank Drake]]

@@ -1,0 +1,15 @@
+=={{int:filedesc}}==
+{{Information
+|description={{fr|1=image rognée à partir de [[:File:Portrait photoshoot at Worldcon 75, Helsinki, before the Hugo Awards – Cixin Liu, Ken Liu, Ada Palmer, Charlie Jane Anders, Jon Oliver and Oliver Johnson.jpg]]}}
+|date=2019-09-17
+|source={{own}}
+|author=Henry Söderlund<br>découpage : [[User:Simon Villeneuve|Simon Villeneuve]]
+|permission=
+|other versions={{derived from|Portrait photoshoot at Worldcon 75, Helsinki, before the Hugo Awards – Cixin Liu, Ken Liu, Ada Palmer, Charlie Jane Anders, Jon Oliver and Oliver Johnson.jpg|display=200px}}
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Liu Cixin]]
+[[Category:Photographs by Henry Söderlund]]

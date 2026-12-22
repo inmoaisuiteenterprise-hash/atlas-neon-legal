@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description=[[Frank Drake]] (right) and [[Roberto Pinotti]] (left)
+{{it|--[[:it:Utente:AlfredoBenni|AlfredoBenni]] ([[:it:Discussioni utente:AlfredoBenni|msg]]) 22:05, 8 feb 2012 (CET), , , ).}}
+|Source={{transferred from|it.wikipedia}}
+|Date={{original upload date|2012-02-08}}
+|Author={{original uploader|AlfredoBenni|wikipedia|it}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{Cc-by-3.0}}
+<!-- Templates "Template:Archivio Roberto Pinotti", "Template:Roberto Pinotti", "Template:Roberto Pinotti con l' astrofisico USA Frank Drake" were used in the original description page as well , but do not appear to exist on commons. -->
+
+== {{Original upload log}} ==
+{{original description|it.wikipedia|Drake-pinotti.png}}
+* 2012-02-08 19:56 [[:it:User:AlfredoBenni|AlfredoBenni]] 857×749× (670641 bytes) ''<nowiki>Foto di Roberto Pinotti, Roberto Pinotti, Roberto Pinotti con l' astrofisico USA Frank Drake, common free, distribuzione libera citando fonte e autore</nowiki>''
+
+[[Category:Roberto Pinotti]]
+
+[[Category:Frank Drake]]

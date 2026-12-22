@@ -1,0 +1,20 @@
+=={{int:filedesc}}==
+{{Information
+|description={{zh-cn|1=刘慈欣的雨果奖奖杯（《三体》），存于《科幻世界》编辑部}}
+|date=2021-12-09 16:20:07
+|source={{own}}
+|author=[[User:Kcx36|Kcx36]]
+|permission=
+|other versions=
+}}
+{{Location|30.631226|104.064476}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:China photographs taken on 2021-12-09]]
+[[Category:Liu Cixin]]
+[[Category:Taken with Xiaomi Redmi K40 Gaming Edition]]
+[[Category:Hugo Award trophies]]
+[[Category:Photographs by Kcx36/Sichuan/Chengdu]]
+[[Category:Photographs by Kcx36/2021]]

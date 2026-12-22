@@ -1,0 +1,22 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Panelists of the symposium ''Life Beyond Earth and the Mind of a Man'', November 20, 1972. Wald • Morrison • Berendzen • Sagan • Stendahl • Montagu. Page 4.}}
+|Source={{hathitrust|osu.32435012683918}} p. 4
+https://catalog.hathitrust.org/Record/001476038
+|Date=1973
+|Author={{unknown|Author}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{PD-USGov-NASA}}
+
+[[Category:Life Beyond Earth and the Mind of a Man]]
+[[Category:Files uploaded by Yann Forget]]
+[[Category:Richard E. Berendzen]]
+[[Category:Ashley Montagu]]
+[[Category:Philip Morrison]]
+[[Category:Carl Sagan]]
+[[Category:Krister Stendahl]]
+[[Category:Ashley Montagu]]

@@ -1,0 +1,19 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{it|Frank Drake}}
+|Source={{transferred from|it.wikipedia|Magnus Manske|CommonsHelper}}
+|Date={{original upload date|2008-10-27}}
+|Author={{user at project|DracoRoboter|wikipedia|it}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{self|author={{user at project|DracoRoboter|wikipedia|it}}|GFDL|Cc-by-sa-3.0,2.5,2.0,1.0}}
+
+== {{original upload log}} ==
+{{original description page|it.wikipedia|Frank_Drake_-_primo_piano.JPG}}
+* 2008-10-27 01:04 [[:it:User:DracoRoboter|DracoRoboter]] 1920×2560 (2356094 bytes) ''<nowiki>Frank Drake</nowiki>''
+
+[[Category:Frank Drake]]
+[[Category:Taken with Nikon Coolpix L10]]

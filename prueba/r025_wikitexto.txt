@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Lisa Kaltenegger standing in front of a building}}
+|date=2014-08-29 10:26:55
+|source={{own}}
+|author=[[User:LindaBG|LindaBG]]
+|permission={{self|cc-by-sa-4.0|author=[[User:LindaBG|LindaBG]]}}
+|other_versions=
+}}
+
+[[Category:Lisa Kaltenegger]]
+[[Category:Die Junge Akademie]]
+[[Category:People of Austria in 2014]]
+[[Category:Taken with Canon EOS 5D Mark II]]

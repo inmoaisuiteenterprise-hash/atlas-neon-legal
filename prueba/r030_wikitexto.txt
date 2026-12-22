@@ -1,0 +1,18 @@
+=={{int:filedesc}}==
+{{Information
+|Description={{en|A scan of a color copy of the original computer printout, taken several years after the 1977 arrival of the [[:w:Wow! signal|Wow! signal]].}}
+{{ro|O scanare a unei copii color a graficului original, facută la câţiva ani după recepţionarea semnalului uau! în 1977.}}
+{{it|Una scansione di una copia a colori dell'originale tabulato, stampato dai computer del radiotelescopio Big Ear dove è evidenziato il segnale Wow.}}
+{{de|Scan einer farbigen Kopie des originalen Computerausdruck vom Wow! Signal}}
+|Source=http://www.bigear.org/Wow30th/wow30th.htm
+|Date=1977-08-15
+|Author=Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO).
+|Permission=This is ineligible for copyright, for it consists solely of factual information that cannot be conveyed in any other manner.
+|other_versions=
+}}
+
+=={{int:license-header}}==
+{{PD-ineligible}}
+
+[[Category:Wow! signal]]
+[[Category:IBM 1130]]

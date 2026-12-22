@@ -1,0 +1,17 @@
+{{Information
+|Description=Imagen de Profesor Philip Morrison {{en| Original description: <br> ''This picture of [[:en:Philip Morrison|Philip Morrison]] was taken from http://history.nasa.gov/EP-125/part3.htm and was probably created by NASA at the time of the panel it was taken from (1976).'' }}
+|Source=http://history.nasa.gov/EP-125/part3.htm
+|Date=1976
+|Author=NASA
+|Permission= {{PD-USGov-NASA}}
+|other_versions=
+}}
+
+== {{original upload log}} ==
+{{original description page|en.wikipedia|Morrison.jpg}}
+* 2008-05-18 13:12 [[:en:User:Orlady|Orlady]] 266×315×8 (28733 bytes) ''<nowiki>Reverted to version as of 20:56, 24 November 2007</nowiki>''
+* 2007-11-24 20:56 [[:en:User:Mark Grant|Mark Grant]] 266×315×8 (28733 bytes) ''<nowiki>Reverted to version as of 03:00, 10 August 2006</nowiki>''
+* 2006-08-10 03:00 [[:en:User:Jaranda|Jaranda]] 266×315×8 (28733 bytes) ''<nowiki>Reverted to earlier revision</nowiki>''
+* 2005-06-18 01:48 [[:en:User:Newmac|Newmac]] 266×315×8 (28733 bytes) ''<nowiki></nowiki>''
+
+[[Category:Philip Morrison]]

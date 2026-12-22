@@ -1,0 +1,100 @@
+{
+ "title": "File:Wow signal.jpg",
+ "imageinfo": {
+  "timestamp": "2008-08-16T07:54:45Z",
+  "user": "Diego pmc",
+  "size": 163378,
+  "width": 1024,
+  "height": 578,
+  "thumburl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Wow_signal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "thumbwidth": 2400,
+  "thumbheight": 1355,
+  "thumbattribs": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Wow_signal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "decoding": "async",
+   "loading": "lazy",
+   "width": 2400,
+   "height": 1355
+  },
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Wow_signal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "descriptionurl": "https://commons.wikimedia.org/wiki/File:Wow_signal.jpg",
+  "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4568335",
+  "sha1": "eff7c8f2e09a5888d3c8b8c4c9c7609de01c0b4a",
+  "extmetadata": {
+   "DateTime": {
+    "value": "2008-08-16 07:54:45",
+    "source": "mediawiki-metadata",
+    "hidden": ""
+   },
+   "ObjectName": {
+    "value": "Wow signal",
+    "source": "mediawiki-metadata"
+   },
+   "CommonsMetadataExtension": {
+    "value": 1.2,
+    "source": "extension",
+    "hidden": ""
+   },
+   "Categories": {
+    "value": "Wow! signal|PD ineligible|IBM 1130",
+    "source": "commons-categories",
+    "hidden": ""
+   },
+   "Assessments": {
+    "value": "",
+    "source": "commons-categories",
+    "hidden": ""
+   },
+   "ImageDescription": {
+    "value": "A scan of a color copy of the original computer printout, taken several years after the 1977 arrival of the <a href=\"https://en.wikipedia.org/wiki/Wow!_signal\" class=\"extiw\" title=\"w:Wow! signal\">Wow! signal</a>.",
+    "source": "commons-desc-page"
+   },
+   "DateTimeOriginal": {
+    "value": "1977-08-15",
+    "source": "commons-desc-page"
+   },
+   "Credit": {
+    "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.bigear.org/Wow30th/wow30th.htm\">http://www.bigear.org/Wow30th/wow30th.htm</a>",
+    "source": "commons-desc-page"
+   },
+   "Artist": {
+    "value": "Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO).",
+    "source": "commons-desc-page"
+   },
+   "Permission": {
+    "value": "This is ineligible for copyright, for it consists solely of factual information that cannot be conveyed in any other manner.",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "LicenseShortName": {
+    "value": "Public domain",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "UsageTerms": {
+    "value": "Public domain",
+    "source": "commons-desc-page"
+   },
+   "AttributionRequired": {
+    "value": "false",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "Copyrighted": {
+    "value": "False",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "Restrictions": {
+    "value": "",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "License": {
+    "value": "pd",
+    "source": "commons-templates",
+    "hidden": ""
+   }
+  }
+ }
+}

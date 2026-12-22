@@ -1,0 +1,17 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Signature of Philip Morrison}}
+|date=2014-02-09 07:37:33
+|source=[http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/morrison-philip.pdf Biographical memoirs]
+|author=Philip Morrison
+|permission=
+|other_versions=
+|other_fields=
+}}
+
+=={{int:license-header}}==
+
+{{PD-signature|United States}}
+
+[[Category:Signatures of scientists from the United States]]
+[[Category:Philip Morrison]]

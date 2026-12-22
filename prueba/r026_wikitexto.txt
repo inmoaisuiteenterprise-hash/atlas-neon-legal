@@ -1,0 +1,34 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Portrait photoshoot at Worldcon 75, Helsinki, before the Hugo Awards: Cixin Liu, Ken Liu, Ada Palmer, Charlie Jane Anders, Jon Oliver and Oliver Johnson}}
+|date=2017-08-11 18:36:23
+|source=https://photos.google.com/share/AF1QipMJFRwgP8unYX_UlCDge7EA49GiU2_yewzdT4NACvaSZE-ovZM_K_qa2Z_Obv2FZA?key=TUc0aEl4MGNxeWVhZnM5UUFVU0tqVmZ6bnBfaUpR
+
+"Worldcon 75 - Pre-Hugo Portraiture is licensed under a Creative Commons Attribution 4.0 International License. (https://creativecommons.org/licenses/by/4.0/)"
+
+|author=Henry Söderlund
+|permission=
+|other versions={{Image extracted|1=Cixin Liu at Worldcon 75, Helsinki, before the Hugo Awards.jpg}}
+}}
+
+=={{int:license-header}}==
+{{cc-by-4.0}}{{LicenseReview|site=https://photos.google.com/share/AF1QipMJFRwgP8unYX_UlCDge7EA49GiU2_yewzdT4NACvaSZE-ovZM_K_qa2Z_Obv2FZA?key=TUc0aEl4MGNxeWVhZnM5UUFVU0tqVmZ6bnBfaUpR|user=ChoHyeri|date=2019-12-12}}
+{{ImageNote|id=1|x=1971|y=292|w=399|h=427|dimx=4206|dimy=3365|style=2}}
+Charlie Jane Anders
+{{ImageNoteEnd|id=1}}
+{{ImageNote|id=2|x=1365|y=360|w=314|h=371|dimx=4206|dimy=3365|style=2}}
+Ada Palmer
+{{ImageNoteEnd|id=2}}
+{{ImageNote|id=3|x=1095|y=376|w=281|h=354|dimx=4206|dimy=3365|style=2}}
+Ken Liu
+{{ImageNoteEnd|id=3}}
+{{ImageNote|id=4|x=399|y=404|w=314|h=365|dimx=4206|dimy=3365|style=2}}
+Liu Cixin
+{{ImageNoteEnd|id=4}}
+
+[[Category:Photographs by Henry Söderlund]]
+[[Category:Portrait shoot at the 75th World Science Fiction Convention]]
+[[Category:Ken Liu]]
+[[Category:Ada Palmer]]
+[[Category:Charlie Jane Anders]]
+[[Category:Liu Cixin]]

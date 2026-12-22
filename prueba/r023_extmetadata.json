@@ -1,0 +1,99 @@
+{
+ "title": "File:FrankDrake.jpg",
+ "imageinfo": {
+  "timestamp": "2025-07-10T20:49:09Z",
+  "user": "Artem.G",
+  "size": 1835040,
+  "width": 1920,
+  "height": 1525,
+  "thumburl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/FrankDrake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "thumbwidth": 2400,
+  "thumbheight": 1906,
+  "thumbattribs": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/FrankDrake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "decoding": "async",
+   "loading": "lazy",
+   "width": 2400,
+   "height": 1906
+  },
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/FrankDrake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "descriptionurl": "https://commons.wikimedia.org/wiki/File:FrankDrake.jpg",
+  "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/169654646",
+  "sha1": "b11c2313c2144a057589dc66f5abaef7649c2464",
+  "extmetadata": {
+   "DateTime": {
+    "value": "2025-07-10 20:49:09",
+    "source": "mediawiki-metadata",
+    "hidden": ""
+   },
+   "ObjectName": {
+    "value": "FrankDrake",
+    "source": "mediawiki-metadata"
+   },
+   "CommonsMetadataExtension": {
+    "value": 1.2,
+    "source": "extension",
+    "hidden": ""
+   },
+   "Categories": {
+    "value": "Frank Drake",
+    "source": "commons-categories",
+    "hidden": ""
+   },
+   "Assessments": {
+    "value": "",
+    "source": "commons-categories",
+    "hidden": ""
+   },
+   "ImageDescription": {
+    "value": "Frank Drake was a Harvard-trained radio astronomer who came to NRAO in 1958 as one of our first astronomers in Green Bank, West Virginia",
+    "source": "commons-desc-page"
+   },
+   "DateTimeOriginal": {
+    "value": "c. 1960s",
+    "source": "commons-desc-page"
+   },
+   "Credit": {
+    "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://public.nrao.edu/gallery/frank-drake/\">https://public.nrao.edu/gallery/frank-drake/</a>",
+    "source": "commons-desc-page"
+   },
+   "Artist": {
+    "value": "NRAO/AUI/NSF",
+    "source": "commons-desc-page"
+   },
+   "LicenseShortName": {
+    "value": "CC BY 4.0",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "UsageTerms": {
+    "value": "Creative Commons Attribution 4.0",
+    "source": "commons-desc-page"
+   },
+   "AttributionRequired": {
+    "value": "true",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "LicenseUrl": {
+    "value": "https://creativecommons.org/licenses/by/4.0",
+    "source": "commons-desc-page"
+   },
+   "Copyrighted": {
+    "value": "True",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "Restrictions": {
+    "value": "",
+    "source": "commons-desc-page",
+    "hidden": ""
+   },
+   "License": {
+    "value": "cc-by-4.0",
+    "source": "commons-templates",
+    "hidden": ""
+   }
+  }
+ }
+}

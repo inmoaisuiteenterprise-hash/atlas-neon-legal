@@ -1,0 +1,16 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=David Brin at Worldcon 2026 (LAcon V) in Anaheim, CA}}
+|date=2026-08-29 18:06:22
+|source={{own}}
+|author=[[User:Xuthoria|Xuthoria]]
+|permission=
+|other versions={{Image extracted|1=Worldcon 2026 (LAcon V) - David Brin 01 (cropped).jpg}}
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:David Brin]]
+[[Category:WikiPortraits at 2026 Worldcon (LAcon V)]]
+[[Category:Randy (Wikiportraits)]]

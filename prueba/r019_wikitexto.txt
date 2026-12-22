@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|1=Artwork of Ur from David Brin's novel Redemption}}
+{{fr|1=Représentation d'une Ur du roman Rédemption de David Brin}}
+|Source={{Own}}
+|Author=[[User:Cchantep|Cchantep]]
+|Date=2008-11-15
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{self|cc-by-sa-3.0|GFDL}}
+
+[[Category:Fictional characters]]
+[[Category:David Brin]]

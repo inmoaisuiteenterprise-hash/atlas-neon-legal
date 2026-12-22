@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{zh|1=刘慈欣在北京SKP}}
+|date=2025-11-29 15:10:05
+|source={{own}}
+|author=[[User:Huangchinhai|Huangchinhai]]
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{self|cc-by-sa-4.0}}
+
+[[Category:Liu Cixin]]

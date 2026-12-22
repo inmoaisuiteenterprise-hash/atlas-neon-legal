@@ -1,0 +1,39 @@
+=={{int:filedesc}}==
+{{Information
+| description    = {{en|1=The original A Team. The First Technical Service Detachment on Tinian Island in the Pacific Ocean. They prepared the "Fat Man" and "Little Boy" Atomic Bombs. Here is a large part of the United States scientific and technical intelligentsia. The other part was back in Los Alamos, New Mexico under the protection of the Counter Intelligence Corps. In the center of the picture is Thomas F. Farrell and William S. Parsons. Bud Uanna was in command of this detachment. Bud Uanna's part in the Manhattan Project was well known and had this photo and it's negative, yet he was not mentioned by General Leslie Groves in his book Now It Can Be Told - 1962. This puzzled Uanna's son as he began his research into his father's career and death after the movie Enola Gay came out in November of 1980.
+* Front Row L to R: Victor A. Miller, Arthur B. Machen, Roger S. Warner, Harlow S. Russ, Norman F. Ramsey, Edward B. Doll, John L. Tucker, George T. Reynolds, Milo Bolstad, and Wesley R. Prohs.
+* Second Row L to R: Charles P. Baker, Philip Morrison, W. G. Penney, Theodore Perlman, Thomas H. Olmstead, Francis A. Birch, Adm. W. R. Purnell, Gen. T. F. Farrell, Com. William S. Parsons, Frederick L. Ashworth, Robert Serber, Lawrence Langer, Bernard Waldman, Luis Alvarez, and James F. Nolan, MD.
+* Third Row L to R: John D. Hopper, Edward G. Carlson, Leonard Motichko, Henry Limschitz, Benjamin B. Bederson, Raemer E. Schreiber, Walter Goodman, William L. Murphy, Robert P. Mathews, Robert W. Dawson, Harold Agnew, Lawrence H. Johnston, Edward C. Stephenson, David Anderson, and Donald Mastick.
+* Back Row L to R: Morton Camac, Jesse Kupferberg, B. J. O'Keefe, Eugene L. Nooker, Gunnar Thornton, William J. Larkin, Donald C. Harms, Frank J. Fortine, Frederick H. Zimmerli, Vincent Caleca, and Arthur W. Collins.
+}}
+| date           = 1945
+| source         = Manhattan Engineer District - First Technical Service Detachment 1945
+| author         = Security Chief Major William "Bud" Uanna.
+| permission     = 
+| other_versions = {{F|Project Alberta.jpg}}{{Image extracted|1=Lawrence Marvin Langer, 1945jpg|2=Lawrence Marvin Langer, 1945.jpg}}
+| other_fields   = 
+}}
+
+=={{int:license-header}}==
+{{PD-USGov}}
+
+[[Category:Project Alberta]]
+[[Category:Bud Uanna]]
+[[Category:Thomas Francis Farrell]]
+[[Category:William Sterling Parsons]]
+[[Category:Atomic bombings of Hiroshima and Nagasaki (Tinian)]]
+[[Category:Bernard Waldman]]
+[[Category:Lawrence Johnston]]
+[[Category:Albert Francis Birch]]
+[[Category:Raemer Schreiber (physicist)]]
+[[Category:Benjamin Bederson]]
+[[Category:Lawrence Marvin Langer]]
+[[Category:Donald Mastick]]
+[[Category:Philip Morrison]]
+[[Category:William Penney]]
+[[Category:Frederick Ashworth]]
+[[Category:Edward B. Doll]]
+[[Category:Robert Serber]]
+[[Category:Albert Francis Birch]]
+[[Category:William R. Purnell]]
+[[Category:George T. Reynolds]]

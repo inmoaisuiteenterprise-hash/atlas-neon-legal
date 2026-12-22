@@ -1,0 +1,14 @@
+== {{int:filedesc}} ==
+{{Information
+|Description= [[:en:David Brin|David Brin]]'s signature in a copy of his book ''Glory Season'', cropped from this image:
+[[File:David Brin signature.jpg|thumb|144px]]
+|Source={{own}}
+|Date=2019-09-09
+|Author=Jay Dobkin
+|Permission={{self|GFDL|cc-by-sa-all}}
+|other_versions=
+}}
+
+[[Category:David Brin]]
+
+[[Category:Jay Dobkin's signed books]]

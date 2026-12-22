@@ -1,0 +1,16 @@
+== {{int:filedesc}} ==
+{{Information
+| Description = {{zh|Geek Bar Tor作者活动上的[[:zh:刘慈欣|刘慈欣]]}}
+{{en|Geek Bar Tor authors event - Cixin Liu}}
+| Source      = [https://www.flickr.com/photos/opacity/18397919319/ Geek Bar Tor authors event - Cixin Liu.jpg]
+| Date        = 2015-06-06 15:30
+| Author      = [https://www.flickr.com/people/60258967@N00 opacity] from Chicago
+| Permission  = 
+| other_versions= {{Extracted from|1=Geek Bar Tor authors event - Cixin Liu.jpg}}
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-2.0}}
+{{User:FlickreviewR/reviewed-pass|opacity|https://flickr.com/photos/60258967@N00/18397919319|2017-10-19 09:07:43|cc-by-sa-2.0|}}
+
+[[Category:Liu Cixin]]

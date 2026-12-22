@@ -1,0 +1,12 @@
+{{Information
+|Description	= Dr. Drake, revisiting the variables of the Drake Equation, several decades after its inception.
+|Source		= [[Flickr]]: [https://www.flickr.com/photos/79186985@N02/7791047088 Dr. Frank Drake]
+|Date		= 2012-06-24 04:05:13
+|Author		= [https://www.flickr.com/people/79186985@N02 Raphael Perrino]
+|Permission	= {{User:Flickr upload bot/upload|date=23:18, 3 January 2013 (UTC)|reviewer=Cqdx}}
+{{cc-by-2.0}}
+|other_versions	={{Extracted from|1=Dr. Frank Drake.jpg}}
+}}
+
+
+[[Category:Frank Drake]]

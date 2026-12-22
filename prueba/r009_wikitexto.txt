@@ -1,0 +1,10 @@
+{{Information
+|Description={{en|1=Frank Drake}}
+|Source=https://www.flickr.com/photos/29839263@N00/2831678758
+|Author=[https://www.flickr.com/photos/29839263@N00/ M-n-M] Flickr user
+|Date=2008-09-04
+|Permission={{cc-by-2.0}}{{Flickrreview|MBisanz|2008-10-27}}
+|other_versions=original [[:Image:Frank Drake.jpg]]
+}}
+
+[[Category:Frank Drake]]

@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Geek Bar Tor作者活动上的刘慈欣}}
+|date=2015-06-06 15:30:14
+|source=https://www.flickr.com/photos/opacity/18397919319/
+|author=opacity
+|permission=
+|other versions={{Image extracted|1=Geek Bar Tor authors event - Cixin Liu (18397919319).jpg}}
+}}
+
+=={{int:license-header}}==
+{{cc-by-sa-2.0}}{{FlickreviewR|status=passed|author=opacity|sourceurl=https://flickr.com/photos/60258967@N00/18397919319|archive=|reviewdate=2023-02-02 20:04:56|reviewlicense=cc-by-sa-2.0|reviewer=FlickreviewR 2}}
+
+[[Category:Liu Cixin]]

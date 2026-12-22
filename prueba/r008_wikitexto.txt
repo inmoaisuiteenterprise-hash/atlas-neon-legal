@@ -1,0 +1,14 @@
+=={{int:filedesc}}==
+{{Information
+|description={{en|1=Completed 300 Foot Telescope [cropped image]. Frank Drake at right.}}
+|date=1962-09
+|source=https://www.nrao.edu/archives/items/show/29707
+|author=NRAO/AUI/NSF
+|permission=
+|other versions=
+}}
+
+=={{int:license-header}}==
+{{NRAO}}
+
+[[Category:Frank Drake]]

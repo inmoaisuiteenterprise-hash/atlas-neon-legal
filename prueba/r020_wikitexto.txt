@@ -1,0 +1,24 @@
+== {{int:filedesc}} ==
+{{Information
+|Description={{en|I captured this picture on my wearcomp system at the Association of Computing Machinery (ACM)'s CFP 2005 conference after the Opening Kenote Address I did with David Brin and others.
+
+The picture depicts Brin holding one of the sousveillance devices given to each attendee at the event.
+
+Fullsize image is in "pictures" link at http://wearcam.org/cfp2005/}}
+|Source={{transferred from|en.wikipedia|Rpetrov|CommonsHelper}}
+|Date={{original upload date|2005-10-25}}
+|Author={{user at project|Glogger|wikipedia|en}}
+|Permission=
+|other_versions=
+}}
+
+== {{int:license-header}} ==
+{{GFDL-user-en-with-disclaimers|Glogger|migration=relicense}}
+
+== {{Original upload log}} ==
+{{original description page|en.wikipedia|David_Brin_at_ACM_CFP_2005dsc278c.jpg}}
+* 2005-10-25 05:45 [[:en:User:Glogger|Glogger]] 726×990× (99206 bytes) ''<nowiki>I captured this picture on my wearcomp system at the Association of Computing Machinery (ACM)'s CFP 2005 conference after the Opening Kenote Address I did with David Brin and others. The picture depicts Brin holding one of the sousveillance devices given</nowiki>''
+__
+
+[[Category:David Brin]]
+[[Category:Sousveillance]]
