@@ -1,0 +1,139 @@
+{
+ "guion": "boot_es.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_vox4_l2.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "ref",
+   "texto": "¿Sabes qué es lo más curioso de todo esto? Que la respuesta estaba ahí desde el principio. Nadie la había buscado en el sitio correcto. Y cuando por fin alguien lo hizo… todo empezó a encajar.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 88,
+     "expr_st": 1.68,
+     "dur_s": 12.16,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.892,
+     "transcripcion": "¿Sabes qué es lo más curioso de todo esto? que la respuesta estaba ahí desde el principio,  nadie la había buscado en el sitio correcto, y cuando por fin alguien lo hizo, todo empezó a encajar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 87,
+     "expr_st": 2.18,
+     "dur_s": 12.32,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 3.018,
+     "transcripcion": "¿Sabes qué es lo más curioso de todo esto? Que la respuesta estaba ahí desde el principio.  Nadie la había buscado en el sitio correcto, y cuando por fin alguien lo hizo, todo empezó a encajar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.01,
+     "dur_s": 12.48,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 3.239,
+     "transcripcion": "¿Sabes qué es lo más curioso de todo esto?  Que la respuesta estaba ahí desde el principio.  Nadie la había buscado en el sitio correcto.  Y cuando por fin alguien lo hizo, todo empezó a encajar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 89,
+     "expr_st": 1.77,
+     "dur_s": 12.56,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "¿Sabes qué es lo más curioso de todo esto? que la respuesta estaba ahí desde el principio,  nadie la había buscado en el sitio correcto, y cuando por fin alguien lo hizo, todo empezó a encajar."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.38,
+     "dur_s": 11.6,
+     "vocales_s": 5.52,
+     "atasco": false,
+     "total": 3.07,
+     "transcripcion": "¿Sabes qué es lo más curioso de todo esto? Que la respuesta estaba ahí desde el principio.  Nadie la había buscado en el sitio correcto. Y cuando por fin alguien lo hizo, todo empezó a encajar."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.972,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 87,
+     "expr_st": 1.93,
+     "dur_s": 12.48,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "¿Sabes que es lo más curioso de todo esto? Que la respuesta estaba ahí desde el principio.  Nadie la había buscado en el sitio correcto. Y cuando por fin alguien lo hizo, todo empezó a encajar."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 88,
+     "expr_st": 1.91,
+     "dur_s": 12.64,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "¿Sabes qué es lo más curioso de todo esto? Que la respuesta estaba ahí desde el principio,  nadie la había buscado en el sitio correcto, y cuando por fin alguien lo hizo, todo empezó a encajar."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 87,
+     "expr_st": 1.46,
+     "dur_s": 12.64,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "¿Sabes qué es lo más curioso de todo esto? Que la respuesta estaba ahí desde el principio,  nadie la había buscado en el sitio correcto. Y cuando por fin alguien lo hizo, todo empezó a encajar."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -22.4,
+  "ganancia_global_db": 3.3,
+  "duracion_s": 12.47,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.01,
+ "media_f0_hz": 96.0
+}
