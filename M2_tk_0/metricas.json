@@ -1,0 +1,494 @@
+{
+ "guion": "M2_tk_0.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "tk0",
+   "texto": "Thirty-three years after three men vanished in the Arctic, their film was still waiting in the ice. Undeveloped.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.895,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 89,
+     "expr_st": 1.73,
+     "dur_s": 6.64,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.719,
+     "transcripcion": "33 years after three men vanished in the Arctic,  their film was still waiting in the ice, undeveloped."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.25,
+     "dur_s": 6.48,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "33 years after three men vanished in the Arctic their film was still waiting in the ice undeveloped"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.895,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.61,
+     "dur_s": 7.04,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "33 years after three men vanished in the Arctic their film was still waiting in the ice, undeveloped."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.895,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 1.86,
+     "dur_s": 6.88,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "33 years after three men vanished in the arctic,  their film was still waiting in the ice, undeveloped."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "33",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.481
+    },
+    {
+     "w": "years",
+     "ini": 0.84,
+     "fin": 1.32,
+     "p": 0.995
+    },
+    {
+     "w": "after",
+     "ini": 1.32,
+     "fin": 1.64,
+     "p": 0.997
+    },
+    {
+     "w": "three",
+     "ini": 1.64,
+     "fin": 1.92,
+     "p": 0.94
+    },
+    {
+     "w": "men",
+     "ini": 1.92,
+     "fin": 2.16,
+     "p": 0.995
+    },
+    {
+     "w": "vanished",
+     "ini": 2.16,
+     "fin": 2.52,
+     "p": 0.996
+    },
+    {
+     "w": "in",
+     "ini": 2.52,
+     "fin": 2.7,
+     "p": 0.986
+    },
+    {
+     "w": "the",
+     "ini": 2.7,
+     "fin": 2.8,
+     "p": 0.986
+    },
+    {
+     "w": "Arctic",
+     "ini": 2.8,
+     "fin": 3.04,
+     "p": 0.796
+    },
+    {
+     "w": "their",
+     "ini": 3.04,
+     "fin": 3.9,
+     "p": 0.11
+    },
+    {
+     "w": "film",
+     "ini": 3.9,
+     "fin": 4.26,
+     "p": 0.996
+    },
+    {
+     "w": "was",
+     "ini": 4.26,
+     "fin": 4.44,
+     "p": 0.993
+    },
+    {
+     "w": "still",
+     "ini": 4.44,
+     "fin": 4.66,
+     "p": 0.985
+    },
+    {
+     "w": "waiting",
+     "ini": 4.66,
+     "fin": 4.96,
+     "p": 0.972
+    },
+    {
+     "w": "in",
+     "ini": 4.96,
+     "fin": 5.16,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 5.16,
+     "fin": 5.26,
+     "p": 0.998
+    },
+    {
+     "w": "ice,",
+     "ini": 5.26,
+     "fin": 5.52,
+     "p": 0.992
+    },
+    {
+     "w": "undeveloped.",
+     "ini": 5.8,
+     "fin": 7.02,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "l00",
+     "texto": "Thirty-three years after three men vanished in the Arctic, their film was still waiting in the ice. Undeveloped.",
+     "ini": 0.84,
+     "fin": 7.02
+    }
+   ],
+   "final_db": -35.8,
+   "pico_db": -12.1
+  },
+  {
+   "id": "tk1_2",
+   "texto": "July, eighteen ninety-seven. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle. The plan was to drift across the North Pole, and come down somewhere on the other side of the world.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.892,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.47,
+     "dur_s": 10.96,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "July, 1897, three Swedes lifted off from Swalbard in a hydrogen balloon called the Eagle.  The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.919,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 1.91,
+     "dur_s": 11.2,
+     "vocales_s": 5.18,
+     "atasco": false,
+     "total": 2.776,
+     "transcripcion": "July, 1897, three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle.  The plan was to drift across the North Pole and come down somewhere on the other side  of the world."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.919,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 2.09,
+     "dur_s": 11.2,
+     "vocales_s": 5.18,
+     "atasco": false,
+     "total": 2.811,
+     "transcripcion": "July, 1897, three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle.  The plan was to drift across the North Pole and come down somewhere on the other side  of the world."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.919,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 1.95,
+     "dur_s": 10.72,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 2.787,
+     "transcripcion": "July 1897, three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle.  The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "July,",
+     "ini": 0.0,
+     "fin": 0.44,
+     "p": 0.97
+    },
+    {
+     "w": "1897,",
+     "ini": 0.8,
+     "fin": 1.64,
+     "p": 0.997
+    },
+    {
+     "w": "three",
+     "ini": 1.9,
+     "fin": 2.06,
+     "p": 0.921
+    },
+    {
+     "w": "Swedes",
+     "ini": 2.06,
+     "fin": 2.54,
+     "p": 0.945
+    },
+    {
+     "w": "lifted",
+     "ini": 2.54,
+     "fin": 2.74,
+     "p": 0.993
+    },
+    {
+     "w": "off",
+     "ini": 2.74,
+     "fin": 3.0,
+     "p": 0.998
+    },
+    {
+     "w": "from",
+     "ini": 3.0,
+     "fin": 3.18,
+     "p": 0.997
+    },
+    {
+     "w": "Swalbard",
+     "ini": 3.18,
+     "fin": 3.72,
+     "p": 0.77
+    },
+    {
+     "w": "in",
+     "ini": 3.72,
+     "fin": 3.9,
+     "p": 0.917
+    },
+    {
+     "w": "a",
+     "ini": 3.9,
+     "fin": 4.0,
+     "p": 0.997
+    },
+    {
+     "w": "hydrogen",
+     "ini": 4.0,
+     "fin": 4.3,
+     "p": 0.986
+    },
+    {
+     "w": "balloon",
+     "ini": 4.3,
+     "fin": 4.64,
+     "p": 0.997
+    },
+    {
+     "w": "called",
+     "ini": 4.64,
+     "fin": 4.92,
+     "p": 0.976
+    },
+    {
+     "w": "the",
+     "ini": 4.92,
+     "fin": 5.08,
+     "p": 0.908
+    },
+    {
+     "w": "Eagle.",
+     "ini": 5.08,
+     "fin": 5.32,
+     "p": 0.901
+    },
+    {
+     "w": "The",
+     "ini": 6.28,
+     "fin": 6.48,
+     "p": 0.994
+    },
+    {
+     "w": "plan",
+     "ini": 6.48,
+     "fin": 6.76,
+     "p": 0.999
+    },
+    {
+     "w": "was",
+     "ini": 6.76,
+     "fin": 6.92,
+     "p": 0.999
+    },
+    {
+     "w": "to",
+     "ini": 6.92,
+     "fin": 7.06,
+     "p": 1.0
+    },
+    {
+     "w": "drift",
+     "ini": 7.06,
+     "fin": 7.26,
+     "p": 0.997
+    },
+    {
+     "w": "across",
+     "ini": 7.26,
+     "fin": 7.54,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 7.54,
+     "fin": 7.8,
+     "p": 0.999
+    },
+    {
+     "w": "North",
+     "ini": 7.8,
+     "fin": 7.96,
+     "p": 0.818
+    },
+    {
+     "w": "Pole",
+     "ini": 7.96,
+     "fin": 8.3,
+     "p": 0.974
+    },
+    {
+     "w": "and",
+     "ini": 8.3,
+     "fin": 8.74,
+     "p": 0.843
+    },
+    {
+     "w": "come",
+     "ini": 8.74,
+     "fin": 8.9,
+     "p": 0.996
+    },
+    {
+     "w": "down",
+     "ini": 8.9,
+     "fin": 9.14,
+     "p": 0.994
+    },
+    {
+     "w": "somewhere",
+     "ini": 9.14,
+     "fin": 9.58,
+     "p": 0.996
+    },
+    {
+     "w": "on",
+     "ini": 9.58,
+     "fin": 9.76,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 9.76,
+     "fin": 9.84,
+     "p": 0.999
+    },
+    {
+     "w": "other",
+     "ini": 9.84,
+     "fin": 9.96,
+     "p": 0.999
+    },
+    {
+     "w": "side",
+     "ini": 9.96,
+     "fin": 10.2,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 10.2,
+     "fin": 10.32,
+     "p": 1.0
+    },
+    {
+     "w": "the",
+     "ini": 10.32,
+     "fin": 10.4,
+     "p": 0.999
+    },
+    {
+     "w": "world.",
+     "ini": 10.4,
+     "fin": 10.68,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "l01",
+     "texto": "July, eighteen ninety-seven. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle.",
+     "ini": 0.0,
+     "fin": 5.32
+    },
+    {
+     "id": "l02",
+     "texto": "The plan was to drift across the North Pole, and come down somewhere on the other side of the world.",
+     "ini": 6.28,
+     "fin": 10.68
+    }
+   ],
+   "final_db": -69.7,
+   "pico_db": -11.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.9,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 18.74,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.893,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.54,
+ "media_f0_hz": 94.5
+}

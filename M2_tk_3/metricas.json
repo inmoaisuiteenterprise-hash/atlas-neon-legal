@@ -1,0 +1,392 @@
+{
+ "guion": "M2_tk_3.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "tk8",
+   "texto": "In October, they reached a small island buried under a glacier. A few days later, the diaries stop.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 91,
+     "expr_st": 2.4,
+     "dur_s": 6.16,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "In October, they reached a small island buried under a glacier.  A few days later, the diaries stop."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.11,
+     "dur_s": 7.28,
+     "vocales_s": 3.71,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "In October, they reached a small island buried under a glacier.  A few days later, the diaries stop."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 91,
+     "expr_st": 2.45,
+     "dur_s": 6.32,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "In October, they reached a small island buried under a glacier.  A few days later, the diaries stop."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 93,
+     "expr_st": 2.15,
+     "dur_s": 6.8,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "In October, they reached a small island buried under a glacier.  A few days later, the diaries stop."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.905
+    },
+    {
+     "w": "October,",
+     "ini": 0.58,
+     "fin": 0.94,
+     "p": 0.995
+    },
+    {
+     "w": "they",
+     "ini": 1.14,
+     "fin": 1.24,
+     "p": 0.995
+    },
+    {
+     "w": "reached",
+     "ini": 1.24,
+     "fin": 1.48,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 1.48,
+     "fin": 1.64,
+     "p": 0.998
+    },
+    {
+     "w": "small",
+     "ini": 1.64,
+     "fin": 1.86,
+     "p": 0.999
+    },
+    {
+     "w": "island",
+     "ini": 1.86,
+     "fin": 2.3,
+     "p": 0.994
+    },
+    {
+     "w": "buried",
+     "ini": 2.3,
+     "fin": 2.6,
+     "p": 0.98
+    },
+    {
+     "w": "under",
+     "ini": 2.6,
+     "fin": 2.88,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 2.88,
+     "fin": 3.04,
+     "p": 0.997
+    },
+    {
+     "w": "glacier.",
+     "ini": 3.04,
+     "fin": 3.34,
+     "p": 0.995
+    },
+    {
+     "w": "A",
+     "ini": 4.06,
+     "fin": 4.16,
+     "p": 0.995
+    },
+    {
+     "w": "few",
+     "ini": 4.16,
+     "fin": 4.34,
+     "p": 1.0
+    },
+    {
+     "w": "days",
+     "ini": 4.34,
+     "fin": 4.52,
+     "p": 0.999
+    },
+    {
+     "w": "later,",
+     "ini": 4.52,
+     "fin": 4.82,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 5.3,
+     "fin": 5.36,
+     "p": 0.998
+    },
+    {
+     "w": "diaries",
+     "ini": 5.36,
+     "fin": 5.76,
+     "p": 0.961
+    },
+    {
+     "w": "stop.",
+     "ini": 5.76,
+     "fin": 6.1,
+     "p": 0.833
+    }
+   ],
+   "frases": [
+    {
+     "id": "l08",
+     "texto": "In October, they reached a small island buried under a glacier. A few days later, the diaries stop.",
+     "ini": 0.0,
+     "fin": 6.1
+    }
+   ],
+   "final_db": -41.3,
+   "pico_db": -11.5
+  },
+  {
+   "id": "tk9",
+   "texto": "They still had food. They still had fuel. And why they never left that island, no document tells us.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 115,
+     "expr_st": 2.79,
+     "dur_s": 6.56,
+     "vocales_s": 3.51,
+     "atasco": false,
+     "total": 3.04,
+     "transcripcion": "They still had food, they still had fuel, and why they never left that island, no document tells us."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.6,
+     "dur_s": 6.16,
+     "vocales_s": 3.73,
+     "atasco": false,
+     "total": 3.003,
+     "transcripcion": "They still had food. They still had fuel. And why they never left that island? No document tells us."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.19,
+     "dur_s": 5.76,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 3.11,
+     "transcripcion": "They still had food, they still had fuel, and why they never left that island, no document tells us."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.947,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 111,
+     "expr_st": 2.85,
+     "dur_s": 6.96,
+     "vocales_s": 3.3,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "They still had food they still have fuel and why they never left that island no document tells us"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "They",
+     "ini": 0.0,
+     "fin": 0.32,
+     "p": 0.79
+    },
+    {
+     "w": "still",
+     "ini": 0.32,
+     "fin": 0.58,
+     "p": 0.995
+    },
+    {
+     "w": "had",
+     "ini": 0.58,
+     "fin": 0.76,
+     "p": 0.983
+    },
+    {
+     "w": "food,",
+     "ini": 0.76,
+     "fin": 1.12,
+     "p": 0.997
+    },
+    {
+     "w": "they",
+     "ini": 1.5,
+     "fin": 1.54,
+     "p": 0.985
+    },
+    {
+     "w": "still",
+     "ini": 1.54,
+     "fin": 1.8,
+     "p": 0.999
+    },
+    {
+     "w": "had",
+     "ini": 1.8,
+     "fin": 1.96,
+     "p": 0.976
+    },
+    {
+     "w": "fuel,",
+     "ini": 1.96,
+     "fin": 2.34,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 2.76,
+     "fin": 2.84,
+     "p": 0.962
+    },
+    {
+     "w": "why",
+     "ini": 2.84,
+     "fin": 2.98,
+     "p": 0.981
+    },
+    {
+     "w": "they",
+     "ini": 2.98,
+     "fin": 3.12,
+     "p": 0.998
+    },
+    {
+     "w": "never",
+     "ini": 3.12,
+     "fin": 3.34,
+     "p": 0.997
+    },
+    {
+     "w": "left",
+     "ini": 3.34,
+     "fin": 3.6,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 3.6,
+     "fin": 3.78,
+     "p": 0.997
+    },
+    {
+     "w": "island,",
+     "ini": 3.78,
+     "fin": 4.1,
+     "p": 0.969
+    },
+    {
+     "w": "no",
+     "ini": 4.48,
+     "fin": 4.66,
+     "p": 0.955
+    },
+    {
+     "w": "document",
+     "ini": 4.66,
+     "fin": 5.04,
+     "p": 0.987
+    },
+    {
+     "w": "tells",
+     "ini": 5.04,
+     "fin": 5.38,
+     "p": 0.997
+    },
+    {
+     "w": "us.",
+     "ini": 5.38,
+     "fin": 5.6,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "l09",
+     "texto": "They still had food. They still had fuel. And why they never left that island, no document tells us.",
+     "ini": 0.0,
+     "fin": 5.6
+    }
+   ],
+   "final_db": -30.4,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": 1.3,
+  "duracion_s": 13.68,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.984,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.82,
+ "media_f0_hz": 93.5
+}

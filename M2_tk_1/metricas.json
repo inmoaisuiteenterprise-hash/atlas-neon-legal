@@ -1,0 +1,392 @@
+{
+ "guion": "M2_tk_1.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "tk3",
+   "texto": "Within hours, the balloon was in trouble. It was leaking gas. Fog froze on the fabric, and it grew heavier.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 1.81,
+     "dur_s": 7.04,
+     "vocales_s": 3.84,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "Within hours the balloon was in trouble it was leaking gas fog froze on the fabric and it grew heavier"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.976,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 119,
+     "expr_st": 2.36,
+     "dur_s": 5.92,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "Within hours the balloon was in trouble. It was leaking gas, fog froze on the fabric, and it grew heavier."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 2.2,
+     "dur_s": 6.72,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Within hours the balloon was in trouble, it was leaking gas, fog froze on the fabric and it grew heavier."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.13,
+     "dur_s": 7.2,
+     "vocales_s": 3.75,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Within hours the balloon was in trouble it was leaking gas fog froze on the fabric and it grew heavier"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Within",
+     "ini": 0.0,
+     "fin": 0.32,
+     "p": 0.926
+    },
+    {
+     "w": "hours",
+     "ini": 0.32,
+     "fin": 0.7,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 0.7,
+     "fin": 0.92,
+     "p": 0.623
+    },
+    {
+     "w": "balloon",
+     "ini": 0.92,
+     "fin": 1.22,
+     "p": 0.992
+    },
+    {
+     "w": "was",
+     "ini": 1.22,
+     "fin": 1.44,
+     "p": 0.998
+    },
+    {
+     "w": "in",
+     "ini": 1.44,
+     "fin": 1.56,
+     "p": 0.998
+    },
+    {
+     "w": "trouble.",
+     "ini": 1.56,
+     "fin": 1.88,
+     "p": 0.995
+    },
+    {
+     "w": "It",
+     "ini": 2.22,
+     "fin": 2.28,
+     "p": 0.977
+    },
+    {
+     "w": "was",
+     "ini": 2.28,
+     "fin": 2.4,
+     "p": 0.998
+    },
+    {
+     "w": "leaking",
+     "ini": 2.4,
+     "fin": 2.64,
+     "p": 0.998
+    },
+    {
+     "w": "gas,",
+     "ini": 2.64,
+     "fin": 3.0,
+     "p": 0.997
+    },
+    {
+     "w": "fog",
+     "ini": 3.34,
+     "fin": 3.66,
+     "p": 0.979
+    },
+    {
+     "w": "froze",
+     "ini": 3.66,
+     "fin": 4.04,
+     "p": 0.97
+    },
+    {
+     "w": "on",
+     "ini": 4.04,
+     "fin": 4.22,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 4.22,
+     "fin": 4.3,
+     "p": 0.996
+    },
+    {
+     "w": "fabric,",
+     "ini": 4.3,
+     "fin": 4.6,
+     "p": 0.996
+    },
+    {
+     "w": "and",
+     "ini": 5.0,
+     "fin": 5.04,
+     "p": 0.995
+    },
+    {
+     "w": "it",
+     "ini": 5.04,
+     "fin": 5.14,
+     "p": 0.998
+    },
+    {
+     "w": "grew",
+     "ini": 5.14,
+     "fin": 5.32,
+     "p": 0.997
+    },
+    {
+     "w": "heavier.",
+     "ini": 5.32,
+     "fin": 5.6,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "l03",
+     "texto": "Within hours, the balloon was in trouble. It was leaking gas. Fog froze on the fabric, and it grew heavier.",
+     "ini": 0.0,
+     "fin": 5.6
+    }
+   ],
+   "final_db": -71.1,
+   "pico_db": -11.0
+  },
+  {
+   "id": "tk4",
+   "texto": "After about two days, much of it spent bumping along the ice, it came down for good.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.51,
+     "dur_s": 4.96,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "After about two days much of it spent bumping along the ice it came down for good"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 89,
+     "expr_st": 1.76,
+     "dur_s": 4.24,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "After about two days, much of it spent bumping along the ice it came down for good."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.63,
+     "dur_s": 5.68,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 3.012,
+     "transcripcion": "After about two days, much of it spent bumping along the ice.  It came down for good."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 2.68,
+     "dur_s": 5.04,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 3.019,
+     "transcripcion": "After about two days, much of it spent bumping along the ice.  It came down for good."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "After",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.935
+    },
+    {
+     "w": "about",
+     "ini": 0.4,
+     "fin": 0.58,
+     "p": 0.995
+    },
+    {
+     "w": "two",
+     "ini": 0.58,
+     "fin": 0.9,
+     "p": 0.752
+    },
+    {
+     "w": "days,",
+     "ini": 0.9,
+     "fin": 1.22,
+     "p": 0.998
+    },
+    {
+     "w": "much",
+     "ini": 1.56,
+     "fin": 1.8,
+     "p": 0.994
+    },
+    {
+     "w": "of",
+     "ini": 1.8,
+     "fin": 1.92,
+     "p": 0.998
+    },
+    {
+     "w": "it",
+     "ini": 1.92,
+     "fin": 2.02,
+     "p": 0.978
+    },
+    {
+     "w": "spent",
+     "ini": 2.02,
+     "fin": 2.22,
+     "p": 0.989
+    },
+    {
+     "w": "bumping",
+     "ini": 2.22,
+     "fin": 2.64,
+     "p": 0.988
+    },
+    {
+     "w": "along",
+     "ini": 2.64,
+     "fin": 2.78,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 2.78,
+     "fin": 3.04,
+     "p": 0.997
+    },
+    {
+     "w": "ice.",
+     "ini": 3.04,
+     "fin": 3.26,
+     "p": 0.997
+    },
+    {
+     "w": "It",
+     "ini": 3.74,
+     "fin": 3.86,
+     "p": 0.977
+    },
+    {
+     "w": "came",
+     "ini": 3.86,
+     "fin": 4.04,
+     "p": 0.998
+    },
+    {
+     "w": "down",
+     "ini": 4.04,
+     "fin": 4.26,
+     "p": 0.998
+    },
+    {
+     "w": "for",
+     "ini": 4.26,
+     "fin": 4.44,
+     "p": 0.998
+    },
+    {
+     "w": "good.",
+     "ini": 4.44,
+     "fin": 4.66,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "l04",
+     "texto": "After about two days, much of it spent bumping along the ice, it came down for good.",
+     "ini": 0.0,
+     "fin": 4.66
+    }
+   ],
+   "final_db": -59.9,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.4,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 11.99,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.982,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.52,
+ "media_f0_hz": 105.5
+}

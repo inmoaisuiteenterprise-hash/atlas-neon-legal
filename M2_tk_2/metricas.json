@@ -1,0 +1,536 @@
+{
+ "guion": "M2_tk_2.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "tk5",
+   "texto": "What followed was not a crash. It was a walk. Almost three months across the frozen sea, hauling sledges and a canvas boat.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.43,
+     "dur_s": 8.4,
+     "vocales_s": 3.69,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "What followed was not a crash. It was a walk.  Almost three months across the frozen sea, hauling sledges and a canvas boat."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.29,
+     "dur_s": 8.08,
+     "vocales_s": 3.84,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "What followed was not a crash. It was a walk, almost three months across the frozen sea, hauling sledges in a canvas boat."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.97,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.23,
+     "dur_s": 7.6,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 1.901,
+     "transcripcion": "What followed was not a crash. It was a walk, almost three months across the frozen sea, hauling sledges and a canvas boat."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 3.05,
+     "dur_s": 8.56,
+     "vocales_s": 3.62,
+     "atasco": false,
+     "total": 3.049,
+     "transcripcion": "What followed was not a crash. It was a walk, almost three months across the frozen sea, hauling sledges in a canvas boat."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "What",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.88
+    },
+    {
+     "w": "followed",
+     "ini": 0.64,
+     "fin": 1.0,
+     "p": 0.996
+    },
+    {
+     "w": "was",
+     "ini": 1.0,
+     "fin": 1.26,
+     "p": 0.98
+    },
+    {
+     "w": "not",
+     "ini": 1.26,
+     "fin": 1.42,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 1.42,
+     "fin": 1.54,
+     "p": 0.999
+    },
+    {
+     "w": "crash.",
+     "ini": 1.54,
+     "fin": 1.92,
+     "p": 0.996
+    },
+    {
+     "w": "It",
+     "ini": 2.74,
+     "fin": 2.8,
+     "p": 0.987
+    },
+    {
+     "w": "was",
+     "ini": 2.8,
+     "fin": 2.92,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 2.92,
+     "fin": 3.04,
+     "p": 0.998
+    },
+    {
+     "w": "walk,",
+     "ini": 3.04,
+     "fin": 3.36,
+     "p": 0.996
+    },
+    {
+     "w": "almost",
+     "ini": 3.9,
+     "fin": 4.28,
+     "p": 0.997
+    },
+    {
+     "w": "three",
+     "ini": 4.28,
+     "fin": 4.58,
+     "p": 0.806
+    },
+    {
+     "w": "months",
+     "ini": 4.58,
+     "fin": 4.8,
+     "p": 0.997
+    },
+    {
+     "w": "across",
+     "ini": 4.8,
+     "fin": 5.06,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 5.06,
+     "fin": 5.32,
+     "p": 0.997
+    },
+    {
+     "w": "frozen",
+     "ini": 5.32,
+     "fin": 5.56,
+     "p": 0.983
+    },
+    {
+     "w": "sea,",
+     "ini": 5.56,
+     "fin": 6.0,
+     "p": 0.995
+    },
+    {
+     "w": "hauling",
+     "ini": 6.68,
+     "fin": 7.0,
+     "p": 0.992
+    },
+    {
+     "w": "sledges",
+     "ini": 7.0,
+     "fin": 7.48,
+     "p": 0.966
+    },
+    {
+     "w": "in",
+     "ini": 7.48,
+     "fin": 7.64,
+     "p": 0.735
+    },
+    {
+     "w": "a",
+     "ini": 7.64,
+     "fin": 7.74,
+     "p": 0.997
+    },
+    {
+     "w": "canvas",
+     "ini": 7.74,
+     "fin": 8.02,
+     "p": 0.944
+    },
+    {
+     "w": "boat.",
+     "ini": 8.02,
+     "fin": 8.34,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "l05",
+     "texto": "What followed was not a crash. It was a walk. Almost three months across the frozen sea, hauling sledges and a canvas boat.",
+     "ini": 0.0,
+     "fin": 8.34
+    }
+   ],
+   "final_db": -58.1,
+   "pico_db": -11.4
+  },
+  {
+   "id": "tk6_7",
+   "texto": "And here is what they could not see. They were marching about three kilometres a day. But the ice beneath their feet was moving too. Faster than they could walk, and in a direction they had not chosen.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.921,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 1.74,
+     "dur_s": 11.84,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.748,
+     "transcripcion": "And here's what they could not see.  They were marching about three kilometers a day,  but the ice beneath their feet was moving too,  faster than they could walk,  and in a direction they had not chosen."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.921,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.85,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "And here's what they could not see.  They were marching about three kilometers a day,  but the ice beneath their feet was moving too,  faster than they could walk,  and in a direction they had not chosen."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.42,
+     "dur_s": 10.48,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "And here is what they could not see.  They were marching about three kilometers a day,  but the ice beneath their feet was moving too,  faster than they could walk,  and in a direction they had not chosen."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.921,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.21,
+     "dur_s": 10.64,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "And here's what they could not see.  They were marching about three kilometers a day.  But the ice beneath their feet was moving too,  faster than they could walk,  and in a direction they had not chosen."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.766
+    },
+    {
+     "w": "here's",
+     "ini": 0.4,
+     "fin": 0.76,
+     "p": 0.849
+    },
+    {
+     "w": "what",
+     "ini": 0.76,
+     "fin": 0.9,
+     "p": 0.998
+    },
+    {
+     "w": "they",
+     "ini": 0.9,
+     "fin": 1.02,
+     "p": 0.998
+    },
+    {
+     "w": "could",
+     "ini": 1.02,
+     "fin": 1.14,
+     "p": 0.985
+    },
+    {
+     "w": "not",
+     "ini": 1.14,
+     "fin": 1.34,
+     "p": 0.999
+    },
+    {
+     "w": "see.",
+     "ini": 1.34,
+     "fin": 1.64,
+     "p": 0.999
+    },
+    {
+     "w": "They",
+     "ini": 2.56,
+     "fin": 2.68,
+     "p": 0.994
+    },
+    {
+     "w": "were",
+     "ini": 2.68,
+     "fin": 2.78,
+     "p": 0.998
+    },
+    {
+     "w": "marching",
+     "ini": 2.78,
+     "fin": 3.14,
+     "p": 0.995
+    },
+    {
+     "w": "about",
+     "ini": 3.14,
+     "fin": 3.36,
+     "p": 0.991
+    },
+    {
+     "w": "three",
+     "ini": 3.36,
+     "fin": 3.66,
+     "p": 0.587
+    },
+    {
+     "w": "kilometers",
+     "ini": 3.66,
+     "fin": 4.0,
+     "p": 0.852
+    },
+    {
+     "w": "a",
+     "ini": 4.0,
+     "fin": 4.26,
+     "p": 0.992
+    },
+    {
+     "w": "day,",
+     "ini": 4.26,
+     "fin": 4.52,
+     "p": 1.0
+    },
+    {
+     "w": "but",
+     "ini": 4.68,
+     "fin": 4.74,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 4.74,
+     "fin": 4.88,
+     "p": 0.998
+    },
+    {
+     "w": "ice",
+     "ini": 4.88,
+     "fin": 5.12,
+     "p": 0.999
+    },
+    {
+     "w": "beneath",
+     "ini": 5.12,
+     "fin": 5.36,
+     "p": 0.998
+    },
+    {
+     "w": "their",
+     "ini": 5.36,
+     "fin": 5.58,
+     "p": 0.988
+    },
+    {
+     "w": "feet",
+     "ini": 5.58,
+     "fin": 5.8,
+     "p": 0.999
+    },
+    {
+     "w": "was",
+     "ini": 5.8,
+     "fin": 6.0,
+     "p": 0.997
+    },
+    {
+     "w": "moving",
+     "ini": 6.0,
+     "fin": 6.28,
+     "p": 0.998
+    },
+    {
+     "w": "too,",
+     "ini": 6.28,
+     "fin": 6.58,
+     "p": 0.777
+    },
+    {
+     "w": "faster",
+     "ini": 7.2,
+     "fin": 7.5,
+     "p": 0.993
+    },
+    {
+     "w": "than",
+     "ini": 7.5,
+     "fin": 7.76,
+     "p": 0.994
+    },
+    {
+     "w": "they",
+     "ini": 7.76,
+     "fin": 7.86,
+     "p": 0.998
+    },
+    {
+     "w": "could",
+     "ini": 7.86,
+     "fin": 7.98,
+     "p": 0.996
+    },
+    {
+     "w": "walk,",
+     "ini": 7.98,
+     "fin": 8.26,
+     "p": 1.0
+    },
+    {
+     "w": "and",
+     "ini": 8.58,
+     "fin": 8.66,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 8.66,
+     "fin": 8.74,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 8.74,
+     "fin": 8.82,
+     "p": 0.994
+    },
+    {
+     "w": "direction",
+     "ini": 8.82,
+     "fin": 9.18,
+     "p": 1.0
+    },
+    {
+     "w": "they",
+     "ini": 9.18,
+     "fin": 9.4,
+     "p": 0.982
+    },
+    {
+     "w": "had",
+     "ini": 9.4,
+     "fin": 9.54,
+     "p": 0.997
+    },
+    {
+     "w": "not",
+     "ini": 9.54,
+     "fin": 9.7,
+     "p": 0.998
+    },
+    {
+     "w": "chosen.",
+     "ini": 9.7,
+     "fin": 10.02,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "l06",
+     "texto": "And here is what they could not see. They were marching about three kilometres a day.",
+     "ini": 0.0,
+     "fin": 4.52
+    },
+    {
+     "id": "l07",
+     "texto": "But the ice beneath their feet was moving too. Faster than they could walk, and in a direction they had not chosen.",
+     "ini": 4.68,
+     "fin": 10.02
+    }
+   ],
+   "final_db": -37.9,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 19.85,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.939,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.95,
+ "media_f0_hz": 98.0
+}
