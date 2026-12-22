@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6070,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "sub01",
+   "texto": "If you enjoy stories that look into the unanswered questions of our history, you can subscribe to Obscurna. There are many more files still waiting to be opened.",
+   "voz": "If you enjoy stories that look into the unanswered questions of our history, you can subscribe to Obscurna. There are many more files still waiting to be opened.",
+   "pausa": 0,
+   "lineas": [
+    "sub0"
+   ]
+  }
+ ]
+}

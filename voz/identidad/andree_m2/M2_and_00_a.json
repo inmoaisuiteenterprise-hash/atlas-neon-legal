@@ -1,0 +1,74 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6000,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "a01",
+   "texto": "On a remote Arctic island, almost entirely buried under a glacier, there is a boat that should not be there. It lies on its side, half full of ice. Inside are folded clothes, scientific instruments, and a Swedish flag, still rolled up.",
+   "voz": "On a remote Arctic island, almost entirely buried under a glacier, there is a boat that should not be there. It lies on its side, half full of ice. Inside are folded clothes, scientific instruments, and a Swedish flag, still rolled up.",
+   "pausa": 0.75,
+   "lineas": [
+    "a0",
+    "a1"
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "August, nineteen thirty. The men who find it are Norwegian sealers. They came to this island to hunt, not to solve a mystery. In the boat there is a boat hook. Engraved on it are a few words and a year: “Ahn-dray's Polar Expedition, eighteen ninety-six.”",
+   "voz": "August, nineteen thirty. The men who find it are Norwegian sealers. They came to this island to hunt, not to solve a mystery. In the boat there is a boat hook. Engraved on it are a few words and a year: “Ahn-dray's Polar Expedition, eighteen ninety-six.”",
+   "pausa": 0.75,
+   "lineas": [
+    "a2",
+    "a3"
+   ]
+  },
+  {
+   "id": "a03",
+   "texto": "A few yards away lie the remains of two members of that expedition. They had been missing for thirty-three years.",
+   "voz": "A few yards away lie the remains of two members of that expedition. They had been missing for thirty-three years.",
+   "pausa": 0.75,
+   "lineas": [
+    "a4"
+   ]
+  },
+  {
+   "id": "a04",
+   "texto": "Among what was recovered that year were diaries, and rolls of film from eighteen ninety-seven. When they were finally developed, the world saw the last weeks of three men who never came back.",
+   "voz": "Among what was recovered that year were diaries, and rolls of film from eighteen ninety-seven. When they were finally developed, the world saw the last weeks of three men who never came back.",
+   "pausa": 0.75,
+   "lineas": [
+    "a5"
+   ]
+  },
+  {
+   "id": "a05",
+   "texto": "But the photographs stop. The diaries stop. And between the last written word and the moment the ice closed over that camp, there is a silence no one has ever managed to fill.",
+   "voz": "But the photographs stop. The diaries stop. And between the last written word and the moment the ice closed over that camp, there is a silence no one has ever managed to fill.",
+   "pausa": 0.75,
+   "lineas": [
+    "a8"
+   ]
+  },
+  {
+   "id": "a06",
+   "texto": "How did three men vanish into the Arctic? And what really happened in their final days? This is Obscurna.",
+   "voz": "How did three men vanish into the Arctic? And what really happened in their final days? This is Obscurna.",
+   "pausa": 0,
+   "lineas": [
+    "a9",
+    "a10"
+   ]
+  }
+ ]
+}

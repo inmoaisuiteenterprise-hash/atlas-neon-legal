@@ -1,0 +1,65 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6030,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "d01",
+   "texto": "The balloon was ordered in Paris, from the workshop of Henri La-shahm-bruh. It was made of varnished silk, three layers thick, about twenty meters across. For the flight of eighteen ninety-seven it was enlarged to hold roughly four thousand eight hundred cubic meters of hydrogen.",
+   "voz": "The balloon was ordered in Paris, from the workshop of Henri La-shahm-bruh. It was made of varnished silk, three layers thick, about twenty meters across. For the flight of eighteen ninety-seven it was enlarged to hold roughly four thousand eight hundred cubic meters of hydrogen.",
+   "pausa": 0.75,
+   "lineas": [
+    "d0",
+    "d1"
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "The steering system was the heart of the whole idea. The heavy ropes would trail beneath the basket across the ice. Their friction would hold the balloon back, so it moved a little slower than the wind.",
+   "voz": "The steering system was the heart of the whole idea. The heavy ropes would trail beneath the basket across the ice. Their friction would hold the balloon back, so it moved a little slower than the wind.",
+   "pausa": 0.75,
+   "lineas": [
+    "d4",
+    "d5"
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "And with the balloon moving slower than the air around it, a sail could catch that wind at an angle and push the course slightly to one side.",
+   "voz": "And with the balloon moving slower than the air around it, a sail could catch that wind at an angle and push the course slightly to one side.",
+   "pausa": 0.75,
+   "lineas": [
+    "d6"
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "And then there was the gas. Hydrogen escapes through the smallest gaps: seams, stitching, the fabric itself. The seams were sealed with strips of fabric and varnish. But no envelope was ever perfectly tight.",
+   "voz": "And then there was the gas. Hydrogen escapes through the smallest gaps: seams, stitching, the fabric itself. The seams were sealed with strips of fabric and varnish. But no envelope was ever perfectly tight.",
+   "pausa": 0.75,
+   "lineas": [
+    "d8"
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "At first, the balloon was called “Luh Pole Nor.” Then it was renamed. Ur-nen. In English: the Eagle. The base was on Danes Island, in the northwest of Svalbard.",
+   "voz": "At first, the balloon was called “Luh Pole Nor.” Then it was renamed. Ur-nen. In English: the Eagle. The base was on Danes Island, in the northwest of Svalbard.",
+   "pausa": 0,
+   "lineas": [
+    "d9",
+    "d10"
+   ]
+  }
+ ]
+}

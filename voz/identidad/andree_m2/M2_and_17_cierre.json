@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6170,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "cierre01",
+   "texto": "This file stays open. Somewhere in the archive, the next one is already waiting.",
+   "voz": "This file stays open. Somewhere in the archive, the next one is already waiting.",
+   "pausa": 0,
+   "lineas": [
+    "cierre0"
+   ]
+  }
+ ]
+}

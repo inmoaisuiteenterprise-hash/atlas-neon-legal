@@ -1,0 +1,49 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6100,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "j01",
+   "texto": "In September, with winter closing in, they made a different decision. On September twelfth they settled on a large ice floe and let the current carry them. On the floe they began building a shelter of snow and ice, to get through the winter.",
+   "voz": "In September, with winter closing in, they made a different decision. On September twelfth they settled on a large ice floe and let the current carry them. On the floe they began building a shelter of snow and ice, to get through the winter.",
+   "pausa": 0.75,
+   "lineas": [
+    "j0",
+    "j1",
+    "j2"
+   ]
+  },
+  {
+   "id": "j02",
+   "texto": "For the first time, the drift was on their side. They were moving toward land. But on October second, the floe split apart. Right beneath the shelter. They saved what they could. And the only land within reach was an island almost entirely covered by a glacier.",
+   "voz": "For the first time, the drift was on their side. They were moving toward land. But on October second, the floe split apart. Right beneath the shelter. They saved what they could. And the only land within reach was an island almost entirely covered by a glacier.",
+   "pausa": 0.75,
+   "lineas": [
+    "j3",
+    "j4",
+    "j5"
+   ]
+  },
+  {
+   "id": "j03",
+   "texto": "Kveet-oya. White Island. On October fifth they set foot on it. Eighty-three days after the Eagle came down on the ice.",
+   "voz": "Kveet-oya. White Island. On October fifth they set foot on it. Eighty-three days after the Eagle came down on the ice.",
+   "pausa": 0,
+   "lineas": [
+    "j6",
+    "j7"
+   ]
+  }
+ ]
+}

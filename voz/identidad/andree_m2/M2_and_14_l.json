@@ -1,0 +1,56 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6140,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "l01",
+   "texto": "In the summer of nineteen thirty, a small Norwegian sealing ship, the Brat-vog, was carrying a scientific expedition led by the geologist Gunnar Horn. That summer, the ice around White Island had opened up. Something that rarely happens.",
+   "voz": "In the summer of nineteen thirty, a small Norwegian sealing ship, the Brat-vog, was carrying a scientific expedition led by the geologist Gunnar Horn. That summer, the ice around White Island had opened up. Something that rarely happens.",
+   "pausa": 0.75,
+   "lineas": [
+    "l0",
+    "l1"
+   ]
+  },
+  {
+   "id": "l02",
+   "texto": "While hunting on the island, two of the sailors, Olav Salen and Karl Toos-vik, spotted the boat in the snow. Next to it lay Ahn-dray's diary and his remains. And in the cleft in the rocks, Strindberg.",
+   "voz": "While hunting on the island, two of the sailors, Olav Salen and Karl Toos-vik, spotted the boat in the snow. Next to it lay Ahn-dray's diary and his remains. And in the cleft in the rocks, Strindberg.",
+   "pausa": 0.75,
+   "lineas": [
+    "l2",
+    "l3"
+   ]
+  },
+  {
+   "id": "l03",
+   "texto": "Horn's party built a cairn on the hill and left a note recording what they had found. The Swedish newspaper Dah-gens Nee-heter chartered another ship, the Ees-byurn, carrying the journalist Knut Stoobendorf.",
+   "voz": "Horn's party built a cairn on the hill and left a note recording what they had found. The Swedish newspaper Dah-gens Nee-heter chartered another ship, the Ees-byurn, carrying the journalist Knut Stoobendorf.",
+   "pausa": 0.75,
+   "lineas": [
+    "l4",
+    "l6"
+   ]
+  },
+  {
+   "id": "l04",
+   "texto": "On September fifth they landed. They found Frenkel. And the metal box with Strindberg's rolls of film, his notebook and his maps.",
+   "voz": "On September fifth they landed. They found Frenkel. And the metal box with Strindberg's rolls of film, his notebook and his maps.",
+   "pausa": 0,
+   "lineas": [
+    "l7"
+   ]
+  }
+ ]
+}

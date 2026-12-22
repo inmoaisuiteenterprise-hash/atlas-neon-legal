@@ -1,0 +1,68 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6050,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "f01",
+   "texto": "July eleventh, eighteen ninety-seven. Danes Island. This time, the wind is blowing toward the north. The front wall of the hangar comes down. Ahn-dray, Strindberg and Frenkel climb into the basket.",
+   "voz": "July eleventh, eighteen ninety-seven. Danes Island. This time, the wind is blowing toward the north. The front wall of the hangar comes down. Ahn-dray, Strindberg and Frenkel climb into the basket.",
+   "pausa": 0.75,
+   "lineas": [
+    "f0",
+    "f1",
+    "f4"
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "At one forty-six in the afternoon, Ahn-dray gives the order: “Cut away everywhere!” The ropes are released. And the Eagle rises over the water of the bay. But just a few minutes later, something goes wrong.",
+   "voz": "At one forty-six in the afternoon, Ahn-dray gives the order: “Cut away everywhere!” The ropes are released. And the Eagle rises over the water of the bay. But just a few minutes later, something goes wrong.",
+   "pausa": 0.75,
+   "lineas": [
+    "f5",
+    "f6",
+    "f7"
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "The balloon dips and the basket touches the sea. The drag ropes, the ones meant to steer it, twist… and come loose. To keep from going under, they throw ballast overboard. Within minutes they lose about five hundred thirty kilos of rope and two hundred ten of sand.",
+   "voz": "The balloon dips and the basket touches the sea. The drag ropes, the ones meant to steer it, twist… and come loose. To keep from going under, they throw ballast overboard. Within minutes they lose about five hundred thirty kilos of rope and two hundred ten of sand.",
+   "pausa": 0.75,
+   "lineas": [
+    "f8",
+    "f9"
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "The balloon climbs far higher than planned. The steering system is gone before the journey has really begun. From the shore, the people left behind watched it drift away to the northeast, smaller and smaller…",
+   "voz": "The balloon climbs far higher than planned. The steering system is gone before the journey has really begun. From the shore, the people left behind watched it drift away to the northeast, smaller and smaller…",
+   "pausa": 0.75,
+   "lineas": [
+    "f11",
+    "f12"
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "until it disappeared over the horizon. It was the last time anyone saw them.",
+   "voz": "until it disappeared over the horizon. It was the last time anyone saw them.",
+   "pausa": 0,
+   "lineas": [
+    "f13"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6040,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "e01",
+   "texto": "The first attempt came in the summer of eighteen ninety-six. But for weeks, the wind blew from the north. Exactly the wrong way. In the end, they had to empty the balloon and go home without ever taking off.",
+   "voz": "The first attempt came in the summer of eighteen ninety-six. But for weeks, the wind blew from the north. Exactly the wrong way. In the end, they had to empty the balloon and go home without ever taking off.",
+   "pausa": 0.75,
+   "lineas": [
+    "e0",
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "And that summer left behind something more worrying than a delay. Nils Ek-holm, the meteorologist who had led the station on Spitsbergen, was now part of Ahn-dray's team. Day after day, he measured the balloon. And the numbers didn't work.",
+   "voz": "And that summer left behind something more worrying than a delay. Nils Ek-holm, the meteorologist who had led the station on Spitsbergen, was now part of Ahn-dray's team. Day after day, he measured the balloon. And the numbers didn't work.",
+   "pausa": 0.75,
+   "lineas": [
+    "e3",
+    "e4",
+    "e5"
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "The Eagle was losing lift: about sixty-eight kilos a day. By his calculations, it would stay in the air for seventeen days at most. Not the thirty Ahn-dray was promising. Ek-holm withdrew from the expedition.",
+   "voz": "The Eagle was losing lift: about sixty-eight kilos a day. By his calculations, it would stay in the air for seventeen days at most. Not the thirty Ahn-dray was promising. Ek-holm withdrew from the expedition.",
+   "pausa": 0.75,
+   "lineas": [
+    "e6",
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "id": "e04",
+   "texto": "His place went to Knut Frenkel. Twenty-seven years old, a civil engineer who had grown up among the mountains of Yemt-land. Strong, athletic, at home outdoors.",
+   "voz": "His place went to Knut Frenkel. Twenty-seven years old, a civil engineer who had grown up among the mountains of Yemt-land. Strong, athletic, at home outdoors.",
+   "pausa": 0.75,
+   "lineas": [
+    "e9"
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "The third man was Nils Strindberg. Twenty-four, a physicist who taught at Stockholm University, and the son of a cousin of the playwright August Strindberg. He would be the expedition's photographer. A few months earlier, he had become engaged to a young woman named Anna Shar-lee-ay.",
+   "voz": "The third man was Nils Strindberg. Twenty-four, a physicist who taught at Stockholm University, and the son of a cousin of the playwright August Strindberg. He would be the expedition's photographer. A few months earlier, he had become engaged to a young woman named Anna Shar-lee-ay.",
+   "pausa": 0.75,
+   "lineas": [
+    "e11",
+    "e12",
+    "e13"
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "Remember that name. Because this is her story too.",
+   "voz": "Remember that name. Because this is her story too.",
+   "pausa": 0,
+   "lineas": [
+    "e14"
+   ]
+  }
+ ]
+}
