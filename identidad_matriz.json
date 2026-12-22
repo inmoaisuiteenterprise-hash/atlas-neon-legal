@@ -1,0 +1,41 @@
+{
+ "etiquetas": [
+  "esb_fix",
+  "ref_es_b",
+  "v3_b3"
+ ],
+ "coseno": {
+  "esb_fix": {
+   "esb_fix": 1.0,
+   "ref_es_b": 0.981,
+   "v3_b3": 0.996
+  },
+  "ref_es_b": {
+   "esb_fix": 0.981,
+   "ref_es_b": 1.0,
+   "v3_b3": 0.985
+  },
+  "v3_b3": {
+   "esb_fix": 0.996,
+   "ref_es_b": 0.985,
+   "v3_b3": 1.0
+  }
+ },
+ "coseno_resemblyzer": {
+  "esb_fix": {
+   "esb_fix": 1.0,
+   "ref_es_b": 0.812,
+   "v3_b3": 0.968
+  },
+  "ref_es_b": {
+   "esb_fix": 0.812,
+   "ref_es_b": 1.0,
+   "v3_b3": 0.862
+  },
+  "v3_b3": {
+   "esb_fix": 0.968,
+   "ref_es_b": 0.862,
+   "v3_b3": 1.0
+  }
+ }
+}
