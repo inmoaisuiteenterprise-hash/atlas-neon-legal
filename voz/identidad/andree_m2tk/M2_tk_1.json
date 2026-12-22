@@ -1,0 +1,46 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 9020,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "tk3",
+   "texto": "Within hours, the balloon was in trouble. It was leaking gas. Fog froze on the fabric, and it grew heavier.",
+   "pausa": 0.8,
+   "lineas": [
+    3
+   ],
+   "frases": [
+    {
+     "id": "l03",
+     "texto": "Within hours, the balloon was in trouble. It was leaking gas. Fog froze on the fabric, and it grew heavier."
+    }
+   ]
+  },
+  {
+   "id": "tk4",
+   "texto": "After about two days, much of it spent bumping along the ice, it came down for good.",
+   "pausa": 0.9,
+   "lineas": [
+    4
+   ],
+   "frases": [
+    {
+     "id": "l04",
+     "texto": "After about two days, much of it spent bumping along the ice, it came down for good."
+    }
+   ]
+  }
+ ]
+}

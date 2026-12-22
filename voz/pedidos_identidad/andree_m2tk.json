@@ -1,0 +1,12 @@
+{
+ "trabajo": "andree_m2tk",
+ "guiones": [
+  "M2_tk_0",
+  "M2_tk_1",
+  "M2_tk_2",
+  "M2_tk_3"
+ ],
+ "comparar": {
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav"
+ }
+}

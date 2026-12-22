@@ -88,7 +88,31 @@ for bi, b in enumerate(g["bloques"]):
         print(b["id"], r, flush=True)
         if best is None or total > best["total"]: best = r
         b.setdefault("_tomas", []).append(r)
-    met["bloques"].append({"id": b["id"], "texto": b["texto"], "elegida": best["toma"], "tomas": b["_tomas"]})
+    ent = {"id": b["id"], "texto": b["texto"], "elegida": best["toma"], "tomas": b["_tomas"]}
+    if g.get("tiempos"):   # marcas de tiempo de cada palabra y de cada frase en la toma elegida (s, sobre el WAV de 24 kHz en bruto)
+        segs, _ = wm.transcribe(f"{OUT}/tomas/{b['id']}_t{best['toma']}.wav", language=WL, word_timestamps=True)
+        pal = [dict(w=w.word.strip(), ini=round(w.start, 3), fin=round(w.end, 3), p=round(w.probability, 3)) for s_ in segs for w in (s_.words or [])]
+        ent["palabras"] = pal
+        if b.get("frases"):
+            H = [norm(x["w"]) for x in pal]; refw, dueño = [], []
+            for fi, fr in enumerate(b["frases"]):
+                for w_ in norm(fr["texto"]).split(): refw.append(w_); dueño.append(fi)
+            sm = difflib.SequenceMatcher(None, refw, H, autojunk=False); mapa = {}
+            for m_ in sm.get_matching_blocks():
+                for k_ in range(m_.size): mapa.setdefault(dueño[m_.a + k_], []).append(m_.b + k_)
+            ent["frases"] = []
+            for fi, fr in enumerate(b["frases"]):
+                ix = mapa.get(fi)
+                ent["frases"].append(dict(id=fr["id"], texto=fr["texto"], ini=pal[min(ix)]["ini"] if ix else None, fin=pal[max(ix)]["fin"] if ix else None))
+            for fi in range(len(ent["frases"])):   # sin palabras reconocidas: se apoya en los vecinos
+                fr = ent["frases"][fi]
+                if fr["ini"] is None: fr["ini"] = ent["frases"][fi - 1]["fin"] if fi else 0.0
+                if fr["fin"] is None: fr["fin"] = ent["frases"][fi + 1]["ini"] if fi + 1 < len(ent["frases"]) and ent["frases"][fi + 1]["ini"] is not None else round(dur(f"{OUT}/tomas/{b['id']}_t{best['toma']}.wav"), 3)
+        raw_ = f"{OUT}/tomas/{b['id']}_t{best['toma']}.wav"; w_, sr_ = sf.read(raw_, dtype="float32")
+        if w_.ndim > 1: w_ = w_.mean(1)
+        n_ = int(0.05 * sr_); env = [20 * math.log10(np.sqrt(np.mean(w_[i:i + n_] ** 2)) + 1e-9) for i in range(0, len(w_) - n_, n_)]
+        ent["final_db"] = round(env[-1], 1); ent["pico_db"] = round(max(env), 1)   # nivel de los últimos 50 ms (cola) frente al máximo
+    met["bloques"].append(ent)
     elegidos.append((f"{OUT}/tomas/{b['id']}_t{best['toma']}.wav", b.get("pausa", 0.6)))
 
 # Montaje sin pérdidas: recorte de silencios de borde, pausa decidida por el guion, 48 kHz / 24 bit, sin compresión ni EQ creativa.

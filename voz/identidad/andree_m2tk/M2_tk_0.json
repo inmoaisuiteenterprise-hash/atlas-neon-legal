@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 9000,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "tk0",
+   "texto": "Thirty-three years after three men vanished in the Arctic, their film was still waiting in the ice. Undeveloped.",
+   "pausa": 0.9,
+   "lineas": [
+    0
+   ],
+   "frases": [
+    {
+     "id": "l00",
+     "texto": "Thirty-three years after three men vanished in the Arctic, their film was still waiting in the ice. Undeveloped."
+    }
+   ]
+  },
+  {
+   "id": "tk1_2",
+   "texto": "July, eighteen ninety-seven. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle. The plan was to drift across the North Pole, and come down somewhere on the other side of the world.",
+   "pausa": 0.8,
+   "lineas": [
+    1,
+    2
+   ],
+   "frases": [
+    {
+     "id": "l01",
+     "texto": "July, eighteen ninety-seven. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "id": "l02",
+     "texto": "The plan was to drift across the North Pole, and come down somewhere on the other side of the world."
+    }
+   ]
+  }
+ ]
+}
