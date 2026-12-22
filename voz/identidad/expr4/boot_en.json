@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "tomas": 8,
+ "semilla": 4200,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.25,
+ "expr_tope": 6,
+ "bloques": [
+  {
+   "id": "ref",
+   "texto": "And you know what's strange about all this? The answer had been there from the start. No one had looked in the right place. And when someone finally did… everything began to fit.",
+   "pausa": 0
+  }
+ ],
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}
