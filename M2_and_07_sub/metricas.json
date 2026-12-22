@@ -1,0 +1,83 @@
+{
+ "guion": "M2_and_07_sub.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "sub01",
+   "texto": "If you enjoy stories that look into the unanswered questions of our history, you can subscribe to Obscurna. There are many more files still waiting to be opened.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.964,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.05,
+     "dur_s": 7.84,
+     "vocales_s": 6.25,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "If you enjoy stories that look into the unanswered questions of our history,  you can subscribe to Obskerna.  There are many more files still waiting to be opened."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.964,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 99,
+     "expr_st": 2.35,
+     "dur_s": 8.08,
+     "vocales_s": 6.06,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "If you enjoy stories that look into the unanswered questions of our history,  you can subscribe to Obskerna.  There are many more files still waiting to be opened."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.964,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 98,
+     "expr_st": 2.48,
+     "dur_s": 8.24,
+     "vocales_s": 5.95,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "If you enjoy stories that look into the unanswered questions of our history,  you can subscribe to Obskerna.  There are many more files still waiting to be opened."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 1.94,
+     "dur_s": 8.32,
+     "vocales_s": 5.89,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "If you enjoy stories that look into the unanswered questions of our history,  you can subscribe to Obscurna.  There are many more files still waiting to be opened."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 7.74,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.964,
+ "media_parecido_ref": 0.985,
+ "media_prob_idioma": 0.981,
+ "media_expr_st": 2.48,
+ "media_f0_hz": 98.0
+}

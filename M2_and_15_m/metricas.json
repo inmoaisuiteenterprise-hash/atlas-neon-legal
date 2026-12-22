@@ -1,0 +1,335 @@
+{
+ "guion": "M2_and_15_m.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m01",
+   "texto": "The film had spent thirty-three years between ice and water. A photography specialist at the Royal Institute of Technology in Stockholm, John Herts-berg, took on the job of developing it. There were about two hundred forty exposed frames. He managed to save ninety-three.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.604,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 3.31,
+     "dur_s": 14.64,
+     "vocales_s": 5.33,
+     "atasco": false,
+     "total": 2.747,
+     "transcripcion": "The film had spent 33 years between ice and water.  A photography specialist at the Royal Institute of Technology in Stockholm,  John Hertzberg, took on the job of developing it.  There were about 240 exposed frames.  He managed to save 93."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.604,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 92,
+     "expr_st": 3.13,
+     "dur_s": 15.52,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.71,
+     "transcripcion": "The film had spent 33 years between ice and water.  A photography specialist at the Royal Institute of Technology in Stockholm,  John Hertzberg took on the job of developing it.  There were about 240 exposed frames.  He managed to save 93."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.604,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.55,
+     "dur_s": 14.72,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 2.589,
+     "transcripcion": "The film had spent 33 years between ice and water.  A photography specialist at the Royal Institute of Technology in Stockholm,  John Hertzberg took on the job of developing it.  There were about 240 exposed frames. He managed to save 93."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.604,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.16,
+     "dur_s": 15.52,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.521,
+     "transcripcion": "The film had spent 33 years between ice and water a  Photography specialist at the Royal Institute of Technology in Stockholm John Hertzberg took on the job of developing it  There were about 240 exposed frames. He managed to save 93"
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "texto": "The grounded balloon on the ice. The tents. The sledges. A hunted bear. And three men, tiny, in a white desert. Messages from a photographer who was no longer there.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 106,
+     "expr_st": 2.99,
+     "dur_s": 11.28,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 3.076,
+     "transcripcion": "The grounded balloon on the ice, the tents, the sledges, a hunted bear, and three men, tiny, in a white desert.  Messages from a photographer who was no longer there."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.77,
+     "dur_s": 10.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "The grounded balloon on the ice, the tents, the sledges, a hunted bear, and three men, tiny in a white desert.  Messages from a photographer who was no longer there."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 2.23,
+     "dur_s": 9.76,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "The grounded balloon on the ice, the tents, the sledges, a hunted bear, and three men tiny in a white desert,  messages from a photographer who was no longer there."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.967,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.16,
+     "dur_s": 13.92,
+     "vocales_s": 3.23,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "the grounded balloon on the ice, the tents, the sledges, a hunted bear, and three men,  tiny, in a white desert, messages from a photographer who is no longer there."
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "texto": "Together, the diaries, Frenkel's weather journal, the position fixes and those photographs made it possible to rebuild the expedition almost day by day.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.52,
+     "dur_s": 9.04,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "Together, the diaries, Frankel's Weather Journal, the position fixes and those photographs  made it possible to rebuild the expedition almost day by day."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.0,
+     "dur_s": 9.04,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Together, the Diaries, Frankl's Weather Journal.  The position fixes and those photographs made it possible to rebuild the expedition almost  day by day."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.83,
+     "dur_s": 9.44,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.997,
+     "transcripcion": "Together, the Diaries, Frankel's Weather Journal, the position fixes and those photographs  made it possible to rebuild the expedition almost day by day."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 2.02,
+     "dur_s": 9.28,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "Together, the Diaries-Frankles Weather Journal, the position fixes, and those photographs  made it possible to rebuild the expedition almost day by day."
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "texto": "On October fifth, nineteen thirty, the three men were brought home to Stockholm. It was one of the largest days of national mourning Sweden had ever seen. But before that, a decision was made that researchers still regret.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.921,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.55,
+     "dur_s": 13.04,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "On October 5th, 1930, the three men were brought home to Stockholm.  It was one of the largest days of national mourning Sweden had ever seen.  But before that, a decision was made that researchers still regret."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 2.45,
+     "dur_s": 11.68,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "On October 5th, 1930, the three men were brought home to Stockholm.  It was one of the largest days of national morning Sweden had ever seen.  But before that, a decision was made that researchers still regret."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.921,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 93,
+     "expr_st": 2.19,
+     "dur_s": 12.48,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "On October 5th, 1930, the three men were brought home to Stockholm.  It was one of the largest days of national mourning Sweden had ever seen.  But before that, a decision was made that researchers still regret."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.921,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.08,
+     "dur_s": 13.84,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 3.02,
+     "transcripcion": "On October 5th, 1930, the three men were brought home to Stockholm.  It was one of the largest days of national mourning Sweden had ever seen.  But before that, a decision was made that researchers still regret."
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "texto": "The remains were cremated. Without a thorough examination. Without keeping samples. And with them went the evidence that might have answered the last question.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 2.33,
+     "dur_s": 8.56,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "the remains were cremated without a thorough examination, without keeping samples,  and with them went the evidence that might have answered the last question."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 92,
+     "expr_st": 2.32,
+     "dur_s": 8.48,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "the remains were cremated, without a thorough examination, without keeping samples,  and with them went the evidence that might have answered the last question."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 3.22,
+     "dur_s": 7.92,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 3.121,
+     "transcripcion": "The remains were cremated, without a thorough examination, without keeping samples,  and with them went the evidence that might have answered the last question."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 98,
+     "expr_st": 1.58,
+     "dur_s": 8.24,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.799,
+     "transcripcion": "The remains were cremated, without a thorough examination, without keeping samples,  and with them went the evidence that might have answered the last question."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 58.3,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.896,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.086,
+ "media_f0_hz": 102.8
+}

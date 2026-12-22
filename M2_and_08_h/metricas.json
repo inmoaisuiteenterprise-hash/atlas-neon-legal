@@ -1,0 +1,272 @@
+{
+ "guion": "M2_and_08_h.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h01",
+   "texto": "What happened next, we only know from the diaries found in nineteen thirty. They give us times, positions, and short observations. The path drawn between those points is a reconstruction. For the first ten and a half hours, the balloon flew free.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.929,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.57,
+     "dur_s": 12.48,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "What happened next, we only know from the diaries found in 1930.  They give us times, positions and short observations.  The path drawn between those points is a reconstruction.  For the first 10 and a half hours, the balloon flew free."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.952,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 2.05,
+     "dur_s": 14.0,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "What happened next? We only know from the diaries found in 1930.  They give us times, positions, and short observations.  The path drawn between those points is a reconstruction.  For the first ten and a half hours, the balloon flew free."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.952,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 97,
+     "expr_st": 1.75,
+     "dur_s": 14.08,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.784,
+     "transcripcion": "What happened next we only know from the diaries found in 1930 they give us times  positions and short observations  The path drawn between those points is a reconstruction for the first ten and a half hours the balloon flew free"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.929,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 91,
+     "expr_st": 2.63,
+     "dur_s": 14.08,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "What happened next, we only know from the diaries found in 1930.  They give us times, positions, and short observations.  The path drawn between those points is a reconstruction.  For the first 10 and a half hours, the balloon flew free."
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "Then fog and drizzle began to settle on the envelope and freeze. The balloon grew heavier. It flew lower and lower. To stay up, they threw out sand, and then some of the equipment they had brought for the journey.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.0,
+     "dur_s": 10.96,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Then fog and drizzle began to settle on the envelope and freeze.  The balloon grew heavier. It flew lower and lower.  To stay up they threw out sand and then some of the equipment they had brought for the journey."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 2.85,
+     "dur_s": 10.64,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 3.051,
+     "transcripcion": "Then fog and drizzle began to settle on the envelope and freeze.  The balloon grew heavier.  It flew lower and lower to stay up, they threw out sand, and then some of the equipment they  had brought for the journey."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 97,
+     "expr_st": 1.97,
+     "dur_s": 11.84,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "Then fog and drizzle began to settle on the envelope and freeze.  The balloon grew heavier. It flew lower and lower.  To stay up, they threw out sand and then some of the equipment they had brought for the journey."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.3,
+     "dur_s": 11.68,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "Then fog and drizzle began to settle on the envelope and freeze.  The balloon grew heavier, it flew lower and lower.  To stay up they threw out sand and then some of the equipment they had brought for the journey."
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "For about forty more hours, the basket kept striking the pack ice, again and again. Until, on July fourteenth, after a little over two days in the air, the Eagle came down on the ice for good.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.946,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.0,
+     "dur_s": 13.2,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "For about 40 more hours, the basket kept striking the pack ice, again and again, until, on July 14th,  after a little over two days in the air, the eagle came down on the ice for good."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.946,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.85,
+     "dur_s": 10.56,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.989,
+     "transcripcion": "For about 40 more hours, the basket kept striking the pack ice, again and again, until, on July 14th,  after a little over two days in the air, the eagle came down on the ice for good."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.946,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.99,
+     "dur_s": 10.56,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 3.02,
+     "transcripcion": "For about 40 more hours, the basket kept striking the pack ice again and again, until, on July 14th,  after a little over two days in the air, the eagle came down on the ice for good."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.946,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.63,
+     "dur_s": 11.44,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.953,
+     "transcripcion": "For about 40 more hours, the basket kept striking the pack ice, again and again, until, on July 14th,  after a little over two days in the air, the eagle came down on the ice for good."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "Eighty-two degrees, fifty-six minutes north. Hundreds of kilometers from any inhabited land. Strindberg took out his camera and photographed the grounded balloon. That picture would take thirty-three years to see the light.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.8,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 1.81,
+     "dur_s": 12.48,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.645,
+     "transcripcion": "82 degrees, 56 minutes north, hundreds of kilometers from any inhabited land.  Streinberg took out his camera and photographed the grounded balloon.  That picture would take 33 years to see the light."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.8,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 107,
+     "expr_st": 2.92,
+     "dur_s": 14.4,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "82 degrees, 56 minutes north, hundreds of kilometers from any inhabited land.  Streindberg took out his camera and photographed the grounded balloon.  That picture would take 33 years to see the light."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.8,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 91,
+     "expr_st": 2.49,
+     "dur_s": 11.84,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.775,
+     "transcripcion": "82 degrees, 56 minutes north, hundreds of kilometers from any inhabited land.  Streinberg took out his camera and photographed the grounded balloon.  That picture would take 33 years to see the light."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.8,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.43,
+     "dur_s": 11.52,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "82 degrees, 56 minutes north, hundreds of kilometers from any inhabited land.  Steinberg took out his camera and photographed the grounded balloon.  That picture would take 33 years to see the light."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 51.09,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.919,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 2.848,
+ "media_f0_hz": 98.75
+}

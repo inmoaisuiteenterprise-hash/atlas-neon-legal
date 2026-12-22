@@ -1,0 +1,335 @@
+{
+ "guion": "M2_and_05_f.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "f01",
+   "texto": "July eleventh, eighteen ninety-seven. Danes Island. This time, the wind is blowing toward the north. The front wall of the hangar comes down. Ahn-dray, Strindberg and Frenkel climb into the basket.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.758,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.24,
+     "dur_s": 11.44,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.689,
+     "transcripcion": "July 11th, 1897, Danes Island, this time the wind is blowing toward the north.  The front wall of the hangar comes down.  Andre, Streinberg and Frankel climb into the basket."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.758,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.32,
+     "dur_s": 11.52,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.698,
+     "transcripcion": "July 11th, 1897, Danes Island.  This time, the wind is blowing toward the north.  The front wall of the hangar comes down.  Andre Strenberg and Frankel climb into the basket."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.788,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.28,
+     "dur_s": 11.6,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.725,
+     "transcripcion": "July 11th, 1897, Danes Island, this time the wind is blowing toward the north.  The front wall of the hangar comes down.  Andre, Strindberg and Frankel climb into the basket."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.758,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 93,
+     "expr_st": 2.54,
+     "dur_s": 12.48,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "July 11th, 1897, Danes Island.  This time, the wind is blowing toward the north.  The front wall of the hangar comes down.  Andre, Strenberg and Frankel climb into the basket."
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "At one forty-six in the afternoon, Ahn-dray gives the order: “Cut away everywhere!” The ropes are released. And the Eagle rises over the water of the bay. But just a few minutes later, something goes wrong.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.868,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 106,
+     "expr_st": 3.78,
+     "dur_s": 11.44,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 3.098,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order,  cut away everywhere, the ropes are released,  and the eagle rises over the water of the bay,  but just a few minutes later, something goes wrong."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.868,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.62,
+     "dur_s": 12.16,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order,  cut away everywhere, the ropes are released,  and the eagle rises over the water of the bay.  But just a few minutes later, something goes wrong."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.868,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.55,
+     "dur_s": 13.44,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "At 1.46 in the afternoon, André gives the order, cut away everywhere.  The ropes are released, and the eagle rises over the water of the bay.  But just a few minutes later, something goes wrong."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.868,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.6,
+     "dur_s": 11.6,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "At 1.46 in the afternoon, André gives the order,  cut away everywhere, the ropes are released, and the eagle rises over the water of the bay,  but just a few minutes later, something goes wrong."
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "The balloon dips and the basket touches the sea. The drag ropes, the ones meant to steer it, twist… and come loose. To keep from going under, they throw ballast overboard. Within minutes they lose about five hundred thirty kilos of rope and two hundred ten of sand.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.875,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 2.03,
+     "dur_s": 15.36,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "the balloon dips and the basket touches the sea, the drag ropes, the ones meant to steer it,  twist and come loose. To keep from going under, they throw ballast overboard.  Within minutes, they lose about 530 kilos of rope and 210 of sand."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.875,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 1.86,
+     "dur_s": 15.12,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.728,
+     "transcripcion": "The balloon dips and the basket touches the sea, the drag ropes, the ones meant to steer it, twist, and come loose.  To keep from going under, they throw ballast overboard.  Within minutes they lose about 530 kilos of rope and 210 of sand."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.875,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.13,
+     "dur_s": 13.92,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.778,
+     "transcripcion": "The balloon dips and the basket touches the sea.  The drag ropes, the ones meant to steer it, twist and come loose, to keep from going under.  They throw ballast overboard.  Within minutes, they lose about 530 kilos of rope and 210 of sand."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.875,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 2.26,
+     "dur_s": 15.6,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "The balloon dips and the basket touches the sea.  The drag ropes, the ones meant to steer it, twist and come loose.  To keep from going under, they throw ballast overboard.  Within minutes they lose about 530 kilos of rope and 210 of sand."
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "The balloon climbs far higher than planned. The steering system is gone before the journey has really begun. From the shore, the people left behind watched it drift away to the northeast, smaller and smaller…",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 100,
+     "expr_st": 2.18,
+     "dur_s": 11.36,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "The balloon climbs far higher than planned. The steering system is gone before the journey has  really begun. From the shore, the people left behind watched it drift away to the northeast, smaller and smaller."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.58,
+     "dur_s": 11.28,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "The balloon climbs far higher than planned.  The steering system is gone before the journey has really begun.  From the shore, the people left behind watched it drift away to the northeast.  Smaller and smaller."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 89,
+     "expr_st": 3.07,
+     "dur_s": 11.6,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 3.092,
+     "transcripcion": "The balloon climbs far higher than planned.  The steering system is gone before the journey has really begun.  From the shore, the people left behind watched it drift away to the northeast, smaller and smaller."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 90,
+     "expr_st": 2.82,
+     "dur_s": 11.12,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 3.043,
+     "transcripcion": "The balloon climbs far higher than planned. The steering system is gone before the journey has  really begun. From the shore, the people left behind watched it drift away to the northeast,  smaller and smaller."
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "until it disappeared over the horizon. It was the last time anyone saw them.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.93,
+     "dur_s": 4.32,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 3.062,
+     "transcripcion": "until it disappeared over the horizon. It was the last time anyone saw them."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.0,
+     "dur_s": 4.32,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "Until it disappeared over the horizon. It was the last time anyone saw them"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 102,
+     "expr_st": 2.43,
+     "dur_s": 4.64,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.967,
+     "transcripcion": "until it disappeared over the horizon. It was the last time anyone saw them."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 1.93,
+     "dur_s": 4.32,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "until it disappeared over the horizon. It was the last time anyone saw them."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 56.22,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.9,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.916,
+ "media_f0_hz": 96.2
+}

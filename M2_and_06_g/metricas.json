@@ -1,0 +1,146 @@
+{
+ "guion": "M2_and_06_g.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "g01",
+   "texto": "During the flight, Ahn-dray dropped buoys with messages. Only two have ever been recovered. They also released carrier pigeons. A Norwegian sealing ship shot one that had landed in its rigging. It carried a note dated July thirteenth, twelve thirty. Eighty-two degrees north. “All well on board.”",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.816,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.36,
+     "dur_s": 17.76,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.766,
+     "transcripcion": "During the flight, Andre dropped boys with messages.  Only two have ever been recovered.  They also released carrier pigeons.  A Norwegian ceiling ship shot one that had landed in its rigging.  It carried a note dated July 13, 1230, 82 degrees north, all well on board."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.837,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.27,
+     "dur_s": 18.96,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.768,
+     "transcripcion": "During the flight Andre dropped buoys with messages only two have ever been recovered  They also released carrier pigeons a Norwegian ceiling ship shot one that had landed in its rigging  It carried a note dated July 13th 12 30  82 degrees north all well on board"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.837,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 1.99,
+     "dur_s": 17.6,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.715,
+     "transcripcion": "During the flight, André dropped buoys with messages.  Only two have ever been recovered.  They also released carrier pigeons,  a Norwegian ceiling ship shot one that had landed in its rigging.  It carried a note dated July 13th, 1230, 82 degrees north, all well on board."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.837,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 96,
+     "expr_st": 2.48,
+     "dur_s": 18.72,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "During the flight Andre dropped buoys with messages only two have ever been recovered  They also released carrier pigeons a Norwegian ceiling ship shot one that had landed in its rigging  It carried a note dated July 13th 12 30 82 degrees north all well on board"
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "texto": "It said nothing about the lost ropes. It was the last message anyone received from them for thirty-three years.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.9,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 109,
+     "expr_st": 2.77,
+     "dur_s": 5.52,
+     "vocales_s": 5.43,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "It said nothing about the lost ropes.  It was the last message anyone received from them for 33 years."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.9,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 2.0,
+     "dur_s": 6.64,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.777,
+     "transcripcion": "It said nothing about the lost ropes.  It was the last message anyone received from them for 33 years."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 110,
+     "expr_st": 2.61,
+     "dur_s": 6.64,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "It said nothing about the lost ropes.  It was the last message anyone received from them for 33 years."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.9,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.19,
+     "dur_s": 6.4,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "It said nothing about the lost ropes.  It was the last message anyone received from them for 33 years."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.9,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 24.32,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.869,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.625,
+ "media_f0_hz": 102.5
+}

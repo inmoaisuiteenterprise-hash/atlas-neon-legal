@@ -1,0 +1,272 @@
+{
+ "guion": "M2_and_14_l.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "l01",
+   "texto": "In the summer of nineteen thirty, a small Norwegian sealing ship, the Brat-vog, was carrying a scientific expedition led by the geologist Gunnar Horn. That summer, the ice around White Island had opened up. Something that rarely happens.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.872,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.977,
+     "f0_hz": 91,
+     "expr_st": 2.25,
+     "dur_s": 13.52,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "In the summer of 1930, a small Norwegian ceiling ship, the Bratvog was carrying a scientific expedition led by the geologist Gunnar Horn.  That summer, the ice around White Island had opened up, something that rarely happens."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.872,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 2.15,
+     "dur_s": 13.44,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.783,
+     "transcripcion": "In the summer of 1930, a small Norwegian ceiling ship, the Bratvog, was carrying a scientific  expedition led by the geologist Gunnar Horn.  That summer, the ice around White Island had opened up, something that rarely happens."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.872,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 92,
+     "expr_st": 2.19,
+     "dur_s": 13.92,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.786,
+     "transcripcion": "In the summer of 1930, a small Norwegian ceiling ship, the Bratvog, was carrying a scientific  expedition led by the geologist Gunnar Horn. That summer, the ice around White Island had opened  up. Something that rarely happens."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.872,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.07,
+     "dur_s": 13.04,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "In the summer of 1930, a small Norwegian ceiling ship, the Bradfog,  was carrying a scientific expedition led by the geologist Gunnar Horn.  That summer, the ice around White Island had opened up, something that rarely happens."
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "texto": "While hunting on the island, two of the sailors, Olav Salen and Karl Toos-vik, spotted the boat in the snow. Next to it lay Ahn-dray's diary and his remains. And in the cleft in the rocks, Strindberg.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.821,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 90,
+     "expr_st": 2.83,
+     "dur_s": 12.4,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "While hunting on the island, two of the sailors, Olof Selin and Carl Tuusvik, spotted the boat in the snow.  Next to it lay Andres' diary and his remains, and in the cleft in the rocks, Strindberg."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.595,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 89,
+     "expr_st": 3.06,
+     "dur_s": 13.04,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.69,
+     "transcripcion": "While hunting on the island, two of the sailors, Olaf Seylin and Carl Tusvick,  spotted the boat in the snow. Next to it lay Andres' diary and his remains,  and in the cleft in the rocks, Strenberg."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.595,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 87,
+     "expr_st": 2.94,
+     "dur_s": 11.6,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.662,
+     "transcripcion": "While hunting on the island, two of the sailors, Olaf Selen and Carl Tusvik, spotted the  boat in the snow.  Next to it lay Andre's diary and his remains, and in the cleft in the rocks, Strenberg."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.821,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.21,
+     "dur_s": 12.32,
+     "vocales_s": 3.98,
+     "atasco": false,
+     "total": 2.748,
+     "transcripcion": "While hunting on the island, two of the sailors, Olaf Selen and Carl Tusvik, spotted the  boat in the snow.  Next to it lay Andres' diary and his remains, and in the cleft in the rocks, Strindberg."
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "texto": "Horn's party built a cairn on the hill and left a note recording what they had found. The Swedish newspaper Dah-gens Nee-heter chartered another ship, the Ees-byurn, carrying the journalist Knut Stoobendorf.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.6,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 92,
+     "expr_st": 2.93,
+     "dur_s": 10.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.661,
+     "transcripcion": "Horn's party built a cairn on the hill and left a note recording what they had found.  The Swedish newspaper Dagens Nyheter chartered another ship, the Ease Byron, carrying the journalist Knut Stubendorf."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.6,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.71,
+     "dur_s": 10.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.619,
+     "transcripcion": "Horn's party built a cairn on the hill and left a note recording what they had found.  The Swedish newspaper, Dag Gen's knee-header, chartered another ship,  the Ease Byron carrying the journalist Knut Stubendorf."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.6,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 102,
+     "expr_st": 2.73,
+     "dur_s": 12.16,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.624,
+     "transcripcion": "Horn's party built a cairn on the hill and left a note recording what they had found  The Swedish newspaper dog ends knee header chartered another ship the ease Byron carrying the journalist Knut Stubendorf"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.6,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 101,
+     "expr_st": 3.25,
+     "dur_s": 10.32,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.726,
+     "transcripcion": "Horn's party built a cairn on the hill and left a note recording what they had found.  The Swedish newspaper Dagens Nyheder chartered another ship, the Isbajern, carrying the journalist Knut Stubendorf."
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "texto": "On September fifth they landed. They found Frenkel. And the metal box with Strindberg's rolls of film, his notebook and his maps.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.818,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 1.82,
+     "dur_s": 7.84,
+     "vocales_s": 3.83,
+     "atasco": false,
+     "total": 2.667,
+     "transcripcion": "On September 5th they landed, they found Frankel  in the metal box with Strinberg's rolls of film, his notebook, and his maps."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.818,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 1.88,
+     "dur_s": 7.52,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 2.678,
+     "transcripcion": "On September 5th they landed, they found Frankel and the metal box with Strinberg's roles of film, his notebook and his maps."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.818,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 1.82,
+     "dur_s": 7.92,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 2.664,
+     "transcripcion": "On September 5th, they landed. They found Frankel and the metal box with  Strinberg's roles of film, his notebook and his maps."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.818,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 1.77,
+     "dur_s": 8.0,
+     "vocales_s": 3.75,
+     "atasco": false,
+     "total": 2.658,
+     "transcripcion": "On September 5th, they landed. They found Frankel and the metal box with Strinberg's roles of film, his notebook and his maps."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 0.9,
+  "duracion_s": 44.61,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.778,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 2.553,
+ "media_f0_hz": 94.25
+}

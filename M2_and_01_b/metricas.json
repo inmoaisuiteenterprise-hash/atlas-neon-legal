@@ -1,0 +1,335 @@
+{
+ "guion": "M2_and_01_b.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "b01",
+   "texto": "To understand this story, we have to go back to the end of the nineteenth century. Back then, the whole world was obsessed with one thing: reaching the North Pole.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.967,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.4,
+     "dur_s": 7.84,
+     "vocales_s": 5.61,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "To understand this story, we have to go back to the end of the 19th century.  Back then, the whole world was obsessed with one thing, reaching the North Pole."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.967,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.72,
+     "dur_s": 9.04,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "To understand this story, we have to go back to the end of the 19th century.  Back then, the whole world was obsessed with one thing, reaching the North Pole."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.967,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 1.91,
+     "dur_s": 8.32,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "To understand this story, we have to go back to the end of the 19th century.  Back then, the whole world was obsessed with one thing, reaching the North Pole."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.967,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 95,
+     "expr_st": 1.71,
+     "dur_s": 9.68,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.792,
+     "transcripcion": "To understand this story, we have to go back to the end of the 19th century.  Back then, the whole world was obsessed with one thing, reaching the North Pole."
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "The Norwegian Fridtjof Nansen had even let his ship, the Fram, freeze in on purpose, so the ice would carry it north. In eighteen ninety-five, Nansen and his companion Hjalmar Johansen left the ship and reached eighty-six degrees north. No one had ever been that far.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.875,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 1.93,
+     "dur_s": 16.0,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.743,
+     "transcripcion": "The Norwegian Fritjof Nansen had even let his ship, the Fram, freeze in on purpose, so the ice would carry it north.  In 1895, Nansen and his companion, Hjalmar Johansen, left the ship and reached 86 degrees north.  No one had ever been that far."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.854,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 2.18,
+     "dur_s": 15.44,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "The Norwegian Fritschof Nansen had even let his ship, the Fram, freeze in on purpose so the ice would carry it north.  In 1895, Nansen and his companion, Helmar Johansen, left the ship and reached 86 degrees north. No one had ever been that far."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.854,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 91,
+     "expr_st": 2.08,
+     "dur_s": 14.4,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.75,
+     "transcripcion": "The Norwegian Fritschof Nansen had even let his ship the Fram, freeze in on purpose, so the ice would carry it north.  In 1895, Nansen and his companion Hjalmar Johansson left the ship and reached 86 degrees north. No one had ever been that far."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.833,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 2.33,
+     "dur_s": 14.56,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.777,
+     "transcripcion": "The Norwegian fritchow of Nansen had even let his ship, the Fram, freeze in on purpose,  so the ice would carry it north.  In 1895, Nansen and his companion, Halmar Johansson, left the ship and reached 86 degrees north.  No one had ever been that far."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "texto": "But the Pole itself was still out of reach. And for Sweden, it was also a matter of national pride. In Stockholm, an engineer at the patent office believed everyone was going about it the wrong way.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.21,
+     "dur_s": 10.8,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 3.12,
+     "transcripcion": "but the pole itself was still out of reach.  And for Sweden, it was also a matter of national pride.  In Stockholm, an engineer at the patent office  believed everyone was going about it the wrong way."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 2.92,
+     "dur_s": 10.64,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 3.061,
+     "transcripcion": "but the pole itself was still out of reach, and for Sweden it was also a matter of national pride.  In Stockholm, an engineer at the patent office believed everyone was going about it the wrong way."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 93,
+     "expr_st": 2.13,
+     "dur_s": 10.88,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "But the poll itself was still out of reach, and for Sweden, it was also a matter of national pride.  In Stockholm, an engineer at the patent office believed everyone was going about it the wrong way."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.89,
+     "dur_s": 11.76,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 3.06,
+     "transcripcion": "But the pole itself was still out of reach.  And for Sweden, it was also a matter of national pride.  In Stockholm, an engineer at the patent office believed everyone was going about it the wrong way."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "texto": "His name was Salomon August Ahn-dray. He was born in eighteen fifty-four in Grenna, a small town in Sweden, the son of a pharmacist. Ahn-dray was no inexperienced adventurer. From eighteen eighty-two to eighteen eighty-three, he spent an entire winter on Spitsbergen, in the Svalbard archipelago.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.706,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 107,
+     "expr_st": 2.83,
+     "dur_s": 18.48,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.755,
+     "transcripcion": "His name was Salomon August André.  He was born in 1854 in Grena, a small town in Sweden,  the son of a pharmacist.  André was no inexperienced adventurer.  From 1882 to 1883, he spent an entire winter on Spitzbergen  in the Svalbard Archipelago."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.706,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.57,
+     "dur_s": 17.76,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.699,
+     "transcripcion": "His name was Salomon August André. He was born in 1854 in Grena, a small town in Sweden, the son of a pharmacist.  André was no inexperienced adventurer. From 1882 to 1883, he spent an entire winter on Spitzbergen in the Svalbard Archipelago."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.706,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 2.81,
+     "dur_s": 16.88,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "His name was Salomon August André, he was born in 1854 in Grena, a small town in Sweden,  the son of a pharmacist. André was no inexperienced adventurer. From 1882 to 1883,  he spent an entire winter on Spitzbergen in the Svalbard archipelago."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.706,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.17,
+     "dur_s": 17.12,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "His name was Salomon August André.  He was born in 1854 in Grena, a small town in Sweden.  The son of a pharmacist, André was no inexperienced adventurer.  From 1882 to 1883, he spent an entire winter on Spitzbergen in the Svalbard archipelago."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "texto": "He was part of a Swedish scientific station for the first International Polar Year, led by the meteorologist Nils Ek-holm. Remember that name, Ek-holm. Because years later, he would warn that the numbers didn't add up.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.895,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 2.74,
+     "dur_s": 12.0,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "He was part of a Swedish scientific station for the first international polar year,  led by the meteorologist Nils Ekholm.  Remember that name, Ekholm.  Because years later, he would warn that the numbers didn't add up."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 92,
+     "expr_st": 2.72,
+     "dur_s": 12.16,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "He was part of a Swedish scientific station for the first international polar year,  led by the meteorologist Nils Ekholm.  Remember that name, Ekholm.  Because years later, he would warn that the numbers didn't add up."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.895,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 102,
+     "expr_st": 2.56,
+     "dur_s": 12.56,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "He was part of a Swedish scientific station for the first international polar year led by the meteorologist Nils Ekholm  Remember that name Ekholm because years later. He would warn that the numbers didn't add up"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.895,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.9,
+     "dur_s": 11.44,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "He was part of a Swedish scientific station for the first international polar year,  led by the meteorologist Nils Ekholm.  Remember that name? Ekholm.  Because years later, he would warn that the numbers didn't add up."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.7,
+  "duracion_s": 64.21,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.88,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.866,
+ "media_f0_hz": 97.6
+}

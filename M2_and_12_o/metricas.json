@@ -1,0 +1,209 @@
+{
+ "guion": "M2_and_12_o.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "o01",
+   "texto": "In twenty fourteen, the Swedish researcher Bea Oos-ma published a book after more than a decade studying the case. She examined what survives of Strindberg's clothing, and found tears that, in her view, are consistent with an encounter with a polar bear.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.86,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.29,
+     "dur_s": 13.36,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.795,
+     "transcripcion": "In 2014, the Swedish researcher Bio Usma published a book after more than a decade studying the case.  She examined what survives of Strenberg's clothing and found tears that, in her view, are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.86,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 93,
+     "expr_st": 2.47,
+     "dur_s": 13.44,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "In 2014, the Swedish researcher B.A. Usma published a book after more than a decade studying the case.  She examined what survives of Strenberg's clothing and found tears that, in her view, are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.86,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.11,
+     "dur_s": 12.72,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "In 2014, the Swedish researcher Bio Usma published a book after more than a decade studying the case.  She examined what survives of Strenberg's clothing and found tears that, in her view, are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.86,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 107,
+     "expr_st": 3.14,
+     "dur_s": 14.48,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "In 2014, the Swedish researcher Bayo Osma published a book after more than a decade studying the case.  She examined what survives of Strenberg's clothing and found tears that, in her view, are consistent with an encounter with a polar bear."
+    }
+   ]
+  },
+  {
+   "id": "o02",
+   "texto": "In her hypothesis, that encounter came first. Frenkel died inside the tent. And Ahn-dray was the last one left, alone. No theory has ever been proven. Each one explains part of what was found. None of them explains everything.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.925,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 93,
+     "expr_st": 2.28,
+     "dur_s": 14.56,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "In her hypothesis that encounter came first,  Frankel died inside the tent,  and Andre was the last one left, alone.  No theory has ever been proven.  Each one explains part of what was found.  None of them explains everything."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.925,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.56,
+     "dur_s": 14.64,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "In her hypothesis, that encounter came first.  Frankel died inside the tent, and André was the last one left, alone.  No theory has ever been proven. Each one explains part of what was found.  None of them explains everything."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.925,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.12,
+     "dur_s": 14.32,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 3.032,
+     "transcripcion": "In her hypothesis, that encounter came first.  Frankel died inside the tent, and Andre was the last one left alone.  No theory has ever been proven.  Each one explains part of what was found.  None of them explains everything."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.925,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 2.73,
+     "dur_s": 12.64,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "In her hypothesis that encounter came first,  Frankel died inside the tent,  and Andre was the last one left, alone.  No theory has ever been proven.  Each one explains part of what was found.  None of them explains everything."
+    }
+   ]
+  },
+  {
+   "id": "o03",
+   "texto": "And as we'll see, the best evidence was lost a long time ago.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 91,
+     "expr_st": 3.43,
+     "dur_s": 4.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 3.161,
+     "transcripcion": "And as we'll see, the best evidence was lost a long time ago."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 4.02,
+     "dur_s": 3.84,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.285,
+     "transcripcion": "And as we'll see, the best evidence was lost a long time ago."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.3,
+     "dur_s": 4.16,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "And as we'll see, the best evidence was lost a long time ago."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.71,
+     "dur_s": 3.2,
+     "vocales_s": 5.62,
+     "atasco": false,
+     "total": 3.013,
+     "transcripcion": "And as we'll see, the best evidence was lost a long time ago."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.5,
+  "ganancia_global_db": -1.0,
+  "duracion_s": 33.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.928,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.427,
+ "media_f0_hz": 101.0
+}

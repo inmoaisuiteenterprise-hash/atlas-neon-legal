@@ -1,0 +1,335 @@
+{
+ "guion": "M2_and_02_c.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c01",
+   "texto": "In eighteen ninety-three, Ahn-dray bought a balloon of his own. He named it Svay-ah. He made nine flights in it, taking off from Gothenburg or Stockholm, and covered about fifteen hundred kilometers in all. But on those flights he tested the idea that would define his life.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.82,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 96,
+     "expr_st": 2.93,
+     "dur_s": 13.84,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "In 1893, André bought a balloon of his own.  He named it Svea.  He made nine flights in it, taking off from Gothenburg or Stockholm  and covered about 1,500 kilometers in all.  But on those flights, he tested the idea that would define his life."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.82,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.04,
+     "dur_s": 14.4,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.706,
+     "transcripcion": "In 1893, Andre bought a balloon of his own.  He named it Svaya.  He made nine flights in it, taking off from Gothenburg or Stockholm, and covered about  1,500 kilometers in all.  But on those flights he tested the idea that would define his life."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.8,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 1.94,
+     "dur_s": 14.64,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.664,
+     "transcripcion": "In 1893, Andre bought a balloon of his own, he named it Sveya, he made nine flights in  it, taking off from Gothenburg or Stockholm, and covered about 1500 kilometers and all.  But on those flights he tested the idea that would define his life."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.82,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 95,
+     "expr_st": 2.6,
+     "dur_s": 15.12,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.82,
+     "transcripcion": "In 1893, André bought a balloon of his own.  He named it Svea.  He made nine flights in it, taking off from Gothenburg or Stockholm  and covered about 1,500 kilometers in all.  But on those flights, he tested the idea that would define his life."
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "Long, heavy ropes that hung from the balloon and dragged along the ground. They slowed it down, held it at a steadier height and, he claimed, let him steer it at an angle to the wind.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.66,
+     "dur_s": 10.08,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 3.004,
+     "transcripcion": "Long, heavy ropes that hung from the balloon and dragged along the ground.  They slowed it down, held it at a steadier height, and he claimed.  Let him steer it at an angle to the wind."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.55,
+     "dur_s": 9.76,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.991,
+     "transcripcion": "Long, heavy ropes that hung from the balloon and dragged along the ground, they slowed it down, held it at a steadier height, and he claimed, let him steer it at an angle to the wind."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 1.97,
+     "dur_s": 10.32,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "Long, heavy ropes that hung from the balloon and dragged along the ground,  they slowed it down, held it at a steadier height,  and he claimed, let him steer it at an angle to the wind."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 1.93,
+     "dur_s": 10.16,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.862,
+     "transcripcion": "Long, heavy ropes that hung from the balloon and dragged along the ground.  They slowed it down, held it at a steadier height, and he claimed,  let him steer it at an angle to the wind."
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "Ahn-dray went as far as saying that, with his ropes and a sail, Svay-ah behaved almost like an airship. Most experts, then and now, have doubted it. On February thirteenth, eighteen ninety-five, he presented his plan to the Royal Swedish Academy of Sciences.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.804,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 2.59,
+     "dur_s": 14.64,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "Andre went as far as saying that, with his ropes in a sail,  Svaja behaved almost like an airship.  Most experts then and now have doubted it.  On February 13th, 1895,  he presented his plan to the Royal Swedish Academy of Sciences."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.804,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.63,
+     "dur_s": 15.68,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.812,
+     "transcripcion": "André went as far as saying that, with his ropes in a sail, Svea behaved almost like an airship.  Most experts then and now have doubted it.  On February 13th, 1895, he presented his plan to the Royal Swedish Academy of Sciences."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.804,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.89,
+     "dur_s": 14.8,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Arndre went as far as saying that, with his ropes in a sail, Sveya behaved almost like an airship.  Most experts then and now have doubted it.  On February 13th, 1895, he presented his plan to the Royal Swedish Academy of Sciences."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.804,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 90,
+     "expr_st": 2.54,
+     "dur_s": 14.8,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "Andre went as far as saying that. With his ropes in a sail, Sveya behaved almost like an airship.  Most experts then and now have doubted it. On February 13th, 1895, he presented his plan to  the Royal Swedish Academy of Sciences."
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "If the ice won't let ships through, he argued… go over it. By balloon, from Svalbard. With a favorable wind, it would cross the Arctic to Russia or to Canada. And with some luck, pass right over the Pole.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 92,
+     "expr_st": 2.44,
+     "dur_s": 12.16,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.967,
+     "transcripcion": "If the ice won't let ships through, he argued go over it by balloon from Svalbard.  With a favorable wind, it would cross the Arctic to Russia or to Canada, and with some  luck pass right over the pole."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.98,
+     "dur_s": 12.48,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 3.073,
+     "transcripcion": "If the ice won't let ships through, he argued go over it by balloon from Svalbard.  With a favorable wind, it would cross the Arctic to Russia or to Canada,  and with some luck, pass right over the pole."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 95,
+     "expr_st": 2.51,
+     "dur_s": 11.04,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "If the ice won't let ships through, he argued go over it by balloon from Svalbard.  With a favorable wind, it would cross the Arctic to Russia or to Canada and with some luck pass right over the pole."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.975,
+     "f0_hz": 101,
+     "expr_st": 2.3,
+     "dur_s": 10.56,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "If the ice won't let ships through he argued go over it by balloon from Svalbard with a favorable wind  It would cross the Arctic to Russia or to Canada and with some luck pass right over the pole"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "The Academy backed a budget of one hundred thirty thousand eight hundred kronor. The money followed. King Oscar the Second contributed out of his own pocket. Alfred Nobel, the inventor of dynamite, supported the project too.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.75,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.79,
+     "dur_s": 12.56,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.79,
+     "transcripcion": "The Academy backed a budget of 130,800 kroner.  The money followed.  King Oscar II contributed out of his own pocket.  Alfred Nobel, the inventor of dynamite, supported the project too."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.778,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.7,
+     "dur_s": 14.08,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.799,
+     "transcripcion": "The Academy backed a budget of 130,800 Kronor. The money followed. King Oscar II contributed  out of his own pocket. Alfred Nobel, the inventor of dynamite, supported the project too."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.75,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 2.46,
+     "dur_s": 11.52,
+     "vocales_s": 5.73,
+     "atasco": false,
+     "total": 2.716,
+     "transcripcion": "The Academy backed a budget of 130,800 kroner. The money followed.  King Oscar II contributed out of his own pocket.  Alfred Nobel, the inventor of dynamite, supported the project too."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.778,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.6,
+     "dur_s": 12.48,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.779,
+     "transcripcion": "The Academy backed a budget of 130,800 kronor.  The money followed.  King Oscar II contributed out of his own pocket.  Alfred Nobel, the inventor of dynamite, supported the project, too."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 66.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.88,
+ "media_parecido_ref": 0.985,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 2.832,
+ "media_f0_hz": 95.6
+}

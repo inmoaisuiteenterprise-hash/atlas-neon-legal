@@ -1,0 +1,272 @@
+{
+ "guion": "M2_and_16_p.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "p01",
+   "texto": "There's one last part to this story. Anna Shar-lee-ay waited. For years. Eventually, she rebuilt her life. She married an Englishman, Gilbert Hawtrey, and moved abroad.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.857,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 91,
+     "expr_st": 2.29,
+     "dur_s": 11.36,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.801,
+     "transcripcion": "There's one last part to this story. Anna Charlier waited for years.  Eventually, she rebuilt her life.  She married an Englishman, Gilbert Hotry, and moved abroad."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.857,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 94,
+     "expr_st": 2.92,
+     "dur_s": 11.76,
+     "vocales_s": 3.83,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "There's one last part to this story, Anna Charlier waited for years.  Eventually, she rebuilt her life.  She married an Englishman, Gilbert Hotry, and moved abroad."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.857,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 2.31,
+     "dur_s": 12.16,
+     "vocales_s": 3.7,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "There's one last part to this story, Anna-Charlie I waited.  For years, eventually she rebuilt her life.  She married an Englishman, Gilbert Haughtry, and moved abroad."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.857,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 1.77,
+     "dur_s": 11.36,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.695,
+     "transcripcion": "There's one last part to this story. Anna Charlier waited for years.  Eventually, she rebuilt her life. She married an Englishman, Gilbert Hotry, and moved abroad."
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "texto": "When the expedition was found in nineteen thirty, she received the messages Nils had written to her on the ice. Thirty-three years late. Anna died in nineteen forty-nine. She had asked that her heart be laid to rest beside Nils Strindberg, in Stockholm. And so it was.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.857,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 94,
+     "expr_st": 2.41,
+     "dur_s": 14.64,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "when the expedition was found in 1930, she received the messages Nils had written to her on the ice.  33 years late, Anna died in 1949. She had asked that her heart be laid to rest beside Nils Strindberg  in Stockholm, and so it was."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.857,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 91,
+     "expr_st": 1.72,
+     "dur_s": 15.28,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.683,
+     "transcripcion": "When the expedition was found in 1930, she received the messages Nils had written to her on the ice, 33 years late.  Anna died in 1949.  She had asked that her heart be laid to rest beside Nils Strindberg in Stockholm.  And so it was."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.878,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 3.24,
+     "dur_s": 15.84,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 3.004,
+     "transcripcion": "When the expedition was found in 1930, she received the messages Nils had written to her on the ice.  Thirty-three years late, Anna died in 1949.  She had asked that her heart be laid to rest beside Nils Strenberg in Stockholm, and so it was."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.878,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.6,
+     "dur_s": 15.44,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 3.079,
+     "transcripcion": "When the expedition was found in 1930,  she received the messages Nils had written to her on the ice.  Thirty-three years late, Anna died in 1949.  She had asked that her heart be laid to rest beside Nils Streinberg in Stockholm, and so it was."
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "texto": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months. Onto a floe. Across a channel. All the way to an island no one ever meant to reach.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 92,
+     "expr_st": 2.18,
+     "dur_s": 10.32,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months,  onto a flow across a channel, all the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 109,
+     "expr_st": 2.97,
+     "dur_s": 11.2,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 3.046,
+     "transcripcion": "in a place like the Arctic. A decision made in a warm room in Stockholm can follow you for months,  onto a flow, across a channel, all the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.977,
+     "f0_hz": 94,
+     "expr_st": 2.69,
+     "dur_s": 11.92,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months  onto a flow across a channel, all the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 91,
+     "expr_st": 2.67,
+     "dur_s": 11.92,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you  for months, onto a flow, across a channel, all the way to an island no one ever meant  to reach."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "texto": "More than a century later, all we know is what the three of them chose to record. In waterlogged diaries. In a weather journal. And in photographs that took thirty-three years to develop. The rest was taken by the ice.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.951,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 87,
+     "expr_st": 1.77,
+     "dur_s": 11.92,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.782,
+     "transcripcion": "More than a century later, all we know is what the three of them chose to record  in waterlogged diaries, in a weather journal, and in photographs that took 33 years to develop.  The rest was taken by the ice."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.951,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.14,
+     "dur_s": 12.64,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "More than a century later, all we know is what the three of them chose to record in waterlogged diaries, in a weather journal.  And in photographs that took 33 years to develop, the rest was taken by the ice."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.951,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.26,
+     "dur_s": 12.72,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "More than a century later, all we know is what the three of them chose to record  in waterlogged diaries, in a weather journal,  and in photographs that took 33 years to develop.  The rest was taken by the ice."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.951,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.28,
+     "dur_s": 12.48,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 3.091,
+     "transcripcion": "More than a century later, all we know is what the three of them chose to record, in  waterlogged diaries, in a weather journal, and in photographs that took 33 years to develop.  The rest was taken by the ice."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 51.44,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.915,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.192,
+ "media_f0_hz": 99.25
+}

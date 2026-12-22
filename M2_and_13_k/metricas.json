@@ -1,0 +1,83 @@
+{
+ "guion": "M2_and_13_k.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "k01",
+   "texto": "In Sweden, the summer of eighteen ninety-seven passed without news. Then the autumn. Then the winter. For thirty-three years, the fate of the Eagle remained one of the great unanswered questions of the Arctic. And the answer came by chance.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.881,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.4,
+     "dur_s": 13.28,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.842,
+     "transcripcion": "In Sweden, the summer of 1897 passed without news.  Then the autumn, then the winter.  For 33 years, the fate of the eagle remained  one of the great unanswered questions of the Arctic,  and the answer came by chance."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.881,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 90,
+     "expr_st": 2.23,
+     "dur_s": 14.32,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.812,
+     "transcripcion": "In Sweden the summer of 1897 passed without news, then the autumn, then the winter.  For 33 years, the fate of the eagle remained one of the great unanswered questions of the Arctic,  and the answer came by chance."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.881,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.52,
+     "dur_s": 12.24,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "In Sweden the summer of 1897 passed without news, then the autumn, then the winter.  For 33 years, the fate of the eagle remained one of the great unanswered questions of the arctic,  and the answer came by chance."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.881,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 95,
+     "expr_st": 2.13,
+     "dur_s": 13.92,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.792,
+     "transcripcion": "In Sweden, the summer of 1897 passed without news, then the autumn, then the winter.  For 33 years, the fate of the eagle remained one of the great unanswered questions of the Arctic,  and the answer came by chance."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.1,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 11.89,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.881,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.985,
+ "media_expr_st": 2.52,
+ "media_f0_hz": 95.0
+}

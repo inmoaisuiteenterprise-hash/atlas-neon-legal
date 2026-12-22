@@ -1,0 +1,335 @@
+{
+ "guion": "M2_and_03_d.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d01",
+   "texto": "The balloon was ordered in Paris, from the workshop of Henri La-shahm-bruh. It was made of varnished silk, three layers thick, about twenty meters across. For the flight of eighteen ninety-seven it was enlarged to hold roughly four thousand eight hundred cubic meters of hydrogen.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.792,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.46,
+     "dur_s": 16.0,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.757,
+     "transcripcion": "The balloon was ordered in Paris from the workshop of Henri La Chambre.  It was made of varnished silk, three layers thick, about 20 meters across.  For the flight of 1897, it was enlarged to hold roughly 4,800 cubic meters of hydrogen."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.792,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 2.19,
+     "dur_s": 15.36,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.699,
+     "transcripcion": "The balloon was ordered in Paris from the workshop of Henri La Chambreux.  It was made of varnished silk, three layers thick, about 20 meters across.  For the flight of 1897, it was enlarged to hold roughly 4,800 cubic meters of hydrogen."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.792,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.91,
+     "dur_s": 16.24,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "The balloon was ordered in Paris from the workshop of Henri La Chambre.  It was made of varnished silk, three layers thick, about 20 meters across.  For the flight of 1897, it was enlarged to hold roughly 4,800 cubic meters of hydrogen."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.771,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.04,
+     "dur_s": 16.4,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.657,
+     "transcripcion": "The balloon was ordered in Paris from the workshop of Henri Leschamps-Broux.  It was made of varnished silk, three layers thick, about 20 meters across.  For the flight of 1897, it was enlarged to hold roughly 4,800 cubic meters of hydrogen."
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "The steering system was the heart of the whole idea. The heavy ropes would trail beneath the basket across the ice. Their friction would hold the balloon back, so it moved a little slower than the wind.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 3.13,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 3.103,
+     "transcripcion": "The steering system was the heart of the whole idea.  The heavy ropes would trail beneath the basket across the ice.  Their friction would hold the balloon back, so it moved a little slower than the wind."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.48,
+     "dur_s": 10.48,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "The steering system was the heart of the whole idea.  The heavy ropes would trail beneath the basket across the ice.  Their friction would hold the balloon back so it moved a little slower than the wind."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.13,
+     "dur_s": 10.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 3.102,
+     "transcripcion": "The steering system was the heart of the whole idea.  The heavy ropes would trail beneath the basket across the ice.  Their friction would hold the balloon back, so it moved a little slower than the wind."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.31,
+     "dur_s": 10.56,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "The steering system was the heart of the whole idea.  The heavy ropes would trail beneath the basket across the ice.  Their friction would hold the balloon back, so it moved a little slower than the wind."
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "And with the balloon moving slower than the air around it, a sail could catch that wind at an angle and push the course slightly to one side.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.68,
+     "dur_s": 7.68,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 3.015,
+     "transcripcion": "And with the balloon moving slower than the air around it,  a sail could catch that wind at an angle and push the course slightly to one side."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 95,
+     "expr_st": 2.28,
+     "dur_s": 6.8,
+     "vocales_s": 5.44,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "And with the balloon moving slower than the air around it,  a sail could catch that wind at an angle and push the course slightly to one side."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 3.15,
+     "dur_s": 7.2,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 3.106,
+     "transcripcion": "And with the balloon moving slower than the air around it,  a sail could catch that wind at an angle  and push the course slightly to one side."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 94,
+     "expr_st": 2.35,
+     "dur_s": 6.88,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "and with the balloon moving slower than the air around it,  a sail could catch that wind at an angle and push the course slightly to one side."
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "And then there was the gas. Hydrogen escapes through the smallest gaps: seams, stitching, the fabric itself. The seams were sealed with strips of fabric and varnish. But no envelope was ever perfectly tight.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.2,
+     "dur_s": 12.96,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "And then there was the gas.  Hydrogen escapes through the smallest gaps, seams, stitching, the fabric itself.  The seams were sealed with strips of fabric and varnish, but no envelope was ever perfectly tight."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.09,
+     "dur_s": 12.72,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "And then there was the gas. Hydrogen escapes through the smallest gaps, seams, stitching,  the fabric itself. The seams were sealed with strips of fabric and varnish,  but no envelope was ever perfectly tight."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.74,
+     "dur_s": 13.68,
+     "vocales_s": 3.87,
+     "atasco": false,
+     "total": 3.033,
+     "transcripcion": "and then there was the gas.  Hydrogen escapes through the smallest gaps,  seams, stitching,  the fabric itself.  The seams were sealed with strips of fabric and varnish,  but no envelope was ever perfectly tight."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 95,
+     "expr_st": 2.54,
+     "dur_s": 12.64,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "and then there was the gas.  Hydrogen escapes through the smallest gaps, seams, stitching, the fabric itself.  The seams were sealed with strips of fabric and varnish,  but no envelope was ever perfectly tight."
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "At first, the balloon was called “Luh Pole Nor.” Then it was renamed. Ur-nen. In English: the Eagle. The base was on Danes Island, in the northwest of Svalbard.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.867,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.973,
+     "f0_hz": 96,
+     "expr_st": 2.03,
+     "dur_s": 10.4,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.753,
+     "transcripcion": "At first the balloon was called Lu Pol Nor, then it was renamed Ernen in English, the Eagle.  The base was on Danes Island in the northwest of Svalbard."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.933,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.34,
+     "dur_s": 8.56,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "At first the balloon was called Lovepole Nor, then it was renamed Ur-Nen in English, The Eagle.  The base was on Danes Island in the northwest of Svalbard."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.967,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.94,
+     "dur_s": 11.6,
+     "vocales_s": 3.62,
+     "atasco": false,
+     "total": 3.036,
+     "transcripcion": "At first, the balloon was called Low Pole Nor, then it was renamed Ur-Nen.  In English, the eagle.  The base was on Danes Island in the northwest of Svalbard."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.833,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.975,
+     "f0_hz": 95,
+     "expr_st": 2.45,
+     "dur_s": 10.88,
+     "vocales_s": 3.86,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "At first, the balloon was called Le Paul Noor, then it was renamed  Urnen, in English, the eagle.  The base was on Danes Island in the northwest of Svalbard."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 60.34,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.952,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.974,
+ "media_f0_hz": 97.4
+}

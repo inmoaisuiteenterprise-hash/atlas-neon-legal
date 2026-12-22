@@ -1,0 +1,398 @@
+{
+ "guion": "M2_and_04_e.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e01",
+   "texto": "The first attempt came in the summer of eighteen ninety-six. But for weeks, the wind blew from the north. Exactly the wrong way. In the end, they had to empty the balloon and go home without ever taking off.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.925,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 90,
+     "expr_st": 2.89,
+     "dur_s": 11.12,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "The first attempt came in the summer of 1896, but for weeks the wind blew from the north, exactly the wrong way.  In the end, they had to empty the balloon and go home without ever taking off."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.925,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.72,
+     "dur_s": 12.08,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "The first attempt came in the summer of 1896.  But for weeks, the wind blew from the north.  Exactly the wrong way.  In the end, they had to empty the balloon and go home without ever taking off."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.925,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.68,
+     "dur_s": 11.36,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "The first attempt came in the summer of 1896, but for weeks the wind blew from the north  Exactly the wrong way. In the end they had to empty the balloon and go home without ever taking off"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.925,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 92,
+     "expr_st": 2.12,
+     "dur_s": 11.44,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "The first attempt came in the summer of 1896, but for weeks the wind blew from the north  Exactly the wrong way in the end. They had to empty the balloon and go home without ever taking off"
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "And that summer left behind something more worrying than a delay. Nils Ek-holm, the meteorologist who had led the station on Spitsbergen, was now part of Ahn-dray's team. Day after day, he measured the balloon. And the numbers didn't work.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.881,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 87,
+     "expr_st": 2.47,
+     "dur_s": 14.0,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "And that summer left behind something more worrying than a delay.  Nils Ekholm, the meteorologist who had led the station on Spitzbergen,  was now part of Andre's team.  Day after day, he measured the balloon, and the numbers didn't work."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.881,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.99,
+     "dur_s": 13.2,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "And that summer left behind something more worrying than a delay, Nils Ekholm.  The meteorologist who had led the station on Spitzbergen was now part of André's team.  Day after day he measured the balloon, and the numbers didn't work."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.881,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 1.93,
+     "dur_s": 12.8,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "And that summer left behind something more worrying than a delay.  Nils Ekholm, the meteorologist who had led the station on Spitzbergen, was now part of Andres' team.  Day after day, he measured the balloon, and the numbers didn't work."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.881,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.53,
+     "dur_s": 14.64,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "And that summer left behind something more worrying than a delay.  Nils Ekholm, the meteorologist who had led the station on Spitzbergen, was now part of Andres' team.  Day after day, he measured the balloon, and the numbers didn't work."
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "The Eagle was losing lift: about sixty-eight kilos a day. By his calculations, it would stay in the air for seventeen days at most. Not the thirty Ahn-dray was promising. Ek-holm withdrew from the expedition.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.842,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 104,
+     "expr_st": 2.86,
+     "dur_s": 11.36,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "The eagle was losing lift, about 68 kilos a day by his calculations, it would stay in  the air for 17 days at most.  Not the 30 Andre was promising.  Ek Holm withdrew from the expedition."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.789,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.08,
+     "dur_s": 11.36,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.686,
+     "transcripcion": "The eagle was losing lift about 68 kilos a day.  By his calculations it would stay in the air for 17 days at most.  Not the 30 Andre was promising.  Ekholm withdrew from the expedition."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.789,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 88,
+     "expr_st": 3.58,
+     "dur_s": 11.12,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.978,
+     "transcripcion": "The eagle was losing lift about 68 kilos a day.  By his calculations, it would stay in the air for 17 days at most.  Not the 30 Andre was promising.  Ekholm withdrew from the expedition."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.789,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.81,
+     "dur_s": 11.84,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.829,
+     "transcripcion": "The eagle was losing lift about 68 kilos a day.  By his calculations it would stay in the air for 17 days at most.  Not the 30 Andre was promising.  Ekholm withdrew from the expedition."
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "texto": "His place went to Knut Frenkel. Twenty-seven years old, a civil engineer who had grown up among the mountains of Yemt-land. Strong, athletic, at home outdoors.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.821,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 95,
+     "expr_st": 1.31,
+     "dur_s": 10.32,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.563,
+     "transcripcion": "His place went to Knut Frankl, 27 years old, a civil engineer who had grown up among the mountains of Yemtland, strong, athletic, at home outdoors."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.786,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 91,
+     "expr_st": 2.77,
+     "dur_s": 11.12,
+     "vocales_s": 3.69,
+     "atasco": false,
+     "total": 2.826,
+     "transcripcion": "His place went to Canute Frankel, 27 years old, a civil engineer who had grown up among  the mountains of Yemtland, strong, athletic, at home outdoors."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.821,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 98,
+     "expr_st": 2.88,
+     "dur_s": 10.32,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "His place went to Knut-Frankl, 27 years old, a civil engineer who had grown up among the mountains of Yemptland, strong athletic at home outdoors."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.857,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 97,
+     "expr_st": 3.41,
+     "dur_s": 9.44,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 3.018,
+     "transcripcion": "His place went to Knut Frenkel, 27 years old, a civil engineer who had grown up among the mountains of Yemtland, strong athletic at home outdoors."
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "The third man was Nils Strindberg. Twenty-four, a physicist who taught at Stockholm University, and the son of a cousin of the playwright August Strindberg. He would be the expedition's photographer. A few months earlier, he had become engaged to a young woman named Anna Shar-lee-ay.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.698,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 93,
+     "expr_st": 3.0,
+     "dur_s": 17.04,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.779,
+     "transcripcion": "The third man was Nils Strindberg,  24, a physicist who taught at Stockholm University and the son of a cousin of the playwright August Strindberg.  He would be the expedition's photographer.  A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.698,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 90,
+     "expr_st": 2.3,
+     "dur_s": 15.2,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.638,
+     "transcripcion": "The third man was Nils Strindberg, 24, a physicist who taught at Stockholm University  and the son of a cousin of the playwright August Strindberg.  He would be the expedition's photographer.  A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.698,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.35,
+     "dur_s": 16.48,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.649,
+     "transcripcion": "The third man was Nils Strindberg, 24, a physicist who taught at Stockholm University  and the son of a cousin of the playwright August Strindberg.  He would be the expedition's photographer.  A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.657,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 96,
+     "expr_st": 2.47,
+     "dur_s": 15.84,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.627,
+     "transcripcion": "The third man was Nils Streinberg, 24, a physicist who taught at Stockholm University and the son of a cousin of the playwright August Streinberg.  He would be the expedition's photographer.  A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "Remember that name. Because this is her story too.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 92,
+     "expr_st": 2.24,
+     "dur_s": 2.56,
+     "vocales_s": 5.86,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Remember that name because this is her story too."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 90,
+     "expr_st": 1.46,
+     "dur_s": 2.96,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.771,
+     "transcripcion": "Remember that name because this is her story, too"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 95,
+     "expr_st": 2.62,
+     "dur_s": 3.68,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 3.002,
+     "transcripcion": "Remember that name because this is her story too"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 1.37,
+     "dur_s": 2.8,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "Remember that name because this is her story too."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.6,
+  "duracion_s": 66.75,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.858,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.082,
+ "media_f0_hz": 93.5
+}

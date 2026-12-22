@@ -1,0 +1,398 @@
+{
+ "guion": "M2_and_11_n.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n01",
+   "texto": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier. In Strindberg's diary, the entries keep getting shorter. The last one, from October seventh, is a single word: “Moving.”",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.946,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 95,
+     "expr_st": 2.57,
+     "dur_s": 12.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier.  In Steinberg's diary, the entries keep getting shorter.  The last one from October 7th is a single word, moving."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.919,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 94,
+     "expr_st": 2.62,
+     "dur_s": 11.84,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "They move their equipment onto a narrow strip of rock and gravel at the edge of the glacier.  In Streinberg's diary, the entries keep getting shorter.  The last one, from October 7th, is a single word, moving."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.919,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.16,
+     "dur_s": 12.72,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 3.035,
+     "transcripcion": "They move their equipment onto a narrow strip of rock and gravel at the edge of the glacier.  In Streinberg's diary, the entries keep getting shorter.  The last one from October 7th is a single word, moving."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.919,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 96,
+     "expr_st": 2.9,
+     "dur_s": 12.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "They move their equipment onto a narrow strip of rock and gravel at the edge of the glacier.  In Streinberg's diary, the entries keep getting shorter.  The last one from October 7th is a single word, moving."
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "texto": "The next day, the eighth, Ahn-dray writes his last legible entry. He mentions gathering driftwood and whale bones to build something. They seemed to be preparing for winter. And then, silence.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.875,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 2.28,
+     "dur_s": 12.08,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "The next day, the 8th, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something.  They seem to be preparing for winter, and then silence."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.906,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.07,
+     "dur_s": 11.92,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 3.0,
+     "transcripcion": "The next day, the eighth, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something, they seem to be preparing  for winter, and then silence."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.875,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.45,
+     "dur_s": 10.72,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "The next day, the 8th, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something.  They seem to be preparing for winter.  And then silence."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.906,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 92,
+     "expr_st": 1.87,
+     "dur_s": 12.32,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "The next day, the eighth, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something.  They seem to be preparing for winter, and then silence."
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "texto": "Strindberg appears to have been the first to die. His companions laid him in a cleft between the rocks and covered him with stones. Soon after, the other two died. When exactly, and why, no surviving document says. And this is what doesn't fit.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.977,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 2.1,
+     "dur_s": 13.12,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Streinberg appears to have been the first to die.  His companions laid him in a cleft between the rocks and covered him with stones,  soon after the other two died.  When exactly and why no surviving document says,  and this is what doesn't fit."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.977,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.32,
+     "dur_s": 15.2,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Streinberg appears to have been the first to die.  His companions laid him in a cleft between the rocks and covered him with stones.  Soon after, the other two died.  When exactly?  And why?  No surviving document says.  And this is what doesn't fit."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.977,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 93,
+     "expr_st": 2.32,
+     "dur_s": 14.48,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Streinberg appears to have been the first to die.  His companions laid him in a cleft between the rocks and covered him with stones,  soon after the other two died, when exactly and why no surviving document says,  and this is what doesn't fit."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.977,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 107,
+     "expr_st": 2.48,
+     "dur_s": 15.44,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "Streinberg appears to have been the first to die.  His companions laid him in a cleft between the rocks and covered him with stones.  Soon after, the other two died.  When exactly and why, no surviving document says,  and this is what doesn't fit."
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "texto": "Researchers have long pointed out that the last camp still held food, fuel and ammunition. The diaries describe men who were exhausted, but not starving. The explorer Vilhjalmur Stefansson suggested carbon monoxide from the stove, inside a closed tent.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.923,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.24,
+     "dur_s": 15.52,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "Researchers have long pointed out that the last camps still held food, fuel, and ammunition.  The diaries describe men who were exhausted but not starving.  The explorer, Viljomur Stafansson, suggested carbon monoxide from the stove inside a closed  tent."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.923,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.12,
+     "dur_s": 14.48,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.828,
+     "transcripcion": "Researchers have long pointed out that the last camps still held food, fuel, and ammunition.  The diaries describe men who were exhausted, but not starving.  The explorer, Viljalmour Steffensen, suggested carbon monoxide from the stove  inside a closed tent."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.925,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.59,
+     "dur_s": 15.2,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Researchers have long pointed out that the last camp still held food, fuel, and ammunition.  The diaries describe men who were exhausted, but not starving.  The explorer, Will Yalmer Steffanson, suggested carbon monoxide from the stove inside a closed tent."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.949,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.45,
+     "dur_s": 15.68,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Researchers have long pointed out that the last camp still held food, fuel and ammunition.  The diaries describe men who were exhausted, but not starving.  The explorer, Viljulmer Steffensen, suggested carbon monoxide from the stove inside a closed tent."
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "texto": "In nineteen fifty-two, the Danish doctor Ernst Tryde proposed the best-known theory: trichinosis, a parasite infection from undercooked polar bear meat. He reported finding traces of the parasite in bear remains collected at the camp.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.919,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.42,
+     "dur_s": 13.36,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "In 1952, the Danish doctor Ernst Tryde proposed the best known theory, trichinosis, a parasite infection from undercooked polar bear meat.  He reported finding traces of the parasite in bear remains collected at the camp."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.892,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.37,
+     "dur_s": 13.44,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.846,
+     "transcripcion": "In 1952, the Danish doctor Ernst Tride proposed the best-known theory,  trichinosis, a parasite infection from undercooked polar bear meat.  He reported finding traces of the parasite in bear remains collected at the camp."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.865,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 1.95,
+     "dur_s": 12.16,
+     "vocales_s": 5.59,
+     "atasco": false,
+     "total": 2.731,
+     "transcripcion": "In 1952, the Danish doctor Ernst Tride proposed the best-known theory, trichinosis, a parasite  infection from undercooked polar bear meat. He reported finding traces of the parasite  and bear remains collected at the camp."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.892,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 1.97,
+     "dur_s": 13.6,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "In 1952, the Danish doctor Ernst Tride proposed the best-known theory, trichinosis, a parasite  infection from undercooked polar bear meat.  He reported finding traces of the parasite in bear remains collected at the camp."
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "texto": "Critics note that the diaries describe no clear fever. And other Arctic travelers ate bear for months without falling ill.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 3.25,
+     "dur_s": 6.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 3.123,
+     "transcripcion": "Critics note that the diaries describe no clear fever and other arctic travelers  ate bear for months without falling ill."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 3.71,
+     "dur_s": 6.88,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 3.217,
+     "transcripcion": "Critics note that the diaries describe no clear fever and other arctic travelers  ate bear for months without falling ill."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 3.06,
+     "dur_s": 6.72,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 3.086,
+     "transcripcion": "Critics note that the diaries describe no clear fever  and other Arctic travelers ate bear for months without falling ill."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 92,
+     "expr_st": 2.45,
+     "dur_s": 6.8,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "Critics note that the diaries describe no clear fever, and other Arctic travelers ate  bear for months without falling ill."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 75.92,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.941,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.905,
+ "media_f0_hz": 100.0
+}

@@ -1,0 +1,209 @@
+{
+ "guion": "M2_and_10_j.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "j01",
+   "texto": "In September, with winter closing in, they made a different decision. On September twelfth they settled on a large ice floe and let the current carry them. On the floe they began building a shelter of snow and ice, to get through the winter.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.932,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 92,
+     "expr_st": 2.39,
+     "dur_s": 12.32,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "In September, with winter closing in, they made a different decision.  On September 12th, they settled on a large ice flow and let the current carry them.  On the flow, they began building a shelter of snow and ice to get through the winter."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.932,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 3.03,
+     "dur_s": 13.28,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 3.018,
+     "transcripcion": "In September, with winter closing in, they made a different decision.  On September 12th, they settled on a large ice flow and let the current carry them.  On the flow, they began building a shelter of snow and ice to get through the winter."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.932,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.21,
+     "dur_s": 12.32,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "In September, with winter closing in, they made a different decision.  On September 12th, they settled on a large ice flow and let the current carry them.  On the flow, they began building a shelter of snow and ice to get through the winter."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.932,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.22,
+     "dur_s": 13.12,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "In September, with winter closing in, they made a different decision.  On September 12th, they settled on a large ice flow and let the current carry them.  On the flow, they began building a shelter of snow and ice to get through the winter."
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "texto": "For the first time, the drift was on their side. They were moving toward land. But on October second, the floe split apart. Right beneath the shelter. They saved what they could. And the only land within reach was an island almost entirely covered by a glacier.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.73,
+     "dur_s": 14.48,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.982,
+     "transcripcion": "For the first time the drift was on their side, they were moving toward land,  but on October 2nd the flow split apart right beneath the shelter.  They saved what they could and the only land within reach was an island almost entirely covered by a glacier."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 1.89,
+     "dur_s": 13.92,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.816,
+     "transcripcion": "For the first time, the drift was on their side. They were moving toward land, but on October 2nd, the flow split apart, right beneath the shelter.  They saved what they could, and the only land within reach was an island almost entirely covered by a glacier."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.25,
+     "dur_s": 16.32,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.891,
+     "transcripcion": "For the first time, the drift was on their side.  They were moving toward land.  But on October 2nd, the flow split apart, right beneath the shelter.  They saved what they could, and the only land within reach was an island almost entirely covered by a glacier."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 1.79,
+     "dur_s": 14.56,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "For the first time the drift was on their side, they were moving toward land.  But on October 2nd, the flow split apart, right beneath the shelter.  They saved what they could, and the only land within reach was an island almost entirely covered by a glacier."
+    }
+   ]
+  },
+  {
+   "id": "j03",
+   "texto": "Kveet-oya. White Island. On October fifth they set foot on it. Eighty-three days after the Eagle came down on the ice.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.826,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.969,
+     "f0_hz": 103,
+     "expr_st": 3.14,
+     "dur_s": 8.08,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.935,
+     "transcripcion": "Kvit Oya, White Island.  On October 5th they set foot on it, 83 days after the eagle came down on the ice."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.826,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.952,
+     "f0_hz": 95,
+     "expr_st": 1.87,
+     "dur_s": 7.84,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.681,
+     "transcripcion": "Kvit Oya, White Island, on October 5th they set foot on it, 83 days after the eagle  came down on the ice."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.826,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 96,
+     "expr_st": 3.13,
+     "dur_s": 7.36,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "Kivit Oya, White Island. On October 5th, they set foot on it, 83 days after the eagle came down on the ice."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.783,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 2.47,
+     "dur_s": 6.88,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.761,
+     "transcripcion": "Kividoya, White Island on October 5th they set foot on it, 83 days after the eagle came down on the ice."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 35.82,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.905,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 2.967,
+ "media_f0_hz": 98.667
+}

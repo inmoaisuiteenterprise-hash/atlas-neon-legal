@@ -1,0 +1,398 @@
+{
+ "guion": "M2_and_00_a.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "a01",
+   "texto": "On a remote Arctic island, almost entirely buried under a glacier, there is a boat that should not be there. It lies on its side, half full of ice. Inside are folded clothes, scientific instruments, and a Swedish flag, still rolled up.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 3.19,
+     "dur_s": 16.0,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 3.12,
+     "transcripcion": "On a remote arctic island almost entirely buried under a glacier, there is a boat that should not be there.  It lies on its side, half full of ice.  Inside are folded clothes, scientific instruments, and a Swedish flag still rolled up."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.12,
+     "dur_s": 14.64,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "On a remote arctic island, almost entirely buried under a glacier,  there is a boat that should not be there.  It lies on its side, half full of ice.  Inside are folded clothes, scientific instruments,  and a Swedish flag still rolled up."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.976,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 1.8,
+     "dur_s": 14.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "On a remote arctic island, almost entirely buried under a glacier, there is a boat that  should not be there.  It lies on its side, half full of ice, inside our folded clothes, scientific instruments,  and a Swedish flag still rolled up."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.48,
+     "dur_s": 14.16,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "On a remote arctic island almost entirely buried under a glacier, there is a boat that should not  be there. It lies on its side half full of ice. Inside are folded clothes, scientific instruments,  and a Swedish flag still rolled up."
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "August, nineteen thirty. The men who find it are Norwegian sealers. They came to this island to hunt, not to solve a mystery. In the boat there is a boat hook. Engraved on it are a few words and a year: “Ahn-dray's Polar Expedition, eighteen ninety-six.”",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.571,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 1.92,
+     "dur_s": 15.04,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.436,
+     "transcripcion": "August 1930, the men who founded our Norwegian sealers, they came to this island to hunt, not  to solve a mystery.  In the boat there is a boat hook, engraved on it are a few words in a year, Andres Polar  Expedition, 1896."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.654,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 1.9,
+     "dur_s": 14.88,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.52,
+     "transcripcion": "August 1930 the men who find it are Norwegian sealers. They came to this island to hunt not to solve a mystery in  The boat there is a boat hook engraved on it are a few words and a year Andre's polar expedition  1896"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.633,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 91,
+     "expr_st": 2.4,
+     "dur_s": 14.24,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.595,
+     "transcripcion": "August 1930, the men who find it are Norwegian sealers. They came to this island to hunt not to solve a mystery in the boat  There is a boat hook engraved on it are a few words in a year on Dres Polar expedition 1896"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.633,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 100,
+     "expr_st": 2.66,
+     "dur_s": 17.44,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.651,
+     "transcripcion": "August 1930.  The men who find it are Norwegian sealers.  They came to this island to hunt, not to solve a mystery.  In the boat, there is a boat hook.  Engraved on it are a few words in a year.  Andre's Polar Expedition, 1896."
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "texto": "A few yards away lie the remains of two members of that expedition. They had been missing for thirty-three years.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.905,
+     "parecido_ref": 0.978,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 102,
+     "expr_st": 2.16,
+     "dur_s": 5.84,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.804,
+     "transcripcion": "A few yards away lie the remains of two members of that expedition they had been missing for 33 years"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.905,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 99,
+     "expr_st": 2.56,
+     "dur_s": 5.84,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "A few yards away lie the remains of two members of that expedition.  They had been missing for 33 years."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.905,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 1.54,
+     "dur_s": 6.0,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.694,
+     "transcripcion": "A few yards away lie the remains of two members of that expedition.  They had been missing for 33 years."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.905,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.7,
+     "dur_s": 5.68,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "A few yards away lie the remains of two members of that expedition. They had been missing for 33 years."
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "texto": "Among what was recovered that year were diaries, and rolls of film from eighteen ninety-seven. When they were finally developed, the world saw the last weeks of three men who never came back.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.912,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 1.91,
+     "dur_s": 9.2,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 2.772,
+     "transcripcion": "Among what was recovered that year were diaries and rolls of film from 1897 when they were finally developed  The world saw the last weeks of three men who never came back"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.882,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.17,
+     "dur_s": 9.44,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.794,
+     "transcripcion": "Among what was recovered that year were diaries and roles of film from 1897,  when they were finally developed. The world saw the last weeks of three men who never came back."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.912,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 87,
+     "expr_st": 1.53,
+     "dur_s": 9.28,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 2.69,
+     "transcripcion": "Among what was recovered that year were diaries and rolls of film from 1897,  when they were finally developed, the world saw the last weeks of three men who never came back."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.882,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.04,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.77,
+     "transcripcion": "Among what was recovered that year were diaries and roles of film from 1897.  When they were finally developed, the world saw the last weeks of three men who never came back."
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "texto": "But the photographs stop. The diaries stop. And between the last written word and the moment the ice closed over that camp, there is a silence no one has ever managed to fill.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 3.28,
+     "dur_s": 9.76,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 3.131,
+     "transcripcion": "But the photographs stop, the diaries stop, and between the last written word and the moment  the ice closed over that camp, there is a silence no one has ever managed to fill."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 100,
+     "expr_st": 2.57,
+     "dur_s": 9.68,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "But the photographs stop, the diaries stop, and between the last written word and the  moment the ice closed over that camp, there is a silence no one has ever managed to fill."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 92,
+     "expr_st": 2.15,
+     "dur_s": 10.0,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "But the photographs stop, the diary stop, and between the last written word and the moment the ice closed over that camp,  there is a silence no one has ever managed to fill."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 88,
+     "expr_st": 2.92,
+     "dur_s": 9.6,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 3.064,
+     "transcripcion": "But the photographs stop, the diaries stop, and between the last written word and the moment the ice closed over that camp,  there is a silence no one has ever managed to fill."
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "texto": "How did three men vanish into the Arctic? And what really happened in their final days? This is Obscurna.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.747,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 100,
+     "expr_st": 2.61,
+     "dur_s": 7.52,
+     "vocales_s": 3.72,
+     "atasco": false,
+     "total": 2.754,
+     "transcripcion": "How did three men vanish into the Arctic?  And what really happened in their final days?  This is Obskerna."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.747,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.73,
+     "dur_s": 5.84,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.768,
+     "transcripcion": "How did three men vanish into the Arctic, and what really happened in their final days?  This is Obskerna."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.747,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 3.55,
+     "dur_s": 7.12,
+     "vocales_s": 3.93,
+     "atasco": false,
+     "total": 2.937,
+     "transcripcion": "How did three men vanish into the arctic?  And what really happened in their final days?  This is Obskerna."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 2.42,
+     "dur_s": 6.96,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "How did three men vanish into the Arctic and what really happened in their final days?  This is Obscurna"
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": -1.1,
+  "duracion_s": 66.71,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.903,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 2.737,
+ "media_f0_hz": 98.667
+}
