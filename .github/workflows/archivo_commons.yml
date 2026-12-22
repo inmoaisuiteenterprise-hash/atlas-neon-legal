@@ -1,0 +1,90 @@
+# Archivo con derechos: imágenes de Commons con PRUEBA DE LICENCIA (extmetadata completo + wikitexto de la página del archivo).
+# archivo/pedido.json: {"rama", "categorias": [..], "paginas": [["en","Título"]], "busquedas": [..], "archivos": ["File:..."], "max_por_fuente": 12, "ancho": 2400}
+# Solo descarga PD, CC0, CC BY y CC BY-SA; el resto se lista en todos.json sin descargar. Autorizado por Ilias el 22-12-2026.
+name: "Archivo · Commons con prueba de licencia"
+on:
+  push:
+    branches: [main]
+    paths: ["archivo/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p /tmp/o/img /tmp/o/prueba && cd /tmp/o
+          python3 - <<'PY'
+          import json, os, re, time, urllib.request, urllib.parse, hashlib
+          from PIL import Image, ImageDraw
+          Image.MAX_IMAGE_PIXELS = None
+          Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/archivo/pedido.json"))
+          UA = {"User-Agent": "AtlasNeonArchiveBot/1.0 (github.com/inmoaisuiteenterprise-hash/atlas-neon-legal)"}
+          def get(u, tries=8):
+              for k in range(tries):
+                  try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+                  except Exception as e:
+                      print("reintento", k, str(e)[:80], flush=True); time.sleep(15 * (k + 1))
+              raise RuntimeError("sin respuesta " + u)
+          def api(host, p):
+              time.sleep(1.2); return json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(dict(p, format="json"))))
+          C = "commons.wikimedia.org"; M = Q.get("max_por_fuente", 12); cand = []
+          IMG = re.compile(r"\.(jpe?g|png|tiff?)$", re.I)
+          for c in Q.get("categorias", []):
+              r = api(C, dict(action="query", list="categorymembers", cmtitle="Category:" + c, cmlimit=200, cmtype="file"))
+              cand += [(m["title"], "categoria:" + c) for m in r.get("query", {}).get("categorymembers", []) if IMG.search(m["title"])][:M]
+          for lang, t in Q.get("paginas", []):
+              r = api(f"{lang}.wikipedia.org", dict(action="query", titles=t, prop="images", imlimit=100, redirects=1))
+              for p in r.get("query", {}).get("pages", {}).values():
+                  cand += [("File:" + i["title"].split(":", 1)[1], f"articulo:{lang}:{t}") for i in p.get("images", []) if IMG.search(i["title"])][:M]
+          for q in Q.get("busquedas", []):
+              r = api(C, dict(action="query", list="search", srsearch=q, srnamespace=6, srlimit=M))
+              cand += [(m["title"], "busqueda:" + q) for m in r.get("query", {}).get("search", []) if IMG.search(m["title"])]
+          cand += [(t, "archivo") for t in Q.get("archivos", [])]
+          vis = set(); cand = [c for c in cand if not (c[0] in vis or vis.add(c[0]))]
+          print(len(cand), "candidatos", flush=True)
+          OK = re.compile(r"^(public domain|pd\b.*|cc0.*|cc[- ]zero|no restrictions|cc[- ]by(-sa)?([- ]?\d(\.\d)?)?.*)$", re.I)
+          MALO = re.compile(r"\bnc\b|\bnd\b|-nc|-nd|fair use|non-free", re.I)
+          todos = []; n = 0
+          for i in range(0, len(cand), 40):
+              lote = cand[i:i + 40]; org = dict(lote)
+              r = api(C, dict(action="query", titles="|".join(t for t, _ in lote), prop="imageinfo", iiprop="url|size|sha1|extmetadata|user|timestamp", iiurlwidth=Q.get("ancho", 2400)))
+              norm = {x["to"]: x["from"] for x in r.get("query", {}).get("normalized", [])}
+              for p in r.get("query", {}).get("pages", {}).values():
+                  t = p["title"]; o = org.get(t) or org.get(norm.get(t, ""), "?"); ii = (p.get("imageinfo") or [None])[0]
+                  if not ii or "missing" in p: todos.append(dict(titulo=t, origen=o, estado="no está en Commons (posible archivo local de Wikipedia, uso legítimo): NO APROBADO")); continue
+                  em = ii.get("extmetadata", {}); g = lambda k: re.sub(r"<[^>]+>", "", (em.get(k) or {}).get("value", "")).strip()
+                  lic = g("LicenseShortName")
+                  d = dict(titulo=t, origen=o, licencia=lic, licencia_url=g("LicenseUrl"), autor=g("Artist")[:300], credito=g("Credit")[:300], atribucion_requerida=g("AttributionRequired"),
+                           condiciones=g("UsageTerms"), restricciones=g("Restrictions"), fecha=g("DateTimeOriginal")[:80], desc=g("ImageDescription")[:500], categorias=g("Categories")[:400],
+                           pagina=ii.get("descriptionurl"), url_original=ii.get("url"), w=ii.get("width"), h=ii.get("height"), sha1_commons=ii.get("sha1"))
+                  if not OK.match(lic) or MALO.search(lic) or d["restricciones"]:
+                      d["estado"] = "NO APROBADO (licencia o restricción)"; todos.append(d); continue
+                  k = f"r{n:03d}"; n += 1
+                  try:
+                      u = ii["url"]; ext = os.path.splitext(urllib.parse.urlparse(u).path)[1].lower()
+                      data = get(u) if (ii.get("size") or 0) < 40e6 else None
+                      if data is None: data = get(ii.get("thumburl")); ext = ".jpg"; d["nota"] = "original >40 MB: miniatura de %s px" % Q.get("ancho", 2400)
+                      open(f"img/{k}{ext}", "wb").write(data); d["archivo"] = k + ext; d["sha256"] = hashlib.sha256(data).hexdigest()
+                  except Exception as e:
+                      d["estado"] = "fallo de descarga " + str(e)[:80]; todos.append(d); continue
+                  json.dump(dict(title=t, imageinfo=ii), open(f"prueba/{k}_extmetadata.json", "w"), ensure_ascii=False, indent=1)
+                  try: open(f"prueba/{k}_wikitexto.txt", "wb").write(get("https://commons.wikimedia.org/w/index.php?" + urllib.parse.urlencode(dict(title=t, action="raw")), 4))
+                  except Exception: print("sin wikitexto", t)
+                  d["estado"] = "descargado"; todos.append(d); time.sleep(1.5)
+          json.dump(todos, open("todos.json", "w"), ensure_ascii=False, indent=1)
+          ks = [d for d in todos if d.get("archivo")]; T = 260
+          for s in range(0, len(ks), 40):
+              hoja = Image.new("RGB", (T * 8, (T + 22) * 5), "black"); dr = ImageDraw.Draw(hoja)
+              for j, d in enumerate(ks[s:s + 40]):
+                  try:
+                      im = Image.open("img/" + d["archivo"]); im.draft("RGB", (T * 2, T * 2)); im = im.convert("RGB"); im.thumbnail((T, T))
+                  except Exception: continue
+                  x, y = (j % 8) * T, (j // 8) * (T + 22); hoja.paste(im, (x, y)); dr.text((x + 3, y + T + 4), d["archivo"][:5] + " " + d["licencia"][:22], fill="yellow")
+              hoja.save(f"hoja_{s // 40}.jpg", quality=82)
+          PY
+          R=$(python3 -c "import json;print(json.load(open('$GITHUB_WORKSPACE/archivo/pedido.json'))['rama'])")
+          git init -q -b "$R"; git add -A; git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "archivo commons"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" "$R"
