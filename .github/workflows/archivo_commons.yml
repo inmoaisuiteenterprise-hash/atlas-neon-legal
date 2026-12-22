@@ -11,6 +11,7 @@ permissions:
 jobs:
   bajar:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow
@@ -22,14 +23,14 @@ jobs:
           Image.MAX_IMAGE_PIXELS = None
           Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/archivo/pedido.json"))
           UA = {"User-Agent": "AtlasNeonArchiveBot/1.0 (github.com/inmoaisuiteenterprise-hash/atlas-neon-legal)"}
-          def get(u, tries=8):
+          def get(u, tries=5):
               for k in range(tries):
                   try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
                   except Exception as e:
-                      print("reintento", k, str(e)[:80], flush=True); time.sleep(15 * (k + 1))
+                      print("reintento", k, str(e)[:80], flush=True); time.sleep(60 * (k + 1))
               raise RuntimeError("sin respuesta " + u)
           def api(host, p):
-              time.sleep(1.2); return json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(dict(p, format="json"))))
+              time.sleep(5); return json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(dict(p, format="json"))))
           C = "commons.wikimedia.org"; M = Q.get("max_por_fuente", 12); cand = []
           IMG = re.compile(r"\.(jpe?g|png|tiff?)$", re.I)
           for c in Q.get("categorias", []):
@@ -48,8 +49,8 @@ jobs:
           OK = re.compile(r"^(public domain|pd\b.*|cc0.*|cc[- ]zero|no restrictions|cc[- ]by(-sa)?([- ]?\d(\.\d)?)?.*)$", re.I)
           MALO = re.compile(r"\bnc\b|\bnd\b|-nc|-nd|fair use|non-free", re.I)
           todos = []; n = 0
-          for i in range(0, len(cand), 40):
-              lote = cand[i:i + 40]; org = dict(lote)
+          for i in range(0, len(cand), 20):
+              lote = cand[i:i + 20]; org = dict(lote)
               r = api(C, dict(action="query", titles="|".join(t for t, _ in lote), prop="imageinfo", iiprop="url|size|sha1|extmetadata|user|timestamp", iiurlwidth=Q.get("ancho", 2400)))
               norm = {x["to"]: x["from"] for x in r.get("query", {}).get("normalized", [])}
               for p in r.get("query", {}).get("pages", {}).values():
@@ -73,7 +74,7 @@ jobs:
                   json.dump(dict(title=t, imageinfo=ii), open(f"prueba/{k}_extmetadata.json", "w"), ensure_ascii=False, indent=1)
                   try: open(f"prueba/{k}_wikitexto.txt", "wb").write(get("https://commons.wikimedia.org/w/index.php?" + urllib.parse.urlencode(dict(title=t, action="raw")), 4))
                   except Exception: print("sin wikitexto", t)
-                  d["estado"] = "descargado"; todos.append(d); time.sleep(1.5)
+                  d["estado"] = "descargado"; todos.append(d); time.sleep(5)
           json.dump(todos, open("todos.json", "w"), ensure_ascii=False, indent=1)
           ks = [d for d in todos if d.get("archivo")]; T = 260
           for s in range(0, len(ks), 40):

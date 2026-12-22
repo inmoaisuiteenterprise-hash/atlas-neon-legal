@@ -1,4 +1,4 @@
-{"rama": "archivo-exp04-retratos", "max_por_fuente": 10, "ancho": 2400,
- "categorias": ["Lisa Kaltenegger", "Jackie Faherty", "Jerry R. Ehman", "Liu Cixin", "David Brin", "Giuseppe Cocconi", "Philip Morrison", "Frank Drake"],
- "paginas": [["en","Lisa Kaltenegger"],["en","Jackie Faherty"],["en","Jerry R. Ehman"],["en","Liu Cixin"],["en","David Brin"],["en","Giuseppe Cocconi"],["en","Philip Morrison"],["en","Frank Drake"],["de","Lisa Kaltenegger"],["it","Giuseppe Cocconi"]],
- "busquedas": ["Lisa Kaltenegger", "Jackie Faherty", "Jerry Ehman", "Liu Cixin", "David Brin author", "Giuseppe Cocconi", "Philip Morrison MIT", "Frank Drake astronomer"]}
+{"rama": "archivo-exp04-retratos", "max_por_fuente": 8, "ancho": 2400, "v": 2,
+ "categorias": ["Giuseppe Cocconi", "Philip Morrison", "Frank Drake", "Liu Cixin", "David Brin"],
+ "archivos": ["File:FrankDrake.jpg", "File:Dr. Frank Drake.jpg", "File:Frank Drake at Cornell, October 2017.jpg", "File:Lisa Kaltenegger.jpg", "File:Cixin Liu at Worldcon 75, Helsinki, before the Hugo Awards.jpg", "File:Geek Bar Tor authors event - Cixin Liu (18397919319).jpg", "File:David Brin at ACM CFP 2005dsc278c.jpg", "File:Philip Morrison (1976).jpg", "File:Wow signal.jpg"],
+ "busquedas": ["Jackie Faherty", "Jerry Ehman"]}
