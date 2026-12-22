@@ -1,0 +1,265 @@
+{
+ "guion": "M1_es_a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_vox4_l2.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "f01",
+   "texto": "Pero hay una posibilidad todavía más incómoda. Que alguien ya nos haya oído… y haya decidido no contestar. No hay ninguna prueba de que haya ocurrido. Pero, con lo que sabemos hoy, tampoco se puede descartar.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 87,
+     "expr_st": 1.87,
+     "dur_s": 14.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.621,
+     "transcripcion": "Pero hay una posibilidad todavía más incómoda, que alguien ya nos haya oído, y haya decidido  no contestar. No hay ninguna prueba de que haya ocurrido. Pero con lo que sabemos hoy,  tampoco se puede descartar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 87,
+     "expr_st": 1.76,
+     "dur_s": 13.84,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.614,
+     "transcripcion": "pero hay una posibilidad todavía más incómoda que alguien ya nos haya oído y haya decidido  no contestar. No hay ninguna prueba de que haya ocurrido, pero con lo que sabemos hoy  tampoco se puede descartar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 87,
+     "expr_st": 1.8,
+     "dur_s": 13.84,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.616,
+     "transcripcion": "Pero hay una posibilidad todavía más incómoda que alguien ya nos haya oído y haya decidido  no contestar. No hay ninguna prueba de que haya ocurrido. Pero con lo que sabemos hoy,  tampoco se puede descartar."
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "En 2021, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol? Encontraron 1.715 estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años. Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.864,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 90,
+     "expr_st": 1.97,
+     "dur_s": 25.2,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.493,
+     "transcripcion": "En 2021, las astrónomas Lisa Kaltenegger y Jackie Fajarty hicieron la cuenta al revés.  Desde qué estrella se vería a la Tierra pasar por delante del Sol? Encontraron 1.715 estrellas,  a menos de 326 años luz, que han tenido esa vista en los últimos 5.000 años, y 75  de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.429,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 90,
+     "expr_st": 1.84,
+     "dur_s": 26.16,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.046,
+     "transcripcion": "En 2021, las astrónomas Lisa Kaltenegger y Jackie Fagerty hicieron la cuenta al revés.  Desde que estrella se vería a la Tierra pasar por delante del Sol, encontraron 1.715 estrellas  a menos de 326 años luz, que han tenido esa vista en los últimos 5.000 años, y 75 de  ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.  En 2021, las astrónomas Lisa Kaltenegger y Jackie Fagerty hicieron la cuenta a más de 1.715 estrellas a más de 1.715 estrellas a más de 1.715 estrellas."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.848,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.04,
+     "dur_s": 25.52,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.564,
+     "transcripcion": "En 2021, las astrónomas Lisa Kalltenegger y Jackie Fahherty hicieron la cuenta al revés.  Desde que estrellas se vería a la Tierra pasar por delante del Sol, encontraron 1.715 estrellas,  a menos de 326 años luz, que han tenido esa vista en los últimos 5.000 años.  Y 75 de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado."
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía en una franja tan fina. Y entonces, el detalle que no encaja. Big Ear miraba el cielo con dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos, con unos minutos de diferencia. Apareció en uno solo.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.982,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 91,
+     "expr_st": 1.8,
+     "dur_s": 20.72,
+     "vocales_s": 5.5,
+     "atasco": false,
+     "total": 2.598,
+     "transcripcion": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía  en una franja tan fina, y entonces, el detalle que no encaja. Big Gear miraba el cielo con  dos receptores, uno detrás de otro, una fuente fija tendría que haber aparecido en  los dos, con unos minutos de diferencia. Apareció en uno solo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.964,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 87,
+     "expr_st": 1.94,
+     "dur_s": 21.6,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.592,
+     "transcripcion": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía  en una franja tan fina. Y entonces, el detalle que no encaja, Viguiar miraba el cielo con  dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos,  con unos minutos de diferencia. Apareció en uno solo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.982,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 2.12,
+     "dur_s": 21.2,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.625,
+     "transcripcion": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía  en una franja tan fina, y entonces, el detalle que no encaja. Big Gear miraba el cielo con  dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos.  Con unos minutos de diferencia, apareció en uno solo."
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo? Se ha propuesto de todo. Que la vida inteligente sea muy rara. Que las civilizaciones duren poco. Que usen señales que no sabemos buscar.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 89,
+     "expr_st": 1.22,
+     "dur_s": 15.04,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.57,
+     "transcripcion": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?  Se ha propuesto de todo, que la vida inteligente sea muy rara, que las civilizaciones duren  poco, que usen señales que no sabemos buscar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 90,
+     "expr_st": 1.65,
+     "dur_s": 14.32,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.607,
+     "transcripcion": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?  Se ha propuesto de todo, que la vida inteligente sea muy rara, que las civilizaciones duren  poco, que usen señales que no sabemos buscar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 2.08,
+     "dur_s": 13.68,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.639,
+     "transcripcion": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?  Se ha propuesto de todo, que la vida inteligente sea muy rara, que las civilizaciones duren  poco, que usen señales que no sabemos buscar."
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico, ni si lo seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese bosque, lo más seguro es callar. Y quien se deja ver, corre peligro.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 90,
+     "expr_st": 1.78,
+     "dur_s": 17.2,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.614,
+     "transcripcion": "a eso añade la distancia. Entre estrellas nadie puede saber si el otro es pacífico ni si lo  seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese bosque  lo más seguro es callar. Y quien se deja ver, corre peligro."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.978,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 91,
+     "expr_st": 2.16,
+     "dur_s": 17.28,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.622,
+     "transcripcion": "a eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico,  ni si lo seguirás siendo cuando llegue su respuesta. La conclusión de la novela es fría,  en ese bosque, lo más seguro es callar. Y quien se deja ver, corre peligro."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 88,
+     "expr_st": 1.66,
+     "dur_s": 15.76,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.602,
+     "transcripcion": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico,  ni si lo seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese bosque,  lo más seguro es callar. Y quien se deja ver, corre peligro."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -21.1,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 96.53,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.962,
+ "media_parecido_ref": 0.982,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.254,
+ "media_f0_hz": 92.6
+}

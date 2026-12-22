@@ -1,0 +1,265 @@
+{
+ "guion": "M1_es_b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_vox4_l2.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "f06",
+   "texto": "Y eso nos devuelve a la pregunta de verdad. Si un día llega una señal, ¿es prudente contestar? Así que imaginemos que un día llega. Y que esta vez, la señal no se va.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 85,
+     "expr_st": 1.57,
+     "dur_s": 11.84,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.594,
+     "transcripcion": "Y eso nos devuelve a la pregunta de verdad, si un día llega una señal, es prudente contestar?  Así que imaginemos que un día llega, y que esta vez, la señal no se va."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 97,
+     "expr_st": 1.74,
+     "dur_s": 11.68,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.609,
+     "transcripcion": "Y eso nos devuelve a la pregunta de verdad, si un día llega una señal, es prudente contestar.  Así que imaginemos que un día llega, y que esta vez, la señal no se va."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 89,
+     "expr_st": 2.96,
+     "dur_s": 12.16,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.707,
+     "transcripcion": "y eso nos devuelve a la pregunta de verdad. Si un día llega una señal, es prudente contestar,  así que imaginemos que un día llega y que esta vez la señal no se va."
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "texto": "Antes de que terminara el análisis, la noticia se filtró a la prensa. Meses después, los artículos científicos concluyeron que era una interferencia de tecnología humana. El sistema funcionó. Pero mostró lo frágil que es el silencio mientras se verifica.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 89,
+     "expr_st": 1.28,
+     "dur_s": 15.44,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.574,
+     "transcripcion": "Antes de que terminara el análisis, la noticia se filtró a la prensa. Meses después, los  artículos científicos concluyeron que era una interferencia de tecnología humana. El  sistema funcionó, pero mostró lo frágil que es el silencio mientras se verifica."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 94,
+     "expr_st": 1.9,
+     "dur_s": 15.44,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.624,
+     "transcripcion": "Antes de que terminara el análisis, la noticia se filtró a la prensa.  Meses después, los artículos científicos concluyeron que era una interferencia de  tecnología humana. El sistema funcionó, pero mostró lo frágil que es el silencio mientras se verifica."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 88,
+     "expr_st": 1.65,
+     "dur_s": 15.76,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.603,
+     "transcripcion": "Antes de que terminara el análisis, la noticia se filtró a la prensa.  Meses después, los artículos científicos concluyeron que era una interferencia de  tecnología humana. El sistema funcionó, pero mostró lo frágil que es el silencio mientras se verifica."
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "texto": "Y el séptimo es el más corto, y el más importante. Las consultas sobre si responder, y cómo, deberían hacerse a través de las Naciones Unidas y de otros organismos internacionales. Y mientras esas consultas no concluyan, dice el texto: no debería enviarse ninguna respuesta.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 89,
+     "expr_st": 1.38,
+     "dur_s": 18.24,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.581,
+     "transcripcion": "y el séptimo es el más corto y el más importante. Las consultas sobre si responder y cómo deberían  hacerse a través de las Naciones Unidas y de otros organismos internacionales. Y mientras  esas consultas no concluyan, dice el texto, no debería enviarse ninguna respuesta."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 86,
+     "expr_st": 1.54,
+     "dur_s": 17.2,
+     "vocales_s": 5.23,
+     "atasco": false,
+     "total": 2.592,
+     "transcripcion": "y el séptimo es el más corto y el más importante, las consultas sobre si responder y cómo deberían  hacerse a través de las Naciones Unidas y de otros organismos internacionales. Y mientras  esas consultas no concluyan, dice el texto, no debería enviarse ninguna respuesta."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 90,
+     "expr_st": 1.81,
+     "dur_s": 18.48,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.618,
+     "transcripcion": "y el séptimo es el más corto y el más importante. Las consultas sobre si responder y cómo deberían  hacerse a través de las Naciones Unidas y de otros organismos internacionales,  y mientras esas consultas no concluyan, dice el texto, no debería enviarse ninguna respuesta."
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "texto": "A cuarenta años luz, la distancia de TRAPPIST-1, una conversación de una sola frase dura ochenta años. Quien envía la pregunta ya no escucha la respuesta. La escuchan sus nietos.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.906,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 92,
+     "expr_st": 1.86,
+     "dur_s": 11.2,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.529,
+     "transcripcion": "A 40 años luz, la distancia de Trappist 1, una conversación de una sola frase dura a 80 años.  Quien envía la pregunta ya no escucha la respuesta. La escuchan sus nietos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.906,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 95,
+     "expr_st": 1.95,
+     "dur_s": 12.64,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.535,
+     "transcripcion": "A 40 años luz, la distancia de Trappist-1, una conversación de una sola frase dura a 80  años.  Quien envía la pregunta ya no escucha la respuesta.  La escuchan sus nietos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.968,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 92,
+     "expr_st": 1.76,
+     "dur_s": 13.12,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.582,
+     "transcripcion": "A cuarenta años luz, la distancia de Trappist 1, una conversación de una sola frase dura  80 años.  Quien envía la pregunta ya no escucha la respuesta.  La escuchan sus nietos."
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "texto": "Porque contestar no sería un gesto técnico. Sería la primera decisión tomada en nombre de toda la especie. Ahí fuera, ahora mismo, nuestra voz sigue alejándose a trescientos mil kilómetros por segundo. ¿Y si alguien, en algún lugar, ya nos hubiera escuchado… y estuviera decidiendo qué hacer? ¿Responderíamos?",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 90,
+     "expr_st": 1.51,
+     "dur_s": 20.0,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.552,
+     "transcripcion": "porque contestar no sería un gesto técnico. Sería la primera decisión tomada en nombre de toda la  especie. Ahí fuera, ahora mismo, nuestra voz sigue alejándose a 300.000 kilómetros por segundo.  Y si alguien, en algún lugar, ya nos hubiera escuchado y estuviera decidiendo qué hacer,  responderíamos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.939,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 90,
+     "expr_st": 1.6,
+     "dur_s": 22.24,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.54,
+     "transcripcion": "Porque contestar no sería un gesto técnico, sería la primera decisión tomada en nombre  de toda la especie. Ahí fuera, ahora mismo, nuestra voz sigue alejándose a 300 mil kilómetros  por segundo. Y si alguien, en algún lugar, ya nos hubiera escuchado, y estuviera decidiendo  lo que hacer, responderíamos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 95,
+     "expr_st": 2.25,
+     "dur_s": 19.12,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.613,
+     "transcripcion": "porque contestar no sería un gesto técnico, sería la primera decisión tomada en nombre de toda la  especie. Ahí fuera, ahora mismo, nuestra voz sigue alejándose a 300.000 kilómetros por segundo. Y si  alguien, en algún lugar, ya nos hubiera escuchado, y estuviera decidiendo qué hacer, responderíamos."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -21.4,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 82.67,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.985,
+ "media_parecido_ref": 0.982,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.136,
+ "media_f0_hz": 92.0
+}

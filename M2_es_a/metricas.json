@@ -1,0 +1,335 @@
+{
+ "guion": "M2_es_a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_vox4_l2.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "f01",
+   "texto": "Pero hay una posibilidad todavía más incómoda. Que alguien ya nos haya oído… y haya decidido no contestar. No hay ninguna prueba de que haya ocurrido. Pero, con lo que sabemos hoy, tampoco se puede descartar.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 88,
+     "expr_st": 2.21,
+     "dur_s": 13.28,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "Pero hay una posibilidad todavía más incómoda, que alguien ya nos haya oído y haya decidido  no contestar. No hay ninguna prueba de que haya ocurrido, pero con lo que sabemos hoy  tampoco se puede descartar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 88,
+     "expr_st": 2.01,
+     "dur_s": 14.72,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "pero hay una posibilidad todavía más incómoda, que alguien ya nos haya oído y haya decidido  no contestar. No hay ninguna prueba de que haya ocurrido, pero con lo que sabemos hoy,  tampoco se puede descartar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 89,
+     "expr_st": 1.55,
+     "dur_s": 13.44,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.785,
+     "transcripcion": "Pero hay una posibilidad todavía más incómoda, que alguien ya nos haya oído y haya decidido  no contestar. No hay ninguna prueba de que haya ocurrido, pero con lo que sabemos hoy  tampoco se puede descartar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 89,
+     "expr_st": 1.99,
+     "dur_s": 14.08,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.872,
+     "transcripcion": "Pero hay una posibilidad todavía más incómoda, que alguien ya nos haya oído y haya decidido  no contestar. No hay ninguna prueba de que haya ocurrido, pero con lo que sabemos hoy  tampoco se puede descartar."
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "En 2021, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol? Encontraron 1.715 estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años. Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.833,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.02,
+     "dur_s": 22.4,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.71,
+     "transcripcion": "En 2021, las astrónomas Lisa Kalltenegger y Jackie Fagerty hicieron la cuenta al revés,  desde que estrellas se verían a la Tierra pasar por delante del Sol, encontraron 1.715 estrellas,  a menos de 326 años luz, que han tenido esa vista en los últimos 5.000 años,  y 75 de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.848,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 2.07,
+     "dur_s": 25.52,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.733,
+     "transcripcion": "En 2021, las astrónomas Lisa Kalltenegger y Jackie Fajerti hicieron la cuenta al revés.  Desde qué estrellas se vería la Tierra pasar por delante del Sol, encontraron 1.715 estrellas  a menos de 326 años luz, que han tenido esa vista en los últimos 5.000 años. Y 75  de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.864,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.15,
+     "dur_s": 26.32,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.766,
+     "transcripcion": "En 2021, las astrónomas Lisa Kaltenegger y Jackie Fajarty hicieron la cuenta al revés.  Desde que Estrellas se vería a la Tierra pasar por delante del Sol, encontraron 1.715 estrellas  a menos de 326 años luz, que han tenido esa vista en los últimos 5.000 años, y 75  de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.864,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 1.61,
+     "dur_s": 25.2,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.658,
+     "transcripcion": "En 2021, las astrónomas Lisa Kaltenegger y Jackie Fajarty hicieron la cuenta al revés.  Desde qué estrella se vería a la Tierra pasar por delante del Sol?  Encontraron 1.715 estrellas, a menos de 326 años luz, que han tenido esa vista en los  últimos 5.000 años. Y 75 de ellas están tan cerca que nuestras ondas de radio ya  las han alcanzado."
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía en una franja tan fina. Y entonces, el detalle que no encaja. Big Ear miraba el cielo con dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos, con unos minutos de diferencia. Apareció en uno solo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.964,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 90,
+     "expr_st": 1.6,
+     "dur_s": 21.44,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía  en una franja tan fina, y entonces, el detalle que no encaja, Biguiar miraba el cielo con  dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos,  con unos minutos de diferencia, apareció en uno solo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.964,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 87,
+     "expr_st": 1.78,
+     "dur_s": 21.2,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.793,
+     "transcripcion": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía en  una franja tan fina. Y entonces, el detalle que no encaja, Biguiar miraba el cielo con dos receptores,  uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos,  con unos minutos de diferencia. Apareció en uno solo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.982,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 88,
+     "expr_st": 1.57,
+     "dur_s": 23.2,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.768,
+     "transcripcion": "Además, ocupaba un único canal estrecho, la naturaleza rara vez concentra tanta energía  en una franja tan fina, y entonces, el detalle que no encaja, Big Iar miraba el cielo con  dos receptores, uno detrás de otro, una fuente fija tendría que haber aparecido en los dos,  con unos minutos de diferencia, apareció en uno solo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.982,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.37,
+     "dur_s": 23.52,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía  en una franja tan fina. Y entonces, el detalle que no encaja. Big Iar miraba el cielo con  dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los  dos, con unos minutos de diferencia. Apareció en uno solo."
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo? Se ha propuesto de todo. Que la vida inteligente sea muy rara. Que las civilizaciones duren poco. Que usen señales que no sabemos buscar.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 2.22,
+     "dur_s": 12.96,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo? se ha propuesto  de todo, que la vida inteligente sea muy rara, que las civilizaciones duren poco, que usen  señales que no sabemos buscar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 1.58,
+     "dur_s": 13.92,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?  Se ha propuesto de todo, que la vida inteligente sea muy rara, que las civilizaciones duren  poco, que usen señales que no sabemos buscar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 87,
+     "expr_st": 1.53,
+     "dur_s": 13.84,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.779,
+     "transcripcion": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?, se ha propuesto  de todo, que la vida inteligente sea muy rara, que las civilizaciones duren poco, que usen  señales que no sabemos buscar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 87,
+     "expr_st": 2.02,
+     "dur_s": 14.24,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo?  Se ha propuesto de todo, que la vida inteligente sea muy rara, que las civilizaciones duren  poco, que usen señales que no sabemos buscar."
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico, ni si lo seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese bosque, lo más seguro es callar. Y quien se deja ver, corre peligro.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 91,
+     "expr_st": 1.68,
+     "dur_s": 16.8,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "a eso añade la distancia. Entre estrellas nadie puede saber si el otro es pacífico ni si lo seguirá  siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese bosque, lo más seguro  es callar y quien se deja ver corre peligro."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 89,
+     "expr_st": 1.75,
+     "dur_s": 16.4,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "A eso añade la distancia, entre estrellas, nadie puede saber si el otro es pacífico,  ni si lo seguirá siendo cuando llegue su respuesta.  La conclusión de la novela es fría, en ese bosque lo más seguro es callar, y quien  se deja ver, corre peligro."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 89,
+     "expr_st": 1.97,
+     "dur_s": 16.64,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico  ni si lo seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese  bosque, lo más seguro es callar. Y quien se deja ver, corre peligro."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 89,
+     "expr_st": 1.97,
+     "dur_s": 16.24,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "A eso añade la distancia. Entre estrellas nadie puede saber si el otro es pacífico ni si lo  seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría, en ese bosque  lo más seguro es callar, y quien se deja ver corre peligro."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.8,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 97.26,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.969,
+ "media_parecido_ref": 0.982,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.184,
+ "media_f0_hz": 92.8
+}
