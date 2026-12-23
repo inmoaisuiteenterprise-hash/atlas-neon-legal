@@ -1,0 +1,1136 @@
+{
+ "guion": "humo_13.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h13_1",
+   "texto": "En 1866 naufraga allí otro barco, el General Grant. Sus supervivientes pasan año y medio en las islas. Algunos se instalan un tiempo en la casa de Musgrave. Contarán que unos perros se acercaron a su cabaña. Uno era un bulldog.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 102,
+     "expr_st": 3.21,
+     "dur_s": 16.08,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 3.133,
+     "transcripcion": "En 1866, Naufraga, allí otro barco, el General Grant.  Sus supervivientes pasan año y medio en las islas.  Algunos se instalan un tiempo en la casa de Musgrave.  Contarán que unos perros se acercaron a su cabaña.  Uno era un bulldog."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 15.84,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 3.083,
+     "transcripcion": "En 1866, Naufraga, allí otro barco, el General Grant.  Sus supervivientes pasan año y medio en las islas.  Algunos se instalan un tiempo en la casa de Musgrave.  Contarán que unos perros se acercaron a su cabaña.  Uno era un bulldog."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 2.87,
+     "dur_s": 16.8,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 3.065,
+     "transcripcion": "En 1866 naufraga allí otro barco, el General Grant. Sus supervivientes pasan año y medio  en las islas. Algunos se instalan un tiempo en la casa de Musgrave. Contarán que unos  perros se acercaron a su cabaña. Uno era un bulldog."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 3.21,
+     "dur_s": 16.08,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 3.13,
+     "transcripcion": "En 1866 naufraga allí otro barco, el General Grant.  Sus supervivientes pasan año y medio en las islas.  Algunos se instalan un tiempo en la casa de Musgrave.  Contarán que unos perros se acercaron a su cabaña.  Uno era un bulldog."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.894
+    },
+    {
+     "w": "1866,",
+     "ini": 0.6,
+     "fin": 1.88,
+     "p": 0.959
+    },
+    {
+     "w": "Naufraga,",
+     "ini": 2.06,
+     "fin": 2.54,
+     "p": 0.83
+    },
+    {
+     "w": "allí",
+     "ini": 2.88,
+     "fin": 3.08,
+     "p": 0.99
+    },
+    {
+     "w": "otro",
+     "ini": 3.08,
+     "fin": 3.28,
+     "p": 0.994
+    },
+    {
+     "w": "barco,",
+     "ini": 3.28,
+     "fin": 3.68,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 4.08,
+     "fin": 4.18,
+     "p": 0.902
+    },
+    {
+     "w": "General",
+     "ini": 4.18,
+     "fin": 4.52,
+     "p": 0.885
+    },
+    {
+     "w": "Grant.",
+     "ini": 4.52,
+     "fin": 4.86,
+     "p": 0.906
+    },
+    {
+     "w": "Sus",
+     "ini": 5.66,
+     "fin": 5.76,
+     "p": 0.948
+    },
+    {
+     "w": "supervivientes",
+     "ini": 5.76,
+     "fin": 6.44,
+     "p": 0.981
+    },
+    {
+     "w": "pasan",
+     "ini": 6.44,
+     "fin": 6.94,
+     "p": 0.995
+    },
+    {
+     "w": "año",
+     "ini": 6.94,
+     "fin": 7.2,
+     "p": 0.971
+    },
+    {
+     "w": "y",
+     "ini": 7.2,
+     "fin": 7.3,
+     "p": 0.997
+    },
+    {
+     "w": "medio",
+     "ini": 7.3,
+     "fin": 7.52,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 7.52,
+     "fin": 7.68,
+     "p": 0.995
+    },
+    {
+     "w": "las",
+     "ini": 7.68,
+     "fin": 7.82,
+     "p": 0.998
+    },
+    {
+     "w": "islas.",
+     "ini": 7.82,
+     "fin": 8.12,
+     "p": 0.971
+    },
+    {
+     "w": "Algunos",
+     "ini": 8.72,
+     "fin": 9.18,
+     "p": 0.975
+    },
+    {
+     "w": "se",
+     "ini": 9.18,
+     "fin": 9.26,
+     "p": 0.977
+    },
+    {
+     "w": "instalan",
+     "ini": 9.26,
+     "fin": 9.7,
+     "p": 0.838
+    },
+    {
+     "w": "un",
+     "ini": 9.7,
+     "fin": 9.78,
+     "p": 0.994
+    },
+    {
+     "w": "tiempo",
+     "ini": 9.78,
+     "fin": 10.06,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 10.06,
+     "fin": 10.24,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 10.24,
+     "fin": 10.32,
+     "p": 0.995
+    },
+    {
+     "w": "casa",
+     "ini": 10.32,
+     "fin": 10.54,
+     "p": 0.948
+    },
+    {
+     "w": "de",
+     "ini": 10.54,
+     "fin": 10.72,
+     "p": 0.994
+    },
+    {
+     "w": "Musgrave.",
+     "ini": 10.72,
+     "fin": 11.2,
+     "p": 0.801
+    },
+    {
+     "w": "Contarán",
+     "ini": 11.88,
+     "fin": 12.4,
+     "p": 0.946
+    },
+    {
+     "w": "que",
+     "ini": 12.4,
+     "fin": 12.54,
+     "p": 0.992
+    },
+    {
+     "w": "unos",
+     "ini": 12.54,
+     "fin": 12.72,
+     "p": 0.99
+    },
+    {
+     "w": "perros",
+     "ini": 12.72,
+     "fin": 13.18,
+     "p": 0.979
+    },
+    {
+     "w": "se",
+     "ini": 13.18,
+     "fin": 13.34,
+     "p": 0.997
+    },
+    {
+     "w": "acercaron",
+     "ini": 13.34,
+     "fin": 13.82,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 13.82,
+     "fin": 13.92,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 13.92,
+     "fin": 14.04,
+     "p": 0.997
+    },
+    {
+     "w": "cabaña.",
+     "ini": 14.04,
+     "fin": 14.46,
+     "p": 0.989
+    },
+    {
+     "w": "Uno",
+     "ini": 15.06,
+     "fin": 15.24,
+     "p": 0.996
+    },
+    {
+     "w": "era",
+     "ini": 15.24,
+     "fin": 15.48,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 15.48,
+     "fin": 15.6,
+     "p": 0.995
+    },
+    {
+     "w": "bulldog.",
+     "ini": 15.6,
+     "fin": 15.96,
+     "p": 0.861
+    }
+   ],
+   "frases": [
+    {
+     "id": "H13a",
+     "texto": "En 1866 naufraga allí otro barco, el General Grant. Sus supervivientes pasan año y medio en las islas. Algunos se instalan un tiempo en la casa de Musgrave.",
+     "ini": 0.0,
+     "fin": 11.2
+    },
+    {
+     "id": "H13b",
+     "texto": "Contarán que unos perros se acercaron a su cabaña. Uno era un bulldog.",
+     "ini": 11.88,
+     "fin": 15.96
+    }
+   ],
+   "final_db": -37.9,
+   "pico_db": -10.4
+  },
+  {
+   "id": "h13_2",
+   "texto": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón. Minerva. Cuatro hombres, un oficial. Leith. 10 de mayo de 1864. 25 de marzo de 1865.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.967,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 3.53,
+     "dur_s": 17.04,
+     "vocales_s": 2.46,
+     "atasco": true,
+     "total": 2.762,
+     "transcripcion": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón, minerva, cuatro  hombres, un oficial, lice, 10 de mayo de 1864, 25 de marzo de 1865."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.967,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.1,
+     "dur_s": 16.72,
+     "vocales_s": 2.51,
+     "atasco": true,
+     "total": 2.475,
+     "transcripcion": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón.  Minerva, cuatro hombres, un oficial.  Lees, 10 de mayo de 1864, 25 de marzo de 1865."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.967,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.33,
+     "dur_s": 17.12,
+     "vocales_s": 2.45,
+     "atasco": true,
+     "total": 2.524,
+     "transcripcion": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón, Minerva, cuatro  hombres, un oficial, Liis, 10 de mayo de 1864, 25 de marzo de 1865."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.967,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.55,
+     "dur_s": 15.92,
+     "vocales_s": 2.64,
+     "atasco": false,
+     "total": 2.965,
+     "transcripcion": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón, minerva, cuatro  hombres, un oficial, lice, 10 de mayo de 1864, 25 de marzo de 1865."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.16,
+     "p": 0.638
+    },
+    {
+     "w": "en",
+     "ini": 0.16,
+     "fin": 0.3,
+     "p": 0.97
+    },
+    {
+     "w": "1867,",
+     "ini": 0.3,
+     "fin": 1.74,
+     "p": 0.958
+    },
+    {
+     "w": "en",
+     "ini": 2.18,
+     "fin": 2.4,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 2.4,
+     "fin": 2.56,
+     "p": 0.987
+    },
+    {
+     "w": "punta",
+     "ini": 2.56,
+     "fin": 2.88,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 2.88,
+     "fin": 3.04,
+     "p": 0.994
+    },
+    {
+     "w": "norte,",
+     "ini": 3.04,
+     "fin": 3.32,
+     "p": 0.764
+    },
+    {
+     "w": "encuentran",
+     "ini": 3.76,
+     "fin": 4.42,
+     "p": 0.964
+    },
+    {
+     "w": "una",
+     "ini": 4.42,
+     "fin": 4.58,
+     "p": 0.995
+    },
+    {
+     "w": "tabla",
+     "ini": 4.58,
+     "fin": 4.88,
+     "p": 0.836
+    },
+    {
+     "w": "escrita",
+     "ini": 4.88,
+     "fin": 5.28,
+     "p": 0.988
+    },
+    {
+     "w": "con",
+     "ini": 5.28,
+     "fin": 5.44,
+     "p": 0.988
+    },
+    {
+     "w": "carbón,",
+     "ini": 5.44,
+     "fin": 5.94,
+     "p": 0.974
+    },
+    {
+     "w": "minerva,",
+     "ini": 6.22,
+     "fin": 6.86,
+     "p": 0.848
+    },
+    {
+     "w": "cuatro",
+     "ini": 7.38,
+     "fin": 7.76,
+     "p": 0.808
+    },
+    {
+     "w": "hombres,",
+     "ini": 7.76,
+     "fin": 8.08,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 8.52,
+     "fin": 8.62,
+     "p": 0.705
+    },
+    {
+     "w": "oficial,",
+     "ini": 8.62,
+     "fin": 8.9,
+     "p": 0.999
+    },
+    {
+     "w": "lice,",
+     "ini": 9.54,
+     "fin": 9.92,
+     "p": 0.315
+    },
+    {
+     "w": "10",
+     "ini": 10.46,
+     "fin": 10.7,
+     "p": 0.972
+    },
+    {
+     "w": "de",
+     "ini": 10.7,
+     "fin": 10.86,
+     "p": 0.995
+    },
+    {
+     "w": "mayo",
+     "ini": 10.86,
+     "fin": 11.08,
+     "p": 0.859
+    },
+    {
+     "w": "de",
+     "ini": 11.08,
+     "fin": 11.28,
+     "p": 0.996
+    },
+    {
+     "w": "1864,",
+     "ini": 11.28,
+     "fin": 12.6,
+     "p": 0.993
+    },
+    {
+     "w": "25",
+     "ini": 13.2,
+     "fin": 13.48,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 13.48,
+     "fin": 13.94,
+     "p": 0.997
+    },
+    {
+     "w": "marzo",
+     "ini": 13.94,
+     "fin": 14.24,
+     "p": 0.981
+    },
+    {
+     "w": "de",
+     "ini": 14.24,
+     "fin": 14.34,
+     "p": 0.998
+    },
+    {
+     "w": "1865.",
+     "ini": 14.34,
+     "fin": 15.6,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "H13c",
+     "texto": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón.",
+     "ini": 0.0,
+     "fin": 5.94
+    },
+    {
+     "id": "H13d",
+     "texto": "Minerva. Cuatro hombres, un oficial. Leith. 10 de mayo de 1864. 25 de marzo de 1865.",
+     "ini": 6.22,
+     "fin": 15.6
+    }
+   ],
+   "final_db": -73.2,
+   "pico_db": -12.4
+  },
+  {
+   "id": "h13_3",
+   "texto": "Leith es un puerto de Escocia. Y el 10 de mayo de 1864 es la misma noche en que se perdió el Invercauld. ¿Dos barcos la misma noche, en la misma isla? ¿O alguien del Invercauld dejando un mensaje que no sabemos leer?",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.93,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 3.23,
+     "dur_s": 13.2,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 3.063,
+     "transcripcion": "Lys es un puerto de Escocia y el 10 de mayo de 1864 es la misma noche en que se perdió  el Invercold, dos barcos la misma noche, en la misma isla, o alguien del Invercold dejando  un mensaje que no sabemos leer?"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.93,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.969,
+     "f0_hz": 98,
+     "expr_st": 2.66,
+     "dur_s": 14.32,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Lys es un puerto de Escocia y el 10 de mayo de 1864 es la misma noche en que se perdió el  Imberkold, dos barcos la misma noche en la misma isla o alguien del Imberkold dejando un mensaje  que no sabemos leer."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.93,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 104,
+     "expr_st": 2.73,
+     "dur_s": 14.96,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "Lys es un puerto de Escocia y el 10 de mayo de 1864 es la misma noche en que se perdió el  Invercold. Dos barcos la misma noche, en la misma isla, o alguien del Invercold dejando un mensaje  que no sabemos leer."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.907,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 101,
+     "expr_st": 2.61,
+     "dur_s": 15.36,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Lise es un puerto de Escocia y el 10 de mayo de 1864 es la misma noche en que se  perdió el Invergold. Dos barcos la misma noche en la misma isla o alguien de  Invergold dejando un mensaje que no sabemos leer"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lys",
+     "ini": 0.0,
+     "fin": 0.36,
+     "p": 0.317
+    },
+    {
+     "w": "es",
+     "ini": 0.36,
+     "fin": 0.66,
+     "p": 0.884
+    },
+    {
+     "w": "un",
+     "ini": 0.66,
+     "fin": 0.8,
+     "p": 0.997
+    },
+    {
+     "w": "puerto",
+     "ini": 0.8,
+     "fin": 1.12,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 1.12,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "Escocia",
+     "ini": 1.26,
+     "fin": 1.7,
+     "p": 0.877
+    },
+    {
+     "w": "y",
+     "ini": 1.7,
+     "fin": 2.32,
+     "p": 0.657
+    },
+    {
+     "w": "el",
+     "ini": 2.32,
+     "fin": 2.44,
+     "p": 0.99
+    },
+    {
+     "w": "10",
+     "ini": 2.44,
+     "fin": 2.56,
+     "p": 0.976
+    },
+    {
+     "w": "de",
+     "ini": 2.56,
+     "fin": 2.72,
+     "p": 0.996
+    },
+    {
+     "w": "mayo",
+     "ini": 2.72,
+     "fin": 2.92,
+     "p": 0.706
+    },
+    {
+     "w": "de",
+     "ini": 2.92,
+     "fin": 3.08,
+     "p": 0.992
+    },
+    {
+     "w": "1864",
+     "ini": 3.08,
+     "fin": 4.42,
+     "p": 0.986
+    },
+    {
+     "w": "es",
+     "ini": 4.42,
+     "fin": 4.84,
+     "p": 0.927
+    },
+    {
+     "w": "la",
+     "ini": 4.84,
+     "fin": 4.98,
+     "p": 0.998
+    },
+    {
+     "w": "misma",
+     "ini": 4.98,
+     "fin": 5.26,
+     "p": 0.999
+    },
+    {
+     "w": "noche",
+     "ini": 5.26,
+     "fin": 5.58,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 5.58,
+     "fin": 5.74,
+     "p": 0.963
+    },
+    {
+     "w": "que",
+     "ini": 5.74,
+     "fin": 5.84,
+     "p": 0.991
+    },
+    {
+     "w": "se",
+     "ini": 5.84,
+     "fin": 5.94,
+     "p": 0.998
+    },
+    {
+     "w": "perdió",
+     "ini": 5.94,
+     "fin": 6.3,
+     "p": 0.988
+    },
+    {
+     "w": "el",
+     "ini": 6.3,
+     "fin": 6.36,
+     "p": 0.989
+    },
+    {
+     "w": "Invercold,",
+     "ini": 6.36,
+     "fin": 6.86,
+     "p": 0.51
+    },
+    {
+     "w": "dos",
+     "ini": 7.22,
+     "fin": 7.56,
+     "p": 0.784
+    },
+    {
+     "w": "barcos",
+     "ini": 7.56,
+     "fin": 7.94,
+     "p": 0.991
+    },
+    {
+     "w": "la",
+     "ini": 7.94,
+     "fin": 8.1,
+     "p": 0.989
+    },
+    {
+     "w": "misma",
+     "ini": 8.1,
+     "fin": 8.34,
+     "p": 0.998
+    },
+    {
+     "w": "noche,",
+     "ini": 8.34,
+     "fin": 8.68,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 9.14,
+     "fin": 9.24,
+     "p": 0.965
+    },
+    {
+     "w": "la",
+     "ini": 9.24,
+     "fin": 9.32,
+     "p": 0.997
+    },
+    {
+     "w": "misma",
+     "ini": 9.32,
+     "fin": 9.5,
+     "p": 0.997
+    },
+    {
+     "w": "isla,",
+     "ini": 9.5,
+     "fin": 9.9,
+     "p": 0.988
+    },
+    {
+     "w": "o",
+     "ini": 10.36,
+     "fin": 10.58,
+     "p": 0.92
+    },
+    {
+     "w": "alguien",
+     "ini": 10.58,
+     "fin": 10.78,
+     "p": 0.995
+    },
+    {
+     "w": "del",
+     "ini": 10.78,
+     "fin": 10.94,
+     "p": 0.562
+    },
+    {
+     "w": "Invercold",
+     "ini": 10.94,
+     "fin": 11.4,
+     "p": 0.97
+    },
+    {
+     "w": "dejando",
+     "ini": 11.4,
+     "fin": 11.78,
+     "p": 0.957
+    },
+    {
+     "w": "un",
+     "ini": 11.78,
+     "fin": 11.9,
+     "p": 0.996
+    },
+    {
+     "w": "mensaje",
+     "ini": 11.9,
+     "fin": 12.26,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 12.26,
+     "fin": 12.42,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 12.42,
+     "fin": 12.54,
+     "p": 0.995
+    },
+    {
+     "w": "sabemos",
+     "ini": 12.54,
+     "fin": 12.88,
+     "p": 0.996
+    },
+    {
+     "w": "leer?",
+     "ini": 12.88,
+     "fin": 13.08,
+     "p": 0.986
+    }
+   ],
+   "frases": [
+    {
+     "id": "H13e",
+     "texto": "Leith es un puerto de Escocia. Y el 10 de mayo de 1864 es la misma noche en que se perdió el Invercauld.",
+     "ini": 0.36,
+     "fin": 6.36
+    },
+    {
+     "id": "H13f",
+     "texto": "¿Dos barcos la misma noche, en la misma isla? ¿O alguien del Invercauld dejando un mensaje que no sabemos leer?",
+     "ini": 7.22,
+     "fin": 13.08
+    }
+   ],
+   "final_db": -18.3,
+   "pico_db": -12.1
+  },
+  {
+   "id": "h13_4",
+   "texto": "No hemos encontrado ningún registro que lo aclare. Y la última fecha también es anterior al humo. Cinco meses.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.92,
+     "dur_s": 7.04,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 3.02,
+     "transcripcion": "No hemos encontrado ningún registro que lo aclare, y la última fecha también es anterior  al humo.  5 meses."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.947,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.05,
+     "dur_s": 7.6,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 3.048,
+     "transcripcion": "No hemos encontrado ningún registro que lo aclare, y la última fecha también es anterior  al humo.  5 meses."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 7.36,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 3.105,
+     "transcripcion": "No hemos encontrado ningún registro que lo aclare.  Y la última fecha también es anterior al humo.  Cinco meses."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 3.28,
+     "dur_s": 7.28,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 3.092,
+     "transcripcion": "No hemos encontrado ningún registro que lo aclare y la última fecha también es anterior  al humo.  5 meses"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.848
+    },
+    {
+     "w": "hemos",
+     "ini": 0.74,
+     "fin": 0.92,
+     "p": 0.998
+    },
+    {
+     "w": "encontrado",
+     "ini": 0.92,
+     "fin": 1.52,
+     "p": 0.997
+    },
+    {
+     "w": "ningún",
+     "ini": 1.52,
+     "fin": 1.78,
+     "p": 0.993
+    },
+    {
+     "w": "registro",
+     "ini": 1.78,
+     "fin": 2.38,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 2.38,
+     "fin": 2.44,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 2.44,
+     "fin": 2.54,
+     "p": 0.991
+    },
+    {
+     "w": "aclare.",
+     "ini": 2.54,
+     "fin": 2.9,
+     "p": 0.979
+    },
+    {
+     "w": "Y",
+     "ini": 3.6,
+     "fin": 3.82,
+     "p": 0.949
+    },
+    {
+     "w": "la",
+     "ini": 3.82,
+     "fin": 3.9,
+     "p": 0.979
+    },
+    {
+     "w": "última",
+     "ini": 3.9,
+     "fin": 4.12,
+     "p": 0.763
+    },
+    {
+     "w": "fecha",
+     "ini": 4.12,
+     "fin": 4.52,
+     "p": 0.998
+    },
+    {
+     "w": "también",
+     "ini": 4.52,
+     "fin": 4.82,
+     "p": 0.882
+    },
+    {
+     "w": "es",
+     "ini": 4.82,
+     "fin": 5.06,
+     "p": 0.992
+    },
+    {
+     "w": "anterior",
+     "ini": 5.06,
+     "fin": 5.34,
+     "p": 0.977
+    },
+    {
+     "w": "al",
+     "ini": 5.34,
+     "fin": 5.58,
+     "p": 0.383
+    },
+    {
+     "w": "humo.",
+     "ini": 5.58,
+     "fin": 5.92,
+     "p": 0.897
+    },
+    {
+     "w": "Cinco",
+     "ini": 6.44,
+     "fin": 6.88,
+     "p": 0.663
+    },
+    {
+     "w": "meses.",
+     "ini": 6.88,
+     "fin": 7.08,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "H13g",
+     "texto": "No hemos encontrado ningún registro que lo aclare. Y la última fecha también es anterior al humo. Cinco meses.",
+     "ini": 0.0,
+     "fin": 7.08
+    }
+   ],
+   "final_db": -36.1,
+   "pico_db": -11.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 54.54,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.974,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.018,
+ "media_f0_hz": 98.0
+}

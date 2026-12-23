@@ -1,0 +1,500 @@
+{
+ "guion": "humo_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h01_1",
+   "texto": "En este mapa hay una cruz sin explicación. Se imprimió en Londres, en 1866. Y junto a la cruz hay dos palabras: humo visto. La isla llevaba años deshabitada. En ella solo quedaban dos náufragos. Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.49,
+     "dur_s": 18.88,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "En este mapa hay una cruz sin explicación. Se imprimió en Londres en 1866 y junto a la cruz hay dos palabras, humo visto.  La isla llevaba años deshabitada. En ella solo quedaban dos náufragos. Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.979,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.34,
+     "dur_s": 18.64,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.937,
+     "transcripcion": "En este mapa hay una cruz sin explicación, se imprimió en Londres en 1866 y junto a la cruz hay dos palabras, humo visto, la isla llevaba años deshabitada, en ella solo quedaban dos naufragos.  Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.01,
+     "dur_s": 19.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "En este mapa hay una cruz sin explicación. Se imprimió en Londres en 1866 y junto a la cruz hay dos  palabras, humo visto. La isla llevaba años deshabitada. En ella solo quedaban dos náufragos.  Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.979,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.61,
+     "dur_s": 20.24,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "En este mapa hay una cruz sin explicación. Se imprimió en Londres en 1866, y junto a la cruz hay dos palabras, humo visto.  La isla llevaba años deshabitada, en ellas solo quedaban dos náufragos.  Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.93
+    },
+    {
+     "w": "este",
+     "ini": 0.58,
+     "fin": 0.76,
+     "p": 0.86
+    },
+    {
+     "w": "mapa",
+     "ini": 0.76,
+     "fin": 1.0,
+     "p": 0.998
+    },
+    {
+     "w": "hay",
+     "ini": 1.0,
+     "fin": 1.26,
+     "p": 0.987
+    },
+    {
+     "w": "una",
+     "ini": 1.26,
+     "fin": 1.42,
+     "p": 0.993
+    },
+    {
+     "w": "cruz",
+     "ini": 1.42,
+     "fin": 1.72,
+     "p": 0.991
+    },
+    {
+     "w": "sin",
+     "ini": 1.72,
+     "fin": 1.82,
+     "p": 0.996
+    },
+    {
+     "w": "explicación.",
+     "ini": 1.82,
+     "fin": 2.42,
+     "p": 0.996
+    },
+    {
+     "w": "Se",
+     "ini": 3.3,
+     "fin": 3.58,
+     "p": 0.996
+    },
+    {
+     "w": "imprimió",
+     "ini": 3.58,
+     "fin": 3.96,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 3.96,
+     "fin": 4.06,
+     "p": 0.995
+    },
+    {
+     "w": "Londres",
+     "ini": 4.06,
+     "fin": 4.46,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 4.46,
+     "fin": 5.0,
+     "p": 0.758
+    },
+    {
+     "w": "1866,",
+     "ini": 5.0,
+     "fin": 6.28,
+     "p": 0.966
+    },
+    {
+     "w": "y",
+     "ini": 7.0,
+     "fin": 7.24,
+     "p": 0.993
+    },
+    {
+     "w": "junto",
+     "ini": 7.24,
+     "fin": 7.44,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 7.44,
+     "fin": 7.6,
+     "p": 0.993
+    },
+    {
+     "w": "la",
+     "ini": 7.6,
+     "fin": 7.66,
+     "p": 0.999
+    },
+    {
+     "w": "cruz",
+     "ini": 7.66,
+     "fin": 8.02,
+     "p": 0.998
+    },
+    {
+     "w": "hay",
+     "ini": 8.02,
+     "fin": 8.18,
+     "p": 0.964
+    },
+    {
+     "w": "dos",
+     "ini": 8.18,
+     "fin": 8.36,
+     "p": 0.978
+    },
+    {
+     "w": "palabras,",
+     "ini": 8.36,
+     "fin": 8.72,
+     "p": 0.998
+    },
+    {
+     "w": "humo",
+     "ini": 9.28,
+     "fin": 9.54,
+     "p": 0.863
+    },
+    {
+     "w": "visto.",
+     "ini": 9.54,
+     "fin": 9.78,
+     "p": 0.952
+    },
+    {
+     "w": "La",
+     "ini": 10.56,
+     "fin": 10.76,
+     "p": 0.984
+    },
+    {
+     "w": "isla",
+     "ini": 10.76,
+     "fin": 11.02,
+     "p": 0.986
+    },
+    {
+     "w": "llevaba",
+     "ini": 11.02,
+     "fin": 11.38,
+     "p": 0.995
+    },
+    {
+     "w": "años",
+     "ini": 11.38,
+     "fin": 11.66,
+     "p": 0.847
+    },
+    {
+     "w": "deshabitada,",
+     "ini": 11.66,
+     "fin": 12.32,
+     "p": 0.862
+    },
+    {
+     "w": "en",
+     "ini": 12.86,
+     "fin": 13.0,
+     "p": 0.998
+    },
+    {
+     "w": "ellas",
+     "ini": 13.0,
+     "fin": 13.18,
+     "p": 0.913
+    },
+    {
+     "w": "solo",
+     "ini": 13.18,
+     "fin": 13.42,
+     "p": 0.591
+    },
+    {
+     "w": "quedaban",
+     "ini": 13.42,
+     "fin": 13.82,
+     "p": 0.997
+    },
+    {
+     "w": "dos",
+     "ini": 13.82,
+     "fin": 14.04,
+     "p": 0.992
+    },
+    {
+     "w": "náufragos.",
+     "ini": 14.04,
+     "fin": 14.7,
+     "p": 0.882
+    },
+    {
+     "w": "Cuando",
+     "ini": 15.38,
+     "fin": 15.64,
+     "p": 0.986
+    },
+    {
+     "w": "les",
+     "ini": 15.64,
+     "fin": 15.82,
+     "p": 0.982
+    },
+    {
+     "w": "preguntaron",
+     "ini": 15.82,
+     "fin": 16.34,
+     "p": 0.997
+    },
+    {
+     "w": "por",
+     "ini": 16.34,
+     "fin": 16.52,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 16.52,
+     "fin": 16.62,
+     "p": 0.997
+    },
+    {
+     "w": "humo,",
+     "ini": 16.62,
+     "fin": 16.94,
+     "p": 0.984
+    },
+    {
+     "w": "dijeron",
+     "ini": 17.32,
+     "fin": 17.66,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 17.66,
+     "fin": 17.82,
+     "p": 0.998
+    },
+    {
+     "w": "ellos",
+     "ini": 17.82,
+     "fin": 18.04,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 18.04,
+     "fin": 18.26,
+     "p": 0.998
+    },
+    {
+     "w": "habían",
+     "ini": 18.26,
+     "fin": 18.46,
+     "p": 0.992
+    },
+    {
+     "w": "subido",
+     "ini": 18.46,
+     "fin": 18.84,
+     "p": 0.997
+    },
+    {
+     "w": "allí.",
+     "ini": 18.84,
+     "fin": 19.04,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "H01a",
+     "texto": "En este mapa hay una cruz sin explicación.",
+     "ini": 0.0,
+     "fin": 2.42
+    },
+    {
+     "id": "H01b",
+     "texto": "Se imprimió en Londres, en 1866. Y junto a la cruz hay dos palabras: humo visto.",
+     "ini": 3.3,
+     "fin": 9.78
+    },
+    {
+     "id": "H01c",
+     "texto": "La isla llevaba años deshabitada. En ella solo quedaban dos náufragos.",
+     "ini": 10.56,
+     "fin": 14.7
+    },
+    {
+     "id": "H01d",
+     "texto": "Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí.",
+     "ini": 15.38,
+     "fin": 19.04
+    }
+   ],
+   "final_db": -95.9,
+   "pico_db": -10.5
+  },
+  {
+   "id": "h01_2",
+   "texto": "Entonces, ¿de quién era?",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 107,
+     "expr_st": 2.03,
+     "dur_s": 2.08,
+     "vocales_s": 3.37,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Entonces, ¿de quién era?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 110,
+     "expr_st": 2.42,
+     "dur_s": 2.8,
+     "vocales_s": 2.5,
+     "atasco": true,
+     "total": 2.561,
+     "transcripcion": "Entonces, ¿de quién era?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 111,
+     "expr_st": 2.21,
+     "dur_s": 2.4,
+     "vocales_s": 2.92,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Entonces, ¿de quién era?"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 128,
+     "expr_st": 3.03,
+     "dur_s": 2.08,
+     "vocales_s": 3.37,
+     "atasco": false,
+     "total": 3.083,
+     "transcripcion": "Entonces, ¿de quién era?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Entonces,",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.808
+    },
+    {
+     "w": "¿de",
+     "ini": 1.26,
+     "fin": 1.5,
+     "p": 0.777
+    },
+    {
+     "w": "quién",
+     "ini": 1.5,
+     "fin": 1.72,
+     "p": 0.981
+    },
+    {
+     "w": "era?",
+     "ini": 1.72,
+     "fin": 1.94,
+     "p": 0.988
+    }
+   ],
+   "frases": [
+    {
+     "id": "H01e",
+     "texto": "Entonces, ¿de quién era?",
+     "ini": 0.0,
+     "fin": 1.94
+    }
+   ],
+   "final_db": -31.5,
+   "pico_db": -13.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.3,
+  "duracion_s": 22.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.99,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.82,
+ "media_f0_hz": 111.5
+}

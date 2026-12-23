@@ -1,0 +1,1460 @@
+{
+ "guion": "humo_14.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h14_1",
+   "texto": "Volvamos a la cruz. Los dos del Grafton dijeron que no. Los del Invercauld se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.966,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.2,
+     "dur_s": 10.24,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 3.094,
+     "transcripcion": "Volvamos a la cruz. Los dos del Grafton dijeron que no. Los del Invercold se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.966,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.9,
+     "dur_s": 10.72,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 3.034,
+     "transcripcion": "Volvamos a la cruz. Los dos del Grafton dijeron que no. Los del Invercolt se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.09,
+     "dur_s": 10.88,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Volvamos a la cruz. Los dos del Grafton dijeron que no. Los de Lindbergholt se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.966,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 3.67,
+     "dur_s": 10.08,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 3.19,
+     "transcripcion": "Volvamos a la cruz. Los dos del Grafton dijeron que no. Los del Invercold se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Volvamos",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 0.76,
+     "fin": 0.92,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 0.92,
+     "fin": 1.0,
+     "p": 0.981
+    },
+    {
+     "w": "cruz.",
+     "ini": 1.0,
+     "fin": 1.42,
+     "p": 0.934
+    },
+    {
+     "w": "Los",
+     "ini": 2.12,
+     "fin": 2.24,
+     "p": 0.969
+    },
+    {
+     "w": "dos",
+     "ini": 2.24,
+     "fin": 2.46,
+     "p": 0.931
+    },
+    {
+     "w": "del",
+     "ini": 2.46,
+     "fin": 2.62,
+     "p": 0.947
+    },
+    {
+     "w": "Grafton",
+     "ini": 2.62,
+     "fin": 3.08,
+     "p": 0.697
+    },
+    {
+     "w": "dijeron",
+     "ini": 3.08,
+     "fin": 3.46,
+     "p": 0.988
+    },
+    {
+     "w": "que",
+     "ini": 3.46,
+     "fin": 3.58,
+     "p": 0.997
+    },
+    {
+     "w": "no.",
+     "ini": 3.58,
+     "fin": 3.76,
+     "p": 0.993
+    },
+    {
+     "w": "Los",
+     "ini": 4.3,
+     "fin": 4.56,
+     "p": 0.986
+    },
+    {
+     "w": "del",
+     "ini": 4.56,
+     "fin": 4.76,
+     "p": 0.569
+    },
+    {
+     "w": "Invercold",
+     "ini": 4.76,
+     "fin": 5.3,
+     "p": 0.44
+    },
+    {
+     "w": "se",
+     "ini": 5.3,
+     "fin": 5.48,
+     "p": 0.989
+    },
+    {
+     "w": "fueron",
+     "ini": 5.48,
+     "fin": 5.72,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 5.72,
+     "fin": 5.9,
+     "p": 0.996
+    },
+    {
+     "w": "mayo.",
+     "ini": 5.9,
+     "fin": 6.14,
+     "p": 0.908
+    },
+    {
+     "w": "Los",
+     "ini": 6.66,
+     "fin": 6.86,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 6.86,
+     "fin": 6.98,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 6.98,
+     "fin": 7.08,
+     "p": 0.89
+    },
+    {
+     "w": "tabla,",
+     "ini": 7.08,
+     "fin": 7.46,
+     "p": 0.899
+    },
+    {
+     "w": "si",
+     "ini": 7.58,
+     "fin": 7.68,
+     "p": 0.995
+    },
+    {
+     "w": "existieron,",
+     "ini": 7.68,
+     "fin": 8.26,
+     "p": 0.992
+    },
+    {
+     "w": "dejan",
+     "ini": 8.52,
+     "fin": 8.88,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 8.88,
+     "fin": 9.0,
+     "p": 0.999
+    },
+    {
+     "w": "contar",
+     "ini": 9.0,
+     "fin": 9.24,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 9.24,
+     "fin": 9.44,
+     "p": 0.992
+    },
+    {
+     "w": "marzo.",
+     "ini": 9.44,
+     "fin": 9.78,
+     "p": 0.961
+    }
+   ],
+   "frases": [
+    {
+     "id": "H14a",
+     "texto": "Volvamos a la cruz.",
+     "ini": 0.0,
+     "fin": 1.42
+    },
+    {
+     "id": "H14b",
+     "texto": "Los dos del Grafton dijeron que no. Los del Invercauld se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo.",
+     "ini": 2.12,
+     "fin": 9.78
+    }
+   ],
+   "final_db": -67.9,
+   "pico_db": -12.6
+  },
+  {
+   "id": "h14_2",
+   "texto": "Queda la explicación más sencilla: que Musgrave hiciera bien en dudar. Que fuera un jirón de niebla agarrado a la montaña. Es la que mejor encaja. Pero nadie pudo demostrarla.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.781,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.25,
+     "dur_s": 11.28,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "¿Qué da la explicación más sencilla? ¿Qué más Grave hiciera bien en dudar?  ¿Qué fuera un girón de niebla agarrado a la montaña? Es la que mejor encaja, pero nadie pudo demostrarla."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.933,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.13,
+     "dur_s": 11.36,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 3.05,
+     "transcripcion": "Queda la explicación más sencilla, que Masgrave hiciera bien en dudar, que fuera un girón  de niebla agarrado a la montaña, es la que mejor encaja, pero nadie pudo demostrarla."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.933,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.22,
+     "dur_s": 10.72,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 3.065,
+     "transcripcion": "Queda la explicación más sencilla, que Masgrae hiciera bien en dudar, que fuera un girón  de niebla agarrado a la montaña, es la que mejor encaja, pero nadie pudo demostrarla."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.781,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.95,
+     "dur_s": 12.16,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.859,
+     "transcripcion": "¿Qué da la explicación más sencilla? ¿Qué más Grave hiciera bien en dudar?  ¿Qué fuera un girón de niebla agarrado a la montaña? Es la que mejor encaja.  Pero nadie pudo demostrarla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Queda",
+     "ini": 0.0,
+     "fin": 0.28,
+     "p": 0.858
+    },
+    {
+     "w": "la",
+     "ini": 0.28,
+     "fin": 0.38,
+     "p": 0.995
+    },
+    {
+     "w": "explicación",
+     "ini": 0.38,
+     "fin": 1.02,
+     "p": 0.991
+    },
+    {
+     "w": "más",
+     "ini": 1.02,
+     "fin": 1.18,
+     "p": 0.965
+    },
+    {
+     "w": "sencilla,",
+     "ini": 1.18,
+     "fin": 1.64,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 2.06,
+     "fin": 2.28,
+     "p": 0.977
+    },
+    {
+     "w": "Masgrae",
+     "ini": 2.28,
+     "fin": 2.74,
+     "p": 0.363
+    },
+    {
+     "w": "hiciera",
+     "ini": 2.74,
+     "fin": 3.1,
+     "p": 0.573
+    },
+    {
+     "w": "bien",
+     "ini": 3.1,
+     "fin": 3.3,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 3.3,
+     "fin": 3.42,
+     "p": 0.989
+    },
+    {
+     "w": "dudar,",
+     "ini": 3.42,
+     "fin": 3.88,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 4.42,
+     "fin": 4.48,
+     "p": 0.987
+    },
+    {
+     "w": "fuera",
+     "ini": 4.48,
+     "fin": 4.7,
+     "p": 0.982
+    },
+    {
+     "w": "un",
+     "ini": 4.7,
+     "fin": 4.88,
+     "p": 0.986
+    },
+    {
+     "w": "girón",
+     "ini": 4.88,
+     "fin": 5.2,
+     "p": 0.775
+    },
+    {
+     "w": "de",
+     "ini": 5.2,
+     "fin": 5.28,
+     "p": 0.999
+    },
+    {
+     "w": "niebla",
+     "ini": 5.28,
+     "fin": 5.6,
+     "p": 0.989
+    },
+    {
+     "w": "agarrado",
+     "ini": 5.6,
+     "fin": 6.02,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 6.02,
+     "fin": 6.06,
+     "p": 0.984
+    },
+    {
+     "w": "la",
+     "ini": 6.06,
+     "fin": 6.14,
+     "p": 0.995
+    },
+    {
+     "w": "montaña,",
+     "ini": 6.14,
+     "fin": 6.66,
+     "p": 0.997
+    },
+    {
+     "w": "es",
+     "ini": 7.1,
+     "fin": 7.32,
+     "p": 0.963
+    },
+    {
+     "w": "la",
+     "ini": 7.32,
+     "fin": 7.44,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 7.44,
+     "fin": 7.54,
+     "p": 0.998
+    },
+    {
+     "w": "mejor",
+     "ini": 7.54,
+     "fin": 7.82,
+     "p": 0.991
+    },
+    {
+     "w": "encaja,",
+     "ini": 7.82,
+     "fin": 8.28,
+     "p": 0.995
+    },
+    {
+     "w": "pero",
+     "ini": 8.82,
+     "fin": 9.08,
+     "p": 0.985
+    },
+    {
+     "w": "nadie",
+     "ini": 9.08,
+     "fin": 9.38,
+     "p": 0.999
+    },
+    {
+     "w": "pudo",
+     "ini": 9.38,
+     "fin": 9.72,
+     "p": 0.996
+    },
+    {
+     "w": "demostrarla.",
+     "ini": 9.72,
+     "fin": 10.32,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "H14c",
+     "texto": "Queda la explicación más sencilla: que Musgrave hiciera bien en dudar. Que fuera un jirón de niebla agarrado a la montaña.",
+     "ini": 0.0,
+     "fin": 6.66
+    },
+    {
+     "id": "H14d",
+     "texto": "Es la que mejor encaja. Pero nadie pudo demostrarla.",
+     "ini": 7.1,
+     "fin": 10.32
+    }
+   ],
+   "final_db": -64.5,
+   "pico_db": -11.3
+  },
+  {
+   "id": "h14_3",
+   "texto": "Lo que sí sabemos es lo que vino después. Por aquel humo dudoso y por un nombre en una pizarra, alguien salió a buscar. Y dejó víveres en la isla para los siguientes.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 10.64,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 3.047,
+     "transcripcion": "Lo que sí sabemos es lo que vino después. Por aquel humo dudoso y por un  nombre en una pizarra, alguien salió a buscar y dejó víveres en la isla para  los siguientes."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.98,
+     "dur_s": 10.72,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 3.084,
+     "transcripcion": "Lo que sí sabemos es lo que vino después.  Por aquel humo dudoso y por un nombre en una pizarra,  alguien salió a buscar y dejó víveres en la isla para los siguientes."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.12,
+     "dur_s": 10.64,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 3.112,
+     "transcripcion": "Lo que sí sabemos es lo que vino después.  Por aquel humo dudoso y por un nombre en una pizarra,  alguien salió a buscar y dejó víveres en la isla para los siguientes."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.68,
+     "dur_s": 11.44,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "Lo que sí sabemos es lo que vino después, por aquel humo dudoso y por un  nombre en una pizarra, alguien salió a buscar y dejó víveres en la isla para  los siguientes."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.878
+    },
+    {
+     "w": "que",
+     "ini": 0.76,
+     "fin": 0.86,
+     "p": 0.999
+    },
+    {
+     "w": "sí",
+     "ini": 0.86,
+     "fin": 1.02,
+     "p": 0.931
+    },
+    {
+     "w": "sabemos",
+     "ini": 1.02,
+     "fin": 1.36,
+     "p": 0.998
+    },
+    {
+     "w": "es",
+     "ini": 1.36,
+     "fin": 1.68,
+     "p": 0.914
+    },
+    {
+     "w": "lo",
+     "ini": 1.68,
+     "fin": 1.8,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 1.8,
+     "fin": 1.92,
+     "p": 0.999
+    },
+    {
+     "w": "vino",
+     "ini": 1.92,
+     "fin": 2.12,
+     "p": 0.997
+    },
+    {
+     "w": "después.",
+     "ini": 2.12,
+     "fin": 2.48,
+     "p": 0.991
+    },
+    {
+     "w": "Por",
+     "ini": 3.38,
+     "fin": 3.64,
+     "p": 0.994
+    },
+    {
+     "w": "aquel",
+     "ini": 3.64,
+     "fin": 3.9,
+     "p": 0.994
+    },
+    {
+     "w": "humo",
+     "ini": 3.9,
+     "fin": 4.1,
+     "p": 0.988
+    },
+    {
+     "w": "dudoso",
+     "ini": 4.1,
+     "fin": 4.56,
+     "p": 0.953
+    },
+    {
+     "w": "y",
+     "ini": 4.56,
+     "fin": 4.8,
+     "p": 0.946
+    },
+    {
+     "w": "por",
+     "ini": 4.8,
+     "fin": 4.96,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 4.96,
+     "fin": 5.08,
+     "p": 0.999
+    },
+    {
+     "w": "nombre",
+     "ini": 5.08,
+     "fin": 5.36,
+     "p": 0.957
+    },
+    {
+     "w": "en",
+     "ini": 5.36,
+     "fin": 5.52,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 5.52,
+     "fin": 5.68,
+     "p": 0.998
+    },
+    {
+     "w": "pizarra,",
+     "ini": 5.68,
+     "fin": 6.24,
+     "p": 0.979
+    },
+    {
+     "w": "alguien",
+     "ini": 6.64,
+     "fin": 6.98,
+     "p": 0.997
+    },
+    {
+     "w": "salió",
+     "ini": 6.98,
+     "fin": 7.36,
+     "p": 0.984
+    },
+    {
+     "w": "a",
+     "ini": 7.36,
+     "fin": 7.44,
+     "p": 0.999
+    },
+    {
+     "w": "buscar",
+     "ini": 7.44,
+     "fin": 7.68,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 7.68,
+     "fin": 8.56,
+     "p": 0.698
+    },
+    {
+     "w": "dejó",
+     "ini": 8.56,
+     "fin": 8.82,
+     "p": 0.999
+    },
+    {
+     "w": "víveres",
+     "ini": 8.82,
+     "fin": 9.24,
+     "p": 0.777
+    },
+    {
+     "w": "en",
+     "ini": 9.24,
+     "fin": 9.34,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 9.34,
+     "fin": 9.46,
+     "p": 0.998
+    },
+    {
+     "w": "isla",
+     "ini": 9.46,
+     "fin": 9.72,
+     "p": 0.989
+    },
+    {
+     "w": "para",
+     "ini": 9.72,
+     "fin": 9.9,
+     "p": 0.996
+    },
+    {
+     "w": "los",
+     "ini": 9.9,
+     "fin": 10.04,
+     "p": 0.989
+    },
+    {
+     "w": "siguientes.",
+     "ini": 10.04,
+     "fin": 10.48,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "H14e",
+     "texto": "Lo que sí sabemos es lo que vino después. Por aquel humo dudoso y por un nombre en una pizarra, alguien salió a buscar. Y dejó víveres en la isla para los siguientes.",
+     "ini": 0.0,
+     "fin": 10.48
+    }
+   ],
+   "final_db": -26.2,
+   "pico_db": -13.6
+  },
+  {
+   "id": "h14_4",
+   "texto": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.74,
+     "dur_s": 5.92,
+     "vocales_s": 5.74,
+     "atasco": false,
+     "total": 3.038,
+     "transcripcion": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.68,
+     "dur_s": 6.0,
+     "vocales_s": 5.67,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 3.04,
+     "dur_s": 6.8,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 3.097,
+     "transcripcion": "Hubo siguientes. Con los años se instalaron refugios con provisiones y  postes que señalaban el camino."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.37,
+     "dur_s": 6.32,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hubo",
+     "ini": 0.7,
+     "fin": 1.16,
+     "p": 0.96
+    },
+    {
+     "w": "siguientes.",
+     "ini": 1.16,
+     "fin": 1.62,
+     "p": 0.996
+    },
+    {
+     "w": "Con",
+     "ini": 2.44,
+     "fin": 2.56,
+     "p": 0.992
+    },
+    {
+     "w": "los",
+     "ini": 2.56,
+     "fin": 2.72,
+     "p": 0.994
+    },
+    {
+     "w": "años",
+     "ini": 2.72,
+     "fin": 2.94,
+     "p": 0.998
+    },
+    {
+     "w": "se",
+     "ini": 2.94,
+     "fin": 3.14,
+     "p": 0.898
+    },
+    {
+     "w": "instalaron",
+     "ini": 3.14,
+     "fin": 3.62,
+     "p": 0.909
+    },
+    {
+     "w": "refugios",
+     "ini": 3.62,
+     "fin": 4.16,
+     "p": 0.988
+    },
+    {
+     "w": "con",
+     "ini": 4.16,
+     "fin": 4.36,
+     "p": 0.758
+    },
+    {
+     "w": "provisiones",
+     "ini": 4.36,
+     "fin": 5.04,
+     "p": 0.804
+    },
+    {
+     "w": "y",
+     "ini": 5.04,
+     "fin": 5.14,
+     "p": 0.993
+    },
+    {
+     "w": "postes",
+     "ini": 5.14,
+     "fin": 5.56,
+     "p": 0.984
+    },
+    {
+     "w": "que",
+     "ini": 5.56,
+     "fin": 5.68,
+     "p": 0.983
+    },
+    {
+     "w": "señalaban",
+     "ini": 5.68,
+     "fin": 6.22,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 6.22,
+     "fin": 6.36,
+     "p": 0.986
+    },
+    {
+     "w": "camino.",
+     "ini": 6.36,
+     "fin": 6.54,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "H14f",
+     "texto": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino.",
+     "ini": 0.7,
+     "fin": 6.54
+    }
+   ],
+   "final_db": -32.2,
+   "pico_db": -12.7
+  },
+  {
+   "id": "h14_5",
+   "texto": "En 1905 naufragó allí el Anjou. Sus veintidós hombres se refugiaron en la misma cala donde Musgrave echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.846,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 96,
+     "expr_st": 2.41,
+     "dur_s": 15.76,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "En 1905 naufragó allí el año. Sus 22 hombres se refugiaron en la misma cala,  donde más Grave echó el ancla la noche de lumo. A los nueve días encontraron un  depósito con comida y mantas. Se salvaron todos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.86,
+     "dur_s": 13.68,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "En 1905 naufragó allí el año, sus 22 hombres se refugiaron en la misma cala donde Masgrave hecho el ancla la noche del humo.  A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.895,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.66,
+     "dur_s": 13.04,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "En 1905, naufragó allí el Aniu. Sus 22 hombres se refugieron en la misma cala donde Masgrave  echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida  y mantas. Se salvaron todos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 94,
+     "expr_st": 2.6,
+     "dur_s": 13.92,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "En 1905 naufragó allí el Aniu. Sus 22 hombres se refugiaron en la misma cala donde más  Greve echó el ancla la noche del humo. A los nueve días encontraron un depósito  con comida y mantas. Se salvaron todos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.2,
+     "p": 0.907
+    },
+    {
+     "w": "1905",
+     "ini": 0.2,
+     "fin": 1.14,
+     "p": 0.987
+    },
+    {
+     "w": "naufragó",
+     "ini": 1.14,
+     "fin": 1.82,
+     "p": 0.739
+    },
+    {
+     "w": "allí",
+     "ini": 1.82,
+     "fin": 2.02,
+     "p": 0.975
+    },
+    {
+     "w": "el",
+     "ini": 2.02,
+     "fin": 2.26,
+     "p": 0.862
+    },
+    {
+     "w": "año,",
+     "ini": 2.26,
+     "fin": 2.44,
+     "p": 0.491
+    },
+    {
+     "w": "sus",
+     "ini": 3.04,
+     "fin": 3.44,
+     "p": 0.936
+    },
+    {
+     "w": "22",
+     "ini": 3.44,
+     "fin": 3.86,
+     "p": 0.978
+    },
+    {
+     "w": "hombres",
+     "ini": 3.86,
+     "fin": 4.2,
+     "p": 0.985
+    },
+    {
+     "w": "se",
+     "ini": 4.2,
+     "fin": 4.4,
+     "p": 0.995
+    },
+    {
+     "w": "refugiaron",
+     "ini": 4.4,
+     "fin": 4.96,
+     "p": 0.732
+    },
+    {
+     "w": "en",
+     "ini": 4.96,
+     "fin": 5.06,
+     "p": 0.993
+    },
+    {
+     "w": "la",
+     "ini": 5.06,
+     "fin": 5.16,
+     "p": 0.99
+    },
+    {
+     "w": "misma",
+     "ini": 5.16,
+     "fin": 5.4,
+     "p": 0.997
+    },
+    {
+     "w": "cala",
+     "ini": 5.4,
+     "fin": 5.84,
+     "p": 0.836
+    },
+    {
+     "w": "donde",
+     "ini": 5.84,
+     "fin": 6.0,
+     "p": 0.898
+    },
+    {
+     "w": "Masgrave",
+     "ini": 6.0,
+     "fin": 6.64,
+     "p": 0.766
+    },
+    {
+     "w": "hecho",
+     "ini": 6.64,
+     "fin": 6.86,
+     "p": 0.06
+    },
+    {
+     "w": "el",
+     "ini": 6.86,
+     "fin": 7.02,
+     "p": 0.991
+    },
+    {
+     "w": "ancla",
+     "ini": 7.02,
+     "fin": 7.28,
+     "p": 0.952
+    },
+    {
+     "w": "la",
+     "ini": 7.28,
+     "fin": 7.36,
+     "p": 0.885
+    },
+    {
+     "w": "noche",
+     "ini": 7.36,
+     "fin": 7.62,
+     "p": 0.995
+    },
+    {
+     "w": "del",
+     "ini": 7.62,
+     "fin": 7.8,
+     "p": 0.576
+    },
+    {
+     "w": "humo.",
+     "ini": 7.8,
+     "fin": 8.58,
+     "p": 0.967
+    },
+    {
+     "w": "A",
+     "ini": 8.6,
+     "fin": 8.78,
+     "p": 0.993
+    },
+    {
+     "w": "los",
+     "ini": 8.78,
+     "fin": 8.92,
+     "p": 0.999
+    },
+    {
+     "w": "nueve",
+     "ini": 8.92,
+     "fin": 9.18,
+     "p": 0.784
+    },
+    {
+     "w": "días",
+     "ini": 9.18,
+     "fin": 9.38,
+     "p": 0.996
+    },
+    {
+     "w": "encontraron",
+     "ini": 9.38,
+     "fin": 10.04,
+     "p": 0.952
+    },
+    {
+     "w": "un",
+     "ini": 10.04,
+     "fin": 10.12,
+     "p": 0.998
+    },
+    {
+     "w": "depósito",
+     "ini": 10.12,
+     "fin": 10.64,
+     "p": 0.991
+    },
+    {
+     "w": "con",
+     "ini": 10.64,
+     "fin": 10.86,
+     "p": 0.994
+    },
+    {
+     "w": "comida",
+     "ini": 10.86,
+     "fin": 11.22,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 11.22,
+     "fin": 11.38,
+     "p": 0.989
+    },
+    {
+     "w": "mantas.",
+     "ini": 11.38,
+     "fin": 11.84,
+     "p": 0.996
+    },
+    {
+     "w": "Se",
+     "ini": 12.34,
+     "fin": 12.54,
+     "p": 0.955
+    },
+    {
+     "w": "salvaron",
+     "ini": 12.54,
+     "fin": 12.98,
+     "p": 0.829
+    },
+    {
+     "w": "todos.",
+     "ini": 12.98,
+     "fin": 13.2,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "H14g",
+     "texto": "En 1905 naufragó allí el Anjou. Sus veintidós hombres se refugiaron en la misma cala donde Musgrave echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos.",
+     "ini": 0.0,
+     "fin": 13.2
+    }
+   ],
+   "final_db": -86.0,
+   "pico_db": -13.3
+  },
+  {
+   "id": "h14_6",
+   "texto": "Quizá nadie encendió nunca aquel fuego. Y aun así, fue la señal que hizo volver a alguien.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 91,
+     "expr_st": 2.56,
+     "dur_s": 6.24,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "Quizá nadie encendió nunca aquel fuego, y aun así, fue la señal que hizo volver a alguien."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 3.18,
+     "dur_s": 6.56,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 3.119,
+     "transcripcion": "Quizá nadie encendió nunca aquel fuego, y aun así fue la señal que hizo volver a alguien."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.01,
+     "dur_s": 5.76,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 3.086,
+     "transcripcion": "Quizá nadie encendió nunca aquel fuego, y aun así fue la señal que hizo volver a alguien."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.941,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 99,
+     "expr_st": 3.32,
+     "dur_s": 6.08,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 3.091,
+     "transcripcion": "Quizá nadie encendió nunca aquel fuego, y aún así fue la señal que hizo volver a alguien."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Quizá",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.76
+    },
+    {
+     "w": "nadie",
+     "ini": 0.86,
+     "fin": 1.16,
+     "p": 0.978
+    },
+    {
+     "w": "encendió",
+     "ini": 1.16,
+     "fin": 1.66,
+     "p": 0.948
+    },
+    {
+     "w": "nunca",
+     "ini": 1.66,
+     "fin": 1.98,
+     "p": 0.996
+    },
+    {
+     "w": "aquel",
+     "ini": 1.98,
+     "fin": 2.3,
+     "p": 0.969
+    },
+    {
+     "w": "fuego,",
+     "ini": 2.3,
+     "fin": 2.54,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 3.48,
+     "fin": 3.72,
+     "p": 0.974
+    },
+    {
+     "w": "aun",
+     "ini": 3.72,
+     "fin": 3.84,
+     "p": 0.382
+    },
+    {
+     "w": "así",
+     "ini": 3.84,
+     "fin": 4.2,
+     "p": 0.99
+    },
+    {
+     "w": "fue",
+     "ini": 4.2,
+     "fin": 4.84,
+     "p": 0.656
+    },
+    {
+     "w": "la",
+     "ini": 4.84,
+     "fin": 4.98,
+     "p": 0.99
+    },
+    {
+     "w": "señal",
+     "ini": 4.98,
+     "fin": 5.4,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 5.4,
+     "fin": 5.5,
+     "p": 0.996
+    },
+    {
+     "w": "hizo",
+     "ini": 5.5,
+     "fin": 5.72,
+     "p": 0.998
+    },
+    {
+     "w": "volver",
+     "ini": 5.72,
+     "fin": 5.98,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 5.98,
+     "fin": 6.2,
+     "p": 0.995
+    },
+    {
+     "w": "alguien.",
+     "ini": 6.2,
+     "fin": 6.44,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "H14h",
+     "texto": "Quizá nadie encendió nunca aquel fuego. Y aun así, fue la señal que hizo volver a alguien.",
+     "ini": 0.0,
+     "fin": 6.44
+    }
+   ],
+   "final_db": -62.6,
+   "pico_db": -12.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -1.0,
+  "duracion_s": 60.35,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.966,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.182,
+ "media_f0_hz": 98.667
+}

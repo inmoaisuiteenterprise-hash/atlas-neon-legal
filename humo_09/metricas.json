@@ -1,0 +1,941 @@
+{
+ "guion": "humo_09.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h09_1",
+   "texto": "En el invierno de 1865, los del sur ya no esperan a nadie. Han agrandado su bote para intentar llegar a Nueva Zelanda. Se van tres. Se quedan dos. En su libro, Raynal lo presenta como un acuerdo.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.88,
+     "dur_s": 15.36,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 3.039,
+     "transcripcion": "En el invierno de 1865, los del sur ya no esperan a nadie.  Han agrandado su bote para intentar llegar a Nueva Zelanda.  Se van tres. Se quedan dos.  En su libro, Reinal lo presenta como un acuerdo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 95,
+     "expr_st": 2.13,
+     "dur_s": 14.64,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "En el invierno de 1865, los del sur ya no esperan a nadie. Han agrandado su bote para  intentar llegar a Nueva Zelanda. Se van tres, se quedan dos. En su libro, Reinal lo  presenta como un acuerdo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.33,
+     "dur_s": 14.08,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "En el invierno de 1865, los del sur ya no esperan a nadie.  Han agrandado su bote para intentar llegar a Nueva Zelanda.  Se van tres.  Se quedan dos.  En su libro, Reinalo presenta como un acuerdo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.51,
+     "dur_s": 14.08,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "En el invierno de 1865, los del sur ya no esperan a nadie.  Han agrandado su bote para intentar llegar a Nueva Zelanda.  Se van tres.  Se quedan dos.  En su libro, Reinal lo presenta como un acuerdo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.872
+    },
+    {
+     "w": "el",
+     "ini": 0.86,
+     "fin": 0.96,
+     "p": 0.997
+    },
+    {
+     "w": "invierno",
+     "ini": 0.96,
+     "fin": 1.34,
+     "p": 0.977
+    },
+    {
+     "w": "de",
+     "ini": 1.34,
+     "fin": 1.5,
+     "p": 0.997
+    },
+    {
+     "w": "1865,",
+     "ini": 1.5,
+     "fin": 2.96,
+     "p": 0.987
+    },
+    {
+     "w": "los",
+     "ini": 3.52,
+     "fin": 3.64,
+     "p": 0.985
+    },
+    {
+     "w": "del",
+     "ini": 3.64,
+     "fin": 3.8,
+     "p": 0.994
+    },
+    {
+     "w": "sur",
+     "ini": 3.8,
+     "fin": 4.04,
+     "p": 0.824
+    },
+    {
+     "w": "ya",
+     "ini": 4.04,
+     "fin": 4.28,
+     "p": 0.987
+    },
+    {
+     "w": "no",
+     "ini": 4.28,
+     "fin": 4.4,
+     "p": 0.999
+    },
+    {
+     "w": "esperan",
+     "ini": 4.4,
+     "fin": 4.84,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 4.84,
+     "fin": 4.9,
+     "p": 1.0
+    },
+    {
+     "w": "nadie.",
+     "ini": 4.9,
+     "fin": 5.16,
+     "p": 0.999
+    },
+    {
+     "w": "Han",
+     "ini": 6.0,
+     "fin": 6.3,
+     "p": 0.968
+    },
+    {
+     "w": "agrandado",
+     "ini": 6.3,
+     "fin": 6.78,
+     "p": 0.986
+    },
+    {
+     "w": "su",
+     "ini": 6.78,
+     "fin": 6.96,
+     "p": 0.992
+    },
+    {
+     "w": "bote",
+     "ini": 6.96,
+     "fin": 7.22,
+     "p": 0.992
+    },
+    {
+     "w": "para",
+     "ini": 7.22,
+     "fin": 7.44,
+     "p": 0.995
+    },
+    {
+     "w": "intentar",
+     "ini": 7.44,
+     "fin": 7.82,
+     "p": 0.999
+    },
+    {
+     "w": "llegar",
+     "ini": 7.82,
+     "fin": 8.14,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 8.14,
+     "fin": 8.34,
+     "p": 0.998
+    },
+    {
+     "w": "Nueva",
+     "ini": 8.34,
+     "fin": 8.6,
+     "p": 0.978
+    },
+    {
+     "w": "Zelanda.",
+     "ini": 8.6,
+     "fin": 9.04,
+     "p": 0.959
+    },
+    {
+     "w": "Se",
+     "ini": 9.64,
+     "fin": 9.76,
+     "p": 0.85
+    },
+    {
+     "w": "van",
+     "ini": 9.76,
+     "fin": 9.92,
+     "p": 0.989
+    },
+    {
+     "w": "tres.",
+     "ini": 9.92,
+     "fin": 10.16,
+     "p": 0.848
+    },
+    {
+     "w": "Se",
+     "ini": 10.8,
+     "fin": 10.92,
+     "p": 0.986
+    },
+    {
+     "w": "quedan",
+     "ini": 10.92,
+     "fin": 11.26,
+     "p": 0.998
+    },
+    {
+     "w": "dos.",
+     "ini": 11.26,
+     "fin": 11.4,
+     "p": 0.996
+    },
+    {
+     "w": "En",
+     "ini": 12.28,
+     "fin": 12.42,
+     "p": 0.996
+    },
+    {
+     "w": "su",
+     "ini": 12.42,
+     "fin": 12.58,
+     "p": 0.998
+    },
+    {
+     "w": "libro,",
+     "ini": 12.58,
+     "fin": 12.86,
+     "p": 0.998
+    },
+    {
+     "w": "Reinal",
+     "ini": 13.36,
+     "fin": 13.68,
+     "p": 0.719
+    },
+    {
+     "w": "lo",
+     "ini": 13.68,
+     "fin": 13.9,
+     "p": 0.778
+    },
+    {
+     "w": "presenta",
+     "ini": 13.9,
+     "fin": 14.38,
+     "p": 0.996
+    },
+    {
+     "w": "como",
+     "ini": 14.38,
+     "fin": 14.6,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 14.6,
+     "fin": 14.76,
+     "p": 0.997
+    },
+    {
+     "w": "acuerdo.",
+     "ini": 14.76,
+     "fin": 15.02,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "H09a",
+     "texto": "En el invierno de 1865, los del sur ya no esperan a nadie. Han agrandado su bote para intentar llegar a Nueva Zelanda.",
+     "ini": 0.0,
+     "fin": 9.04
+    },
+    {
+     "id": "H09b",
+     "texto": "Se van tres. Se quedan dos.",
+     "ini": 9.64,
+     "fin": 11.4
+    },
+    {
+     "id": "H09c",
+     "texto": "En su libro, Raynal lo presenta como un acuerdo.",
+     "ini": 12.28,
+     "fin": 15.02
+    }
+   ],
+   "final_db": -67.0,
+   "pico_db": -12.0
+  },
+  {
+   "id": "h09_2",
+   "texto": "El diario de Musgrave suena distinto. Una mañana, con todo preparado, los demás le ruegan que no zarpe. Temen un temporal. Tenían miedo de ir, escribe. Y tampoco querían quedarse.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.9,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 107,
+     "expr_st": 3.77,
+     "dur_s": 13.84,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 3.142,
+     "transcripcion": "El diario de Masgrave suena distinto. Una mañana, con todo preparado, los demás le  ruegan que nos arpe. Temen un temporal. Tenían miedo de ir, escribe y tampoco querían quedarse."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.933,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 14.8,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 3.012,
+     "transcripcion": "El diario de Masgrave suena distinto. Una mañana, con todo preparado, los demás le  ruegan que no salpe. Temen un temporal, tenían miedo de ir, escribe, y tampoco querían quedarse."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.88,
+     "dur_s": 13.52,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "El diario de Masgrave suena distinto. Una mañana, con todo preparado, los demás le  ruegan que nos arpe. Temen un temporal. Tenían miedo de ir, escribe, y tampoco querían  quedarse."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.933,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 3.15,
+     "dur_s": 11.76,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 3.052,
+     "transcripcion": "El diario de Mascrape suena distinto. Una mañana, con todo preparado, los demás le  ruegan que no sarpe. Temen un temporal, tenían miedo de ir, escribe, y tampoco querían  quedarse."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.715
+    },
+    {
+     "w": "diario",
+     "ini": 0.88,
+     "fin": 1.14,
+     "p": 0.941
+    },
+    {
+     "w": "de",
+     "ini": 1.14,
+     "fin": 1.3,
+     "p": 0.961
+    },
+    {
+     "w": "Masgrave",
+     "ini": 1.3,
+     "fin": 1.78,
+     "p": 0.563
+    },
+    {
+     "w": "suena",
+     "ini": 1.78,
+     "fin": 2.06,
+     "p": 0.992
+    },
+    {
+     "w": "distinto.",
+     "ini": 2.06,
+     "fin": 2.62,
+     "p": 0.997
+    },
+    {
+     "w": "Una",
+     "ini": 3.36,
+     "fin": 3.64,
+     "p": 0.879
+    },
+    {
+     "w": "mañana,",
+     "ini": 3.64,
+     "fin": 4.02,
+     "p": 0.99
+    },
+    {
+     "w": "con",
+     "ini": 4.5,
+     "fin": 4.74,
+     "p": 0.997
+    },
+    {
+     "w": "todo",
+     "ini": 4.74,
+     "fin": 4.96,
+     "p": 0.999
+    },
+    {
+     "w": "preparado,",
+     "ini": 4.96,
+     "fin": 5.58,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 6.04,
+     "fin": 6.16,
+     "p": 0.995
+    },
+    {
+     "w": "demás",
+     "ini": 6.16,
+     "fin": 6.4,
+     "p": 0.978
+    },
+    {
+     "w": "le",
+     "ini": 6.4,
+     "fin": 6.62,
+     "p": 0.977
+    },
+    {
+     "w": "ruegan",
+     "ini": 6.62,
+     "fin": 6.96,
+     "p": 0.823
+    },
+    {
+     "w": "que",
+     "ini": 6.96,
+     "fin": 7.08,
+     "p": 0.992
+    },
+    {
+     "w": "nos",
+     "ini": 7.08,
+     "fin": 7.24,
+     "p": 0.463
+    },
+    {
+     "w": "arpe.",
+     "ini": 7.24,
+     "fin": 7.64,
+     "p": 0.992
+    },
+    {
+     "w": "Temen",
+     "ini": 8.3,
+     "fin": 8.64,
+     "p": 0.967
+    },
+    {
+     "w": "un",
+     "ini": 8.64,
+     "fin": 8.76,
+     "p": 0.997
+    },
+    {
+     "w": "temporal.",
+     "ini": 8.76,
+     "fin": 9.08,
+     "p": 0.998
+    },
+    {
+     "w": "Tenían",
+     "ini": 9.9,
+     "fin": 10.24,
+     "p": 0.98
+    },
+    {
+     "w": "miedo",
+     "ini": 10.24,
+     "fin": 10.48,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 10.48,
+     "fin": 10.7,
+     "p": 0.999
+    },
+    {
+     "w": "ir,",
+     "ini": 10.7,
+     "fin": 10.92,
+     "p": 0.996
+    },
+    {
+     "w": "escribe",
+     "ini": 11.4,
+     "fin": 11.8,
+     "p": 0.894
+    },
+    {
+     "w": "y",
+     "ini": 11.8,
+     "fin": 12.5,
+     "p": 0.483
+    },
+    {
+     "w": "tampoco",
+     "ini": 12.5,
+     "fin": 12.76,
+     "p": 0.992
+    },
+    {
+     "w": "querían",
+     "ini": 12.76,
+     "fin": 13.26,
+     "p": 0.993
+    },
+    {
+     "w": "quedarse.",
+     "ini": 13.26,
+     "fin": 13.66,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "H09d",
+     "texto": "El diario de Musgrave suena distinto. Una mañana, con todo preparado, los demás le ruegan que no zarpe. Temen un temporal.",
+     "ini": 0.0,
+     "fin": 9.08
+    },
+    {
+     "id": "H09e",
+     "texto": "Tenían miedo de ir, escribe. Y tampoco querían quedarse.",
+     "ini": 9.9,
+     "fin": 13.66
+    }
+   ],
+   "final_db": -32.1,
+   "pico_db": -11.2
+  },
+  {
+   "id": "h09_3",
+   "texto": "El 19 de julio salen tres. Cinco días en mar abierto, más de cuatrocientos kilómetros, en un bote reformado. Llegan. Y Musgrave busca enseguida un barco para volver. Ese barco es el Flying Scud. Ya sabes lo que creyeron ver desde la cubierta.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.93,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.49,
+     "dur_s": 17.36,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "El 19 de julio salen tres. Cinco días en mar abierto, más de 400 kilómetros en un bote reformado.  Llegan, y Masgrave busca enseguida un barco para volver.  Ese barco es el Flying Skad, ya sabes lo que creyeron ver desde la cubierta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.907,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.89,
+     "dur_s": 15.84,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "El 19 de julio salen 3, 5 días en mar abierto, más de 400 kilómetros en un bote reformado.  Llegan, y Masgrave busca enseguida un barco para volver.  Ese barco es el Flying Scud, ya sabes lo que creyeron ver desde la cubierta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.884,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 105,
+     "expr_st": 3.2,
+     "dur_s": 16.64,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 3.013,
+     "transcripcion": "El 19 de julio salen 3, 5 días en mar abierto, más de 400 kilómetros, en un bote reformado.  Llegan.  Y Masgrave busca enseguida un barco para volver.  Ese barco es el Flying Skad.  Ya sabes lo que creyeron ver desde la cubierta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.73,
+     "dur_s": 17.28,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "El 19 de julio salen tres, cinco días en mar abierto, más de 400 kilómetros en un  bote reformado, llegan, y más Grave busca enseguida un barco para volver.  Ese barco es el Flying Scud, ya sabes lo que creyeron ver desde la cubierta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.12,
+     "p": 0.951
+    },
+    {
+     "w": "19",
+     "ini": 0.12,
+     "fin": 0.54,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 0.54,
+     "fin": 0.74,
+     "p": 0.995
+    },
+    {
+     "w": "julio",
+     "ini": 0.74,
+     "fin": 1.1,
+     "p": 0.87
+    },
+    {
+     "w": "salen",
+     "ini": 1.1,
+     "fin": 1.44,
+     "p": 0.848
+    },
+    {
+     "w": "3,",
+     "ini": 1.44,
+     "fin": 1.7,
+     "p": 0.383
+    },
+    {
+     "w": "5",
+     "ini": 2.26,
+     "fin": 2.58,
+     "p": 0.932
+    },
+    {
+     "w": "días",
+     "ini": 2.58,
+     "fin": 2.86,
+     "p": 0.99
+    },
+    {
+     "w": "en",
+     "ini": 2.86,
+     "fin": 3.08,
+     "p": 0.994
+    },
+    {
+     "w": "mar",
+     "ini": 3.08,
+     "fin": 3.24,
+     "p": 0.861
+    },
+    {
+     "w": "abierto,",
+     "ini": 3.24,
+     "fin": 3.66,
+     "p": 0.994
+    },
+    {
+     "w": "más",
+     "ini": 3.98,
+     "fin": 4.12,
+     "p": 0.814
+    },
+    {
+     "w": "de",
+     "ini": 4.12,
+     "fin": 4.26,
+     "p": 0.995
+    },
+    {
+     "w": "400",
+     "ini": 4.26,
+     "fin": 4.62,
+     "p": 0.984
+    },
+    {
+     "w": "kilómetros,",
+     "ini": 4.62,
+     "fin": 5.52,
+     "p": 0.871
+    },
+    {
+     "w": "en",
+     "ini": 5.82,
+     "fin": 5.94,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 5.94,
+     "fin": 6.04,
+     "p": 0.998
+    },
+    {
+     "w": "bote",
+     "ini": 6.04,
+     "fin": 6.28,
+     "p": 0.974
+    },
+    {
+     "w": "reformado.",
+     "ini": 6.28,
+     "fin": 6.9,
+     "p": 0.995
+    },
+    {
+     "w": "Llegan.",
+     "ini": 7.46,
+     "fin": 7.82,
+     "p": 0.885
+    },
+    {
+     "w": "Y",
+     "ini": 8.6,
+     "fin": 8.8,
+     "p": 0.938
+    },
+    {
+     "w": "Masgrave",
+     "ini": 8.8,
+     "fin": 9.3,
+     "p": 0.533
+    },
+    {
+     "w": "busca",
+     "ini": 9.3,
+     "fin": 9.58,
+     "p": 0.997
+    },
+    {
+     "w": "enseguida",
+     "ini": 9.58,
+     "fin": 10.16,
+     "p": 0.974
+    },
+    {
+     "w": "un",
+     "ini": 10.16,
+     "fin": 10.28,
+     "p": 0.996
+    },
+    {
+     "w": "barco",
+     "ini": 10.28,
+     "fin": 10.64,
+     "p": 0.995
+    },
+    {
+     "w": "para",
+     "ini": 10.64,
+     "fin": 10.8,
+     "p": 0.996
+    },
+    {
+     "w": "volver.",
+     "ini": 10.8,
+     "fin": 11.1,
+     "p": 0.997
+    },
+    {
+     "w": "Ese",
+     "ini": 11.96,
+     "fin": 12.22,
+     "p": 0.956
+    },
+    {
+     "w": "barco",
+     "ini": 12.22,
+     "fin": 12.58,
+     "p": 0.999
+    },
+    {
+     "w": "es",
+     "ini": 12.58,
+     "fin": 12.76,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 12.76,
+     "fin": 12.88,
+     "p": 0.984
+    },
+    {
+     "w": "Flying",
+     "ini": 12.88,
+     "fin": 13.14,
+     "p": 0.633
+    },
+    {
+     "w": "Skad.",
+     "ini": 13.14,
+     "fin": 13.6,
+     "p": 0.505
+    },
+    {
+     "w": "Ya",
+     "ini": 14.24,
+     "fin": 14.44,
+     "p": 0.968
+    },
+    {
+     "w": "sabes",
+     "ini": 14.44,
+     "fin": 14.74,
+     "p": 0.996
+    },
+    {
+     "w": "lo",
+     "ini": 14.74,
+     "fin": 14.94,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 14.94,
+     "fin": 15.06,
+     "p": 0.997
+    },
+    {
+     "w": "creyeron",
+     "ini": 15.06,
+     "fin": 15.48,
+     "p": 0.998
+    },
+    {
+     "w": "ver",
+     "ini": 15.48,
+     "fin": 15.64,
+     "p": 0.649
+    },
+    {
+     "w": "desde",
+     "ini": 15.64,
+     "fin": 15.82,
+     "p": 0.983
+    },
+    {
+     "w": "la",
+     "ini": 15.82,
+     "fin": 16.0,
+     "p": 0.997
+    },
+    {
+     "w": "cubierta.",
+     "ini": 16.0,
+     "fin": 16.48,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "H09f",
+     "texto": "El 19 de julio salen tres. Cinco días en mar abierto, más de cuatrocientos kilómetros, en un bote reformado.",
+     "ini": 0.0,
+     "fin": 6.9
+    },
+    {
+     "id": "H09g",
+     "texto": "Llegan. Y Musgrave busca enseguida un barco para volver.",
+     "ini": 7.46,
+     "fin": 11.1
+    },
+    {
+     "id": "H09h",
+     "texto": "Ese barco es el Flying Scud. Ya sabes lo que creyeron ver desde la cubierta.",
+     "ini": 11.96,
+     "fin": 16.48
+    }
+   ],
+   "final_db": -43.7,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": -0.9,
+  "duracion_s": 46.9,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.919,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.283,
+ "media_f0_hz": 105.0
+}

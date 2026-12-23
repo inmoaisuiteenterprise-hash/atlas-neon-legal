@@ -1,0 +1,917 @@
+{
+ "guion": "humo_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h03_1",
+   "texto": "Para entenderlo hay que retroceder casi veinte meses. En la noche del 2 al 3 de enero de 1864, un temporal lanza la goleta Grafton contra las rocas, en el sur de la isla.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.57,
+     "dur_s": 12.56,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "Para entenderlo hay que retroceder casi 20 meses. En la noche del 2 al 3 de enero de  1864 un temporal lanza la Goleta Grafton contra las rocas en el sur de la isla."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 3.33,
+     "dur_s": 12.32,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 3.127,
+     "transcripcion": "Para entenderlo hay que retroceder casi 20 meses. En la noche del 2 al 3 de enero de  1864, un temporal lanza la goleta Grafton contra las rocas en el sur de la isla."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.12,
+     "dur_s": 10.8,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Para entenderlo hay que retroceder casi 20 meses.  En la noche del 2 al 3 de enero de 1864 un temporal lanza la goleta Grafton contra las rocas en el sur de la isla."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.67,
+     "dur_s": 11.6,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 3.022,
+     "transcripcion": "Para entenderlo hay que retroceder casi veinte meses.  En la noche del 2 al 3 de enero de 1864,  un temporal lanza la Goleta Grafton contra las rocas en el sur de la isla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Para",
+     "ini": 0.0,
+     "fin": 0.96,
+     "p": 0.939
+    },
+    {
+     "w": "entenderlo",
+     "ini": 0.96,
+     "fin": 1.54,
+     "p": 0.997
+    },
+    {
+     "w": "hay",
+     "ini": 1.54,
+     "fin": 1.68,
+     "p": 0.731
+    },
+    {
+     "w": "que",
+     "ini": 1.68,
+     "fin": 1.82,
+     "p": 0.999
+    },
+    {
+     "w": "retroceder",
+     "ini": 1.82,
+     "fin": 2.4,
+     "p": 0.995
+    },
+    {
+     "w": "casi",
+     "ini": 2.4,
+     "fin": 2.6,
+     "p": 0.992
+    },
+    {
+     "w": "20",
+     "ini": 2.6,
+     "fin": 3.0,
+     "p": 0.646
+    },
+    {
+     "w": "meses.",
+     "ini": 3.0,
+     "fin": 3.38,
+     "p": 0.999
+    },
+    {
+     "w": "En",
+     "ini": 4.06,
+     "fin": 4.18,
+     "p": 0.987
+    },
+    {
+     "w": "la",
+     "ini": 4.18,
+     "fin": 4.28,
+     "p": 0.998
+    },
+    {
+     "w": "noche",
+     "ini": 4.28,
+     "fin": 4.5,
+     "p": 0.997
+    },
+    {
+     "w": "del",
+     "ini": 4.5,
+     "fin": 4.68,
+     "p": 0.978
+    },
+    {
+     "w": "2",
+     "ini": 4.68,
+     "fin": 4.92,
+     "p": 0.93
+    },
+    {
+     "w": "al",
+     "ini": 4.92,
+     "fin": 5.04,
+     "p": 0.918
+    },
+    {
+     "w": "3",
+     "ini": 5.04,
+     "fin": 5.3,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 5.3,
+     "fin": 5.46,
+     "p": 0.996
+    },
+    {
+     "w": "enero",
+     "ini": 5.46,
+     "fin": 5.74,
+     "p": 0.978
+    },
+    {
+     "w": "de",
+     "ini": 5.74,
+     "fin": 5.86,
+     "p": 0.996
+    },
+    {
+     "w": "1864,",
+     "ini": 6.74,
+     "fin": 7.26,
+     "p": 0.989
+    },
+    {
+     "w": "un",
+     "ini": 7.86,
+     "fin": 8.1,
+     "p": 0.973
+    },
+    {
+     "w": "temporal",
+     "ini": 8.1,
+     "fin": 8.42,
+     "p": 0.987
+    },
+    {
+     "w": "lanza",
+     "ini": 8.42,
+     "fin": 8.9,
+     "p": 0.986
+    },
+    {
+     "w": "la",
+     "ini": 8.9,
+     "fin": 9.0,
+     "p": 0.965
+    },
+    {
+     "w": "goleta",
+     "ini": 9.0,
+     "fin": 9.42,
+     "p": 0.802
+    },
+    {
+     "w": "Grafton",
+     "ini": 9.42,
+     "fin": 9.84,
+     "p": 0.721
+    },
+    {
+     "w": "contra",
+     "ini": 9.84,
+     "fin": 10.14,
+     "p": 0.938
+    },
+    {
+     "w": "las",
+     "ini": 10.14,
+     "fin": 10.34,
+     "p": 0.972
+    },
+    {
+     "w": "rocas",
+     "ini": 10.34,
+     "fin": 10.68,
+     "p": 0.935
+    },
+    {
+     "w": "en",
+     "ini": 10.68,
+     "fin": 11.24,
+     "p": 0.685
+    },
+    {
+     "w": "el",
+     "ini": 11.24,
+     "fin": 11.36,
+     "p": 0.997
+    },
+    {
+     "w": "sur",
+     "ini": 11.36,
+     "fin": 11.52,
+     "p": 0.984
+    },
+    {
+     "w": "de",
+     "ini": 11.52,
+     "fin": 11.66,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 11.66,
+     "fin": 11.76,
+     "p": 0.996
+    },
+    {
+     "w": "isla.",
+     "ini": 11.76,
+     "fin": 12.04,
+     "p": 0.932
+    }
+   ],
+   "frases": [
+    {
+     "id": "H03a",
+     "texto": "Para entenderlo hay que retroceder casi veinte meses.",
+     "ini": 0.0,
+     "fin": 3.38
+    },
+    {
+     "id": "H03b",
+     "texto": "En la noche del 2 al 3 de enero de 1864, un temporal lanza la goleta Grafton contra las rocas, en el sur de la isla.",
+     "ini": 4.06,
+     "fin": 12.04
+    }
+   ],
+   "final_db": -67.6,
+   "pico_db": -11.9
+  },
+  {
+   "id": "h03_2",
+   "texto": "Son cinco: el capitán, un francés, un noruego, un inglés y un portugués. Llegan todos a tierra. Y tienen una suerte enorme. El barco queda encajado a unos cincuenta metros de la orilla, y pueden volver a él.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.67,
+     "dur_s": 15.44,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Son cinco, el capitán, un francés, un noruego, un inglés y un portugués.  Llegan todos a tierra y tienen una suerte enorme.  El barco queda encajado a unos 50 metros de la orilla y pueden volver a él."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 3.08,
+     "dur_s": 15.68,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 3.08,
+     "transcripcion": "Son cinco, el capitán, un francés, un noruego, un inglés y un portugués.  Llegan todos a tierra y tienen una suerte enorme.  El barco queda encajado a unos 50 metros de la orilla y pueden volver a él."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.31,
+     "dur_s": 14.8,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "son cinco el capitán un francés un noruego un inglés y un portugués llegan  todos a tierra y tienen una suerte enorme el barco queda encajado a unos  50 metros de la orilla y pueden volver a él"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.972,
+     "f0_hz": 97,
+     "expr_st": 2.6,
+     "dur_s": 15.2,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.985,
+     "transcripcion": "Son cinco, el capitán, un francés, un noruego, un inglés y un portugués, llegan todos a tierra y tienen una suerte enorme.  El barco queda encajado a unos 50 metros de la orilla y pueden volver a él."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Son",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.721
+    },
+    {
+     "w": "cinco,",
+     "ini": 0.78,
+     "fin": 1.16,
+     "p": 0.821
+    },
+    {
+     "w": "el",
+     "ini": 1.64,
+     "fin": 1.8,
+     "p": 0.93
+    },
+    {
+     "w": "capitán,",
+     "ini": 1.8,
+     "fin": 2.28,
+     "p": 0.805
+    },
+    {
+     "w": "un",
+     "ini": 2.8,
+     "fin": 2.9,
+     "p": 0.991
+    },
+    {
+     "w": "francés,",
+     "ini": 2.9,
+     "fin": 3.46,
+     "p": 0.985
+    },
+    {
+     "w": "un",
+     "ini": 3.96,
+     "fin": 4.06,
+     "p": 0.996
+    },
+    {
+     "w": "noruego,",
+     "ini": 4.06,
+     "fin": 4.48,
+     "p": 0.969
+    },
+    {
+     "w": "un",
+     "ini": 4.98,
+     "fin": 5.08,
+     "p": 0.998
+    },
+    {
+     "w": "inglés",
+     "ini": 5.08,
+     "fin": 5.34,
+     "p": 0.968
+    },
+    {
+     "w": "y",
+     "ini": 5.34,
+     "fin": 5.88,
+     "p": 0.906
+    },
+    {
+     "w": "un",
+     "ini": 5.88,
+     "fin": 6.0,
+     "p": 0.998
+    },
+    {
+     "w": "portugués.",
+     "ini": 6.0,
+     "fin": 6.54,
+     "p": 0.966
+    },
+    {
+     "w": "Llegan",
+     "ini": 7.16,
+     "fin": 7.64,
+     "p": 0.929
+    },
+    {
+     "w": "todos",
+     "ini": 7.64,
+     "fin": 7.88,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 7.88,
+     "fin": 8.1,
+     "p": 0.999
+    },
+    {
+     "w": "tierra",
+     "ini": 8.1,
+     "fin": 8.38,
+     "p": 0.977
+    },
+    {
+     "w": "y",
+     "ini": 8.38,
+     "fin": 9.22,
+     "p": 0.588
+    },
+    {
+     "w": "tienen",
+     "ini": 9.22,
+     "fin": 9.46,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 9.46,
+     "fin": 9.68,
+     "p": 0.998
+    },
+    {
+     "w": "suerte",
+     "ini": 9.68,
+     "fin": 10.0,
+     "p": 0.994
+    },
+    {
+     "w": "enorme.",
+     "ini": 10.0,
+     "fin": 10.32,
+     "p": 0.999
+    },
+    {
+     "w": "El",
+     "ini": 11.18,
+     "fin": 11.3,
+     "p": 0.988
+    },
+    {
+     "w": "barco",
+     "ini": 11.3,
+     "fin": 11.62,
+     "p": 0.998
+    },
+    {
+     "w": "queda",
+     "ini": 11.62,
+     "fin": 11.82,
+     "p": 0.995
+    },
+    {
+     "w": "encajado",
+     "ini": 11.82,
+     "fin": 12.36,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 12.36,
+     "fin": 12.46,
+     "p": 0.998
+    },
+    {
+     "w": "unos",
+     "ini": 12.46,
+     "fin": 12.6,
+     "p": 0.998
+    },
+    {
+     "w": "50",
+     "ini": 12.6,
+     "fin": 12.94,
+     "p": 0.728
+    },
+    {
+     "w": "metros",
+     "ini": 12.94,
+     "fin": 13.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 13.42,
+     "fin": 13.6,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 13.6,
+     "fin": 13.7,
+     "p": 1.0
+    },
+    {
+     "w": "orilla",
+     "ini": 13.7,
+     "fin": 14.02,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 14.02,
+     "fin": 14.56,
+     "p": 0.932
+    },
+    {
+     "w": "pueden",
+     "ini": 14.56,
+     "fin": 14.82,
+     "p": 0.933
+    },
+    {
+     "w": "volver",
+     "ini": 14.82,
+     "fin": 15.06,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 15.06,
+     "fin": 15.28,
+     "p": 0.996
+    },
+    {
+     "w": "él.",
+     "ini": 15.28,
+     "fin": 15.48,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "H03c",
+     "texto": "Son cinco: el capitán, un francés, un noruego, un inglés y un portugués. Llegan todos a tierra.",
+     "ini": 0.0,
+     "fin": 8.38
+    },
+    {
+     "id": "H03d",
+     "texto": "Y tienen una suerte enorme. El barco queda encajado a unos cincuenta metros de la orilla, y pueden volver a él.",
+     "ini": 8.38,
+     "fin": 15.48
+    }
+   ],
+   "final_db": -76.1,
+   "pico_db": -11.9
+  },
+  {
+   "id": "h03_3",
+   "texto": "Sacan velas, herramientas y un arma. Con los restos levantan una casa y la llaman Epigwaitt: una casa junto al agua. Creen que no hay nadie más. A las tres semanas oyen ladrar a un perro.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.972,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 2.55,
+     "dur_s": 12.88,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "Sacan velas, herramientas y un arma. Con los restos levantan una casa y la llaman epigwate,  una casa junto al agua. Creen que no hay nadie más. A las tres semanas oyen ladrar a un perro."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.946,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.96,
+     "dur_s": 12.56,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 3.028,
+     "transcripcion": "Sacan velas, herramientas y un arma.  Con los restos levantan una casa y la llaman Epic Weight, una casa junto al agua.  Creen que no hay nadie más.  A las tres semanas oyen ladrar a un perro."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 3.18,
+     "dur_s": 12.24,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 3.072,
+     "transcripcion": "Sacan velas, herramientas y un arma.  Con los restos levantan una casa y la llaman Epic Weight,  una casa junto al agua.  Creen que no hay nadie más.  A las tres semanas oyen ladrar a un perro."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.946,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.92,
+     "dur_s": 12.08,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 3.02,
+     "transcripcion": "Sacan velas, herramientas y un arma.  Con los restos levantan una casa y la llaman Epic Weight,  una casa junto al agua.  Creen que no hay nadie más.  A las tres semanas oyen ladrar a un perro."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Sacan",
+     "ini": 0.0,
+     "fin": 0.44,
+     "p": 0.781
+    },
+    {
+     "w": "velas,",
+     "ini": 0.44,
+     "fin": 0.86,
+     "p": 0.992
+    },
+    {
+     "w": "herramientas",
+     "ini": 1.1,
+     "fin": 1.76,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 1.76,
+     "fin": 1.9,
+     "p": 0.952
+    },
+    {
+     "w": "un",
+     "ini": 1.9,
+     "fin": 2.0,
+     "p": 0.975
+    },
+    {
+     "w": "arma.",
+     "ini": 2.0,
+     "fin": 2.24,
+     "p": 0.984
+    },
+    {
+     "w": "Con",
+     "ini": 2.8,
+     "fin": 3.04,
+     "p": 0.992
+    },
+    {
+     "w": "los",
+     "ini": 3.04,
+     "fin": 3.2,
+     "p": 0.998
+    },
+    {
+     "w": "restos",
+     "ini": 3.2,
+     "fin": 3.56,
+     "p": 0.992
+    },
+    {
+     "w": "levantan",
+     "ini": 3.56,
+     "fin": 4.0,
+     "p": 0.962
+    },
+    {
+     "w": "una",
+     "ini": 4.0,
+     "fin": 4.14,
+     "p": 0.998
+    },
+    {
+     "w": "casa",
+     "ini": 4.14,
+     "fin": 4.46,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 4.46,
+     "fin": 4.72,
+     "p": 0.963
+    },
+    {
+     "w": "la",
+     "ini": 4.72,
+     "fin": 4.82,
+     "p": 0.987
+    },
+    {
+     "w": "llaman",
+     "ini": 4.82,
+     "fin": 5.12,
+     "p": 0.995
+    },
+    {
+     "w": "Epic",
+     "ini": 5.12,
+     "fin": 5.38,
+     "p": 0.417
+    },
+    {
+     "w": "Weight,",
+     "ini": 5.38,
+     "fin": 5.74,
+     "p": 0.5
+    },
+    {
+     "w": "una",
+     "ini": 6.06,
+     "fin": 6.32,
+     "p": 0.99
+    },
+    {
+     "w": "casa",
+     "ini": 6.32,
+     "fin": 6.6,
+     "p": 0.997
+    },
+    {
+     "w": "junto",
+     "ini": 6.6,
+     "fin": 6.84,
+     "p": 0.996
+    },
+    {
+     "w": "al",
+     "ini": 6.84,
+     "fin": 7.08,
+     "p": 0.987
+    },
+    {
+     "w": "agua.",
+     "ini": 7.08,
+     "fin": 7.3,
+     "p": 0.999
+    },
+    {
+     "w": "Creen",
+     "ini": 7.94,
+     "fin": 8.32,
+     "p": 0.843
+    },
+    {
+     "w": "que",
+     "ini": 8.32,
+     "fin": 8.44,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 8.44,
+     "fin": 8.64,
+     "p": 0.997
+    },
+    {
+     "w": "hay",
+     "ini": 8.64,
+     "fin": 8.76,
+     "p": 0.998
+    },
+    {
+     "w": "nadie",
+     "ini": 8.76,
+     "fin": 9.0,
+     "p": 0.994
+    },
+    {
+     "w": "más.",
+     "ini": 9.0,
+     "fin": 9.26,
+     "p": 0.948
+    },
+    {
+     "w": "A",
+     "ini": 9.96,
+     "fin": 10.14,
+     "p": 0.957
+    },
+    {
+     "w": "las",
+     "ini": 10.14,
+     "fin": 10.28,
+     "p": 0.99
+    },
+    {
+     "w": "tres",
+     "ini": 10.28,
+     "fin": 10.46,
+     "p": 0.888
+    },
+    {
+     "w": "semanas",
+     "ini": 10.46,
+     "fin": 10.8,
+     "p": 0.998
+    },
+    {
+     "w": "oyen",
+     "ini": 10.8,
+     "fin": 11.3,
+     "p": 0.802
+    },
+    {
+     "w": "ladrar",
+     "ini": 11.3,
+     "fin": 11.64,
+     "p": 0.988
+    },
+    {
+     "w": "a",
+     "ini": 11.64,
+     "fin": 11.78,
+     "p": 0.991
+    },
+    {
+     "w": "un",
+     "ini": 11.78,
+     "fin": 11.88,
+     "p": 0.995
+    },
+    {
+     "w": "perro.",
+     "ini": 11.88,
+     "fin": 12.22,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "H03e",
+     "texto": "Sacan velas, herramientas y un arma. Con los restos levantan una casa y la llaman Epigwaitt: una casa junto al agua.",
+     "ini": 0.0,
+     "fin": 7.3
+    },
+    {
+     "id": "H03f",
+     "texto": "Creen que no hay nadie más. A las tres semanas oyen ladrar a un perro.",
+     "ini": 7.94,
+     "fin": 12.22
+    }
+   ],
+   "final_db": -27.2,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 41.09,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.964,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.197,
+ "media_f0_hz": 98.667
+}

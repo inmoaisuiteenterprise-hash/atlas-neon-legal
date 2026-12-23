@@ -1,0 +1,869 @@
+{
+ "guion": "humo_11.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h11_1",
+   "texto": "En octubre llega por correo la noticia del Invercauld. Por fin, otro naufragio. Por fin, una explicación. Un periódico de Melbourne lo da por resuelto. El humo venía, sin duda, de su campamento. Hay un problema. Las fechas.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.947,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 95,
+     "expr_st": 2.87,
+     "dur_s": 15.6,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 3.013,
+     "transcripcion": "En octubre llega por correo la noticia de Lindbergholt. Por fin otro naufragio. Por fin una explicación.  Un periódico de Melbourne lo da por resuelto. El humo venía sin duda de su campamento.  Hay un problema. Las fechas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 98,
+     "expr_st": 2.95,
+     "dur_s": 17.12,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 3.027,
+     "transcripcion": "En octubre llega por correo la noticia de Lindbergholt. Por fin, otro naufragio. Por fin, una explicación.  Un periódico de Melbourne lo da por resuelto. El humo venía sin duda de su campamento.  Hay un problema. Las fechas."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 102,
+     "expr_st": 3.54,
+     "dur_s": 15.6,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 3.146,
+     "transcripcion": "En octubre llega por correo la noticia de Lindbergholt. Por fin, otro naufragio. Por fin, una explicación.  Un periódico de Melbourne lo da por resuelto. El humo venía, sin duda, de su campamento. Hay un problema, las fechas."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 96,
+     "expr_st": 3.1,
+     "dur_s": 17.84,
+     "vocales_s": 3.87,
+     "atasco": false,
+     "total": 3.03,
+     "transcripcion": "En octubre llega por correo la noticia de Lindbergholt. Por fin otro neufragio. Por fin una explicación.  Un periódico de Melbourne lo da por resuelto. El humo venía sin duda de su campamento.  Hay un problema. Las fechas..."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.46,
+     "p": 0.829
+    },
+    {
+     "w": "octubre",
+     "ini": 0.46,
+     "fin": 0.84,
+     "p": 0.989
+    },
+    {
+     "w": "llega",
+     "ini": 0.84,
+     "fin": 1.02,
+     "p": 0.986
+    },
+    {
+     "w": "por",
+     "ini": 1.02,
+     "fin": 1.26,
+     "p": 0.945
+    },
+    {
+     "w": "correo",
+     "ini": 1.26,
+     "fin": 1.62,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 1.62,
+     "fin": 1.72,
+     "p": 0.99
+    },
+    {
+     "w": "noticia",
+     "ini": 1.72,
+     "fin": 2.14,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 2.14,
+     "fin": 2.26,
+     "p": 0.489
+    },
+    {
+     "w": "Lindbergholt.",
+     "ini": 2.26,
+     "fin": 2.88,
+     "p": 0.645
+    },
+    {
+     "w": "Por",
+     "ini": 3.4,
+     "fin": 3.64,
+     "p": 0.979
+    },
+    {
+     "w": "fin,",
+     "ini": 3.64,
+     "fin": 3.92,
+     "p": 0.975
+    },
+    {
+     "w": "otro",
+     "ini": 4.28,
+     "fin": 4.52,
+     "p": 0.994
+    },
+    {
+     "w": "naufragio.",
+     "ini": 4.52,
+     "fin": 5.2,
+     "p": 0.902
+    },
+    {
+     "w": "Por",
+     "ini": 5.66,
+     "fin": 5.84,
+     "p": 0.976
+    },
+    {
+     "w": "fin,",
+     "ini": 5.84,
+     "fin": 6.14,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 6.54,
+     "fin": 6.68,
+     "p": 0.996
+    },
+    {
+     "w": "explicación.",
+     "ini": 6.68,
+     "fin": 7.32,
+     "p": 0.991
+    },
+    {
+     "w": "Un",
+     "ini": 8.06,
+     "fin": 8.24,
+     "p": 0.944
+    },
+    {
+     "w": "periódico",
+     "ini": 8.24,
+     "fin": 8.8,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 8.8,
+     "fin": 8.9,
+     "p": 0.992
+    },
+    {
+     "w": "Melbourne",
+     "ini": 8.9,
+     "fin": 9.22,
+     "p": 0.795
+    },
+    {
+     "w": "lo",
+     "ini": 9.22,
+     "fin": 9.56,
+     "p": 0.992
+    },
+    {
+     "w": "da",
+     "ini": 9.56,
+     "fin": 9.68,
+     "p": 0.993
+    },
+    {
+     "w": "por",
+     "ini": 9.68,
+     "fin": 9.84,
+     "p": 0.994
+    },
+    {
+     "w": "resuelto.",
+     "ini": 9.84,
+     "fin": 10.38,
+     "p": 0.99
+    },
+    {
+     "w": "El",
+     "ini": 10.9,
+     "fin": 11.06,
+     "p": 0.966
+    },
+    {
+     "w": "humo",
+     "ini": 11.06,
+     "fin": 11.28,
+     "p": 0.99
+    },
+    {
+     "w": "venía,",
+     "ini": 11.28,
+     "fin": 11.68,
+     "p": 0.996
+    },
+    {
+     "w": "sin",
+     "ini": 11.82,
+     "fin": 11.92,
+     "p": 0.996
+    },
+    {
+     "w": "duda,",
+     "ini": 11.92,
+     "fin": 12.2,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 12.6,
+     "fin": 12.66,
+     "p": 0.998
+    },
+    {
+     "w": "su",
+     "ini": 12.66,
+     "fin": 12.76,
+     "p": 0.998
+    },
+    {
+     "w": "campamento.",
+     "ini": 12.76,
+     "fin": 13.32,
+     "p": 0.99
+    },
+    {
+     "w": "Hay",
+     "ini": 13.76,
+     "fin": 14.02,
+     "p": 0.9
+    },
+    {
+     "w": "un",
+     "ini": 14.02,
+     "fin": 14.12,
+     "p": 0.999
+    },
+    {
+     "w": "problema,",
+     "ini": 14.12,
+     "fin": 14.52,
+     "p": 0.999
+    },
+    {
+     "w": "las",
+     "ini": 14.98,
+     "fin": 15.08,
+     "p": 0.945
+    },
+    {
+     "w": "fechas.",
+     "ini": 15.08,
+     "fin": 15.42,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "H11a",
+     "texto": "En octubre llega por correo la noticia del Invercauld. Por fin, otro naufragio. Por fin, una explicación.",
+     "ini": 0.0,
+     "fin": 7.32
+    },
+    {
+     "id": "H11b",
+     "texto": "Un periódico de Melbourne lo da por resuelto. El humo venía, sin duda, de su campamento.",
+     "ini": 8.06,
+     "fin": 13.32
+    },
+    {
+     "id": "H11c",
+     "texto": "Hay un problema. Las fechas.",
+     "ini": 13.76,
+     "fin": 15.42
+    }
+   ],
+   "final_db": -27.6,
+   "pico_db": -11.5
+  },
+  {
+   "id": "h11_2",
+   "texto": "Los tres supervivientes se habían ido en un barco portugués, el Julian, hacia el 20 de mayo. El humo es del 23 de agosto. Tres meses después.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 94,
+     "expr_st": 2.34,
+     "dur_s": 10.32,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "Los tres supervivientes se habían ido en un barco portugués, el Julian,  hacia el 20 de mayo.  El humo es del 23 de agosto, tres meses después."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.977,
+     "f0_hz": 98,
+     "expr_st": 2.84,
+     "dur_s": 11.52,
+     "vocales_s": 3.56,
+     "atasco": false,
+     "total": 3.057,
+     "transcripcion": "Los tres supervivientes se habían ido en un barco portugués, el Julian,  hacia el 20 de mayo. El humo es del 23 de agosto, tres meses después."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 93,
+     "expr_st": 2.22,
+     "dur_s": 10.4,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "Los tres supervivientes se habían ido en un barco portugués, el Julian,  hacia el 20 de mayo. El humo es del 23 de agosto, tres meses después."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 96,
+     "expr_st": 2.55,
+     "dur_s": 10.96,
+     "vocales_s": 3.74,
+     "atasco": false,
+     "total": 2.999,
+     "transcripcion": "Los tres supervivientes se habían ido en un barco portugués, el Julian, hacia el 20 de mayo.  El humo es del 23 de agosto, tres meses después."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.875
+    },
+    {
+     "w": "tres",
+     "ini": 0.8,
+     "fin": 1.04,
+     "p": 0.942
+    },
+    {
+     "w": "supervivientes",
+     "ini": 1.04,
+     "fin": 1.76,
+     "p": 0.979
+    },
+    {
+     "w": "se",
+     "ini": 1.76,
+     "fin": 2.26,
+     "p": 0.976
+    },
+    {
+     "w": "habían",
+     "ini": 2.26,
+     "fin": 2.54,
+     "p": 0.992
+    },
+    {
+     "w": "ido",
+     "ini": 2.54,
+     "fin": 2.78,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 2.78,
+     "fin": 2.98,
+     "p": 0.985
+    },
+    {
+     "w": "un",
+     "ini": 2.98,
+     "fin": 3.1,
+     "p": 0.999
+    },
+    {
+     "w": "barco",
+     "ini": 3.1,
+     "fin": 3.46,
+     "p": 0.995
+    },
+    {
+     "w": "portugués,",
+     "ini": 3.46,
+     "fin": 4.04,
+     "p": 0.971
+    },
+    {
+     "w": "el",
+     "ini": 4.48,
+     "fin": 4.58,
+     "p": 0.863
+    },
+    {
+     "w": "Julian,",
+     "ini": 4.58,
+     "fin": 4.98,
+     "p": 0.554
+    },
+    {
+     "w": "hacia",
+     "ini": 5.48,
+     "fin": 5.66,
+     "p": 0.968
+    },
+    {
+     "w": "el",
+     "ini": 5.66,
+     "fin": 5.84,
+     "p": 0.991
+    },
+    {
+     "w": "20",
+     "ini": 5.84,
+     "fin": 6.08,
+     "p": 0.971
+    },
+    {
+     "w": "de",
+     "ini": 6.08,
+     "fin": 6.28,
+     "p": 0.999
+    },
+    {
+     "w": "mayo.",
+     "ini": 6.28,
+     "fin": 6.52,
+     "p": 0.862
+    },
+    {
+     "w": "El",
+     "ini": 7.4,
+     "fin": 7.56,
+     "p": 0.964
+    },
+    {
+     "w": "humo",
+     "ini": 7.56,
+     "fin": 7.86,
+     "p": 0.962
+    },
+    {
+     "w": "es",
+     "ini": 7.86,
+     "fin": 8.0,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 8.0,
+     "fin": 8.14,
+     "p": 0.96
+    },
+    {
+     "w": "23",
+     "ini": 8.14,
+     "fin": 8.62,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 8.62,
+     "fin": 8.84,
+     "p": 0.998
+    },
+    {
+     "w": "agosto,",
+     "ini": 8.84,
+     "fin": 9.24,
+     "p": 0.937
+    },
+    {
+     "w": "tres",
+     "ini": 10.0,
+     "fin": 10.36,
+     "p": 0.844
+    },
+    {
+     "w": "meses",
+     "ini": 10.36,
+     "fin": 10.66,
+     "p": 1.0
+    },
+    {
+     "w": "después.",
+     "ini": 10.66,
+     "fin": 11.02,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "H11d",
+     "texto": "Los tres supervivientes se habían ido en un barco portugués, el Julian, hacia el 20 de mayo. El humo es del 23 de agosto.",
+     "ini": 0.0,
+     "fin": 9.24
+    },
+    {
+     "id": "H11e",
+     "texto": "Tres meses después.",
+     "ini": 10.0,
+     "fin": 11.02
+    }
+   ],
+   "final_db": -67.0,
+   "pico_db": -12.0
+  },
+  {
+   "id": "h11_3",
+   "texto": "¿Y James? Un médico que examinó sus restos calculó que llevaba muerto más de un año. Autores posteriores creen que era el segundo oficial del Invercauld. Si el médico acertó, él tampoco encendió aquel fuego.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 3.12,
+     "dur_s": 13.12,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 3.056,
+     "transcripcion": "Y James, un médico que examinó sus restos calculó que llevaba muerto más de un año.  Autores posteriores creen que era el segundo oficial de Lindbergholt.  Si el médico acertó, él tampoco encendió aquel fuego."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 3.22,
+     "dur_s": 13.44,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 3.076,
+     "transcripcion": "Y James, un médico que examinó sus restos, calculó que llevaba muerto más de un año.  Autores posteriores creen que era el segundo oficial de Lindbergholt.  Si el médico acertó, él tampoco encendió aquel fuego."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.977,
+     "f0_hz": 95,
+     "expr_st": 3.82,
+     "dur_s": 14.16,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 3.197,
+     "transcripcion": "Y James, un médico que examinó sus restos, calculó que llevaba muerto más de un año.  Autores posteriores creen que era el segundo oficial de Lindbergholt.  Si el médico acertó, él tampoco encendió aquel fuego."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.943,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.77,
+     "dur_s": 11.2,
+     "vocales_s": 6.25,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "Y James, un médico que examinó sus restos, calculó que llevaba muerto más de un año.  Autores posteriores creen que era el segundo oficial de Lindbergholt.  Si el médico acertó, él tampoco encendió aquel fuego."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.46
+    },
+    {
+     "w": "James,",
+     "ini": 0.74,
+     "fin": 1.06,
+     "p": 0.976
+    },
+    {
+     "w": "un",
+     "ini": 1.72,
+     "fin": 1.94,
+     "p": 0.996
+    },
+    {
+     "w": "médico",
+     "ini": 1.94,
+     "fin": 2.18,
+     "p": 0.993
+    },
+    {
+     "w": "que",
+     "ini": 2.18,
+     "fin": 2.44,
+     "p": 0.992
+    },
+    {
+     "w": "examinó",
+     "ini": 2.44,
+     "fin": 2.9,
+     "p": 0.99
+    },
+    {
+     "w": "sus",
+     "ini": 2.9,
+     "fin": 3.08,
+     "p": 0.986
+    },
+    {
+     "w": "restos,",
+     "ini": 3.08,
+     "fin": 3.52,
+     "p": 0.985
+    },
+    {
+     "w": "calculó",
+     "ini": 3.66,
+     "fin": 4.06,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 4.06,
+     "fin": 4.16,
+     "p": 0.991
+    },
+    {
+     "w": "llevaba",
+     "ini": 4.16,
+     "fin": 4.48,
+     "p": 0.995
+    },
+    {
+     "w": "muerto",
+     "ini": 4.48,
+     "fin": 4.88,
+     "p": 0.936
+    },
+    {
+     "w": "más",
+     "ini": 4.88,
+     "fin": 5.1,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 5.1,
+     "fin": 5.26,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 5.26,
+     "fin": 5.38,
+     "p": 0.982
+    },
+    {
+     "w": "año.",
+     "ini": 5.38,
+     "fin": 5.6,
+     "p": 0.999
+    },
+    {
+     "w": "Autores",
+     "ini": 6.56,
+     "fin": 7.08,
+     "p": 0.95
+    },
+    {
+     "w": "posteriores",
+     "ini": 7.08,
+     "fin": 7.6,
+     "p": 0.998
+    },
+    {
+     "w": "creen",
+     "ini": 7.6,
+     "fin": 8.22,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 8.22,
+     "fin": 8.34,
+     "p": 0.998
+    },
+    {
+     "w": "era",
+     "ini": 8.34,
+     "fin": 8.48,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 8.48,
+     "fin": 8.58,
+     "p": 0.996
+    },
+    {
+     "w": "segundo",
+     "ini": 8.58,
+     "fin": 8.84,
+     "p": 0.992
+    },
+    {
+     "w": "oficial",
+     "ini": 8.84,
+     "fin": 9.36,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 9.36,
+     "fin": 9.54,
+     "p": 0.915
+    },
+    {
+     "w": "Lindbergholt.",
+     "ini": 9.54,
+     "fin": 10.16,
+     "p": 0.803
+    },
+    {
+     "w": "Si",
+     "ini": 10.82,
+     "fin": 11.06,
+     "p": 0.98
+    },
+    {
+     "w": "el",
+     "ini": 11.06,
+     "fin": 11.16,
+     "p": 0.993
+    },
+    {
+     "w": "médico",
+     "ini": 11.16,
+     "fin": 11.38,
+     "p": 0.995
+    },
+    {
+     "w": "acertó,",
+     "ini": 11.38,
+     "fin": 11.96,
+     "p": 0.978
+    },
+    {
+     "w": "él",
+     "ini": 12.44,
+     "fin": 12.54,
+     "p": 0.95
+    },
+    {
+     "w": "tampoco",
+     "ini": 12.54,
+     "fin": 12.88,
+     "p": 0.997
+    },
+    {
+     "w": "encendió",
+     "ini": 12.88,
+     "fin": 13.44,
+     "p": 0.949
+    },
+    {
+     "w": "aquel",
+     "ini": 13.44,
+     "fin": 13.66,
+     "p": 0.971
+    },
+    {
+     "w": "fuego.",
+     "ini": 13.66,
+     "fin": 13.86,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "H11f",
+     "texto": "¿Y James? Un médico que examinó sus restos calculó que llevaba muerto más de un año. Autores posteriores creen que era el segundo oficial del Invercauld.",
+     "ini": 0.0,
+     "fin": 9.36
+    },
+    {
+     "id": "H11g",
+     "texto": "Si el médico acertó, él tampoco encendió aquel fuego.",
+     "ini": 10.82,
+     "fin": 13.86
+    }
+   ],
+   "final_db": -71.1,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.2,
+  "ganancia_global_db": 1.1,
+  "duracion_s": 41.77,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.963,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.977,
+ "media_expr_st": 3.4,
+ "media_f0_hz": 98.333
+}

@@ -1,0 +1,728 @@
+{
+ "guion": "humo_06.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h06_1",
+   "texto": "Y aquí aparece el detalle más extraño del diario. Durante meses, Musgrave escribe el nombre del lugar donde cree estar: Sarah’s Bosom. Ese puerto existía. En su orilla había un poblado, abandonado hacía unos doce años. Pero estaba en el norte. Musgrave vivía en Carnley, en el sur.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.812,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.37,
+     "dur_s": 18.72,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.776,
+     "transcripcion": "Y aquí aparece el detalle más extraño del diario.  Durante meses, Masgrave escribe el nombre del lugar donde creestar.  Saras Busom, ese puerto existía.  En su orilla había un poblado abandonado hace unos 12 años,  pero estaba en el norte.  Masgrave vivía en Karni, en el sur."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.854,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.46,
+     "dur_s": 19.68,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "Y aquí aparece el detalle más extraño del diario. Durante meses, Masgrave escribe el  nombre del lugar donde cree estar. Sarasbúsom. Ese puerto existía. En su orilla había un  poblado, abandonado hacia unos 12 años, pero estaba en el norte. Masgrave vivía en Carly, en el sur."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.812,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.49,
+     "dur_s": 19.92,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.799,
+     "transcripcion": "Y aquí aparece el detalle más extraño del diario. Durante meses, Massgriff escribe el  nombre del lugar donde cree estar, Saras Busom. Ese puerto existía. En Sorilla había un  poblado, abandonado hacia unos 12 años. Pero estaba en el norte. Massgriff vivía en Carly,  en el sur."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.854,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.6,
+     "dur_s": 19.76,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Y aquí aparece el detalle más extraño del diario. Durante meses, Masgrave escribe el  nombre del lugar donde cree estar, Saras Busum. Ese puerto existía. En su orilla había un  poblado, abandonado hacia unos 12 años. Pero estaba en el norte, Masgrave vivía en Carly, en el sur."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.802
+    },
+    {
+     "w": "aquí",
+     "ini": 0.86,
+     "fin": 1.06,
+     "p": 0.991
+    },
+    {
+     "w": "aparece",
+     "ini": 1.06,
+     "fin": 1.44,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 1.44,
+     "fin": 1.6,
+     "p": 0.999
+    },
+    {
+     "w": "detalle",
+     "ini": 1.6,
+     "fin": 1.92,
+     "p": 0.995
+    },
+    {
+     "w": "más",
+     "ini": 1.92,
+     "fin": 2.12,
+     "p": 0.992
+    },
+    {
+     "w": "extraño",
+     "ini": 2.12,
+     "fin": 2.64,
+     "p": 0.999
+    },
+    {
+     "w": "del",
+     "ini": 2.64,
+     "fin": 2.78,
+     "p": 0.992
+    },
+    {
+     "w": "diario.",
+     "ini": 2.78,
+     "fin": 3.12,
+     "p": 0.995
+    },
+    {
+     "w": "Durante",
+     "ini": 3.94,
+     "fin": 4.38,
+     "p": 0.997
+    },
+    {
+     "w": "meses,",
+     "ini": 4.38,
+     "fin": 4.78,
+     "p": 1.0
+    },
+    {
+     "w": "Masgrave",
+     "ini": 5.36,
+     "fin": 5.76,
+     "p": 0.717
+    },
+    {
+     "w": "escribe",
+     "ini": 5.76,
+     "fin": 6.08,
+     "p": 0.947
+    },
+    {
+     "w": "el",
+     "ini": 6.08,
+     "fin": 6.22,
+     "p": 0.998
+    },
+    {
+     "w": "nombre",
+     "ini": 6.22,
+     "fin": 6.46,
+     "p": 0.999
+    },
+    {
+     "w": "del",
+     "ini": 6.46,
+     "fin": 6.64,
+     "p": 0.916
+    },
+    {
+     "w": "lugar",
+     "ini": 6.64,
+     "fin": 6.9,
+     "p": 0.999
+    },
+    {
+     "w": "donde",
+     "ini": 6.9,
+     "fin": 7.16,
+     "p": 0.993
+    },
+    {
+     "w": "cree",
+     "ini": 7.16,
+     "fin": 7.42,
+     "p": 0.801
+    },
+    {
+     "w": "estar,",
+     "ini": 7.42,
+     "fin": 7.68,
+     "p": 0.857
+    },
+    {
+     "w": "Saras",
+     "ini": 8.18,
+     "fin": 8.54,
+     "p": 0.822
+    },
+    {
+     "w": "Busum.",
+     "ini": 8.54,
+     "fin": 8.92,
+     "p": 0.334
+    },
+    {
+     "w": "Ese",
+     "ini": 9.54,
+     "fin": 9.82,
+     "p": 0.978
+    },
+    {
+     "w": "puerto",
+     "ini": 9.82,
+     "fin": 10.18,
+     "p": 0.987
+    },
+    {
+     "w": "existía.",
+     "ini": 10.18,
+     "fin": 10.72,
+     "p": 0.994
+    },
+    {
+     "w": "En",
+     "ini": 11.42,
+     "fin": 11.54,
+     "p": 0.998
+    },
+    {
+     "w": "su",
+     "ini": 11.54,
+     "fin": 11.68,
+     "p": 0.993
+    },
+    {
+     "w": "orilla",
+     "ini": 11.68,
+     "fin": 11.96,
+     "p": 0.995
+    },
+    {
+     "w": "había",
+     "ini": 11.96,
+     "fin": 12.2,
+     "p": 0.987
+    },
+    {
+     "w": "un",
+     "ini": 12.2,
+     "fin": 12.36,
+     "p": 0.998
+    },
+    {
+     "w": "poblado,",
+     "ini": 12.36,
+     "fin": 12.8,
+     "p": 0.995
+    },
+    {
+     "w": "abandonado",
+     "ini": 13.12,
+     "fin": 13.68,
+     "p": 0.993
+    },
+    {
+     "w": "hacia",
+     "ini": 13.68,
+     "fin": 13.86,
+     "p": 0.304
+    },
+    {
+     "w": "unos",
+     "ini": 13.86,
+     "fin": 14.16,
+     "p": 0.999
+    },
+    {
+     "w": "12",
+     "ini": 14.16,
+     "fin": 14.42,
+     "p": 0.864
+    },
+    {
+     "w": "años.",
+     "ini": 14.42,
+     "fin": 14.74,
+     "p": 0.999
+    },
+    {
+     "w": "Pero",
+     "ini": 15.78,
+     "fin": 16.04,
+     "p": 0.991
+    },
+    {
+     "w": "estaba",
+     "ini": 16.04,
+     "fin": 16.28,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 16.28,
+     "fin": 16.42,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 16.42,
+     "fin": 16.52,
+     "p": 0.995
+    },
+    {
+     "w": "norte,",
+     "ini": 16.52,
+     "fin": 16.74,
+     "p": 0.969
+    },
+    {
+     "w": "Masgrave",
+     "ini": 17.28,
+     "fin": 17.88,
+     "p": 0.981
+    },
+    {
+     "w": "vivía",
+     "ini": 17.88,
+     "fin": 18.22,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 18.22,
+     "fin": 18.32,
+     "p": 0.985
+    },
+    {
+     "w": "Carly,",
+     "ini": 18.32,
+     "fin": 18.7,
+     "p": 0.542
+    },
+    {
+     "w": "en",
+     "ini": 19.02,
+     "fin": 19.14,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 19.14,
+     "fin": 19.26,
+     "p": 0.997
+    },
+    {
+     "w": "sur.",
+     "ini": 19.26,
+     "fin": 19.42,
+     "p": 0.978
+    }
+   ],
+   "frases": [
+    {
+     "id": "H06a",
+     "texto": "Y aquí aparece el detalle más extraño del diario.",
+     "ini": 0.0,
+     "fin": 3.12
+    },
+    {
+     "id": "H06b",
+     "texto": "Durante meses, Musgrave escribe el nombre del lugar donde cree estar: Sarah’s Bosom.",
+     "ini": 3.94,
+     "fin": 7.68
+    },
+    {
+     "id": "H06c",
+     "texto": "Ese puerto existía. En su orilla había un poblado, abandonado hacía unos doce años.",
+     "ini": 9.54,
+     "fin": 14.74
+    },
+    {
+     "id": "H06d",
+     "texto": "Pero estaba en el norte. Musgrave vivía en Carnley, en el sur.",
+     "ini": 15.78,
+     "fin": 19.42
+    }
+   ],
+   "final_db": -85.8,
+   "pico_db": -12.5
+  },
+  {
+   "id": "h06_2",
+   "texto": "Tenía el nombre de un sitio y los pies en otro. El 4 de septiembre de 1864 anota que lleva ocho meses allí, esperando un barco. En el verdadero Sarah’s Bosom, o muy cerca, quedaban tres hombres esperando lo mismo.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.95,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.27,
+     "dur_s": 15.12,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 3.095,
+     "transcripcion": "Tenía el nombre de un sitio y los pies en otro. El 4 de septiembre de 1864 anota que  lleva ocho meses allí, esperando un barco, en el verdadero Saras Busom, o muy cerca,  quedaban tres hombres esperando lo mismo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 2.98,
+     "dur_s": 14.24,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 3.036,
+     "transcripcion": "Tenía el nombre de un sitio y los pies en otro.  El 4 de septiembre de 1864 anota que lleva ocho meses allí, esperando un barco.  En el verdadero Saras Busom, o muy cerca, quedaban tres hombres esperando lo mismo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 104,
+     "expr_st": 3.38,
+     "dur_s": 14.16,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 3.114,
+     "transcripcion": "Tenía el nombre de un sitio y los pies en otro. El 4 de septiembre de 1864 anota que lleva ocho meses allí, esperando un barco.  En el verdadero Saras Busom, o muy cerca, quedaban tres hombres esperando lo mismo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.3,
+     "dur_s": 15.6,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.9,
+     "transcripcion": "Tenía el nombre de un sitio y los pies en otro. El 4 de septiembre de 1864 anota, que lleva ocho meses allí, esperando un barco.  En el verdadero Saras Busom, o muy cerca, quedaban tres hombres esperando lo mismo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Tenía",
+     "ini": 0.0,
+     "fin": 0.54,
+     "p": 0.835
+    },
+    {
+     "w": "el",
+     "ini": 0.54,
+     "fin": 0.66,
+     "p": 0.995
+    },
+    {
+     "w": "nombre",
+     "ini": 0.66,
+     "fin": 0.9,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 0.9,
+     "fin": 1.08,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 1.08,
+     "fin": 1.2,
+     "p": 0.996
+    },
+    {
+     "w": "sitio",
+     "ini": 1.2,
+     "fin": 1.5,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 1.5,
+     "fin": 1.66,
+     "p": 0.985
+    },
+    {
+     "w": "los",
+     "ini": 1.66,
+     "fin": 1.8,
+     "p": 0.998
+    },
+    {
+     "w": "pies",
+     "ini": 1.8,
+     "fin": 2.02,
+     "p": 0.994
+    },
+    {
+     "w": "en",
+     "ini": 2.02,
+     "fin": 2.22,
+     "p": 0.996
+    },
+    {
+     "w": "otro.",
+     "ini": 2.22,
+     "fin": 2.42,
+     "p": 0.996
+    },
+    {
+     "w": "El",
+     "ini": 3.0,
+     "fin": 3.1,
+     "p": 0.974
+    },
+    {
+     "w": "4",
+     "ini": 3.1,
+     "fin": 3.34,
+     "p": 0.972
+    },
+    {
+     "w": "de",
+     "ini": 3.34,
+     "fin": 3.58,
+     "p": 0.994
+    },
+    {
+     "w": "septiembre",
+     "ini": 3.58,
+     "fin": 4.02,
+     "p": 0.974
+    },
+    {
+     "w": "de",
+     "ini": 4.02,
+     "fin": 4.14,
+     "p": 0.995
+    },
+    {
+     "w": "1864",
+     "ini": 4.14,
+     "fin": 5.52,
+     "p": 0.99
+    },
+    {
+     "w": "anota",
+     "ini": 5.52,
+     "fin": 6.02,
+     "p": 0.822
+    },
+    {
+     "w": "que",
+     "ini": 6.02,
+     "fin": 6.2,
+     "p": 0.896
+    },
+    {
+     "w": "lleva",
+     "ini": 6.2,
+     "fin": 6.46,
+     "p": 0.998
+    },
+    {
+     "w": "ocho",
+     "ini": 6.46,
+     "fin": 6.86,
+     "p": 0.74
+    },
+    {
+     "w": "meses",
+     "ini": 6.86,
+     "fin": 7.04,
+     "p": 1.0
+    },
+    {
+     "w": "allí,",
+     "ini": 7.04,
+     "fin": 7.4,
+     "p": 0.99
+    },
+    {
+     "w": "esperando",
+     "ini": 7.8,
+     "fin": 8.14,
+     "p": 0.987
+    },
+    {
+     "w": "un",
+     "ini": 8.14,
+     "fin": 8.38,
+     "p": 0.999
+    },
+    {
+     "w": "barco.",
+     "ini": 8.38,
+     "fin": 8.76,
+     "p": 0.993
+    },
+    {
+     "w": "En",
+     "ini": 9.34,
+     "fin": 9.48,
+     "p": 0.988
+    },
+    {
+     "w": "el",
+     "ini": 9.48,
+     "fin": 9.58,
+     "p": 0.997
+    },
+    {
+     "w": "verdadero",
+     "ini": 9.58,
+     "fin": 10.04,
+     "p": 0.99
+    },
+    {
+     "w": "Saras",
+     "ini": 10.04,
+     "fin": 10.4,
+     "p": 0.624
+    },
+    {
+     "w": "Busom,",
+     "ini": 10.4,
+     "fin": 10.84,
+     "p": 0.312
+    },
+    {
+     "w": "o",
+     "ini": 11.1,
+     "fin": 11.24,
+     "p": 0.994
+    },
+    {
+     "w": "muy",
+     "ini": 11.24,
+     "fin": 11.4,
+     "p": 0.988
+    },
+    {
+     "w": "cerca,",
+     "ini": 11.4,
+     "fin": 11.74,
+     "p": 0.999
+    },
+    {
+     "w": "quedaban",
+     "ini": 12.22,
+     "fin": 12.54,
+     "p": 0.992
+    },
+    {
+     "w": "tres",
+     "ini": 12.54,
+     "fin": 12.78,
+     "p": 0.942
+    },
+    {
+     "w": "hombres",
+     "ini": 12.78,
+     "fin": 13.08,
+     "p": 0.997
+    },
+    {
+     "w": "esperando",
+     "ini": 13.08,
+     "fin": 13.5,
+     "p": 0.985
+    },
+    {
+     "w": "lo",
+     "ini": 13.5,
+     "fin": 13.74,
+     "p": 0.999
+    },
+    {
+     "w": "mismo.",
+     "ini": 13.74,
+     "fin": 13.98,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "H06e",
+     "texto": "Tenía el nombre de un sitio y los pies en otro.",
+     "ini": 0.0,
+     "fin": 2.42
+    },
+    {
+     "id": "H06f",
+     "texto": "El 4 de septiembre de 1864 anota que lleva ocho meses allí, esperando un barco.",
+     "ini": 3.0,
+     "fin": 8.76
+    },
+    {
+     "id": "H06g",
+     "texto": "En el verdadero Sarah’s Bosom, o muy cerca, quedaban tres hombres esperando lo mismo.",
+     "ini": 9.34,
+     "fin": 13.98
+    }
+   ],
+   "final_db": -38.7,
+   "pico_db": -11.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -1.2,
+  "duracion_s": 34.41,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.902,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.99,
+ "media_f0_hz": 101.5
+}

@@ -1,0 +1,728 @@
+{
+ "guion": "humo_12.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h12_1",
+   "texto": "Dos barcos salen a registrar la isla, el Victoria y el Southland. No encuentran a nadie. Pero sí cosas. Un bote sin nombre, boca abajo, lejos del agua. Una choza hecha sin hacha. Y un poste caído con hierba blanca atada en la punta. Una señal.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.74,
+     "dur_s": 18.72,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 3.236,
+     "transcripcion": "Dos barcos salen a registrar la isla, el Victoria y el Southland. No encuentran a nadie, pero  sí cosas, un bote sin nombre, boca abajo, lejos del agua, una choza hecha sin hacha y un poste  caído con hierba blanca atada en la punta, una señal."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 3.13,
+     "dur_s": 18.08,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 3.114,
+     "transcripcion": "Dos barcos salen a registrar la isla, el Victoria y el Southland, no encuentran a nadie, pero  sí cosas, un bote sin nombre, boca abajo, lejos del agua, una choza hecha sin hacha,  y un poste caído con hierba blanca atada en la punta, una señal."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 3.43,
+     "dur_s": 18.64,
+     "vocales_s": 4.24,
+     "atasco": false,
+     "total": 3.153,
+     "transcripcion": "Dos barcos salen a registrar la isla, el Victoria y el Southland. No encuentran a  nadie, pero sí cosas. Un bote sin nombre, boca bajo, lejos del agua, una choza hecha  sin hacha, y un poste caído con hierba blanca, atada en la punta. Una señal."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 97,
+     "expr_st": 3.16,
+     "dur_s": 17.6,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 3.122,
+     "transcripcion": "Dos barcos salen a registrar la isla, el Victoria y el Southland. No encuentran a nadie.  Pero sí cosas. Un bote sin nombre, boca abajo, lejos del agua. Una choza hecha sin hacha.  Y un poste caído con hierba blanca atada en la punta. Una señal."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Dos",
+     "ini": 0.0,
+     "fin": 0.44,
+     "p": 0.952
+    },
+    {
+     "w": "barcos",
+     "ini": 0.44,
+     "fin": 0.86,
+     "p": 0.991
+    },
+    {
+     "w": "salen",
+     "ini": 0.86,
+     "fin": 1.16,
+     "p": 0.975
+    },
+    {
+     "w": "a",
+     "ini": 1.16,
+     "fin": 1.24,
+     "p": 0.998
+    },
+    {
+     "w": "registrar",
+     "ini": 1.24,
+     "fin": 1.7,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 1.7,
+     "fin": 1.82,
+     "p": 0.992
+    },
+    {
+     "w": "isla,",
+     "ini": 1.82,
+     "fin": 2.16,
+     "p": 0.935
+    },
+    {
+     "w": "el",
+     "ini": 2.58,
+     "fin": 2.66,
+     "p": 0.957
+    },
+    {
+     "w": "Victoria",
+     "ini": 2.66,
+     "fin": 2.98,
+     "p": 0.895
+    },
+    {
+     "w": "y",
+     "ini": 2.98,
+     "fin": 3.34,
+     "p": 0.98
+    },
+    {
+     "w": "el",
+     "ini": 3.34,
+     "fin": 3.46,
+     "p": 0.992
+    },
+    {
+     "w": "Southland.",
+     "ini": 3.46,
+     "fin": 3.96,
+     "p": 0.861
+    },
+    {
+     "w": "No",
+     "ini": 4.7,
+     "fin": 5.02,
+     "p": 0.981
+    },
+    {
+     "w": "encuentran",
+     "ini": 5.02,
+     "fin": 5.58,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 5.58,
+     "fin": 5.68,
+     "p": 0.999
+    },
+    {
+     "w": "nadie,",
+     "ini": 5.68,
+     "fin": 5.94,
+     "p": 1.0
+    },
+    {
+     "w": "pero",
+     "ini": 6.76,
+     "fin": 7.0,
+     "p": 0.981
+    },
+    {
+     "w": "sí",
+     "ini": 7.0,
+     "fin": 7.2,
+     "p": 0.867
+    },
+    {
+     "w": "cosas,",
+     "ini": 7.2,
+     "fin": 7.52,
+     "p": 0.988
+    },
+    {
+     "w": "un",
+     "ini": 8.2,
+     "fin": 8.46,
+     "p": 0.985
+    },
+    {
+     "w": "bote",
+     "ini": 8.46,
+     "fin": 8.7,
+     "p": 0.987
+    },
+    {
+     "w": "sin",
+     "ini": 8.7,
+     "fin": 8.9,
+     "p": 0.997
+    },
+    {
+     "w": "nombre,",
+     "ini": 8.9,
+     "fin": 9.24,
+     "p": 0.998
+    },
+    {
+     "w": "boca",
+     "ini": 9.66,
+     "fin": 9.92,
+     "p": 0.993
+    },
+    {
+     "w": "abajo,",
+     "ini": 9.92,
+     "fin": 10.3,
+     "p": 0.986
+    },
+    {
+     "w": "lejos",
+     "ini": 10.82,
+     "fin": 11.2,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 11.2,
+     "fin": 11.4,
+     "p": 0.995
+    },
+    {
+     "w": "agua,",
+     "ini": 11.4,
+     "fin": 11.68,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 12.62,
+     "fin": 12.78,
+     "p": 0.984
+    },
+    {
+     "w": "choza",
+     "ini": 12.78,
+     "fin": 13.16,
+     "p": 0.89
+    },
+    {
+     "w": "hecha",
+     "ini": 13.16,
+     "fin": 13.38,
+     "p": 0.988
+    },
+    {
+     "w": "sin",
+     "ini": 13.38,
+     "fin": 13.62,
+     "p": 0.981
+    },
+    {
+     "w": "hacha",
+     "ini": 13.62,
+     "fin": 13.94,
+     "p": 0.954
+    },
+    {
+     "w": "y",
+     "ini": 13.94,
+     "fin": 14.6,
+     "p": 0.542
+    },
+    {
+     "w": "un",
+     "ini": 14.6,
+     "fin": 14.74,
+     "p": 0.995
+    },
+    {
+     "w": "poste",
+     "ini": 14.74,
+     "fin": 15.1,
+     "p": 0.953
+    },
+    {
+     "w": "caído",
+     "ini": 15.1,
+     "fin": 15.36,
+     "p": 0.991
+    },
+    {
+     "w": "con",
+     "ini": 15.36,
+     "fin": 15.52,
+     "p": 0.998
+    },
+    {
+     "w": "hierba",
+     "ini": 15.52,
+     "fin": 15.88,
+     "p": 0.972
+    },
+    {
+     "w": "blanca",
+     "ini": 15.88,
+     "fin": 16.24,
+     "p": 0.986
+    },
+    {
+     "w": "atada",
+     "ini": 16.24,
+     "fin": 16.68,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 16.68,
+     "fin": 16.78,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 16.78,
+     "fin": 16.88,
+     "p": 0.999
+    },
+    {
+     "w": "punta,",
+     "ini": 16.88,
+     "fin": 17.3,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 17.88,
+     "fin": 18.02,
+     "p": 0.985
+    },
+    {
+     "w": "señal.",
+     "ini": 18.02,
+     "fin": 18.54,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "H12a",
+     "texto": "Dos barcos salen a registrar la isla, el Victoria y el Southland. No encuentran a nadie. Pero sí cosas.",
+     "ini": 0.0,
+     "fin": 7.52
+    },
+    {
+     "id": "H12b",
+     "texto": "Un bote sin nombre, boca abajo, lejos del agua. Una choza hecha sin hacha. Y un poste caído con hierba blanca atada en la punta. Una señal.",
+     "ini": 8.2,
+     "fin": 18.54
+    }
+   ],
+   "final_db": -75.8,
+   "pico_db": -11.7
+  },
+  {
+   "id": "h12_2",
+   "texto": "Los del Southland calculan que aquel extremo lleva al menos un año vacío. Y dejan un argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir ayuda, habría ido a buscar al barco. Parece el final. Hasta que la isla vuelve a hablar.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.65,
+     "dur_s": 14.72,
+     "vocales_s": 5.5,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "Los del Southland calculan que aquel extremo lleva al menos un año vacío, y dejan un  argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir ayuda, habría  ido a buscar al barco. Parece el final, hasta que la isla vuelve a hablar."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.75,
+     "dur_s": 15.52,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "Los del Sausland calculan que aquel extremo lleva al menos un año vacío y dejan un argumento difícil de rebatir.  Si alguien hubiera hecho humo para pedir ayuda, habría ido a buscar al barco.  Parece el final, hasta que la isla vuelve a hablar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.12,
+     "dur_s": 15.12,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 3.112,
+     "transcripcion": "Los del Southland calculan que aquel extremo lleva al menos un año vacío y  dejan un argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir  ayuda, habría ido a buscar al barco. Parece el final, hasta que la isla vuelve a hablar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 104,
+     "expr_st": 2.92,
+     "dur_s": 14.8,
+     "vocales_s": 5.47,
+     "atasco": false,
+     "total": 3.069,
+     "transcripcion": "Los del Southland calculan que aquel extremo lleva al menos un año vacío y  dejan un argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir  ayuda, habría ido a buscar al barco, parece el final, hasta que la isla vuelve a hablar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.948
+    },
+    {
+     "w": "del",
+     "ini": 0.82,
+     "fin": 1.02,
+     "p": 0.939
+    },
+    {
+     "w": "Southland",
+     "ini": 1.02,
+     "fin": 1.52,
+     "p": 0.754
+    },
+    {
+     "w": "calculan",
+     "ini": 1.52,
+     "fin": 2.04,
+     "p": 0.993
+    },
+    {
+     "w": "que",
+     "ini": 2.04,
+     "fin": 2.16,
+     "p": 0.998
+    },
+    {
+     "w": "aquel",
+     "ini": 2.16,
+     "fin": 2.42,
+     "p": 0.979
+    },
+    {
+     "w": "extremo",
+     "ini": 2.42,
+     "fin": 2.9,
+     "p": 0.999
+    },
+    {
+     "w": "lleva",
+     "ini": 2.9,
+     "fin": 3.1,
+     "p": 0.996
+    },
+    {
+     "w": "al",
+     "ini": 3.1,
+     "fin": 3.26,
+     "p": 0.994
+    },
+    {
+     "w": "menos",
+     "ini": 3.26,
+     "fin": 3.48,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 3.48,
+     "fin": 3.72,
+     "p": 0.985
+    },
+    {
+     "w": "año",
+     "ini": 3.72,
+     "fin": 3.9,
+     "p": 0.996
+    },
+    {
+     "w": "vacío",
+     "ini": 3.9,
+     "fin": 4.36,
+     "p": 0.99
+    },
+    {
+     "w": "y",
+     "ini": 4.36,
+     "fin": 5.0,
+     "p": 0.619
+    },
+    {
+     "w": "dejan",
+     "ini": 5.0,
+     "fin": 5.28,
+     "p": 0.98
+    },
+    {
+     "w": "un",
+     "ini": 5.28,
+     "fin": 5.42,
+     "p": 0.999
+    },
+    {
+     "w": "argumento",
+     "ini": 5.42,
+     "fin": 5.96,
+     "p": 0.992
+    },
+    {
+     "w": "difícil",
+     "ini": 5.96,
+     "fin": 6.28,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 6.28,
+     "fin": 6.52,
+     "p": 0.999
+    },
+    {
+     "w": "rebatir.",
+     "ini": 6.52,
+     "fin": 7.06,
+     "p": 0.855
+    },
+    {
+     "w": "Si",
+     "ini": 7.54,
+     "fin": 7.84,
+     "p": 0.975
+    },
+    {
+     "w": "alguien",
+     "ini": 7.84,
+     "fin": 8.1,
+     "p": 0.998
+    },
+    {
+     "w": "hubiera",
+     "ini": 8.1,
+     "fin": 8.42,
+     "p": 0.998
+    },
+    {
+     "w": "hecho",
+     "ini": 8.42,
+     "fin": 8.7,
+     "p": 0.997
+    },
+    {
+     "w": "humo",
+     "ini": 8.7,
+     "fin": 9.02,
+     "p": 0.988
+    },
+    {
+     "w": "para",
+     "ini": 9.02,
+     "fin": 9.16,
+     "p": 0.999
+    },
+    {
+     "w": "pedir",
+     "ini": 9.16,
+     "fin": 9.42,
+     "p": 0.998
+    },
+    {
+     "w": "ayuda,",
+     "ini": 9.42,
+     "fin": 9.78,
+     "p": 0.993
+    },
+    {
+     "w": "habría",
+     "ini": 10.2,
+     "fin": 10.6,
+     "p": 0.996
+    },
+    {
+     "w": "ido",
+     "ini": 10.6,
+     "fin": 10.8,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 10.8,
+     "fin": 10.88,
+     "p": 0.997
+    },
+    {
+     "w": "buscar",
+     "ini": 10.88,
+     "fin": 11.12,
+     "p": 0.999
+    },
+    {
+     "w": "al",
+     "ini": 11.12,
+     "fin": 11.34,
+     "p": 0.97
+    },
+    {
+     "w": "barco.",
+     "ini": 11.34,
+     "fin": 11.68,
+     "p": 0.997
+    },
+    {
+     "w": "Parece",
+     "ini": 12.22,
+     "fin": 12.56,
+     "p": 0.95
+    },
+    {
+     "w": "el",
+     "ini": 12.56,
+     "fin": 12.78,
+     "p": 0.994
+    },
+    {
+     "w": "final,",
+     "ini": 12.78,
+     "fin": 13.06,
+     "p": 0.997
+    },
+    {
+     "w": "hasta",
+     "ini": 13.48,
+     "fin": 13.74,
+     "p": 0.992
+    },
+    {
+     "w": "que",
+     "ini": 13.74,
+     "fin": 13.9,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 13.9,
+     "fin": 14.02,
+     "p": 0.991
+    },
+    {
+     "w": "isla",
+     "ini": 14.02,
+     "fin": 14.32,
+     "p": 0.954
+    },
+    {
+     "w": "vuelve",
+     "ini": 14.32,
+     "fin": 14.62,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 14.62,
+     "fin": 14.7,
+     "p": 0.993
+    },
+    {
+     "w": "hablar.",
+     "ini": 14.7,
+     "fin": 14.86,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "H12c",
+     "texto": "Los del Southland calculan que aquel extremo lleva al menos un año vacío.",
+     "ini": 0.0,
+     "fin": 4.36
+    },
+    {
+     "id": "H12d",
+     "texto": "Y dejan un argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir ayuda, habría ido a buscar al barco.",
+     "ini": 4.36,
+     "fin": 11.68
+    },
+    {
+     "id": "H12e",
+     "texto": "Parece el final. Hasta que la isla vuelve a hablar.",
+     "ini": 12.22,
+     "fin": 14.86
+    }
+   ],
+   "final_db": -79.6,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 34.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.43,
+ "media_f0_hz": 98.0
+}

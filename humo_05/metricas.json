@@ -1,0 +1,869 @@
+{
+ "guion": "humo_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h05_1",
+   "texto": "Cuatro semanas después, la noche del 10 de mayo, otro barco se acerca a la misma isla. Es el Invercauld. Lleva veinticinco hombres y choca contra los acantilados del noroeste. En unos veinte minutos ya no queda barco.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.77,
+     "dur_s": 14.48,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Cuatro semanas después, la noche del 10 de mayo, otro barco se acerca a la misma isla.  Es el Limber Cold. Lleva 25 hombres y choca contra los acantilados del noroeste. En unos 20 minutos ya no queda barco."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.15,
+     "dur_s": 13.76,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "Cuatro semanas después, la noche del 10 de mayo, otro barco se acerca a la misma isla.  Es el Imber Cold, lleva 25 hombres y choca contra los acantilados del noroeste.  En unos 20 minutos ya no queda barco."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.897,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.89,
+     "dur_s": 15.44,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.965,
+     "transcripcion": "Cuatro semanas después, la noche del 10 de mayo, otro barco se acerca a la misma isla.  Es el Imber Cold. Lleva 25 hombres y choca contra los acantilados del noroeste.  En unos 20 minutos ya no queda barco."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.54,
+     "dur_s": 13.36,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "Cuatro semanas después, la noche del 10 de mayo, otro barco se acerca a la misma  isla. Es el Imber Cold. Lleva 25 hombres y choca contra los acantilados del noroeste.  En unos 20 minutos ya no queda barco."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Cuatro",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.957
+    },
+    {
+     "w": "semanas",
+     "ini": 0.82,
+     "fin": 1.08,
+     "p": 0.998
+    },
+    {
+     "w": "después,",
+     "ini": 1.08,
+     "fin": 1.5,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 2.1,
+     "fin": 2.26,
+     "p": 0.992
+    },
+    {
+     "w": "noche",
+     "ini": 2.26,
+     "fin": 2.48,
+     "p": 0.997
+    },
+    {
+     "w": "del",
+     "ini": 2.48,
+     "fin": 2.68,
+     "p": 0.986
+    },
+    {
+     "w": "10",
+     "ini": 2.68,
+     "fin": 2.86,
+     "p": 0.946
+    },
+    {
+     "w": "de",
+     "ini": 2.86,
+     "fin": 3.02,
+     "p": 0.998
+    },
+    {
+     "w": "mayo,",
+     "ini": 3.02,
+     "fin": 3.28,
+     "p": 0.718
+    },
+    {
+     "w": "otro",
+     "ini": 3.72,
+     "fin": 3.94,
+     "p": 0.998
+    },
+    {
+     "w": "barco",
+     "ini": 3.94,
+     "fin": 4.28,
+     "p": 0.995
+    },
+    {
+     "w": "se",
+     "ini": 4.28,
+     "fin": 4.42,
+     "p": 0.999
+    },
+    {
+     "w": "acerca",
+     "ini": 4.42,
+     "fin": 4.72,
+     "p": 0.974
+    },
+    {
+     "w": "a",
+     "ini": 4.72,
+     "fin": 4.86,
+     "p": 0.993
+    },
+    {
+     "w": "la",
+     "ini": 4.86,
+     "fin": 4.96,
+     "p": 0.999
+    },
+    {
+     "w": "misma",
+     "ini": 4.96,
+     "fin": 5.18,
+     "p": 0.999
+    },
+    {
+     "w": "isla.",
+     "ini": 5.18,
+     "fin": 5.62,
+     "p": 0.997
+    },
+    {
+     "w": "Es",
+     "ini": 6.32,
+     "fin": 6.52,
+     "p": 0.655
+    },
+    {
+     "w": "el",
+     "ini": 6.52,
+     "fin": 6.64,
+     "p": 0.838
+    },
+    {
+     "w": "Imber",
+     "ini": 6.64,
+     "fin": 6.9,
+     "p": 0.499
+    },
+    {
+     "w": "Cold,",
+     "ini": 6.9,
+     "fin": 7.16,
+     "p": 0.459
+    },
+    {
+     "w": "lleva",
+     "ini": 7.58,
+     "fin": 7.88,
+     "p": 0.989
+    },
+    {
+     "w": "25",
+     "ini": 7.88,
+     "fin": 8.4,
+     "p": 0.93
+    },
+    {
+     "w": "hombres",
+     "ini": 8.4,
+     "fin": 8.8,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 8.8,
+     "fin": 9.04,
+     "p": 0.992
+    },
+    {
+     "w": "choca",
+     "ini": 9.04,
+     "fin": 9.32,
+     "p": 0.857
+    },
+    {
+     "w": "contra",
+     "ini": 9.32,
+     "fin": 9.58,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 9.58,
+     "fin": 9.76,
+     "p": 0.995
+    },
+    {
+     "w": "acantilados",
+     "ini": 9.76,
+     "fin": 10.34,
+     "p": 0.982
+    },
+    {
+     "w": "del",
+     "ini": 10.34,
+     "fin": 10.52,
+     "p": 0.997
+    },
+    {
+     "w": "noroeste.",
+     "ini": 10.52,
+     "fin": 10.96,
+     "p": 0.968
+    },
+    {
+     "w": "En",
+     "ini": 11.7,
+     "fin": 11.82,
+     "p": 0.994
+    },
+    {
+     "w": "unos",
+     "ini": 11.82,
+     "fin": 12.0,
+     "p": 0.999
+    },
+    {
+     "w": "20",
+     "ini": 12.0,
+     "fin": 12.26,
+     "p": 0.945
+    },
+    {
+     "w": "minutos",
+     "ini": 12.26,
+     "fin": 12.66,
+     "p": 0.996
+    },
+    {
+     "w": "ya",
+     "ini": 12.66,
+     "fin": 12.88,
+     "p": 0.951
+    },
+    {
+     "w": "no",
+     "ini": 12.88,
+     "fin": 13.0,
+     "p": 0.999
+    },
+    {
+     "w": "queda",
+     "ini": 13.0,
+     "fin": 13.16,
+     "p": 0.998
+    },
+    {
+     "w": "barco.",
+     "ini": 13.16,
+     "fin": 13.56,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "H05a",
+     "texto": "Cuatro semanas después, la noche del 10 de mayo, otro barco se acerca a la misma isla.",
+     "ini": 0.0,
+     "fin": 5.62
+    },
+    {
+     "id": "H05b",
+     "texto": "Es el Invercauld. Lleva veinticinco hombres y choca contra los acantilados del noroeste.",
+     "ini": 6.32,
+     "fin": 10.96
+    },
+    {
+     "id": "H05c",
+     "texto": "En unos veinte minutos ya no queda barco.",
+     "ini": 11.7,
+     "fin": 13.56
+    }
+   ],
+   "final_db": -77.0,
+   "pico_db": -11.5
+  },
+  {
+   "id": "h05_2",
+   "texto": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.919,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.98,
+     "dur_s": 12.48,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 3.002,
+     "transcripcion": "19. Llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un  kilo de cerdo. No tienen un bar cual que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 103,
+     "expr_st": 3.49,
+     "dur_s": 12.48,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 3.186,
+     "transcripcion": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un  kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 2.97,
+     "dur_s": 11.28,
+     "vocales_s": 5.59,
+     "atasco": false,
+     "total": 3.084,
+     "transcripcion": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un  kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 105,
+     "expr_st": 3.64,
+     "dur_s": 12.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 3.188,
+     "transcripcion": "19 llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de  un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "19",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.708
+    },
+    {
+     "w": "llegan",
+     "ini": 0.8,
+     "fin": 1.26,
+     "p": 0.808
+    },
+    {
+     "w": "a",
+     "ini": 1.26,
+     "fin": 1.34,
+     "p": 0.998
+    },
+    {
+     "w": "tierra.",
+     "ini": 1.34,
+     "fin": 1.6,
+     "p": 0.959
+    },
+    {
+     "w": "Entre",
+     "ini": 2.46,
+     "fin": 2.76,
+     "p": 0.989
+    },
+    {
+     "w": "todos",
+     "ini": 2.76,
+     "fin": 3.1,
+     "p": 0.993
+    },
+    {
+     "w": "reúnen",
+     "ini": 3.1,
+     "fin": 3.54,
+     "p": 0.953
+    },
+    {
+     "w": "un",
+     "ini": 3.54,
+     "fin": 3.7,
+     "p": 0.895
+    },
+    {
+     "w": "kilo",
+     "ini": 3.7,
+     "fin": 3.92,
+     "p": 0.958
+    },
+    {
+     "w": "escaso",
+     "ini": 3.92,
+     "fin": 4.38,
+     "p": 0.952
+    },
+    {
+     "w": "de",
+     "ini": 4.38,
+     "fin": 4.48,
+     "p": 0.999
+    },
+    {
+     "w": "galleta",
+     "ini": 4.48,
+     "fin": 4.96,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 4.96,
+     "fin": 5.2,
+     "p": 0.975
+    },
+    {
+     "w": "poco",
+     "ini": 5.2,
+     "fin": 5.42,
+     "p": 0.997
+    },
+    {
+     "w": "más",
+     "ini": 5.42,
+     "fin": 5.7,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 5.7,
+     "fin": 5.82,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 5.82,
+     "fin": 5.94,
+     "p": 0.976
+    },
+    {
+     "w": "kilo",
+     "ini": 5.94,
+     "fin": 6.18,
+     "p": 0.964
+    },
+    {
+     "w": "de",
+     "ini": 6.18,
+     "fin": 6.34,
+     "p": 1.0
+    },
+    {
+     "w": "cerdo.",
+     "ini": 6.34,
+     "fin": 6.74,
+     "p": 0.967
+    },
+    {
+     "w": "No",
+     "ini": 7.46,
+     "fin": 7.84,
+     "p": 0.976
+    },
+    {
+     "w": "tienen",
+     "ini": 7.84,
+     "fin": 8.1,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 8.1,
+     "fin": 8.28,
+     "p": 0.998
+    },
+    {
+     "w": "barco",
+     "ini": 8.28,
+     "fin": 8.68,
+     "p": 0.995
+    },
+    {
+     "w": "al",
+     "ini": 8.68,
+     "fin": 8.76,
+     "p": 0.983
+    },
+    {
+     "w": "que",
+     "ini": 8.76,
+     "fin": 8.88,
+     "p": 0.994
+    },
+    {
+     "w": "volver.",
+     "ini": 8.88,
+     "fin": 9.12,
+     "p": 0.994
+    },
+    {
+     "w": "Tienen",
+     "ini": 9.88,
+     "fin": 10.2,
+     "p": 0.989
+    },
+    {
+     "w": "lo",
+     "ini": 10.2,
+     "fin": 10.36,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 10.36,
+     "fin": 10.46,
+     "p": 0.999
+    },
+    {
+     "w": "llevan",
+     "ini": 10.46,
+     "fin": 10.74,
+     "p": 0.994
+    },
+    {
+     "w": "puesto",
+     "ini": 10.74,
+     "fin": 11.08,
+     "p": 0.986
+    },
+    {
+     "w": "y",
+     "ini": 11.08,
+     "fin": 11.42,
+     "p": 0.977
+    },
+    {
+     "w": "una",
+     "ini": 11.42,
+     "fin": 11.6,
+     "p": 0.999
+    },
+    {
+     "w": "caja",
+     "ini": 11.6,
+     "fin": 11.92,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 11.92,
+     "fin": 12.04,
+     "p": 1.0
+    },
+    {
+     "w": "cerillas.",
+     "ini": 12.04,
+     "fin": 12.4,
+     "p": 0.944
+    }
+   ],
+   "frases": [
+    {
+     "id": "H05d",
+     "texto": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un kilo de cerdo.",
+     "ini": 0.8,
+     "fin": 6.74
+    },
+    {
+     "id": "H05e",
+     "texto": "No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas.",
+     "ini": 7.46,
+     "fin": 12.4
+    }
+   ],
+   "final_db": -35.2,
+   "pico_db": -10.8
+  },
+  {
+   "id": "h05_3",
+   "texto": "Y no saben que en el otro extremo de la isla hay una casa con chimenea. Los separan unos treinta kilómetros en línea recta.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.83,
+     "dur_s": 7.44,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 3.015,
+     "transcripcion": "y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.45,
+     "dur_s": 7.84,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 3.137,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 3.72,
+     "dur_s": 7.28,
+     "vocales_s": 5.77,
+     "atasco": false,
+     "total": 3.191,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.58,
+     "dur_s": 7.76,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.54,
+     "p": 0.489
+    },
+    {
+     "w": "no",
+     "ini": 0.54,
+     "fin": 0.68,
+     "p": 0.995
+    },
+    {
+     "w": "saben",
+     "ini": 0.68,
+     "fin": 0.96,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 0.96,
+     "fin": 1.18,
+     "p": 0.94
+    },
+    {
+     "w": "en",
+     "ini": 1.18,
+     "fin": 1.3,
+     "p": 0.979
+    },
+    {
+     "w": "el",
+     "ini": 1.3,
+     "fin": 1.4,
+     "p": 0.997
+    },
+    {
+     "w": "otro",
+     "ini": 1.4,
+     "fin": 1.52,
+     "p": 0.993
+    },
+    {
+     "w": "extremo",
+     "ini": 1.52,
+     "fin": 2.02,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 2.02,
+     "fin": 2.06,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 2.06,
+     "fin": 2.18,
+     "p": 0.998
+    },
+    {
+     "w": "isla",
+     "ini": 2.18,
+     "fin": 2.54,
+     "p": 0.949
+    },
+    {
+     "w": "hay",
+     "ini": 2.54,
+     "fin": 2.76,
+     "p": 0.975
+    },
+    {
+     "w": "una",
+     "ini": 2.76,
+     "fin": 2.92,
+     "p": 0.998
+    },
+    {
+     "w": "casa",
+     "ini": 2.92,
+     "fin": 3.18,
+     "p": 0.975
+    },
+    {
+     "w": "con",
+     "ini": 3.18,
+     "fin": 3.4,
+     "p": 0.996
+    },
+    {
+     "w": "chimenea.",
+     "ini": 3.4,
+     "fin": 3.94,
+     "p": 0.964
+    },
+    {
+     "w": "Los",
+     "ini": 4.38,
+     "fin": 4.7,
+     "p": 0.785
+    },
+    {
+     "w": "separan",
+     "ini": 4.7,
+     "fin": 5.18,
+     "p": 0.982
+    },
+    {
+     "w": "unos",
+     "ini": 5.18,
+     "fin": 5.36,
+     "p": 0.995
+    },
+    {
+     "w": "30",
+     "ini": 5.36,
+     "fin": 5.78,
+     "p": 0.963
+    },
+    {
+     "w": "kilómetros",
+     "ini": 5.78,
+     "fin": 6.32,
+     "p": 0.884
+    },
+    {
+     "w": "en",
+     "ini": 6.32,
+     "fin": 6.58,
+     "p": 0.99
+    },
+    {
+     "w": "línea",
+     "ini": 6.58,
+     "fin": 6.8,
+     "p": 0.993
+    },
+    {
+     "w": "recta.",
+     "ini": 6.8,
+     "fin": 7.26,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "H05f",
+     "texto": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.",
+     "ini": 0.0,
+     "fin": 3.94
+    },
+    {
+     "id": "H05g",
+     "texto": "Los separan unos treinta kilómetros en línea recta.",
+     "ini": 4.38,
+     "fin": 7.26
+    }
+   ],
+   "final_db": -28.1,
+   "pico_db": -12.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 34.43,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.943,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.503,
+ "media_f0_hz": 99.667
+}

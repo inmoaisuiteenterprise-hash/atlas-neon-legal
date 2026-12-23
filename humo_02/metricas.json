@@ -1,0 +1,1232 @@
+{
+ "guion": "humo_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h02_1",
+   "texto": "23 de agosto de 1865. Un barco pequeño, el Flying Scud, bordea la costa este de la isla Auckland, al sur de Nueva Zelanda.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.92,
+     "dur_s": 10.72,
+     "vocales_s": 3.26,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "23 de agosto de 1865. Un barco pequeño. El Flying Scud bordé a la costa este de la isla Auckland, al sur de Nueva Zelanda."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.84,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 100,
+     "expr_st": 3.07,
+     "dur_s": 10.56,
+     "vocales_s": 3.31,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "23 de agosto de 1865, un barco pequeño, el Flying Skad, bordé a la costa este de la isla Oakland, al sur de Nueva Zelanda."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.833,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 104,
+     "expr_st": 3.36,
+     "dur_s": 10.8,
+     "vocales_s": 3.24,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "23 de agosto de 1865, un barco pequeño, el Flengskat, bordé a la costa este de la isla  Ukland, al sur de Nueva Zelanda."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.84,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 99,
+     "expr_st": 2.38,
+     "dur_s": 10.32,
+     "vocales_s": 3.39,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "23 de agosto de 1865. Un barco pequeño, el Flying Skat, bordé a la costa este de la  isla Oakland, al sur de Nueva Zelanda."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "23",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.969
+    },
+    {
+     "w": "de",
+     "ini": 0.8,
+     "fin": 1.18,
+     "p": 0.994
+    },
+    {
+     "w": "agosto",
+     "ini": 1.18,
+     "fin": 1.52,
+     "p": 0.946
+    },
+    {
+     "w": "de",
+     "ini": 1.52,
+     "fin": 1.64,
+     "p": 0.997
+    },
+    {
+     "w": "1865,",
+     "ini": 1.64,
+     "fin": 3.06,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 3.74,
+     "fin": 4.1,
+     "p": 0.726
+    },
+    {
+     "w": "barco",
+     "ini": 4.1,
+     "fin": 4.42,
+     "p": 0.997
+    },
+    {
+     "w": "pequeño,",
+     "ini": 4.42,
+     "fin": 4.82,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 5.38,
+     "fin": 5.48,
+     "p": 0.82
+    },
+    {
+     "w": "Flengskat,",
+     "ini": 5.48,
+     "fin": 6.2,
+     "p": 0.501
+    },
+    {
+     "w": "bordé",
+     "ini": 6.54,
+     "fin": 7.08,
+     "p": 0.736
+    },
+    {
+     "w": "a",
+     "ini": 7.08,
+     "fin": 7.14,
+     "p": 0.971
+    },
+    {
+     "w": "la",
+     "ini": 7.14,
+     "fin": 7.24,
+     "p": 0.999
+    },
+    {
+     "w": "costa",
+     "ini": 7.24,
+     "fin": 7.64,
+     "p": 0.997
+    },
+    {
+     "w": "este",
+     "ini": 7.64,
+     "fin": 7.82,
+     "p": 0.917
+    },
+    {
+     "w": "de",
+     "ini": 7.82,
+     "fin": 7.98,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 7.98,
+     "fin": 8.1,
+     "p": 0.996
+    },
+    {
+     "w": "isla",
+     "ini": 8.1,
+     "fin": 8.38,
+     "p": 0.915
+    },
+    {
+     "w": "Ukland,",
+     "ini": 8.38,
+     "fin": 8.96,
+     "p": 0.676
+    },
+    {
+     "w": "al",
+     "ini": 9.28,
+     "fin": 9.54,
+     "p": 0.993
+    },
+    {
+     "w": "sur",
+     "ini": 9.54,
+     "fin": 9.76,
+     "p": 0.973
+    },
+    {
+     "w": "de",
+     "ini": 9.76,
+     "fin": 9.9,
+     "p": 0.999
+    },
+    {
+     "w": "Nueva",
+     "ini": 9.9,
+     "fin": 10.16,
+     "p": 0.997
+    },
+    {
+     "w": "Zelanda.",
+     "ini": 10.16,
+     "fin": 10.58,
+     "p": 0.944
+    }
+   ],
+   "frases": [
+    {
+     "id": "H02a",
+     "texto": "23 de agosto de 1865. Un barco pequeño, el Flying Scud, bordea la costa este de la isla Auckland, al sur de Nueva Zelanda.",
+     "ini": 0.0,
+     "fin": 10.58
+    }
+   ],
+   "final_db": -71.6,
+   "pico_db": -12.0
+  },
+  {
+   "id": "h02_2",
+   "texto": "A bordo va el capitán Thomas Musgrave. Un mes antes había escapado de esta isla. Ahora vuelve a por los dos hombres que dejó atrás. En la ladera de una montaña, algo sube. En su diario lo escribe así: vimos, o creímos ver, humo.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.977,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.94,
+     "dur_s": 16.0,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 3.054,
+     "transcripcion": "A bordo va el capitán Thomas Masgrave. Un mes antes había escapado de esta isla.  Ahora vuelve a por los dos hombres que dejó atrás. En la ladera de una montaña, algo sube.  En su diario lo escribe así. Vimos o creímos ver, humo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 93,
+     "expr_st": 2.86,
+     "dur_s": 16.8,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 3.062,
+     "transcripcion": "A bordo va el capitán Thomas Musgrave. Un mes antes había escapado de esta isla,  ahora vuelve a por los dos hombres que dejó atrás. En la ladera de una montaña, algo sube,  en su diario lo escribe así. Vimos o creímos ver, humo."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.5,
+     "dur_s": 16.4,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "A bordo va el capitán Thomas Musgrave. Un mes antes había escapado de esta isla.  Ahora vuelve a por los dos hombres que dejó atrás. En la ladera de una montaña algo sube.  En su diario lo escribe así. Vimos o creímos ver humo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.75,
+     "dur_s": 15.92,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 3.041,
+     "transcripcion": "A bordo va el capitán Thomas Musgrave. Un mes antes había escapado de esta isla.  Ahora vuelve a por los dos hombres que dejó atrás, en la ladera de una montaña, algo sube.  En su diario lo escribe así. Vimos o creímos ver humo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.622
+    },
+    {
+     "w": "bordo",
+     "ini": 0.84,
+     "fin": 1.04,
+     "p": 0.943
+    },
+    {
+     "w": "va",
+     "ini": 1.04,
+     "fin": 1.22,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 1.22,
+     "fin": 1.32,
+     "p": 0.998
+    },
+    {
+     "w": "capitán",
+     "ini": 1.32,
+     "fin": 1.76,
+     "p": 0.917
+    },
+    {
+     "w": "Thomas",
+     "ini": 1.76,
+     "fin": 2.06,
+     "p": 0.769
+    },
+    {
+     "w": "Musgrave.",
+     "ini": 2.06,
+     "fin": 2.66,
+     "p": 0.856
+    },
+    {
+     "w": "Un",
+     "ini": 3.24,
+     "fin": 3.38,
+     "p": 0.982
+    },
+    {
+     "w": "mes",
+     "ini": 3.38,
+     "fin": 3.54,
+     "p": 0.997
+    },
+    {
+     "w": "antes",
+     "ini": 3.54,
+     "fin": 3.86,
+     "p": 0.999
+    },
+    {
+     "w": "había",
+     "ini": 3.86,
+     "fin": 4.12,
+     "p": 0.972
+    },
+    {
+     "w": "escapado",
+     "ini": 4.12,
+     "fin": 4.62,
+     "p": 0.983
+    },
+    {
+     "w": "de",
+     "ini": 4.62,
+     "fin": 4.78,
+     "p": 0.998
+    },
+    {
+     "w": "esta",
+     "ini": 4.78,
+     "fin": 4.98,
+     "p": 0.965
+    },
+    {
+     "w": "isla,",
+     "ini": 4.98,
+     "fin": 5.36,
+     "p": 0.994
+    },
+    {
+     "w": "ahora",
+     "ini": 5.98,
+     "fin": 6.2,
+     "p": 0.981
+    },
+    {
+     "w": "vuelve",
+     "ini": 6.2,
+     "fin": 6.64,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 6.64,
+     "fin": 6.68,
+     "p": 0.959
+    },
+    {
+     "w": "por",
+     "ini": 6.68,
+     "fin": 6.84,
+     "p": 0.99
+    },
+    {
+     "w": "los",
+     "ini": 6.84,
+     "fin": 6.98,
+     "p": 0.996
+    },
+    {
+     "w": "dos",
+     "ini": 6.98,
+     "fin": 7.16,
+     "p": 0.953
+    },
+    {
+     "w": "hombres",
+     "ini": 7.16,
+     "fin": 7.46,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 7.46,
+     "fin": 7.66,
+     "p": 0.998
+    },
+    {
+     "w": "dejó",
+     "ini": 7.66,
+     "fin": 7.94,
+     "p": 0.952
+    },
+    {
+     "w": "atrás.",
+     "ini": 7.94,
+     "fin": 8.18,
+     "p": 0.998
+    },
+    {
+     "w": "En",
+     "ini": 9.18,
+     "fin": 9.3,
+     "p": 0.923
+    },
+    {
+     "w": "la",
+     "ini": 9.3,
+     "fin": 9.4,
+     "p": 0.996
+    },
+    {
+     "w": "ladera",
+     "ini": 9.4,
+     "fin": 9.72,
+     "p": 0.981
+    },
+    {
+     "w": "de",
+     "ini": 9.72,
+     "fin": 9.84,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 9.84,
+     "fin": 9.96,
+     "p": 0.997
+    },
+    {
+     "w": "montaña,",
+     "ini": 9.96,
+     "fin": 10.62,
+     "p": 0.998
+    },
+    {
+     "w": "algo",
+     "ini": 10.96,
+     "fin": 11.16,
+     "p": 0.985
+    },
+    {
+     "w": "sube,",
+     "ini": 11.16,
+     "fin": 11.56,
+     "p": 0.977
+    },
+    {
+     "w": "en",
+     "ini": 12.1,
+     "fin": 12.22,
+     "p": 0.996
+    },
+    {
+     "w": "su",
+     "ini": 12.22,
+     "fin": 12.34,
+     "p": 0.999
+    },
+    {
+     "w": "diario",
+     "ini": 12.34,
+     "fin": 12.64,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 12.64,
+     "fin": 12.84,
+     "p": 0.991
+    },
+    {
+     "w": "escribe",
+     "ini": 12.84,
+     "fin": 13.14,
+     "p": 0.985
+    },
+    {
+     "w": "así.",
+     "ini": 13.14,
+     "fin": 13.44,
+     "p": 0.994
+    },
+    {
+     "w": "Vimos",
+     "ini": 14.08,
+     "fin": 14.52,
+     "p": 0.72
+    },
+    {
+     "w": "o",
+     "ini": 14.52,
+     "fin": 15.06,
+     "p": 0.464
+    },
+    {
+     "w": "creímos",
+     "ini": 15.06,
+     "fin": 15.52,
+     "p": 0.966
+    },
+    {
+     "w": "ver,",
+     "ini": 15.52,
+     "fin": 15.74,
+     "p": 0.983
+    },
+    {
+     "w": "humo.",
+     "ini": 16.32,
+     "fin": 16.66,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "H02b",
+     "texto": "A bordo va el capitán Thomas Musgrave. Un mes antes había escapado de esta isla. Ahora vuelve a por los dos hombres que dejó atrás.",
+     "ini": 0.0,
+     "fin": 8.18
+    },
+    {
+     "id": "H02c",
+     "texto": "En la ladera de una montaña, algo sube.",
+     "ini": 9.18,
+     "fin": 11.56
+    },
+    {
+     "id": "H02d",
+     "texto": "En su diario lo escribe así: vimos, o creímos ver, humo.",
+     "ini": 12.1,
+     "fin": 16.66
+    }
+   ],
+   "final_db": -67.2,
+   "pico_db": -11.2
+  },
+  {
+   "id": "h02_3",
+   "texto": "Los demás están seguros. El único que duda es él, el que mejor conoce la isla. Supone que son sus hombres, que han subido a quemar hierba. Al día siguiente los encuentra vivos. Le dicen que no han pisado las montañas desde que él se fue.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 15.44,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 3.056,
+     "transcripcion": "Los demás están seguros, el único que duda es él, el que mejor conoce la isla.  Supone que son sus hombres, que han subido a quemar hierba.  Al día siguiente los encuentra vivos, le dicen que no han pisado las montañas desde que él se fue."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 103,
+     "expr_st": 3.45,
+     "dur_s": 16.56,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 3.18,
+     "transcripcion": "Los demás están seguros, el único que duda es él, el que mejor conoce la isla, supone que son sus hombres que han subido a quemar hierba.  Al día siguiente los encuentra vivos, le dicen que no han pisado las montañas desde que él se fue."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.49,
+     "dur_s": 15.76,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.989,
+     "transcripcion": "Los demás están seguros. El único que duda es él, el que mejor conoce la isla. Supone que son sus hombres, que han subido a quemar hierba.  Al día siguiente los encuentra vivos. Le dicen que no han pisado las montañas desde que él se fue."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.68,
+     "dur_s": 14.16,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 3.027,
+     "transcripcion": "Los demás están seguros, el único que duda es él, el que mejor conoce la isla.  Supone que son sus hombres, que han subido a quemar hierba.  Al día siguiente los encuentra vivos, le dicen que no han pisado las montañas desde que él se fue."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.83
+    },
+    {
+     "w": "demás",
+     "ini": 0.88,
+     "fin": 1.18,
+     "p": 0.992
+    },
+    {
+     "w": "están",
+     "ini": 1.18,
+     "fin": 1.5,
+     "p": 0.992
+    },
+    {
+     "w": "seguros,",
+     "ini": 1.5,
+     "fin": 1.96,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 2.7,
+     "fin": 2.98,
+     "p": 0.966
+    },
+    {
+     "w": "único",
+     "ini": 2.98,
+     "fin": 3.24,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 3.24,
+     "fin": 3.44,
+     "p": 0.993
+    },
+    {
+     "w": "duda",
+     "ini": 3.44,
+     "fin": 3.7,
+     "p": 0.97
+    },
+    {
+     "w": "es",
+     "ini": 3.7,
+     "fin": 3.96,
+     "p": 0.992
+    },
+    {
+     "w": "él,",
+     "ini": 3.96,
+     "fin": 4.16,
+     "p": 0.817
+    },
+    {
+     "w": "el",
+     "ini": 4.98,
+     "fin": 5.06,
+     "p": 0.961
+    },
+    {
+     "w": "que",
+     "ini": 5.06,
+     "fin": 5.18,
+     "p": 0.995
+    },
+    {
+     "w": "mejor",
+     "ini": 5.18,
+     "fin": 5.46,
+     "p": 0.998
+    },
+    {
+     "w": "conoce",
+     "ini": 5.46,
+     "fin": 5.92,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 5.92,
+     "fin": 6.06,
+     "p": 0.99
+    },
+    {
+     "w": "isla,",
+     "ini": 6.06,
+     "fin": 6.36,
+     "p": 0.957
+    },
+    {
+     "w": "supone",
+     "ini": 7.0,
+     "fin": 7.42,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 7.42,
+     "fin": 7.56,
+     "p": 0.998
+    },
+    {
+     "w": "son",
+     "ini": 7.56,
+     "fin": 7.76,
+     "p": 0.995
+    },
+    {
+     "w": "sus",
+     "ini": 7.76,
+     "fin": 7.92,
+     "p": 0.984
+    },
+    {
+     "w": "hombres",
+     "ini": 7.92,
+     "fin": 8.26,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 8.26,
+     "fin": 8.88,
+     "p": 0.727
+    },
+    {
+     "w": "han",
+     "ini": 8.88,
+     "fin": 9.0,
+     "p": 0.989
+    },
+    {
+     "w": "subido",
+     "ini": 9.0,
+     "fin": 9.38,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 9.38,
+     "fin": 9.48,
+     "p": 0.99
+    },
+    {
+     "w": "quemar",
+     "ini": 9.48,
+     "fin": 9.72,
+     "p": 0.849
+    },
+    {
+     "w": "hierba.",
+     "ini": 9.72,
+     "fin": 10.08,
+     "p": 0.958
+    },
+    {
+     "w": "Al",
+     "ini": 11.02,
+     "fin": 11.24,
+     "p": 0.985
+    },
+    {
+     "w": "día",
+     "ini": 11.24,
+     "fin": 11.4,
+     "p": 0.998
+    },
+    {
+     "w": "siguiente",
+     "ini": 11.4,
+     "fin": 11.68,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 11.68,
+     "fin": 12.02,
+     "p": 0.944
+    },
+    {
+     "w": "encuentra",
+     "ini": 12.02,
+     "fin": 12.42,
+     "p": 0.819
+    },
+    {
+     "w": "vivos,",
+     "ini": 12.42,
+     "fin": 12.9,
+     "p": 0.996
+    },
+    {
+     "w": "le",
+     "ini": 13.56,
+     "fin": 13.66,
+     "p": 0.964
+    },
+    {
+     "w": "dicen",
+     "ini": 13.66,
+     "fin": 13.9,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 13.9,
+     "fin": 14.08,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 14.08,
+     "fin": 14.22,
+     "p": 0.997
+    },
+    {
+     "w": "han",
+     "ini": 14.22,
+     "fin": 14.34,
+     "p": 0.986
+    },
+    {
+     "w": "pisado",
+     "ini": 14.34,
+     "fin": 14.74,
+     "p": 0.994
+    },
+    {
+     "w": "las",
+     "ini": 14.74,
+     "fin": 14.9,
+     "p": 0.993
+    },
+    {
+     "w": "montañas",
+     "ini": 14.9,
+     "fin": 15.4,
+     "p": 0.997
+    },
+    {
+     "w": "desde",
+     "ini": 15.4,
+     "fin": 15.52,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 15.52,
+     "fin": 15.78,
+     "p": 0.998
+    },
+    {
+     "w": "él",
+     "ini": 15.78,
+     "fin": 15.9,
+     "p": 0.959
+    },
+    {
+     "w": "se",
+     "ini": 15.9,
+     "fin": 16.0,
+     "p": 0.997
+    },
+    {
+     "w": "fue.",
+     "ini": 16.0,
+     "fin": 16.18,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "H02e",
+     "texto": "Los demás están seguros. El único que duda es él, el que mejor conoce la isla.",
+     "ini": 0.0,
+     "fin": 6.36
+    },
+    {
+     "id": "H02f",
+     "texto": "Supone que son sus hombres, que han subido a quemar hierba.",
+     "ini": 7.0,
+     "fin": 10.08
+    },
+    {
+     "id": "H02g",
+     "texto": "Al día siguiente los encuentra vivos. Le dicen que no han pisado las montañas desde que él se fue.",
+     "ini": 11.02,
+     "fin": 16.18
+    }
+   ],
+   "final_db": -86.9,
+   "pico_db": -12.3
+  },
+  {
+   "id": "h02_4",
+   "texto": "Y Musgrave anota una frase que lo cambia todo: si aquello era humo, tuvo que haber otros desdichados en la isla. Los hubo. Lo que no está claro es si seguían allí.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.906,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 105,
+     "expr_st": 3.11,
+     "dur_s": 10.4,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 3.015,
+     "transcripcion": "Y Masgrave anota una frase que lo cambia todo.  Si aquello era humo, tuvo que haber otros desdichados en la isla.  Lo subo. Lo que no está claro es si seguían allí."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.906,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 2.63,
+     "dur_s": 10.8,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "Y Masgrave anota una frase que lo cambia todo.  Si aquello era humo, tuvo que haber otros desdichados en la isla.  Lo subo. Lo que no está claro es si seguían allí."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.875,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.56,
+     "dur_s": 11.12,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "Y Mazgre Ivanota una frase que lo cambia todo, si aquello era humo, tuvo que haber otros  desdichados en la isla, lo subo, lo que no está claro es si seguían allí."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.879,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 95,
+     "expr_st": 3.32,
+     "dur_s": 10.72,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 3.028,
+     "transcripcion": "Y Mass Grave anota una frase que lo cambia todo.  Si aquello era humo, tuvo que haber otros desdichados en la isla.  Lo subo. Lo que no está claro es si seguían allí."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.5,
+     "p": 0.392
+    },
+    {
+     "w": "Mass",
+     "ini": 0.5,
+     "fin": 0.7,
+     "p": 0.37
+    },
+    {
+     "w": "Grave",
+     "ini": 0.7,
+     "fin": 1.08,
+     "p": 0.822
+    },
+    {
+     "w": "anota",
+     "ini": 1.08,
+     "fin": 1.48,
+     "p": 0.988
+    },
+    {
+     "w": "una",
+     "ini": 1.48,
+     "fin": 1.66,
+     "p": 0.997
+    },
+    {
+     "w": "frase",
+     "ini": 1.66,
+     "fin": 1.98,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 1.98,
+     "fin": 2.14,
+     "p": 0.993
+    },
+    {
+     "w": "lo",
+     "ini": 2.14,
+     "fin": 2.26,
+     "p": 0.973
+    },
+    {
+     "w": "cambia",
+     "ini": 2.26,
+     "fin": 2.58,
+     "p": 0.996
+    },
+    {
+     "w": "todo.",
+     "ini": 2.58,
+     "fin": 2.8,
+     "p": 0.995
+    },
+    {
+     "w": "Si",
+     "ini": 3.5,
+     "fin": 3.68,
+     "p": 0.529
+    },
+    {
+     "w": "aquello",
+     "ini": 3.68,
+     "fin": 4.02,
+     "p": 0.992
+    },
+    {
+     "w": "era",
+     "ini": 4.02,
+     "fin": 4.2,
+     "p": 0.997
+    },
+    {
+     "w": "humo,",
+     "ini": 4.2,
+     "fin": 4.6,
+     "p": 0.909
+    },
+    {
+     "w": "tuvo",
+     "ini": 4.96,
+     "fin": 5.16,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 5.16,
+     "fin": 5.34,
+     "p": 0.999
+    },
+    {
+     "w": "haber",
+     "ini": 5.34,
+     "fin": 5.5,
+     "p": 0.998
+    },
+    {
+     "w": "otros",
+     "ini": 5.5,
+     "fin": 5.76,
+     "p": 0.998
+    },
+    {
+     "w": "desdichados",
+     "ini": 5.76,
+     "fin": 6.38,
+     "p": 0.984
+    },
+    {
+     "w": "en",
+     "ini": 6.38,
+     "fin": 6.58,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 6.58,
+     "fin": 6.72,
+     "p": 0.997
+    },
+    {
+     "w": "isla.",
+     "ini": 6.72,
+     "fin": 7.04,
+     "p": 0.983
+    },
+    {
+     "w": "Lo",
+     "ini": 7.54,
+     "fin": 7.64,
+     "p": 0.722
+    },
+    {
+     "w": "subo.",
+     "ini": 7.64,
+     "fin": 8.04,
+     "p": 0.938
+    },
+    {
+     "w": "Lo",
+     "ini": 8.72,
+     "fin": 8.86,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 8.86,
+     "fin": 9.0,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 9.0,
+     "fin": 9.14,
+     "p": 0.998
+    },
+    {
+     "w": "está",
+     "ini": 9.14,
+     "fin": 9.32,
+     "p": 0.97
+    },
+    {
+     "w": "claro",
+     "ini": 9.32,
+     "fin": 9.6,
+     "p": 0.998
+    },
+    {
+     "w": "es",
+     "ini": 9.6,
+     "fin": 9.88,
+     "p": 0.994
+    },
+    {
+     "w": "si",
+     "ini": 9.88,
+     "fin": 9.98,
+     "p": 0.986
+    },
+    {
+     "w": "seguían",
+     "ini": 9.98,
+     "fin": 10.42,
+     "p": 0.909
+    },
+    {
+     "w": "allí.",
+     "ini": 10.42,
+     "fin": 10.6,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "H02h",
+     "texto": "Y Musgrave anota una frase que lo cambia todo: si aquello era humo, tuvo que haber otros desdichados en la isla.",
+     "ini": 0.0,
+     "fin": 7.04
+    },
+    {
+     "id": "H02i",
+     "texto": "Los hubo. Lo que no está claro es si seguían allí.",
+     "ini": 8.72,
+     "fin": 10.6
+    }
+   ],
+   "final_db": -30.5,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": -1.3,
+  "duracion_s": 56.24,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.928,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.248,
+ "media_f0_hz": 98.75
+}

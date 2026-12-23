@@ -1,0 +1,698 @@
+{
+ "guion": "humo_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h04_1",
+   "texto": "Pasa el tiempo, y casi se olvidan de aquello. Hasta que una mañana de abril un marinero entra corriendo en la casa. Hay dos perros en el bosque. Musgrave llega tarde. Solo ve las huellas.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.944,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.6,
+     "dur_s": 12.88,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "Pasa el tiempo y casi se olvidan de aquello, hasta que una mañana de abril un marinero  entra corriendo en la casa.  Hay dos perros en el bosque, más Grape llega tarde, solo ve las huellas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 3.22,
+     "dur_s": 13.04,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 3.05,
+     "transcripcion": "pasa el tiempo y casi se olvidan de aquello hasta que una mañana de abril un  marinero entra corriendo en la casa hay dos perros en el bosque más grape llega  tarde sólo ve las huellas"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.944,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.48,
+     "dur_s": 12.8,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.93,
+     "transcripcion": "pasa el tiempo y casi se olvidan de aquello hasta que una mañana de abril un marinero  entra corriendo en la casa hay dos perros en el bosque más grape llega tarde solo ve las huellas"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.78,
+     "dur_s": 12.72,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "pasa el tiempo y casi se olvidan de aquello hasta que una mañana de abril un  marinero entra corriendo en la casa hay dos perros en el bosque más grave llega  tarde sólo ve las huellas"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "pasa",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.174
+    },
+    {
+     "w": "el",
+     "ini": 0.8,
+     "fin": 0.94,
+     "p": 0.997
+    },
+    {
+     "w": "tiempo",
+     "ini": 0.94,
+     "fin": 1.26,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 1.26,
+     "fin": 1.8,
+     "p": 0.941
+    },
+    {
+     "w": "casi",
+     "ini": 1.8,
+     "fin": 2.04,
+     "p": 0.998
+    },
+    {
+     "w": "se",
+     "ini": 2.04,
+     "fin": 2.24,
+     "p": 0.998
+    },
+    {
+     "w": "olvidan",
+     "ini": 2.24,
+     "fin": 2.62,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 2.62,
+     "fin": 2.72,
+     "p": 0.998
+    },
+    {
+     "w": "aquello",
+     "ini": 2.72,
+     "fin": 3.34,
+     "p": 0.99
+    },
+    {
+     "w": "hasta",
+     "ini": 3.34,
+     "fin": 4.02,
+     "p": 0.704
+    },
+    {
+     "w": "que",
+     "ini": 4.02,
+     "fin": 4.2,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 4.2,
+     "fin": 4.36,
+     "p": 0.986
+    },
+    {
+     "w": "mañana",
+     "ini": 4.36,
+     "fin": 4.68,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 4.68,
+     "fin": 4.9,
+     "p": 0.997
+    },
+    {
+     "w": "abril",
+     "ini": 4.9,
+     "fin": 5.16,
+     "p": 0.993
+    },
+    {
+     "w": "un",
+     "ini": 5.16,
+     "fin": 5.44,
+     "p": 0.97
+    },
+    {
+     "w": "marinero",
+     "ini": 5.44,
+     "fin": 5.94,
+     "p": 0.867
+    },
+    {
+     "w": "entra",
+     "ini": 5.94,
+     "fin": 6.24,
+     "p": 0.986
+    },
+    {
+     "w": "corriendo",
+     "ini": 6.24,
+     "fin": 6.76,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 6.76,
+     "fin": 6.84,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 6.84,
+     "fin": 6.94,
+     "p": 0.998
+    },
+    {
+     "w": "casa",
+     "ini": 6.94,
+     "fin": 7.22,
+     "p": 0.999
+    },
+    {
+     "w": "hay",
+     "ini": 7.22,
+     "fin": 8.22,
+     "p": 0.764
+    },
+    {
+     "w": "dos",
+     "ini": 8.22,
+     "fin": 8.42,
+     "p": 0.971
+    },
+    {
+     "w": "perros",
+     "ini": 8.42,
+     "fin": 8.74,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 8.74,
+     "fin": 8.9,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 8.9,
+     "fin": 9.02,
+     "p": 0.999
+    },
+    {
+     "w": "bosque",
+     "ini": 9.02,
+     "fin": 9.4,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 9.4,
+     "fin": 10.3,
+     "p": 0.793
+    },
+    {
+     "w": "grape",
+     "ini": 10.3,
+     "fin": 10.54,
+     "p": 0.306
+    },
+    {
+     "w": "llega",
+     "ini": 10.54,
+     "fin": 10.84,
+     "p": 0.981
+    },
+    {
+     "w": "tarde",
+     "ini": 10.84,
+     "fin": 11.2,
+     "p": 0.996
+    },
+    {
+     "w": "sólo",
+     "ini": 11.2,
+     "fin": 12.04,
+     "p": 0.492
+    },
+    {
+     "w": "ve",
+     "ini": 12.04,
+     "fin": 12.22,
+     "p": 0.891
+    },
+    {
+     "w": "las",
+     "ini": 12.22,
+     "fin": 12.4,
+     "p": 0.986
+    },
+    {
+     "w": "huellas",
+     "ini": 12.4,
+     "fin": 12.8,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "H04a",
+     "texto": "Pasa el tiempo, y casi se olvidan de aquello.",
+     "ini": 0.0,
+     "fin": 3.34
+    },
+    {
+     "id": "H04b",
+     "texto": "Hasta que una mañana de abril un marinero entra corriendo en la casa. Hay dos perros en el bosque.",
+     "ini": 3.34,
+     "fin": 9.4
+    },
+    {
+     "id": "H04c",
+     "texto": "Musgrave llega tarde. Solo ve las huellas.",
+     "ini": 10.54,
+     "fin": 12.8
+    }
+   ],
+   "final_db": -85.9,
+   "pico_db": -13.5
+  },
+  {
+   "id": "h04_2",
+   "texto": "Raynal, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de bulldog. Dos perros no llegan nadando a una isla así. Alguien los había llevado. Raynal reconocerá años después que nunca supieron quién. Quédate con el bulldog. Va a volver.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 3.07,
+     "dur_s": 19.6,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 3.062,
+     "transcripcion": "Reinal, el francés, anota cómo eran, un pastor blanco y negro, y otro más pequeño, con aire de bulldog.  Dos perros no llegan nadando a una isla así. Alguien los había llevado.  Reinal reconocerá años después que nunca supieron quién. Quédate con el bulldog. Va a volver."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 100,
+     "expr_st": 2.75,
+     "dur_s": 19.6,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Reinal, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de bulldog.  Dos perros no llegan nadando a una isla así. Alguien los había llevado.  Reinal reconocerá años después que nunca supieron quién. Quédate con el bulldog. Va a volver."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 3.04,
+     "dur_s": 20.8,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 3.056,
+     "transcripcion": "Reinal, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de Bulldog.  Dos perros no llegan nadando a una isla así. Alguien los había llevado.  Reinal reconocerá años después que nunca supieron quién. Quédate con el Bulldog, va a volver."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 3.04,
+     "dur_s": 19.12,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 3.056,
+     "transcripcion": "Reinal, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de bulldog.  Dos perros no llegan nadando a una isla así. Alguien los había llevado.  Reinal reconocerá años después que nunca supieron quién. Quédate con el bulldog, va a volver."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Reinal,",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.801
+    },
+    {
+     "w": "el",
+     "ini": 1.14,
+     "fin": 1.36,
+     "p": 0.957
+    },
+    {
+     "w": "francés,",
+     "ini": 1.36,
+     "fin": 1.96,
+     "p": 0.983
+    },
+    {
+     "w": "anota",
+     "ini": 2.3,
+     "fin": 2.58,
+     "p": 0.99
+    },
+    {
+     "w": "cómo",
+     "ini": 2.58,
+     "fin": 2.86,
+     "p": 0.739
+    },
+    {
+     "w": "eran,",
+     "ini": 2.86,
+     "fin": 3.14,
+     "p": 0.985
+    },
+    {
+     "w": "un",
+     "ini": 3.7,
+     "fin": 3.84,
+     "p": 0.975
+    },
+    {
+     "w": "pastor",
+     "ini": 3.84,
+     "fin": 4.1,
+     "p": 0.962
+    },
+    {
+     "w": "blanco",
+     "ini": 4.1,
+     "fin": 4.52,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 4.52,
+     "fin": 4.6,
+     "p": 0.987
+    },
+    {
+     "w": "negro,",
+     "ini": 4.6,
+     "fin": 4.88,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 5.38,
+     "fin": 5.64,
+     "p": 0.993
+    },
+    {
+     "w": "otro",
+     "ini": 5.64,
+     "fin": 5.82,
+     "p": 0.998
+    },
+    {
+     "w": "más",
+     "ini": 5.82,
+     "fin": 6.06,
+     "p": 0.985
+    },
+    {
+     "w": "pequeño,",
+     "ini": 6.06,
+     "fin": 6.42,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 7.1,
+     "fin": 7.24,
+     "p": 0.994
+    },
+    {
+     "w": "aire",
+     "ini": 7.24,
+     "fin": 7.4,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 7.4,
+     "fin": 7.58,
+     "p": 0.998
+    },
+    {
+     "w": "bulldog.",
+     "ini": 7.58,
+     "fin": 7.96,
+     "p": 0.728
+    },
+    {
+     "w": "Dos",
+     "ini": 8.66,
+     "fin": 8.92,
+     "p": 0.966
+    },
+    {
+     "w": "perros",
+     "ini": 8.92,
+     "fin": 9.32,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 9.32,
+     "fin": 9.52,
+     "p": 0.986
+    },
+    {
+     "w": "llegan",
+     "ini": 9.52,
+     "fin": 9.82,
+     "p": 0.987
+    },
+    {
+     "w": "nadando",
+     "ini": 9.82,
+     "fin": 10.24,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 10.24,
+     "fin": 10.38,
+     "p": 0.992
+    },
+    {
+     "w": "una",
+     "ini": 10.38,
+     "fin": 10.52,
+     "p": 0.997
+    },
+    {
+     "w": "isla",
+     "ini": 10.52,
+     "fin": 10.88,
+     "p": 0.996
+    },
+    {
+     "w": "así.",
+     "ini": 10.88,
+     "fin": 11.12,
+     "p": 0.988
+    },
+    {
+     "w": "Alguien",
+     "ini": 11.9,
+     "fin": 12.22,
+     "p": 0.984
+    },
+    {
+     "w": "los",
+     "ini": 12.22,
+     "fin": 12.34,
+     "p": 0.971
+    },
+    {
+     "w": "había",
+     "ini": 12.34,
+     "fin": 12.62,
+     "p": 0.986
+    },
+    {
+     "w": "llevado.",
+     "ini": 12.62,
+     "fin": 13.06,
+     "p": 0.991
+    },
+    {
+     "w": "Reinal",
+     "ini": 13.72,
+     "fin": 14.1,
+     "p": 0.993
+    },
+    {
+     "w": "reconocerá",
+     "ini": 14.1,
+     "fin": 14.7,
+     "p": 0.854
+    },
+    {
+     "w": "años",
+     "ini": 14.7,
+     "fin": 14.96,
+     "p": 0.983
+    },
+    {
+     "w": "después",
+     "ini": 14.96,
+     "fin": 15.3,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 15.3,
+     "fin": 15.54,
+     "p": 0.978
+    },
+    {
+     "w": "nunca",
+     "ini": 15.54,
+     "fin": 15.76,
+     "p": 1.0
+    },
+    {
+     "w": "supieron",
+     "ini": 15.76,
+     "fin": 16.22,
+     "p": 0.952
+    },
+    {
+     "w": "quién.",
+     "ini": 16.22,
+     "fin": 16.42,
+     "p": 0.933
+    },
+    {
+     "w": "Quédate",
+     "ini": 17.2,
+     "fin": 17.52,
+     "p": 0.942
+    },
+    {
+     "w": "con",
+     "ini": 17.52,
+     "fin": 17.74,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 17.74,
+     "fin": 17.86,
+     "p": 0.957
+    },
+    {
+     "w": "bulldog.",
+     "ini": 17.86,
+     "fin": 18.28,
+     "p": 0.971
+    },
+    {
+     "w": "Va",
+     "ini": 18.72,
+     "fin": 18.94,
+     "p": 0.967
+    },
+    {
+     "w": "a",
+     "ini": 18.94,
+     "fin": 19.04,
+     "p": 0.995
+    },
+    {
+     "w": "volver.",
+     "ini": 19.04,
+     "fin": 19.22,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "H04d",
+     "texto": "Raynal, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de bulldog.",
+     "ini": 1.14,
+     "fin": 7.96
+    },
+    {
+     "id": "H04e",
+     "texto": "Dos perros no llegan nadando a una isla así. Alguien los había llevado.",
+     "ini": 8.66,
+     "fin": 13.06
+    },
+    {
+     "id": "H04f",
+     "texto": "Raynal reconocerá años después que nunca supieron quién.",
+     "ini": 14.1,
+     "fin": 16.42
+    },
+    {
+     "id": "H04g",
+     "texto": "Quédate con el bulldog. Va a volver.",
+     "ini": 17.2,
+     "fin": 19.22
+    }
+   ],
+   "final_db": -73.3,
+   "pico_db": -10.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 32.94,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.937,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.145,
+ "media_f0_hz": 96.5
+}

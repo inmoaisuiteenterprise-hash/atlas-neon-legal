@@ -1,0 +1,1142 @@
+{
+ "guion": "humo_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h08_1",
+   "texto": "Esta historia se suele contar como una lección. Los cinco se organizaron y vivieron. Los diecinueve se separaron, y quedaron tres. Hay una parte de verdad.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.962,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.63,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "Esta historia se suele contar como una lección.  Los cinco se organizaron y vivieron.  Los 19 se separaron y quedaron tres.  Hay una parte de verdad."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 103,
+     "expr_st": 3.45,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 3.178,
+     "transcripcion": "Esta historia se suele contar como una lección.  Los cinco se organizaron y vivieron, los diecinueve se separaron y quedaron tres, hay una parte de verdad."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.962,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.43,
+     "dur_s": 11.12,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "Esta historia se suele contar como una lección.  Los cinco se organizaron y vivieron.  Los 19 se separaron y quedaron tres.  Hay una parte de verdad."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.962,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.19,
+     "dur_s": 11.52,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 3.09,
+     "transcripcion": "Esta historia se suele contar como una lección. Los cinco se organizaron y vivieron. Los 19 se  separaron y quedaron tres. Hay una parte de verdad."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Esta",
+     "ini": 0.0,
+     "fin": 0.36,
+     "p": 0.882
+    },
+    {
+     "w": "historia",
+     "ini": 0.36,
+     "fin": 0.72,
+     "p": 0.995
+    },
+    {
+     "w": "se",
+     "ini": 0.72,
+     "fin": 0.92,
+     "p": 0.992
+    },
+    {
+     "w": "suele",
+     "ini": 0.92,
+     "fin": 1.2,
+     "p": 0.996
+    },
+    {
+     "w": "contar",
+     "ini": 1.2,
+     "fin": 1.46,
+     "p": 0.998
+    },
+    {
+     "w": "como",
+     "ini": 1.46,
+     "fin": 1.78,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 1.78,
+     "fin": 2.0,
+     "p": 0.996
+    },
+    {
+     "w": "lección.",
+     "ini": 2.0,
+     "fin": 2.42,
+     "p": 0.981
+    },
+    {
+     "w": "Los",
+     "ini": 3.16,
+     "fin": 3.38,
+     "p": 0.97
+    },
+    {
+     "w": "cinco",
+     "ini": 3.38,
+     "fin": 3.66,
+     "p": 0.886
+    },
+    {
+     "w": "se",
+     "ini": 3.66,
+     "fin": 3.84,
+     "p": 0.999
+    },
+    {
+     "w": "organizaron",
+     "ini": 3.84,
+     "fin": 4.46,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 4.46,
+     "fin": 4.68,
+     "p": 0.973
+    },
+    {
+     "w": "vivieron,",
+     "ini": 4.68,
+     "fin": 5.08,
+     "p": 0.996
+    },
+    {
+     "w": "los",
+     "ini": 5.74,
+     "fin": 5.88,
+     "p": 0.991
+    },
+    {
+     "w": "diecinueve",
+     "ini": 5.88,
+     "fin": 6.38,
+     "p": 0.771
+    },
+    {
+     "w": "se",
+     "ini": 6.38,
+     "fin": 6.52,
+     "p": 0.998
+    },
+    {
+     "w": "separaron",
+     "ini": 6.52,
+     "fin": 7.06,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 7.06,
+     "fin": 7.6,
+     "p": 0.709
+    },
+    {
+     "w": "quedaron",
+     "ini": 7.6,
+     "fin": 7.96,
+     "p": 0.996
+    },
+    {
+     "w": "tres,",
+     "ini": 7.96,
+     "fin": 8.26,
+     "p": 0.979
+    },
+    {
+     "w": "hay",
+     "ini": 8.84,
+     "fin": 9.04,
+     "p": 0.897
+    },
+    {
+     "w": "una",
+     "ini": 9.04,
+     "fin": 9.18,
+     "p": 0.999
+    },
+    {
+     "w": "parte",
+     "ini": 9.18,
+     "fin": 9.44,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 9.44,
+     "fin": 9.62,
+     "p": 0.999
+    },
+    {
+     "w": "verdad.",
+     "ini": 9.62,
+     "fin": 9.84,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "H08a",
+     "texto": "Esta historia se suele contar como una lección. Los cinco se organizaron y vivieron. Los diecinueve se separaron, y quedaron tres.",
+     "ini": 0.0,
+     "fin": 8.26
+    },
+    {
+     "id": "H08b",
+     "texto": "Hay una parte de verdad.",
+     "ini": 8.84,
+     "fin": 9.84
+    }
+   ],
+   "final_db": -74.6,
+   "pico_db": -11.8
+  },
+  {
+   "id": "h08_2",
+   "texto": "En el sur escriben sus normas en la Biblia del capitán y eligen un jefe. Según Raynal, acuerdan incluso cómo destituirlo si abusa. Fabrican jabón, lámparas y zapatos. Y con piezas del barco, Raynal construye una forja.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.892,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 105,
+     "expr_st": 3.4,
+     "dur_s": 15.28,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 3.059,
+     "transcripcion": "En el sur escriben sus normas en la Bible del Capitán y eligen un jefe.  Según Reinal, acuerdan incluso cómo destituirlo se abusa.  Fabrican jabón, lámparas y zapatos.  Y con piezas del barco, Reinal construye una forja."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.892,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 3.08,
+     "dur_s": 16.4,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "En el sur escriben sus normas en la Biblia del Capitán y eligen un jefe.  Según Reinal, acuerdan incluso cómo destituirlos y abusa.  Fabrican jabón, lámparas y zapatos.  Y con piezas del barco, Reinal construye una forja."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.74,
+     "dur_s": 14.08,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "En el sur escriben sus normas en la Biblia del Capitán y eligen un jefe.  Según Reinal, acuerdan incluso cómo destituirlo si abusa.  Fabrican jabón, lámparas y zapatos.  Y con piezas del barco, Reinal construye una forja."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.892,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 102,
+     "expr_st": 2.98,
+     "dur_s": 14.96,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.977,
+     "transcripcion": "En el sur escriben sus normas en la Biblia del Capitán y eligen un jefe.  Según Reinal, acuerdan incluso cómo destituirlos y abusa.  Fabrican jabón, lámparas y zapatos.  Y con piezas del barco, Reinal construye una forja."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.949
+    },
+    {
+     "w": "el",
+     "ini": 0.64,
+     "fin": 0.74,
+     "p": 0.769
+    },
+    {
+     "w": "sur",
+     "ini": 0.74,
+     "fin": 0.9,
+     "p": 0.94
+    },
+    {
+     "w": "escriben",
+     "ini": 0.9,
+     "fin": 1.36,
+     "p": 0.907
+    },
+    {
+     "w": "sus",
+     "ini": 1.36,
+     "fin": 1.54,
+     "p": 0.996
+    },
+    {
+     "w": "normas",
+     "ini": 1.54,
+     "fin": 1.96,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 1.96,
+     "fin": 2.08,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 2.08,
+     "fin": 2.18,
+     "p": 0.987
+    },
+    {
+     "w": "Bible",
+     "ini": 2.18,
+     "fin": 2.42,
+     "p": 0.679
+    },
+    {
+     "w": "del",
+     "ini": 2.42,
+     "fin": 2.56,
+     "p": 0.989
+    },
+    {
+     "w": "Capitán",
+     "ini": 2.56,
+     "fin": 3.08,
+     "p": 0.963
+    },
+    {
+     "w": "y",
+     "ini": 3.08,
+     "fin": 3.46,
+     "p": 0.948
+    },
+    {
+     "w": "eligen",
+     "ini": 3.46,
+     "fin": 3.8,
+     "p": 0.972
+    },
+    {
+     "w": "un",
+     "ini": 3.8,
+     "fin": 3.94,
+     "p": 0.998
+    },
+    {
+     "w": "jefe.",
+     "ini": 3.94,
+     "fin": 4.34,
+     "p": 0.958
+    },
+    {
+     "w": "Según",
+     "ini": 4.96,
+     "fin": 5.36,
+     "p": 0.996
+    },
+    {
+     "w": "Reinal,",
+     "ini": 5.36,
+     "fin": 5.74,
+     "p": 0.779
+    },
+    {
+     "w": "acuerdan",
+     "ini": 6.18,
+     "fin": 6.56,
+     "p": 0.98
+    },
+    {
+     "w": "incluso",
+     "ini": 6.56,
+     "fin": 6.88,
+     "p": 0.979
+    },
+    {
+     "w": "cómo",
+     "ini": 6.88,
+     "fin": 7.24,
+     "p": 0.914
+    },
+    {
+     "w": "destituirlo",
+     "ini": 7.24,
+     "fin": 7.94,
+     "p": 0.859
+    },
+    {
+     "w": "se",
+     "ini": 7.94,
+     "fin": 8.08,
+     "p": 0.727
+    },
+    {
+     "w": "abusa.",
+     "ini": 8.08,
+     "fin": 8.44,
+     "p": 0.953
+    },
+    {
+     "w": "Fabrican",
+     "ini": 9.16,
+     "fin": 9.64,
+     "p": 0.915
+    },
+    {
+     "w": "jabón,",
+     "ini": 9.64,
+     "fin": 10.08,
+     "p": 0.987
+    },
+    {
+     "w": "lámparas",
+     "ini": 10.48,
+     "fin": 10.92,
+     "p": 0.974
+    },
+    {
+     "w": "y",
+     "ini": 10.92,
+     "fin": 11.02,
+     "p": 0.988
+    },
+    {
+     "w": "zapatos.",
+     "ini": 11.02,
+     "fin": 11.44,
+     "p": 0.993
+    },
+    {
+     "w": "Y",
+     "ini": 12.22,
+     "fin": 12.32,
+     "p": 0.961
+    },
+    {
+     "w": "con",
+     "ini": 12.32,
+     "fin": 12.46,
+     "p": 0.947
+    },
+    {
+     "w": "piezas",
+     "ini": 12.46,
+     "fin": 12.78,
+     "p": 0.982
+    },
+    {
+     "w": "del",
+     "ini": 12.78,
+     "fin": 12.92,
+     "p": 0.993
+    },
+    {
+     "w": "barco,",
+     "ini": 12.92,
+     "fin": 13.3,
+     "p": 0.995
+    },
+    {
+     "w": "Reinal",
+     "ini": 13.62,
+     "fin": 14.02,
+     "p": 0.994
+    },
+    {
+     "w": "construye",
+     "ini": 14.02,
+     "fin": 14.62,
+     "p": 0.994
+    },
+    {
+     "w": "una",
+     "ini": 14.62,
+     "fin": 14.76,
+     "p": 0.998
+    },
+    {
+     "w": "forja.",
+     "ini": 14.76,
+     "fin": 15.16,
+     "p": 0.976
+    }
+   ],
+   "frases": [
+    {
+     "id": "H08c",
+     "texto": "En el sur escriben sus normas en la Biblia del capitán y eligen un jefe. Según Raynal, acuerdan incluso cómo destituirlo si abusa.",
+     "ini": 0.0,
+     "fin": 8.44
+    },
+    {
+     "id": "H08d",
+     "texto": "Fabrican jabón, lámparas y zapatos. Y con piezas del barco, Raynal construye una forja.",
+     "ini": 9.16,
+     "fin": 15.16
+    }
+   ],
+   "final_db": -44.1,
+   "pico_db": -11.8
+  },
+  {
+   "id": "h08_3",
+   "texto": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno cuenta que se dividieron para buscar comida y que no volvió a ver a los que se marcharon.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.75,
+     "dur_s": 10.8,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 3.039,
+     "transcripcion": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno  cuenta que se dividieron para buscar comida y que no volvió a ver a los que se marcharon."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 102,
+     "expr_st": 3.04,
+     "dur_s": 10.56,
+     "vocales_s": 5.4,
+     "atasco": false,
+     "total": 3.095,
+     "transcripcion": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno cuenta  que se dividieron para buscar comida y que no volvió a ver a los que se marcharon."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 101,
+     "expr_st": 2.82,
+     "dur_s": 10.72,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 3.054,
+     "transcripcion": "En el norte hay raíces, lapas y frío. En una versión de su relato, el Capitán Dalgarno cuenta  que se dividieron para buscar comida y que no volvió a ver a los que se marcharon."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 99,
+     "expr_st": 2.85,
+     "dur_s": 11.2,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 3.059,
+     "transcripcion": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno cuenta que se dividieron para buscar comida y que no volvió a ver a los que se marcharon."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.54,
+     "p": 0.852
+    },
+    {
+     "w": "el",
+     "ini": 0.54,
+     "fin": 0.64,
+     "p": 0.976
+    },
+    {
+     "w": "norte",
+     "ini": 0.64,
+     "fin": 0.9,
+     "p": 0.913
+    },
+    {
+     "w": "hay",
+     "ini": 0.9,
+     "fin": 1.1,
+     "p": 0.996
+    },
+    {
+     "w": "raíces,",
+     "ini": 1.1,
+     "fin": 1.64,
+     "p": 0.964
+    },
+    {
+     "w": "lapas",
+     "ini": 1.96,
+     "fin": 2.4,
+     "p": 0.629
+    },
+    {
+     "w": "y",
+     "ini": 2.4,
+     "fin": 2.5,
+     "p": 0.998
+    },
+    {
+     "w": "frío.",
+     "ini": 2.5,
+     "fin": 2.78,
+     "p": 0.983
+    },
+    {
+     "w": "En",
+     "ini": 3.42,
+     "fin": 3.56,
+     "p": 0.989
+    },
+    {
+     "w": "una",
+     "ini": 3.56,
+     "fin": 3.7,
+     "p": 0.999
+    },
+    {
+     "w": "versión",
+     "ini": 3.7,
+     "fin": 4.02,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 4.02,
+     "fin": 4.18,
+     "p": 0.999
+    },
+    {
+     "w": "su",
+     "ini": 4.18,
+     "fin": 4.3,
+     "p": 0.994
+    },
+    {
+     "w": "relato,",
+     "ini": 4.3,
+     "fin": 4.72,
+     "p": 0.992
+    },
+    {
+     "w": "el",
+     "ini": 5.08,
+     "fin": 5.24,
+     "p": 0.987
+    },
+    {
+     "w": "capitán",
+     "ini": 5.24,
+     "fin": 5.7,
+     "p": 0.904
+    },
+    {
+     "w": "Dalgarno",
+     "ini": 5.7,
+     "fin": 6.24,
+     "p": 0.88
+    },
+    {
+     "w": "cuenta",
+     "ini": 6.24,
+     "fin": 6.44,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 6.44,
+     "fin": 6.7,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 6.7,
+     "fin": 6.82,
+     "p": 0.998
+    },
+    {
+     "w": "dividieron",
+     "ini": 6.82,
+     "fin": 7.28,
+     "p": 0.998
+    },
+    {
+     "w": "para",
+     "ini": 7.28,
+     "fin": 7.44,
+     "p": 0.999
+    },
+    {
+     "w": "buscar",
+     "ini": 7.44,
+     "fin": 7.76,
+     "p": 0.995
+    },
+    {
+     "w": "comida",
+     "ini": 7.76,
+     "fin": 8.16,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 8.16,
+     "fin": 8.62,
+     "p": 0.871
+    },
+    {
+     "w": "que",
+     "ini": 8.62,
+     "fin": 8.72,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 8.72,
+     "fin": 8.86,
+     "p": 0.994
+    },
+    {
+     "w": "volvió",
+     "ini": 8.86,
+     "fin": 9.22,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 9.22,
+     "fin": 9.32,
+     "p": 0.994
+    },
+    {
+     "w": "ver",
+     "ini": 9.32,
+     "fin": 9.46,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 9.46,
+     "fin": 9.66,
+     "p": 0.995
+    },
+    {
+     "w": "los",
+     "ini": 9.66,
+     "fin": 9.82,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 9.82,
+     "fin": 9.94,
+     "p": 0.999
+    },
+    {
+     "w": "se",
+     "ini": 9.94,
+     "fin": 10.04,
+     "p": 0.997
+    },
+    {
+     "w": "marcharon.",
+     "ini": 10.04,
+     "fin": 10.5,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "H08e",
+     "texto": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno cuenta que se dividieron para buscar comida y que no volvió a ver a los que se marcharon.",
+     "ini": 0.0,
+     "fin": 10.5
+    }
+   ],
+   "final_db": -29.6,
+   "pico_db": -13.0
+  },
+  {
+   "id": "h08_4",
+   "texto": "A finales de agosto quedaban él, el primer oficial y un marinero, Robert Holding. ¿Fue cuestión de carácter? Quizá también. Pero unos tenían un barco en la puerta de casa. Los otros, una caja de cerillas.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.972,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.59,
+     "dur_s": 14.48,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.977,
+     "transcripcion": "A finales de agosto quedaban él, el primer oficial y un marinero, Robert Jolding.  ¿Fue cuestión de carácter?  Quizá también.  Pero unos tenían un barco en la puerta de casa, los otros, una caja de cerillas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.98,
+     "dur_s": 13.68,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 3.059,
+     "transcripcion": "A finales de agosto quedaban él, el primer oficial y un marinero, Robert Jolding.  ¿Fue cuestión de carácter?  Quizá también, pero unos tenían un barco en la puerta de casa.  Los otros, una caja de cerillas."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.972,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 3.41,
+     "dur_s": 14.24,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 3.143,
+     "transcripcion": "A finales de agosto quedaban él, el primer oficial y un marinero, Robert Jolding.  ¿Fue cuestión de carácter?  Quizá también, pero unos tenían un barco en la puerta de casa, los otros, una caja de cerillas."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.917,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 3.4,
+     "dur_s": 14.32,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 3.085,
+     "transcripcion": "A finales de agosto quedaban él, el primer oficial, y un marinero, Robert Jolding.  Fue cuestión de carácter, quizá también, pero unos tenían un bar con la puerta de casa, los otros, una caja de cerillas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fin": 0.96,
+     "p": 0.807
+    },
+    {
+     "w": "finales",
+     "ini": 0.96,
+     "fin": 1.34,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.34,
+     "fin": 1.42,
+     "p": 0.997
+    },
+    {
+     "w": "agosto",
+     "ini": 1.42,
+     "fin": 1.72,
+     "p": 0.941
+    },
+    {
+     "w": "quedaban",
+     "ini": 1.72,
+     "fin": 2.12,
+     "p": 0.947
+    },
+    {
+     "w": "él,",
+     "ini": 2.12,
+     "fin": 2.36,
+     "p": 0.763
+    },
+    {
+     "w": "el",
+     "ini": 2.94,
+     "fin": 3.04,
+     "p": 0.987
+    },
+    {
+     "w": "primer",
+     "ini": 3.04,
+     "fin": 3.26,
+     "p": 0.954
+    },
+    {
+     "w": "oficial",
+     "ini": 3.26,
+     "fin": 3.68,
+     "p": 0.989
+    },
+    {
+     "w": "y",
+     "ini": 3.68,
+     "fin": 3.84,
+     "p": 0.269
+    },
+    {
+     "w": "un",
+     "ini": 3.84,
+     "fin": 3.92,
+     "p": 0.995
+    },
+    {
+     "w": "marinero,",
+     "ini": 3.92,
+     "fin": 4.4,
+     "p": 0.85
+    },
+    {
+     "w": "Robert",
+     "ini": 4.9,
+     "fin": 5.12,
+     "p": 0.97
+    },
+    {
+     "w": "Jolding.",
+     "ini": 5.12,
+     "fin": 5.72,
+     "p": 0.751
+    },
+    {
+     "w": "¿Fue",
+     "ini": 6.46,
+     "fin": 6.7,
+     "p": 0.808
+    },
+    {
+     "w": "cuestión",
+     "ini": 6.7,
+     "fin": 7.02,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 7.02,
+     "fin": 7.16,
+     "p": 0.999
+    },
+    {
+     "w": "carácter?",
+     "ini": 7.16,
+     "fin": 7.58,
+     "p": 0.996
+    },
+    {
+     "w": "Quizá",
+     "ini": 8.18,
+     "fin": 8.52,
+     "p": 0.921
+    },
+    {
+     "w": "también,",
+     "ini": 8.52,
+     "fin": 8.76,
+     "p": 0.982
+    },
+    {
+     "w": "pero",
+     "ini": 9.28,
+     "fin": 9.52,
+     "p": 0.998
+    },
+    {
+     "w": "unos",
+     "ini": 9.52,
+     "fin": 9.72,
+     "p": 0.986
+    },
+    {
+     "w": "tenían",
+     "ini": 9.72,
+     "fin": 10.04,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 10.04,
+     "fin": 10.22,
+     "p": 0.998
+    },
+    {
+     "w": "barco",
+     "ini": 10.22,
+     "fin": 10.52,
+     "p": 0.994
+    },
+    {
+     "w": "en",
+     "ini": 10.52,
+     "fin": 10.6,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 10.6,
+     "fin": 10.68,
+     "p": 0.998
+    },
+    {
+     "w": "puerta",
+     "ini": 10.68,
+     "fin": 10.9,
+     "p": 0.985
+    },
+    {
+     "w": "de",
+     "ini": 10.9,
+     "fin": 11.08,
+     "p": 0.999
+    },
+    {
+     "w": "casa,",
+     "ini": 11.08,
+     "fin": 11.32,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 11.98,
+     "fin": 12.16,
+     "p": 0.996
+    },
+    {
+     "w": "otros,",
+     "ini": 12.16,
+     "fin": 12.44,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 12.94,
+     "fin": 13.06,
+     "p": 0.996
+    },
+    {
+     "w": "caja",
+     "ini": 13.06,
+     "fin": 13.32,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 13.32,
+     "fin": 13.44,
+     "p": 0.999
+    },
+    {
+     "w": "cerillas.",
+     "ini": 13.44,
+     "fin": 13.78,
+     "p": 0.92
+    }
+   ],
+   "frases": [
+    {
+     "id": "H08f",
+     "texto": "A finales de agosto quedaban él, el primer oficial y un marinero, Robert Holding.",
+     "ini": 0.0,
+     "fin": 5.12
+    },
+    {
+     "id": "H08g",
+     "texto": "¿Fue cuestión de carácter? Quizá también. Pero unos tenían un barco en la puerta de casa. Los otros, una caja de cerillas.",
+     "ini": 6.46,
+     "fin": 13.78
+    }
+   ],
+   "final_db": -68.6,
+   "pico_db": -11.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 51.22,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.966,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.325,
+ "media_f0_hz": 102.0
+}

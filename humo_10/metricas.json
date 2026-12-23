@@ -1,0 +1,1208 @@
+{
+ "guion": "humo_10.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h10_1",
+   "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo. Al regresar vigila la costa con el catalejo. No ve a nadie.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.85,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.956,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí, pero Mass Grave no se  olvida del humo. Al regresar vigila la costa con el catalejo, no vea nadie."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.3,
+     "dur_s": 9.6,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 3.048,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí, pero más Grave no se olvida del humo.  Al regresar, vigila la costa con el catalejo. No vea nadie."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.95,
+     "dur_s": 10.64,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.975,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí. Pero Masgrave no se olvida del humo. Al  regresar vigila la costa con el catalejo, no vea nadie."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.828,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 3.08,
+     "dur_s": 9.84,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.933,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí, pero Mascrave no se olvida de  lumo.  Al regresar vigila la costa con el catalejo, no vea nadie."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Con",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.952
+    },
+    {
+     "w": "los",
+     "ini": 0.58,
+     "fin": 0.72,
+     "p": 0.952
+    },
+    {
+     "w": "cinco",
+     "ini": 0.72,
+     "fin": 1.0,
+     "p": 0.738
+    },
+    {
+     "w": "a",
+     "ini": 1.0,
+     "fin": 1.12,
+     "p": 0.991
+    },
+    {
+     "w": "salvo,",
+     "ini": 1.12,
+     "fin": 1.48,
+     "p": 0.991
+    },
+    {
+     "w": "la",
+     "ini": 1.68,
+     "fin": 1.76,
+     "p": 0.992
+    },
+    {
+     "w": "historia",
+     "ini": 1.76,
+     "fin": 2.08,
+     "p": 0.996
+    },
+    {
+     "w": "podría",
+     "ini": 2.08,
+     "fin": 2.48,
+     "p": 0.997
+    },
+    {
+     "w": "terminar",
+     "ini": 2.48,
+     "fin": 2.82,
+     "p": 0.997
+    },
+    {
+     "w": "aquí,",
+     "ini": 2.82,
+     "fin": 3.22,
+     "p": 0.993
+    },
+    {
+     "w": "pero",
+     "ini": 3.74,
+     "fin": 3.98,
+     "p": 0.977
+    },
+    {
+     "w": "más",
+     "ini": 3.98,
+     "fin": 4.2,
+     "p": 0.15
+    },
+    {
+     "w": "Grave",
+     "ini": 4.2,
+     "fin": 4.5,
+     "p": 0.887
+    },
+    {
+     "w": "no",
+     "ini": 4.5,
+     "fin": 4.68,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 4.68,
+     "fin": 4.8,
+     "p": 0.999
+    },
+    {
+     "w": "olvida",
+     "ini": 4.8,
+     "fin": 5.08,
+     "p": 0.97
+    },
+    {
+     "w": "del",
+     "ini": 5.08,
+     "fin": 5.28,
+     "p": 0.671
+    },
+    {
+     "w": "humo.",
+     "ini": 5.28,
+     "fin": 5.88,
+     "p": 0.969
+    },
+    {
+     "w": "Al",
+     "ini": 6.18,
+     "fin": 6.26,
+     "p": 0.993
+    },
+    {
+     "w": "regresar,",
+     "ini": 6.26,
+     "fin": 6.76,
+     "p": 0.997
+    },
+    {
+     "w": "vigila",
+     "ini": 6.8,
+     "fin": 7.08,
+     "p": 0.976
+    },
+    {
+     "w": "la",
+     "ini": 7.08,
+     "fin": 7.2,
+     "p": 0.993
+    },
+    {
+     "w": "costa",
+     "ini": 7.2,
+     "fin": 7.54,
+     "p": 0.986
+    },
+    {
+     "w": "con",
+     "ini": 7.54,
+     "fin": 7.66,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 7.66,
+     "fin": 7.78,
+     "p": 0.995
+    },
+    {
+     "w": "catalejo.",
+     "ini": 7.78,
+     "fin": 8.28,
+     "p": 0.879
+    },
+    {
+     "w": "No",
+     "ini": 8.9,
+     "fin": 9.0,
+     "p": 0.928
+    },
+    {
+     "w": "vea",
+     "ini": 9.0,
+     "fin": 9.24,
+     "p": 0.735
+    },
+    {
+     "w": "nadie.",
+     "ini": 9.24,
+     "fin": 9.42,
+     "p": 0.765
+    }
+   ],
+   "frases": [
+    {
+     "id": "H10a",
+     "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo.",
+     "ini": 0.0,
+     "fin": 5.88
+    },
+    {
+     "id": "H10b",
+     "texto": "Al regresar vigila la costa con el catalejo. No ve a nadie.",
+     "ini": 6.18,
+     "fin": 9.42
+    }
+   ],
+   "final_db": -27.6,
+   "pico_db": -12.6
+  },
+  {
+   "id": "h10_2",
+   "texto": "El viento los empuja a refugiarse en el puerto del norte. Por primera vez pisa el lugar donde había creído vivir. Y escribe algo inesperado: fue una suerte no saber que allí hubo un poblado. Habrían intentado llegar, y es muy probable que hubieran muerto de hambre.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.75,
+     "dur_s": 17.04,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 3.04,
+     "transcripcion": "El viento los empuja a refugiarse en el puerto del norte. Por primera vez pisa el lugar donde había creído vivir.  Y escribe algo inesperado. Fue una suerte no saber que allí hubo un poblado. Habrían intentado llegar y es muy probable que hubieran muerto de hambre."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.98,
+     "dur_s": 16.24,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 3.084,
+     "transcripcion": "El viento los empuja a refugiarse en el puerto del norte. Por primera vez pisa el lugar donde había creído vivir y escribe algo inesperado.  Fue una suerte no saber que allí hubo un poblado. Habrían intentado llegar y es muy probable que hubieran muerto de hambre."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.75,
+     "dur_s": 16.0,
+     "vocales_s": 5.5,
+     "atasco": false,
+     "total": 3.039,
+     "transcripcion": "El viento los empuja a refugiarse en el puerto del norte, por primera vez pisa el lugar donde había creído vivir, y escribe algo inesperado, fue una suerte no saber que allí hubo un poblado, habrían intentado llegar y es muy probable que hubieran muerto de hambre."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.98,
+     "dur_s": 15.52,
+     "vocales_s": 5.67,
+     "atasco": false,
+     "total": 3.084,
+     "transcripcion": "El viento los empuja a refugiarse en el puerto del norte.  Por primera vez pisa el lugar donde había creído vivir y escribe algo inesperado.  Fue una suerte no saber que allí hubo un poblado.  Habrían intentado llegar y es muy probable que hubieran muerto de hambre."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.914
+    },
+    {
+     "w": "viento",
+     "ini": 0.84,
+     "fin": 1.12,
+     "p": 0.995
+    },
+    {
+     "w": "los",
+     "ini": 1.12,
+     "fin": 1.28,
+     "p": 0.94
+    },
+    {
+     "w": "empuja",
+     "ini": 1.28,
+     "fin": 1.72,
+     "p": 0.987
+    },
+    {
+     "w": "a",
+     "ini": 1.72,
+     "fin": 1.82,
+     "p": 0.998
+    },
+    {
+     "w": "refugiarse",
+     "ini": 1.82,
+     "fin": 2.38,
+     "p": 0.945
+    },
+    {
+     "w": "en",
+     "ini": 2.38,
+     "fin": 2.48,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 2.48,
+     "fin": 2.56,
+     "p": 0.991
+    },
+    {
+     "w": "puerto",
+     "ini": 2.56,
+     "fin": 2.84,
+     "p": 0.911
+    },
+    {
+     "w": "del",
+     "ini": 2.84,
+     "fin": 3.02,
+     "p": 0.998
+    },
+    {
+     "w": "norte.",
+     "ini": 3.02,
+     "fin": 3.28,
+     "p": 0.948
+    },
+    {
+     "w": "Por",
+     "ini": 3.92,
+     "fin": 4.18,
+     "p": 0.993
+    },
+    {
+     "w": "primera",
+     "ini": 4.18,
+     "fin": 4.46,
+     "p": 1.0
+    },
+    {
+     "w": "vez",
+     "ini": 4.46,
+     "fin": 4.72,
+     "p": 0.994
+    },
+    {
+     "w": "pisa",
+     "ini": 4.72,
+     "fin": 5.06,
+     "p": 0.933
+    },
+    {
+     "w": "el",
+     "ini": 5.06,
+     "fin": 5.18,
+     "p": 0.992
+    },
+    {
+     "w": "lugar",
+     "ini": 5.18,
+     "fin": 5.36,
+     "p": 1.0
+    },
+    {
+     "w": "donde",
+     "ini": 5.36,
+     "fin": 5.62,
+     "p": 0.986
+    },
+    {
+     "w": "había",
+     "ini": 5.62,
+     "fin": 5.92,
+     "p": 0.996
+    },
+    {
+     "w": "creído",
+     "ini": 5.92,
+     "fin": 6.3,
+     "p": 0.976
+    },
+    {
+     "w": "vivir",
+     "ini": 6.3,
+     "fin": 6.56,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 6.56,
+     "fin": 7.48,
+     "p": 0.346
+    },
+    {
+     "w": "escribe",
+     "ini": 7.48,
+     "fin": 7.8,
+     "p": 0.968
+    },
+    {
+     "w": "algo",
+     "ini": 7.8,
+     "fin": 8.1,
+     "p": 0.998
+    },
+    {
+     "w": "inesperado.",
+     "ini": 8.1,
+     "fin": 8.76,
+     "p": 0.993
+    },
+    {
+     "w": "Fue",
+     "ini": 9.2,
+     "fin": 9.4,
+     "p": 0.986
+    },
+    {
+     "w": "una",
+     "ini": 9.4,
+     "fin": 9.58,
+     "p": 0.998
+    },
+    {
+     "w": "suerte",
+     "ini": 9.58,
+     "fin": 9.92,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 9.92,
+     "fin": 10.08,
+     "p": 0.991
+    },
+    {
+     "w": "saber",
+     "ini": 10.08,
+     "fin": 10.32,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 10.32,
+     "fin": 10.54,
+     "p": 0.998
+    },
+    {
+     "w": "allí",
+     "ini": 10.54,
+     "fin": 10.78,
+     "p": 0.996
+    },
+    {
+     "w": "hubo",
+     "ini": 10.78,
+     "fin": 11.06,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 11.06,
+     "fin": 11.14,
+     "p": 0.996
+    },
+    {
+     "w": "poblado.",
+     "ini": 11.14,
+     "fin": 11.62,
+     "p": 0.986
+    },
+    {
+     "w": "Habrían",
+     "ini": 12.2,
+     "fin": 12.58,
+     "p": 0.986
+    },
+    {
+     "w": "intentado",
+     "ini": 12.58,
+     "fin": 13.06,
+     "p": 0.996
+    },
+    {
+     "w": "llegar",
+     "ini": 13.06,
+     "fin": 13.32,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 13.32,
+     "fin": 13.92,
+     "p": 0.786
+    },
+    {
+     "w": "es",
+     "ini": 13.92,
+     "fin": 14.04,
+     "p": 0.998
+    },
+    {
+     "w": "muy",
+     "ini": 14.04,
+     "fin": 14.18,
+     "p": 0.999
+    },
+    {
+     "w": "probable",
+     "ini": 14.18,
+     "fin": 14.56,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 14.56,
+     "fin": 14.74,
+     "p": 0.999
+    },
+    {
+     "w": "hubieran",
+     "ini": 14.74,
+     "fin": 15.0,
+     "p": 0.991
+    },
+    {
+     "w": "muerto",
+     "ini": 15.0,
+     "fin": 15.34,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 15.34,
+     "fin": 15.52,
+     "p": 0.999
+    },
+    {
+     "w": "hambre.",
+     "ini": 15.52,
+     "fin": 15.8,
+     "p": 0.988
+    }
+   ],
+   "frases": [
+    {
+     "id": "H10c",
+     "texto": "El viento los empuja a refugiarse en el puerto del norte. Por primera vez pisa el lugar donde había creído vivir.",
+     "ini": 0.0,
+     "fin": 6.56
+    },
+    {
+     "id": "H10d",
+     "texto": "Y escribe algo inesperado: fue una suerte no saber que allí hubo un poblado. Habrían intentado llegar, y es muy probable que hubieran muerto de hambre.",
+     "ini": 6.56,
+     "fin": 15.8
+    }
+   ],
+   "final_db": -81.0,
+   "pico_db": -12.2
+  },
+  {
+   "id": "h10_3",
+   "texto": "Al día siguiente, en una casa medio derruida, encuentran a un hombre. No ha sobrevivido. Y no es de los suyos. A su lado hay una pizarra. El tiempo ha borrado casi todo. Solo se lee un nombre: James.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.93,
+     "dur_s": 15.92,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "Al día siguiente, en una casa medio derruida, encuentran a un hombre.  No ha sobrevivido.  Y no es de los suyos.  A su lado hay una pizarra.  El tiempo ha borrado casi todo.  Sólo se lee un hombre, James."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.925,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 16.48,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 3.005,
+     "transcripcion": "Al día siguiente, en una casa medio de ruida, encuentran a un hombre. No ha sobrevivido.  Y no es de los suyos, a su lado hay una pizarra. El tiempo ha borrado casi todo.  Sólo se lee un nombre. James."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.95,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.74,
+     "dur_s": 14.64,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.986,
+     "transcripcion": "Al día siguiente, en una casa medio de ruida, encuentran a un hombre, no ha sobrevivido,  y no es de los suyos.  A su lado hay una pizarra, el tiempo ha borrado casi todo, solo se lee un nombre, James."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 15.2,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 3.004,
+     "transcripcion": "Al día siguiente, en una casa medio de ruida, encuentran a un hombre.  No ha sobrevivido y no es de los suyos.  A su lado hay una pizarra, el tiempo ha borrado casi todo, solo se lee un nombre, James."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Al",
+     "ini": 0.52,
+     "fin": 1.0,
+     "p": 0.783
+    },
+    {
+     "w": "día",
+     "ini": 1.0,
+     "fin": 1.14,
+     "p": 0.998
+    },
+    {
+     "w": "siguiente,",
+     "ini": 1.14,
+     "fin": 1.58,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 2.2,
+     "fin": 2.28,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 2.28,
+     "fin": 2.42,
+     "p": 0.997
+    },
+    {
+     "w": "casa",
+     "ini": 2.42,
+     "fin": 2.64,
+     "p": 0.995
+    },
+    {
+     "w": "medio",
+     "ini": 2.64,
+     "fin": 2.9,
+     "p": 0.961
+    },
+    {
+     "w": "derruida,",
+     "ini": 2.9,
+     "fin": 3.46,
+     "p": 0.826
+    },
+    {
+     "w": "encuentran",
+     "ini": 3.88,
+     "fin": 4.42,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.42,
+     "fin": 4.52,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 4.52,
+     "fin": 4.64,
+     "p": 0.999
+    },
+    {
+     "w": "hombre.",
+     "ini": 4.64,
+     "fin": 4.9,
+     "p": 0.995
+    },
+    {
+     "w": "No",
+     "ini": 5.82,
+     "fin": 6.28,
+     "p": 0.88
+    },
+    {
+     "w": "ha",
+     "ini": 6.28,
+     "fin": 6.4,
+     "p": 0.986
+    },
+    {
+     "w": "sobrevivido.",
+     "ini": 6.4,
+     "fin": 7.18,
+     "p": 0.961
+    },
+    {
+     "w": "Y",
+     "ini": 7.8,
+     "fin": 8.06,
+     "p": 0.956
+    },
+    {
+     "w": "no",
+     "ini": 8.06,
+     "fin": 8.2,
+     "p": 0.996
+    },
+    {
+     "w": "es",
+     "ini": 8.2,
+     "fin": 8.32,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 8.32,
+     "fin": 8.4,
+     "p": 1.0
+    },
+    {
+     "w": "los",
+     "ini": 8.4,
+     "fin": 8.52,
+     "p": 0.995
+    },
+    {
+     "w": "suyos.",
+     "ini": 8.52,
+     "fin": 9.0,
+     "p": 0.987
+    },
+    {
+     "w": "A",
+     "ini": 9.54,
+     "fin": 9.74,
+     "p": 0.99
+    },
+    {
+     "w": "su",
+     "ini": 9.74,
+     "fin": 9.82,
+     "p": 0.999
+    },
+    {
+     "w": "lado",
+     "ini": 9.82,
+     "fin": 10.04,
+     "p": 0.998
+    },
+    {
+     "w": "hay",
+     "ini": 10.04,
+     "fin": 10.24,
+     "p": 0.93
+    },
+    {
+     "w": "una",
+     "ini": 10.24,
+     "fin": 10.38,
+     "p": 0.997
+    },
+    {
+     "w": "pizarra.",
+     "ini": 10.38,
+     "fin": 10.84,
+     "p": 0.983
+    },
+    {
+     "w": "El",
+     "ini": 11.66,
+     "fin": 11.8,
+     "p": 0.984
+    },
+    {
+     "w": "tiempo",
+     "ini": 11.8,
+     "fin": 12.04,
+     "p": 0.996
+    },
+    {
+     "w": "ha",
+     "ini": 12.04,
+     "fin": 12.18,
+     "p": 0.957
+    },
+    {
+     "w": "borrado",
+     "ini": 12.18,
+     "fin": 12.46,
+     "p": 0.948
+    },
+    {
+     "w": "casi",
+     "ini": 12.46,
+     "fin": 12.66,
+     "p": 0.998
+    },
+    {
+     "w": "todo.",
+     "ini": 12.66,
+     "fin": 12.98,
+     "p": 0.997
+    },
+    {
+     "w": "Sólo",
+     "ini": 13.66,
+     "fin": 13.92,
+     "p": 0.819
+    },
+    {
+     "w": "se",
+     "ini": 13.92,
+     "fin": 14.06,
+     "p": 0.998
+    },
+    {
+     "w": "lee",
+     "ini": 14.06,
+     "fin": 14.2,
+     "p": 0.934
+    },
+    {
+     "w": "un",
+     "ini": 14.2,
+     "fin": 14.36,
+     "p": 0.988
+    },
+    {
+     "w": "hombre,",
+     "ini": 14.36,
+     "fin": 14.6,
+     "p": 0.382
+    },
+    {
+     "w": "James.",
+     "ini": 15.2,
+     "fin": 15.44,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "H10e",
+     "texto": "Al día siguiente, en una casa medio derruida, encuentran a un hombre. No ha sobrevivido. Y no es de los suyos.",
+     "ini": 0.52,
+     "fin": 9.0
+    },
+    {
+     "id": "H10f",
+     "texto": "A su lado hay una pizarra. El tiempo ha borrado casi todo. Solo se lee un nombre: James.",
+     "ini": 9.54,
+     "fin": 15.44
+    }
+   ],
+   "final_db": -68.9,
+   "pico_db": -11.8
+  },
+  {
+   "id": "h10_4",
+   "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros? Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.931,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.99,
+     "dur_s": 11.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 3.019,
+     "transcripcion": "Masgrave cree que murió hace poco y si el humo era suyo o de sus compañeros, antes  de irse amontonan leña verde y hacen humo a ellos.  Nadie contesta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 105,
+     "expr_st": 2.62,
+     "dur_s": 11.2,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.977,
+     "transcripcion": "Masgrave cree que murió hace poco. Y si el humo era suyo o de sus compañeros,  antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 106,
+     "expr_st": 3.28,
+     "dur_s": 11.2,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 3.077,
+     "transcripcion": "¿Más Grave cree que murió hace poco? ¿Y si el humo era suyo o de sus compañeros?  Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.76,
+     "dur_s": 11.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.974,
+     "transcripcion": "Más Grave cree que murió hace poco. ¿Y si el humo era suyo o de sus compañeros?  Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "¿Más",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.513
+    },
+    {
+     "w": "Grave",
+     "ini": 0.74,
+     "fin": 1.04,
+     "p": 0.908
+    },
+    {
+     "w": "cree",
+     "ini": 1.04,
+     "fin": 1.24,
+     "p": 0.952
+    },
+    {
+     "w": "que",
+     "ini": 1.24,
+     "fin": 1.42,
+     "p": 0.998
+    },
+    {
+     "w": "murió",
+     "ini": 1.42,
+     "fin": 1.74,
+     "p": 0.995
+    },
+    {
+     "w": "hace",
+     "ini": 1.74,
+     "fin": 1.9,
+     "p": 0.989
+    },
+    {
+     "w": "poco?",
+     "ini": 1.9,
+     "fin": 2.22,
+     "p": 0.999
+    },
+    {
+     "w": "¿Y",
+     "ini": 2.96,
+     "fin": 3.04,
+     "p": 0.832
+    },
+    {
+     "w": "si",
+     "ini": 3.04,
+     "fin": 3.14,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 3.14,
+     "fin": 3.26,
+     "p": 0.992
+    },
+    {
+     "w": "humo",
+     "ini": 3.26,
+     "fin": 3.44,
+     "p": 0.989
+    },
+    {
+     "w": "era",
+     "ini": 3.44,
+     "fin": 3.56,
+     "p": 0.996
+    },
+    {
+     "w": "suyo",
+     "ini": 3.56,
+     "fin": 4.14,
+     "p": 0.994
+    },
+    {
+     "w": "o",
+     "ini": 4.14,
+     "fin": 4.38,
+     "p": 0.853
+    },
+    {
+     "w": "de",
+     "ini": 4.38,
+     "fin": 4.48,
+     "p": 0.998
+    },
+    {
+     "w": "sus",
+     "ini": 4.48,
+     "fin": 4.6,
+     "p": 0.996
+    },
+    {
+     "w": "compañeros?",
+     "ini": 4.6,
+     "fin": 5.18,
+     "p": 0.998
+    },
+    {
+     "w": "Antes",
+     "ini": 5.9,
+     "fin": 6.2,
+     "p": 0.983
+    },
+    {
+     "w": "de",
+     "ini": 6.2,
+     "fin": 6.38,
+     "p": 1.0
+    },
+    {
+     "w": "irse,",
+     "ini": 6.38,
+     "fin": 6.76,
+     "p": 0.983
+    },
+    {
+     "w": "amontonan",
+     "ini": 7.16,
+     "fin": 7.62,
+     "p": 0.853
+    },
+    {
+     "w": "leña",
+     "ini": 7.62,
+     "fin": 7.9,
+     "p": 0.847
+    },
+    {
+     "w": "verde",
+     "ini": 7.9,
+     "fin": 8.2,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 8.2,
+     "fin": 8.66,
+     "p": 0.95
+    },
+    {
+     "w": "hacen",
+     "ini": 8.66,
+     "fin": 8.88,
+     "p": 0.993
+    },
+    {
+     "w": "humo",
+     "ini": 8.88,
+     "fin": 9.2,
+     "p": 0.988
+    },
+    {
+     "w": "ellos.",
+     "ini": 9.2,
+     "fin": 9.38,
+     "p": 0.953
+    },
+    {
+     "w": "Nadie",
+     "ini": 10.22,
+     "fin": 10.62,
+     "p": 0.98
+    },
+    {
+     "w": "contesta.",
+     "ini": 10.62,
+     "fin": 11.12,
+     "p": 0.924
+    }
+   ],
+   "frases": [
+    {
+     "id": "H10g",
+     "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros?",
+     "ini": 1.04,
+     "fin": 5.18
+    },
+    {
+     "id": "H10h",
+     "texto": "Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+     "ini": 5.9,
+     "fin": 11.12
+    }
+   ],
+   "final_db": -32.5,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -1.5,
+  "duracion_s": 53.14,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.944,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.122,
+ "media_f0_hz": 99.25
+}
