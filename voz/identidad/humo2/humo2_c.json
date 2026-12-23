@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 22000,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h10_1",
+   "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo. Al regresar vigila la costa con el catalejo. No ve a nadie.",
+   "voz": "Con los cinco a salvo, la historia podría terminar aquí. Pero Másgreiv no se olvida del humo. Al regresar vigila la costa con el catalejo. No ve a nadie.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H10a",
+     "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo."
+    },
+    {
+     "id": "H10b",
+     "texto": "Al regresar vigila la costa con el catalejo. No ve a nadie."
+    }
+   ]
+  },
+  {
+   "id": "h10_4",
+   "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros? Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+   "voz": "Másgreiv cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros? Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H10g",
+     "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros?"
+    },
+    {
+     "id": "H10h",
+     "texto": "Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    }
+   ]
+  }
+ ]
+}

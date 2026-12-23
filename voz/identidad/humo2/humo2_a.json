@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 21000,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h02_1",
+   "texto": "23 de agosto de 1865. Un barco pequeño, el Flying Scud, bordea la costa este de la isla Auckland, al sur de Nueva Zelanda.",
+   "voz": "Veintitrés de agosto de mil ochocientos sesenta y cinco. Un barco pequeño, el Fláin Escad, bordea la costa este de la isla Ócland, al sur de Nueva Zelanda.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H02a",
+     "texto": "23 de agosto de 1865. Un barco pequeño, el Flying Scud, bordea la costa este de la isla Auckland, al sur de Nueva Zelanda."
+    }
+   ]
+  },
+  {
+   "id": "h14_5",
+   "texto": "En 1905 naufragó allí el Anjou. Sus veintidós hombres se refugiaron en la misma cala donde Musgrave echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos.",
+   "voz": "En mil novecientos cinco naufragó allí el Aniú. Sus veintidós hombres se refugiaron en la misma cala donde Másgreiv echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H14g",
+     "texto": "En 1905 naufragó allí el Anjou. Sus veintidós hombres se refugiaron en la misma cala donde Musgrave echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos."
+    }
+   ]
+  }
+ ]
+}
