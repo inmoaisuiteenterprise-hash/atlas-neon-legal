@@ -1,0 +1,18 @@
+{
+ "fase": "catalogo",
+ "busquedas": [
+  "campfire night",
+  "bonfire",
+  "wildfire night grass",
+  "prescribed burn grass",
+  "smoke column forest",
+  "match flame",
+  "candle flame dark",
+  "oil lamp flame",
+  "blacksmith forge hammer",
+  "chimney smoke",
+  "sparks fire"
+ ],
+ "por": 14,
+ "max": 6
+}
