@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9800,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h09_1",
+   "texto": "En el invierno de 1865, los del sur ya no esperan a nadie. Han agrandado su bote para intentar llegar a Nueva Zelanda. Se van tres. Se quedan dos. En su libro, Raynal lo presenta como un acuerdo.",
+   "voz": "En el invierno de mil ochocientos sesenta y cinco, los del sur ya no esperan a nadie. Han agrandado su bote para intentar llegar a Nueva Zelanda. Se van tres. Se quedan dos. En su libro, Reinál lo presenta como un acuerdo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H09a",
+     "texto": "En el invierno de 1865, los del sur ya no esperan a nadie. Han agrandado su bote para intentar llegar a Nueva Zelanda."
+    },
+    {
+     "id": "H09b",
+     "texto": "Se van tres. Se quedan dos."
+    },
+    {
+     "id": "H09c",
+     "texto": "En su libro, Raynal lo presenta como un acuerdo."
+    }
+   ]
+  },
+  {
+   "id": "h09_2",
+   "texto": "El diario de Musgrave suena distinto. Una mañana, con todo preparado, los demás le ruegan que no zarpe. Temen un temporal. Tenían miedo de ir, escribe. Y tampoco querían quedarse.",
+   "voz": "El diario de Másgreiv suena distinto. Una mañana, con todo preparado, los demás le ruegan que no zarpe. Temen un temporal. Tenían miedo de ir, escribe. Y tampoco querían quedarse.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H09d",
+     "texto": "El diario de Musgrave suena distinto. Una mañana, con todo preparado, los demás le ruegan que no zarpe. Temen un temporal."
+    },
+    {
+     "id": "H09e",
+     "texto": "Tenían miedo de ir, escribe. Y tampoco querían quedarse."
+    }
+   ]
+  },
+  {
+   "id": "h09_3",
+   "texto": "El 19 de julio salen tres. Cinco días en mar abierto, más de cuatrocientos kilómetros, en un bote reformado. Llegan. Y Musgrave busca enseguida un barco para volver. Ese barco es el Flying Scud. Ya sabes lo que creyeron ver desde la cubierta.",
+   "voz": "El diecinueve de julio salen tres. Cinco días en mar abierto, más de cuatrocientos kilómetros, en un bote reformado. Llegan. Y Másgreiv busca enseguida un barco para volver. Ese barco es el Fláing Escád. Ya sabes lo que creyeron ver desde la cubierta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H09f",
+     "texto": "El 19 de julio salen tres. Cinco días en mar abierto, más de cuatrocientos kilómetros, en un bote reformado."
+    },
+    {
+     "id": "H09g",
+     "texto": "Llegan. Y Musgrave busca enseguida un barco para volver."
+    },
+    {
+     "id": "H09h",
+     "texto": "Ese barco es el Flying Scud. Ya sabes lo que creyeron ver desde la cubierta."
+    }
+   ]
+  }
+ ]
+}

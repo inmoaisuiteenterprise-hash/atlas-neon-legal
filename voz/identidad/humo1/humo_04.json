@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9300,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h04_1",
+   "texto": "Pasa el tiempo, y casi se olvidan de aquello. Hasta que una mañana de abril un marinero entra corriendo en la casa. Hay dos perros en el bosque. Musgrave llega tarde. Solo ve las huellas.",
+   "voz": "Pasa el tiempo, y casi se olvidan de aquello. Hasta que una mañana de abril un marinero entra corriendo en la casa. Hay dos perros en el bosque. Másgreiv llega tarde. Solo ve las huellas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H04a",
+     "texto": "Pasa el tiempo, y casi se olvidan de aquello."
+    },
+    {
+     "id": "H04b",
+     "texto": "Hasta que una mañana de abril un marinero entra corriendo en la casa. Hay dos perros en el bosque."
+    },
+    {
+     "id": "H04c",
+     "texto": "Musgrave llega tarde. Solo ve las huellas."
+    }
+   ]
+  },
+  {
+   "id": "h04_2",
+   "texto": "Raynal, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de bulldog. Dos perros no llegan nadando a una isla así. Alguien los había llevado. Raynal reconocerá años después que nunca supieron quién. Quédate con el bulldog. Va a volver.",
+   "voz": "Reinál, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de bulldog. Dos perros no llegan nadando a una isla así. Alguien los había llevado. Reinál reconocerá años después que nunca supieron quién. Quédate con el bulldog. Va a volver.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H04d",
+     "texto": "Raynal, el francés, anota cómo eran. Un pastor blanco y negro, y otro más pequeño, con aire de bulldog."
+    },
+    {
+     "id": "H04e",
+     "texto": "Dos perros no llegan nadando a una isla así. Alguien los había llevado."
+    },
+    {
+     "id": "H04f",
+     "texto": "Raynal reconocerá años después que nunca supieron quién."
+    },
+    {
+     "id": "H04g",
+     "texto": "Quédate con el bulldog. Va a volver."
+    }
+   ]
+  }
+ ]
+}

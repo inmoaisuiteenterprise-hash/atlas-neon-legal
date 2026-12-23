@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9200,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h03_1",
+   "texto": "Para entenderlo hay que retroceder casi veinte meses. En la noche del 2 al 3 de enero de 1864, un temporal lanza la goleta Grafton contra las rocas, en el sur de la isla.",
+   "voz": "Para entenderlo hay que retroceder casi veinte meses. En la noche del dos al tres de enero de mil ochocientos sesenta y cuatro, un temporal lanza la goleta Gráfton contra las rocas, en el sur de la isla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H03a",
+     "texto": "Para entenderlo hay que retroceder casi veinte meses."
+    },
+    {
+     "id": "H03b",
+     "texto": "En la noche del 2 al 3 de enero de 1864, un temporal lanza la goleta Grafton contra las rocas, en el sur de la isla."
+    }
+   ]
+  },
+  {
+   "id": "h03_2",
+   "texto": "Son cinco: el capitán, un francés, un noruego, un inglés y un portugués. Llegan todos a tierra. Y tienen una suerte enorme. El barco queda encajado a unos cincuenta metros de la orilla, y pueden volver a él.",
+   "voz": "Son cinco: el capitán, un francés, un noruego, un inglés y un portugués. Llegan todos a tierra. Y tienen una suerte enorme. El barco queda encajado a unos cincuenta metros de la orilla, y pueden volver a él.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H03c",
+     "texto": "Son cinco: el capitán, un francés, un noruego, un inglés y un portugués. Llegan todos a tierra."
+    },
+    {
+     "id": "H03d",
+     "texto": "Y tienen una suerte enorme. El barco queda encajado a unos cincuenta metros de la orilla, y pueden volver a él."
+    }
+   ]
+  },
+  {
+   "id": "h03_3",
+   "texto": "Sacan velas, herramientas y un arma. Con los restos levantan una casa y la llaman Epigwaitt: una casa junto al agua. Creen que no hay nadie más. A las tres semanas oyen ladrar a un perro.",
+   "voz": "Sacan velas, herramientas y un arma. Con los restos levantan una casa y la llaman Épigüeit: una casa junto al agua. Creen que no hay nadie más. A las tres semanas oyen ladrar a un perro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H03e",
+     "texto": "Sacan velas, herramientas y un arma. Con los restos levantan una casa y la llaman Epigwaitt: una casa junto al agua."
+    },
+    {
+     "id": "H03f",
+     "texto": "Creen que no hay nadie más. A las tres semanas oyen ladrar a un perro."
+    }
+   ]
+  }
+ ]
+}

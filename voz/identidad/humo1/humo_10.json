@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9900,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h10_1",
+   "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo. Al regresar vigila la costa con el catalejo. No ve a nadie.",
+   "voz": "Con los cinco a salvo, la historia podría terminar aquí. Pero Másgreiv no se olvida del humo. Al regresar vigila la costa con el catalejo. No ve a nadie.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H10a",
+     "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo."
+    },
+    {
+     "id": "H10b",
+     "texto": "Al regresar vigila la costa con el catalejo. No ve a nadie."
+    }
+   ]
+  },
+  {
+   "id": "h10_2",
+   "texto": "El viento los empuja a refugiarse en el puerto del norte. Por primera vez pisa el lugar donde había creído vivir. Y escribe algo inesperado: fue una suerte no saber que allí hubo un poblado. Habrían intentado llegar, y es muy probable que hubieran muerto de hambre.",
+   "voz": "El viento los empuja a refugiarse en el puerto del norte. Por primera vez pisa el lugar donde había creído vivir. Y escribe algo inesperado: fue una suerte no saber que allí hubo un poblado. Habrían intentado llegar, y es muy probable que hubieran muerto de hambre.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H10c",
+     "texto": "El viento los empuja a refugiarse en el puerto del norte. Por primera vez pisa el lugar donde había creído vivir."
+    },
+    {
+     "id": "H10d",
+     "texto": "Y escribe algo inesperado: fue una suerte no saber que allí hubo un poblado. Habrían intentado llegar, y es muy probable que hubieran muerto de hambre."
+    }
+   ]
+  },
+  {
+   "id": "h10_3",
+   "texto": "Al día siguiente, en una casa medio derruida, encuentran a un hombre. No ha sobrevivido. Y no es de los suyos. A su lado hay una pizarra. El tiempo ha borrado casi todo. Solo se lee un nombre: James.",
+   "voz": "Al día siguiente, en una casa medio derruida, encuentran a un hombre. No ha sobrevivido. Y no es de los suyos. A su lado hay una pizarra. El tiempo ha borrado casi todo. Solo se lee un nombre: Yéims.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H10e",
+     "texto": "Al día siguiente, en una casa medio derruida, encuentran a un hombre. No ha sobrevivido. Y no es de los suyos."
+    },
+    {
+     "id": "H10f",
+     "texto": "A su lado hay una pizarra. El tiempo ha borrado casi todo. Solo se lee un nombre: James."
+    }
+   ]
+  },
+  {
+   "id": "h10_4",
+   "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros? Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+   "voz": "Másgreiv cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros? Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H10g",
+     "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros?"
+    },
+    {
+     "id": "H10h",
+     "texto": "Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    }
+   ]
+  }
+ ]
+}

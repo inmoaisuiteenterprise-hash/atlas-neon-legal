@@ -1,0 +1,87 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9600,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h07_1",
+   "texto": "En octubre, Musgrave y Raynal suben a las montañas. Al volver, prenden fuego a la hierba seca. Arde toda la noche. Habría sido un buen faro, escribe, para cualquiera que estuviera cerca de la isla. Había tres personas cerca. ¿Pudieron verlo?",
+   "voz": "En octubre, Másgreiv y Reinál suben a las montañas. Al volver, prenden fuego a la hierba seca. Arde toda la noche. Habría sido un buen faro, escribe, para cualquiera que estuviera cerca de la isla. Había tres personas cerca. ¿Pudieron verlo?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H07a",
+     "texto": "En octubre, Musgrave y Raynal suben a las montañas. Al volver, prenden fuego a la hierba seca."
+    },
+    {
+     "id": "H07b",
+     "texto": "Arde toda la noche. Habría sido un buen faro, escribe, para cualquiera que estuviera cerca de la isla."
+    },
+    {
+     "id": "H07c",
+     "texto": "Había tres personas cerca. ¿Pudieron verlo?"
+    }
+   ]
+  },
+  {
+   "id": "h07_2",
+   "texto": "Lo hemos calculado con el relieve real de la isla, medido por satélite. Desde la orilla del antiguo poblado, la vista hacia el sur se corta antes de dos kilómetros. Para asomar por encima, el humo tendría que haber subido unos mil quinientos metros.",
+   "voz": "Lo hemos calculado con el relieve real de la isla, medido por satélite. Desde la orilla del antiguo poblado, la vista hacia el sur se corta antes de dos kilómetros. Para asomar por encima, el humo tendría que haber subido unos mil quinientos metros.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H07d",
+     "texto": "Lo hemos calculado con el relieve real de la isla, medido por satélite."
+    },
+    {
+     "id": "H07e",
+     "texto": "Desde la orilla del antiguo poblado, la vista hacia el sur se corta antes de dos kilómetros."
+    },
+    {
+     "id": "H07f",
+     "texto": "Para asomar por encima, el humo tendría que haber subido unos mil quinientos metros."
+    }
+   ]
+  },
+  {
+   "id": "h07_3",
+   "texto": "El cálculo tiene límites. No sabemos si alguno subió a una cima, ni si las nubes reflejaron el fuego. Pero desde aquella playa, la mejor señal del sur era invisible.",
+   "voz": "El cálculo tiene límites. No sabemos si alguno subió a una cima, ni si las nubes reflejaron el fuego. Pero desde aquella playa, la mejor señal del sur era invisible.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H07g",
+     "texto": "El cálculo tiene límites. No sabemos si alguno subió a una cima, ni si las nubes reflejaron el fuego."
+    },
+    {
+     "id": "H07h",
+     "texto": "Pero desde aquella playa, la mejor señal del sur era invisible."
+    }
+   ]
+  },
+  {
+   "id": "h07_4",
+   "texto": "Si te gusta investigar así, con el diario en una mano y el mapa en la otra, suscríbete a OSCURNA. A esta historia le falta su pieza más rara.",
+   "voz": "Si te gusta investigar así, con el diario en una mano y el mapa en la otra, suscríbete a Oscurna. A esta historia le falta su pieza más rara.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H07i",
+     "texto": "Si te gusta investigar así, con el diario en una mano y el mapa en la otra, suscríbete a OSCURNA. A esta historia le falta su pieza más rara."
+    }
+   ]
+  }
+ ]
+}

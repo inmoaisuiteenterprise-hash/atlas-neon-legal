@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9700,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h08_1",
+   "texto": "Esta historia se suele contar como una lección. Los cinco se organizaron y vivieron. Los diecinueve se separaron, y quedaron tres. Hay una parte de verdad.",
+   "voz": "Esta historia se suele contar como una lección. Los cinco se organizaron y vivieron. Los diecinueve se separaron, y quedaron tres. Hay una parte de verdad.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H08a",
+     "texto": "Esta historia se suele contar como una lección. Los cinco se organizaron y vivieron. Los diecinueve se separaron, y quedaron tres."
+    },
+    {
+     "id": "H08b",
+     "texto": "Hay una parte de verdad."
+    }
+   ]
+  },
+  {
+   "id": "h08_2",
+   "texto": "En el sur escriben sus normas en la Biblia del capitán y eligen un jefe. Según Raynal, acuerdan incluso cómo destituirlo si abusa. Fabrican jabón, lámparas y zapatos. Y con piezas del barco, Raynal construye una forja.",
+   "voz": "En el sur escriben sus normas en la Biblia del capitán y eligen un jefe. Según Reinál, acuerdan incluso cómo destituirlo si abusa. Fabrican jabón, lámparas y zapatos. Y con piezas del barco, Reinál construye una forja.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H08c",
+     "texto": "En el sur escriben sus normas en la Biblia del capitán y eligen un jefe. Según Raynal, acuerdan incluso cómo destituirlo si abusa."
+    },
+    {
+     "id": "H08d",
+     "texto": "Fabrican jabón, lámparas y zapatos. Y con piezas del barco, Raynal construye una forja."
+    }
+   ]
+  },
+  {
+   "id": "h08_3",
+   "texto": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno cuenta que se dividieron para buscar comida y que no volvió a ver a los que se marcharon.",
+   "voz": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno cuenta que se dividieron para buscar comida y que no volvió a ver a los que se marcharon.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H08e",
+     "texto": "En el norte hay raíces, lapas y frío. En una versión de su relato, el capitán Dalgarno cuenta que se dividieron para buscar comida y que no volvió a ver a los que se marcharon."
+    }
+   ]
+  },
+  {
+   "id": "h08_4",
+   "texto": "A finales de agosto quedaban él, el primer oficial y un marinero, Robert Holding. ¿Fue cuestión de carácter? Quizá también. Pero unos tenían un barco en la puerta de casa. Los otros, una caja de cerillas.",
+   "voz": "A finales de agosto quedaban él, el primer oficial y un marinero, Róbert Jólding. ¿Fue cuestión de carácter? Quizá también. Pero unos tenían un barco en la puerta de casa. Los otros, una caja de cerillas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H08f",
+     "texto": "A finales de agosto quedaban él, el primer oficial y un marinero, Robert Holding."
+    },
+    {
+     "id": "H08g",
+     "texto": "¿Fue cuestión de carácter? Quizá también. Pero unos tenían un barco en la puerta de casa. Los otros, una caja de cerillas."
+    }
+   ]
+  }
+ ]
+}
