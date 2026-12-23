@@ -1,0 +1,636 @@
+{
+ "guion": "humo2_c.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h10_1",
+   "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo. Al regresar vigila la costa con el catalejo. No ve a nadie.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.44,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí, pero Mass Grave no se  olvida del humo, al regresar vigila la costa con el catalejo, no vea nadie."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 94,
+     "expr_st": 2.54,
+     "dur_s": 10.32,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí, pero más Grave no se olvida  del humo, al regresar vigila la costa con el catalejo, no vea nadie."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.966,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.2,
+     "dur_s": 11.52,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 3.095,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí.  Pero Masgrave no se olvida del humo.  Al regresar vigila la costa con el catalejo.  No ve a nadie."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 94,
+     "expr_st": 2.8,
+     "dur_s": 10.8,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí.  Pero Masgrave no se olvida del humo. Al regresar, vigila la costa con el catalejo. No vea nadie."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.7,
+     "dur_s": 10.8,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí.  Pero Masgrave no se olvida del humo.  Al regresar vigila la costa con el catalejo. No vea nadie."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 98,
+     "expr_st": 2.86,
+     "dur_s": 10.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Con los cinco a salvo la historia podría terminar aquí, pero Masgrave no se  olvida del humo. Al regresar vigila la costa con el catalejo, no vea nadie."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.897,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.67,
+     "dur_s": 11.44,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí.  Pero Mass Grave no se olvida del humo.  Al regresar vigila la costa con el catalejo. No vea nadie."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.32,
+     "dur_s": 9.92,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 3.049,
+     "transcripcion": "Con los cinco a salvo, la historia podría terminar aquí, pero Mass Grave no se olvida del humo.  Al regresar vigila la costa con el catalejo. No vea nadie."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Con",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.933
+    },
+    {
+     "w": "los",
+     "ini": 0.78,
+     "fin": 0.94,
+     "p": 0.948
+    },
+    {
+     "w": "cinco",
+     "ini": 0.94,
+     "fin": 1.2,
+     "p": 0.895
+    },
+    {
+     "w": "a",
+     "ini": 1.2,
+     "fin": 1.32,
+     "p": 0.993
+    },
+    {
+     "w": "salvo,",
+     "ini": 1.32,
+     "fin": 1.7,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 2.04,
+     "fin": 2.18,
+     "p": 0.989
+    },
+    {
+     "w": "historia",
+     "ini": 2.18,
+     "fin": 2.5,
+     "p": 0.994
+    },
+    {
+     "w": "podría",
+     "ini": 2.5,
+     "fin": 2.92,
+     "p": 0.996
+    },
+    {
+     "w": "terminar",
+     "ini": 2.92,
+     "fin": 3.26,
+     "p": 0.997
+    },
+    {
+     "w": "aquí.",
+     "ini": 3.26,
+     "fin": 3.66,
+     "p": 0.994
+    },
+    {
+     "w": "Pero",
+     "ini": 4.54,
+     "fin": 4.82,
+     "p": 0.98
+    },
+    {
+     "w": "Masgrave",
+     "ini": 4.82,
+     "fin": 5.42,
+     "p": 0.663
+    },
+    {
+     "w": "no",
+     "ini": 5.42,
+     "fin": 5.84,
+     "p": 0.879
+    },
+    {
+     "w": "se",
+     "ini": 5.84,
+     "fin": 5.98,
+     "p": 0.999
+    },
+    {
+     "w": "olvida",
+     "ini": 5.98,
+     "fin": 6.26,
+     "p": 0.971
+    },
+    {
+     "w": "del",
+     "ini": 6.26,
+     "fin": 6.46,
+     "p": 0.916
+    },
+    {
+     "w": "humo.",
+     "ini": 6.46,
+     "fin": 6.94,
+     "p": 0.979
+    },
+    {
+     "w": "Al",
+     "ini": 7.48,
+     "fin": 7.72,
+     "p": 0.991
+    },
+    {
+     "w": "regresar",
+     "ini": 7.72,
+     "fin": 8.24,
+     "p": 0.998
+    },
+    {
+     "w": "vigila",
+     "ini": 8.24,
+     "fin": 8.64,
+     "p": 0.861
+    },
+    {
+     "w": "la",
+     "ini": 8.64,
+     "fin": 8.76,
+     "p": 0.983
+    },
+    {
+     "w": "costa",
+     "ini": 8.76,
+     "fin": 9.14,
+     "p": 0.99
+    },
+    {
+     "w": "con",
+     "ini": 9.14,
+     "fin": 9.28,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 9.28,
+     "fin": 9.38,
+     "p": 0.995
+    },
+    {
+     "w": "catalejo.",
+     "ini": 9.38,
+     "fin": 9.96,
+     "p": 0.867
+    },
+    {
+     "w": "No",
+     "ini": 10.8,
+     "fin": 10.92,
+     "p": 0.963
+    },
+    {
+     "w": "ve",
+     "ini": 10.92,
+     "fin": 11.06,
+     "p": 0.984
+    },
+    {
+     "w": "a",
+     "ini": 11.06,
+     "fin": 11.14,
+     "p": 0.553
+    },
+    {
+     "w": "nadie.",
+     "ini": 11.14,
+     "fin": 11.32,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "H10a",
+     "texto": "Con los cinco a salvo, la historia podría terminar aquí. Pero Musgrave no se olvida del humo.",
+     "ini": 0.0,
+     "fin": 6.94
+    },
+    {
+     "id": "H10b",
+     "texto": "Al regresar vigila la costa con el catalejo. No ve a nadie.",
+     "ini": 7.48,
+     "fin": 11.32
+    }
+   ],
+   "final_db": -32.3,
+   "pico_db": -12.1
+  },
+  {
+   "id": "h10_4",
+   "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros? Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.931,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.04,
+     "dur_s": 10.8,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 3.03,
+     "transcripcion": "¿Más Grave cree que murió hace poco? ¿Y si el humo era suyo o de sus compañeros?  Antes de irse, amontonan Leña Verde y hacen humo ellos. Nadie contesta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 105,
+     "expr_st": 3.44,
+     "dur_s": 11.2,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 3.141,
+     "transcripcion": "Masgrave cree que murió hace poco, y si el humo era suyo o de sus compañeros,  antes de irse, amontonan Leña Verde y hacen humo ellos, nadie contesta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.931,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 103,
+     "expr_st": 3.15,
+     "dur_s": 11.76,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 3.052,
+     "transcripcion": "Mas Grave cree que murió hace poco. ¿Y si el humo era suyo o de sus compañeros?  Antes de irse, amontonan Leña Verde y hacen humo ellos. Nadie contesta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 3.36,
+     "dur_s": 10.96,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 3.092,
+     "transcripcion": "Mas Grave cree que murió hace poco, y si el humo era suyo o de sus compañeros,  antes de irse, amontonan leña verde y hacen humo ellos.  Nadie contesta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 3.05,
+     "dur_s": 12.0,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 3.063,
+     "transcripcion": "Masgrave cree que murió hace poco. ¿Y si el humo era suyo o de sus compañeros?  Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.867,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.82,
+     "dur_s": 10.4,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Más Grave cree que murió hace poco y si el humo era suyo o de sus compañeros antes de irse  a montonar leña verde y hacen humo ellos. Nadie contesta."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.964,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 11.44,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 3.072,
+     "transcripcion": "Masgrave cree que murió hace poco, y si el humo era suyo, o de sus compañeros.  Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.964,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 102,
+     "expr_st": 2.1,
+     "dur_s": 11.84,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Masgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros?  Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Masgrave",
+     "ini": 0.6,
+     "fin": 1.12,
+     "p": 0.598
+    },
+    {
+     "w": "cree",
+     "ini": 1.12,
+     "fin": 1.34,
+     "p": 0.974
+    },
+    {
+     "w": "que",
+     "ini": 1.34,
+     "fin": 1.52,
+     "p": 0.998
+    },
+    {
+     "w": "murió",
+     "ini": 1.52,
+     "fin": 1.84,
+     "p": 0.996
+    },
+    {
+     "w": "hace",
+     "ini": 1.84,
+     "fin": 2.0,
+     "p": 0.984
+    },
+    {
+     "w": "poco,",
+     "ini": 2.0,
+     "fin": 2.28,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 2.9,
+     "fin": 3.3,
+     "p": 0.677
+    },
+    {
+     "w": "si",
+     "ini": 3.3,
+     "fin": 3.4,
+     "p": 0.979
+    },
+    {
+     "w": "el",
+     "ini": 3.4,
+     "fin": 3.52,
+     "p": 0.996
+    },
+    {
+     "w": "humo",
+     "ini": 3.52,
+     "fin": 3.72,
+     "p": 0.989
+    },
+    {
+     "w": "era",
+     "ini": 3.72,
+     "fin": 3.86,
+     "p": 0.996
+    },
+    {
+     "w": "suyo",
+     "ini": 3.86,
+     "fin": 4.56,
+     "p": 0.994
+    },
+    {
+     "w": "o",
+     "ini": 4.56,
+     "fin": 4.74,
+     "p": 0.652
+    },
+    {
+     "w": "de",
+     "ini": 4.74,
+     "fin": 4.88,
+     "p": 0.994
+    },
+    {
+     "w": "sus",
+     "ini": 4.88,
+     "fin": 5.0,
+     "p": 0.994
+    },
+    {
+     "w": "compañeros,",
+     "ini": 5.0,
+     "fin": 5.68,
+     "p": 0.998
+    },
+    {
+     "w": "antes",
+     "ini": 6.24,
+     "fin": 6.7,
+     "p": 0.967
+    },
+    {
+     "w": "de",
+     "ini": 6.7,
+     "fin": 6.88,
+     "p": 0.999
+    },
+    {
+     "w": "irse,",
+     "ini": 6.88,
+     "fin": 7.26,
+     "p": 0.978
+    },
+    {
+     "w": "amontonan",
+     "ini": 7.6,
+     "fin": 8.12,
+     "p": 0.786
+    },
+    {
+     "w": "Leña",
+     "ini": 8.12,
+     "fin": 8.38,
+     "p": 0.748
+    },
+    {
+     "w": "Verde",
+     "ini": 8.38,
+     "fin": 8.74,
+     "p": 0.984
+    },
+    {
+     "w": "y",
+     "ini": 8.74,
+     "fin": 8.9,
+     "p": 0.984
+    },
+    {
+     "w": "hacen",
+     "ini": 8.9,
+     "fin": 9.1,
+     "p": 0.994
+    },
+    {
+     "w": "humo",
+     "ini": 9.1,
+     "fin": 9.44,
+     "p": 0.977
+    },
+    {
+     "w": "ellos,",
+     "ini": 9.44,
+     "fin": 9.64,
+     "p": 0.942
+    },
+    {
+     "w": "nadie",
+     "ini": 10.2,
+     "fin": 10.44,
+     "p": 0.991
+    },
+    {
+     "w": "contesta.",
+     "ini": 10.44,
+     "fin": 10.94,
+     "p": 0.902
+    }
+   ],
+   "frases": [
+    {
+     "id": "H10g",
+     "texto": "Musgrave cree que murió hace poco. ¿Y si el humo era suyo, o de sus compañeros?",
+     "ini": 1.12,
+     "fin": 5.68
+    },
+    {
+     "id": "H10h",
+     "texto": "Antes de irse, amontonan leña verde y hacen humo ellos. Nadie contesta.",
+     "ini": 6.24,
+     "fin": 10.94
+    }
+   ],
+   "final_db": -61.9,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 23.12,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.965,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.32,
+ "media_f0_hz": 101.5
+}

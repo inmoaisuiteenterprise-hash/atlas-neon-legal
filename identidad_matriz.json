@@ -1,0 +1,60 @@
+{
+ "etiquetas": [
+  "humo2_a",
+  "humo2_b",
+  "humo2_c",
+  "ref_a_es_eq"
+ ],
+ "coseno": {
+  "humo2_a": {
+   "humo2_a": 1.0,
+   "humo2_b": 0.998,
+   "humo2_c": 0.998,
+   "ref_a_es_eq": 0.992
+  },
+  "humo2_b": {
+   "humo2_a": 0.998,
+   "humo2_b": 1.0,
+   "humo2_c": 0.998,
+   "ref_a_es_eq": 0.992
+  },
+  "humo2_c": {
+   "humo2_a": 0.998,
+   "humo2_b": 0.998,
+   "humo2_c": 1.0,
+   "ref_a_es_eq": 0.993
+  },
+  "ref_a_es_eq": {
+   "humo2_a": 0.992,
+   "humo2_b": 0.992,
+   "humo2_c": 0.993,
+   "ref_a_es_eq": 1.0
+  }
+ },
+ "coseno_resemblyzer": {
+  "humo2_a": {
+   "humo2_a": 1.0,
+   "humo2_b": 0.976,
+   "humo2_c": 0.984,
+   "ref_a_es_eq": 0.955
+  },
+  "humo2_b": {
+   "humo2_a": 0.976,
+   "humo2_b": 1.0,
+   "humo2_c": 0.985,
+   "ref_a_es_eq": 0.949
+  },
+  "humo2_c": {
+   "humo2_a": 0.984,
+   "humo2_b": 0.985,
+   "humo2_c": 1.0,
+   "ref_a_es_eq": 0.956
+  },
+  "ref_a_es_eq": {
+   "humo2_a": 0.955,
+   "humo2_b": 0.949,
+   "humo2_c": 0.956,
+   "ref_a_es_eq": 1.0
+  }
+ }
+}

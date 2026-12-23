@@ -1,0 +1,660 @@
+{
+ "guion": "humo2_b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h05_2",
+   "texto": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.55,
+     "dur_s": 11.76,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "19 llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un  kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 107,
+     "expr_st": 2.77,
+     "dur_s": 12.08,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 3.04,
+     "transcripcion": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de  un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja  de cerillas."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.919,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 110,
+     "expr_st": 3.23,
+     "dur_s": 11.6,
+     "vocales_s": 5.43,
+     "atasco": false,
+     "total": 3.053,
+     "transcripcion": "19. Llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un  kilo de cerdo. No tienen un bar cual que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 3.32,
+     "dur_s": 11.76,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 3.153,
+     "transcripcion": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de  un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja  de cerillas."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 2.8,
+     "dur_s": 13.04,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 3.022,
+     "transcripcion": "19. Llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un  kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.23,
+     "dur_s": 12.72,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 3.107,
+     "transcripcion": "19 llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un  kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una  caja de cerillas."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 3.13,
+     "dur_s": 13.44,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.087,
+     "transcripcion": "19. Llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de  un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 2.59,
+     "dur_s": 12.0,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "19 llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de  un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y  una caja de cerillas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Diecinueve",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.816
+    },
+    {
+     "w": "llegan",
+     "ini": 0.58,
+     "fin": 0.92,
+     "p": 0.965
+    },
+    {
+     "w": "a",
+     "ini": 0.92,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "tierra.",
+     "ini": 0.98,
+     "fin": 1.28,
+     "p": 0.942
+    },
+    {
+     "w": "Entre",
+     "ini": 2.1,
+     "fin": 2.46,
+     "p": 0.992
+    },
+    {
+     "w": "todos",
+     "ini": 2.46,
+     "fin": 2.78,
+     "p": 0.995
+    },
+    {
+     "w": "reúnen",
+     "ini": 2.78,
+     "fin": 3.28,
+     "p": 0.934
+    },
+    {
+     "w": "un",
+     "ini": 3.28,
+     "fin": 3.44,
+     "p": 0.989
+    },
+    {
+     "w": "kilo",
+     "ini": 3.44,
+     "fin": 3.62,
+     "p": 0.964
+    },
+    {
+     "w": "escaso",
+     "ini": 3.62,
+     "fin": 4.08,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 4.08,
+     "fin": 4.18,
+     "p": 0.997
+    },
+    {
+     "w": "galleta",
+     "ini": 4.18,
+     "fin": 4.62,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 4.62,
+     "fin": 4.74,
+     "p": 0.96
+    },
+    {
+     "w": "poco",
+     "ini": 4.74,
+     "fin": 4.92,
+     "p": 0.994
+    },
+    {
+     "w": "más",
+     "ini": 4.92,
+     "fin": 5.2,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 5.2,
+     "fin": 5.32,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 5.32,
+     "fin": 5.48,
+     "p": 0.992
+    },
+    {
+     "w": "kilo",
+     "ini": 5.48,
+     "fin": 5.72,
+     "p": 0.966
+    },
+    {
+     "w": "de",
+     "ini": 5.72,
+     "fin": 5.88,
+     "p": 1.0
+    },
+    {
+     "w": "cerdo.",
+     "ini": 5.88,
+     "fin": 6.24,
+     "p": 0.944
+    },
+    {
+     "w": "No",
+     "ini": 6.82,
+     "fin": 7.14,
+     "p": 0.989
+    },
+    {
+     "w": "tienen",
+     "ini": 7.14,
+     "fin": 7.4,
+     "p": 0.992
+    },
+    {
+     "w": "un",
+     "ini": 7.4,
+     "fin": 7.58,
+     "p": 0.998
+    },
+    {
+     "w": "barco",
+     "ini": 7.58,
+     "fin": 7.92,
+     "p": 0.986
+    },
+    {
+     "w": "al",
+     "ini": 7.92,
+     "fin": 8.0,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 8.0,
+     "fin": 8.12,
+     "p": 0.995
+    },
+    {
+     "w": "volver.",
+     "ini": 8.12,
+     "fin": 8.32,
+     "p": 0.996
+    },
+    {
+     "w": "Tienen",
+     "ini": 9.18,
+     "fin": 9.5,
+     "p": 0.994
+    },
+    {
+     "w": "lo",
+     "ini": 9.5,
+     "fin": 9.66,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 9.66,
+     "fin": 9.76,
+     "p": 0.999
+    },
+    {
+     "w": "llevan",
+     "ini": 9.76,
+     "fin": 10.04,
+     "p": 0.993
+    },
+    {
+     "w": "puesto",
+     "ini": 10.04,
+     "fin": 10.34,
+     "p": 0.97
+    },
+    {
+     "w": "y",
+     "ini": 10.34,
+     "fin": 10.56,
+     "p": 0.984
+    },
+    {
+     "w": "una",
+     "ini": 10.56,
+     "fin": 10.7,
+     "p": 0.999
+    },
+    {
+     "w": "caja",
+     "ini": 10.7,
+     "fin": 11.0,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 11.0,
+     "fin": 11.1,
+     "p": 1.0
+    },
+    {
+     "w": "cerillas.",
+     "ini": 11.1,
+     "fin": 11.46,
+     "p": 0.948
+    }
+   ],
+   "frases": [
+    {
+     "id": "H05d",
+     "texto": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un kilo de cerdo.",
+     "ini": 0.0,
+     "fin": 6.24
+    },
+    {
+     "id": "H05e",
+     "texto": "No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas.",
+     "ini": 6.82,
+     "fin": 11.46
+    }
+   ],
+   "final_db": -78.9,
+   "pico_db": -11.4
+  },
+  {
+   "id": "h05_3",
+   "texto": "Y no saben que en el otro extremo de la isla hay una casa con chimenea. Los separan unos treinta kilómetros en línea recta.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 3.15,
+     "dur_s": 8.16,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 3.079,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 3.12,
+     "dur_s": 7.52,
+     "vocales_s": 5.59,
+     "atasco": false,
+     "total": 3.071,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 2.95,
+     "dur_s": 7.36,
+     "vocales_s": 5.71,
+     "atasco": false,
+     "total": 3.037,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.33,
+     "dur_s": 7.6,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 102,
+     "expr_st": 3.47,
+     "dur_s": 7.36,
+     "vocales_s": 5.71,
+     "atasco": false,
+     "total": 3.14,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.44,
+     "dur_s": 7.92,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.958,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.4,
+     "dur_s": 7.6,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 3.125,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.97,
+     "dur_s": 7.6,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 3.041,
+     "transcripcion": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.  Los separan unos 30 kilómetros en línea recta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.703
+    },
+    {
+     "w": "no",
+     "ini": 0.56,
+     "fin": 0.68,
+     "p": 0.995
+    },
+    {
+     "w": "saben",
+     "ini": 0.68,
+     "fin": 0.94,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 0.94,
+     "fin": 1.18,
+     "p": 0.975
+    },
+    {
+     "w": "en",
+     "ini": 1.18,
+     "fin": 1.3,
+     "p": 0.969
+    },
+    {
+     "w": "el",
+     "ini": 1.3,
+     "fin": 1.4,
+     "p": 0.996
+    },
+    {
+     "w": "otro",
+     "ini": 1.4,
+     "fin": 1.54,
+     "p": 0.992
+    },
+    {
+     "w": "extremo",
+     "ini": 1.54,
+     "fin": 2.04,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 2.04,
+     "fin": 2.08,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 2.08,
+     "fin": 2.22,
+     "p": 0.998
+    },
+    {
+     "w": "isla",
+     "ini": 2.22,
+     "fin": 2.54,
+     "p": 0.983
+    },
+    {
+     "w": "hay",
+     "ini": 2.54,
+     "fin": 2.76,
+     "p": 0.97
+    },
+    {
+     "w": "una",
+     "ini": 2.76,
+     "fin": 2.94,
+     "p": 0.998
+    },
+    {
+     "w": "casa",
+     "ini": 2.94,
+     "fin": 3.22,
+     "p": 0.973
+    },
+    {
+     "w": "con",
+     "ini": 3.22,
+     "fin": 3.44,
+     "p": 0.997
+    },
+    {
+     "w": "chimenea.",
+     "ini": 3.44,
+     "fin": 4.0,
+     "p": 0.945
+    },
+    {
+     "w": "Los",
+     "ini": 4.52,
+     "fin": 4.78,
+     "p": 0.685
+    },
+    {
+     "w": "separan",
+     "ini": 4.78,
+     "fin": 5.22,
+     "p": 0.988
+    },
+    {
+     "w": "unos",
+     "ini": 5.22,
+     "fin": 5.34,
+     "p": 0.991
+    },
+    {
+     "w": "30",
+     "ini": 5.34,
+     "fin": 5.78,
+     "p": 0.973
+    },
+    {
+     "w": "kilómetros",
+     "ini": 5.78,
+     "fin": 6.32,
+     "p": 0.904
+    },
+    {
+     "w": "en",
+     "ini": 6.32,
+     "fin": 6.64,
+     "p": 0.984
+    },
+    {
+     "w": "línea",
+     "ini": 6.64,
+     "fin": 6.86,
+     "p": 0.991
+    },
+    {
+     "w": "recta.",
+     "ini": 6.86,
+     "fin": 7.34,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "H05f",
+     "texto": "Y no saben que en el otro extremo de la isla hay una casa con chimenea.",
+     "ini": 0.0,
+     "fin": 4.0
+    },
+    {
+     "id": "H05g",
+     "texto": "Los separan unos treinta kilómetros en línea recta.",
+     "ini": 4.52,
+     "fin": 7.34
+    }
+   ],
+   "final_db": -30.9,
+   "pico_db": -12.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.8,
+  "ganancia_global_db": 0.6,
+  "duracion_s": 20.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.979,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.997,
+ "media_expr_st": 3.395,
+ "media_f0_hz": 101.5
+}
