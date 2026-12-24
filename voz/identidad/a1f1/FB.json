@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.05,
+ "expr_tope": 4.0,
+ "sim_min": 0.97,
+ "semilla": 12450,
+ "bloques": [
+  {
+   "id": "FB",
+   "texto": "Pero ya no habría vuelta atrás. Sabríamos que no estamos solos. Y que alguien, ahí fuera, sabe dónde encontrarnos.",
+   "voz": "Pero ya no habría vuelta atrás. Sabríamos que no estamos solos. Y que alguien, ahí fuera, sabe dónde encontrarnos.",
+   "pausa": 0.8,
+   "lineas": [
+    "F3"
+   ]
+  }
+ ]
+}
