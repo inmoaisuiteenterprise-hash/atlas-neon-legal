@@ -1,0 +1,139 @@
+{
+ "guion": "OB.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "OB",
+   "texto": "No existe ninguna prueba. Y sería un secreto muy difícil de guardar: cualquier país con una buena antena podría escuchar lo mismo.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.55,
+     "dur_s": 8.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.666,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar, cualquier país con  una buena antena podría escuchar lo mismo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 8.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.628,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar, cualquier país con  una buena antena podría escuchar lo mismo."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.12,
+     "dur_s": 8.56,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.645,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar.  Cualquier país con una buena antena podría escuchar lo mismo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 3.24,
+     "dur_s": 8.48,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.652,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar.  Cualquier país con una buena antena podría escuchar lo mismo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 3.45,
+     "dur_s": 8.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.661,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar, cualquier país con  una buena antena podría escuchar lo mismo."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.46,
+     "dur_s": 9.12,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.612,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar.  Cualquier país con una buena antena podría escuchar lo mismo."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 3.3,
+     "dur_s": 9.2,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.653,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar, cualquier país con  una buena antena podría escuchar lo mismo."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 3.22,
+     "dur_s": 8.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.649,
+     "transcripcion": "No existe ninguna prueba y sería un secreto muy difícil de guardar.  Cualquier país con una buena antena podría escuchar lo mismo."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 8.52,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.55,
+ "media_f0_hz": 98.0
+}

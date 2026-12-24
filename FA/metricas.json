@@ -1,0 +1,139 @@
+{
+ "guion": "FA.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "FA",
+   "texto": "Entonces, ¿qué pasaría si nos respondieran? Esa mañana, nadie aterrizaría. Solo habría un mensaje que quizá tardaríamos generaciones en entender.",
+   "elegida": 6,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 3.08,
+     "dur_s": 10.72,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.593,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana, nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.95,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.52,
+     "dur_s": 10.24,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.564,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana, nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.95,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 3.37,
+     "dur_s": 11.28,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.607,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.95,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.972,
+     "f0_hz": 99,
+     "expr_st": 3.25,
+     "dur_s": 10.16,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.601,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana, nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.95,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.17,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.596,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana, nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.63,
+     "dur_s": 10.8,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.621,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana, nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.69,
+     "dur_s": 10.08,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.624,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana, nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.42,
+     "dur_s": 10.0,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.611,
+     "transcripcion": "Entonces, ¿qué pasaría si nos respondieran?  Esa mañana nadie aterrizaría.  Sólo habría un mensaje que quizá tardaríamos generaciones en entender."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.3,
+  "duracion_s": 10.46,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.95,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.69,
+ "media_f0_hz": 101.0
+}

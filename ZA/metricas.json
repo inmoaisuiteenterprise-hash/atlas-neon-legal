@@ -1,0 +1,139 @@
+{
+ "guion": "ZA.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "ZA",
+   "texto": "En 1973, un astrónomo propuso algo todavía más extraño. Quizá ya nos han encontrado. Y nos observan sin acercarse, como se observa a los animales de una reserva.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 108,
+     "expr_st": 3.33,
+     "dur_s": 11.68,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.584,
+     "transcripcion": "En 1973, un astrónomo propuso algo todavía más extraño.  Quizá ya nos han encontrado y nos observan sin acercarse  cómo se observa los animales de una reserva."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 3.46,
+     "dur_s": 12.0,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.664,
+     "transcripcion": "En 1973, un astrónomo propuso algo todavía más extraño.  Quizá ya nos han encontrado y nos observan sin acercarse, como se observa a los animales de una reserva."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.29,
+     "dur_s": 11.84,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.655,
+     "transcripcion": "En 1973, un astrónomo propuso algo todavía más extraño, quizá ya nos han encontrado.  Y nos observan sin acercarse, como se observa a los animales de una reserva."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 107,
+     "expr_st": 3.44,
+     "dur_s": 11.92,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.661,
+     "transcripcion": "En 1973, un astrónomo propuso algo todavía más extraño, quizá ya nos han encontrado  y nos observan sin acercarse como se observa a los animales de una reserva."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 3.15,
+     "dur_s": 13.12,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.647,
+     "transcripcion": "En 1973, un astrónomo propuso algo todavía más extraño.  Quizá ya nos han encontrado.  Y nos observan sin acercarse, como se observa a los animales de una reserva."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.1,
+     "dur_s": 11.92,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.645,
+     "transcripcion": "En 1973 un astrónomo propuso algo todavía más extraño, quizá ya nos han encontrado  y nos observan sin acercarse como se observa a los animales de una reserva."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 2.93,
+     "dur_s": 12.0,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.638,
+     "transcripcion": "En 1973, un astrónomo propuso algo todavía más extraño.  Quizá ya nos han encontrado y nos observan sin acercarse, como se observa a los animales  de una reserva."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 3.08,
+     "dur_s": 12.32,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.644,
+     "transcripcion": "En 1973, un astrónomo propuso algo todavía más extraño.  Quizá ya nos han encontrado.  Y nos observan sin acercarse,  como se observa a los animales de una reserva."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 12.02,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.46,
+ "media_f0_hz": 103.0
+}
