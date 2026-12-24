@@ -1,0 +1,139 @@
+{
+ "guion": "M3_b5.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "b5",
+   "texto": "But the Pole itself was still out of reach. And for Sweden, it was also a matter of national pride.",
+   "elegida": 6,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.65,
+     "dur_s": 5.68,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 3.009,
+     "transcripcion": "But the pole itself was still out of reach and for Sweden it was also a matter of national pride"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.5,
+     "dur_s": 5.52,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "But the pole itself was still out of reach, and for Sweden it was also a matter of national pride."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 102,
+     "expr_st": 2.96,
+     "dur_s": 6.24,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 3.068,
+     "transcripcion": "But the pole itself was still out of reach, and for Sweden it was also a matter of national pride."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 105,
+     "expr_st": 2.62,
+     "dur_s": 5.04,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "But the pole itself was still out of reach, and for Sweden, it was also a matter of national pride."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.49,
+     "dur_s": 6.0,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "But the pole itself was still out of reach, and for Sweden it was also a matter of national pride."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.6,
+     "dur_s": 5.92,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "But the pole itself was still out of reach, and for Sweden it was also a matter of national pride."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 2.95,
+     "dur_s": 5.6,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 3.071,
+     "transcripcion": "But the pole itself was still out of reach, and for Sweden it was also a matter of national pride."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 94,
+     "expr_st": 1.79,
+     "dur_s": 6.24,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "But the pole itself was still out of reach, and for Sweden it was also a matter of national pride."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.9,
+  "duracion_s": 6.1,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.95,
+ "media_f0_hz": 92.0
+}

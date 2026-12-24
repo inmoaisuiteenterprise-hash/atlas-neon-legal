@@ -1,0 +1,139 @@
+{
+ "guion": "M3_l6.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "l6",
+   "texto": "The Swedish newspaper Dah-gens Nee-heter chartered another ship, the Ees-byurn, carrying the journalist Knut Stoobendorf.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.411,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.02,
+     "dur_s": 6.96,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.292,
+     "transcripcion": "The Swedish newspaper Dog En's Kneeheader chartered another ship, the Ease By-Ern, carrying the journalist Knut Stubendorf."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.411,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 7.36,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.442,
+     "transcripcion": "The Swedish newspaper Dagen's knee-header chartered another ship, the Ease Byron, carrying the journalist Knut Stubendorf."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.356,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 2.39,
+     "dur_s": 6.4,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.308,
+     "transcripcion": "The Swedish newspaper Dagen's knee-header chartered another ship, the Easebyern, carrying the journalist  Newt Stubendorf."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.3,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 102,
+     "expr_st": 2.4,
+     "dur_s": 7.2,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.256,
+     "transcripcion": "Swedish newspaper Dagen's knee-header chartered another ship, the Easebyern, carrying the journalist Mut Stubendorf."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.411,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 98,
+     "expr_st": 1.8,
+     "dur_s": 7.52,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.252,
+     "transcripcion": "The Swedish newspaper Dagen's Kneeheader chartered another ship, the Easebyern, carrying the journalist Knut Stubendorf."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.356,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 2.32,
+     "dur_s": 6.88,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.3,
+     "transcripcion": "The Swedish newspaper Dagens Kneeheader chartered another ship,  the Easebyern, carrying the journalist Newt Stubendorf."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.411,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.31,
+     "dur_s": 7.2,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.352,
+     "transcripcion": "The Swedish newspaper Dagen's knee header chartered another ship, the Ease Byron, carrying the journalist Knut Stubendorf."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.356,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 104,
+     "expr_st": 2.85,
+     "dur_s": 7.76,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 2.402,
+     "transcripcion": "The Swedish newspaper Dagenne's knee header chartered another ship, the Ease Byron, carrying  the journalist Newt Stubendorf."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 7.75,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.411,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.985,
+ "media_expr_st": 2.76,
+ "media_f0_hz": 96.0
+}

@@ -1,0 +1,139 @@
+{
+ "guion": "M3_n0.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n0",
+   "texto": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.944,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 1.9,
+     "dur_s": 4.72,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.794,
+     "transcripcion": "They move their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.68,
+     "dur_s": 4.8,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 3.011,
+     "transcripcion": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 3.12,
+     "dur_s": 4.72,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 3.095,
+     "transcripcion": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.944,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 2.44,
+     "dur_s": 4.64,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "They move their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 1.65,
+     "dur_s": 4.64,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 2.803,
+     "transcripcion": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.944,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 1.93,
+     "dur_s": 4.64,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "They move their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.944,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 98,
+     "expr_st": 2.47,
+     "dur_s": 4.32,
+     "vocales_s": 6.02,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "They move their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 92,
+     "expr_st": 2.18,
+     "dur_s": 4.32,
+     "vocales_s": 6.02,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 5.01,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.981,
+ "media_prob_idioma": 0.998,
+ "media_expr_st": 3.12,
+ "media_f0_hz": 98.0
+}

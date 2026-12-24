@@ -1,0 +1,139 @@
+{
+ "guion": "M3_tk2.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "tk2",
+   "texto": "The plan was to drift across the North Pole, and come down somewhere on the other side of the world.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.41,
+     "dur_s": 5.28,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 2.953,
+     "transcripcion": "The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 90,
+     "expr_st": 2.45,
+     "dur_s": 4.64,
+     "vocales_s": 6.03,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 92,
+     "expr_st": 2.3,
+     "dur_s": 4.96,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 2.93,
+     "transcripcion": "The plan was to drift across the North Pole  and come down somewhere on the other side of the world."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.5,
+     "dur_s": 4.64,
+     "vocales_s": 6.03,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.71,
+     "dur_s": 5.2,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.978,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 2.42,
+     "dur_s": 4.88,
+     "vocales_s": 5.74,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "The plan was to drift across the north pole and come down somewhere on the other side of the world"
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.49,
+     "dur_s": 5.36,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.967,
+     "transcripcion": "The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 95,
+     "expr_st": 2.21,
+     "dur_s": 5.2,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "The plan was to drift across the North Pole and come down somewhere on the other side of the world."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.8,
+  "duracion_s": 5.64,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.983,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 2.71,
+ "media_f0_hz": 99.0
+}

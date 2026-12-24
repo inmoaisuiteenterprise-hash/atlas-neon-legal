@@ -1,0 +1,139 @@
+{
+ "guion": "M3_e11.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e11",
+   "texto": "The third man was Nils Strindberg. Twenty-four, a physicist who taught at Stockholm University, and the son of a cousin of the playwright August Strindberg.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.646,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.65,
+     "dur_s": 8.64,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.658,
+     "transcripcion": "The third man was Nils Streinberg, 24, a physicist who taught at Stockholm University  and the son of a cousin of the playwright August Streinberg."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.923,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 103,
+     "expr_st": 2.18,
+     "dur_s": 8.8,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "The third man was Nils Strindberg, 24, a physicist who taught at Stockholm University and the  son of a cousin of the playwright August Strindberg."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.608,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 3.06,
+     "dur_s": 10.56,
+     "vocales_s": 3.69,
+     "atasco": false,
+     "total": 2.702,
+     "transcripcion": "The third man was Neil Streinberg, 24, a physicist who taught at Stockholm University and the  son of a cousin of the playwright, August Streinberg."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.646,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 2.47,
+     "dur_s": 9.12,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.621,
+     "transcripcion": "The third man was Nils Streinberg, 24, a physicist who taught at Stockholm University and the son of a cousin of the playwright August Streinberg."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.646,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 1.98,
+     "dur_s": 8.24,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.518,
+     "transcripcion": "The third man was Nils Streinberg, 24, a physicist who taught at Stockholm University  and the son of a cousin of the playwright August Streinberg."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.646,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 101,
+     "expr_st": 2.72,
+     "dur_s": 9.12,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.672,
+     "transcripcion": "The third man was Nils Streinberg, 24, a physicist who taught at Stockholm University and the son of a cousin of the playwright August Streinberg."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.608,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 2.55,
+     "dur_s": 9.36,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.598,
+     "transcripcion": "The third man was Neil Streinberg, 24, a physicist who taught at Stockholm University and the  son of a cousin of the playwright August Streinberg."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.646,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 2.88,
+     "dur_s": 9.12,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.701,
+     "transcripcion": "The third man was Nils Streinberg, 24, a physicist who taught at Stockholm University and the  son of a cousin of the playwright August Streinberg."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.0,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 8.78,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.923,
+ "media_parecido_ref": 0.985,
+ "media_prob_idioma": 0.982,
+ "media_expr_st": 2.18,
+ "media_f0_hz": 103.0
+}

@@ -1,0 +1,139 @@
+{
+ "guion": "M3_tk1.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "tk1",
+   "texto": "July, eighteen ninety-seven. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.765,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.78,
+     "dur_s": 6.4,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "July, 1897, three Swedes lifted off from Swalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.824,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 2.76,
+     "dur_s": 6.24,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.846,
+     "transcripcion": "July 1897, three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.824,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.93,
+     "dur_s": 5.76,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "July, 1897, three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.824,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 2.39,
+     "dur_s": 6.4,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.774,
+     "transcripcion": "July 1897, three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.824,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 1.96,
+     "dur_s": 6.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.692,
+     "transcripcion": "July 1897. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.824,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.59,
+     "dur_s": 6.08,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.816,
+     "transcripcion": "July, 1897, three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.824,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 91,
+     "expr_st": 2.02,
+     "dur_s": 6.8,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.709,
+     "transcripcion": "July, 1897. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.824,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.46,
+     "dur_s": 6.24,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.799,
+     "transcripcion": "July 1897. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 6.35,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.824,
+ "media_parecido_ref": 0.982,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.93,
+ "media_f0_hz": 99.0
+}

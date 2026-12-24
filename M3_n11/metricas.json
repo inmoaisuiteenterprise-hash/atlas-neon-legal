@@ -1,0 +1,139 @@
+{
+ "guion": "M3_n11.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11",
+   "texto": "Critics note that the diaries describe no clear fever. And other Arctic travelers ate bear for months without falling ill.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 3.69,
+     "dur_s": 6.56,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 3.212,
+     "transcripcion": "Critics note that the diaries describe no clear fever, and other arctic travelers ate bear for months without falling ill."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 2.5,
+     "dur_s": 6.8,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "Critics note that the diaries describe no clear fever and other arctic travelers ate bear for months without falling ill"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 93,
+     "expr_st": 4.29,
+     "dur_s": 6.8,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 3.337,
+     "transcripcion": "Critics note that the diaries describe no clear fever and other arctic travelers  ate bear for months without falling ill."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 4.0,
+     "dur_s": 7.04,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.274,
+     "transcripcion": "Critics note that the diaries describe no clear fever and other arctic travelers  ate bear for months without falling ill."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 92,
+     "expr_st": 2.1,
+     "dur_s": 6.48,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.9,
+     "transcripcion": "Critics note that the diaries describe no clear fever, and other arctic travelers ate bear for months without falling ill."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.2,
+     "dur_s": 6.32,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "Critics note that the diaries describe no clear fever, and other arctic travelers ate  bear for months without falling ill."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 3.54,
+     "dur_s": 7.2,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 3.186,
+     "transcripcion": "Critics note that the diaries describe no clear fever and other Arctic travelers ate bear for months without falling ill."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 4.3,
+     "dur_s": 6.24,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 3.329,
+     "transcripcion": "Critics note that the diaries describe no clear fever and other arctic travelers ate  bear for months without falling ill."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.3,
+  "ganancia_global_db": 1.5,
+  "duracion_s": 7.0,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.998,
+ "media_expr_st": 4.29,
+ "media_f0_hz": 93.0
+}

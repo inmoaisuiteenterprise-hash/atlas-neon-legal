@@ -1,0 +1,139 @@
+{
+ "guion": "M3_p9.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "p9",
+   "texto": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months. Onto a floe. Across a channel. All the way to an island no one ever meant to reach.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 101,
+     "expr_st": 2.27,
+     "dur_s": 10.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you  for months onto a flow across a channel all the way to an island no one ever meant to  reach."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 91,
+     "expr_st": 2.92,
+     "dur_s": 10.48,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 3.039,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you  for months, onto a flow across a channel, all the way to an island no one ever meant  to reach."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 93,
+     "expr_st": 2.65,
+     "dur_s": 10.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.984,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months,  onto a flow, across a channel, all the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.01,
+     "dur_s": 10.48,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months  onto a flow across a channel, all the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.02,
+     "dur_s": 10.64,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months, onto a flow, across a channel, all the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.974,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 96,
+     "expr_st": 2.36,
+     "dur_s": 12.32,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you  for months onto a flow across a channel.  All the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.974,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 89,
+     "expr_st": 2.59,
+     "dur_s": 11.04,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months  onto a flow across a channel, all the way to an island no one ever meant to reach."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.974,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 109,
+     "expr_st": 2.72,
+     "dur_s": 11.44,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months onto a flow across a channel.  All the way to an island no one ever meant to reach."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.1,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 10.82,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.974,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.978,
+ "media_expr_st": 2.92,
+ "media_f0_hz": 91.0
+}

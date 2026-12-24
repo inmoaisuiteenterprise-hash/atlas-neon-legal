@@ -1,0 +1,139 @@
+{
+ "guion": "M3_e13.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e13",
+   "texto": "A few months earlier, he had become engaged to a young woman named Anna Shar-lee-ay.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.624,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.63,
+     "dur_s": 5.12,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.627,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.624,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 89,
+     "expr_st": 3.36,
+     "dur_s": 4.8,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.768,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.624,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 90,
+     "expr_st": 2.41,
+     "dur_s": 4.72,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 2.575,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charlie A."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.624,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 2.35,
+     "dur_s": 4.32,
+     "vocales_s": 5.79,
+     "atasco": false,
+     "total": 2.565,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.624,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 1.98,
+     "dur_s": 4.88,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.487,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.624,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.19,
+     "dur_s": 4.48,
+     "vocales_s": 5.58,
+     "atasco": false,
+     "total": 2.533,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.624,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 92,
+     "expr_st": 2.44,
+     "dur_s": 4.24,
+     "vocales_s": 5.9,
+     "atasco": false,
+     "total": 2.585,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charley A."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.624,
+     "parecido_ref": 0.977,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.71,
+     "dur_s": 4.64,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.63,
+     "transcripcion": "A few months earlier, he had become engaged to a young woman named Anna Charlier."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.2,
+  "ganancia_global_db": 1.8,
+  "duracion_s": 4.97,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.624,
+ "media_parecido_ref": 0.981,
+ "media_prob_idioma": 0.998,
+ "media_expr_st": 3.36,
+ "media_f0_hz": 89.0
+}

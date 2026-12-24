@@ -1,0 +1,139 @@
+{
+ "guion": "M3_o1.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "o1",
+   "texto": "She examined what survives of Strindberg's clothing, and found tears that, in her view, are consistent with an encounter with a polar bear.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.978,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 2.02,
+     "dur_s": 7.12,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.829,
+     "transcripcion": "She examined what survives of Strenberg's clothing and found tears that, in her view, are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 1.89,
+     "dur_s": 7.04,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "She examined what survives of Strenberg's clothing and found tears that in her view are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 89,
+     "expr_st": 2.06,
+     "dur_s": 7.52,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "She examined what survives of Steinberg's clothing and found tears that in her view are consistent with an encounter with a polar bear"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 2.41,
+     "dur_s": 8.32,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "She examined what survives of Strinberg's clothing and found tears that, in her view, are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.21,
+     "dur_s": 8.08,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.879,
+     "transcripcion": "She examined what survives of Strinberg's clothing and found tears that, in her view, are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.12,
+     "dur_s": 6.88,
+     "vocales_s": 5.23,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "She examined what survives of Strenberg's clothing and found tears that in her view are consistent with an encounter with a polar bear"
+    },
+    {
+     "toma": 6,
+     "acierto": 0.957,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 90,
+     "expr_st": 1.69,
+     "dur_s": 7.12,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.772,
+     "transcripcion": "She examined what survives of Strinberg's clothing and found tears that in her view are consistent with an encounter with a polar bear."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.957,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 91,
+     "expr_st": 1.97,
+     "dur_s": 6.96,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.83,
+     "transcripcion": "She examined what survives of Strinberg's clothing and found tears that in her view  are consistent with an encounter with a polar bear."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 8.41,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.957,
+ "media_parecido_ref": 0.984,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.41,
+ "media_f0_hz": 105.0
+}

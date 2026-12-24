@@ -1,0 +1,139 @@
+{
+ "guion": "M3_e14.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e14",
+   "texto": "Remember that name. Because this is her story too.",
+   "elegida": 6,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 98,
+     "expr_st": 2.23,
+     "dur_s": 3.12,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "Remember that name because this is her story too."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 2.43,
+     "dur_s": 2.88,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Remember that name because this is her story too."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 100,
+     "expr_st": 1.78,
+     "dur_s": 2.72,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Remember that name because this is her story too."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 92,
+     "expr_st": 1.54,
+     "dur_s": 2.72,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.783,
+     "transcripcion": "Remember that name, because this is her story too."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.974,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 105,
+     "expr_st": 2.26,
+     "dur_s": 2.8,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Remember that name? Because this is her story too."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 99,
+     "expr_st": 1.93,
+     "dur_s": 3.28,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "Remember that name, because this is her story too."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.971,
+     "f0_hz": 96,
+     "expr_st": 2.72,
+     "dur_s": 3.44,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "Remember that name, because this is her story too."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 1.66,
+     "dur_s": 2.88,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.803,
+     "transcripcion": "Remember that name? Because this is her story too."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 1.4,
+  "duracion_s": 3.61,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.971,
+ "media_expr_st": 2.72,
+ "media_f0_hz": 96.0
+}

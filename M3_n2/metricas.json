@@ -1,0 +1,139 @@
+{
+ "guion": "M3_n2.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n2",
+   "texto": "The next day, the eighth, Ahn-dray writes his last legible entry. He mentions gathering driftwood and whale bones to build something.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.909,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 105,
+     "expr_st": 2.25,
+     "dur_s": 7.6,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.837,
+     "transcripcion": "The next day, the eighth, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.864,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 103,
+     "expr_st": 2.92,
+     "dur_s": 7.12,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "The next day the 8th, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.909,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.38,
+     "dur_s": 7.6,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "The next day, the eighth, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.909,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 1.8,
+     "dur_s": 8.4,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 2.754,
+     "transcripcion": "The next day, the eighth, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.864,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 1.91,
+     "dur_s": 7.92,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.728,
+     "transcripcion": "The next day, the 8th, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.864,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 94,
+     "expr_st": 1.89,
+     "dur_s": 7.76,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.721,
+     "transcripcion": "The next day, the 8th, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.909,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 90,
+     "expr_st": 2.31,
+     "dur_s": 8.64,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "The next day, the eighth, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.909,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.22,
+     "dur_s": 7.84,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "The next day, the eighth, Andre writes his last legible entry.  He mentions gathering driftwood and whale bones to build something."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": 0.8,
+  "duracion_s": 7.75,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.864,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.998,
+ "media_expr_st": 2.92,
+ "media_f0_hz": 103.0
+}

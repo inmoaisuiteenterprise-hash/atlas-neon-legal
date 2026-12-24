@@ -1,0 +1,139 @@
+{
+ "guion": "M3_i12.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "i12",
+   "texto": "Lantz later suggested why. Sea ice doesn't drift straight with the wind. It veers off to the side, to the right in the Northern Hemisphere, like a raft caught in a turning current.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.46,
+     "dur_s": 9.68,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.937,
+     "transcripcion": "Lance later suggested why.  Sea ice doesn't drift straight with the wind, it veers off to the side to the right in the northern hemisphere,  like a raft caught in a turning current."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.97,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.67,
+     "dur_s": 10.4,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.984,
+     "transcripcion": "Lance later suggested why.  Sea ice doesn't drift straight with the wind.  It veers off to the side, to the right in the northern hemisphere,  like a raft caught in a turning current."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 3.1,
+     "dur_s": 10.32,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 3.068,
+     "transcripcion": "Lance later suggested why.  Sea ice doesn't drift straight with the wind.  It veers off to the side, to the right in the northern hemisphere,  like a raft caught in a turning current."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 1.63,
+     "dur_s": 10.96,
+     "vocales_s": 4.11,
+     "atasco": false,
+     "total": 2.776,
+     "transcripcion": "Lance later suggested why sea ice doesn't drift straight with the wind it veers off to the side  To the right in the northern hemisphere like a raft caught in a turning current"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 1.95,
+     "dur_s": 10.8,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.844,
+     "transcripcion": "Lance later suggested why. Sea ice doesn't drift straight with the wind. It veers off to the side.  To the right in the northern hemisphere, like a raft caught in a turning current."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 2.47,
+     "dur_s": 10.24,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Lance later suggested why sea ice doesn't drift straight with the wind.  It veers off to the side, to the right in the northern hemisphere, like a raft caught in a turning current."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.97,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 92,
+     "expr_st": 1.06,
+     "dur_s": 10.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.661,
+     "transcripcion": "Lance later suggested why sea ice doesn't drift straight with the wind.  It veers off to the side, to the right in the northern hemisphere,  like a raft caught in a turning current."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.97,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.06,
+     "dur_s": 11.36,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "Lance later suggested why sea ice doesn't drift straight with the wind  It veers off to the side to the right in the northern hemisphere like a raft caught in a turning current"
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.5,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 10.66,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.97,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.1,
+ "media_f0_hz": 105.0
+}

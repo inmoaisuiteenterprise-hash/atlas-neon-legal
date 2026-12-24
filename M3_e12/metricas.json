@@ -1,0 +1,139 @@
+{
+ "guion": "M3_e12.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e12",
+   "texto": "He would be the expedition's photographer.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.976,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 108,
+     "expr_st": 1.89,
+     "dur_s": 2.24,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.842,
+     "transcripcion": "he would be the expedition's photographer."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.1,
+     "dur_s": 2.24,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "he would be the expedition's photographer."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 100,
+     "expr_st": 1.07,
+     "dur_s": 2.48,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.687,
+     "transcripcion": "He would be the expedition's photographer."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 116,
+     "expr_st": 1.89,
+     "dur_s": 2.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "He would be the expedition's photographer."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.969,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 120,
+     "expr_st": 1.43,
+     "dur_s": 2.08,
+     "vocales_s": 5.77,
+     "atasco": false,
+     "total": 1.74,
+     "transcripcion": "He would be the expedition's photographer."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.972,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 113,
+     "expr_st": 2.26,
+     "dur_s": 2.08,
+     "vocales_s": 5.77,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "He would be the expedition's photographer."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.972,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 105,
+     "expr_st": 1.31,
+     "dur_s": 1.92,
+     "vocales_s": 6.25,
+     "atasco": false,
+     "total": 2.72,
+     "transcripcion": "he would be the expedition's photographer."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.976,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 108,
+     "expr_st": 1.31,
+     "dur_s": 2.0,
+     "vocales_s": 6.0,
+     "atasco": false,
+     "total": 2.725,
+     "transcripcion": "he would be the expedition's photographer."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 1.4,
+  "duracion_s": 2.46,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.972,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.26,
+ "media_f0_hz": 113.0
+}

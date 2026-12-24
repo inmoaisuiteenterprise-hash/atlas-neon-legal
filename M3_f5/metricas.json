@@ -1,0 +1,139 @@
+{
+ "guion": "M3_f5.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "f5",
+   "texto": "At one forty-six in the afternoon, Ahn-dray gives the order: “Cut away everywhere!”",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.667,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.68,
+     "dur_s": 4.96,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.679,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order, cut away everywhere."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.667,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 103,
+     "expr_st": 3.87,
+     "dur_s": 4.72,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order, cut away everywhere."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.667,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.48,
+     "dur_s": 4.96,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.639,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order, cut away everywhere."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.667,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 103,
+     "expr_st": 3.02,
+     "dur_s": 4.96,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.747,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order, cut away everywhere."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.667,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.4,
+     "dur_s": 5.6,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.628,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order cut away everywhere."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.667,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 1.89,
+     "dur_s": 5.04,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.524,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order,  cut away everywhere."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.667,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.93,
+     "dur_s": 4.96,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.729,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order, cut away everywhere."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.667,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.87,
+     "dur_s": 5.44,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.72,
+     "transcripcion": "At 1.46 in the afternoon, Andre gives the order, cut away everywhere."
+    }
+   ]
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 5.19,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.667,
+ "media_parecido_ref": 0.983,
+ "media_prob_idioma": 0.985,
+ "media_expr_st": 3.87,
+ "media_f0_hz": 103.0
+}
