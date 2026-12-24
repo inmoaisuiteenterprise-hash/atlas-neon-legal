@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 8,
+ "semilla": 9900,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "e12",
+   "texto": "He would be the expedition's photographer.",
+   "voz": "He would be the expedition's photographer.",
+   "pausa": 0.75,
+   "lineas": [
+    "e12"
+   ]
+  }
+ ]
+}
