@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 23000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c03_5",
+   "texto": "El reportero se llamaba Walter Wager y escribía para una de las revistas más leídas de Estados Unidos. En su texto decía esto. En el futuro, redes de túneles como estas podrían albergar baterías de cohetes. Cohetes para derribar misiles y bombarderos. También aviones. También paracaidistas.",
+   "voz": "El reportero se llamaba Uólter Uéiyer y escribía para una de las revistas más leídas de Estados Unidos. En su texto decía esto. En el futuro, redes de túneles como estas podrían albergar baterías de cohetes. Cohetes para derribar misiles y bombarderos. También aviones. También paracaidistas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C03h",
+     "texto": "El reportero se llamaba Walter Wager y escribía para una de las revistas más leídas de Estados Unidos. En su texto decía esto."
+    },
+    {
+     "id": "C03i",
+     "texto": "En el futuro, redes de túneles como estas podrían albergar baterías de cohetes."
+    },
+    {
+     "id": "C03j",
+     "texto": "Cohetes para derribar misiles y bombarderos. También aviones. También paracaidistas."
+    }
+   ]
+  },
+  {
+   "id": "c03_6",
+   "texto": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo. Wager lo sustituyó por otra frase. Escucha la diferencia. En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico.",
+   "voz": "En el verano de mil novecientos sesenta, los funcionarios daneses recomendaron cambiarlo. Uéiyer lo sustituyó por otra frase. Escucha la diferencia. En el futuro, lo aprendido en Camp Sénchuri podría aplicarse a otras regiones del Ártico.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C03k",
+     "texto": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo. Wager lo sustituyó por otra frase. Escucha la diferencia."
+    },
+    {
+     "id": "C03l",
+     "texto": "En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico."
+    }
+   ]
+  },
+  {
+   "id": "c03_7",
+   "texto": "No sabemos si Wager había oído algo o solo estaba imaginando. Pero alguien prefirió que el lector no imaginara.",
+   "voz": "No sabemos si Uéiyer había oído algo o solo estaba imaginando. Pero alguien prefirió que el lector no imaginara.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C03m",
+     "texto": "No sabemos si Wager había oído algo o solo estaba imaginando. Pero alguien prefirió que el lector no imaginara."
+    }
+   ]
+  }
+ ]
+}

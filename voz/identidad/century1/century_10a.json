@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 30000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c10_1",
+   "texto": "Volvamos al párrafo. Lo quitaron porque invitaba a preguntarse qué podía haber debajo de aquella nieve. Tenían razón en una cosa: lo importante estaba debajo. Solo que mucho más abajo de lo que nadie miraba.",
+   "voz": "Volvamos al párrafo. Lo quitaron porque invitaba a preguntarse qué podía haber debajo de aquella nieve. Tenían razón en una cosa: lo importante estaba debajo. Solo que mucho más abajo de lo que nadie miraba.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C10a",
+     "texto": "Volvamos al párrafo."
+    },
+    {
+     "id": "C10b",
+     "texto": "Lo quitaron porque invitaba a preguntarse qué podía haber debajo de aquella nieve."
+    },
+    {
+     "id": "C10c",
+     "texto": "Tenían razón en una cosa: lo importante estaba debajo. Solo que mucho más abajo de lo que nadie miraba."
+    }
+   ]
+  },
+  {
+   "id": "c10_2",
+   "texto": "¿Cuántas respuestas estarán ahora mismo en un frasco, con una etiqueta que nadie ha vuelto a leer?",
+   "voz": "¿Cuántas respuestas estarán ahora mismo en un frasco, con una etiqueta que nadie ha vuelto a leer?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C10d",
+     "texto": "¿Cuántas respuestas estarán ahora mismo en un frasco, con una etiqueta que nadie ha vuelto a leer?"
+    }
+   ]
+  }
+ ]
+}

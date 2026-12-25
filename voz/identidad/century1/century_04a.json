@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 23500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c04_1",
+   "texto": "Mientras tanto, la ciudad abre sus puertas a las cámaras. Y hace algo extraño para una base militar: invita a dos chicos. Son scouts. Uno viene de Kansas. El otro es danés, tiene 18 años y se llama Søren Gregersen.",
+   "voz": "Mientras tanto, la ciudad abre sus puertas a las cámaras. Y hace algo extraño para una base militar: invita a dos chicos. Son escáuts. Uno viene de Kansas. El otro es danés, tiene dieciocho años y se llama Séren Grégersen.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C04a",
+     "texto": "Mientras tanto, la ciudad abre sus puertas a las cámaras. Y hace algo extraño para una base militar: invita a dos chicos."
+    },
+    {
+     "id": "C04b",
+     "texto": "Son scouts. Uno viene de Kansas. El otro es danés, tiene 18 años y se llama Søren Gregersen."
+    }
+   ]
+  },
+  {
+   "id": "c04_2",
+   "texto": "Llegan en octubre de 1960 y se quedan todo el invierno. Meses sin ver el sol. Cuidan la biblioteca y la capilla, ayudan a los científicos, y Søren manda crónicas a un periódico de su país.",
+   "voz": "Llegan en octubre de mil novecientos sesenta y se quedan todo el invierno. Meses sin ver el sol. Cuidan la biblioteca y la capilla, ayudan a los científicos, y Séren manda crónicas a un periódico de su país.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C04c",
+     "texto": "Llegan en octubre de 1960 y se quedan todo el invierno. Meses sin ver el sol."
+    },
+    {
+     "id": "C04d",
+     "texto": "Cuidan la biblioteca y la capilla, ayudan a los científicos, y Søren manda crónicas a un periódico de su país."
+    }
+   ]
+  },
+  {
+   "id": "c04_3",
+   "texto": "Décadas después recordaba el túnel principal: nueve metros hasta el techo, y él, calculaba, a unos veinte metros bajo la superficie. Fuera, la tormenta. Dentro, comedor, peluquería y duchas calientes.",
+   "voz": "Décadas después recordaba el túnel principal: nueve metros hasta el techo, y él, calculaba, a unos veinte metros bajo la superficie. Fuera, la tormenta. Dentro, comedor, peluquería y duchas calientes.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C04e",
+     "texto": "Décadas después recordaba el túnel principal: nueve metros hasta el techo, y él, calculaba, a unos veinte metros bajo la superficie."
+    },
+    {
+     "id": "C04f",
+     "texto": "Fuera, la tormenta. Dentro, comedor, peluquería y duchas calientes."
+    }
+   ]
+  },
+  {
+   "id": "c04_4",
+   "texto": "El calor venía del fondo de una de las zanjas. Un reactor llegado en barco y arrastrado por el hielo en veintisiete bultos. Se puso en marcha el 2 de octubre de 1960. Daba luz a toda la ciudad.",
+   "voz": "El calor venía del fondo de una de las zanjas. Un reactor llegado en barco y arrastrado por el hielo en veintisiete bultos. Se puso en marcha el dos de octubre de mil novecientos sesenta. Daba luz a toda la ciudad.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C04g",
+     "texto": "El calor venía del fondo de una de las zanjas. Un reactor llegado en barco y arrastrado por el hielo en veintisiete bultos."
+    },
+    {
+     "id": "C04h",
+     "texto": "Se puso en marcha el 2 de octubre de 1960. Daba luz a toda la ciudad."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 27000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c07_5",
+   "texto": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros. Dos veces. El 9 de julio de 1963 lo apagaron.",
+   "voz": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros. Dos veces. El nueve de julio de mil novecientos sesenta y tres lo apagaron.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07i",
+     "texto": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros. Dos veces."
+    },
+    {
+     "id": "C07j",
+     "texto": "El 9 de julio de 1963 lo apagaron."
+    }
+   ]
+  },
+  {
+   "id": "c07_6",
+   "texto": "Al verano siguiente lo desmontaron y se lo llevaron. Pero la radiación alrededor era más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada uno estuviera menos tiempo cerca.",
+   "voz": "Al verano siguiente lo desmontaron y se lo llevaron. Pero la radiación alrededor era más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada uno estuviera menos tiempo cerca.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07k",
+     "texto": "Al verano siguiente lo desmontaron y se lo llevaron. Pero la radiación alrededor era más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada uno estuviera menos tiempo cerca."
+    }
+   ]
+  },
+  {
+   "id": "c07_7",
+   "texto": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del sí de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia 1966, la ciudad se quedó sola.",
+   "voz": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del sí de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia mil novecientos sesenta y seis, la ciudad se quedó sola.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07l",
+     "texto": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del sí de Dinamarca. Los submarinos hacían mejor lo mismo."
+    },
+    {
+     "id": "C07m",
+     "texto": "Hacia 1966, la ciudad se quedó sola."
+    }
+   ]
+  },
+  {
+   "id": "c07_8",
+   "texto": "Tres años después, un hombre del ejército volvió con una cámara. Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba. El comedor, con las vigas rotas. Una torre de metal, arrugada como papel.",
+   "voz": "Tres años después, un hombre del ejército volvió con una cámara. Óstin Cóvacs bajó por una salida de emergencia y fotografió lo que quedaba. El comedor, con las vigas rotas. Una torre de metal, arrugada como papel.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07n",
+     "texto": "Tres años después, un hombre del ejército volvió con una cámara."
+    },
+    {
+     "id": "C07o",
+     "texto": "Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba. El comedor, con las vigas rotas. Una torre de metal, arrugada como papel."
+    }
+   ]
+  }
+ ]
+}

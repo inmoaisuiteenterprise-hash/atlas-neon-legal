@@ -1,0 +1,55 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 21000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c01_1",
+   "texto": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear. Estaba dentro del hielo. Y no era un secreto. El ejército que la construyó la enseñó en televisión. Lo que no se enseñó fue un párrafo.",
+   "voz": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear. Estaba dentro del hielo. Y no era un secreto. El ejército que la construyó la enseñó en televisión. Lo que no se enseñó fue un párrafo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C01a",
+     "texto": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear. Estaba dentro del hielo."
+    },
+    {
+     "id": "C01b",
+     "texto": "Y no era un secreto. El ejército que la construyó la enseñó en televisión."
+    },
+    {
+     "id": "C01c",
+     "texto": "Lo que no se enseñó fue un párrafo."
+    }
+   ]
+  },
+  {
+   "id": "c01_2",
+   "texto": "Lo había escrito un periodista. Alguien en Copenhague recomendó quitarlo. Y desapareció antes de llegar al quiosco. Para entender qué decía, hay que bajar.",
+   "voz": "Lo había escrito un periodista. Alguien en Copenhague recomendó quitarlo. Y desapareció antes de llegar al quiosco. Para entender qué decía, hay que bajar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C01d",
+     "texto": "Lo había escrito un periodista. Alguien en Copenhague recomendó quitarlo. Y desapareció antes de llegar al quiosco."
+    },
+    {
+     "id": "C01e",
+     "texto": "Para entender qué decía, hay que bajar."
+    }
+   ]
+  }
+ ]
+}

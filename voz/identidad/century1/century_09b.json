@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 29000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c09_5",
+   "texto": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena.",
+   "voz": "En dos mil diecinueve, en un laboratorio de Vermónt, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09i",
+     "texto": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena."
+    }
+   ]
+  },
+  {
+   "id": "c09_6",
+   "texto": "Había ramitas. Hojas. Musgo.",
+   "voz": "Había ramitas. Hojas. Musgo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09j",
+     "texto": "Había ramitas. Hojas. Musgo."
+    }
+   ]
+  },
+  {
+   "id": "c09_7",
+   "texto": "Bajo la ciudad escondida, bajo casi mil cuatrocientos metros de hielo, había un paisaje. Los análisis lo situaron hace unos cuatrocientos dieciséis mil años. En aquella época, en ese punto exacto, no había hielo.",
+   "voz": "Bajo la ciudad escondida, bajo casi mil cuatrocientos metros de hielo, había un paisaje. Los análisis lo situaron hace unos cuatrocientos dieciséis mil años. En aquella época, en ese punto exacto, no había hielo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09k",
+     "texto": "Bajo la ciudad escondida, bajo casi mil cuatrocientos metros de hielo, había un paisaje."
+    },
+    {
+     "id": "C09l",
+     "texto": "Los análisis lo situaron hace unos cuatrocientos dieciséis mil años. En aquella época, en ese punto exacto, no había hielo."
+    }
+   ]
+  },
+  {
+   "id": "c09_8",
+   "texto": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió Groenlandia bastó para subir el mar al menos un metro y cuarenta. Los hombres que planearon esconder allí seiscientos misiles contaban con una cosa: que el hielo estaría siempre.",
+   "voz": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió Groenlandia bastó para subir el mar al menos un metro y cuarenta. Los hombres que planearon esconder allí seiscientos misiles contaban con una cosa: que el hielo estaría siempre.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09m",
+     "texto": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió Groenlandia bastó para subir el mar al menos un metro y cuarenta."
+    },
+    {
+     "id": "C09n",
+     "texto": "Los hombres que planearon esconder allí seiscientos misiles contaban con una cosa: que el hielo estaría siempre."
+    }
+   ]
+  }
+ ]
+}

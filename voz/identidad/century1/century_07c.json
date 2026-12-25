@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 27500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c07_9",
+   "texto": "Debajo de una de las fotos escribió: donde antes un hombre podía caminar erguido, ahora solo queda sitio para arrastrarse. Después cayó la nieve de más de cincuenta inviernos.",
+   "voz": "Debajo de una de las fotos escribió: donde antes un hombre podía caminar erguido, ahora solo queda sitio para arrastrarse. Después cayó la nieve de más de cincuenta inviernos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07p",
+     "texto": "Debajo de una de las fotos escribió: donde antes un hombre podía caminar erguido, ahora solo queda sitio para arrastrarse."
+    },
+    {
+     "id": "C07q",
+     "texto": "Después cayó la nieve de más de cincuenta inviernos."
+    }
+   ]
+  }
+ ]
+}

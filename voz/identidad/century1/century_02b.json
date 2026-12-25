@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 22000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c02_5",
+   "texto": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a parecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos.",
+   "voz": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a parecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C02i",
+     "texto": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a parecer una página de esquelas."
+    },
+    {
+     "id": "C02j",
+     "texto": "Los daneses. Porque este hielo no es de Estados Unidos."
+    }
+   ]
+  }
+ ]
+}

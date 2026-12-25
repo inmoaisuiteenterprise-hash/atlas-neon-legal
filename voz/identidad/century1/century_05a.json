@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 24500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c05_1",
+   "texto": "Octubre de 1960. El mismo mes en que llegan los scouts, una revista popular estadounidense publica otro reportaje sobre Camp Century. Lo firma Ivan Colt. No hay ninguna señal de que hubiera pisado la base. Y como no la visitó, no firmó nada. Dinamarca no pudo leerlo antes.",
+   "voz": "Octubre de mil novecientos sesenta. El mismo mes en que llegan los escáuts, una revista popular estadounidense publica otro reportaje sobre Camp Sénchuri. Lo firma Áivan Colt. No hay ninguna señal de que hubiera pisado la base. Y como no la visitó, no firmó nada. Dinamarca no pudo leerlo antes.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C05a",
+     "texto": "Octubre de 1960. El mismo mes en que llegan los scouts, una revista popular estadounidense publica otro reportaje sobre Camp Century."
+    },
+    {
+     "id": "C05b",
+     "texto": "Lo firma Ivan Colt. No hay ninguna señal de que hubiera pisado la base. Y como no la visitó, no firmó nada. Dinamarca no pudo leerlo antes."
+    }
+   ]
+  },
+  {
+   "id": "c05_2",
+   "texto": "Colt no habla de ciencia. Habla de una base militar secreta. Dice que servirá de modelo para otras bases de lanzamiento de misiles, repartidas bajo la nieve de todo el Ártico. Y dice que sus lanzadores podrán alcanzar todas las grandes ciudades soviéticas.",
+   "voz": "Colt no habla de ciencia. Habla de una base militar secreta. Dice que servirá de modelo para otras bases de lanzamiento de misiles, repartidas bajo la nieve de todo el Ártico. Y dice que sus lanzadores podrán alcanzar todas las grandes ciudades soviéticas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C05c",
+     "texto": "Colt no habla de ciencia. Habla de una base militar secreta. Dice que servirá de modelo para otras bases de lanzamiento de misiles, repartidas bajo la nieve de todo el Ártico."
+    },
+    {
+     "id": "C05d",
+     "texto": "Y dice que sus lanzadores podrán alcanzar todas las grandes ciudades soviéticas."
+    }
+   ]
+  },
+  {
+   "id": "c05_3",
+   "texto": "Parecía una fantasía. Papel barato, letras grandes, un país asustado. Pasaron casi cuarenta años. En los años noventa, el Parlamento danés encargó averiguar qué había hecho Estados Unidos en Groenlandia con sus armas nucleares. Unos historiadores recorrieron los archivos.",
+   "voz": "Parecía una fantasía. Papel barato, letras grandes, un país asustado. Pasaron casi cuarenta años. En los años noventa, el Parlamento danés encargó averiguar qué había hecho Estados Unidos en Groenlandia con sus armas nucleares. Unos historiadores recorrieron los archivos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C05e",
+     "texto": "Parecía una fantasía. Papel barato, letras grandes, un país asustado."
+    },
+    {
+     "id": "C05f",
+     "texto": "Pasaron casi cuarenta años."
+    },
+    {
+     "id": "C05g",
+     "texto": "En los años noventa, el Parlamento danés encargó averiguar qué había hecho Estados Unidos en Groenlandia con sus armas nucleares. Unos historiadores recorrieron los archivos."
+    }
+   ]
+  },
+  {
+   "id": "c05_4",
+   "texto": "Y encontraron un plan del ejército con nombre de gusano.",
+   "voz": "Y encontraron un plan del ejército con nombre de gusano.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C05h",
+     "texto": "Y encontraron un plan del ejército con nombre de gusano."
+    }
+   ]
+  }
+ ]
+}

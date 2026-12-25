@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 25500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c06_1",
+   "texto": "Para entenderlo, piensa en el juego de los tres vasos y la bola. Si alguien los mueve bastante rápido, no sabes dónde está. Ahora cambia los vasos por túneles. Y la bola, por un misil nuclear.",
+   "voz": "Para entenderlo, piensa en el juego de los tres vasos y la bola. Si alguien los mueve bastante rápido, no sabes dónde está. Ahora cambia los vasos por túneles. Y la bola, por un misil nuclear.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C06a",
+     "texto": "Para entenderlo, piensa en el juego de los tres vasos y la bola. Si alguien los mueve bastante rápido, no sabes dónde está."
+    },
+    {
+     "id": "C06b",
+     "texto": "Ahora cambia los vasos por túneles. Y la bola, por un misil nuclear."
+    }
+   ]
+  },
+  {
+   "id": "c06_2",
+   "texto": "El plan imaginaba unos cuatro mil kilómetros de túneles bajo Groenlandia. Es, en línea recta, más que de Madrid a Moscú. Dentro, trenes. Sobre los trenes, hasta seiscientos misiles, cambiando de sitio entre unos dos mil puntos de lanzamiento. La zona ocupaba unas tres veces Dinamarca.",
+   "voz": "El plan imaginaba unos cuatro mil kilómetros de túneles bajo Groenlandia. Es, en línea recta, más que de Madrid a Moscú. Dentro, trenes. Sobre los trenes, hasta seiscientos misiles, cambiando de sitio entre unos dos mil puntos de lanzamiento. La zona ocupaba unas tres veces Dinamarca.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C06c",
+     "texto": "El plan imaginaba unos cuatro mil kilómetros de túneles bajo Groenlandia. Es, en línea recta, más que de Madrid a Moscú."
+    },
+    {
+     "id": "C06d",
+     "texto": "Dentro, trenes. Sobre los trenes, hasta seiscientos misiles, cambiando de sitio entre unos dos mil puntos de lanzamiento."
+    },
+    {
+     "id": "C06e",
+     "texto": "La zona ocupaba unas tres veces Dinamarca."
+    }
+   ]
+  },
+  {
+   "id": "c06_3",
+   "texto": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque.",
+   "voz": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C06f",
+     "texto": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque."
+    }
+   ]
+  },
+  {
+   "id": "c06_4",
+   "texto": "Camp Century tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve. Uno de los documentos la presenta como el primer paso hacia ese sistema.",
+   "voz": "Camp Sénchuri tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve. Uno de los documentos la presenta como el primer paso hacia ese sistema.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C06g",
+     "texto": "Camp Century tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve. Uno de los documentos la presenta como el primer paso hacia ese sistema."
+    }
+   ]
+  }
+ ]
+}

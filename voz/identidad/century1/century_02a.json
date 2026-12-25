@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 21500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c02_1",
+   "texto": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva de referencia. Solo blanco.",
+   "voz": "Verano de mil novecientos cincuenta y nueve. Noroeste de Groenlandia. Aquí el invierno baja de cincuenta grados bajo cero y el viento puede llegar a doscientos kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva de referencia. Solo blanco.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C02a",
+     "texto": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el viento puede llegar a 200 kilómetros por hora."
+    },
+    {
+     "id": "C02b",
+     "texto": "No hay una roca, ni un árbol, ni nada que sirva de referencia. Solo blanco."
+    }
+   ]
+  },
+  {
+   "id": "c02_2",
+   "texto": "Y aquí, ingenieros del ejército de Estados Unidos deciden construir una ciudad para unas doscientas personas. No encima del hielo. Dentro.",
+   "voz": "Y aquí, ingenieros del ejército de Estados Unidos deciden construir una ciudad para unas doscientas personas. No encima del hielo. Dentro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C02c",
+     "texto": "Y aquí, ingenieros del ejército de Estados Unidos deciden construir una ciudad para unas doscientas personas."
+    },
+    {
+     "id": "C02d",
+     "texto": "No encima del hielo. Dentro."
+    }
+   ]
+  },
+  {
+   "id": "c02_3",
+   "texto": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los Alpes, abre una zanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima. Esa nieve removida se endurece en unas horas.",
+   "voz": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los Alpes, abre una zanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima. Esa nieve removida se endurece en unas horas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C02e",
+     "texto": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los Alpes, abre una zanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima. Esa nieve removida se endurece en unas horas."
+    }
+   ]
+  },
+  {
+   "id": "c02_4",
+   "texto": "Y donde había una zanja, hay una calle. Al final serán veintiuna, unos tres kilómetros en total. La principal es más larga que tres campos de fútbol. La llaman Camp Century. Campamento Cien. Porque al principio iba a estar a cien millas del borde del hielo.",
+   "voz": "Y donde había una zanja, hay una calle. Al final serán veintiuna, unos tres kilómetros en total. La principal es más larga que tres campos de fútbol. La llaman Camp Sénchuri. Campamento Cien. Porque al principio iba a estar a cien millas del borde del hielo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C02f",
+     "texto": "Y donde había una zanja, hay una calle."
+    },
+    {
+     "id": "C02g",
+     "texto": "Al final serán veintiuna, unos tres kilómetros en total. La principal es más larga que tres campos de fútbol."
+    },
+    {
+     "id": "C02h",
+     "texto": "La llaman Camp Century. Campamento Cien. Porque al principio iba a estar a cien millas del borde del hielo."
+    }
+   ]
+  }
+ ]
+}

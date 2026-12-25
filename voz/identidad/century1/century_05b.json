@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 25000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c05_5",
+   "texto": "Iceworm. Gusano de hielo.",
+   "voz": "Áisuorm. Gusano de hielo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C05i",
+     "texto": "Iceworm. Gusano de hielo."
+    }
+   ]
+  }
+ ]
+}

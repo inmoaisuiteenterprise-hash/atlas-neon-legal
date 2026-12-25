@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 28000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c08_1",
+   "texto": "Al marcharse dejaron casi todo dentro. Edificios, vías, unos doscientos mil litros de gasóleo, aguas residuales y restos de líquido radiactivo del reactor. El razonamiento era cómodo. Aquí siempre nieva. Cada año, la ciudad estará más honda.",
+   "voz": "Al marcharse dejaron casi todo dentro. Edificios, vías, unos doscientos mil litros de gasóleo, aguas residuales y restos de líquido radiactivo del reactor. El razonamiento era cómodo. Aquí siempre nieva. Cada año, la ciudad estará más honda.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C08a",
+     "texto": "Al marcharse dejaron casi todo dentro. Edificios, vías, unos doscientos mil litros de gasóleo, aguas residuales y restos de líquido radiactivo del reactor."
+    },
+    {
+     "id": "C08b",
+     "texto": "El razonamiento era cómodo. Aquí siempre nieva. Cada año, la ciudad estará más honda."
+    }
+   ]
+  },
+  {
+   "id": "c08_2",
+   "texto": "En 2016, un grupo de científicos hizo una pregunta incómoda. ¿Y si algún día deja de ser así? Su cálculo decía que, si el planeta se calentaba mucho, el deshielo podía ganar a la nieve hacia 2090. La noticia dio la vuelta al mundo.",
+   "voz": "En dos mil dieciséis, un grupo de científicos hizo una pregunta incómoda. ¿Y si algún día deja de ser así? Su cálculo decía que, si el planeta se calentaba mucho, el deshielo podía ganar a la nieve hacia dos mil noventa. La noticia dio la vuelta al mundo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C08c",
+     "texto": "En 2016, un grupo de científicos hizo una pregunta incómoda. ¿Y si algún día deja de ser así?"
+    },
+    {
+     "id": "C08d",
+     "texto": "Su cálculo decía que, si el planeta se calentaba mucho, el deshielo podía ganar a la nieve hacia 2090. La noticia dio la vuelta al mundo."
+    }
+   ]
+  },
+  {
+   "id": "c08_3",
+   "texto": "Lo que casi no se contó fue lo que vino después. Pusieron instrumentos en el lugar. Midieron. Y en 2021 publicaron una corrección: antes de 2100, el deshielo no sacará esos restos a la superficie. La nieve seguirá ganando.",
+   "voz": "Lo que casi no se contó fue lo que vino después. Pusieron instrumentos en el lugar. Midieron. Y en dos mil veintiuno publicaron una corrección: antes de dos mil cien, el deshielo no sacará esos restos a la superficie. La nieve seguirá ganando.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C08e",
+     "texto": "Lo que casi no se contó fue lo que vino después."
+    },
+    {
+     "id": "C08f",
+     "texto": "Pusieron instrumentos en el lugar. Midieron. Y en 2021 publicaron una corrección: antes de 2100, el deshielo no sacará esos restos a la superficie. La nieve seguirá ganando."
+    }
+   ]
+  },
+  {
+   "id": "c08_4",
+   "texto": "El peligro inmediato no existe. La pregunta, sí. Porque 2100 no es para siempre. Y para saber qué significa siempre en este lugar, solo había que mirar una cosa que ya tenían. La habían sacado ellos mismos.",
+   "voz": "El peligro inmediato no existe. La pregunta, sí. Porque dos mil cien no es para siempre. Y para saber qué significa siempre en este lugar, solo había que mirar una cosa que ya tenían. La habían sacado ellos mismos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C08g",
+     "texto": "El peligro inmediato no existe. La pregunta, sí. Porque 2100 no es para siempre."
+    },
+    {
+     "id": "C08h",
+     "texto": "Y para saber qué significa siempre en este lugar, solo había que mirar una cosa que ya tenían. La habían sacado ellos mismos."
+    }
+   ]
+  }
+ ]
+}
