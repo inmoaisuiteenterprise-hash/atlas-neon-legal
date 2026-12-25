@@ -1,0 +1,634 @@
+{
+ "guion": "SE_21.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "J05_J06",
+   "texto": "The first months, everyone turns a telescope to the same point. The signal is in the sky. Nobody owns it, and nobody can hide it. The first year, we argue about what it says. Just like 2023.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 89,
+     "expr_st": 2.0,
+     "dur_s": 12.08,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "The first months, everyone turns a telescope to the same point.  The signal is in the sky. Nobody owns it, and nobody can hide it.  The first year, we argue about what it says, just like 2023."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.27,
+     "dur_s": 12.8,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.94,
+     "transcripcion": "The first months, everyone turns a telescope to the same point.  The signal is in the sky, nobody owns it, and nobody can hide it.  The first year, we argue about what it says, just like 2023."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 106,
+     "expr_st": 2.65,
+     "dur_s": 13.12,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 3.013,
+     "transcripcion": "The first months, everyone turns a telescope to the same point.  The signal is in the sky, nobody owns it, and nobody can hide it.  The first year, we argue about what it says, just like 2023."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.47,
+     "dur_s": 13.44,
+     "vocales_s": 3.87,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "The first months everyone turns a telescope to the same point.  The signal is in the sky, nobody owns it, and nobody can hide it.  The first year we argue about what it says, just like 2023."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.17,
+     "dur_s": 11.28,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "The first months, everyone turns a telescope to the same point.  The signal is in the sky.  Nobody owns it, and nobody can hide it.  The first year, we argue about what it says, just like 2023."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.68,
+     "dur_s": 12.72,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 3.02,
+     "transcripcion": "The first months, everyone turns a telescope to the same point, the signal is in the sky.  Nobody owns it, and nobody can hide it.  The first year, we argue about what it says, just like 2023."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.34,
+     "p": 0.923
+    },
+    {
+     "w": "first",
+     "ini": 0.34,
+     "fin": 0.6,
+     "p": 0.998
+    },
+    {
+     "w": "months,",
+     "ini": 0.6,
+     "fin": 0.98,
+     "p": 0.841
+    },
+    {
+     "w": "everyone",
+     "ini": 1.14,
+     "fin": 1.34,
+     "p": 0.987
+    },
+    {
+     "w": "turns",
+     "ini": 1.34,
+     "fin": 1.7,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 1.7,
+     "fin": 1.86,
+     "p": 0.975
+    },
+    {
+     "w": "telescope",
+     "ini": 1.86,
+     "fin": 2.24,
+     "p": 0.996
+    },
+    {
+     "w": "to",
+     "ini": 2.24,
+     "fin": 2.44,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 2.44,
+     "fin": 2.58,
+     "p": 0.998
+    },
+    {
+     "w": "same",
+     "ini": 2.58,
+     "fin": 2.82,
+     "p": 0.999
+    },
+    {
+     "w": "point,",
+     "ini": 2.82,
+     "fin": 3.12,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 3.62,
+     "fin": 3.74,
+     "p": 0.98
+    },
+    {
+     "w": "signal",
+     "ini": 3.74,
+     "fin": 4.06,
+     "p": 0.999
+    },
+    {
+     "w": "is",
+     "ini": 4.06,
+     "fin": 4.28,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 4.28,
+     "fin": 4.4,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 4.4,
+     "fin": 4.5,
+     "p": 1.0
+    },
+    {
+     "w": "sky.",
+     "ini": 4.5,
+     "fin": 4.72,
+     "p": 0.999
+    },
+    {
+     "w": "Nobody",
+     "ini": 5.52,
+     "fin": 5.8,
+     "p": 0.994
+    },
+    {
+     "w": "owns",
+     "ini": 5.8,
+     "fin": 6.06,
+     "p": 0.996
+    },
+    {
+     "w": "it,",
+     "ini": 6.06,
+     "fin": 6.26,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 6.58,
+     "fin": 6.76,
+     "p": 0.997
+    },
+    {
+     "w": "nobody",
+     "ini": 6.76,
+     "fin": 7.04,
+     "p": 0.996
+    },
+    {
+     "w": "can",
+     "ini": 7.04,
+     "fin": 7.24,
+     "p": 0.999
+    },
+    {
+     "w": "hide",
+     "ini": 7.24,
+     "fin": 7.46,
+     "p": 0.999
+    },
+    {
+     "w": "it.",
+     "ini": 7.46,
+     "fin": 7.62,
+     "p": 0.999
+    },
+    {
+     "w": "The",
+     "ini": 8.18,
+     "fin": 8.32,
+     "p": 0.992
+    },
+    {
+     "w": "first",
+     "ini": 8.32,
+     "fin": 8.56,
+     "p": 0.992
+    },
+    {
+     "w": "year,",
+     "ini": 8.56,
+     "fin": 8.88,
+     "p": 0.998
+    },
+    {
+     "w": "we",
+     "ini": 9.18,
+     "fin": 9.38,
+     "p": 0.998
+    },
+    {
+     "w": "argue",
+     "ini": 9.38,
+     "fin": 9.72,
+     "p": 0.994
+    },
+    {
+     "w": "about",
+     "ini": 9.72,
+     "fin": 10.0,
+     "p": 0.997
+    },
+    {
+     "w": "what",
+     "ini": 10.0,
+     "fin": 10.2,
+     "p": 0.998
+    },
+    {
+     "w": "it",
+     "ini": 10.2,
+     "fin": 10.32,
+     "p": 0.995
+    },
+    {
+     "w": "says,",
+     "ini": 10.32,
+     "fin": 10.6,
+     "p": 0.998
+    },
+    {
+     "w": "just",
+     "ini": 11.08,
+     "fin": 11.3,
+     "p": 0.993
+    },
+    {
+     "w": "like",
+     "ini": 11.3,
+     "fin": 11.52,
+     "p": 0.999
+    },
+    {
+     "w": "2023.",
+     "ini": 11.52,
+     "fin": 12.06,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "J05",
+     "texto": "The first months, everyone turns a telescope to the same point. The signal is in the sky. Nobody owns it, and nobody can hide it.",
+     "ini": 0.0,
+     "fin": 7.62
+    },
+    {
+     "id": "J06",
+     "texto": "The first year, we argue about what it says. Just like 2023.",
+     "ini": 8.18,
+     "fin": 12.06
+    }
+   ],
+   "final_db": -63.3,
+   "pico_db": -10.6
+  },
+  {
+   "id": "J07_J08",
+   "texto": "And somewhere in that year, while the world is being consulted, a small group with a powerful enough dish gets tired of waiting. Just like 1974. Just like 2017.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.54,
+     "dur_s": 9.76,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "And somewhere in that year, while the world is being consulted,  a small group with a powerful enough dish gets tired of waiting,  just like 1974, just like 2017."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 2.25,
+     "dur_s": 10.88,
+     "vocales_s": 3.68,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "And somewhere in that year, while the world is being consulted,  a small group with a powerful enough dish gets tired of waiting.  Just like 1974.  Just like 2017."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.84,
+     "dur_s": 10.16,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 3.048,
+     "transcripcion": "And somewhere in that year, while the world is being consulted,  a small group with a powerful enough dish gets tired of waiting,  just like 1974.  Just like 2017."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.48,
+     "dur_s": 10.64,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.978,
+     "transcripcion": "And somewhere in that year while the world is being consulted a small group with a powerful enough dish gets tired of waiting just like  1974 just like 2017"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.67,
+     "dur_s": 10.96,
+     "vocales_s": 3.65,
+     "atasco": false,
+     "total": 3.016,
+     "transcripcion": "And somewhere in that year, while the world is being consulted,  a small group with a powerful enough dish gets tired of waiting.  Just like 1974.  Just like 2017."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 90,
+     "expr_st": 2.77,
+     "dur_s": 9.68,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 3.035,
+     "transcripcion": "And somewhere in that year, while the world is being consulted,  a small group with a powerful enough dish gets tired of waiting.  Just like 1974.  Just like 2017."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.36,
+     "p": 0.519
+    },
+    {
+     "w": "somewhere",
+     "ini": 0.36,
+     "fin": 0.74,
+     "p": 0.974
+    },
+    {
+     "w": "in",
+     "ini": 0.74,
+     "fin": 0.92,
+     "p": 0.99
+    },
+    {
+     "w": "that",
+     "ini": 0.92,
+     "fin": 1.04,
+     "p": 0.994
+    },
+    {
+     "w": "year,",
+     "ini": 1.04,
+     "fin": 1.32,
+     "p": 0.999
+    },
+    {
+     "w": "while",
+     "ini": 1.62,
+     "fin": 1.78,
+     "p": 0.992
+    },
+    {
+     "w": "the",
+     "ini": 1.78,
+     "fin": 1.94,
+     "p": 0.996
+    },
+    {
+     "w": "world",
+     "ini": 1.94,
+     "fin": 2.14,
+     "p": 0.998
+    },
+    {
+     "w": "is",
+     "ini": 2.14,
+     "fin": 2.3,
+     "p": 0.995
+    },
+    {
+     "w": "being",
+     "ini": 2.3,
+     "fin": 2.48,
+     "p": 0.999
+    },
+    {
+     "w": "consulted,",
+     "ini": 2.48,
+     "fin": 2.98,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 3.28,
+     "fin": 3.38,
+     "p": 0.972
+    },
+    {
+     "w": "small",
+     "ini": 3.38,
+     "fin": 3.64,
+     "p": 0.999
+    },
+    {
+     "w": "group",
+     "ini": 3.64,
+     "fin": 3.94,
+     "p": 0.999
+    },
+    {
+     "w": "with",
+     "ini": 3.94,
+     "fin": 4.1,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 4.1,
+     "fin": 4.2,
+     "p": 0.991
+    },
+    {
+     "w": "powerful",
+     "ini": 4.2,
+     "fin": 4.58,
+     "p": 0.995
+    },
+    {
+     "w": "enough",
+     "ini": 4.58,
+     "fin": 4.78,
+     "p": 0.942
+    },
+    {
+     "w": "dish",
+     "ini": 4.78,
+     "fin": 5.12,
+     "p": 0.998
+    },
+    {
+     "w": "gets",
+     "ini": 5.12,
+     "fin": 5.36,
+     "p": 0.976
+    },
+    {
+     "w": "tired",
+     "ini": 5.36,
+     "fin": 5.68,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 5.68,
+     "fin": 5.82,
+     "p": 0.998
+    },
+    {
+     "w": "waiting,",
+     "ini": 5.82,
+     "fin": 6.08,
+     "p": 0.999
+    },
+    {
+     "w": "just",
+     "ini": 6.4,
+     "fin": 6.58,
+     "p": 0.983
+    },
+    {
+     "w": "like",
+     "ini": 6.58,
+     "fin": 6.76,
+     "p": 0.999
+    },
+    {
+     "w": "1974.",
+     "ini": 6.76,
+     "fin": 7.64,
+     "p": 0.993
+    },
+    {
+     "w": "Just",
+     "ini": 8.42,
+     "fin": 8.66,
+     "p": 0.986
+    },
+    {
+     "w": "like",
+     "ini": 8.66,
+     "fin": 8.86,
+     "p": 0.997
+    },
+    {
+     "w": "2017.",
+     "ini": 8.86,
+     "fin": 9.5,
+     "p": 0.975
+    }
+   ],
+   "frases": [
+    {
+     "id": "J07",
+     "texto": "And somewhere in that year, while the world is being consulted, a small group with a powerful enough dish gets tired of waiting.",
+     "ini": 0.0,
+     "fin": 6.08
+    },
+    {
+     "id": "J08",
+     "texto": "Just like 1974. Just like 2017.",
+     "ini": 6.4,
+     "fin": 9.5
+    }
+   ],
+   "final_db": -66.8,
+   "pico_db": -11.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.8,
+  "ganancia_global_db": -1.3,
+  "duracion_s": 23.53,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.76,
+ "media_f0_hz": 98.0
+}

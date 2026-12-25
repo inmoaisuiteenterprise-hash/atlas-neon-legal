@@ -1,0 +1,472 @@
+{
+ "guion": "SE_09.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "C13_C13",
+   "texto": "You weren't asked about that one either.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.978,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.63,
+     "dur_s": 2.16,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "You weren't asked about that one either."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 90,
+     "expr_st": 1.87,
+     "dur_s": 2.24,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "You weren't asked about that one either."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.974,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 1.94,
+     "dur_s": 2.0,
+     "vocales_s": 6.0,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "You weren't asked about that one either."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 89,
+     "expr_st": 2.73,
+     "dur_s": 2.56,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.019,
+     "transcripcion": "You weren't asked about that one either."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 111,
+     "expr_st": 4.14,
+     "dur_s": 2.16,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 3.302,
+     "transcripcion": "you weren't asked about that one either."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.977,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 106,
+     "expr_st": 2.14,
+     "dur_s": 2.0,
+     "vocales_s": 6.0,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "You weren't asked about that one either."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "you",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.556
+    },
+    {
+     "w": "weren't",
+     "ini": 0.42,
+     "fin": 0.74,
+     "p": 0.995
+    },
+    {
+     "w": "asked",
+     "ini": 0.74,
+     "fin": 0.96,
+     "p": 0.994
+    },
+    {
+     "w": "about",
+     "ini": 0.96,
+     "fin": 1.18,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 1.18,
+     "fin": 1.36,
+     "p": 0.998
+    },
+    {
+     "w": "one",
+     "ini": 1.36,
+     "fin": 1.56,
+     "p": 0.997
+    },
+    {
+     "w": "either.",
+     "ini": 1.56,
+     "fin": 1.76,
+     "p": 0.845
+    }
+   ],
+   "frases": [
+    {
+     "id": "C13",
+     "texto": "You weren't asked about that one either.",
+     "ini": 0.0,
+     "fin": 1.76
+    }
+   ],
+   "final_db": -87.4,
+   "pico_db": -14.4
+  },
+  {
+   "id": "D01_D02",
+   "texto": "By then, everyone who listens to the sky knew one story by heart. Ohio, August 1977. A telescope called Big Ear picks up a signal that rises, peaks, and fades, over seventy-two seconds.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.941,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.09,
+     "dur_s": 10.24,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.832,
+     "transcripcion": "By then, everyone who listens to the sky knew one story by heart.  Ohio, August 1977.  A telescope called Big Ear picks up a signal that rises, peaks, and fades over 72 seconds."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.941,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.13,
+     "dur_s": 11.76,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.846,
+     "transcripcion": "By then, everyone who listens to the sky knew one story by heart.  Ohio, August 1977, a telescope called Big Ear picks up a signal that rises, peaks, and fades  over 72 seconds."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.941,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.32,
+     "dur_s": 12.8,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 3.087,
+     "transcripcion": "By then, everyone who listens to the sky knew one story by heart.  Ohio, August 1977, a telescope called Big Ear picks up a signal that rises, peaks and fades over 72 seconds."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.941,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.47,
+     "dur_s": 12.96,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "By then, everyone who listens to the sky knew one story by heart, Ohio, August 1977.  A telescope called Big Ear picks up a signal that rises, peaks and fades over 72 seconds."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.912,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 88,
+     "expr_st": 2.8,
+     "dur_s": 12.32,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "By then, everyone who listens to the sky knew one story by heart.  Ohio, August 1977.  A telescope called Big Air picks up a signal that rises, peaks, and fades over 72 seconds."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.941,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 88,
+     "expr_st": 3.92,
+     "dur_s": 14.0,
+     "vocales_s": 3.71,
+     "atasco": false,
+     "total": 3.206,
+     "transcripcion": "By then, everyone who listens to the sky knew one story by heart, Ohio, August 1977.  A telescope called Big Ear picks up a signal that rises, peaks and fades over 72 seconds."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "By",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.774
+    },
+    {
+     "w": "then,",
+     "ini": 0.48,
+     "fin": 0.76,
+     "p": 0.998
+    },
+    {
+     "w": "everyone",
+     "ini": 1.04,
+     "fin": 1.26,
+     "p": 0.989
+    },
+    {
+     "w": "who",
+     "ini": 1.26,
+     "fin": 1.54,
+     "p": 0.996
+    },
+    {
+     "w": "listens",
+     "ini": 1.54,
+     "fin": 1.78,
+     "p": 0.847
+    },
+    {
+     "w": "to",
+     "ini": 1.78,
+     "fin": 2.04,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 2.04,
+     "fin": 2.14,
+     "p": 0.991
+    },
+    {
+     "w": "sky",
+     "ini": 2.14,
+     "fin": 2.42,
+     "p": 0.986
+    },
+    {
+     "w": "knew",
+     "ini": 2.42,
+     "fin": 2.72,
+     "p": 0.979
+    },
+    {
+     "w": "one",
+     "ini": 2.72,
+     "fin": 2.98,
+     "p": 0.991
+    },
+    {
+     "w": "story",
+     "ini": 2.98,
+     "fin": 3.34,
+     "p": 0.998
+    },
+    {
+     "w": "by",
+     "ini": 3.34,
+     "fin": 3.54,
+     "p": 0.995
+    },
+    {
+     "w": "heart,",
+     "ini": 3.54,
+     "fin": 3.86,
+     "p": 1.0
+    },
+    {
+     "w": "Ohio,",
+     "ini": 4.12,
+     "fin": 5.1,
+     "p": 0.835
+    },
+    {
+     "w": "August",
+     "ini": 5.62,
+     "fin": 5.88,
+     "p": 0.986
+    },
+    {
+     "w": "1977.",
+     "ini": 5.88,
+     "fin": 6.7,
+     "p": 0.911
+    },
+    {
+     "w": "A",
+     "ini": 8.02,
+     "fin": 8.1,
+     "p": 0.993
+    },
+    {
+     "w": "telescope",
+     "ini": 8.1,
+     "fin": 8.46,
+     "p": 0.996
+    },
+    {
+     "w": "called",
+     "ini": 8.46,
+     "fin": 8.84,
+     "p": 0.978
+    },
+    {
+     "w": "Big",
+     "ini": 8.84,
+     "fin": 9.1,
+     "p": 0.884
+    },
+    {
+     "w": "Ear",
+     "ini": 9.1,
+     "fin": 9.4,
+     "p": 0.968
+    },
+    {
+     "w": "picks",
+     "ini": 9.4,
+     "fin": 9.66,
+     "p": 0.992
+    },
+    {
+     "w": "up",
+     "ini": 9.66,
+     "fin": 9.84,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 9.84,
+     "fin": 9.94,
+     "p": 0.998
+    },
+    {
+     "w": "signal",
+     "ini": 9.94,
+     "fin": 10.26,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 10.26,
+     "fin": 10.44,
+     "p": 0.998
+    },
+    {
+     "w": "rises,",
+     "ini": 10.44,
+     "fin": 10.84,
+     "p": 0.996
+    },
+    {
+     "w": "peaks",
+     "ini": 11.32,
+     "fin": 11.44,
+     "p": 0.896
+    },
+    {
+     "w": "and",
+     "ini": 11.44,
+     "fin": 11.68,
+     "p": 0.772
+    },
+    {
+     "w": "fades",
+     "ini": 11.68,
+     "fin": 12.02,
+     "p": 0.998
+    },
+    {
+     "w": "over",
+     "ini": 12.02,
+     "fin": 12.66,
+     "p": 0.918
+    },
+    {
+     "w": "72",
+     "ini": 12.66,
+     "fin": 13.12,
+     "p": 0.942
+    },
+    {
+     "w": "seconds.",
+     "ini": 13.12,
+     "fin": 13.54,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "D01",
+     "texto": "By then, everyone who listens to the sky knew one story by heart.",
+     "ini": 0.0,
+     "fin": 3.86
+    },
+    {
+     "id": "D02",
+     "texto": "Ohio, August 1977. A telescope called Big Ear picks up a signal that rises, peaks, and fades, over seventy-two seconds.",
+     "ini": 4.12,
+     "fin": 13.54
+    }
+   ],
+   "final_db": -67.3,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.1,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 16.83,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.97,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 4.03,
+ "media_f0_hz": 99.5
+}

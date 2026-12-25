@@ -1,0 +1,652 @@
+{
+ "guion": "SE_23.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "K04_K05",
+   "texto": "One man wanted to burn the records. Another wanted to say hello. More than fifty years later, we still haven't chosen between them. Tonight, somewhere, a telescope is listening. And one day, a thin tone may come out of the noise. It'll disappear, like all the others.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.979,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 91,
+     "expr_st": 2.65,
+     "dur_s": 15.6,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.991,
+     "transcripcion": "One man wanted to burn the records. Another wanted to say hello.  More than 50 years later, we still haven't chosen between them.  Tonight, somewhere, a telescope is listening.  And one day, a thin tone may come out of the noise.  It'll disappear like all the others."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.979,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 2.24,
+     "dur_s": 15.2,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "One man wanted to burn the records, another wanted to say hello.  More than 50 years later, we still haven't chosen between them.  Tonight, somewhere, a telescope is listening,  and one day a thin tone may come out of the noise.  It'll disappear, like all the others."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.979,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 1.8,
+     "dur_s": 15.12,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.82,
+     "transcripcion": "One man wanted to burn the records, another wanted to say hello.  More than 50 years later, we still haven't chosen between them.  Tonight, somewhere, a telescope is listening, and one day a thin tone may come out of the noise.  It'll disappear like all the others."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.979,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 91,
+     "expr_st": 1.88,
+     "dur_s": 18.32,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "One man wanted to burn the records. Another wanted to say hello.  More than 50 years later, we still haven't chosen between them.  Tonight, somewhere, a telescope is listening,  and one day, a thin tone may come out of the noise.  It'll disappear, like all the others."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.979,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 2.1,
+     "dur_s": 16.08,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "One man wanted to burn the records. Another wanted to say hello.  More than 50 years later, we still haven't chosen between them.  Tonight somewhere, a telescope is listening, and one day a thin tone may come out of the noise.  It'll disappear, like all the others."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.979,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 97,
+     "expr_st": 2.18,
+     "dur_s": 14.8,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "One man wanted to burn the records. Another wanted to say hello.  More than 50 years later, we still haven't chosen between them.  Tonight, somewhere a telescope is listening.  And one day, a thin tone may come out of the noise.  It'll disappear like all the others."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "One",
+     "ini": 0.0,
+     "fin": 0.34,
+     "p": 0.819
+    },
+    {
+     "w": "man",
+     "ini": 0.34,
+     "fin": 0.54,
+     "p": 0.997
+    },
+    {
+     "w": "wanted",
+     "ini": 0.54,
+     "fin": 0.82,
+     "p": 0.996
+    },
+    {
+     "w": "to",
+     "ini": 0.82,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "burn",
+     "ini": 0.98,
+     "fin": 1.16,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 1.16,
+     "fin": 1.28,
+     "p": 0.995
+    },
+    {
+     "w": "records.",
+     "ini": 1.28,
+     "fin": 1.68,
+     "p": 0.993
+    },
+    {
+     "w": "Another",
+     "ini": 2.02,
+     "fin": 2.24,
+     "p": 0.992
+    },
+    {
+     "w": "wanted",
+     "ini": 2.24,
+     "fin": 2.6,
+     "p": 0.974
+    },
+    {
+     "w": "to",
+     "ini": 2.6,
+     "fin": 2.78,
+     "p": 0.999
+    },
+    {
+     "w": "say",
+     "ini": 2.78,
+     "fin": 2.94,
+     "p": 0.998
+    },
+    {
+     "w": "hello.",
+     "ini": 2.94,
+     "fin": 3.24,
+     "p": 0.747
+    },
+    {
+     "w": "More",
+     "ini": 3.92,
+     "fin": 4.08,
+     "p": 0.988
+    },
+    {
+     "w": "than",
+     "ini": 4.08,
+     "fin": 4.22,
+     "p": 0.997
+    },
+    {
+     "w": "50",
+     "ini": 4.22,
+     "fin": 4.54,
+     "p": 0.741
+    },
+    {
+     "w": "years",
+     "ini": 4.54,
+     "fin": 4.78,
+     "p": 0.998
+    },
+    {
+     "w": "later,",
+     "ini": 4.78,
+     "fin": 5.08,
+     "p": 0.998
+    },
+    {
+     "w": "we",
+     "ini": 5.28,
+     "fin": 5.38,
+     "p": 0.996
+    },
+    {
+     "w": "still",
+     "ini": 5.38,
+     "fin": 5.6,
+     "p": 0.994
+    },
+    {
+     "w": "haven't",
+     "ini": 5.6,
+     "fin": 5.9,
+     "p": 0.994
+    },
+    {
+     "w": "chosen",
+     "ini": 5.9,
+     "fin": 6.12,
+     "p": 0.997
+    },
+    {
+     "w": "between",
+     "ini": 6.12,
+     "fin": 6.44,
+     "p": 0.998
+    },
+    {
+     "w": "them.",
+     "ini": 6.44,
+     "fin": 6.7,
+     "p": 0.999
+    },
+    {
+     "w": "Tonight,",
+     "ini": 7.48,
+     "fin": 7.78,
+     "p": 0.984
+    },
+    {
+     "w": "somewhere,",
+     "ini": 7.96,
+     "fin": 8.26,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 8.76,
+     "fin": 8.86,
+     "p": 0.997
+    },
+    {
+     "w": "telescope",
+     "ini": 8.86,
+     "fin": 9.28,
+     "p": 0.997
+    },
+    {
+     "w": "is",
+     "ini": 9.28,
+     "fin": 9.52,
+     "p": 0.998
+    },
+    {
+     "w": "listening.",
+     "ini": 9.52,
+     "fin": 9.84,
+     "p": 0.997
+    },
+    {
+     "w": "And",
+     "ini": 10.36,
+     "fin": 10.48,
+     "p": 0.984
+    },
+    {
+     "w": "one",
+     "ini": 10.48,
+     "fin": 10.7,
+     "p": 0.943
+    },
+    {
+     "w": "day,",
+     "ini": 10.7,
+     "fin": 10.98,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 11.36,
+     "fin": 11.5,
+     "p": 0.998
+    },
+    {
+     "w": "thin",
+     "ini": 11.5,
+     "fin": 11.74,
+     "p": 0.996
+    },
+    {
+     "w": "tone",
+     "ini": 11.74,
+     "fin": 12.0,
+     "p": 0.997
+    },
+    {
+     "w": "may",
+     "ini": 12.0,
+     "fin": 12.2,
+     "p": 0.996
+    },
+    {
+     "w": "come",
+     "ini": 12.2,
+     "fin": 12.34,
+     "p": 0.999
+    },
+    {
+     "w": "out",
+     "ini": 12.34,
+     "fin": 12.5,
+     "p": 0.997
+    },
+    {
+     "w": "of",
+     "ini": 12.5,
+     "fin": 12.6,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 12.6,
+     "fin": 12.68,
+     "p": 0.999
+    },
+    {
+     "w": "noise.",
+     "ini": 12.68,
+     "fin": 12.96,
+     "p": 0.994
+    },
+    {
+     "w": "It'll",
+     "ini": 13.62,
+     "fin": 13.84,
+     "p": 0.947
+    },
+    {
+     "w": "disappear",
+     "ini": 13.84,
+     "fin": 14.2,
+     "p": 0.996
+    },
+    {
+     "w": "like",
+     "ini": 14.2,
+     "fin": 14.82,
+     "p": 0.622
+    },
+    {
+     "w": "all",
+     "ini": 14.82,
+     "fin": 15.0,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 15.0,
+     "fin": 15.14,
+     "p": 0.993
+    },
+    {
+     "w": "others.",
+     "ini": 15.14,
+     "fin": 15.36,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "K04",
+     "texto": "One man wanted to burn the records. Another wanted to say hello. More than fifty years later, we still haven't chosen between them.",
+     "ini": 0.0,
+     "fin": 6.7
+    },
+    {
+     "id": "K05",
+     "texto": "Tonight, somewhere, a telescope is listening. And one day, a thin tone may come out of the noise. It'll disappear, like all the others.",
+     "ini": 7.48,
+     "fin": 15.36
+    }
+   ],
+   "final_db": -27.9,
+   "pico_db": -12.6
+  },
+  {
+   "id": "K06_K07",
+   "texto": "And then it'll come back. That's the day the phone rings. And the only thing we haven't decided… is who picks up.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.0,
+     "dur_s": 6.24,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "and then it'll come back.  That's the day the phone rings.  And the only thing we haven't decided is who picks up."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.71,
+     "dur_s": 6.0,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "And then it'll come back, that's the day the phone rings, and the only thing we haven't decided is who picks up."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 107,
+     "expr_st": 2.23,
+     "dur_s": 6.24,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "And then it'll come back.  That's the day the phone rings.  And the only thing we haven't decided is who picks up."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 109,
+     "expr_st": 2.44,
+     "dur_s": 5.76,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "And then it'll come back. That's the day the phone rings.  And the only thing we haven't decided is who picks up."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 1.57,
+     "dur_s": 5.84,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "And then it'll come back.  That's the day the phone rings and the only thing we haven't decided is who picks up."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.2,
+     "dur_s": 6.32,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "And then it'll come back.  That's the day the phone rings.  And the only thing we haven't decided is who picks up."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.633
+    },
+    {
+     "w": "then",
+     "ini": 0.76,
+     "fin": 0.9,
+     "p": 0.989
+    },
+    {
+     "w": "it'll",
+     "ini": 0.9,
+     "fin": 1.1,
+     "p": 0.905
+    },
+    {
+     "w": "come",
+     "ini": 1.1,
+     "fin": 1.3,
+     "p": 0.998
+    },
+    {
+     "w": "back,",
+     "ini": 1.3,
+     "fin": 1.6,
+     "p": 0.999
+    },
+    {
+     "w": "that's",
+     "ini": 1.96,
+     "fin": 2.26,
+     "p": 0.983
+    },
+    {
+     "w": "the",
+     "ini": 2.26,
+     "fin": 2.38,
+     "p": 0.998
+    },
+    {
+     "w": "day",
+     "ini": 2.38,
+     "fin": 2.52,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 2.52,
+     "fin": 2.62,
+     "p": 0.995
+    },
+    {
+     "w": "phone",
+     "ini": 2.62,
+     "fin": 2.84,
+     "p": 0.997
+    },
+    {
+     "w": "rings,",
+     "ini": 2.84,
+     "fin": 3.22,
+     "p": 0.998
+    },
+    {
+     "w": "and",
+     "ini": 3.44,
+     "fin": 3.82,
+     "p": 0.974
+    },
+    {
+     "w": "the",
+     "ini": 3.82,
+     "fin": 3.92,
+     "p": 0.996
+    },
+    {
+     "w": "only",
+     "ini": 3.92,
+     "fin": 4.12,
+     "p": 0.998
+    },
+    {
+     "w": "thing",
+     "ini": 4.12,
+     "fin": 4.32,
+     "p": 0.989
+    },
+    {
+     "w": "we",
+     "ini": 4.32,
+     "fin": 4.46,
+     "p": 0.992
+    },
+    {
+     "w": "haven't",
+     "ini": 4.46,
+     "fin": 4.74,
+     "p": 0.997
+    },
+    {
+     "w": "decided",
+     "ini": 4.74,
+     "fin": 5.06,
+     "p": 0.998
+    },
+    {
+     "w": "is",
+     "ini": 5.06,
+     "fin": 5.32,
+     "p": 0.989
+    },
+    {
+     "w": "who",
+     "ini": 5.32,
+     "fin": 5.44,
+     "p": 0.998
+    },
+    {
+     "w": "picks",
+     "ini": 5.44,
+     "fin": 5.64,
+     "p": 0.995
+    },
+    {
+     "w": "up.",
+     "ini": 5.64,
+     "fin": 5.86,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "K06",
+     "texto": "And then it'll come back.",
+     "ini": 0.0,
+     "fin": 1.6
+    },
+    {
+     "id": "K07",
+     "texto": "That's the day the phone rings. And the only thing we haven't decided… is who picks up.",
+     "ini": 1.96,
+     "fin": 5.86
+    }
+   ],
+   "final_db": -38.3,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 1.1,
+  "duracion_s": 22.36,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.99,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 2.68,
+ "media_f0_hz": 97.0
+}

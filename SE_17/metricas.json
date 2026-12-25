@@ -1,0 +1,580 @@
+{
+ "guion": "SE_17.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "F03_F05",
+   "texto": "It's sensible. It's also not a law. No country has signed it. Nobody has to obey it. And at the bottom of the page, there's a footnote. It says that this document doesn't cover messages we send first.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.973,
+     "f0_hz": 93,
+     "expr_st": 3.05,
+     "dur_s": 11.84,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 3.094,
+     "transcripcion": "It's sensible. It's also not a law. No country has signed it. Nobody has to obey it.  And at the bottom of the page, there's a footnote. It says that this document doesn't cover messages we send first."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 103,
+     "expr_st": 3.02,
+     "dur_s": 11.76,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 3.088,
+     "transcripcion": "It's sensible. It's also not a law.  No country has signed it. Nobody has to obey it.  And at the bottom of the page, there's a footnote.  It says that this document doesn't cover messages we send first."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.04,
+     "dur_s": 11.76,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 3.088,
+     "transcripcion": "It's sensible it's also not a law no country has signed it nobody has to obey it and at the bottom of the page  There's a footnote. It says that this document doesn't cover messages. We send first"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.974,
+     "f0_hz": 99,
+     "expr_st": 2.54,
+     "dur_s": 12.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.986,
+     "transcripcion": "It's sensible. It's also not a law.  No country has signed it. Nobody has to obey it.  And at the bottom of the page there's a footnote.  It says that this document doesn't cover messages we send first."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 2.56,
+     "dur_s": 11.84,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.993,
+     "transcripcion": "It's sensible. It's also not a law. No country has signed it. Nobody has to obey it and at the bottom of the page  There's a footnote. It says that this document doesn't cover messages. We send first"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.4,
+     "dur_s": 12.0,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "It's sensible. It's also not a law.  No country has signed it.  Nobody has to obey it.  And at the bottom of the page, there's a footnote.  It says that this document doesn't cover messages we send first."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "It's",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.93
+    },
+    {
+     "w": "sensible.",
+     "ini": 0.58,
+     "fin": 0.94,
+     "p": 0.996
+    },
+    {
+     "w": "It's",
+     "ini": 1.6,
+     "fin": 1.76,
+     "p": 0.995
+    },
+    {
+     "w": "also",
+     "ini": 1.76,
+     "fin": 1.98,
+     "p": 0.997
+    },
+    {
+     "w": "not",
+     "ini": 1.98,
+     "fin": 2.22,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 2.22,
+     "fin": 2.34,
+     "p": 0.996
+    },
+    {
+     "w": "law.",
+     "ini": 2.34,
+     "fin": 2.6,
+     "p": 0.998
+    },
+    {
+     "w": "No",
+     "ini": 3.08,
+     "fin": 3.24,
+     "p": 0.994
+    },
+    {
+     "w": "country",
+     "ini": 3.24,
+     "fin": 3.58,
+     "p": 0.995
+    },
+    {
+     "w": "has",
+     "ini": 3.58,
+     "fin": 3.76,
+     "p": 0.998
+    },
+    {
+     "w": "signed",
+     "ini": 3.76,
+     "fin": 4.1,
+     "p": 0.997
+    },
+    {
+     "w": "it.",
+     "ini": 4.1,
+     "fin": 4.26,
+     "p": 0.999
+    },
+    {
+     "w": "Nobody",
+     "ini": 4.56,
+     "fin": 4.74,
+     "p": 0.995
+    },
+    {
+     "w": "has",
+     "ini": 4.74,
+     "fin": 5.02,
+     "p": 0.999
+    },
+    {
+     "w": "to",
+     "ini": 5.02,
+     "fin": 5.2,
+     "p": 1.0
+    },
+    {
+     "w": "obey",
+     "ini": 5.2,
+     "fin": 5.44,
+     "p": 1.0
+    },
+    {
+     "w": "it.",
+     "ini": 5.44,
+     "fin": 5.64,
+     "p": 0.998
+    },
+    {
+     "w": "And",
+     "ini": 6.18,
+     "fin": 6.36,
+     "p": 0.989
+    },
+    {
+     "w": "at",
+     "ini": 6.36,
+     "fin": 6.46,
+     "p": 0.965
+    },
+    {
+     "w": "the",
+     "ini": 6.46,
+     "fin": 6.54,
+     "p": 0.999
+    },
+    {
+     "w": "bottom",
+     "ini": 6.54,
+     "fin": 6.76,
+     "p": 1.0
+    },
+    {
+     "w": "of",
+     "ini": 6.76,
+     "fin": 6.9,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 6.9,
+     "fin": 7.0,
+     "p": 0.997
+    },
+    {
+     "w": "page,",
+     "ini": 7.0,
+     "fin": 7.34,
+     "p": 0.999
+    },
+    {
+     "w": "there's",
+     "ini": 7.52,
+     "fin": 7.86,
+     "p": 0.983
+    },
+    {
+     "w": "a",
+     "ini": 7.86,
+     "fin": 7.92,
+     "p": 0.999
+    },
+    {
+     "w": "footnote.",
+     "ini": 7.92,
+     "fin": 8.3,
+     "p": 0.996
+    },
+    {
+     "w": "It",
+     "ini": 8.8,
+     "fin": 8.94,
+     "p": 0.992
+    },
+    {
+     "w": "says",
+     "ini": 8.94,
+     "fin": 9.16,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 9.16,
+     "fin": 9.34,
+     "p": 0.978
+    },
+    {
+     "w": "this",
+     "ini": 9.34,
+     "fin": 9.48,
+     "p": 0.992
+    },
+    {
+     "w": "document",
+     "ini": 9.48,
+     "fin": 9.9,
+     "p": 0.999
+    },
+    {
+     "w": "doesn't",
+     "ini": 9.9,
+     "fin": 10.24,
+     "p": 0.997
+    },
+    {
+     "w": "cover",
+     "ini": 10.24,
+     "fin": 10.44,
+     "p": 0.998
+    },
+    {
+     "w": "messages",
+     "ini": 10.44,
+     "fin": 10.84,
+     "p": 0.987
+    },
+    {
+     "w": "we",
+     "ini": 10.84,
+     "fin": 11.1,
+     "p": 0.995
+    },
+    {
+     "w": "send",
+     "ini": 11.1,
+     "fin": 11.32,
+     "p": 0.97
+    },
+    {
+     "w": "first.",
+     "ini": 11.32,
+     "fin": 11.58,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "F03",
+     "texto": "It's sensible. It's also not a law. No country has signed it. Nobody has to obey it.",
+     "ini": 0.0,
+     "fin": 5.64
+    },
+    {
+     "id": "F04",
+     "texto": "And at the bottom of the page, there's a footnote.",
+     "ini": 6.18,
+     "fin": 8.3
+    },
+    {
+     "id": "F05",
+     "texto": "It says that this document doesn't cover messages we send first.",
+     "ini": 8.8,
+     "fin": 11.58
+    }
+   ],
+   "final_db": -36.1,
+   "pico_db": -12.9
+  },
+  {
+   "id": "F06_F06",
+   "texto": "So 1974 isn't covered. 2017 isn't covered. We wrote a rulebook for answering the phone, and left out dialling.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.747,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.26,
+     "dur_s": 8.64,
+     "vocales_s": 3.24,
+     "atasco": false,
+     "total": 2.682,
+     "transcripcion": "So 1974 isn't covered  2017 isn't covered we wrote a rulebook for answering the phone and left out dialing"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.65,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.25,
+     "dur_s": 9.28,
+     "vocales_s": 3.02,
+     "atasco": false,
+     "total": 2.582,
+     "transcripcion": "So 1974 isn't covered, 2017 isn't covered.  We wrote a rule book for answering the phone and left out dialing."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.747,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.03,
+     "dur_s": 8.32,
+     "vocales_s": 3.37,
+     "atasco": false,
+     "total": 2.634,
+     "transcripcion": "So 1974 isn't covered, 2017 isn't covered, we wrote a rulebook for answering the phone  and left out dialing."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.747,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.72,
+     "dur_s": 9.12,
+     "vocales_s": 3.07,
+     "atasco": false,
+     "total": 2.772,
+     "transcripcion": "So 1974 isn't covered 2017 isn't covered we wrote a rulebook for answering the phone and left out dialing"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.747,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.67,
+     "dur_s": 8.32,
+     "vocales_s": 3.37,
+     "atasco": false,
+     "total": 2.762,
+     "transcripcion": "So 1974 isn't covered, 2017 isn't covered.  We wrote a rulebook for answering the phone and left out dialing."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.65,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 107,
+     "expr_st": 2.59,
+     "dur_s": 8.88,
+     "vocales_s": 3.15,
+     "atasco": false,
+     "total": 2.645,
+     "transcripcion": "so 1974 isn't covered.  2017 isn't covered.  We wrote a rule book for answering the phone and left out dialing."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "So",
+     "ini": 0.0,
+     "fin": 0.54,
+     "p": 0.717
+    },
+    {
+     "w": "1974",
+     "ini": 0.54,
+     "fin": 1.36,
+     "p": 0.89
+    },
+    {
+     "w": "isn't",
+     "ini": 1.36,
+     "fin": 2.14,
+     "p": 0.954
+    },
+    {
+     "w": "covered",
+     "ini": 2.14,
+     "fin": 2.38,
+     "p": 0.992
+    },
+    {
+     "w": "2017",
+     "ini": 2.38,
+     "fin": 3.64,
+     "p": 0.321
+    },
+    {
+     "w": "isn't",
+     "ini": 3.64,
+     "fin": 4.46,
+     "p": 0.968
+    },
+    {
+     "w": "covered",
+     "ini": 4.46,
+     "fin": 4.72,
+     "p": 0.997
+    },
+    {
+     "w": "we",
+     "ini": 4.72,
+     "fin": 5.56,
+     "p": 0.538
+    },
+    {
+     "w": "wrote",
+     "ini": 5.56,
+     "fin": 5.76,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 5.76,
+     "fin": 5.88,
+     "p": 0.999
+    },
+    {
+     "w": "rulebook",
+     "ini": 5.88,
+     "fin": 6.28,
+     "p": 0.79
+    },
+    {
+     "w": "for",
+     "ini": 6.28,
+     "fin": 6.48,
+     "p": 0.998
+    },
+    {
+     "w": "answering",
+     "ini": 6.48,
+     "fin": 6.76,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 6.76,
+     "fin": 6.96,
+     "p": 0.998
+    },
+    {
+     "w": "phone",
+     "ini": 6.96,
+     "fin": 7.26,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 7.26,
+     "fin": 7.74,
+     "p": 0.995
+    },
+    {
+     "w": "left",
+     "ini": 7.74,
+     "fin": 7.94,
+     "p": 0.998
+    },
+    {
+     "w": "out",
+     "ini": 7.94,
+     "fin": 8.12,
+     "p": 0.993
+    },
+    {
+     "w": "dialing",
+     "ini": 8.12,
+     "fin": 8.66,
+     "p": 0.967
+    }
+   ],
+   "frases": [
+    {
+     "id": "F06",
+     "texto": "So 1974 isn't covered. 2017 isn't covered. We wrote a rulebook for answering the phone, and left out dialling.",
+     "ini": 0.0,
+     "fin": 8.12
+    }
+   ],
+   "final_db": -99.4,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 21.43,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.873,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.98,
+ "media_expr_st": 2.885,
+ "media_f0_hz": 98.0
+}

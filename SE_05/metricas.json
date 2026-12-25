@@ -1,0 +1,604 @@
+{
+ "guion": "SE_05.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "S01_S01",
+   "texto": "If you like the kind of question that doesn't close neatly, subscribe to Obscurna. We leave the pen running.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.947,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 102,
+     "expr_st": 2.13,
+     "dur_s": 5.92,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "If you like the kind of question that doesn't close neatly, subscribe to Obskerna. We leave the pen running."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.947,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 1.84,
+     "dur_s": 6.32,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.795,
+     "transcripcion": "If you like the kind of question that doesn't close neatly subscribe to Obskerna. We leave the pen running"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.12,
+     "dur_s": 6.08,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "If you like the kind of question that doesn't close neatly, subscribe to Obskerna.  We leave the pen running."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.977,
+     "f0_hz": 99,
+     "expr_st": 2.36,
+     "dur_s": 6.16,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.953,
+     "transcripcion": "If you like the kind of question that doesn't close neatly, subscribe to Obscurna. We leave the pen running."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.947,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.47,
+     "dur_s": 5.52,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "If you like the kind of question that doesn't close neatly, subscribe to Obskerna. We leave the pen running."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.947,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 96,
+     "expr_st": 2.19,
+     "dur_s": 5.84,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "If you like the kind of question that doesn't close neatly, subscribe to Obskerna.  We leave the pen running."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "If",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.791
+    },
+    {
+     "w": "you",
+     "ini": 0.74,
+     "fin": 0.84,
+     "p": 0.997
+    },
+    {
+     "w": "like",
+     "ini": 0.84,
+     "fin": 1.04,
+     "p": 0.843
+    },
+    {
+     "w": "the",
+     "ini": 1.04,
+     "fin": 1.18,
+     "p": 0.991
+    },
+    {
+     "w": "kind",
+     "ini": 1.18,
+     "fin": 1.36,
+     "p": 0.995
+    },
+    {
+     "w": "of",
+     "ini": 1.36,
+     "fin": 1.44,
+     "p": 0.998
+    },
+    {
+     "w": "question",
+     "ini": 1.44,
+     "fin": 1.74,
+     "p": 0.993
+    },
+    {
+     "w": "that",
+     "ini": 1.74,
+     "fin": 1.96,
+     "p": 0.982
+    },
+    {
+     "w": "doesn't",
+     "ini": 1.96,
+     "fin": 2.24,
+     "p": 0.986
+    },
+    {
+     "w": "close",
+     "ini": 2.24,
+     "fin": 2.42,
+     "p": 0.997
+    },
+    {
+     "w": "neatly,",
+     "ini": 2.42,
+     "fin": 2.82,
+     "p": 0.998
+    },
+    {
+     "w": "subscribe",
+     "ini": 3.34,
+     "fin": 3.76,
+     "p": 0.974
+    },
+    {
+     "w": "to",
+     "ini": 3.76,
+     "fin": 4.02,
+     "p": 0.997
+    },
+    {
+     "w": "Obscurna.",
+     "ini": 4.02,
+     "fin": 4.48,
+     "p": 0.653
+    },
+    {
+     "w": "We",
+     "ini": 4.94,
+     "fin": 5.1,
+     "p": 0.991
+    },
+    {
+     "w": "leave",
+     "ini": 5.1,
+     "fin": 5.28,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 5.28,
+     "fin": 5.42,
+     "p": 0.997
+    },
+    {
+     "w": "pen",
+     "ini": 5.42,
+     "fin": 5.6,
+     "p": 0.988
+    },
+    {
+     "w": "running.",
+     "ini": 5.6,
+     "fin": 5.86,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "S01",
+     "texto": "If you like the kind of question that doesn't close neatly, subscribe to Obscurna. We leave the pen running.",
+     "ini": 0.0,
+     "fin": 5.86
+    }
+   ],
+   "final_db": -98.9,
+   "pico_db": -11.6
+  },
+  {
+   "id": "C01_C02",
+   "texto": "Seven years later, somebody did the opposite. They didn't wait for a call. They made one. November 1974. Puerto Rico. One of the most powerful radio transmitters ever built sends a drawing into space. A human figure. Our planet. And the telescope itself.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 2.43,
+     "dur_s": 19.28,
+     "vocales_s": 3.84,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "Seven years later, somebody did the opposite.  They didn't wait for a call.  They made one, November 1974, Puerto Rico,  one of the most powerful radio transmitters ever built,  sends a drawing into space,  a human figure, our planet, and the telescope itself."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.49,
+     "dur_s": 18.88,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 2.985,
+     "transcripcion": "Seven years later, somebody did the opposite.  They didn't wait for a call. They made one.  November 1974, Puerto Rico, one of the most powerful radio transmitters ever built,  sends a drawing into space, a human figure, our planet, and the telescope itself."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.34,
+     "dur_s": 17.2,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.949,
+     "transcripcion": "Seven years later, somebody did the opposite.  They didn't wait for a call.  They made one.  November 1974, Puerto Rico.  One of the most powerful radio transmitters ever built  sends a drawing into space, a human figure, our planet,  and the telescope itself."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 3.26,
+     "dur_s": 19.04,
+     "vocales_s": 3.89,
+     "atasco": false,
+     "total": 3.138,
+     "transcripcion": "Seven years later, somebody did the opposite.  They didn't wait for a call.  They made one.  November 1974, Puerto Rico.  One of the most powerful radio transmitters ever built  sends a drawing into space.  A human figure.  Our planet.  And the telescope itself."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.65,
+     "dur_s": 16.8,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 3.009,
+     "transcripcion": "Seven years later, somebody did the opposite.  They didn't wait for a call.  They made one, November 1974, Puerto Rico.  One of the most powerful radio transmitters ever built sends a drawing into space,  a human figure, our planet, and the telescope itself."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 90,
+     "expr_st": 2.84,
+     "dur_s": 18.32,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 3.05,
+     "transcripcion": "Seven years later, somebody did the opposite. They didn't wait for a call.  They made one, November 1974.  Puerto Rico, one of the most powerful radio transmitters ever built, sends a drawing into space,  a human figure, our planet, and the telescope itself."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Seven",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.8
+    },
+    {
+     "w": "years",
+     "ini": 0.68,
+     "fin": 0.92,
+     "p": 0.999
+    },
+    {
+     "w": "later,",
+     "ini": 0.92,
+     "fin": 1.3,
+     "p": 0.998
+    },
+    {
+     "w": "somebody",
+     "ini": 1.84,
+     "fin": 2.18,
+     "p": 0.988
+    },
+    {
+     "w": "did",
+     "ini": 2.18,
+     "fin": 2.4,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 2.4,
+     "fin": 2.5,
+     "p": 0.999
+    },
+    {
+     "w": "opposite.",
+     "ini": 2.5,
+     "fin": 2.84,
+     "p": 1.0
+    },
+    {
+     "w": "They",
+     "ini": 3.44,
+     "fin": 3.54,
+     "p": 0.996
+    },
+    {
+     "w": "didn't",
+     "ini": 3.54,
+     "fin": 3.76,
+     "p": 0.998
+    },
+    {
+     "w": "wait",
+     "ini": 3.76,
+     "fin": 3.94,
+     "p": 1.0
+    },
+    {
+     "w": "for",
+     "ini": 3.94,
+     "fin": 4.12,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 4.12,
+     "fin": 4.26,
+     "p": 0.999
+    },
+    {
+     "w": "call.",
+     "ini": 4.26,
+     "fin": 4.52,
+     "p": 0.999
+    },
+    {
+     "w": "They",
+     "ini": 5.16,
+     "fin": 5.26,
+     "p": 0.997
+    },
+    {
+     "w": "made",
+     "ini": 5.26,
+     "fin": 5.48,
+     "p": 0.999
+    },
+    {
+     "w": "one.",
+     "ini": 5.48,
+     "fin": 5.74,
+     "p": 0.999
+    },
+    {
+     "w": "November",
+     "ini": 6.46,
+     "fin": 6.72,
+     "p": 0.961
+    },
+    {
+     "w": "1974,",
+     "ini": 6.72,
+     "fin": 7.6,
+     "p": 0.646
+    },
+    {
+     "w": "Puerto",
+     "ini": 8.74,
+     "fin": 9.06,
+     "p": 0.997
+    },
+    {
+     "w": "Rico.",
+     "ini": 9.06,
+     "fin": 9.48,
+     "p": 0.992
+    },
+    {
+     "w": "One",
+     "ini": 10.3,
+     "fin": 10.46,
+     "p": 0.995
+    },
+    {
+     "w": "of",
+     "ini": 10.46,
+     "fin": 10.56,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 10.56,
+     "fin": 10.62,
+     "p": 0.999
+    },
+    {
+     "w": "most",
+     "ini": 10.62,
+     "fin": 10.76,
+     "p": 0.999
+    },
+    {
+     "w": "powerful",
+     "ini": 10.76,
+     "fin": 11.2,
+     "p": 0.998
+    },
+    {
+     "w": "radio",
+     "ini": 11.2,
+     "fin": 11.58,
+     "p": 0.994
+    },
+    {
+     "w": "transmitters",
+     "ini": 11.58,
+     "fin": 12.26,
+     "p": 0.986
+    },
+    {
+     "w": "ever",
+     "ini": 12.26,
+     "fin": 12.52,
+     "p": 0.995
+    },
+    {
+     "w": "built",
+     "ini": 12.52,
+     "fin": 12.86,
+     "p": 0.998
+    },
+    {
+     "w": "sends",
+     "ini": 12.86,
+     "fin": 13.44,
+     "p": 0.736
+    },
+    {
+     "w": "a",
+     "ini": 13.44,
+     "fin": 13.58,
+     "p": 0.998
+    },
+    {
+     "w": "drawing",
+     "ini": 13.58,
+     "fin": 13.88,
+     "p": 0.999
+    },
+    {
+     "w": "into",
+     "ini": 13.88,
+     "fin": 14.08,
+     "p": 0.994
+    },
+    {
+     "w": "space.",
+     "ini": 14.08,
+     "fin": 14.42,
+     "p": 0.998
+    },
+    {
+     "w": "A",
+     "ini": 15.1,
+     "fin": 15.18,
+     "p": 0.99
+    },
+    {
+     "w": "human",
+     "ini": 15.18,
+     "fin": 15.44,
+     "p": 0.998
+    },
+    {
+     "w": "figure.",
+     "ini": 15.44,
+     "fin": 15.8,
+     "p": 0.998
+    },
+    {
+     "w": "Our",
+     "ini": 16.62,
+     "fin": 16.74,
+     "p": 0.996
+    },
+    {
+     "w": "planet.",
+     "ini": 16.74,
+     "fin": 17.12,
+     "p": 0.993
+    },
+    {
+     "w": "And",
+     "ini": 17.66,
+     "fin": 17.94,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 17.94,
+     "fin": 18.04,
+     "p": 0.998
+    },
+    {
+     "w": "telescope",
+     "ini": 18.04,
+     "fin": 18.4,
+     "p": 0.993
+    },
+    {
+     "w": "itself.",
+     "ini": 18.4,
+     "fin": 18.74,
+     "p": 0.99
+    }
+   ],
+   "frases": [
+    {
+     "id": "C01",
+     "texto": "Seven years later, somebody did the opposite. They didn't wait for a call. They made one.",
+     "ini": 0.0,
+     "fin": 5.74
+    },
+    {
+     "id": "C02",
+     "texto": "November 1974. Puerto Rico. One of the most powerful radio transmitters ever built sends a drawing into space. A human figure. Our planet. And the telescope itself.",
+     "ini": 6.46,
+     "fin": 18.74
+    }
+   ],
+   "final_db": -37.7,
+   "pico_db": -10.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.6,
+  "duracion_s": 25.51,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.989,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 2.81,
+ "media_f0_hz": 96.5
+}

@@ -1,0 +1,658 @@
+{
+ "guion": "SE_08.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "C10_C10",
+   "texto": "It's fiction. There's no evidence the universe works like that. The trouble is, the only sure way to find out is to make a noise.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.87,
+     "dur_s": 7.2,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 3.051,
+     "transcripcion": "It's fiction, there's no evidence the universe works like that.  The trouble is, the only sure way to find out is to make a noise."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 108,
+     "expr_st": 3.23,
+     "dur_s": 7.28,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 3.125,
+     "transcripcion": "It's fiction there's no evidence the universe works like that the trouble is the only sure way to find out is to make a noise"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 90,
+     "expr_st": 2.67,
+     "dur_s": 7.44,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "It's fiction. There's no evidence the universe works like that. The trouble is the only sure way to find out is to make a noise"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.89,
+     "dur_s": 7.92,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 3.061,
+     "transcripcion": "It's fiction. There's no evidence the universe works like that.  The trouble is, the only sure way to find out is to make a noise."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 105,
+     "expr_st": 4.03,
+     "dur_s": 8.24,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 3.286,
+     "transcripcion": "It's fiction. There's no evidence the universe works like that.  The trouble is, the only sure way to find out is to make a noise."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.98,
+     "f0_hz": 100,
+     "expr_st": 2.63,
+     "dur_s": 8.32,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.007,
+     "transcripcion": "It's fiction. There's no evidence the universe works like that.  The trouble is, the only sure way to find out is to make a noise."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "It's",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.931
+    },
+    {
+     "w": "fiction.",
+     "ini": 0.6,
+     "fin": 0.94,
+     "p": 0.985
+    },
+    {
+     "w": "There's",
+     "ini": 1.86,
+     "fin": 2.02,
+     "p": 0.977
+    },
+    {
+     "w": "no",
+     "ini": 2.02,
+     "fin": 2.16,
+     "p": 0.999
+    },
+    {
+     "w": "evidence",
+     "ini": 2.16,
+     "fin": 2.58,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 2.58,
+     "fin": 2.8,
+     "p": 0.984
+    },
+    {
+     "w": "universe",
+     "ini": 2.8,
+     "fin": 3.02,
+     "p": 0.934
+    },
+    {
+     "w": "works",
+     "ini": 3.02,
+     "fin": 3.36,
+     "p": 0.999
+    },
+    {
+     "w": "like",
+     "ini": 3.36,
+     "fin": 3.62,
+     "p": 0.998
+    },
+    {
+     "w": "that.",
+     "ini": 3.62,
+     "fin": 3.86,
+     "p": 0.998
+    },
+    {
+     "w": "The",
+     "ini": 4.46,
+     "fin": 4.62,
+     "p": 0.995
+    },
+    {
+     "w": "trouble",
+     "ini": 4.62,
+     "fin": 4.92,
+     "p": 0.994
+    },
+    {
+     "w": "is,",
+     "ini": 4.92,
+     "fin": 5.22,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 5.64,
+     "fin": 5.76,
+     "p": 0.989
+    },
+    {
+     "w": "only",
+     "ini": 5.76,
+     "fin": 6.06,
+     "p": 0.999
+    },
+    {
+     "w": "sure",
+     "ini": 6.06,
+     "fin": 6.32,
+     "p": 0.987
+    },
+    {
+     "w": "way",
+     "ini": 6.32,
+     "fin": 6.5,
+     "p": 0.981
+    },
+    {
+     "w": "to",
+     "ini": 6.5,
+     "fin": 6.62,
+     "p": 0.996
+    },
+    {
+     "w": "find",
+     "ini": 6.62,
+     "fin": 6.9,
+     "p": 0.998
+    },
+    {
+     "w": "out",
+     "ini": 6.9,
+     "fin": 7.14,
+     "p": 0.997
+    },
+    {
+     "w": "is",
+     "ini": 7.14,
+     "fin": 7.36,
+     "p": 0.969
+    },
+    {
+     "w": "to",
+     "ini": 7.36,
+     "fin": 7.48,
+     "p": 0.997
+    },
+    {
+     "w": "make",
+     "ini": 7.48,
+     "fin": 7.64,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 7.64,
+     "fin": 7.76,
+     "p": 0.999
+    },
+    {
+     "w": "noise.",
+     "ini": 7.76,
+     "fin": 7.98,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "C10",
+     "texto": "It's fiction. There's no evidence the universe works like that. The trouble is, the only sure way to find out is to make a noise.",
+     "ini": 0.0,
+     "fin": 7.98
+    }
+   ],
+   "final_db": -21.7,
+   "pico_db": -12.2
+  },
+  {
+   "id": "C11_C12",
+   "texto": "And we keep making it. In October 2017, from the far north of Norway, another group sent a message to a star just twelve light years away. It's still travelling. It gets there around 2030. And if anyone answers straight away, we'll know in about 2042.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 1.84,
+     "dur_s": 16.0,
+     "vocales_s": 3.88,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "And we keep making it.  In October 2017, from the far north of Norway,  another group sent a message to a star just 12 light years away.  It's still traveling.  It gets there around 2030.  And if anyone answers straight away, we'll know in about 2042."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 1.9,
+     "dur_s": 16.4,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "And we keep making it.  In October 2017, from the far north of Norway,  another group sent a message to a star just 12 light years away.  It's still traveling.  It gets there around 2030.  And if anyone answers straight away, we'll know in about 2042."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 15.04,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 3.044,
+     "transcripcion": "And we keep making it. In October 2017, from the far north of Norway,  another group sent a message to a star just 12 light years away.  It's still traveling. It gets there around 2030.  And if anyone answers straight away, we'll know in about 2042."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 97,
+     "expr_st": 1.93,
+     "dur_s": 15.44,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "And we keep making it.  In October 2017, from the far north of Norway,  another group sent a message to a star just 12 light years away.  It's still traveling. It gets there around 2030.  And if anyone answers straight away, we'll know in about 2042."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 96,
+     "expr_st": 2.53,
+     "dur_s": 16.72,
+     "vocales_s": 3.71,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "And we keep making it.  In October 2017, from the far north of Norway,  another group sent a message to a star just 12 light years away.  It's still traveling.  It gets there around 2030.  And if anyone answers straight away, we'll know in about 2042."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 2.16,
+     "dur_s": 16.0,
+     "vocales_s": 3.88,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "And we keep making it.  In October 2017, from the far north of Norway,  another group sent a message to a star just 12 light years away.  It's still traveling. It gets there around 2030.  And if anyone answers straight away, we'll know in about 2042."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.26,
+     "p": 0.779
+    },
+    {
+     "w": "we",
+     "ini": 0.26,
+     "fin": 0.4,
+     "p": 0.993
+    },
+    {
+     "w": "keep",
+     "ini": 0.4,
+     "fin": 0.6,
+     "p": 0.998
+    },
+    {
+     "w": "making",
+     "ini": 0.6,
+     "fin": 0.9,
+     "p": 0.999
+    },
+    {
+     "w": "it.",
+     "ini": 0.9,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "In",
+     "ini": 1.68,
+     "fin": 1.8,
+     "p": 0.989
+    },
+    {
+     "w": "October",
+     "ini": 1.8,
+     "fin": 2.08,
+     "p": 0.985
+    },
+    {
+     "w": "2017,",
+     "ini": 2.08,
+     "fin": 2.82,
+     "p": 0.965
+    },
+    {
+     "w": "from",
+     "ini": 3.14,
+     "fin": 3.24,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 3.24,
+     "fin": 3.36,
+     "p": 0.987
+    },
+    {
+     "w": "far",
+     "ini": 3.36,
+     "fin": 3.62,
+     "p": 0.996
+    },
+    {
+     "w": "north",
+     "ini": 3.62,
+     "fin": 3.82,
+     "p": 0.926
+    },
+    {
+     "w": "of",
+     "ini": 3.82,
+     "fin": 4.0,
+     "p": 0.998
+    },
+    {
+     "w": "Norway,",
+     "ini": 4.0,
+     "fin": 4.32,
+     "p": 0.994
+    },
+    {
+     "w": "another",
+     "ini": 4.76,
+     "fin": 4.9,
+     "p": 0.989
+    },
+    {
+     "w": "group",
+     "ini": 4.9,
+     "fin": 5.24,
+     "p": 0.997
+    },
+    {
+     "w": "sent",
+     "ini": 5.24,
+     "fin": 5.48,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 5.48,
+     "fin": 5.6,
+     "p": 0.998
+    },
+    {
+     "w": "message",
+     "ini": 5.6,
+     "fin": 5.86,
+     "p": 0.999
+    },
+    {
+     "w": "to",
+     "ini": 5.86,
+     "fin": 6.1,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 6.1,
+     "fin": 6.22,
+     "p": 0.927
+    },
+    {
+     "w": "star",
+     "ini": 6.22,
+     "fin": 6.42,
+     "p": 0.986
+    },
+    {
+     "w": "just",
+     "ini": 6.42,
+     "fin": 6.66,
+     "p": 0.991
+    },
+    {
+     "w": "12",
+     "ini": 6.66,
+     "fin": 6.98,
+     "p": 0.881
+    },
+    {
+     "w": "light",
+     "ini": 6.98,
+     "fin": 7.2,
+     "p": 0.995
+    },
+    {
+     "w": "years",
+     "ini": 7.2,
+     "fin": 7.42,
+     "p": 0.567
+    },
+    {
+     "w": "away.",
+     "ini": 7.42,
+     "fin": 7.74,
+     "p": 0.998
+    },
+    {
+     "w": "It's",
+     "ini": 8.22,
+     "fin": 8.44,
+     "p": 0.972
+    },
+    {
+     "w": "still",
+     "ini": 8.44,
+     "fin": 8.62,
+     "p": 0.999
+    },
+    {
+     "w": "traveling.",
+     "ini": 8.62,
+     "fin": 9.02,
+     "p": 0.78
+    },
+    {
+     "w": "It",
+     "ini": 9.7,
+     "fin": 9.8,
+     "p": 0.994
+    },
+    {
+     "w": "gets",
+     "ini": 9.8,
+     "fin": 10.02,
+     "p": 0.985
+    },
+    {
+     "w": "there",
+     "ini": 10.02,
+     "fin": 10.2,
+     "p": 0.998
+    },
+    {
+     "w": "around",
+     "ini": 10.2,
+     "fin": 10.44,
+     "p": 0.996
+    },
+    {
+     "w": "2030.",
+     "ini": 10.44,
+     "fin": 10.88,
+     "p": 0.915
+    },
+    {
+     "w": "And",
+     "ini": 11.7,
+     "fin": 11.86,
+     "p": 0.979
+    },
+    {
+     "w": "if",
+     "ini": 11.86,
+     "fin": 11.96,
+     "p": 0.985
+    },
+    {
+     "w": "anyone",
+     "ini": 11.96,
+     "fin": 12.16,
+     "p": 0.991
+    },
+    {
+     "w": "answers",
+     "ini": 12.16,
+     "fin": 12.46,
+     "p": 0.985
+    },
+    {
+     "w": "straight",
+     "ini": 12.46,
+     "fin": 12.74,
+     "p": 0.994
+    },
+    {
+     "w": "away,",
+     "ini": 12.74,
+     "fin": 13.02,
+     "p": 0.826
+    },
+    {
+     "w": "we'll",
+     "ini": 13.22,
+     "fin": 13.36,
+     "p": 0.991
+    },
+    {
+     "w": "know",
+     "ini": 13.36,
+     "fin": 13.54,
+     "p": 0.998
+    },
+    {
+     "w": "in",
+     "ini": 13.54,
+     "fin": 13.72,
+     "p": 0.996
+    },
+    {
+     "w": "about",
+     "ini": 13.72,
+     "fin": 13.88,
+     "p": 0.997
+    },
+    {
+     "w": "2042.",
+     "ini": 13.88,
+     "fin": 14.56,
+     "p": 0.988
+    }
+   ],
+   "frases": [
+    {
+     "id": "C11",
+     "texto": "And we keep making it. In October 2017, from the far north of Norway, another group sent a message to a star just twelve light years away.",
+     "ini": 0.0,
+     "fin": 7.74
+    },
+    {
+     "id": "C12",
+     "texto": "It's still travelling. It gets there around 2030. And if anyone answers straight away, we'll know in about 2042.",
+     "ini": 8.22,
+     "fin": 14.56
+    }
+   ],
+   "final_db": -68.5,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 23.98,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.978,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.983,
+ "media_expr_st": 3.53,
+ "media_f0_hz": 102.0
+}

@@ -1,0 +1,688 @@
+{
+ "guion": "ST_1.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "T04_T05",
+   "texto": "First, they blamed us. A radar echo off the Moon. A satellite in a strange orbit. A metal building down the road. Nothing fitted. Because this thing didn't keep time with our clocks. It kept time with the stars.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 2.37,
+     "dur_s": 13.12,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "First, they blamed us. A radar echo off the moon, a satellite in a strange orbit, a metal  building down the road. Nothing fitted. Because this thing didn't keep time with our clocks,  it kept time with the stars."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 112,
+     "expr_st": 3.05,
+     "dur_s": 12.08,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 3.091,
+     "transcripcion": "First, they blamed us, a radar echo off the moon, a satellite in a strange orbit, a metal  building down the road.  Nothing fitted, because this thing didn't keep time with our clocks.  It kept time with the stars."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 100,
+     "expr_st": 3.24,
+     "dur_s": 12.96,
+     "vocales_s": 4.24,
+     "atasco": false,
+     "total": 3.133,
+     "transcripcion": "First they blamed us a radar echo off the moon a satellite in a strange orbit a metal building down the road  Nothing fitted because this thing didn't keep time with our clocks. It kept time with the stars"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 3.07,
+     "dur_s": 13.36,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 3.099,
+     "transcripcion": "First, they blamed us. A radar echo off the moon, a satellite in a strange orbit, a metal  building down the road, nothing fitted. Because this thing didn't keep time with our clocks.  It kept time with the stars."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.01,
+     "dur_s": 12.32,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 3.082,
+     "transcripcion": "First, they blamed us.  A radar echo off the moon, a satellite in a strange orbit,  a metal building down the road, nothing fitted.  Because this thing didn't keep time with our clocks,  it kept time with the stars."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.94,
+     "dur_s": 12.56,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 3.075,
+     "transcripcion": "First they blamed us, a radar echo off the moon, a satellite in a strange orbit,  a metal building down the road, nothing fitted.  Because this thing didn't keep time with our clocks, it kept time with the stars."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "First",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.935
+    },
+    {
+     "w": "they",
+     "ini": 0.52,
+     "fin": 1.22,
+     "p": 0.195
+    },
+    {
+     "w": "blamed",
+     "ini": 1.22,
+     "fin": 1.54,
+     "p": 0.992
+    },
+    {
+     "w": "us",
+     "ini": 1.54,
+     "fin": 1.82,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 1.82,
+     "fin": 2.2,
+     "p": 0.379
+    },
+    {
+     "w": "radar",
+     "ini": 2.2,
+     "fin": 2.5,
+     "p": 0.995
+    },
+    {
+     "w": "echo",
+     "ini": 2.5,
+     "fin": 2.86,
+     "p": 0.901
+    },
+    {
+     "w": "off",
+     "ini": 2.86,
+     "fin": 3.14,
+     "p": 0.982
+    },
+    {
+     "w": "the",
+     "ini": 3.14,
+     "fin": 3.28,
+     "p": 0.996
+    },
+    {
+     "w": "moon",
+     "ini": 3.28,
+     "fin": 3.52,
+     "p": 0.899
+    },
+    {
+     "w": "a",
+     "ini": 3.52,
+     "fin": 4.04,
+     "p": 0.877
+    },
+    {
+     "w": "satellite",
+     "ini": 4.04,
+     "fin": 4.46,
+     "p": 0.983
+    },
+    {
+     "w": "in",
+     "ini": 4.46,
+     "fin": 4.7,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.7,
+     "fin": 4.8,
+     "p": 0.998
+    },
+    {
+     "w": "strange",
+     "ini": 4.8,
+     "fin": 5.14,
+     "p": 0.998
+    },
+    {
+     "w": "orbit",
+     "ini": 5.14,
+     "fin": 5.52,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 5.52,
+     "fin": 5.94,
+     "p": 0.92
+    },
+    {
+     "w": "metal",
+     "ini": 5.94,
+     "fin": 6.18,
+     "p": 0.98
+    },
+    {
+     "w": "building",
+     "ini": 6.18,
+     "fin": 6.5,
+     "p": 0.989
+    },
+    {
+     "w": "down",
+     "ini": 6.5,
+     "fin": 6.74,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 6.74,
+     "fin": 6.88,
+     "p": 0.999
+    },
+    {
+     "w": "road",
+     "ini": 6.88,
+     "fin": 7.2,
+     "p": 0.986
+    },
+    {
+     "w": "Nothing",
+     "ini": 7.2,
+     "fin": 8.02,
+     "p": 0.807
+    },
+    {
+     "w": "fitted",
+     "ini": 8.02,
+     "fin": 8.4,
+     "p": 0.97
+    },
+    {
+     "w": "because",
+     "ini": 8.4,
+     "fin": 9.24,
+     "p": 0.944
+    },
+    {
+     "w": "this",
+     "ini": 9.24,
+     "fin": 9.46,
+     "p": 0.999
+    },
+    {
+     "w": "thing",
+     "ini": 9.46,
+     "fin": 9.64,
+     "p": 0.998
+    },
+    {
+     "w": "didn't",
+     "ini": 9.64,
+     "fin": 9.92,
+     "p": 0.998
+    },
+    {
+     "w": "keep",
+     "ini": 9.92,
+     "fin": 10.02,
+     "p": 0.998
+    },
+    {
+     "w": "time",
+     "ini": 10.02,
+     "fin": 10.34,
+     "p": 0.999
+    },
+    {
+     "w": "with",
+     "ini": 10.34,
+     "fin": 10.5,
+     "p": 0.997
+    },
+    {
+     "w": "our",
+     "ini": 10.5,
+     "fin": 10.62,
+     "p": 0.999
+    },
+    {
+     "w": "clocks.",
+     "ini": 10.62,
+     "fin": 11.0,
+     "p": 0.997
+    },
+    {
+     "w": "It",
+     "ini": 11.1,
+     "fin": 11.52,
+     "p": 0.998
+    },
+    {
+     "w": "kept",
+     "ini": 11.52,
+     "fin": 11.7,
+     "p": 0.999
+    },
+    {
+     "w": "time",
+     "ini": 11.7,
+     "fin": 11.98,
+     "p": 0.997
+    },
+    {
+     "w": "with",
+     "ini": 11.98,
+     "fin": 12.14,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 12.14,
+     "fin": 12.26,
+     "p": 0.999
+    },
+    {
+     "w": "stars",
+     "ini": 12.26,
+     "fin": 12.48,
+     "p": 0.88
+    }
+   ],
+   "frases": [
+    {
+     "id": "T04",
+     "texto": "First, they blamed us. A radar echo off the Moon. A satellite in a strange orbit. A metal building down the road. Nothing fitted.",
+     "ini": 0.0,
+     "fin": 8.4
+    },
+    {
+     "id": "T05",
+     "texto": "Because this thing didn't keep time with our clocks. It kept time with the stars.",
+     "ini": 8.4,
+     "fin": 12.48
+    }
+   ],
+   "final_db": -60.8,
+   "pico_db": -13.1
+  },
+  {
+   "id": "T06_T07",
+   "texto": "So, half as a joke, they gave it a name. L. G. M. Little Green Men. And then somebody asked the question that nobody in the room could answer. If this is real, who do you tell first?",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.921,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.34,
+     "dur_s": 11.12,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "So, half as a joke, they gave it a name, LGM Little Green Men.  And then somebody asked the question that nobody in the room could answer.  If this is real, who do you tell first?"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.921,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.85,
+     "dur_s": 10.24,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 3.169,
+     "transcripcion": "So, half as a joke they gave it a name, LGM Little Green Men.  And then somebody asked the question that nobody in the room could answer.  If this is real, who do you tell first?"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.921,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 91,
+     "expr_st": 2.42,
+     "dur_s": 10.48,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "So, half as a joke they gave it a name,  LGM Little Green Men,  and then somebody asked the question that nobody in the room could answer.  If this is real, who do you tell first?"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.921,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.75,
+     "dur_s": 11.04,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "So, half as a joke, they gave it a name.  LGM Little Green Men.  And then somebody asked the question that nobody in the room could answer.  If this is real, who do you tell first?"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.921,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.91,
+     "dur_s": 10.16,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "So, half as a joke they gave it a name, LGM Little Green Men, and then somebody asked  the question that nobody in the room could answer.  If this is real, who do you tell first?"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.921,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.49,
+     "dur_s": 10.16,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "So, half as a joke, they gave it a name.  LGM Little Green Men.  And then somebody asked the question that nobody in the room could answer.  If this is real, who do you tell first?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "So,",
+     "ini": 0.0,
+     "fin": 0.5,
+     "p": 0.891
+    },
+    {
+     "w": "half",
+     "ini": 0.76,
+     "fin": 0.96,
+     "p": 0.982
+    },
+    {
+     "w": "as",
+     "ini": 0.96,
+     "fin": 1.12,
+     "p": 0.703
+    },
+    {
+     "w": "a",
+     "ini": 1.12,
+     "fin": 1.18,
+     "p": 0.997
+    },
+    {
+     "w": "joke",
+     "ini": 1.18,
+     "fin": 1.44,
+     "p": 0.998
+    },
+    {
+     "w": "they",
+     "ini": 1.44,
+     "fin": 1.58,
+     "p": 0.514
+    },
+    {
+     "w": "gave",
+     "ini": 1.58,
+     "fin": 1.76,
+     "p": 0.989
+    },
+    {
+     "w": "it",
+     "ini": 1.76,
+     "fin": 1.84,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 1.84,
+     "fin": 1.92,
+     "p": 0.993
+    },
+    {
+     "w": "name,",
+     "ini": 1.92,
+     "fin": 2.18,
+     "p": 0.999
+    },
+    {
+     "w": "LGM",
+     "ini": 2.54,
+     "fin": 3.0,
+     "p": 0.652
+    },
+    {
+     "w": "Little",
+     "ini": 3.0,
+     "fin": 3.38,
+     "p": 0.313
+    },
+    {
+     "w": "Green",
+     "ini": 3.38,
+     "fin": 3.6,
+     "p": 0.931
+    },
+    {
+     "w": "Men.",
+     "ini": 3.6,
+     "fin": 3.86,
+     "p": 0.975
+    },
+    {
+     "w": "And",
+     "ini": 4.74,
+     "fin": 4.94,
+     "p": 0.958
+    },
+    {
+     "w": "then",
+     "ini": 4.94,
+     "fin": 5.08,
+     "p": 0.993
+    },
+    {
+     "w": "somebody",
+     "ini": 5.08,
+     "fin": 5.42,
+     "p": 0.869
+    },
+    {
+     "w": "asked",
+     "ini": 5.42,
+     "fin": 5.74,
+     "p": 0.983
+    },
+    {
+     "w": "the",
+     "ini": 5.74,
+     "fin": 5.88,
+     "p": 0.94
+    },
+    {
+     "w": "question",
+     "ini": 5.88,
+     "fin": 6.18,
+     "p": 0.998
+    },
+    {
+     "w": "that",
+     "ini": 6.18,
+     "fin": 6.36,
+     "p": 0.974
+    },
+    {
+     "w": "nobody",
+     "ini": 6.36,
+     "fin": 6.64,
+     "p": 0.995
+    },
+    {
+     "w": "in",
+     "ini": 6.64,
+     "fin": 6.82,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 6.82,
+     "fin": 6.9,
+     "p": 0.997
+    },
+    {
+     "w": "room",
+     "ini": 6.9,
+     "fin": 7.08,
+     "p": 0.998
+    },
+    {
+     "w": "could",
+     "ini": 7.08,
+     "fin": 7.22,
+     "p": 0.996
+    },
+    {
+     "w": "answer.",
+     "ini": 7.22,
+     "fin": 7.5,
+     "p": 0.999
+    },
+    {
+     "w": "If",
+     "ini": 8.18,
+     "fin": 8.3,
+     "p": 0.829
+    },
+    {
+     "w": "this",
+     "ini": 8.3,
+     "fin": 8.46,
+     "p": 0.998
+    },
+    {
+     "w": "is",
+     "ini": 8.46,
+     "fin": 8.58,
+     "p": 0.996
+    },
+    {
+     "w": "real,",
+     "ini": 8.58,
+     "fin": 8.86,
+     "p": 0.996
+    },
+    {
+     "w": "who",
+     "ini": 9.3,
+     "fin": 9.42,
+     "p": 0.994
+    },
+    {
+     "w": "do",
+     "ini": 9.42,
+     "fin": 9.48,
+     "p": 0.988
+    },
+    {
+     "w": "you",
+     "ini": 9.48,
+     "fin": 9.6,
+     "p": 0.987
+    },
+    {
+     "w": "tell",
+     "ini": 9.6,
+     "fin": 9.72,
+     "p": 0.998
+    },
+    {
+     "w": "first?",
+     "ini": 9.72,
+     "fin": 10.0,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "T06",
+     "texto": "So, half as a joke, they gave it a name. LGM. Little Green Men.",
+     "ini": 0.0,
+     "fin": 3.86
+    },
+    {
+     "id": "T07",
+     "texto": "And then somebody asked the question that nobody in the room could answer. If this is real, who do you tell first?",
+     "ini": 4.74,
+     "fin": 10.0
+    }
+   ],
+   "final_db": -25.3,
+   "pico_db": -11.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.8,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 24.06,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.961,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.545,
+ "media_f0_hz": 98.0
+}

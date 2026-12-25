@@ -1,0 +1,652 @@
+{
+ "guion": "SE_20.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "J01_J02",
+   "texto": "So let's go back to that night in 2019, and change one thing. This time, it's real. What comes next is imagined. But almost every step of it has already happened once.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.974,
+     "f0_hz": 95,
+     "expr_st": 2.69,
+     "dur_s": 10.88,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "So let's go back to that night in 2019 and change one thing.  This time, it's real.  What comes next is imagined,  but almost every step of it has already happened once."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 3.24,
+     "dur_s": 10.72,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 3.131,
+     "transcripcion": "So, let's go back to that night in 2019 and change one thing.  This time, it's real.  What comes next is imagined, but almost every step of it has already happened once."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 94,
+     "expr_st": 2.25,
+     "dur_s": 11.6,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "So, let's go back to that night in 2019 and change one thing.  This time it's real, what comes next is imagined.  But almost every step of it has already happened once."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 3.27,
+     "dur_s": 12.0,
+     "vocales_s": 3.83,
+     "atasco": false,
+     "total": 3.135,
+     "transcripcion": "So, let's go back to that night in 2019 and change one thing.  This time, it's real.  What comes next is imagined.  But almost every step of it has already happened once."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 1.94,
+     "dur_s": 10.08,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "So let's go back to that night in 2019 and change one thing.  This time it's real. What comes next is imagined,  but almost every step of it has already happened once."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.56,
+     "dur_s": 10.72,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 3.197,
+     "transcripcion": "So, let's go back to that night in 2019 and change one thing.  This time, it's real.  What comes next is imagined, but almost every step of it has already happened once."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "So,",
+     "ini": 0.0,
+     "fin": 0.44,
+     "p": 0.886
+    },
+    {
+     "w": "let's",
+     "ini": 0.5,
+     "fin": 0.68,
+     "p": 0.98
+    },
+    {
+     "w": "go",
+     "ini": 0.68,
+     "fin": 0.78,
+     "p": 0.994
+    },
+    {
+     "w": "back",
+     "ini": 0.78,
+     "fin": 0.98,
+     "p": 0.997
+    },
+    {
+     "w": "to",
+     "ini": 0.98,
+     "fin": 1.14,
+     "p": 0.994
+    },
+    {
+     "w": "that",
+     "ini": 1.14,
+     "fin": 1.3,
+     "p": 0.991
+    },
+    {
+     "w": "night",
+     "ini": 1.3,
+     "fin": 1.56,
+     "p": 0.99
+    },
+    {
+     "w": "in",
+     "ini": 1.56,
+     "fin": 1.72,
+     "p": 0.955
+    },
+    {
+     "w": "2019",
+     "ini": 1.72,
+     "fin": 2.5,
+     "p": 0.987
+    },
+    {
+     "w": "and",
+     "ini": 2.5,
+     "fin": 3.24,
+     "p": 0.702
+    },
+    {
+     "w": "change",
+     "ini": 3.24,
+     "fin": 3.5,
+     "p": 0.996
+    },
+    {
+     "w": "one",
+     "ini": 3.5,
+     "fin": 3.76,
+     "p": 0.995
+    },
+    {
+     "w": "thing.",
+     "ini": 3.76,
+     "fin": 4.0,
+     "p": 0.998
+    },
+    {
+     "w": "This",
+     "ini": 4.56,
+     "fin": 4.68,
+     "p": 0.99
+    },
+    {
+     "w": "time,",
+     "ini": 4.68,
+     "fin": 4.98,
+     "p": 0.999
+    },
+    {
+     "w": "it's",
+     "ini": 5.4,
+     "fin": 5.58,
+     "p": 0.982
+    },
+    {
+     "w": "real.",
+     "ini": 5.58,
+     "fin": 5.8,
+     "p": 0.949
+    },
+    {
+     "w": "What",
+     "ini": 6.58,
+     "fin": 6.74,
+     "p": 0.993
+    },
+    {
+     "w": "comes",
+     "ini": 6.74,
+     "fin": 6.96,
+     "p": 0.992
+    },
+    {
+     "w": "next",
+     "ini": 6.96,
+     "fin": 7.24,
+     "p": 0.998
+    },
+    {
+     "w": "is",
+     "ini": 7.24,
+     "fin": 7.42,
+     "p": 0.975
+    },
+    {
+     "w": "imagined,",
+     "ini": 7.42,
+     "fin": 7.8,
+     "p": 0.989
+    },
+    {
+     "w": "but",
+     "ini": 8.26,
+     "fin": 8.4,
+     "p": 0.997
+    },
+    {
+     "w": "almost",
+     "ini": 8.4,
+     "fin": 8.68,
+     "p": 0.994
+    },
+    {
+     "w": "every",
+     "ini": 8.68,
+     "fin": 8.94,
+     "p": 0.995
+    },
+    {
+     "w": "step",
+     "ini": 8.94,
+     "fin": 9.2,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 9.2,
+     "fin": 9.32,
+     "p": 0.995
+    },
+    {
+     "w": "it",
+     "ini": 9.32,
+     "fin": 9.42,
+     "p": 0.997
+    },
+    {
+     "w": "has",
+     "ini": 9.42,
+     "fin": 9.56,
+     "p": 0.99
+    },
+    {
+     "w": "already",
+     "ini": 9.56,
+     "fin": 9.86,
+     "p": 0.994
+    },
+    {
+     "w": "happened",
+     "ini": 9.86,
+     "fin": 10.12,
+     "p": 0.996
+    },
+    {
+     "w": "once.",
+     "ini": 10.12,
+     "fin": 10.48,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "J01",
+     "texto": "So let's go back to that night in 2019, and change one thing. This time, it's real.",
+     "ini": 0.0,
+     "fin": 5.8
+    },
+    {
+     "id": "J02",
+     "texto": "What comes next is imagined. But almost every step of it has already happened once.",
+     "ini": 6.58,
+     "fin": 10.48
+    }
+   ],
+   "final_db": -35.2,
+   "pico_db": -10.6
+  },
+  {
+   "id": "J03_J04",
+   "texto": "The first days, nobody believes it. They look for the satellite, the loose cable, the microwave. And somebody in the room asks who you tell first. Just like Cambridge. The first weeks, it leaks. Just like 2020.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 98,
+     "expr_st": 2.14,
+     "dur_s": 13.68,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "The first days, nobody believes it.  They look for the satellite, the loose cable, the microwave,  and somebody in the room asks who you tell first, just like Cambridge.  The first weeks, it leaks, just like 2020."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 95,
+     "expr_st": 2.45,
+     "dur_s": 14.4,
+     "vocales_s": 3.82,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "The first days, nobody believes it.  They look for the satellite, the loose cable, the microwave,  and somebody in the room asks who you tell first, just like Cambridge.  The first weeks, it leaks, just like 2020."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 1.73,
+     "dur_s": 14.0,
+     "vocales_s": 3.93,
+     "atasco": false,
+     "total": 2.829,
+     "transcripcion": "The first days, nobody believes it. They look for the satellite, the loose cable, the microwave,  and somebody in the room asks who you tell first, just like Cambridge.  The first weeks, it leaks, just like 2020."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.34,
+     "dur_s": 12.8,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.948,
+     "transcripcion": "The first days, nobody believes it. They look for the satellite, the loose cable,  the microwave, and somebody in the room asks who you tell first.  Just like Cambridge, the first weeks, it leaks, just like 2020."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.39,
+     "dur_s": 12.48,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "The first days nobody believes it they look for the satellite the loose cable the microwave and somebody in the room asks  Who you tell first just like Cambridge the first weeks it leaks just like 2020"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 92,
+     "expr_st": 1.82,
+     "dur_s": 13.36,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "The first days nobody believes it. They look for the satellite,  the loose cable, the microwave, and somebody in the room asks who you tell first,  just like Cambridge. The first weeks it leaks, just like 2020."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.22,
+     "p": 0.872
+    },
+    {
+     "w": "first",
+     "ini": 0.22,
+     "fin": 0.48,
+     "p": 0.995
+    },
+    {
+     "w": "days,",
+     "ini": 0.48,
+     "fin": 0.84,
+     "p": 0.987
+    },
+    {
+     "w": "nobody",
+     "ini": 0.92,
+     "fin": 1.18,
+     "p": 0.992
+    },
+    {
+     "w": "believes",
+     "ini": 1.18,
+     "fin": 1.58,
+     "p": 0.995
+    },
+    {
+     "w": "it.",
+     "ini": 1.58,
+     "fin": 1.82,
+     "p": 0.998
+    },
+    {
+     "w": "They",
+     "ini": 2.42,
+     "fin": 2.54,
+     "p": 0.991
+    },
+    {
+     "w": "look",
+     "ini": 2.54,
+     "fin": 2.7,
+     "p": 0.998
+    },
+    {
+     "w": "for",
+     "ini": 2.7,
+     "fin": 2.84,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 2.84,
+     "fin": 2.94,
+     "p": 0.995
+    },
+    {
+     "w": "satellite,",
+     "ini": 2.94,
+     "fin": 3.36,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 3.96,
+     "fin": 4.04,
+     "p": 0.995
+    },
+    {
+     "w": "loose",
+     "ini": 4.04,
+     "fin": 4.3,
+     "p": 0.968
+    },
+    {
+     "w": "cable,",
+     "ini": 4.3,
+     "fin": 4.64,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 5.3,
+     "fin": 5.4,
+     "p": 0.997
+    },
+    {
+     "w": "microwave,",
+     "ini": 5.4,
+     "fin": 5.84,
+     "p": 0.972
+    },
+    {
+     "w": "and",
+     "ini": 6.54,
+     "fin": 6.84,
+     "p": 0.986
+    },
+    {
+     "w": "somebody",
+     "ini": 6.84,
+     "fin": 7.18,
+     "p": 0.994
+    },
+    {
+     "w": "in",
+     "ini": 7.18,
+     "fin": 7.28,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 7.28,
+     "fin": 7.36,
+     "p": 0.998
+    },
+    {
+     "w": "room",
+     "ini": 7.36,
+     "fin": 7.54,
+     "p": 0.999
+    },
+    {
+     "w": "asks",
+     "ini": 7.54,
+     "fin": 7.92,
+     "p": 0.988
+    },
+    {
+     "w": "who",
+     "ini": 7.92,
+     "fin": 8.18,
+     "p": 0.986
+    },
+    {
+     "w": "you",
+     "ini": 8.18,
+     "fin": 8.3,
+     "p": 0.998
+    },
+    {
+     "w": "tell",
+     "ini": 8.3,
+     "fin": 8.46,
+     "p": 0.998
+    },
+    {
+     "w": "first,",
+     "ini": 8.46,
+     "fin": 8.86,
+     "p": 0.996
+    },
+    {
+     "w": "just",
+     "ini": 9.28,
+     "fin": 9.5,
+     "p": 0.986
+    },
+    {
+     "w": "like",
+     "ini": 9.5,
+     "fin": 9.72,
+     "p": 0.998
+    },
+    {
+     "w": "Cambridge.",
+     "ini": 9.72,
+     "fin": 10.08,
+     "p": 0.997
+    },
+    {
+     "w": "The",
+     "ini": 10.88,
+     "fin": 11.04,
+     "p": 0.994
+    },
+    {
+     "w": "first",
+     "ini": 11.04,
+     "fin": 11.28,
+     "p": 0.999
+    },
+    {
+     "w": "weeks,",
+     "ini": 11.28,
+     "fin": 11.6,
+     "p": 0.984
+    },
+    {
+     "w": "it",
+     "ini": 12.0,
+     "fin": 12.18,
+     "p": 0.998
+    },
+    {
+     "w": "leaks,",
+     "ini": 12.18,
+     "fin": 12.44,
+     "p": 0.991
+    },
+    {
+     "w": "just",
+     "ini": 13.02,
+     "fin": 13.32,
+     "p": 0.998
+    },
+    {
+     "w": "like",
+     "ini": 13.32,
+     "fin": 13.54,
+     "p": 0.999
+    },
+    {
+     "w": "2020.",
+     "ini": 13.54,
+     "fin": 13.9,
+     "p": 0.973
+    }
+   ],
+   "frases": [
+    {
+     "id": "J03",
+     "texto": "The first days, nobody believes it. They look for the satellite, the loose cable, the microwave. And somebody in the room asks who you tell first. Just like Cambridge.",
+     "ini": 0.0,
+     "fin": 10.08
+    },
+    {
+     "id": "J04",
+     "texto": "The first weeks, it leaks. Just like 2020.",
+     "ini": 10.88,
+     "fin": 13.9
+    }
+   ],
+   "final_db": -68.3,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 25.96,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.005,
+ "media_f0_hz": 97.5
+}

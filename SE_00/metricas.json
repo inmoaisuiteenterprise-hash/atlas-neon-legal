@@ -1,0 +1,742 @@
+{
+ "guion": "SE_00.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "A01_A03",
+   "texto": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the Sun. And something was there. A single, thin tone. The kind of sound that nothing in nature is known to make.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 91,
+     "expr_st": 2.27,
+     "dur_s": 12.96,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the sun.  And something was there. A single, thin tone.  The kind of sound that nothing in nature is known to make."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.976,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.976,
+     "f0_hz": 94,
+     "expr_st": 3.25,
+     "dur_s": 13.04,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 3.109,
+     "transcripcion": "On the night of April 29, 2019, a radio telescope in Australia was pointed at the nearest star to the sun, and something was there.  A single, thin tone, the kind of sound that nothing in nature is known to make."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 93,
+     "expr_st": 2.16,
+     "dur_s": 13.84,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the sun.  And something was there. A single, thin tone. The kind of sound that nothing in nature is known to make."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 93,
+     "expr_st": 1.75,
+     "dur_s": 13.52,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the sun.  And something was there. A single, thin tone. The kind of sound that nothing in nature is known to make."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 91,
+     "expr_st": 1.96,
+     "dur_s": 13.68,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the sun,  and something was there, a single, thin tone, the kind of sound that nothing in nature is known to make."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 89,
+     "expr_st": 2.43,
+     "dur_s": 13.28,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.967,
+     "transcripcion": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the sun, and something was there, a single, thin tone, the kind of sound that nothing in nature is known to make."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "On",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.942
+    },
+    {
+     "w": "the",
+     "ini": 0.42,
+     "fin": 0.52,
+     "p": 0.996
+    },
+    {
+     "w": "night",
+     "ini": 0.52,
+     "fin": 0.68,
+     "p": 0.994
+    },
+    {
+     "w": "of",
+     "ini": 0.68,
+     "fin": 0.82,
+     "p": 0.998
+    },
+    {
+     "w": "April",
+     "ini": 0.82,
+     "fin": 1.0,
+     "p": 0.987
+    },
+    {
+     "w": "29,",
+     "ini": 1.0,
+     "fin": 1.52,
+     "p": 0.986
+    },
+    {
+     "w": "2019,",
+     "ini": 1.7,
+     "fin": 2.52,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 3.06,
+     "fin": 3.14,
+     "p": 0.989
+    },
+    {
+     "w": "radio",
+     "ini": 3.14,
+     "fin": 3.42,
+     "p": 0.994
+    },
+    {
+     "w": "telescope",
+     "ini": 3.42,
+     "fin": 3.88,
+     "p": 0.991
+    },
+    {
+     "w": "in",
+     "ini": 3.88,
+     "fin": 4.08,
+     "p": 0.997
+    },
+    {
+     "w": "Australia",
+     "ini": 4.08,
+     "fin": 4.48,
+     "p": 0.998
+    },
+    {
+     "w": "was",
+     "ini": 4.48,
+     "fin": 4.76,
+     "p": 0.993
+    },
+    {
+     "w": "pointed",
+     "ini": 4.76,
+     "fin": 5.06,
+     "p": 0.995
+    },
+    {
+     "w": "at",
+     "ini": 5.06,
+     "fin": 5.24,
+     "p": 0.992
+    },
+    {
+     "w": "the",
+     "ini": 5.24,
+     "fin": 5.34,
+     "p": 0.998
+    },
+    {
+     "w": "nearest",
+     "ini": 5.34,
+     "fin": 5.56,
+     "p": 0.992
+    },
+    {
+     "w": "star",
+     "ini": 5.56,
+     "fin": 5.88,
+     "p": 0.955
+    },
+    {
+     "w": "to",
+     "ini": 5.88,
+     "fin": 6.04,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 6.04,
+     "fin": 6.12,
+     "p": 0.998
+    },
+    {
+     "w": "sun,",
+     "ini": 6.12,
+     "fin": 6.42,
+     "p": 0.766
+    },
+    {
+     "w": "and",
+     "ini": 6.7,
+     "fin": 7.12,
+     "p": 0.981
+    },
+    {
+     "w": "something",
+     "ini": 7.12,
+     "fin": 7.42,
+     "p": 0.996
+    },
+    {
+     "w": "was",
+     "ini": 7.42,
+     "fin": 7.66,
+     "p": 0.999
+    },
+    {
+     "w": "there.",
+     "ini": 7.66,
+     "fin": 7.88,
+     "p": 0.999
+    },
+    {
+     "w": "A",
+     "ini": 8.62,
+     "fin": 8.72,
+     "p": 0.987
+    },
+    {
+     "w": "single,",
+     "ini": 8.72,
+     "fin": 9.08,
+     "p": 0.998
+    },
+    {
+     "w": "thin",
+     "ini": 9.18,
+     "fin": 9.46,
+     "p": 0.999
+    },
+    {
+     "w": "tone,",
+     "ini": 9.46,
+     "fin": 9.82,
+     "p": 0.987
+    },
+    {
+     "w": "the",
+     "ini": 10.38,
+     "fin": 10.48,
+     "p": 0.991
+    },
+    {
+     "w": "kind",
+     "ini": 10.48,
+     "fin": 10.68,
+     "p": 0.996
+    },
+    {
+     "w": "of",
+     "ini": 10.68,
+     "fin": 10.8,
+     "p": 0.996
+    },
+    {
+     "w": "sound",
+     "ini": 10.8,
+     "fin": 11.08,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 11.08,
+     "fin": 11.24,
+     "p": 0.992
+    },
+    {
+     "w": "nothing",
+     "ini": 11.24,
+     "fin": 11.48,
+     "p": 0.995
+    },
+    {
+     "w": "in",
+     "ini": 11.48,
+     "fin": 11.66,
+     "p": 0.983
+    },
+    {
+     "w": "nature",
+     "ini": 11.66,
+     "fin": 11.9,
+     "p": 0.994
+    },
+    {
+     "w": "is",
+     "ini": 11.9,
+     "fin": 12.08,
+     "p": 0.998
+    },
+    {
+     "w": "known",
+     "ini": 12.08,
+     "fin": 12.22,
+     "p": 0.997
+    },
+    {
+     "w": "to",
+     "ini": 12.22,
+     "fin": 12.4,
+     "p": 0.999
+    },
+    {
+     "w": "make.",
+     "ini": 12.4,
+     "fin": 12.64,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "A01",
+     "texto": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the Sun.",
+     "ini": 0.0,
+     "fin": 6.42
+    },
+    {
+     "id": "A02",
+     "texto": "And something was there.",
+     "ini": 6.7,
+     "fin": 7.88
+    },
+    {
+     "id": "A03",
+     "texto": "A single, thin tone. The kind of sound that nothing in nature is known to make.",
+     "ini": 8.62,
+     "fin": 12.64
+    }
+   ],
+   "final_db": -39.1,
+   "pico_db": -11.5
+  },
+  {
+   "id": "A04_A05",
+   "texto": "When the dish looked at the star, the tone was there. When it looked away, the tone was gone. And that went on for five hours. Nobody noticed. The recording went into a computer, and stayed there for more than a year.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.51,
+     "dur_s": 11.76,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.984,
+     "transcripcion": "When the dish looked at the star the tone was there when it looked away the tone was gone  And that went on for five hours. Nobody noticed the recording went into a computer and stayed there for more than a year"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 2.08,
+     "dur_s": 11.04,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "When the dish looked at the star the tone was there. When it looked away the tone was gone and that went on for five hours  Nobody noticed the recording went into a computer and stayed there for more than a year"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 96,
+     "expr_st": 2.55,
+     "dur_s": 13.76,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "When the dish looked at the star, the tone was there.  When it looked away, the tone was gone.  And that went on for five hours nobody noticed.  The recording went into a computer and stayed there for more than a year."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 87,
+     "expr_st": 3.28,
+     "dur_s": 12.16,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 3.137,
+     "transcripcion": "When the dish looked at the star, the tone was there.  When it looked away, the tone was gone.  And that went on for five hours. Nobody noticed.  The recording went into a computer and stayed there for more than a year."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 94,
+     "expr_st": 2.17,
+     "dur_s": 11.92,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "When the dish looked at the star, the tone was there.  When it looked away, the tone was gone, and that went on for five hours.  Nobody noticed.  The recording went into a computer and stayed there for more than a year."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 95,
+     "expr_st": 2.79,
+     "dur_s": 13.92,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 3.044,
+     "transcripcion": "When the dish looked at the star, the tone was there.  When it looked away, the tone was gone, and that went on for five hours.  Nobody noticed.  The recording went into a computer and stayed there for more than a year."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "When",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.876
+    },
+    {
+     "w": "the",
+     "ini": 0.42,
+     "fin": 0.5,
+     "p": 0.992
+    },
+    {
+     "w": "dish",
+     "ini": 0.5,
+     "fin": 0.72,
+     "p": 0.997
+    },
+    {
+     "w": "looked",
+     "ini": 0.72,
+     "fin": 0.92,
+     "p": 0.99
+    },
+    {
+     "w": "at",
+     "ini": 0.92,
+     "fin": 1.06,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 1.06,
+     "fin": 1.16,
+     "p": 0.998
+    },
+    {
+     "w": "star,",
+     "ini": 1.16,
+     "fin": 1.5,
+     "p": 0.979
+    },
+    {
+     "w": "the",
+     "ini": 1.64,
+     "fin": 1.7,
+     "p": 0.995
+    },
+    {
+     "w": "tone",
+     "ini": 1.7,
+     "fin": 1.98,
+     "p": 0.991
+    },
+    {
+     "w": "was",
+     "ini": 1.98,
+     "fin": 2.2,
+     "p": 0.998
+    },
+    {
+     "w": "there.",
+     "ini": 2.2,
+     "fin": 2.42,
+     "p": 0.998
+    },
+    {
+     "w": "When",
+     "ini": 3.02,
+     "fin": 3.18,
+     "p": 0.994
+    },
+    {
+     "w": "it",
+     "ini": 3.18,
+     "fin": 3.28,
+     "p": 0.999
+    },
+    {
+     "w": "looked",
+     "ini": 3.28,
+     "fin": 3.46,
+     "p": 0.997
+    },
+    {
+     "w": "away,",
+     "ini": 3.46,
+     "fin": 3.7,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 4.08,
+     "fin": 4.14,
+     "p": 0.998
+    },
+    {
+     "w": "tone",
+     "ini": 4.14,
+     "fin": 4.38,
+     "p": 0.999
+    },
+    {
+     "w": "was",
+     "ini": 4.38,
+     "fin": 4.56,
+     "p": 0.999
+    },
+    {
+     "w": "gone.",
+     "ini": 4.56,
+     "fin": 4.86,
+     "p": 0.999
+    },
+    {
+     "w": "And",
+     "ini": 5.64,
+     "fin": 5.76,
+     "p": 0.973
+    },
+    {
+     "w": "that",
+     "ini": 5.76,
+     "fin": 5.94,
+     "p": 0.997
+    },
+    {
+     "w": "went",
+     "ini": 5.94,
+     "fin": 6.08,
+     "p": 0.998
+    },
+    {
+     "w": "on",
+     "ini": 6.08,
+     "fin": 6.24,
+     "p": 0.999
+    },
+    {
+     "w": "for",
+     "ini": 6.24,
+     "fin": 6.42,
+     "p": 0.999
+    },
+    {
+     "w": "five",
+     "ini": 6.42,
+     "fin": 6.7,
+     "p": 0.818
+    },
+    {
+     "w": "hours.",
+     "ini": 6.7,
+     "fin": 7.02,
+     "p": 0.999
+    },
+    {
+     "w": "Nobody",
+     "ini": 7.56,
+     "fin": 7.72,
+     "p": 0.993
+    },
+    {
+     "w": "noticed.",
+     "ini": 7.72,
+     "fin": 8.06,
+     "p": 0.998
+    },
+    {
+     "w": "The",
+     "ini": 8.88,
+     "fin": 9.02,
+     "p": 0.996
+    },
+    {
+     "w": "recording",
+     "ini": 9.02,
+     "fin": 9.38,
+     "p": 0.999
+    },
+    {
+     "w": "went",
+     "ini": 9.38,
+     "fin": 9.6,
+     "p": 0.998
+    },
+    {
+     "w": "into",
+     "ini": 9.6,
+     "fin": 9.8,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 9.8,
+     "fin": 9.92,
+     "p": 0.995
+    },
+    {
+     "w": "computer",
+     "ini": 9.92,
+     "fin": 10.28,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 10.28,
+     "fin": 10.6,
+     "p": 0.903
+    },
+    {
+     "w": "stayed",
+     "ini": 10.6,
+     "fin": 10.86,
+     "p": 0.998
+    },
+    {
+     "w": "there",
+     "ini": 10.86,
+     "fin": 11.08,
+     "p": 0.999
+    },
+    {
+     "w": "for",
+     "ini": 11.08,
+     "fin": 11.24,
+     "p": 0.995
+    },
+    {
+     "w": "more",
+     "ini": 11.24,
+     "fin": 11.42,
+     "p": 0.999
+    },
+    {
+     "w": "than",
+     "ini": 11.42,
+     "fin": 11.56,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 11.56,
+     "fin": 11.66,
+     "p": 0.999
+    },
+    {
+     "w": "year.",
+     "ini": 11.66,
+     "fin": 11.86,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "A04",
+     "texto": "When the dish looked at the star, the tone was there. When it looked away, the tone was gone. And that went on for five hours.",
+     "ini": 0.0,
+     "fin": 7.02
+    },
+    {
+     "id": "A05",
+     "texto": "Nobody noticed. The recording went into a computer, and stayed there for more than a year.",
+     "ini": 7.56,
+     "fin": 11.86
+    }
+   ],
+   "final_db": -66.7,
+   "pico_db": -12.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 25.81,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.988,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.98,
+ "media_expr_st": 3.265,
+ "media_f0_hz": 90.5
+}

@@ -1,0 +1,724 @@
+{
+ "guion": "SE_16.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "E18_E18",
+   "texto": "So, no aliens. But look at what it uncovered. It took us a year to notice. The press had it before the scientists had an answer. And in all that time, it was nobody's job to decide what we'd say.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.972,
+     "f0_hz": 108,
+     "expr_st": 3.07,
+     "dur_s": 13.2,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 3.097,
+     "transcripcion": "So, no aliens, but look at what it uncovered. It took us a year to notice.  The press had it before the scientists had an answer, and in all that time, it was nobody's job to decide what we'd say."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 106,
+     "expr_st": 2.79,
+     "dur_s": 12.0,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 3.039,
+     "transcripcion": "So, no aliens, but look at what it uncovered.  It took us a year to notice.  The press had it before the scientists had an answer, and in all that time it was nobody's  job to decide what we'd say."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.76,
+     "dur_s": 11.76,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 3.037,
+     "transcripcion": "So, no aliens, but look at what it uncovered.  It took us a year to notice.  The press had it before the scientists had an answer.  And in all that time, it was nobody's job to decide what we'd say."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.39,
+     "dur_s": 12.8,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "So, no aliens.  But look at what it uncovered.  It took us a year to notice.  The press had it before the scientists had an answer, and in all that time, it was nobody's  job to decide what we'd say."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 103,
+     "expr_st": 2.71,
+     "dur_s": 11.76,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "So, no aliens but look at what it uncovered.  It took us a year to notice.  The press had it before the scientists had an answer, and in all that time it was nobody's  job to decide what we'd say."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.17,
+     "dur_s": 11.68,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "So, no aliens, but look at what it uncovered.  It took us a year to notice.  The press had it before the scientists had an answer,  and in all that time, it was nobody's job to decide what we'd say."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "So,",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.859
+    },
+    {
+     "w": "no",
+     "ini": 1.06,
+     "fin": 1.32,
+     "p": 0.967
+    },
+    {
+     "w": "aliens,",
+     "ini": 1.32,
+     "fin": 1.66,
+     "p": 0.968
+    },
+    {
+     "w": "but",
+     "ini": 2.5,
+     "fin": 2.84,
+     "p": 0.985
+    },
+    {
+     "w": "look",
+     "ini": 2.84,
+     "fin": 3.04,
+     "p": 0.991
+    },
+    {
+     "w": "at",
+     "ini": 3.04,
+     "fin": 3.14,
+     "p": 0.987
+    },
+    {
+     "w": "what",
+     "ini": 3.14,
+     "fin": 3.26,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 3.26,
+     "fin": 3.38,
+     "p": 0.844
+    },
+    {
+     "w": "uncovered.",
+     "ini": 3.38,
+     "fin": 3.72,
+     "p": 0.998
+    },
+    {
+     "w": "It",
+     "ini": 4.52,
+     "fin": 4.72,
+     "p": 0.982
+    },
+    {
+     "w": "took",
+     "ini": 4.72,
+     "fin": 4.86,
+     "p": 0.999
+    },
+    {
+     "w": "us",
+     "ini": 4.86,
+     "fin": 5.02,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 5.02,
+     "fin": 5.1,
+     "p": 0.997
+    },
+    {
+     "w": "year",
+     "ini": 5.1,
+     "fin": 5.28,
+     "p": 1.0
+    },
+    {
+     "w": "to",
+     "ini": 5.28,
+     "fin": 5.4,
+     "p": 0.996
+    },
+    {
+     "w": "notice.",
+     "ini": 5.4,
+     "fin": 5.68,
+     "p": 0.999
+    },
+    {
+     "w": "The",
+     "ini": 6.6,
+     "fin": 6.68,
+     "p": 0.992
+    },
+    {
+     "w": "press",
+     "ini": 6.68,
+     "fin": 6.98,
+     "p": 0.952
+    },
+    {
+     "w": "had",
+     "ini": 6.98,
+     "fin": 7.22,
+     "p": 0.996
+    },
+    {
+     "w": "it",
+     "ini": 7.22,
+     "fin": 7.32,
+     "p": 0.998
+    },
+    {
+     "w": "before",
+     "ini": 7.32,
+     "fin": 7.58,
+     "p": 0.988
+    },
+    {
+     "w": "the",
+     "ini": 7.58,
+     "fin": 7.74,
+     "p": 0.992
+    },
+    {
+     "w": "scientists",
+     "ini": 7.74,
+     "fin": 8.18,
+     "p": 0.825
+    },
+    {
+     "w": "had",
+     "ini": 8.18,
+     "fin": 8.46,
+     "p": 0.998
+    },
+    {
+     "w": "an",
+     "ini": 8.46,
+     "fin": 8.56,
+     "p": 0.996
+    },
+    {
+     "w": "answer,",
+     "ini": 8.56,
+     "fin": 8.84,
+     "p": 1.0
+    },
+    {
+     "w": "and",
+     "ini": 9.38,
+     "fin": 9.48,
+     "p": 0.991
+    },
+    {
+     "w": "in",
+     "ini": 9.48,
+     "fin": 9.58,
+     "p": 0.99
+    },
+    {
+     "w": "all",
+     "ini": 9.58,
+     "fin": 9.76,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 9.76,
+     "fin": 9.92,
+     "p": 0.992
+    },
+    {
+     "w": "time,",
+     "ini": 9.92,
+     "fin": 10.3,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 10.72,
+     "fin": 10.8,
+     "p": 0.986
+    },
+    {
+     "w": "was",
+     "ini": 10.8,
+     "fin": 10.92,
+     "p": 0.999
+    },
+    {
+     "w": "nobody's",
+     "ini": 10.92,
+     "fin": 11.36,
+     "p": 0.996
+    },
+    {
+     "w": "job",
+     "ini": 11.36,
+     "fin": 11.58,
+     "p": 0.999
+    },
+    {
+     "w": "to",
+     "ini": 11.58,
+     "fin": 11.74,
+     "p": 0.998
+    },
+    {
+     "w": "decide",
+     "ini": 11.74,
+     "fin": 12.06,
+     "p": 0.999
+    },
+    {
+     "w": "what",
+     "ini": 12.06,
+     "fin": 12.26,
+     "p": 0.999
+    },
+    {
+     "w": "we'd",
+     "ini": 12.26,
+     "fin": 12.5,
+     "p": 0.994
+    },
+    {
+     "w": "say.",
+     "ini": 12.5,
+     "fin": 12.76,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E18",
+     "texto": "So, no aliens. But look at what it uncovered. It took us a year to notice. The press had it before the scientists had an answer. And in all that time, it was nobody's job to decide what we'd say.",
+     "ini": 0.0,
+     "fin": 12.76
+    }
+   ],
+   "final_db": -45.5,
+   "pico_db": -11.1
+  },
+  {
+   "id": "F01_F02",
+   "texto": "There is a rulebook. The latest version is from June 2026, and it has eight principles. Check that it's real. Tell the public. Tell the Secretary-General of the United Nations. And don't send any reply until the world has been consulted.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.953,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 102,
+     "expr_st": 2.93,
+     "dur_s": 15.28,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "There is a rule book. The latest version is from June 2026, and it has eight principles.  Check that it's real. Tell the public. Tell the Secretary-General of the United Nations.  And don't send any reply until the world has been consulted."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 104,
+     "expr_st": 2.73,
+     "dur_s": 14.88,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "There is a rulebook. The latest version is from June 2026, and it has eight principles.  Check that it's real. Tell the public. Tell the Secretary General of the United Nations.  And don't send any reply until the world has been consulted."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.28,
+     "dur_s": 15.36,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "There is a rulebook.  The latest version is from June 2026, and it has eight principles.  Check that it's real, tell the public, tell the Secretary-General of the United Nations,  and don't send any reply until the world has been consulted."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 100,
+     "expr_st": 3.14,
+     "dur_s": 14.48,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 3.112,
+     "transcripcion": "There is a rulebook.  The latest version is from June 2026, and it has eight principles.  Check that it's real.  Tell the public.  Tell the Secretary General of the United Nations.  And don't send any reply until the world has been consulted."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.953,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 91,
+     "expr_st": 1.99,
+     "dur_s": 15.2,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "There is a rule book the latest version is from June 2026 and it has eight principles  Check that it's real  Tell the public tell the secretary general of the United Nations and don't send any reply until the world has been consulted"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.953,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 97,
+     "expr_st": 2.67,
+     "dur_s": 14.32,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "There is a rule book.  The latest version is from June 2026, and it has eight principles.  Check that it's real, tell the public, tell the Secretary-General of the United Nations,  and don't send any reply until the world has been consulted."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "There",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.825
+    },
+    {
+     "w": "is",
+     "ini": 0.74,
+     "fin": 0.88,
+     "p": 0.964
+    },
+    {
+     "w": "a",
+     "ini": 0.88,
+     "fin": 0.98,
+     "p": 0.996
+    },
+    {
+     "w": "rulebook.",
+     "ini": 0.98,
+     "fin": 1.4,
+     "p": 0.76
+    },
+    {
+     "w": "The",
+     "ini": 2.0,
+     "fin": 2.12,
+     "p": 0.99
+    },
+    {
+     "w": "latest",
+     "ini": 2.12,
+     "fin": 2.34,
+     "p": 0.998
+    },
+    {
+     "w": "version",
+     "ini": 2.34,
+     "fin": 2.76,
+     "p": 0.999
+    },
+    {
+     "w": "is",
+     "ini": 2.76,
+     "fin": 2.94,
+     "p": 0.995
+    },
+    {
+     "w": "from",
+     "ini": 2.94,
+     "fin": 3.08,
+     "p": 0.993
+    },
+    {
+     "w": "June",
+     "ini": 3.08,
+     "fin": 3.34,
+     "p": 0.996
+    },
+    {
+     "w": "2026,",
+     "ini": 3.34,
+     "fin": 4.22,
+     "p": 0.956
+    },
+    {
+     "w": "and",
+     "ini": 4.5,
+     "fin": 4.76,
+     "p": 0.99
+    },
+    {
+     "w": "it",
+     "ini": 4.76,
+     "fin": 4.86,
+     "p": 0.996
+    },
+    {
+     "w": "has",
+     "ini": 4.86,
+     "fin": 5.0,
+     "p": 0.999
+    },
+    {
+     "w": "eight",
+     "ini": 5.0,
+     "fin": 5.18,
+     "p": 0.76
+    },
+    {
+     "w": "principles.",
+     "ini": 5.18,
+     "fin": 5.58,
+     "p": 0.953
+    },
+    {
+     "w": "Check",
+     "ini": 6.26,
+     "fin": 6.36,
+     "p": 0.996
+    },
+    {
+     "w": "that",
+     "ini": 6.36,
+     "fin": 6.54,
+     "p": 0.997
+    },
+    {
+     "w": "it's",
+     "ini": 6.54,
+     "fin": 6.7,
+     "p": 0.976
+    },
+    {
+     "w": "real.",
+     "ini": 6.7,
+     "fin": 6.9,
+     "p": 0.996
+    },
+    {
+     "w": "Tell",
+     "ini": 7.76,
+     "fin": 7.92,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 7.92,
+     "fin": 8.04,
+     "p": 0.999
+    },
+    {
+     "w": "public.",
+     "ini": 8.04,
+     "fin": 8.28,
+     "p": 0.996
+    },
+    {
+     "w": "Tell",
+     "ini": 9.14,
+     "fin": 9.24,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 9.24,
+     "fin": 9.4,
+     "p": 0.996
+    },
+    {
+     "w": "Secretary",
+     "ini": 9.4,
+     "fin": 9.66,
+     "p": 0.792
+    },
+    {
+     "w": "General",
+     "ini": 9.66,
+     "fin": 10.12,
+     "p": 0.733
+    },
+    {
+     "w": "of",
+     "ini": 10.12,
+     "fin": 10.34,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 10.34,
+     "fin": 10.42,
+     "p": 0.991
+    },
+    {
+     "w": "United",
+     "ini": 10.42,
+     "fin": 10.58,
+     "p": 0.997
+    },
+    {
+     "w": "Nations.",
+     "ini": 10.58,
+     "fin": 11.02,
+     "p": 0.997
+    },
+    {
+     "w": "And",
+     "ini": 11.62,
+     "fin": 11.82,
+     "p": 0.958
+    },
+    {
+     "w": "don't",
+     "ini": 11.82,
+     "fin": 12.06,
+     "p": 0.996
+    },
+    {
+     "w": "send",
+     "ini": 12.06,
+     "fin": 12.22,
+     "p": 0.999
+    },
+    {
+     "w": "any",
+     "ini": 12.22,
+     "fin": 12.48,
+     "p": 0.998
+    },
+    {
+     "w": "reply",
+     "ini": 12.48,
+     "fin": 12.82,
+     "p": 0.995
+    },
+    {
+     "w": "until",
+     "ini": 12.82,
+     "fin": 13.04,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 13.04,
+     "fin": 13.18,
+     "p": 0.997
+    },
+    {
+     "w": "world",
+     "ini": 13.18,
+     "fin": 13.4,
+     "p": 0.992
+    },
+    {
+     "w": "has",
+     "ini": 13.4,
+     "fin": 13.56,
+     "p": 0.993
+    },
+    {
+     "w": "been",
+     "ini": 13.56,
+     "fin": 13.68,
+     "p": 0.999
+    },
+    {
+     "w": "consulted.",
+     "ini": 13.68,
+     "fin": 14.1,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "F01",
+     "texto": "There is a rulebook. The latest version is from June 2026, and it has eight principles.",
+     "ini": 0.0,
+     "fin": 5.58
+    },
+    {
+     "id": "F02",
+     "texto": "Check that it's real. Tell the public. Tell the Secretary-General of the United Nations. And don't send any reply until the world has been consulted.",
+     "ini": 6.26,
+     "fin": 14.1
+    }
+   ],
+   "final_db": -73.1,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.8,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 28.1,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.989,
+ "media_prob_idioma": 0.978,
+ "media_expr_st": 3.105,
+ "media_f0_hz": 104.0
+}

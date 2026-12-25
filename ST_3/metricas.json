@@ -1,0 +1,339 @@
+{
+ "guion": "ST_3.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "T12_T13",
+   "texto": "But for a few weeks, a handful of people had a secret they couldn't explain. And nobody has ever really settled their question. If one day the signal is real… who would you call first?",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.57,
+     "dur_s": 10.64,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "But for a few weeks, a handful of people had a secret they couldn't explain,  and nobody has ever really settled their question.  If one day the signal is real, who would you call first?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.81,
+     "dur_s": 10.0,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 3.045,
+     "transcripcion": "But for a few weeks, a handful of people had a secret they couldn't explain.  And nobody has ever really settled their question.  If one day the signal is real, who would you call first?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 10.16,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 3.043,
+     "transcripcion": "But for a few weeks, a handful of people had a secret they couldn't explain,  and nobody has ever really settled their question.  If one day the signal is real, who would you call first?"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 102,
+     "expr_st": 2.9,
+     "dur_s": 10.16,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 3.058,
+     "transcripcion": "But for a few weeks, a handful of people had a secret they couldn't explain,  and nobody has ever really settled their question.  If one day the signal is real, who would you call first?"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 105,
+     "expr_st": 3.16,
+     "dur_s": 10.56,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 3.113,
+     "transcripcion": "But for a few weeks, a handful of people had a secret they couldn't explain,  and nobody has ever really settled their question.  If one day the signal is real, who would you call first?"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.8,
+     "dur_s": 9.52,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 3.039,
+     "transcripcion": "But for a few weeks, a handful of people had a secret they couldn't explain,  and nobody has ever really settled their question.  If one day the signal is real, who would you call first?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "But",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.872
+    },
+    {
+     "w": "for",
+     "ini": 0.68,
+     "fin": 0.86,
+     "p": 0.955
+    },
+    {
+     "w": "a",
+     "ini": 0.86,
+     "fin": 1.0,
+     "p": 0.997
+    },
+    {
+     "w": "few",
+     "ini": 1.0,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "weeks,",
+     "ini": 1.16,
+     "fin": 1.5,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 1.86,
+     "fin": 1.98,
+     "p": 0.996
+    },
+    {
+     "w": "handful",
+     "ini": 1.98,
+     "fin": 2.26,
+     "p": 0.994
+    },
+    {
+     "w": "of",
+     "ini": 2.26,
+     "fin": 2.46,
+     "p": 0.996
+    },
+    {
+     "w": "people",
+     "ini": 2.46,
+     "fin": 2.7,
+     "p": 0.999
+    },
+    {
+     "w": "had",
+     "ini": 2.7,
+     "fin": 2.88,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 2.88,
+     "fin": 2.98,
+     "p": 0.998
+    },
+    {
+     "w": "secret",
+     "ini": 2.98,
+     "fin": 3.26,
+     "p": 0.999
+    },
+    {
+     "w": "they",
+     "ini": 3.26,
+     "fin": 3.44,
+     "p": 0.995
+    },
+    {
+     "w": "couldn't",
+     "ini": 3.44,
+     "fin": 3.7,
+     "p": 0.998
+    },
+    {
+     "w": "explain,",
+     "ini": 3.7,
+     "fin": 4.12,
+     "p": 1.0
+    },
+    {
+     "w": "and",
+     "ini": 4.66,
+     "fin": 4.84,
+     "p": 0.991
+    },
+    {
+     "w": "nobody",
+     "ini": 4.84,
+     "fin": 5.12,
+     "p": 0.998
+    },
+    {
+     "w": "has",
+     "ini": 5.12,
+     "fin": 5.32,
+     "p": 0.98
+    },
+    {
+     "w": "ever",
+     "ini": 5.32,
+     "fin": 5.58,
+     "p": 0.987
+    },
+    {
+     "w": "really",
+     "ini": 5.58,
+     "fin": 5.88,
+     "p": 0.995
+    },
+    {
+     "w": "settled",
+     "ini": 5.88,
+     "fin": 6.18,
+     "p": 0.997
+    },
+    {
+     "w": "their",
+     "ini": 6.18,
+     "fin": 6.4,
+     "p": 0.997
+    },
+    {
+     "w": "question.",
+     "ini": 6.4,
+     "fin": 6.78,
+     "p": 0.998
+    },
+    {
+     "w": "If",
+     "ini": 7.34,
+     "fin": 7.52,
+     "p": 0.99
+    },
+    {
+     "w": "one",
+     "ini": 7.52,
+     "fin": 7.76,
+     "p": 0.992
+    },
+    {
+     "w": "day",
+     "ini": 7.76,
+     "fin": 7.92,
+     "p": 1.0
+    },
+    {
+     "w": "the",
+     "ini": 7.92,
+     "fin": 8.04,
+     "p": 0.933
+    },
+    {
+     "w": "signal",
+     "ini": 8.04,
+     "fin": 8.34,
+     "p": 1.0
+    },
+    {
+     "w": "is",
+     "ini": 8.34,
+     "fin": 8.54,
+     "p": 0.993
+    },
+    {
+     "w": "real,",
+     "ini": 8.54,
+     "fin": 8.82,
+     "p": 0.996
+    },
+    {
+     "w": "who",
+     "ini": 9.3,
+     "fin": 9.46,
+     "p": 0.996
+    },
+    {
+     "w": "would",
+     "ini": 9.46,
+     "fin": 9.62,
+     "p": 0.996
+    },
+    {
+     "w": "you",
+     "ini": 9.62,
+     "fin": 9.74,
+     "p": 0.998
+    },
+    {
+     "w": "call",
+     "ini": 9.74,
+     "fin": 9.96,
+     "p": 0.997
+    },
+    {
+     "w": "first?",
+     "ini": 9.96,
+     "fin": 10.24,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "T12",
+     "texto": "But for a few weeks, a handful of people had a secret they couldn't explain. And nobody has ever really settled their question.",
+     "ini": 0.0,
+     "fin": 6.78
+    },
+    {
+     "id": "T13",
+     "texto": "If one day the signal is real… who would you call first?",
+     "ini": 7.34,
+     "fin": 10.24
+    }
+   ],
+   "final_db": -70.6,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.9,
+  "ganancia_global_db": 0.8,
+  "duracion_s": 10.61,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.16,
+ "media_f0_hz": 105.0
+}

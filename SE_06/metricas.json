@@ -1,0 +1,724 @@
+{
+ "guion": "SE_06.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "C03_C05",
+   "texto": "It took less than three minutes. It was aimed at a cluster of stars so far away that it won't arrive for about twenty-five thousand years. It was more of a celebration than a real attempt to talk. But one man was horrified. Martin Ryle. The same Martin Ryle.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.94,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.977,
+     "f0_hz": 93,
+     "expr_st": 2.51,
+     "dur_s": 15.92,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "It took less than three minutes. It was aimed at a cluster of stars so far away that it won't arrive for about 25,000 years  It was more of a celebration than a real attempt to talk, but one man was horrified  Martin Ryle  The same Martin Ryle"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.94,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 93,
+     "expr_st": 2.06,
+     "dur_s": 14.08,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.829,
+     "transcripcion": "It took less than three minutes.  It was aimed at a cluster of stars so far away that it won't arrive for about 25,000 years.  It was more of a celebration than a real attempt to talk.  But one man was horrified.  Martin Ryle.  The same Martin Ryle."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.94,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 3.01,
+     "dur_s": 15.28,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "It took less than three minutes.  It was aimed at a cluster of stars so far away that it won't arrive for about 25,000 years.  It was more of a celebration than a real attempt to talk.  But one man was horrified.  Martin Ryle.  The same Martin Ryle."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.94,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.51,
+     "dur_s": 14.0,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "It took less than three minutes, it was aimed at a cluster of stars so far away that it won't  arrive for about 25,000 years. It was more of a celebration than a real attempt to talk,  but one man was horrified. Martin Ryle. The same Martin Ryle."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.7,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 3.13,
+     "dur_s": 15.76,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.802,
+     "transcripcion": "It took less than three minutes.  It was aimed at a cluster of stars so far away that it won't arrive for about 25,000 years.  It was more of a celebration than a real attempt to talk.  But one man was horrified.  Martin Reil, the same Martin Reil."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.94,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.49,
+     "dur_s": 15.12,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "It took less than three minutes.  It was aimed at a cluster of stars so far away that it won't arrive for about 25,000 years.  It was more of a celebration than a real attempt to talk.  But one man was horrified.  Martin Ryle.  The same Martin Ryle."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "It",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.891
+    },
+    {
+     "w": "took",
+     "ini": 0.56,
+     "fin": 0.74,
+     "p": 0.992
+    },
+    {
+     "w": "less",
+     "ini": 0.74,
+     "fin": 0.92,
+     "p": 0.998
+    },
+    {
+     "w": "than",
+     "ini": 0.92,
+     "fin": 1.12,
+     "p": 0.998
+    },
+    {
+     "w": "three",
+     "ini": 1.12,
+     "fin": 1.32,
+     "p": 0.855
+    },
+    {
+     "w": "minutes.",
+     "ini": 1.32,
+     "fin": 1.62,
+     "p": 0.999
+    },
+    {
+     "w": "It",
+     "ini": 2.18,
+     "fin": 2.46,
+     "p": 0.991
+    },
+    {
+     "w": "was",
+     "ini": 2.46,
+     "fin": 2.58,
+     "p": 0.999
+    },
+    {
+     "w": "aimed",
+     "ini": 2.58,
+     "fin": 2.8,
+     "p": 0.999
+    },
+    {
+     "w": "at",
+     "ini": 2.8,
+     "fin": 2.92,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 2.92,
+     "fin": 2.98,
+     "p": 0.995
+    },
+    {
+     "w": "cluster",
+     "ini": 2.98,
+     "fin": 3.28,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 3.28,
+     "fin": 3.48,
+     "p": 0.999
+    },
+    {
+     "w": "stars",
+     "ini": 3.48,
+     "fin": 3.76,
+     "p": 0.997
+    },
+    {
+     "w": "so",
+     "ini": 3.76,
+     "fin": 4.04,
+     "p": 0.972
+    },
+    {
+     "w": "far",
+     "ini": 4.04,
+     "fin": 4.3,
+     "p": 1.0
+    },
+    {
+     "w": "away",
+     "ini": 4.3,
+     "fin": 4.48,
+     "p": 0.998
+    },
+    {
+     "w": "that",
+     "ini": 4.48,
+     "fin": 4.76,
+     "p": 0.929
+    },
+    {
+     "w": "it",
+     "ini": 4.76,
+     "fin": 4.84,
+     "p": 0.998
+    },
+    {
+     "w": "won't",
+     "ini": 4.84,
+     "fin": 5.06,
+     "p": 0.991
+    },
+    {
+     "w": "arrive",
+     "ini": 5.06,
+     "fin": 5.32,
+     "p": 0.994
+    },
+    {
+     "w": "for",
+     "ini": 5.32,
+     "fin": 5.5,
+     "p": 0.998
+    },
+    {
+     "w": "about",
+     "ini": 5.5,
+     "fin": 5.68,
+     "p": 0.997
+    },
+    {
+     "w": "25",
+     "ini": 5.68,
+     "fin": 6.08,
+     "p": 0.917
+    },
+    {
+     "w": ",000",
+     "ini": 6.08,
+     "fin": 6.5,
+     "p": 0.968
+    },
+    {
+     "w": "years.",
+     "ini": 6.5,
+     "fin": 6.84,
+     "p": 0.999
+    },
+    {
+     "w": "It",
+     "ini": 7.4,
+     "fin": 7.62,
+     "p": 0.994
+    },
+    {
+     "w": "was",
+     "ini": 7.62,
+     "fin": 7.76,
+     "p": 1.0
+    },
+    {
+     "w": "more",
+     "ini": 7.76,
+     "fin": 7.94,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 7.94,
+     "fin": 8.06,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 8.06,
+     "fin": 8.12,
+     "p": 0.999
+    },
+    {
+     "w": "celebration",
+     "ini": 8.12,
+     "fin": 8.54,
+     "p": 0.999
+    },
+    {
+     "w": "than",
+     "ini": 8.54,
+     "fin": 8.8,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 8.8,
+     "fin": 8.9,
+     "p": 0.999
+    },
+    {
+     "w": "real",
+     "ini": 8.9,
+     "fin": 9.06,
+     "p": 0.999
+    },
+    {
+     "w": "attempt",
+     "ini": 9.06,
+     "fin": 9.32,
+     "p": 0.998
+    },
+    {
+     "w": "to",
+     "ini": 9.32,
+     "fin": 9.5,
+     "p": 0.997
+    },
+    {
+     "w": "talk.",
+     "ini": 9.5,
+     "fin": 9.76,
+     "p": 0.999
+    },
+    {
+     "w": "But",
+     "ini": 10.42,
+     "fin": 10.56,
+     "p": 0.994
+    },
+    {
+     "w": "one",
+     "ini": 10.56,
+     "fin": 10.78,
+     "p": 0.992
+    },
+    {
+     "w": "man",
+     "ini": 10.78,
+     "fin": 10.96,
+     "p": 0.998
+    },
+    {
+     "w": "was",
+     "ini": 10.96,
+     "fin": 11.14,
+     "p": 1.0
+    },
+    {
+     "w": "horrified.",
+     "ini": 11.14,
+     "fin": 11.7,
+     "p": 0.998
+    },
+    {
+     "w": "Martin",
+     "ini": 12.5,
+     "fin": 12.68,
+     "p": 0.969
+    },
+    {
+     "w": "Ryle.",
+     "ini": 12.68,
+     "fin": 13.04,
+     "p": 0.615
+    },
+    {
+     "w": "The",
+     "ini": 13.94,
+     "fin": 14.14,
+     "p": 0.991
+    },
+    {
+     "w": "same",
+     "ini": 14.14,
+     "fin": 14.44,
+     "p": 0.995
+    },
+    {
+     "w": "Martin",
+     "ini": 14.44,
+     "fin": 14.76,
+     "p": 0.94
+    },
+    {
+     "w": "Ryle.",
+     "ini": 14.76,
+     "fin": 15.16,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "C03",
+     "texto": "It took less than three minutes. It was aimed at a cluster of stars so far away that it won't arrive for about twenty-five thousand years.",
+     "ini": 0.0,
+     "fin": 6.84
+    },
+    {
+     "id": "C04",
+     "texto": "It was more of a celebration than a real attempt to talk. But one man was horrified.",
+     "ini": 7.4,
+     "fin": 11.7
+    },
+    {
+     "id": "C05",
+     "texto": "Martin Ryle. The same Martin Ryle.",
+     "ini": 12.5,
+     "fin": 15.16
+    }
+   ],
+   "final_db": -31.7,
+   "pico_db": -11.9
+  },
+  {
+   "id": "C06_C06",
+   "texto": "He wrote to Frank Drake, the man behind the message. He said it was very hazardous to reveal where we are. Any creatures out there, he warned, might be malevolent. Or hungry.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.93,
+     "dur_s": 10.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 3.062,
+     "transcripcion": "He wrote to Frank Drake, the man behind the message.  He said it was very hazardous to reveal where we are.  Any creatures out there he warned might be malevolent or hungry."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 91,
+     "expr_st": 1.88,
+     "dur_s": 10.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "He wrote to Frank Drake, the man behind the message.  He said it was very hazardous to reveal where we are.  Any creatures out there, he warned, might be malevolent or hungry."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 111,
+     "expr_st": 4.45,
+     "dur_s": 11.36,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 3.369,
+     "transcripcion": "He wrote to Frank Drake, the man behind the message.  He said it was very hazardous to reveal where we are.  Any creatures out there, he warned, might be malevolent or hungry."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 1.55,
+     "dur_s": 10.32,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "He wrote to Frank Drake, the man behind the message.  He said it was very hazardous to reveal where we are.  Any creatures out there, he warned, might be malevolent or hungry."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 2.53,
+     "dur_s": 11.68,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.989,
+     "transcripcion": "He wrote to Frank Drake the man behind the message  He said it was very hazardous to reveal where we are any creatures out there. He warned might be malevolent or hungry"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.63,
+     "dur_s": 11.04,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 3.209,
+     "transcripcion": "He wrote to Frank Drake, the man behind the message.  He said it was very hazardous to reveal where we are.  Any creatures out there, he warned, might be malevolent or hungry."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "He",
+     "ini": 0.0,
+     "fin": 0.46,
+     "p": 0.847
+    },
+    {
+     "w": "wrote",
+     "ini": 0.46,
+     "fin": 0.62,
+     "p": 0.992
+    },
+    {
+     "w": "to",
+     "ini": 0.62,
+     "fin": 0.8,
+     "p": 0.999
+    },
+    {
+     "w": "Frank",
+     "ini": 0.8,
+     "fin": 1.08,
+     "p": 0.995
+    },
+    {
+     "w": "Drake,",
+     "ini": 1.08,
+     "fin": 1.4,
+     "p": 0.988
+    },
+    {
+     "w": "the",
+     "ini": 1.92,
+     "fin": 2.04,
+     "p": 0.988
+    },
+    {
+     "w": "man",
+     "ini": 2.04,
+     "fin": 2.26,
+     "p": 0.997
+    },
+    {
+     "w": "behind",
+     "ini": 2.26,
+     "fin": 2.52,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 2.52,
+     "fin": 2.7,
+     "p": 0.995
+    },
+    {
+     "w": "message.",
+     "ini": 2.7,
+     "fin": 3.0,
+     "p": 0.995
+    },
+    {
+     "w": "He",
+     "ini": 3.84,
+     "fin": 4.0,
+     "p": 0.888
+    },
+    {
+     "w": "said",
+     "ini": 4.0,
+     "fin": 4.16,
+     "p": 0.998
+    },
+    {
+     "w": "it",
+     "ini": 4.16,
+     "fin": 4.26,
+     "p": 0.935
+    },
+    {
+     "w": "was",
+     "ini": 4.26,
+     "fin": 4.38,
+     "p": 0.997
+    },
+    {
+     "w": "very",
+     "ini": 4.38,
+     "fin": 4.64,
+     "p": 0.945
+    },
+    {
+     "w": "hazardous",
+     "ini": 4.64,
+     "fin": 5.08,
+     "p": 0.99
+    },
+    {
+     "w": "to",
+     "ini": 5.08,
+     "fin": 5.36,
+     "p": 0.998
+    },
+    {
+     "w": "reveal",
+     "ini": 5.36,
+     "fin": 5.66,
+     "p": 0.999
+    },
+    {
+     "w": "where",
+     "ini": 5.66,
+     "fin": 5.88,
+     "p": 0.997
+    },
+    {
+     "w": "we",
+     "ini": 5.88,
+     "fin": 6.06,
+     "p": 0.998
+    },
+    {
+     "w": "are.",
+     "ini": 6.06,
+     "fin": 6.3,
+     "p": 0.998
+    },
+    {
+     "w": "Any",
+     "ini": 6.96,
+     "fin": 7.12,
+     "p": 0.927
+    },
+    {
+     "w": "creatures",
+     "ini": 7.12,
+     "fin": 7.48,
+     "p": 0.978
+    },
+    {
+     "w": "out",
+     "ini": 7.48,
+     "fin": 7.74,
+     "p": 0.996
+    },
+    {
+     "w": "there,",
+     "ini": 7.74,
+     "fin": 8.02,
+     "p": 0.999
+    },
+    {
+     "w": "he",
+     "ini": 8.12,
+     "fin": 8.22,
+     "p": 0.996
+    },
+    {
+     "w": "warned,",
+     "ini": 8.22,
+     "fin": 8.5,
+     "p": 0.997
+    },
+    {
+     "w": "might",
+     "ini": 8.96,
+     "fin": 9.18,
+     "p": 0.986
+    },
+    {
+     "w": "be",
+     "ini": 9.18,
+     "fin": 9.36,
+     "p": 0.998
+    },
+    {
+     "w": "malevolent",
+     "ini": 9.36,
+     "fin": 9.98,
+     "p": 0.993
+    },
+    {
+     "w": "or",
+     "ini": 9.98,
+     "fin": 10.62,
+     "p": 0.622
+    },
+    {
+     "w": "hungry.",
+     "ini": 10.62,
+     "fin": 10.96,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06",
+     "texto": "He wrote to Frank Drake, the man behind the message. He said it was very hazardous to reveal where we are. Any creatures out there, he warned, might be malevolent. Or hungry.",
+     "ini": 0.0,
+     "fin": 10.96
+    }
+   ],
+   "final_db": -66.1,
+   "pico_db": -10.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.3,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 27.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.97,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 3.73,
+ "media_f0_hz": 105.0
+}

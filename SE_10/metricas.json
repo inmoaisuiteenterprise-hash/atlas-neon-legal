@@ -1,0 +1,748 @@
+{
+ "guion": "SE_10.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "D03_D04",
+   "texto": "Seventy-two seconds is exactly how long a point in the sky took to drift through its view. It fits perfectly. A few days later, an astronomer named Jerry Ehman sees it on the printout, circles it in red, and writes one word.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.93,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.05,
+     "dur_s": 12.64,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "72 seconds is exactly how long a point in the sky took to drift through its view.  It fits perfectly.  A few days later, an astronomer named Jerry Emmons sees it on the printout, circles it  in red, and writes one word."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.93,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.31,
+     "dur_s": 13.04,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "72 seconds is exactly how long a point in the sky took to drift through its view.  It fits perfectly.  A few days later, an astronomer named Jerry Emman sees it on the printout,  circles it in red, and writes one word."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.93,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 91,
+     "expr_st": 2.72,
+     "dur_s": 13.68,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "72 seconds is exactly how long a point in the sky took to drift through its view.  It fits perfectly.  A few days later, an astronomer named Jerry Emmons sees it on the printout, circles it  in red, and writes one word."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.93,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.19,
+     "dur_s": 13.68,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "72 seconds is exactly how long a point in the sky took to drift through its view.  It fits perfectly.  A few days later, an astronomer named Jerry Eamon sees it on the printout, circles it in red, and writes one word."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.93,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 91,
+     "expr_st": 1.66,
+     "dur_s": 13.2,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "72 seconds is exactly how long a point in the sky took to drift through its view.  It fits perfectly.  A few days later, an astronomer named Jerry Amon sees it on the printout, circles it in red, and writes one word."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.93,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 91,
+     "expr_st": 2.77,
+     "dur_s": 13.12,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "72 seconds is exactly how long a point in the sky took to drift through its view.  It fits perfectly.  A few days later, an astronomer named Jerry Amons sees it on the printout, circles it  in red, and writes one word."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "72",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.673
+    },
+    {
+     "w": "seconds",
+     "ini": 0.48,
+     "fin": 0.98,
+     "p": 0.914
+    },
+    {
+     "w": "is",
+     "ini": 0.98,
+     "fin": 1.2,
+     "p": 0.994
+    },
+    {
+     "w": "exactly",
+     "ini": 1.2,
+     "fin": 1.64,
+     "p": 0.997
+    },
+    {
+     "w": "how",
+     "ini": 1.64,
+     "fin": 1.9,
+     "p": 0.998
+    },
+    {
+     "w": "long",
+     "ini": 1.9,
+     "fin": 2.1,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 2.1,
+     "fin": 2.2,
+     "p": 0.997
+    },
+    {
+     "w": "point",
+     "ini": 2.2,
+     "fin": 2.42,
+     "p": 0.996
+    },
+    {
+     "w": "in",
+     "ini": 2.42,
+     "fin": 2.56,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 2.56,
+     "fin": 2.66,
+     "p": 0.998
+    },
+    {
+     "w": "sky",
+     "ini": 2.66,
+     "fin": 2.88,
+     "p": 0.989
+    },
+    {
+     "w": "took",
+     "ini": 2.88,
+     "fin": 3.1,
+     "p": 0.997
+    },
+    {
+     "w": "to",
+     "ini": 3.1,
+     "fin": 3.26,
+     "p": 0.998
+    },
+    {
+     "w": "drift",
+     "ini": 3.26,
+     "fin": 3.52,
+     "p": 0.997
+    },
+    {
+     "w": "through",
+     "ini": 3.52,
+     "fin": 3.76,
+     "p": 0.995
+    },
+    {
+     "w": "its",
+     "ini": 3.76,
+     "fin": 3.92,
+     "p": 0.975
+    },
+    {
+     "w": "view.",
+     "ini": 3.92,
+     "fin": 4.22,
+     "p": 0.998
+    },
+    {
+     "w": "It",
+     "ini": 4.7,
+     "fin": 4.78,
+     "p": 0.989
+    },
+    {
+     "w": "fits",
+     "ini": 4.78,
+     "fin": 5.0,
+     "p": 0.999
+    },
+    {
+     "w": "perfectly.",
+     "ini": 5.0,
+     "fin": 5.48,
+     "p": 0.999
+    },
+    {
+     "w": "A",
+     "ini": 6.32,
+     "fin": 6.46,
+     "p": 0.994
+    },
+    {
+     "w": "few",
+     "ini": 6.46,
+     "fin": 6.64,
+     "p": 1.0
+    },
+    {
+     "w": "days",
+     "ini": 6.64,
+     "fin": 6.82,
+     "p": 0.999
+    },
+    {
+     "w": "later,",
+     "ini": 6.82,
+     "fin": 7.14,
+     "p": 0.999
+    },
+    {
+     "w": "an",
+     "ini": 7.46,
+     "fin": 7.58,
+     "p": 0.995
+    },
+    {
+     "w": "astronomer",
+     "ini": 7.58,
+     "fin": 8.14,
+     "p": 0.988
+    },
+    {
+     "w": "named",
+     "ini": 8.14,
+     "fin": 8.34,
+     "p": 0.996
+    },
+    {
+     "w": "Jerry",
+     "ini": 8.34,
+     "fin": 8.78,
+     "p": 0.893
+    },
+    {
+     "w": "Amons",
+     "ini": 8.78,
+     "fin": 9.26,
+     "p": 0.367
+    },
+    {
+     "w": "sees",
+     "ini": 9.26,
+     "fin": 9.5,
+     "p": 0.982
+    },
+    {
+     "w": "it",
+     "ini": 9.5,
+     "fin": 9.66,
+     "p": 0.998
+    },
+    {
+     "w": "on",
+     "ini": 9.66,
+     "fin": 9.74,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 9.74,
+     "fin": 9.84,
+     "p": 0.993
+    },
+    {
+     "w": "printout,",
+     "ini": 9.84,
+     "fin": 10.26,
+     "p": 0.856
+    },
+    {
+     "w": "circles",
+     "ini": 10.68,
+     "fin": 11.0,
+     "p": 0.987
+    },
+    {
+     "w": "it",
+     "ini": 11.0,
+     "fin": 11.2,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 11.2,
+     "fin": 11.32,
+     "p": 0.996
+    },
+    {
+     "w": "red,",
+     "ini": 11.32,
+     "fin": 11.58,
+     "p": 0.99
+    },
+    {
+     "w": "and",
+     "ini": 11.94,
+     "fin": 11.98,
+     "p": 0.998
+    },
+    {
+     "w": "writes",
+     "ini": 11.98,
+     "fin": 12.24,
+     "p": 0.997
+    },
+    {
+     "w": "one",
+     "ini": 12.24,
+     "fin": 12.56,
+     "p": 0.994
+    },
+    {
+     "w": "word.",
+     "ini": 12.56,
+     "fin": 12.88,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "D03",
+     "texto": "Seventy-two seconds is exactly how long a point in the sky took to drift through its view. It fits perfectly.",
+     "ini": 0.48,
+     "fin": 5.48
+    },
+    {
+     "id": "D04",
+     "texto": "A few days later, an astronomer named Jerry Ehman sees it on the printout, circles it in red, and writes one word.",
+     "ini": 6.32,
+     "fin": 12.88
+    }
+   ],
+   "final_db": -46.6,
+   "pico_db": -11.2
+  },
+  {
+   "id": "D05_D06",
+   "texto": "But Big Ear had two ears. Anything in the sky should have passed through both of them, a few minutes apart. This only passed through one. They looked again. And again. Other people looked, for years, with better telescopes. It never came back.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.977,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.27,
+     "dur_s": 15.36,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "But big air had two ears. Anything in the sky should have passed through both of them a few minutes apart.  This only passed through one. They looked again and again.  Other people looked for years with better telescopes. It never came back."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 90,
+     "expr_st": 2.44,
+     "dur_s": 16.08,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "But Big Ear had two ears.  Anything in the sky should have passed through both of them a few minutes apart.  This only passed through one.  They looked again and again.  Other people looked for years with better telescopes.  It never came back."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 102,
+     "expr_st": 2.52,
+     "dur_s": 15.92,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "But Big Ear had two ears.  Anything in the sky should have passed through both of them.  A few minutes apart, this only passed through one.  They looked again and again.  Other people looked for years with better telescopes.  It never came back."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.977,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 3.2,
+     "dur_s": 15.04,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 3.098,
+     "transcripcion": "But big air had two ears.  Anything in the sky should have passed through both of them,  a few minutes apart.  This only passed through one.  They looked again and again.  Other people looked for years with better telescopes.  It never came back."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.977,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.02,
+     "dur_s": 13.84,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "But Big Air had two ears. Anything in the sky should have passed through both of them,  a few minutes apart. This only passed through one.  They looked again and again. Other people looked for years with better telescopes. It never came back."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.98,
+     "dur_s": 16.16,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 3.08,
+     "transcripcion": "But Big Ear had two ears. Anything in the sky should have passed through both of them,  a few minutes apart. This only passed through one. They looked again and again.  Other people looked for years with better telescopes. It never came back."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "But",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.854
+    },
+    {
+     "w": "big",
+     "ini": 0.48,
+     "fin": 0.74,
+     "p": 0.541
+    },
+    {
+     "w": "air",
+     "ini": 0.74,
+     "fin": 1.02,
+     "p": 0.73
+    },
+    {
+     "w": "had",
+     "ini": 1.02,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "two",
+     "ini": 1.26,
+     "fin": 1.52,
+     "p": 0.975
+    },
+    {
+     "w": "ears.",
+     "ini": 1.52,
+     "fin": 1.9,
+     "p": 0.993
+    },
+    {
+     "w": "Anything",
+     "ini": 2.88,
+     "fin": 3.12,
+     "p": 0.995
+    },
+    {
+     "w": "in",
+     "ini": 3.12,
+     "fin": 3.38,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 3.38,
+     "fin": 3.46,
+     "p": 0.999
+    },
+    {
+     "w": "sky",
+     "ini": 3.46,
+     "fin": 3.72,
+     "p": 0.998
+    },
+    {
+     "w": "should",
+     "ini": 3.72,
+     "fin": 3.96,
+     "p": 0.992
+    },
+    {
+     "w": "have",
+     "ini": 3.96,
+     "fin": 4.06,
+     "p": 0.908
+    },
+    {
+     "w": "passed",
+     "ini": 4.06,
+     "fin": 4.34,
+     "p": 0.993
+    },
+    {
+     "w": "through",
+     "ini": 4.34,
+     "fin": 4.54,
+     "p": 0.993
+    },
+    {
+     "w": "both",
+     "ini": 4.54,
+     "fin": 4.74,
+     "p": 0.994
+    },
+    {
+     "w": "of",
+     "ini": 4.74,
+     "fin": 4.9,
+     "p": 0.997
+    },
+    {
+     "w": "them,",
+     "ini": 4.9,
+     "fin": 5.1,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 5.34,
+     "fin": 5.44,
+     "p": 0.996
+    },
+    {
+     "w": "few",
+     "ini": 5.44,
+     "fin": 5.58,
+     "p": 1.0
+    },
+    {
+     "w": "minutes",
+     "ini": 5.58,
+     "fin": 5.78,
+     "p": 0.998
+    },
+    {
+     "w": "apart.",
+     "ini": 5.78,
+     "fin": 6.1,
+     "p": 0.998
+    },
+    {
+     "w": "This",
+     "ini": 6.68,
+     "fin": 6.82,
+     "p": 0.996
+    },
+    {
+     "w": "only",
+     "ini": 6.82,
+     "fin": 7.06,
+     "p": 0.997
+    },
+    {
+     "w": "passed",
+     "ini": 7.06,
+     "fin": 7.32,
+     "p": 0.983
+    },
+    {
+     "w": "through",
+     "ini": 7.32,
+     "fin": 7.54,
+     "p": 0.995
+    },
+    {
+     "w": "one.",
+     "ini": 7.54,
+     "fin": 7.78,
+     "p": 0.997
+    },
+    {
+     "w": "They",
+     "ini": 8.38,
+     "fin": 8.5,
+     "p": 0.997
+    },
+    {
+     "w": "looked",
+     "ini": 8.5,
+     "fin": 8.68,
+     "p": 0.997
+    },
+    {
+     "w": "again",
+     "ini": 8.68,
+     "fin": 9.04,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 9.04,
+     "fin": 9.68,
+     "p": 0.67
+    },
+    {
+     "w": "again.",
+     "ini": 9.68,
+     "fin": 9.96,
+     "p": 1.0
+    },
+    {
+     "w": "Other",
+     "ini": 10.8,
+     "fin": 11.0,
+     "p": 0.994
+    },
+    {
+     "w": "people",
+     "ini": 11.0,
+     "fin": 11.26,
+     "p": 1.0
+    },
+    {
+     "w": "looked",
+     "ini": 11.26,
+     "fin": 11.5,
+     "p": 0.996
+    },
+    {
+     "w": "for",
+     "ini": 11.5,
+     "fin": 11.72,
+     "p": 0.999
+    },
+    {
+     "w": "years",
+     "ini": 11.72,
+     "fin": 12.06,
+     "p": 0.999
+    },
+    {
+     "w": "with",
+     "ini": 12.06,
+     "fin": 12.34,
+     "p": 0.984
+    },
+    {
+     "w": "better",
+     "ini": 12.34,
+     "fin": 12.62,
+     "p": 1.0
+    },
+    {
+     "w": "telescopes.",
+     "ini": 12.62,
+     "fin": 13.12,
+     "p": 0.999
+    },
+    {
+     "w": "It",
+     "ini": 14.04,
+     "fin": 14.16,
+     "p": 0.996
+    },
+    {
+     "w": "never",
+     "ini": 14.16,
+     "fin": 14.38,
+     "p": 1.0
+    },
+    {
+     "w": "came",
+     "ini": 14.38,
+     "fin": 14.6,
+     "p": 1.0
+    },
+    {
+     "w": "back.",
+     "ini": 14.6,
+     "fin": 14.86,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "D05",
+     "texto": "But Big Ear had two ears. Anything in the sky should have passed through both of them, a few minutes apart. This only passed through one.",
+     "ini": 0.0,
+     "fin": 7.78
+    },
+    {
+     "id": "D06",
+     "texto": "They looked again. And again. Other people looked, for years, with better telescopes. It never came back.",
+     "ini": 8.38,
+     "fin": 14.86
+    }
+   ],
+   "final_db": -22.4,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.2,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 29.14,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.954,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.985,
+ "media_f0_hz": 92.0
+}

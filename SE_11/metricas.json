@@ -1,0 +1,586 @@
+{
+ "guion": "SE_11.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "D07_D07",
+   "texto": "And that became the rule. If it doesn't come back, it isn't a discovery. It's a ghost story.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.03,
+     "dur_s": 5.68,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 3.087,
+     "transcripcion": "And that became the rule. If it doesn't come back. It isn't a discovery. It's a ghost story"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 2.88,
+     "dur_s": 5.68,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 3.06,
+     "transcripcion": "And that became the rule if it doesn't come back it isn't a discovery. It's a ghost story"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 1.92,
+     "dur_s": 5.2,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "and that became the rule.  If it doesn't come back, it isn't a discovery.  It's a ghost story."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 110,
+     "expr_st": 3.16,
+     "dur_s": 6.0,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 3.115,
+     "transcripcion": "And that became the rule. If it doesn't come back, it isn't a discovery. It's a ghost story."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 105,
+     "expr_st": 1.94,
+     "dur_s": 5.44,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "And that became the rule if it doesn't come back. It isn't a discovery. It's a ghost story"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.11,
+     "dur_s": 5.28,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 3.106,
+     "transcripcion": "And that became the rule. If it doesn't come back, it isn't a discovery. It's a ghost story."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.26,
+     "p": 0.613
+    },
+    {
+     "w": "that",
+     "ini": 0.26,
+     "fin": 0.4,
+     "p": 0.993
+    },
+    {
+     "w": "became",
+     "ini": 0.4,
+     "fin": 0.66,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 0.66,
+     "fin": 0.92,
+     "p": 0.998
+    },
+    {
+     "w": "rule.",
+     "ini": 0.92,
+     "fin": 1.22,
+     "p": 0.993
+    },
+    {
+     "w": "If",
+     "ini": 1.76,
+     "fin": 1.92,
+     "p": 0.982
+    },
+    {
+     "w": "it",
+     "ini": 1.92,
+     "fin": 2.0,
+     "p": 0.998
+    },
+    {
+     "w": "doesn't",
+     "ini": 2.0,
+     "fin": 2.32,
+     "p": 0.997
+    },
+    {
+     "w": "come",
+     "ini": 2.32,
+     "fin": 2.46,
+     "p": 0.998
+    },
+    {
+     "w": "back,",
+     "ini": 2.46,
+     "fin": 2.78,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 3.34,
+     "fin": 3.48,
+     "p": 0.978
+    },
+    {
+     "w": "isn't",
+     "ini": 3.48,
+     "fin": 3.82,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 3.82,
+     "fin": 3.84,
+     "p": 0.998
+    },
+    {
+     "w": "discovery.",
+     "ini": 3.84,
+     "fin": 4.3,
+     "p": 0.979
+    },
+    {
+     "w": "It's",
+     "ini": 4.82,
+     "fin": 5.06,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 5.06,
+     "fin": 5.1,
+     "p": 0.999
+    },
+    {
+     "w": "ghost",
+     "ini": 5.1,
+     "fin": 5.3,
+     "p": 0.984
+    },
+    {
+     "w": "story.",
+     "ini": 5.3,
+     "fin": 5.72,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "D07",
+     "texto": "And that became the rule. If it doesn't come back, it isn't a discovery. It's a ghost story.",
+     "ini": 0.0,
+     "fin": 5.72
+    }
+   ],
+   "final_db": -99.2,
+   "pico_db": -10.3
+  },
+  {
+   "id": "E01_E03",
+   "texto": "Which takes us back to Australia. Summer, 2020. Once again, it's a student. An intern named Shane Smith is going through the old recordings, and finds the tone. The team gives it a name. Breakthrough Listen Candidate One. B. L. C. One.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.905,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 3.03,
+     "dur_s": 16.0,
+     "vocales_s": 3.75,
+     "atasco": false,
+     "total": 2.997,
+     "transcripcion": "which takes us back to Australia summer 2020 once again as a student an intern named Shane Smith  is going through the old recordings and finds the tone the team gives it a name breakthrough  listen candidate one BLC one"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.681,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 93,
+     "expr_st": 2.57,
+     "dur_s": 16.08,
+     "vocales_s": 3.73,
+     "atasco": false,
+     "total": 2.681,
+     "transcripcion": "Which takes us back to Australia.  Summer 2020.  Once again, it's a student. An intern named Shane Smith is going through the old recordings and finds the tone. The team gives it a name.  Breakthrough Listen Candidate 1, BLC1."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.929,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.58,
+     "dur_s": 16.24,
+     "vocales_s": 3.69,
+     "atasco": false,
+     "total": 2.93,
+     "transcripcion": "Which takes us back to Australia summer 2020 once again  It's a student an intern named Shane Smith is going through the old recordings and finds the tone  The team gives it a name  Breakthrough listen candidate one be LC one"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.681,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.63,
+     "dur_s": 14.64,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.689,
+     "transcripcion": "which takes us back to Australia. Summer 2020. Once again, it's a student. An intern named  Shane Smith is going through the old recordings and finds the tone. The team gives it a name.  Breakthrough Listen Candidate 1, BLC-1"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.681,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 92,
+     "expr_st": 3.26,
+     "dur_s": 15.04,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "Which takes us back to Australia, summer 2020.  Once again, it's a student.  An intern named Shane Smith is going through the old recordings  and finds the tone.  The team gives it a name.  Breakthrough Listen Candidate 1 BLC1."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.681,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 1.93,
+     "dur_s": 16.4,
+     "vocales_s": 3.66,
+     "atasco": false,
+     "total": 2.55,
+     "transcripcion": "Which takes us back to Australia, summer 2020. Once again, it's a student. An intern named  Shane Smith is going through the old recordings and finds the tone. The team gives it a name.  Breakthrough Listen Candidate 1, BLC-1"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "which",
+     "ini": 0.0,
+     "fin": 0.32,
+     "p": 0.577
+    },
+    {
+     "w": "takes",
+     "ini": 0.32,
+     "fin": 0.56,
+     "p": 0.997
+    },
+    {
+     "w": "us",
+     "ini": 0.56,
+     "fin": 0.7,
+     "p": 0.999
+    },
+    {
+     "w": "back",
+     "ini": 0.7,
+     "fin": 0.92,
+     "p": 0.998
+    },
+    {
+     "w": "to",
+     "ini": 0.92,
+     "fin": 1.1,
+     "p": 0.998
+    },
+    {
+     "w": "Australia",
+     "ini": 1.1,
+     "fin": 1.52,
+     "p": 0.989
+    },
+    {
+     "w": "summer",
+     "ini": 1.52,
+     "fin": 2.66,
+     "p": 0.232
+    },
+    {
+     "w": "2020",
+     "ini": 2.66,
+     "fin": 3.68,
+     "p": 0.955
+    },
+    {
+     "w": "once",
+     "ini": 3.68,
+     "fin": 4.54,
+     "p": 0.782
+    },
+    {
+     "w": "again",
+     "ini": 4.54,
+     "fin": 4.84,
+     "p": 0.999
+    },
+    {
+     "w": "as",
+     "ini": 4.84,
+     "fin": 5.0,
+     "p": 0.836
+    },
+    {
+     "w": "a",
+     "ini": 5.0,
+     "fin": 5.12,
+     "p": 0.985
+    },
+    {
+     "w": "student",
+     "ini": 5.12,
+     "fin": 5.4,
+     "p": 0.999
+    },
+    {
+     "w": "an",
+     "ini": 5.4,
+     "fin": 6.22,
+     "p": 0.637
+    },
+    {
+     "w": "intern",
+     "ini": 6.22,
+     "fin": 6.56,
+     "p": 0.978
+    },
+    {
+     "w": "named",
+     "ini": 6.56,
+     "fin": 6.86,
+     "p": 0.995
+    },
+    {
+     "w": "Shane",
+     "ini": 6.86,
+     "fin": 7.18,
+     "p": 0.906
+    },
+    {
+     "w": "Smith",
+     "ini": 7.18,
+     "fin": 7.48,
+     "p": 0.977
+    },
+    {
+     "w": "is",
+     "ini": 7.48,
+     "fin": 7.68,
+     "p": 0.986
+    },
+    {
+     "w": "going",
+     "ini": 7.68,
+     "fin": 7.86,
+     "p": 0.999
+    },
+    {
+     "w": "through",
+     "ini": 7.86,
+     "fin": 8.04,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 8.04,
+     "fin": 8.2,
+     "p": 0.999
+    },
+    {
+     "w": "old",
+     "ini": 8.2,
+     "fin": 8.34,
+     "p": 0.998
+    },
+    {
+     "w": "recordings",
+     "ini": 8.34,
+     "fin": 8.78,
+     "p": 0.996
+    },
+    {
+     "w": "and",
+     "ini": 8.78,
+     "fin": 9.42,
+     "p": 0.997
+    },
+    {
+     "w": "finds",
+     "ini": 9.42,
+     "fin": 9.68,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 9.68,
+     "fin": 9.86,
+     "p": 0.998
+    },
+    {
+     "w": "tone",
+     "ini": 9.86,
+     "fin": 10.14,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 10.14,
+     "fin": 10.92,
+     "p": 0.788
+    },
+    {
+     "w": "team",
+     "ini": 10.92,
+     "fin": 11.16,
+     "p": 1.0
+    },
+    {
+     "w": "gives",
+     "ini": 11.16,
+     "fin": 11.44,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 11.44,
+     "fin": 11.56,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 11.56,
+     "fin": 11.66,
+     "p": 0.999
+    },
+    {
+     "w": "name",
+     "ini": 11.66,
+     "fin": 11.94,
+     "p": 0.999
+    },
+    {
+     "w": "breakthrough",
+     "ini": 11.94,
+     "fin": 12.78,
+     "p": 0.839
+    },
+    {
+     "w": "listen",
+     "ini": 12.78,
+     "fin": 13.26,
+     "p": 0.002
+    },
+    {
+     "w": "candidate",
+     "ini": 13.26,
+     "fin": 13.92,
+     "p": 0.416
+    },
+    {
+     "w": "one",
+     "ini": 13.92,
+     "fin": 14.38,
+     "p": 0.557
+    },
+    {
+     "w": "BLC",
+     "ini": 14.38,
+     "fin": 15.42,
+     "p": 0.615
+    },
+    {
+     "w": "one",
+     "ini": 15.42,
+     "fin": 15.84,
+     "p": 0.609
+    }
+   ],
+   "frases": [
+    {
+     "id": "E01",
+     "texto": "Which takes us back to Australia.",
+     "ini": 0.0,
+     "fin": 1.52
+    },
+    {
+     "id": "E02",
+     "texto": "Summer, 2020. Once again, it's a student. An intern named Shane Smith is going through the old recordings, and finds the tone.",
+     "ini": 1.52,
+     "fin": 10.14
+    },
+    {
+     "id": "E03",
+     "texto": "The team gives it a name. Breakthrough Listen Candidate One. B L C One.",
+     "ini": 10.14,
+     "fin": 15.84
+    }
+   ],
+   "final_db": -32.6,
+   "pico_db": -10.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 22.91,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.953,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.095,
+ "media_f0_hz": 105.0
+}

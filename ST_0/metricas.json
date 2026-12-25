@@ -1,0 +1,610 @@
+{
+ "guion": "ST_0.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "T01_T02",
+   "texto": "In 1967, a student in England found something in the sky that wasn't supposed to be there. A pulse. Every one and a third seconds. So regular, it looked manufactured.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.9,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.09,
+     "dur_s": 11.68,
+     "vocales_s": 4.11,
+     "atasco": false,
+     "total": 2.804,
+     "transcripcion": "In 1967, a student in England found something in the sky that wasn't supposed to be there.  A pulse. Everyone in a third seconds.  So regular, it looked manufactured."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.9,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.06,
+     "dur_s": 11.2,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "In 1967, a student in England found something in the sky that wasn't supposed to be there.  A pulse. Everyone in a third seconds.  So regular. It looked manufactured."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.84,
+     "dur_s": 11.52,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.956,
+     "transcripcion": "In 1967, a student in England found something in the sky that wasn't supposed to be there.  A pulse. Everyone in a third seconds. So regular. It looked manufactured."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.933,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 1.91,
+     "dur_s": 11.28,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.8,
+     "transcripcion": "In 1967, a student in England found something in the sky that wasn't supposed to be there—a pulse, every one and a third seconds.  So regular. It looked manufactured."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.9,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 2.63,
+     "dur_s": 9.84,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "In 1967, a student in England found something in the sky that wasn't supposed to be there.  A pulse.  Everyone in a third seconds.  So regular, it looked manufactured."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.9,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.5,
+     "dur_s": 10.48,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "In 1967, a student in England found something in the sky that wasn't supposed to be there,  a pulse, everyone in a third seconds.  So regular, it looked manufactured."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.32,
+     "p": 0.934
+    },
+    {
+     "w": "1967,",
+     "ini": 0.32,
+     "fin": 1.06,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 1.96,
+     "fin": 2.06,
+     "p": 0.996
+    },
+    {
+     "w": "student",
+     "ini": 2.06,
+     "fin": 2.34,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 2.34,
+     "fin": 2.54,
+     "p": 0.997
+    },
+    {
+     "w": "England",
+     "ini": 2.54,
+     "fin": 2.78,
+     "p": 0.998
+    },
+    {
+     "w": "found",
+     "ini": 2.78,
+     "fin": 3.08,
+     "p": 0.997
+    },
+    {
+     "w": "something",
+     "ini": 3.08,
+     "fin": 3.44,
+     "p": 0.998
+    },
+    {
+     "w": "in",
+     "ini": 3.44,
+     "fin": 3.6,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 3.6,
+     "fin": 3.7,
+     "p": 0.999
+    },
+    {
+     "w": "sky",
+     "ini": 3.7,
+     "fin": 3.94,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 3.94,
+     "fin": 4.12,
+     "p": 0.99
+    },
+    {
+     "w": "wasn't",
+     "ini": 4.12,
+     "fin": 4.42,
+     "p": 0.992
+    },
+    {
+     "w": "supposed",
+     "ini": 4.42,
+     "fin": 4.66,
+     "p": 0.995
+    },
+    {
+     "w": "to",
+     "ini": 4.66,
+     "fin": 4.88,
+     "p": 0.999
+    },
+    {
+     "w": "be",
+     "ini": 4.88,
+     "fin": 5.0,
+     "p": 0.999
+    },
+    {
+     "w": "there.",
+     "ini": 5.0,
+     "fin": 5.2,
+     "p": 0.998
+    },
+    {
+     "w": "A",
+     "ini": 5.9,
+     "fin": 5.98,
+     "p": 0.983
+    },
+    {
+     "w": "pulse.",
+     "ini": 5.98,
+     "fin": 6.22,
+     "p": 0.975
+    },
+    {
+     "w": "Everyone",
+     "ini": 7.02,
+     "fin": 7.38,
+     "p": 0.603
+    },
+    {
+     "w": "in",
+     "ini": 7.38,
+     "fin": 7.66,
+     "p": 0.988
+    },
+    {
+     "w": "a",
+     "ini": 7.66,
+     "fin": 7.78,
+     "p": 0.987
+    },
+    {
+     "w": "third",
+     "ini": 7.78,
+     "fin": 7.9,
+     "p": 0.973
+    },
+    {
+     "w": "seconds.",
+     "ini": 7.9,
+     "fin": 8.32,
+     "p": 0.738
+    },
+    {
+     "w": "So",
+     "ini": 9.16,
+     "fin": 9.34,
+     "p": 0.995
+    },
+    {
+     "w": "regular.",
+     "ini": 9.34,
+     "fin": 9.68,
+     "p": 0.924
+    },
+    {
+     "w": "It",
+     "ini": 10.22,
+     "fin": 10.32,
+     "p": 0.992
+    },
+    {
+     "w": "looked",
+     "ini": 10.32,
+     "fin": 10.5,
+     "p": 0.994
+    },
+    {
+     "w": "manufactured.",
+     "ini": 10.5,
+     "fin": 11.06,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "T01",
+     "texto": "In 1967, a student in England found something in the sky that wasn't supposed to be there.",
+     "ini": 0.0,
+     "fin": 5.2
+    },
+    {
+     "id": "T02",
+     "texto": "A pulse. Every one and a third seconds. So regular, it looked manufactured.",
+     "ini": 5.9,
+     "fin": 11.06
+    }
+   ],
+   "final_db": -70.4,
+   "pico_db": -11.9
+  },
+  {
+   "id": "T03_T03",
+   "texto": "Her name was Jocelyn Bell. She was twenty-four. She'd helped to build the telescope by hand, a field full of posts and wire, and every day she read thirty metres of paper, by eye.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.886,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 2.45,
+     "dur_s": 10.88,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "Her name was Jocelyn Bell. She was 24.  She'd helped to build the telescope by hand, a field full of posts and wire,  and every day she read 30 meters of paper by eye."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.886,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.73,
+     "dur_s": 11.84,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Her name was Jocelyn Bell. She was 24.  She'd helped to build the telescope by hand, a field full of posts and wire,  and every day she read 30 meters of paper by eye."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.886,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.46,
+     "dur_s": 12.72,
+     "vocales_s": 3.85,
+     "atasco": false,
+     "total": 2.862,
+     "transcripcion": "Her name was Jocelyn Bell. She was 24.  She'd helped to build the telescope by hand, a field full of posts and wire,  and every day she read 30 meters of paper by eye."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.886,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.62,
+     "dur_s": 11.2,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Her name was Jocelyn Bell. She was 24.  She'd helped to build the telescope by hand, a field full of posts and wire,  and every day she read 30 meters of paper by eye."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.886,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 92,
+     "expr_st": 2.47,
+     "dur_s": 11.04,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "Her name was Jocelyn Bell.  She was 24, she'd helped to build the telescope by hand,  a field full of posts and wire,  and every day she read 30 meters of paper by eye."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.886,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 103,
+     "expr_st": 2.37,
+     "dur_s": 10.88,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "Her name was Jocelyn Bell. She was 24. She'd helped to build the telescope by hand, a field full of posts and wire, and every day she read 30 meters of paper by eye."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Her",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.858
+    },
+    {
+     "w": "name",
+     "ini": 0.68,
+     "fin": 0.9,
+     "p": 0.998
+    },
+    {
+     "w": "was",
+     "ini": 0.9,
+     "fin": 1.08,
+     "p": 0.993
+    },
+    {
+     "w": "Jocelyn",
+     "ini": 1.08,
+     "fin": 1.6,
+     "p": 0.971
+    },
+    {
+     "w": "Bell.",
+     "ini": 1.6,
+     "fin": 1.86,
+     "p": 0.931
+    },
+    {
+     "w": "She",
+     "ini": 2.54,
+     "fin": 2.7,
+     "p": 0.995
+    },
+    {
+     "w": "was",
+     "ini": 2.7,
+     "fin": 2.84,
+     "p": 0.998
+    },
+    {
+     "w": "24.",
+     "ini": 2.84,
+     "fin": 3.28,
+     "p": 0.933
+    },
+    {
+     "w": "She'd",
+     "ini": 4.0,
+     "fin": 4.26,
+     "p": 0.93
+    },
+    {
+     "w": "helped",
+     "ini": 4.26,
+     "fin": 4.42,
+     "p": 0.653
+    },
+    {
+     "w": "to",
+     "ini": 4.42,
+     "fin": 4.58,
+     "p": 0.957
+    },
+    {
+     "w": "build",
+     "ini": 4.58,
+     "fin": 4.78,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 4.78,
+     "fin": 4.96,
+     "p": 0.989
+    },
+    {
+     "w": "telescope",
+     "ini": 4.96,
+     "fin": 5.36,
+     "p": 0.977
+    },
+    {
+     "w": "by",
+     "ini": 5.36,
+     "fin": 5.6,
+     "p": 0.993
+    },
+    {
+     "w": "hand,",
+     "ini": 5.6,
+     "fin": 6.0,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 6.3,
+     "fin": 6.42,
+     "p": 0.994
+    },
+    {
+     "w": "field",
+     "ini": 6.42,
+     "fin": 6.68,
+     "p": 0.998
+    },
+    {
+     "w": "full",
+     "ini": 6.68,
+     "fin": 6.94,
+     "p": 0.985
+    },
+    {
+     "w": "of",
+     "ini": 6.94,
+     "fin": 7.08,
+     "p": 0.999
+    },
+    {
+     "w": "posts",
+     "ini": 7.08,
+     "fin": 7.4,
+     "p": 0.995
+    },
+    {
+     "w": "and",
+     "ini": 7.4,
+     "fin": 7.62,
+     "p": 0.994
+    },
+    {
+     "w": "wire,",
+     "ini": 7.62,
+     "fin": 7.96,
+     "p": 0.998
+    },
+    {
+     "w": "and",
+     "ini": 8.42,
+     "fin": 8.56,
+     "p": 0.994
+    },
+    {
+     "w": "every",
+     "ini": 8.56,
+     "fin": 8.76,
+     "p": 0.888
+    },
+    {
+     "w": "day",
+     "ini": 8.76,
+     "fin": 9.0,
+     "p": 0.999
+    },
+    {
+     "w": "she",
+     "ini": 9.0,
+     "fin": 9.22,
+     "p": 0.755
+    },
+    {
+     "w": "read",
+     "ini": 9.22,
+     "fin": 9.42,
+     "p": 0.972
+    },
+    {
+     "w": "30",
+     "ini": 9.42,
+     "fin": 9.78,
+     "p": 0.904
+    },
+    {
+     "w": "meters",
+     "ini": 9.78,
+     "fin": 9.96,
+     "p": 0.875
+    },
+    {
+     "w": "of",
+     "ini": 9.96,
+     "fin": 10.2,
+     "p": 0.999
+    },
+    {
+     "w": "paper",
+     "ini": 10.2,
+     "fin": 10.56,
+     "p": 0.999
+    },
+    {
+     "w": "by",
+     "ini": 10.56,
+     "fin": 11.14,
+     "p": 0.917
+    },
+    {
+     "w": "eye.",
+     "ini": 11.14,
+     "fin": 11.4,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "T03",
+     "texto": "Her name was Jocelyn Bell. She was twenty-four. She'd helped to build the telescope by hand, a field full of posts and wire, and every day she read thirty metres of paper, by eye.",
+     "ini": 0.0,
+     "fin": 11.4
+    }
+   ],
+   "final_db": -61.9,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 24.13,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.893,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.785,
+ "media_f0_hz": 100.0
+}

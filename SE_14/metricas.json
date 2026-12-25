@@ -1,0 +1,742 @@
+{
+ "guion": "SE_14.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "E10_E11",
+   "texto": "In the same month the world heard that somebody might be calling, we lost the phone. So a researcher named Sofia Sheikh and her team went looking in the last place you'd expect to find an alien. The trash.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.949,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 1.81,
+     "dur_s": 10.96,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.787,
+     "transcripcion": "In the same month the world heard that somebody might be calling, we lost the phone.  So a researcher named Sophia Shake and her team went looking in the last place you'd expect to find an alien, the trash."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.949,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 93,
+     "expr_st": 1.86,
+     "dur_s": 11.2,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "In the same month the world heard that somebody might be calling, we lost the phone.  So a researcher named Sophia Shake and her team went looking in the last place you'd expect to find an alien, the trash."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.949,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.64,
+     "dur_s": 12.16,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "In the same month, the world heard that somebody might be calling.  We lost the phone.  So a researcher named Sophia Shake and her team went looking in the last place you'd expect  to find an alien, the trash."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.949,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 91,
+     "expr_st": 1.63,
+     "dur_s": 12.0,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.756,
+     "transcripcion": "In the same month the world heard that somebody might be calling we lost the phone  So a researcher named Sophia shake and her team went looking in the last place you'd expect to find an alien  the trash"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.949,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 1.82,
+     "dur_s": 10.8,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.791,
+     "transcripcion": "In the same month the world heard that somebody might be calling, we lost the phone.  So a researcher named Sophia Shake and her team went looking in the last place you'd expect to find an alien, the trash."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.949,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 104,
+     "expr_st": 2.64,
+     "dur_s": 10.48,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "In the same month the world heard that somebody might be calling, we lost the phone.  So a researcher named Sophia Shake and her team went looking in the last place you'd expect to find an alien, the trash."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.833
+    },
+    {
+     "w": "the",
+     "ini": 0.64,
+     "fin": 0.74,
+     "p": 0.992
+    },
+    {
+     "w": "same",
+     "ini": 0.74,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "month,",
+     "ini": 0.98,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 1.44,
+     "fin": 1.46,
+     "p": 0.995
+    },
+    {
+     "w": "world",
+     "ini": 1.46,
+     "fin": 1.76,
+     "p": 0.998
+    },
+    {
+     "w": "heard",
+     "ini": 1.76,
+     "fin": 2.06,
+     "p": 0.996
+    },
+    {
+     "w": "that",
+     "ini": 2.06,
+     "fin": 2.26,
+     "p": 0.986
+    },
+    {
+     "w": "somebody",
+     "ini": 2.26,
+     "fin": 2.58,
+     "p": 0.984
+    },
+    {
+     "w": "might",
+     "ini": 2.58,
+     "fin": 2.8,
+     "p": 0.998
+    },
+    {
+     "w": "be",
+     "ini": 2.8,
+     "fin": 2.94,
+     "p": 0.999
+    },
+    {
+     "w": "calling.",
+     "ini": 2.94,
+     "fin": 3.28,
+     "p": 0.998
+    },
+    {
+     "w": "We",
+     "ini": 3.9,
+     "fin": 4.02,
+     "p": 0.988
+    },
+    {
+     "w": "lost",
+     "ini": 4.02,
+     "fin": 4.26,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 4.26,
+     "fin": 4.42,
+     "p": 0.993
+    },
+    {
+     "w": "phone.",
+     "ini": 4.42,
+     "fin": 4.7,
+     "p": 0.998
+    },
+    {
+     "w": "So",
+     "ini": 5.48,
+     "fin": 5.66,
+     "p": 0.988
+    },
+    {
+     "w": "a",
+     "ini": 5.66,
+     "fin": 5.8,
+     "p": 0.85
+    },
+    {
+     "w": "researcher",
+     "ini": 5.8,
+     "fin": 6.16,
+     "p": 0.996
+    },
+    {
+     "w": "named",
+     "ini": 6.16,
+     "fin": 6.54,
+     "p": 0.998
+    },
+    {
+     "w": "Sophia",
+     "ini": 6.54,
+     "fin": 6.94,
+     "p": 0.868
+    },
+    {
+     "w": "Shake",
+     "ini": 6.94,
+     "fin": 7.34,
+     "p": 0.631
+    },
+    {
+     "w": "and",
+     "ini": 7.34,
+     "fin": 7.88,
+     "p": 0.745
+    },
+    {
+     "w": "her",
+     "ini": 7.88,
+     "fin": 8.0,
+     "p": 0.999
+    },
+    {
+     "w": "team",
+     "ini": 8.0,
+     "fin": 8.22,
+     "p": 0.999
+    },
+    {
+     "w": "went",
+     "ini": 8.22,
+     "fin": 8.42,
+     "p": 0.98
+    },
+    {
+     "w": "looking",
+     "ini": 8.42,
+     "fin": 8.7,
+     "p": 0.996
+    },
+    {
+     "w": "in",
+     "ini": 8.7,
+     "fin": 8.86,
+     "p": 0.98
+    },
+    {
+     "w": "the",
+     "ini": 8.86,
+     "fin": 8.96,
+     "p": 0.998
+    },
+    {
+     "w": "last",
+     "ini": 8.96,
+     "fin": 9.2,
+     "p": 0.998
+    },
+    {
+     "w": "place",
+     "ini": 9.2,
+     "fin": 9.44,
+     "p": 0.998
+    },
+    {
+     "w": "you'd",
+     "ini": 9.44,
+     "fin": 9.64,
+     "p": 0.987
+    },
+    {
+     "w": "expect",
+     "ini": 9.64,
+     "fin": 9.9,
+     "p": 0.995
+    },
+    {
+     "w": "to",
+     "ini": 9.9,
+     "fin": 10.12,
+     "p": 0.998
+    },
+    {
+     "w": "find",
+     "ini": 10.12,
+     "fin": 10.26,
+     "p": 0.999
+    },
+    {
+     "w": "an",
+     "ini": 10.26,
+     "fin": 10.4,
+     "p": 0.996
+    },
+    {
+     "w": "alien,",
+     "ini": 10.4,
+     "fin": 10.66,
+     "p": 0.99
+    },
+    {
+     "w": "the",
+     "ini": 11.56,
+     "fin": 11.62,
+     "p": 0.886
+    },
+    {
+     "w": "trash.",
+     "ini": 11.62,
+     "fin": 11.86,
+     "p": 0.887
+    }
+   ],
+   "frases": [
+    {
+     "id": "E10",
+     "texto": "In the same month the world heard that somebody might be calling, we lost the phone.",
+     "ini": 0.0,
+     "fin": 4.7
+    },
+    {
+     "id": "E11",
+     "texto": "So a researcher named Sofia Sheikh and her team went looking in the last place you'd expect to find an alien. The trash.",
+     "ini": 5.48,
+     "fin": 11.86
+    }
+   ],
+   "final_db": -50.5,
+   "pico_db": -11.8
+  },
+  {
+   "id": "E12_E13",
+   "texto": "The computer had thrown out a mountain of signals, because they were obviously ours. And in that pile, there were dozens with the same shape, and the same slow drift, at other frequencies. Only these ones were there when the telescope was looking somewhere else.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 1.99,
+     "dur_s": 15.04,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "The computer had thrown out a mountain of signals, because they were obviously ours.  And in that pile, there were dozens with the same shape and the same slow drift at other frequencies.  Only these ones were there when the telescope was looking somewhere else."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.69,
+     "dur_s": 13.76,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 3.023,
+     "transcripcion": "The computer had thrown out a mountain of signals because they were obviously ours.  And in that pile, there were dozens with the same shape and the same slow drift at other frequencies.  Only these ones were there when the telescope was looking somewhere else."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.46,
+     "dur_s": 13.84,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.974,
+     "transcripcion": "The computer had thrown out a mountain of signals because they were obviously ours.  And in that pile, there were dozens with the same shape and the same slow drift at other frequencies.  Only these ones were there when the telescope was looking somewhere else."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 93,
+     "expr_st": 1.98,
+     "dur_s": 13.76,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "The computer had thrown out a mountain of signals because they were obviously ours,  and in that pile, there were dozens with the same shape  and the same slow drift at other frequencies.  Only these ones were there when the telescope was looking somewhere else."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.72,
+     "dur_s": 13.36,
+     "vocales_s": 5.76,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "The computer had thrown out a mountain of signals because they were obviously ours,  and in that pile there were dozens with the same shape and the same slow drift at other frequencies.  Only these ones were there when the telescope was looking somewhere else."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.23,
+     "dur_s": 12.8,
+     "vocales_s": 6.02,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "The computer had thrown out a mountain of signals because they were obviously ours,  and in that pile there were dozens with the same shape and the same slow drift at other frequencies.  Only these ones were there when the telescope was looking somewhere else."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.36,
+     "p": 0.887
+    },
+    {
+     "w": "computer",
+     "ini": 0.36,
+     "fin": 0.72,
+     "p": 0.997
+    },
+    {
+     "w": "had",
+     "ini": 0.72,
+     "fin": 0.92,
+     "p": 0.997
+    },
+    {
+     "w": "thrown",
+     "ini": 0.92,
+     "fin": 1.16,
+     "p": 0.998
+    },
+    {
+     "w": "out",
+     "ini": 1.16,
+     "fin": 1.36,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 1.36,
+     "fin": 1.44,
+     "p": 0.996
+    },
+    {
+     "w": "mountain",
+     "ini": 1.44,
+     "fin": 1.66,
+     "p": 0.99
+    },
+    {
+     "w": "of",
+     "ini": 1.66,
+     "fin": 1.88,
+     "p": 1.0
+    },
+    {
+     "w": "signals",
+     "ini": 1.88,
+     "fin": 2.28,
+     "p": 0.996
+    },
+    {
+     "w": "because",
+     "ini": 2.28,
+     "fin": 2.6,
+     "p": 0.838
+    },
+    {
+     "w": "they",
+     "ini": 2.6,
+     "fin": 2.78,
+     "p": 0.996
+    },
+    {
+     "w": "were",
+     "ini": 2.78,
+     "fin": 2.92,
+     "p": 0.995
+    },
+    {
+     "w": "obviously",
+     "ini": 2.92,
+     "fin": 3.42,
+     "p": 0.985
+    },
+    {
+     "w": "ours,",
+     "ini": 3.42,
+     "fin": 3.82,
+     "p": 0.989
+    },
+    {
+     "w": "and",
+     "ini": 4.56,
+     "fin": 4.68,
+     "p": 0.987
+    },
+    {
+     "w": "in",
+     "ini": 4.68,
+     "fin": 4.8,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 4.8,
+     "fin": 4.96,
+     "p": 0.995
+    },
+    {
+     "w": "pile",
+     "ini": 4.96,
+     "fin": 5.3,
+     "p": 0.999
+    },
+    {
+     "w": "there",
+     "ini": 5.3,
+     "fin": 5.52,
+     "p": 0.779
+    },
+    {
+     "w": "were",
+     "ini": 5.52,
+     "fin": 5.64,
+     "p": 0.996
+    },
+    {
+     "w": "dozens",
+     "ini": 5.64,
+     "fin": 5.98,
+     "p": 0.998
+    },
+    {
+     "w": "with",
+     "ini": 5.98,
+     "fin": 6.28,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 6.28,
+     "fin": 6.38,
+     "p": 0.999
+    },
+    {
+     "w": "same",
+     "ini": 6.38,
+     "fin": 6.62,
+     "p": 0.999
+    },
+    {
+     "w": "shape",
+     "ini": 6.62,
+     "fin": 6.96,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 6.96,
+     "fin": 7.52,
+     "p": 0.764
+    },
+    {
+     "w": "the",
+     "ini": 7.52,
+     "fin": 7.64,
+     "p": 0.992
+    },
+    {
+     "w": "same",
+     "ini": 7.64,
+     "fin": 7.84,
+     "p": 0.999
+    },
+    {
+     "w": "slow",
+     "ini": 7.84,
+     "fin": 8.18,
+     "p": 0.971
+    },
+    {
+     "w": "drift",
+     "ini": 8.18,
+     "fin": 8.5,
+     "p": 0.994
+    },
+    {
+     "w": "at",
+     "ini": 8.5,
+     "fin": 9.0,
+     "p": 0.955
+    },
+    {
+     "w": "other",
+     "ini": 9.0,
+     "fin": 9.22,
+     "p": 0.999
+    },
+    {
+     "w": "frequencies.",
+     "ini": 9.22,
+     "fin": 9.74,
+     "p": 0.999
+    },
+    {
+     "w": "Only",
+     "ini": 10.36,
+     "fin": 10.64,
+     "p": 0.992
+    },
+    {
+     "w": "these",
+     "ini": 10.64,
+     "fin": 10.86,
+     "p": 0.997
+    },
+    {
+     "w": "ones",
+     "ini": 10.86,
+     "fin": 11.08,
+     "p": 0.987
+    },
+    {
+     "w": "were",
+     "ini": 11.08,
+     "fin": 11.28,
+     "p": 0.994
+    },
+    {
+     "w": "there",
+     "ini": 11.28,
+     "fin": 11.46,
+     "p": 0.999
+    },
+    {
+     "w": "when",
+     "ini": 11.46,
+     "fin": 11.64,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 11.64,
+     "fin": 11.74,
+     "p": 0.998
+    },
+    {
+     "w": "telescope",
+     "ini": 11.74,
+     "fin": 12.14,
+     "p": 0.997
+    },
+    {
+     "w": "was",
+     "ini": 12.14,
+     "fin": 12.38,
+     "p": 0.998
+    },
+    {
+     "w": "looking",
+     "ini": 12.38,
+     "fin": 12.62,
+     "p": 0.998
+    },
+    {
+     "w": "somewhere",
+     "ini": 12.62,
+     "fin": 12.96,
+     "p": 0.997
+    },
+    {
+     "w": "else.",
+     "ini": 12.96,
+     "fin": 13.2,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "E12",
+     "texto": "The computer had thrown out a mountain of signals, because they were obviously ours. And in that pile, there were dozens with the same shape, and the same slow drift, at other frequencies.",
+     "ini": 0.0,
+     "fin": 9.74
+    },
+    {
+     "id": "E13",
+     "texto": "Only these ones were there when the telescope was looking somewhere else.",
+     "ini": 10.36,
+     "fin": 13.2
+    }
+   ],
+   "final_db": -29.5,
+   "pico_db": -10.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.7,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 26.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.974,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.68,
+ "media_f0_hz": 98.0
+}

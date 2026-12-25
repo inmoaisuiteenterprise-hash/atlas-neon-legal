@@ -1,0 +1,586 @@
+{
+ "guion": "SE_19.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "H04_H05",
+   "texto": "In the end, it was a father and daughter in the United States who cracked it. The signal was a picture. Five clusters of white dots. Five amino acids, the building blocks of life. So, solved? Not quite. They know what it shows. They're still arguing about what it means.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 100,
+     "expr_st": 2.35,
+     "dur_s": 17.04,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.953,
+     "transcripcion": "In the end, it was a father and daughter in the United States who cracked it.  The signal was a picture.  Five clusters of white dots.  Five amino acids, the building blocks of life.  So, solved?  Not quite.  They know what it shows.  They're still arguing about what it means."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 107,
+     "expr_st": 3.14,
+     "dur_s": 15.36,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 3.107,
+     "transcripcion": "In the end, it was a father and daughter in the United States who cracked it.  The signal was a picture.  Five clusters of white dots, five amino acids, the building blocks of life.  So solved?  Not quite.  They know what it shows.  They're still arguing about what it means."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.38,
+     "dur_s": 15.84,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "In the end, it was a father and daughter in the United States who cracked it.  The signal was a picture, five clusters of white dots, five amino acids, the building blocks of life.  So, solved, not quite.  They know what it shows, they're still arguing about what it means."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 106,
+     "expr_st": 2.99,
+     "dur_s": 18.48,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 3.075,
+     "transcripcion": "In the end, it was a father and daughter in the United States who cracked it.  The signal was a picture.  Five clusters of white dots, five amino acids, the building blocks of life.  So, solved, not quite.  They know what it shows. They're still arguing about what it means."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.89,
+     "dur_s": 17.04,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 3.061,
+     "transcripcion": "In the end, it was a father and daughter in the United States who cracked it.  The signal was a picture, five clusters of white dots, five amino acids, the building blocks  of life.  So, solved?  Not quite.  They know what it shows, they're still arguing about what it means."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.38,
+     "dur_s": 16.72,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "In the end, it was a father and daughter in the United States who cracked it.  The signal was a picture.  Five clusters of white dots.  Five amino acids. The building blocks of life.  So, solved. Not quite.  They know what it shows. They're still arguing about what it means."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.741
+    },
+    {
+     "w": "the",
+     "ini": 0.4,
+     "fin": 0.5,
+     "p": 0.998
+    },
+    {
+     "w": "end,",
+     "ini": 0.5,
+     "fin": 0.74,
+     "p": 0.997
+    },
+    {
+     "w": "it",
+     "ini": 0.82,
+     "fin": 0.86,
+     "p": 0.992
+    },
+    {
+     "w": "was",
+     "ini": 0.86,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 0.98,
+     "fin": 1.08,
+     "p": 0.988
+    },
+    {
+     "w": "father",
+     "ini": 1.08,
+     "fin": 1.38,
+     "p": 0.996
+    },
+    {
+     "w": "and",
+     "ini": 1.38,
+     "fin": 1.6,
+     "p": 0.99
+    },
+    {
+     "w": "daughter",
+     "ini": 1.6,
+     "fin": 1.88,
+     "p": 0.989
+    },
+    {
+     "w": "in",
+     "ini": 1.88,
+     "fin": 2.02,
+     "p": 0.99
+    },
+    {
+     "w": "the",
+     "ini": 2.02,
+     "fin": 2.1,
+     "p": 0.991
+    },
+    {
+     "w": "United",
+     "ini": 2.1,
+     "fin": 2.28,
+     "p": 0.979
+    },
+    {
+     "w": "States",
+     "ini": 2.28,
+     "fin": 2.68,
+     "p": 0.997
+    },
+    {
+     "w": "who",
+     "ini": 2.68,
+     "fin": 2.86,
+     "p": 0.982
+    },
+    {
+     "w": "cracked",
+     "ini": 2.86,
+     "fin": 3.16,
+     "p": 0.991
+    },
+    {
+     "w": "it.",
+     "ini": 3.16,
+     "fin": 3.36,
+     "p": 0.998
+    },
+    {
+     "w": "The",
+     "ini": 3.74,
+     "fin": 3.84,
+     "p": 0.989
+    },
+    {
+     "w": "signal",
+     "ini": 3.84,
+     "fin": 4.16,
+     "p": 0.997
+    },
+    {
+     "w": "was",
+     "ini": 4.16,
+     "fin": 4.36,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 4.36,
+     "fin": 4.46,
+     "p": 0.997
+    },
+    {
+     "w": "picture.",
+     "ini": 4.46,
+     "fin": 4.76,
+     "p": 0.999
+    },
+    {
+     "w": "Five",
+     "ini": 5.36,
+     "fin": 5.58,
+     "p": 0.86
+    },
+    {
+     "w": "clusters",
+     "ini": 5.58,
+     "fin": 5.98,
+     "p": 0.996
+    },
+    {
+     "w": "of",
+     "ini": 5.98,
+     "fin": 6.2,
+     "p": 0.999
+    },
+    {
+     "w": "white",
+     "ini": 6.2,
+     "fin": 6.4,
+     "p": 0.984
+    },
+    {
+     "w": "dots,",
+     "ini": 6.4,
+     "fin": 6.76,
+     "p": 0.997
+    },
+    {
+     "w": "five",
+     "ini": 7.04,
+     "fin": 7.28,
+     "p": 0.913
+    },
+    {
+     "w": "amino",
+     "ini": 7.28,
+     "fin": 7.54,
+     "p": 0.995
+    },
+    {
+     "w": "acids,",
+     "ini": 7.54,
+     "fin": 7.98,
+     "p": 0.991
+    },
+    {
+     "w": "the",
+     "ini": 8.38,
+     "fin": 8.46,
+     "p": 0.99
+    },
+    {
+     "w": "building",
+     "ini": 8.46,
+     "fin": 8.7,
+     "p": 0.994
+    },
+    {
+     "w": "blocks",
+     "ini": 8.7,
+     "fin": 9.04,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 9.04,
+     "fin": 9.2,
+     "p": 0.999
+    },
+    {
+     "w": "life.",
+     "ini": 9.2,
+     "fin": 9.44,
+     "p": 0.998
+    },
+    {
+     "w": "So",
+     "ini": 9.9,
+     "fin": 10.14,
+     "p": 0.986
+    },
+    {
+     "w": "solved?",
+     "ini": 10.14,
+     "fin": 10.96,
+     "p": 0.4
+    },
+    {
+     "w": "Not",
+     "ini": 11.32,
+     "fin": 11.54,
+     "p": 0.992
+    },
+    {
+     "w": "quite.",
+     "ini": 11.54,
+     "fin": 11.84,
+     "p": 0.998
+    },
+    {
+     "w": "They",
+     "ini": 12.22,
+     "fin": 12.32,
+     "p": 0.995
+    },
+    {
+     "w": "know",
+     "ini": 12.32,
+     "fin": 12.5,
+     "p": 0.998
+    },
+    {
+     "w": "what",
+     "ini": 12.5,
+     "fin": 12.6,
+     "p": 0.997
+    },
+    {
+     "w": "it",
+     "ini": 12.6,
+     "fin": 12.7,
+     "p": 0.998
+    },
+    {
+     "w": "shows.",
+     "ini": 12.7,
+     "fin": 12.98,
+     "p": 0.998
+    },
+    {
+     "w": "They're",
+     "ini": 13.6,
+     "fin": 13.76,
+     "p": 0.981
+    },
+    {
+     "w": "still",
+     "ini": 13.76,
+     "fin": 13.94,
+     "p": 0.999
+    },
+    {
+     "w": "arguing",
+     "ini": 13.94,
+     "fin": 14.3,
+     "p": 0.999
+    },
+    {
+     "w": "about",
+     "ini": 14.3,
+     "fin": 14.58,
+     "p": 0.993
+    },
+    {
+     "w": "what",
+     "ini": 14.58,
+     "fin": 14.78,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 14.78,
+     "fin": 14.88,
+     "p": 0.999
+    },
+    {
+     "w": "means.",
+     "ini": 14.88,
+     "fin": 15.14,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "H04",
+     "texto": "In the end, it was a father and daughter in the United States who cracked it. The signal was a picture. Five clusters of white dots. Five amino acids, the building blocks of life.",
+     "ini": 0.0,
+     "fin": 9.44
+    },
+    {
+     "id": "H05",
+     "texto": "So, solved? Not quite. They know what it shows. They're still arguing about what it means.",
+     "ini": 9.9,
+     "fin": 15.14
+    }
+   ],
+   "final_db": -28.9,
+   "pico_db": -11.3
+  },
+  {
+   "id": "H06_H06",
+   "texto": "And that message was written by humans, for humans.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.977,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 111,
+     "expr_st": 2.9,
+     "dur_s": 2.72,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 3.046,
+     "transcripcion": "And that message was written by humans, for humans."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.66,
+     "dur_s": 2.72,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 3.007,
+     "transcripcion": "and that message was written by humans for humans."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 3.39,
+     "dur_s": 3.76,
+     "vocales_s": 3.72,
+     "atasco": false,
+     "total": 3.161,
+     "transcripcion": "And that message was written by humans for humans."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 106,
+     "expr_st": 1.81,
+     "dur_s": 3.36,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "And that message was written by humans for humans."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 1.69,
+     "dur_s": 3.68,
+     "vocales_s": 3.8,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "And that message was written by humans, for humans."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 102,
+     "expr_st": 3.22,
+     "dur_s": 3.68,
+     "vocales_s": 3.8,
+     "atasco": false,
+     "total": 3.128,
+     "transcripcion": "And that message was written by humans for humans."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.62,
+     "p": 0.748
+    },
+    {
+     "w": "that",
+     "ini": 0.62,
+     "fin": 0.78,
+     "p": 0.995
+    },
+    {
+     "w": "message",
+     "ini": 0.78,
+     "fin": 1.1,
+     "p": 0.995
+    },
+    {
+     "w": "was",
+     "ini": 1.1,
+     "fin": 1.32,
+     "p": 0.999
+    },
+    {
+     "w": "written",
+     "ini": 1.32,
+     "fin": 1.56,
+     "p": 0.999
+    },
+    {
+     "w": "by",
+     "ini": 1.56,
+     "fin": 1.78,
+     "p": 0.997
+    },
+    {
+     "w": "humans",
+     "ini": 1.78,
+     "fin": 2.2,
+     "p": 0.992
+    },
+    {
+     "w": "for",
+     "ini": 2.2,
+     "fin": 3.02,
+     "p": 0.646
+    },
+    {
+     "w": "humans.",
+     "ini": 3.02,
+     "fin": 3.3,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "H06",
+     "texto": "And that message was written by humans, for humans.",
+     "ini": 0.0,
+     "fin": 3.3
+    }
+   ],
+   "final_db": -65.5,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.7,
+  "ganancia_global_db": 0.3,
+  "duracion_s": 19.6,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.265,
+ "media_f0_hz": 103.5
+}

@@ -1,0 +1,700 @@
+{
+ "guion": "SE_15.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "E14_E15",
+   "texto": "The signal from the nearest star had a family. And the family was from here. Most likely, it was some ordinary piece of electronics, mixing with another one, and leaving a ghost between them. By pure chance, it blinked in time with the telescope.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 91,
+     "expr_st": 1.68,
+     "dur_s": 13.2,
+     "vocales_s": 5.61,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "The signal from the nearest star had a family, and the family was from here.  Most likely it was some ordinary piece of electronics mixing with another one  and leaving a ghost between them. By pure chance it blinked in time with the telescope."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.51,
+     "dur_s": 13.76,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "The signal from the nearest star had a family and the family was from here.  Most likely it was some ordinary piece of electronics mixing with another one  and leaving a ghost between them. By pure chance it blinked in time with the telescope."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 91,
+     "expr_st": 2.43,
+     "dur_s": 14.24,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "The signal from the nearest star had a family and the family was from here. Most likely  it was some ordinary piece of electronics mixing with another one and leaving a ghost between them.  By pure chance it blinked in time with the telescope."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 89,
+     "expr_st": 2.97,
+     "dur_s": 14.4,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 3.076,
+     "transcripcion": "The signal from the nearest star had a family, and the family was from here.  Most likely it was some ordinary piece of electronics mixing with another one  and leaving a ghost between them. By pure chance it blinked in time with the telescope."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.56,
+     "dur_s": 13.76,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.993,
+     "transcripcion": "The signal from the nearest star had a family, and the family was from here.  Most likely it was some ordinary piece of electronics mixing with another one and leaving a ghost between them.  By pure chance, it blinked in time with the telescope."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 2.5,
+     "dur_s": 12.96,
+     "vocales_s": 5.71,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "The signal from the nearest star had a family and the family was from here  Most likely it was some ordinary piece of electronics  Mixing with another one and leaving a ghost between them by pure chance. It blinked in time with the telescope"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.28,
+     "p": 0.905
+    },
+    {
+     "w": "signal",
+     "ini": 0.28,
+     "fin": 0.58,
+     "p": 0.998
+    },
+    {
+     "w": "from",
+     "ini": 0.58,
+     "fin": 0.84,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 0.84,
+     "fin": 0.96,
+     "p": 0.999
+    },
+    {
+     "w": "nearest",
+     "ini": 0.96,
+     "fin": 1.2,
+     "p": 0.998
+    },
+    {
+     "w": "star",
+     "ini": 1.2,
+     "fin": 1.58,
+     "p": 0.99
+    },
+    {
+     "w": "had",
+     "ini": 1.58,
+     "fin": 1.78,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 1.78,
+     "fin": 1.88,
+     "p": 0.999
+    },
+    {
+     "w": "family,",
+     "ini": 1.88,
+     "fin": 2.26,
+     "p": 0.996
+    },
+    {
+     "w": "and",
+     "ini": 3.18,
+     "fin": 3.4,
+     "p": 0.991
+    },
+    {
+     "w": "the",
+     "ini": 3.4,
+     "fin": 3.5,
+     "p": 0.995
+    },
+    {
+     "w": "family",
+     "ini": 3.5,
+     "fin": 3.78,
+     "p": 0.999
+    },
+    {
+     "w": "was",
+     "ini": 3.78,
+     "fin": 3.96,
+     "p": 0.999
+    },
+    {
+     "w": "from",
+     "ini": 3.96,
+     "fin": 4.14,
+     "p": 0.998
+    },
+    {
+     "w": "here.",
+     "ini": 4.14,
+     "fin": 4.42,
+     "p": 0.998
+    },
+    {
+     "w": "Most",
+     "ini": 5.36,
+     "fin": 5.52,
+     "p": 0.989
+    },
+    {
+     "w": "likely",
+     "ini": 5.52,
+     "fin": 5.9,
+     "p": 0.998
+    },
+    {
+     "w": "it",
+     "ini": 5.9,
+     "fin": 6.14,
+     "p": 0.667
+    },
+    {
+     "w": "was",
+     "ini": 6.14,
+     "fin": 6.26,
+     "p": 0.999
+    },
+    {
+     "w": "some",
+     "ini": 6.26,
+     "fin": 6.48,
+     "p": 0.997
+    },
+    {
+     "w": "ordinary",
+     "ini": 6.48,
+     "fin": 6.98,
+     "p": 0.988
+    },
+    {
+     "w": "piece",
+     "ini": 6.98,
+     "fin": 7.28,
+     "p": 0.997
+    },
+    {
+     "w": "of",
+     "ini": 7.28,
+     "fin": 7.44,
+     "p": 1.0
+    },
+    {
+     "w": "electronics",
+     "ini": 7.44,
+     "fin": 7.96,
+     "p": 0.997
+    },
+    {
+     "w": "mixing",
+     "ini": 7.96,
+     "fin": 8.8,
+     "p": 0.463
+    },
+    {
+     "w": "with",
+     "ini": 8.8,
+     "fin": 9.08,
+     "p": 0.999
+    },
+    {
+     "w": "another",
+     "ini": 9.08,
+     "fin": 9.28,
+     "p": 0.998
+    },
+    {
+     "w": "one",
+     "ini": 9.28,
+     "fin": 9.56,
+     "p": 0.997
+    },
+    {
+     "w": "and",
+     "ini": 9.56,
+     "fin": 10.14,
+     "p": 0.708
+    },
+    {
+     "w": "leaving",
+     "ini": 10.14,
+     "fin": 10.34,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 10.34,
+     "fin": 10.5,
+     "p": 0.999
+    },
+    {
+     "w": "ghost",
+     "ini": 10.5,
+     "fin": 10.76,
+     "p": 0.994
+    },
+    {
+     "w": "between",
+     "ini": 10.76,
+     "fin": 11.1,
+     "p": 0.998
+    },
+    {
+     "w": "them.",
+     "ini": 11.1,
+     "fin": 11.36,
+     "p": 0.999
+    },
+    {
+     "w": "By",
+     "ini": 11.9,
+     "fin": 12.04,
+     "p": 0.987
+    },
+    {
+     "w": "pure",
+     "ini": 12.04,
+     "fin": 12.28,
+     "p": 0.988
+    },
+    {
+     "w": "chance",
+     "ini": 12.28,
+     "fin": 12.62,
+     "p": 1.0
+    },
+    {
+     "w": "it",
+     "ini": 12.62,
+     "fin": 12.76,
+     "p": 0.852
+    },
+    {
+     "w": "blinked",
+     "ini": 12.76,
+     "fin": 13.16,
+     "p": 0.992
+    },
+    {
+     "w": "in",
+     "ini": 13.16,
+     "fin": 13.24,
+     "p": 0.997
+    },
+    {
+     "w": "time",
+     "ini": 13.24,
+     "fin": 13.46,
+     "p": 0.999
+    },
+    {
+     "w": "with",
+     "ini": 13.46,
+     "fin": 13.64,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 13.64,
+     "fin": 13.74,
+     "p": 0.988
+    },
+    {
+     "w": "telescope.",
+     "ini": 13.74,
+     "fin": 14.1,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "E14",
+     "texto": "The signal from the nearest star had a family. And the family was from here.",
+     "ini": 0.0,
+     "fin": 4.42
+    },
+    {
+     "id": "E15",
+     "texto": "Most likely, it was some ordinary piece of electronics, mixing with another one, and leaving a ghost between them. By pure chance, it blinked in time with the telescope.",
+     "ini": 5.36,
+     "fin": 14.1
+    }
+   ],
+   "final_db": -37.9,
+   "pico_db": -12.5
+  },
+  {
+   "id": "E16_E17",
+   "texto": "They never found the machine. And the tone never came back. There's a scale for this kind of news. It goes from zero to ten. In the end, B. L. C. One got a zero.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.6,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 2.45,
+     "dur_s": 10.96,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 2.574,
+     "transcripcion": "They never found the machine, and the tone never came back.  There's a scale for this kind of news. It goes from 0 to 10.  In the end, BLC1 got a 0."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.914,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 93,
+     "expr_st": 2.9,
+     "dur_s": 10.48,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.98,
+     "transcripcion": "They never found the machine and the tone never came back. There's a scale for this kind of news  It goes from zero to ten in the end BLC one got a zero"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.914,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.37,
+     "dur_s": 10.64,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "They never found the machine and the tone never came back  There's a scale for this kind of news it goes from zero to ten in the end BLC one got a zero"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.6,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 91,
+     "expr_st": 2.13,
+     "dur_s": 10.4,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.509,
+     "transcripcion": "They never found the machine, and the tone never came back.  There's a scale for this kind of news.  It goes from 0 to 10 in the end.  BLC-1 got a 0."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.6,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.45,
+     "dur_s": 11.04,
+     "vocales_s": 3.89,
+     "atasco": false,
+     "total": 2.573,
+     "transcripcion": "They never found the machine, and the tone never came back.  There's a scale for this kind of news.  It goes from 0 to 10.  In the end, BLC-1 got a 0."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.6,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.3,
+     "dur_s": 10.48,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.547,
+     "transcripcion": "They never found the machine, and the tone never came back.  There's a scale for this kind of news.  It goes from 0 to 10.  In the end, BLC-1 got a 0."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "They",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.921
+    },
+    {
+     "w": "never",
+     "ini": 0.52,
+     "fin": 0.7,
+     "p": 0.999
+    },
+    {
+     "w": "found",
+     "ini": 0.7,
+     "fin": 0.98,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 0.98,
+     "fin": 1.1,
+     "p": 0.993
+    },
+    {
+     "w": "machine",
+     "ini": 1.1,
+     "fin": 1.46,
+     "p": 0.973
+    },
+    {
+     "w": "and",
+     "ini": 1.46,
+     "fin": 2.2,
+     "p": 0.671
+    },
+    {
+     "w": "the",
+     "ini": 2.2,
+     "fin": 2.3,
+     "p": 0.999
+    },
+    {
+     "w": "tone",
+     "ini": 2.3,
+     "fin": 2.58,
+     "p": 0.994
+    },
+    {
+     "w": "never",
+     "ini": 2.58,
+     "fin": 2.86,
+     "p": 0.999
+    },
+    {
+     "w": "came",
+     "ini": 2.86,
+     "fin": 3.12,
+     "p": 0.999
+    },
+    {
+     "w": "back.",
+     "ini": 3.12,
+     "fin": 3.38,
+     "p": 1.0
+    },
+    {
+     "w": "There's",
+     "ini": 3.64,
+     "fin": 4.12,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 4.12,
+     "fin": 4.2,
+     "p": 0.999
+    },
+    {
+     "w": "scale",
+     "ini": 4.2,
+     "fin": 4.54,
+     "p": 0.999
+    },
+    {
+     "w": "for",
+     "ini": 4.54,
+     "fin": 4.76,
+     "p": 0.999
+    },
+    {
+     "w": "this",
+     "ini": 4.76,
+     "fin": 4.92,
+     "p": 0.999
+    },
+    {
+     "w": "kind",
+     "ini": 4.92,
+     "fin": 5.12,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 5.12,
+     "fin": 5.22,
+     "p": 1.0
+    },
+    {
+     "w": "news",
+     "ini": 5.22,
+     "fin": 5.5,
+     "p": 0.996
+    },
+    {
+     "w": "It",
+     "ini": 5.5,
+     "fin": 6.16,
+     "p": 0.415
+    },
+    {
+     "w": "goes",
+     "ini": 6.16,
+     "fin": 6.34,
+     "p": 0.999
+    },
+    {
+     "w": "from",
+     "ini": 6.34,
+     "fin": 6.56,
+     "p": 0.999
+    },
+    {
+     "w": "zero",
+     "ini": 6.56,
+     "fin": 6.94,
+     "p": 0.57
+    },
+    {
+     "w": "to",
+     "ini": 6.94,
+     "fin": 7.18,
+     "p": 0.997
+    },
+    {
+     "w": "ten",
+     "ini": 7.18,
+     "fin": 7.46,
+     "p": 0.876
+    },
+    {
+     "w": "in",
+     "ini": 7.46,
+     "fin": 7.64,
+     "p": 0.992
+    },
+    {
+     "w": "the",
+     "ini": 7.64,
+     "fin": 7.76,
+     "p": 0.999
+    },
+    {
+     "w": "end",
+     "ini": 7.76,
+     "fin": 8.0,
+     "p": 0.999
+    },
+    {
+     "w": "BLC",
+     "ini": 8.0,
+     "fin": 9.08,
+     "p": 0.577
+    },
+    {
+     "w": "one",
+     "ini": 9.08,
+     "fin": 9.5,
+     "p": 0.521
+    },
+    {
+     "w": "got",
+     "ini": 9.5,
+     "fin": 9.74,
+     "p": 0.962
+    },
+    {
+     "w": "a",
+     "ini": 9.74,
+     "fin": 9.84,
+     "p": 0.954
+    },
+    {
+     "w": "zero",
+     "ini": 9.84,
+     "fin": 10.14,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "E16",
+     "texto": "They never found the machine. And the tone never came back.",
+     "ini": 0.0,
+     "fin": 3.38
+    },
+    {
+     "id": "E17",
+     "texto": "There's a scale for this kind of news. It goes from zero to ten. In the end, B L C One got a zero.",
+     "ini": 3.64,
+     "fin": 10.14
+    }
+   ],
+   "final_db": -51.7,
+   "pico_db": -11.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.7,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 25.67,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.957,
+ "media_parecido_ref": 0.989,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.935,
+ "media_f0_hz": 91.0
+}

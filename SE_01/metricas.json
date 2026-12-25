@@ -1,0 +1,664 @@
+{
+ "guion": "SE_01.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "A06_A07",
+   "texto": "This is the story of that signal. And of the question it left behind. If one of these ever turns out to be real… who answers?",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.57,
+     "dur_s": 7.52,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "This is the story of that signal and of the question it left behind  if one of these ever turns out to be real who answers."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.79,
+     "dur_s": 6.96,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 3.035,
+     "transcripcion": "This is the story of that signal and of the question it left behind if one of these ever turns out to be real who answers"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 3.58,
+     "dur_s": 8.32,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 3.2,
+     "transcripcion": "This is the story of that signal, and of the question it left behind.  If one of these ever turns out to be real, who answers?"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.8,
+     "dur_s": 6.64,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 3.041,
+     "transcripcion": "This is the story of that signal and of the question it left behind if one of these ever turns out to be real who answers"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.72,
+     "dur_s": 7.92,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "This is the story of that signal, and of the question it left behind, if one of these ever  turns out to be real, who answers?"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 111,
+     "expr_st": 2.61,
+     "dur_s": 7.52,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 3.004,
+     "transcripcion": "This is the story of that signal and of the question it left behind if one of these ever turns out to be real who answers"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "This",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.812
+    },
+    {
+     "w": "is",
+     "ini": 0.78,
+     "fin": 0.98,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 0.98,
+     "fin": 1.14,
+     "p": 0.997
+    },
+    {
+     "w": "story",
+     "ini": 1.14,
+     "fin": 1.54,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 1.54,
+     "fin": 1.68,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 1.68,
+     "fin": 1.84,
+     "p": 0.99
+    },
+    {
+     "w": "signal,",
+     "ini": 1.84,
+     "fin": 2.22,
+     "p": 0.996
+    },
+    {
+     "w": "and",
+     "ini": 2.66,
+     "fin": 3.08,
+     "p": 0.988
+    },
+    {
+     "w": "of",
+     "ini": 3.08,
+     "fin": 3.18,
+     "p": 0.985
+    },
+    {
+     "w": "the",
+     "ini": 3.18,
+     "fin": 3.26,
+     "p": 0.998
+    },
+    {
+     "w": "question",
+     "ini": 3.26,
+     "fin": 3.62,
+     "p": 0.998
+    },
+    {
+     "w": "it",
+     "ini": 3.62,
+     "fin": 3.78,
+     "p": 0.941
+    },
+    {
+     "w": "left",
+     "ini": 3.78,
+     "fin": 3.96,
+     "p": 0.999
+    },
+    {
+     "w": "behind.",
+     "ini": 3.96,
+     "fin": 4.36,
+     "p": 1.0
+    },
+    {
+     "w": "If",
+     "ini": 5.2,
+     "fin": 5.4,
+     "p": 0.981
+    },
+    {
+     "w": "one",
+     "ini": 5.4,
+     "fin": 5.56,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 5.56,
+     "fin": 5.66,
+     "p": 0.999
+    },
+    {
+     "w": "these",
+     "ini": 5.66,
+     "fin": 5.8,
+     "p": 0.996
+    },
+    {
+     "w": "ever",
+     "ini": 5.8,
+     "fin": 6.06,
+     "p": 0.989
+    },
+    {
+     "w": "turns",
+     "ini": 6.06,
+     "fin": 6.3,
+     "p": 0.997
+    },
+    {
+     "w": "out",
+     "ini": 6.3,
+     "fin": 6.54,
+     "p": 0.997
+    },
+    {
+     "w": "to",
+     "ini": 6.54,
+     "fin": 6.68,
+     "p": 0.999
+    },
+    {
+     "w": "be",
+     "ini": 6.68,
+     "fin": 6.78,
+     "p": 0.999
+    },
+    {
+     "w": "real,",
+     "ini": 6.78,
+     "fin": 7.1,
+     "p": 0.993
+    },
+    {
+     "w": "who",
+     "ini": 7.58,
+     "fin": 7.72,
+     "p": 0.993
+    },
+    {
+     "w": "answers?",
+     "ini": 7.72,
+     "fin": 8.0,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "A06",
+     "texto": "This is the story of that signal. And of the question it left behind.",
+     "ini": 0.0,
+     "fin": 4.36
+    },
+    {
+     "id": "A07",
+     "texto": "If one of these ever turns out to be real… who answers?",
+     "ini": 5.2,
+     "fin": 8.0
+    }
+   ],
+   "final_db": -56.3,
+   "pico_db": -11.0
+  },
+  {
+   "id": "B01_B02",
+   "texto": "It wouldn't have been the first time somebody had to ask. Cambridge, England. November 1967. A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines. Acres of posts and wire, and she helped to build it.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.42,
+     "dur_s": 13.44,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "It wouldn't have been the first time somebody had to ask.  Cambridge, England.  November 1967.  A student named Jocelyn Bell is working on a radio telescope  that looks like a field of washing lines,  acres of posts and wire, and she helped to build it."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.89,
+     "dur_s": 14.08,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 3.061,
+     "transcripcion": "It wouldn't have been the first time somebody had to ask.  Cambridge, England, November 1967.  A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines.  Acres of posts and wire, and she helped to build it."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.67,
+     "dur_s": 14.0,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "It wouldn't have been the first time somebody had to ask, Cambridge, England, November 1967.  A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines,  acres of posts and wire, and she helped to build it."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 105,
+     "expr_st": 3.16,
+     "dur_s": 14.56,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 3.108,
+     "transcripcion": "It wouldn't have been the first time somebody had to ask.  Cambridge, England, November 1967, a student named Jocelyn Bell is working on a radio  telescope that looks like a field of washing lines, acres of posts and wire, and she helped  to build it."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.4,
+     "dur_s": 14.08,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "It wouldn't have been the first time somebody had to ask.  Cambridge, England.  November 1967.  A student named Jocelyn Bell is working on a radio telescope that looks like a field of  washing lines, acres of posts and wire, and she helped to build it."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 2.62,
+     "dur_s": 14.64,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 3.002,
+     "transcripcion": "It wouldn't have been the first time somebody had to ask, Cambridge, England, November 1967.  A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines,  acres of posts and wire, and she helped to build it."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "It",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.872
+    },
+    {
+     "w": "wouldn't",
+     "ini": 0.84,
+     "fin": 1.08,
+     "p": 0.995
+    },
+    {
+     "w": "have",
+     "ini": 1.08,
+     "fin": 1.2,
+     "p": 0.978
+    },
+    {
+     "w": "been",
+     "ini": 1.2,
+     "fin": 1.36,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 1.36,
+     "fin": 1.48,
+     "p": 0.997
+    },
+    {
+     "w": "first",
+     "ini": 1.48,
+     "fin": 1.74,
+     "p": 0.998
+    },
+    {
+     "w": "time",
+     "ini": 1.74,
+     "fin": 2.0,
+     "p": 0.997
+    },
+    {
+     "w": "somebody",
+     "ini": 2.0,
+     "fin": 2.34,
+     "p": 0.946
+    },
+    {
+     "w": "had",
+     "ini": 2.34,
+     "fin": 2.56,
+     "p": 0.991
+    },
+    {
+     "w": "to",
+     "ini": 2.56,
+     "fin": 2.7,
+     "p": 0.994
+    },
+    {
+     "w": "ask.",
+     "ini": 2.7,
+     "fin": 2.96,
+     "p": 0.998
+    },
+    {
+     "w": "Cambridge,",
+     "ini": 3.4,
+     "fin": 3.6,
+     "p": 0.981
+    },
+    {
+     "w": "England,",
+     "ini": 3.8,
+     "fin": 4.08,
+     "p": 0.992
+    },
+    {
+     "w": "November",
+     "ini": 4.44,
+     "fin": 4.78,
+     "p": 0.981
+    },
+    {
+     "w": "1967,",
+     "ini": 4.78,
+     "fin": 5.52,
+     "p": 0.939
+    },
+    {
+     "w": "a",
+     "ini": 6.26,
+     "fin": 6.36,
+     "p": 0.972
+    },
+    {
+     "w": "student",
+     "ini": 6.36,
+     "fin": 6.6,
+     "p": 0.998
+    },
+    {
+     "w": "named",
+     "ini": 6.6,
+     "fin": 6.9,
+     "p": 0.987
+    },
+    {
+     "w": "Jocelyn",
+     "ini": 6.9,
+     "fin": 7.38,
+     "p": 0.942
+    },
+    {
+     "w": "Bell",
+     "ini": 7.38,
+     "fin": 7.66,
+     "p": 0.946
+    },
+    {
+     "w": "is",
+     "ini": 7.66,
+     "fin": 7.86,
+     "p": 0.906
+    },
+    {
+     "w": "working",
+     "ini": 7.86,
+     "fin": 8.12,
+     "p": 0.999
+    },
+    {
+     "w": "on",
+     "ini": 8.12,
+     "fin": 8.3,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 8.3,
+     "fin": 8.38,
+     "p": 0.997
+    },
+    {
+     "w": "radio",
+     "ini": 8.38,
+     "fin": 8.66,
+     "p": 0.993
+    },
+    {
+     "w": "telescope",
+     "ini": 8.66,
+     "fin": 9.1,
+     "p": 0.996
+    },
+    {
+     "w": "that",
+     "ini": 9.1,
+     "fin": 9.34,
+     "p": 0.995
+    },
+    {
+     "w": "looks",
+     "ini": 9.34,
+     "fin": 9.54,
+     "p": 0.998
+    },
+    {
+     "w": "like",
+     "ini": 9.54,
+     "fin": 9.76,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 9.76,
+     "fin": 9.86,
+     "p": 0.996
+    },
+    {
+     "w": "field",
+     "ini": 9.86,
+     "fin": 10.1,
+     "p": 0.988
+    },
+    {
+     "w": "of",
+     "ini": 10.1,
+     "fin": 10.26,
+     "p": 0.996
+    },
+    {
+     "w": "washing",
+     "ini": 10.26,
+     "fin": 10.5,
+     "p": 0.996
+    },
+    {
+     "w": "lines,",
+     "ini": 10.5,
+     "fin": 10.92,
+     "p": 0.983
+    },
+    {
+     "w": "acres",
+     "ini": 11.3,
+     "fin": 11.66,
+     "p": 0.984
+    },
+    {
+     "w": "of",
+     "ini": 11.66,
+     "fin": 11.9,
+     "p": 0.999
+    },
+    {
+     "w": "posts",
+     "ini": 11.9,
+     "fin": 12.26,
+     "p": 0.992
+    },
+    {
+     "w": "and",
+     "ini": 12.26,
+     "fin": 12.48,
+     "p": 0.964
+    },
+    {
+     "w": "wire,",
+     "ini": 12.48,
+     "fin": 12.8,
+     "p": 0.998
+    },
+    {
+     "w": "and",
+     "ini": 13.26,
+     "fin": 13.4,
+     "p": 0.998
+    },
+    {
+     "w": "she",
+     "ini": 13.4,
+     "fin": 13.56,
+     "p": 0.999
+    },
+    {
+     "w": "helped",
+     "ini": 13.56,
+     "fin": 13.78,
+     "p": 0.99
+    },
+    {
+     "w": "to",
+     "ini": 13.78,
+     "fin": 13.96,
+     "p": 0.991
+    },
+    {
+     "w": "build",
+     "ini": 13.96,
+     "fin": 14.16,
+     "p": 0.997
+    },
+    {
+     "w": "it.",
+     "ini": 14.16,
+     "fin": 14.32,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "B01",
+     "texto": "It wouldn't have been the first time somebody had to ask.",
+     "ini": 0.0,
+     "fin": 2.96
+    },
+    {
+     "id": "B02",
+     "texto": "Cambridge, England. November 1967. A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines. Acres of posts and wire, and she helped to build it.",
+     "ini": 3.4,
+     "fin": 14.32
+    }
+   ],
+   "final_db": -98.9,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.7,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 22.9,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.37,
+ "media_f0_hz": 105.0
+}

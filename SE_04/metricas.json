@@ -1,0 +1,616 @@
+{
+ "guion": "SE_04.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "B12_B12",
+   "texto": "Bell doesn't remember it that way. But that same night, she found a second one, in a different part of the sky. And two lots of little green men, both calling Earth at once, was very unlikely.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 12.56,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 3.014,
+     "transcripcion": "Belle doesn't remember it that way, but that same night, she found a second one in a different part of the sky,  and two lots of little green men, both calling Earth at once, was very unlikely."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.42,
+     "dur_s": 12.32,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "Belle doesn't remember it that way, but that same night  She found a second one in a different part of the sky and two lots of little green men both calling earth at once was very unlikely"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.36,
+     "dur_s": 10.56,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "Bell doesn't remember it that way  But that same night she found a second one in a different part of the sky and two lots of little green men  Both calling Earth at once was very unlikely"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.73,
+     "dur_s": 11.92,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 3.019,
+     "transcripcion": "Bell doesn't remember it that way.  But that same night she found a second one in a different part of the sky and two lots  of little green men both calling Earth at once was very unlikely."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 109,
+     "expr_st": 3.02,
+     "dur_s": 11.12,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 3.082,
+     "transcripcion": "Bell doesn't remember it that way, but that same night she found a second one in a different part of the sky and  Two lots of little green men both calling Earth at once was very unlikely"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.973,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.16,
+     "dur_s": 11.04,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 3.087,
+     "transcripcion": "Belle doesn't remember it that way, but that same night she found a second one in a different part of the sky and  two lots of little green men both calling Earth at once was very unlikely."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Belle",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.464
+    },
+    {
+     "w": "doesn't",
+     "ini": 0.52,
+     "fin": 0.88,
+     "p": 0.992
+    },
+    {
+     "w": "remember",
+     "ini": 0.88,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 1.16,
+     "fin": 1.34,
+     "p": 0.998
+    },
+    {
+     "w": "that",
+     "ini": 1.34,
+     "fin": 1.52,
+     "p": 0.998
+    },
+    {
+     "w": "way,",
+     "ini": 1.52,
+     "fin": 1.78,
+     "p": 0.999
+    },
+    {
+     "w": "but",
+     "ini": 2.16,
+     "fin": 2.66,
+     "p": 0.983
+    },
+    {
+     "w": "that",
+     "ini": 2.66,
+     "fin": 2.84,
+     "p": 0.996
+    },
+    {
+     "w": "same",
+     "ini": 2.84,
+     "fin": 3.14,
+     "p": 0.997
+    },
+    {
+     "w": "night",
+     "ini": 3.14,
+     "fin": 3.42,
+     "p": 0.999
+    },
+    {
+     "w": "she",
+     "ini": 3.42,
+     "fin": 3.6,
+     "p": 0.801
+    },
+    {
+     "w": "found",
+     "ini": 3.6,
+     "fin": 3.82,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 3.82,
+     "fin": 3.94,
+     "p": 0.995
+    },
+    {
+     "w": "second",
+     "ini": 3.94,
+     "fin": 4.22,
+     "p": 0.998
+    },
+    {
+     "w": "one",
+     "ini": 4.22,
+     "fin": 4.46,
+     "p": 0.999
+    },
+    {
+     "w": "in",
+     "ini": 4.46,
+     "fin": 5.02,
+     "p": 0.874
+    },
+    {
+     "w": "a",
+     "ini": 5.02,
+     "fin": 5.1,
+     "p": 0.998
+    },
+    {
+     "w": "different",
+     "ini": 5.1,
+     "fin": 5.38,
+     "p": 0.998
+    },
+    {
+     "w": "part",
+     "ini": 5.38,
+     "fin": 5.64,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 5.64,
+     "fin": 5.76,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 5.76,
+     "fin": 5.86,
+     "p": 1.0
+    },
+    {
+     "w": "sky",
+     "ini": 5.86,
+     "fin": 6.12,
+     "p": 0.994
+    },
+    {
+     "w": "and",
+     "ini": 6.12,
+     "fin": 6.64,
+     "p": 0.562
+    },
+    {
+     "w": "two",
+     "ini": 6.64,
+     "fin": 6.92,
+     "p": 0.951
+    },
+    {
+     "w": "lots",
+     "ini": 6.92,
+     "fin": 7.18,
+     "p": 0.975
+    },
+    {
+     "w": "of",
+     "ini": 7.18,
+     "fin": 7.34,
+     "p": 0.999
+    },
+    {
+     "w": "little",
+     "ini": 7.34,
+     "fin": 7.56,
+     "p": 0.987
+    },
+    {
+     "w": "green",
+     "ini": 7.56,
+     "fin": 7.8,
+     "p": 0.959
+    },
+    {
+     "w": "men",
+     "ini": 7.8,
+     "fin": 8.1,
+     "p": 0.998
+    },
+    {
+     "w": "both",
+     "ini": 8.1,
+     "fin": 8.36,
+     "p": 0.933
+    },
+    {
+     "w": "calling",
+     "ini": 8.36,
+     "fin": 8.64,
+     "p": 0.996
+    },
+    {
+     "w": "Earth",
+     "ini": 8.64,
+     "fin": 8.92,
+     "p": 0.795
+    },
+    {
+     "w": "at",
+     "ini": 8.92,
+     "fin": 9.08,
+     "p": 0.997
+    },
+    {
+     "w": "once",
+     "ini": 9.08,
+     "fin": 9.4,
+     "p": 0.999
+    },
+    {
+     "w": "was",
+     "ini": 9.4,
+     "fin": 9.9,
+     "p": 0.952
+    },
+    {
+     "w": "very",
+     "ini": 9.9,
+     "fin": 10.2,
+     "p": 0.999
+    },
+    {
+     "w": "unlikely.",
+     "ini": 10.2,
+     "fin": 10.64,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "B12",
+     "texto": "Bell doesn't remember it that way. But that same night, she found a second one, in a different part of the sky. And two lots of little green men, both calling Earth at once, was very unlikely.",
+     "ini": 0.52,
+     "fin": 10.64
+    }
+   ],
+   "final_db": -69.0,
+   "pico_db": -12.3
+  },
+  {
+   "id": "B13_B14",
+   "texto": "They had found pulsars. Dead stars, spinning in the dark, sweeping past us like the beam of a lighthouse. So nobody had to decide anything. That time.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 1.86,
+     "dur_s": 9.84,
+     "vocales_s": 4.07,
+     "atasco": false,
+     "total": 2.859,
+     "transcripcion": "They had found pulsars dead stars spinning in the dark  Sweeping past us like the beam of a lighthouse so nobody had to decide anything that time"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 1.74,
+     "dur_s": 8.96,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "They had found pulsars, dead stars, spinning in the dark, sweeping past us like the beam of a lighthouse,  so nobody had to decide anything that time."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.06,
+     "dur_s": 8.72,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "They had found pulsars, dead stars, spinning in the dark, sweeping past us like the beam  of a lighthouse, so nobody had to decide anything that time."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 92,
+     "expr_st": 2.59,
+     "dur_s": 8.4,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "They had found pulsars, dead stars spinning in the dark sweeping past us like the beam  of a lighthouse, so nobody had to decide anything that time."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.41,
+     "dur_s": 8.48,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "They had found pulsars, dead stars, spinning in the dark,  sweeping past us like the beam of a lighthouse,  so nobody had to decide anything that time."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 1.81,
+     "dur_s": 9.44,
+     "vocales_s": 4.24,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "They had found pulsars, dead stars, spinning in the dark sweeping past us like the beam  of a lighthouse, so nobody had to decide anything that time."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "They",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.933
+    },
+    {
+     "w": "had",
+     "ini": 0.48,
+     "fin": 0.58,
+     "p": 0.979
+    },
+    {
+     "w": "found",
+     "ini": 0.58,
+     "fin": 0.84,
+     "p": 0.999
+    },
+    {
+     "w": "pulsars,",
+     "ini": 0.84,
+     "fin": 1.5,
+     "p": 0.954
+    },
+    {
+     "w": "dead",
+     "ini": 2.04,
+     "fin": 2.26,
+     "p": 0.966
+    },
+    {
+     "w": "stars",
+     "ini": 2.26,
+     "fin": 2.64,
+     "p": 0.986
+    },
+    {
+     "w": "spinning",
+     "ini": 2.64,
+     "fin": 3.06,
+     "p": 0.995
+    },
+    {
+     "w": "in",
+     "ini": 3.06,
+     "fin": 3.24,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 3.24,
+     "fin": 3.32,
+     "p": 0.997
+    },
+    {
+     "w": "dark",
+     "ini": 3.32,
+     "fin": 3.58,
+     "p": 0.993
+    },
+    {
+     "w": "sweeping",
+     "ini": 3.58,
+     "fin": 3.86,
+     "p": 0.737
+    },
+    {
+     "w": "past",
+     "ini": 3.86,
+     "fin": 4.22,
+     "p": 0.991
+    },
+    {
+     "w": "us",
+     "ini": 4.22,
+     "fin": 4.48,
+     "p": 0.989
+    },
+    {
+     "w": "like",
+     "ini": 4.48,
+     "fin": 4.64,
+     "p": 0.957
+    },
+    {
+     "w": "the",
+     "ini": 4.64,
+     "fin": 4.76,
+     "p": 0.979
+    },
+    {
+     "w": "beam",
+     "ini": 4.76,
+     "fin": 4.98,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 4.98,
+     "fin": 5.12,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 5.12,
+     "fin": 5.2,
+     "p": 0.976
+    },
+    {
+     "w": "lighthouse,",
+     "ini": 5.2,
+     "fin": 5.54,
+     "p": 0.959
+    },
+    {
+     "w": "so",
+     "ini": 5.94,
+     "fin": 6.3,
+     "p": 0.992
+    },
+    {
+     "w": "nobody",
+     "ini": 6.3,
+     "fin": 6.54,
+     "p": 0.986
+    },
+    {
+     "w": "had",
+     "ini": 6.54,
+     "fin": 6.74,
+     "p": 0.994
+    },
+    {
+     "w": "to",
+     "ini": 6.74,
+     "fin": 6.86,
+     "p": 0.997
+    },
+    {
+     "w": "decide",
+     "ini": 6.86,
+     "fin": 7.16,
+     "p": 0.998
+    },
+    {
+     "w": "anything",
+     "ini": 7.16,
+     "fin": 7.58,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 7.58,
+     "fin": 7.78,
+     "p": 0.982
+    },
+    {
+     "w": "time.",
+     "ini": 7.78,
+     "fin": 8.08,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "B13",
+     "texto": "They had found pulsars. Dead stars, spinning in the dark, sweeping past us like the beam of a lighthouse.",
+     "ini": 0.0,
+     "fin": 5.54
+    },
+    {
+     "id": "B14",
+     "texto": "So nobody had to decide anything. That time.",
+     "ini": 5.94,
+     "fin": 8.08
+    }
+   ],
+   "final_db": -58.3,
+   "pico_db": -12.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.7,
+  "duracion_s": 19.8,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.986,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.875,
+ "media_f0_hz": 95.5
+}

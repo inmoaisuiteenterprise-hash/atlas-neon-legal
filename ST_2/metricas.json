@@ -1,0 +1,766 @@
+{
+ "guion": "ST_2.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "T08_T09",
+   "texto": "Years later, her supervisor said a colleague had told them, half joking, to burn the records. Bell doesn't remember that. What she does remember is that night. She went back to the charts, and there it was again. A second pulse, from another part of the sky.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.98,
+     "f0_hz": 87,
+     "expr_st": 1.82,
+     "dur_s": 14.64,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "Years later, her supervisor said a colleague had told them half-joking to burn the records.  Bell doesn't remember that.  What she does remember is that night.  She went back to the charts, and there it was again, a second pulse from another part  of the sky."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.979,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.18,
+     "dur_s": 15.52,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "Years later, her supervisor said a colleague had told them half-joking to burn the records.  Belle doesn't remember that.  What she does remember is that night.  She went back to the charts, and there it was again.  A second pulse from another part of the sky."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.979,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 92,
+     "expr_st": 1.84,
+     "dur_s": 14.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "Years later, her supervisor said a colleague had told them half joking to burn the records.  Belle doesn't remember that.  What she does remember is that night.  She went back to the charts, and there it was again.  A second pulse from another part of the sky."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.979,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.45,
+     "dur_s": 14.16,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "Years later, her supervisor said a colleague had told them half joking to burn the records.  Belle doesn't remember that.  What she does remember is that night.  She went back to the charts and there it was again, a second pulse from another part of the sky."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.979,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 95,
+     "expr_st": 2.65,
+     "dur_s": 15.76,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "Years later, her supervisor said a colleague had told them, half joking to burn the records.  Belle doesn't remember that.  What she does remember is that night.  She went back to the charts, and there it was again.  A second pulse from another part of the sky."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.979,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 90,
+     "expr_st": 2.68,
+     "dur_s": 14.72,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 3.002,
+     "transcripcion": "Years later, her supervisor said a colleague had told them half joking to burn the records.  Belle doesn't remember that.  What she does remember is that night.  She went back to the charts and there it was again.  A second pulse from another part of the sky."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Years",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.979
+    },
+    {
+     "w": "later,",
+     "ini": 0.64,
+     "fin": 1.0,
+     "p": 0.998
+    },
+    {
+     "w": "her",
+     "ini": 1.2,
+     "fin": 1.28,
+     "p": 0.992
+    },
+    {
+     "w": "supervisor",
+     "ini": 1.28,
+     "fin": 1.7,
+     "p": 0.978
+    },
+    {
+     "w": "said",
+     "ini": 1.7,
+     "fin": 2.08,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 2.08,
+     "fin": 2.2,
+     "p": 0.974
+    },
+    {
+     "w": "colleague",
+     "ini": 2.2,
+     "fin": 2.5,
+     "p": 0.997
+    },
+    {
+     "w": "had",
+     "ini": 2.5,
+     "fin": 2.68,
+     "p": 0.993
+    },
+    {
+     "w": "told",
+     "ini": 2.68,
+     "fin": 2.88,
+     "p": 0.997
+    },
+    {
+     "w": "them",
+     "ini": 2.88,
+     "fin": 3.12,
+     "p": 0.986
+    },
+    {
+     "w": "half",
+     "ini": 3.12,
+     "fin": 3.6,
+     "p": 0.758
+    },
+    {
+     "w": "joking",
+     "ini": 3.6,
+     "fin": 3.88,
+     "p": 0.44
+    },
+    {
+     "w": "to",
+     "ini": 3.88,
+     "fin": 4.08,
+     "p": 0.997
+    },
+    {
+     "w": "burn",
+     "ini": 4.08,
+     "fin": 4.26,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 4.26,
+     "fin": 4.4,
+     "p": 0.995
+    },
+    {
+     "w": "records.",
+     "ini": 4.4,
+     "fin": 4.72,
+     "p": 0.995
+    },
+    {
+     "w": "Belle",
+     "ini": 5.46,
+     "fin": 5.68,
+     "p": 0.513
+    },
+    {
+     "w": "doesn't",
+     "ini": 5.68,
+     "fin": 6.02,
+     "p": 0.996
+    },
+    {
+     "w": "remember",
+     "ini": 6.02,
+     "fin": 6.26,
+     "p": 0.999
+    },
+    {
+     "w": "that.",
+     "ini": 6.26,
+     "fin": 6.52,
+     "p": 0.998
+    },
+    {
+     "w": "What",
+     "ini": 7.3,
+     "fin": 7.48,
+     "p": 0.991
+    },
+    {
+     "w": "she",
+     "ini": 7.48,
+     "fin": 7.58,
+     "p": 0.998
+    },
+    {
+     "w": "does",
+     "ini": 7.58,
+     "fin": 7.74,
+     "p": 0.996
+    },
+    {
+     "w": "remember",
+     "ini": 7.74,
+     "fin": 8.04,
+     "p": 0.998
+    },
+    {
+     "w": "is",
+     "ini": 8.04,
+     "fin": 8.26,
+     "p": 0.994
+    },
+    {
+     "w": "that",
+     "ini": 8.26,
+     "fin": 8.44,
+     "p": 0.993
+    },
+    {
+     "w": "night.",
+     "ini": 8.44,
+     "fin": 8.68,
+     "p": 0.998
+    },
+    {
+     "w": "She",
+     "ini": 9.42,
+     "fin": 9.6,
+     "p": 0.997
+    },
+    {
+     "w": "went",
+     "ini": 9.6,
+     "fin": 9.74,
+     "p": 0.999
+    },
+    {
+     "w": "back",
+     "ini": 9.74,
+     "fin": 9.96,
+     "p": 0.998
+    },
+    {
+     "w": "to",
+     "ini": 9.96,
+     "fin": 10.1,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 10.1,
+     "fin": 10.2,
+     "p": 0.998
+    },
+    {
+     "w": "charts",
+     "ini": 10.2,
+     "fin": 10.46,
+     "p": 0.978
+    },
+    {
+     "w": "and",
+     "ini": 10.46,
+     "fin": 10.66,
+     "p": 0.747
+    },
+    {
+     "w": "there",
+     "ini": 10.66,
+     "fin": 10.8,
+     "p": 0.998
+    },
+    {
+     "w": "it",
+     "ini": 10.8,
+     "fin": 10.9,
+     "p": 0.988
+    },
+    {
+     "w": "was",
+     "ini": 10.9,
+     "fin": 11.02,
+     "p": 0.999
+    },
+    {
+     "w": "again.",
+     "ini": 11.02,
+     "fin": 11.28,
+     "p": 0.995
+    },
+    {
+     "w": "A",
+     "ini": 12.12,
+     "fin": 12.24,
+     "p": 0.991
+    },
+    {
+     "w": "second",
+     "ini": 12.24,
+     "fin": 12.52,
+     "p": 0.998
+    },
+    {
+     "w": "pulse",
+     "ini": 12.52,
+     "fin": 12.86,
+     "p": 0.996
+    },
+    {
+     "w": "from",
+     "ini": 12.86,
+     "fin": 13.66,
+     "p": 0.845
+    },
+    {
+     "w": "another",
+     "ini": 13.66,
+     "fin": 13.88,
+     "p": 0.997
+    },
+    {
+     "w": "part",
+     "ini": 13.88,
+     "fin": 14.14,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 14.14,
+     "fin": 14.26,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 14.26,
+     "fin": 14.36,
+     "p": 0.999
+    },
+    {
+     "w": "sky.",
+     "ini": 14.36,
+     "fin": 14.52,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "T08",
+     "texto": "Years later, her supervisor said a colleague had told them, half joking, to burn the records. Bell doesn't remember that.",
+     "ini": 0.0,
+     "fin": 6.52
+    },
+    {
+     "id": "T09",
+     "texto": "What she does remember is that night. She went back to the charts, and there it was again. A second pulse, from another part of the sky.",
+     "ini": 7.3,
+     "fin": 14.52
+    }
+   ],
+   "final_db": -30.0,
+   "pico_db": -13.4
+  },
+  {
+   "id": "T10_T11",
+   "texto": "Two lots of little green men, both calling the same planet, at the same time? No. It wasn't a message. It was a new kind of star. Tiny, crushed, and spinning, sweeping the dark like a lighthouse. We call them pulsars.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.42,
+     "dur_s": 12.88,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "Two lots of little green men both calling the same planet at the same time  No, it wasn't a message. It was a new kind of star tiny crushed and spinning sweeping the dark like a lighthouse  We call them pulsars"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.11,
+     "dur_s": 15.04,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 3.105,
+     "transcripcion": "Two lots of little green men, both calling the same planet at the same time?  No. It wasn't a message. It was a new kind of star.  Tiny, crushed and spinning, sweeping the dark like a lighthouse.  We call them Pulsars."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 3.67,
+     "dur_s": 13.52,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 3.214,
+     "transcripcion": "Two lots of little green men both calling the same planet at the same time. No, it wasn't a message  It was a new kind of star tiny crushed and spinning sweeping the dark like a lighthouse. We call them pulsars"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 2.43,
+     "dur_s": 14.48,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "Two lots of little green men, both calling the same planet at the same time?  No, it wasn't a message.  It was a new kind of star, tiny, crushed, and spinning, sweeping the dark like a lighthouse.  We call them pulsars."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 96,
+     "expr_st": 3.33,
+     "dur_s": 17.36,
+     "vocales_s": 3.28,
+     "atasco": false,
+     "total": 3.151,
+     "transcripcion": "Two lots of little green men both calling the same planet at the same time.  No, it wasn't a message, it was a new kind of star, tiny, crushed, and spinning, sweeping  the dark like a lighthouse.  We call them pulsars."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.47,
+     "dur_s": 14.16,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "Two lots of little green men both calling the same planet at the same time?  No.  It wasn't a message, it was a new kind of star.  Tiny, crushed and spinning, sweeping the dark like a lighthouse.  We call them pulsars."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Two",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.737
+    },
+    {
+     "w": "lots",
+     "ini": 0.52,
+     "fin": 0.8,
+     "p": 0.941
+    },
+    {
+     "w": "of",
+     "ini": 0.8,
+     "fin": 0.96,
+     "p": 0.998
+    },
+    {
+     "w": "little",
+     "ini": 0.96,
+     "fin": 1.14,
+     "p": 0.993
+    },
+    {
+     "w": "green",
+     "ini": 1.14,
+     "fin": 1.42,
+     "p": 0.97
+    },
+    {
+     "w": "men",
+     "ini": 1.42,
+     "fin": 1.76,
+     "p": 0.997
+    },
+    {
+     "w": "both",
+     "ini": 1.76,
+     "fin": 2.28,
+     "p": 0.568
+    },
+    {
+     "w": "calling",
+     "ini": 2.28,
+     "fin": 2.58,
+     "p": 0.991
+    },
+    {
+     "w": "the",
+     "ini": 2.58,
+     "fin": 2.76,
+     "p": 0.999
+    },
+    {
+     "w": "same",
+     "ini": 2.76,
+     "fin": 3.0,
+     "p": 0.999
+    },
+    {
+     "w": "planet",
+     "ini": 3.0,
+     "fin": 3.32,
+     "p": 0.992
+    },
+    {
+     "w": "at",
+     "ini": 3.32,
+     "fin": 3.72,
+     "p": 0.987
+    },
+    {
+     "w": "the",
+     "ini": 3.72,
+     "fin": 3.82,
+     "p": 1.0
+    },
+    {
+     "w": "same",
+     "ini": 3.82,
+     "fin": 4.04,
+     "p": 1.0
+    },
+    {
+     "w": "time.",
+     "ini": 4.04,
+     "fin": 4.28,
+     "p": 0.998
+    },
+    {
+     "w": "No,",
+     "ini": 4.74,
+     "fin": 5.2,
+     "p": 0.974
+    },
+    {
+     "w": "it",
+     "ini": 5.3,
+     "fin": 5.6,
+     "p": 0.991
+    },
+    {
+     "w": "wasn't",
+     "ini": 5.6,
+     "fin": 5.94,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 5.94,
+     "fin": 6.02,
+     "p": 0.998
+    },
+    {
+     "w": "message",
+     "ini": 6.02,
+     "fin": 6.3,
+     "p": 0.998
+    },
+    {
+     "w": "It",
+     "ini": 6.3,
+     "fin": 6.82,
+     "p": 0.339
+    },
+    {
+     "w": "was",
+     "ini": 6.82,
+     "fin": 6.96,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 6.96,
+     "fin": 7.06,
+     "p": 1.0
+    },
+    {
+     "w": "new",
+     "ini": 7.06,
+     "fin": 7.22,
+     "p": 0.999
+    },
+    {
+     "w": "kind",
+     "ini": 7.22,
+     "fin": 7.42,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 7.42,
+     "fin": 7.54,
+     "p": 1.0
+    },
+    {
+     "w": "star",
+     "ini": 7.54,
+     "fin": 7.86,
+     "p": 0.979
+    },
+    {
+     "w": "tiny",
+     "ini": 7.86,
+     "fin": 8.72,
+     "p": 0.601
+    },
+    {
+     "w": "crushed",
+     "ini": 8.72,
+     "fin": 9.18,
+     "p": 0.979
+    },
+    {
+     "w": "and",
+     "ini": 9.18,
+     "fin": 9.42,
+     "p": 0.992
+    },
+    {
+     "w": "spinning",
+     "ini": 9.42,
+     "fin": 9.76,
+     "p": 0.999
+    },
+    {
+     "w": "sweeping",
+     "ini": 9.76,
+     "fin": 10.3,
+     "p": 0.957
+    },
+    {
+     "w": "the",
+     "ini": 10.3,
+     "fin": 10.58,
+     "p": 0.996
+    },
+    {
+     "w": "dark",
+     "ini": 10.58,
+     "fin": 10.82,
+     "p": 0.989
+    },
+    {
+     "w": "like",
+     "ini": 10.82,
+     "fin": 11.02,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 11.02,
+     "fin": 11.14,
+     "p": 1.0
+    },
+    {
+     "w": "lighthouse.",
+     "ini": 11.14,
+     "fin": 11.48,
+     "p": 0.987
+    },
+    {
+     "w": "We",
+     "ini": 11.72,
+     "fin": 12.18,
+     "p": 0.998
+    },
+    {
+     "w": "call",
+     "ini": 12.18,
+     "fin": 12.38,
+     "p": 0.988
+    },
+    {
+     "w": "them",
+     "ini": 12.38,
+     "fin": 12.56,
+     "p": 0.999
+    },
+    {
+     "w": "pulsars",
+     "ini": 12.56,
+     "fin": 13.16,
+     "p": 0.967
+    }
+   ],
+   "frases": [
+    {
+     "id": "T10",
+     "texto": "Two lots of little green men, both calling the same planet, at the same time? No.",
+     "ini": 0.0,
+     "fin": 5.2
+    },
+    {
+     "id": "T11",
+     "texto": "It wasn't a message. It was a new kind of star. Tiny, crushed, and spinning, sweeping the dark like a lighthouse. We call them pulsars.",
+     "ini": 5.3,
+     "fin": 13.16
+    }
+   ],
+   "final_db": -59.2,
+   "pico_db": -10.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.1,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 29.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.99,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.175,
+ "media_f0_hz": 94.0
+}
