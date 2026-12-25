@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "H01_H02",
+   "texto": "And suppose we did follow the rules. Could we even read the message? In May 2023, we tried it. A European spacecraft in orbit around Mars played the part of the aliens, and sent a coded message to Earth.",
+   "voz": "And suppose we did follow the rules. Could we even read the message? In May 2023, we tried it. A European spacecraft in orbit around Mars played the part of the aliens, and sent a coded message to Earth.",
+   "pausa": 0.75,
+   "lineas": [
+    "H01",
+    "H02"
+   ],
+   "frases": [
+    {
+     "id": "H01",
+     "texto": "And suppose we did follow the rules. Could we even read the message?"
+    },
+    {
+     "id": "H02",
+     "texto": "In May 2023, we tried it. A European spacecraft in orbit around Mars played the part of the aliens, and sent a coded message to Earth."
+    }
+   ]
+  },
+  {
+   "id": "H03_H03",
+   "texto": "Thousands of volunteers went to work. In ten days, they had pulled the message out of the noise. And then they got stuck. For a year.",
+   "voz": "Thousands of volunteers went to work. In ten days, they had pulled the message out of the noise. And then they got stuck. For a year.",
+   "pausa": 0.75,
+   "lineas": [
+    "H03"
+   ],
+   "frases": [
+    {
+     "id": "H03",
+     "texto": "Thousands of volunteers went to work. In ten days, they had pulled the message out of the noise. And then they got stuck. For a year."
+    }
+   ]
+  }
+ ]
+}

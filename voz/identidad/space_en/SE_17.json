@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13700,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "F03_F05",
+   "texto": "It's sensible. It's also not a law. No country has signed it. Nobody has to obey it. And at the bottom of the page, there's a footnote. It says that this document doesn't cover messages we send first.",
+   "voz": "It's sensible. It's also not a law. No country has signed it. Nobody has to obey it. And at the bottom of the page, there's a footnote. It says that this document doesn't cover messages we send first.",
+   "pausa": 0.75,
+   "lineas": [
+    "F03",
+    "F04",
+    "F05"
+   ],
+   "frases": [
+    {
+     "id": "F03",
+     "texto": "It's sensible. It's also not a law. No country has signed it. Nobody has to obey it."
+    },
+    {
+     "id": "F04",
+     "texto": "And at the bottom of the page, there's a footnote."
+    },
+    {
+     "id": "F05",
+     "texto": "It says that this document doesn't cover messages we send first."
+    }
+   ]
+  },
+  {
+   "id": "F06_F06",
+   "texto": "So 1974 isn't covered. 2017 isn't covered. We wrote a rulebook for answering the phone, and left out dialling.",
+   "voz": "So 1974 isn't covered. 2017 isn't covered. We wrote a rulebook for answering the phone, and left out dialling.",
+   "pausa": 0.75,
+   "lineas": [
+    "F06"
+   ],
+   "frases": [
+    {
+     "id": "F06",
+     "texto": "So 1974 isn't covered. 2017 isn't covered. We wrote a rulebook for answering the phone, and left out dialling."
+    }
+   ]
+  }
+ ]
+}

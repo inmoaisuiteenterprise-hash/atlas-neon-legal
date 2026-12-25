@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 14300,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "K04_K05",
+   "texto": "One man wanted to burn the records. Another wanted to say hello. More than fifty years later, we still haven't chosen between them. Tonight, somewhere, a telescope is listening. And one day, a thin tone may come out of the noise. It'll disappear, like all the others.",
+   "voz": "One man wanted to burn the records. Another wanted to say hello. More than fifty years later, we still haven't chosen between them. Tonight, somewhere, a telescope is listening. And one day, a thin tone may come out of the noise. It'll disappear, like all the others.",
+   "pausa": 0.75,
+   "lineas": [
+    "K04",
+    "K05"
+   ],
+   "frases": [
+    {
+     "id": "K04",
+     "texto": "One man wanted to burn the records. Another wanted to say hello. More than fifty years later, we still haven't chosen between them."
+    },
+    {
+     "id": "K05",
+     "texto": "Tonight, somewhere, a telescope is listening. And one day, a thin tone may come out of the noise. It'll disappear, like all the others."
+    }
+   ]
+  },
+  {
+   "id": "K06_K07",
+   "texto": "And then it'll come back. That's the day the phone rings. And the only thing we haven't decided… is who picks up.",
+   "voz": "And then it'll come back. That's the day the phone rings. And the only thing we haven't decided… is who picks up.",
+   "pausa": 0.75,
+   "lineas": [
+    "K06",
+    "K07"
+   ],
+   "frases": [
+    {
+     "id": "K06",
+     "texto": "And then it'll come back."
+    },
+    {
+     "id": "K07",
+     "texto": "That's the day the phone rings. And the only thing we haven't decided… is who picks up."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "A01_A03",
+   "texto": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the Sun. And something was there. A single, thin tone. The kind of sound that nothing in nature is known to make.",
+   "voz": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the Sun. And something was there. A single, thin tone. The kind of sound that nothing in nature is known to make.",
+   "pausa": 0.75,
+   "lineas": [
+    "A01",
+    "A02",
+    "A03"
+   ],
+   "frases": [
+    {
+     "id": "A01",
+     "texto": "On the night of April 29th, 2019, a radio telescope in Australia was pointed at the nearest star to the Sun."
+    },
+    {
+     "id": "A02",
+     "texto": "And something was there."
+    },
+    {
+     "id": "A03",
+     "texto": "A single, thin tone. The kind of sound that nothing in nature is known to make."
+    }
+   ]
+  },
+  {
+   "id": "A04_A05",
+   "texto": "When the dish looked at the star, the tone was there. When it looked away, the tone was gone. And that went on for five hours. Nobody noticed. The recording went into a computer, and stayed there for more than a year.",
+   "voz": "When the dish looked at the star, the tone was there. When it looked away, the tone was gone. And that went on for five hours. Nobody noticed. The recording went into a computer, and stayed there for more than a year.",
+   "pausa": 0.75,
+   "lineas": [
+    "A04",
+    "A05"
+   ],
+   "frases": [
+    {
+     "id": "A04",
+     "texto": "When the dish looked at the star, the tone was there. When it looked away, the tone was gone. And that went on for five hours."
+    },
+    {
+     "id": "A05",
+     "texto": "Nobody noticed. The recording went into a computer, and stayed there for more than a year."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "B03_B05",
+   "texto": "It writes on paper. Miles of paper. And on that paper, there's a smudge she can't explain. So on November 28th, she speeds up the pen. And the smudge comes apart. Pulses. One every one and a third seconds. As steady as a clock.",
+   "voz": "It writes on paper. Miles of paper. And on that paper, there's a smudge she can't explain. So on November 28th, she speeds up the pen. And the smudge comes apart. Pulses. One every one and a third seconds. As steady as a clock.",
+   "pausa": 0.75,
+   "lineas": [
+    "B03",
+    "B04",
+    "B05"
+   ],
+   "frases": [
+    {
+     "id": "B03",
+     "texto": "It writes on paper. Miles of paper. And on that paper, there's a smudge she can't explain."
+    },
+    {
+     "id": "B04",
+     "texto": "So on November 28th, she speeds up the pen. And the smudge comes apart."
+    },
+    {
+     "id": "B05",
+     "texto": "Pulses. One every one and a third seconds. As steady as a clock."
+    }
+   ]
+  },
+  {
+   "id": "B06_B07",
+   "texto": "It isn't a car. It isn't a radio station. Whatever it is, it moves across the sky with the stars. So, half as a joke, they give it a name. L. G. M. Little Green Men.",
+   "voz": "It isn't a car. It isn't a radio station. Whatever it is, it moves across the sky with the stars. So, half as a joke, they give it a name. L. G. M. Little Green Men.",
+   "pausa": 0.75,
+   "lineas": [
+    "B06",
+    "B07"
+   ],
+   "frases": [
+    {
+     "id": "B06",
+     "texto": "It isn't a car. It isn't a radio station. Whatever it is, it moves across the sky with the stars."
+    },
+    {
+     "id": "B07",
+     "texto": "So, half as a joke, they give it a name. LGM. Little Green Men."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "C03_C05",
+   "texto": "It took less than three minutes. It was aimed at a cluster of stars so far away that it won't arrive for about twenty-five thousand years. It was more of a celebration than a real attempt to talk. But one man was horrified. Martin Ryle. The same Martin Ryle.",
+   "voz": "It took less than three minutes. It was aimed at a cluster of stars so far away that it won't arrive for about twenty-five thousand years. It was more of a celebration than a real attempt to talk. But one man was horrified. Martin Ryle. The same Martin Ryle.",
+   "pausa": 0.75,
+   "lineas": [
+    "C03",
+    "C04",
+    "C05"
+   ],
+   "frases": [
+    {
+     "id": "C03",
+     "texto": "It took less than three minutes. It was aimed at a cluster of stars so far away that it won't arrive for about twenty-five thousand years."
+    },
+    {
+     "id": "C04",
+     "texto": "It was more of a celebration than a real attempt to talk. But one man was horrified."
+    },
+    {
+     "id": "C05",
+     "texto": "Martin Ryle. The same Martin Ryle."
+    }
+   ]
+  },
+  {
+   "id": "C06_C06",
+   "texto": "He wrote to Frank Drake, the man behind the message. He said it was very hazardous to reveal where we are. Any creatures out there, he warned, might be malevolent. Or hungry.",
+   "voz": "He wrote to Frank Drake, the man behind the message. He said it was very hazardous to reveal where we are. Any creatures out there, he warned, might be malevolent. Or hungry.",
+   "pausa": 0.75,
+   "lineas": [
+    "C06"
+   ],
+   "frases": [
+    {
+     "id": "C06",
+     "texto": "He wrote to Frank Drake, the man behind the message. He said it was very hazardous to reveal where we are. Any creatures out there, he warned, might be malevolent. Or hungry."
+    }
+   ]
+  }
+ ]
+}

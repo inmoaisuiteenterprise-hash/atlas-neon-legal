@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "B12_B12",
+   "texto": "Bell doesn't remember it that way. But that same night, she found a second one, in a different part of the sky. And two lots of little green men, both calling Earth at once, was very unlikely.",
+   "voz": "Bell doesn't remember it that way. But that same night, she found a second one, in a different part of the sky. And two lots of little green men, both calling Earth at once, was very unlikely.",
+   "pausa": 0.75,
+   "lineas": [
+    "B12"
+   ],
+   "frases": [
+    {
+     "id": "B12",
+     "texto": "Bell doesn't remember it that way. But that same night, she found a second one, in a different part of the sky. And two lots of little green men, both calling Earth at once, was very unlikely."
+    }
+   ]
+  },
+  {
+   "id": "B13_B14",
+   "texto": "They had found pulsars. Dead stars, spinning in the dark, sweeping past us like the beam of a lighthouse. So nobody had to decide anything. That time.",
+   "voz": "They had found pulsars. Dead stars, spinning in the dark, sweeping past us like the beam of a lighthouse. So nobody had to decide anything. That time.",
+   "pausa": 0.75,
+   "lineas": [
+    "B13",
+    "B14"
+   ],
+   "frases": [
+    {
+     "id": "B13",
+     "texto": "They had found pulsars. Dead stars, spinning in the dark, sweeping past us like the beam of a lighthouse."
+    },
+    {
+     "id": "B14",
+     "texto": "So nobody had to decide anything. That time."
+    }
+   ]
+  }
+ ]
+}

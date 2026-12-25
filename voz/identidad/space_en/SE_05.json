@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12500,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "S01_S01",
+   "texto": "If you like the kind of question that doesn't close neatly, subscribe to Obscurna. We leave the pen running.",
+   "voz": "If you like the kind of question that doesn't close neatly, subscribe to Obscurna. We leave the pen running.",
+   "pausa": 0.75,
+   "lineas": [
+    "S01"
+   ],
+   "frases": [
+    {
+     "id": "S01",
+     "texto": "If you like the kind of question that doesn't close neatly, subscribe to Obscurna. We leave the pen running."
+    }
+   ]
+  },
+  {
+   "id": "C01_C02",
+   "texto": "Seven years later, somebody did the opposite. They didn't wait for a call. They made one. November 1974. Puerto Rico. One of the most powerful radio transmitters ever built sends a drawing into space. A human figure. Our planet. And the telescope itself.",
+   "voz": "Seven years later, somebody did the opposite. They didn't wait for a call. They made one. November 1974. Puerto Rico. One of the most powerful radio transmitters ever built sends a drawing into space. A human figure. Our planet. And the telescope itself.",
+   "pausa": 0.75,
+   "lineas": [
+    "C01",
+    "C02"
+   ],
+   "frases": [
+    {
+     "id": "C01",
+     "texto": "Seven years later, somebody did the opposite. They didn't wait for a call. They made one."
+    },
+    {
+     "id": "C02",
+     "texto": "November 1974. Puerto Rico. One of the most powerful radio transmitters ever built sends a drawing into space. A human figure. Our planet. And the telescope itself."
+    }
+   ]
+  }
+ ]
+}

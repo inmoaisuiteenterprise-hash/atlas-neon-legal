@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13500,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "E14_E15",
+   "texto": "The signal from the nearest star had a family. And the family was from here. Most likely, it was some ordinary piece of electronics, mixing with another one, and leaving a ghost between them. By pure chance, it blinked in time with the telescope.",
+   "voz": "The signal from the nearest star had a family. And the family was from here. Most likely, it was some ordinary piece of electronics, mixing with another one, and leaving a ghost between them. By pure chance, it blinked in time with the telescope.",
+   "pausa": 0.75,
+   "lineas": [
+    "E14",
+    "E15"
+   ],
+   "frases": [
+    {
+     "id": "E14",
+     "texto": "The signal from the nearest star had a family. And the family was from here."
+    },
+    {
+     "id": "E15",
+     "texto": "Most likely, it was some ordinary piece of electronics, mixing with another one, and leaving a ghost between them. By pure chance, it blinked in time with the telescope."
+    }
+   ]
+  },
+  {
+   "id": "E16_E17",
+   "texto": "They never found the machine. And the tone never came back. There's a scale for this kind of news. It goes from zero to ten. In the end, B. L. C. One got a zero.",
+   "voz": "They never found the machine. And the tone never came back. There's a scale for this kind of news. It goes from zero to ten. In the end, B. L. C. One got a zero.",
+   "pausa": 0.75,
+   "lineas": [
+    "E16",
+    "E17"
+   ],
+   "frases": [
+    {
+     "id": "E16",
+     "texto": "They never found the machine. And the tone never came back."
+    },
+    {
+     "id": "E17",
+     "texto": "There's a scale for this kind of news. It goes from zero to ten. In the end, B L C One got a zero."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13300,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "E06_E06",
+   "texto": "So what do you do? You don't celebrate. You try to kill it. And this observatory knew how. Five years earlier, its astronomers had chased a mysterious burst of radio, and found the culprit in the kitchen. It was the microwave.",
+   "voz": "So what do you do? You don't celebrate. You try to kill it. And this observatory knew how. Five years earlier, its astronomers had chased a mysterious burst of radio, and found the culprit in the kitchen. It was the microwave.",
+   "pausa": 0.75,
+   "lineas": [
+    "E06"
+   ],
+   "frases": [
+    {
+     "id": "E06",
+     "texto": "So what do you do? You don't celebrate. You try to kill it. And this observatory knew how. Five years earlier, its astronomers had chased a mysterious burst of radio, and found the culprit in the kitchen. It was the microwave."
+    }
+   ]
+  },
+  {
+   "id": "E07_E09",
+   "texto": "That November, they pointed the telescope at the star again. Nothing. And then, on December 18th, 2020, before they had an answer, somebody told a newspaper. Think about the timing. Seventeen days earlier, the telescope that sent the 1974 message had collapsed.",
+   "voz": "That November, they pointed the telescope at the star again. Nothing. And then, on December 18th, 2020, before they had an answer, somebody told a newspaper. Think about the timing. Seventeen days earlier, the telescope that sent the 1974 message had collapsed.",
+   "pausa": 0.75,
+   "lineas": [
+    "E07",
+    "E08",
+    "E09"
+   ],
+   "frases": [
+    {
+     "id": "E07",
+     "texto": "That November, they pointed the telescope at the star again. Nothing."
+    },
+    {
+     "id": "E08",
+     "texto": "And then, on December 18th, 2020, before they had an answer, somebody told a newspaper."
+    },
+    {
+     "id": "E09",
+     "texto": "Think about the timing. Seventeen days earlier, the telescope that sent the 1974 message had collapsed."
+    }
+   ]
+  }
+ ]
+}

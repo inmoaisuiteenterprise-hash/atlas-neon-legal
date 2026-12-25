@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "E04_E04",
+   "texto": "Look at what they had. A signal too narrow to come from any star. It came and went with the telescope. And its pitch was slowly drifting, the way it would if the transmitter were on something that moves. Like a planet.",
+   "voz": "Look at what they had. A signal too narrow to come from any star. It came and went with the telescope. And its pitch was slowly drifting, the way it would if the transmitter were on something that moves. Like a planet.",
+   "pausa": 0.75,
+   "lineas": [
+    "E04"
+   ],
+   "frases": [
+    {
+     "id": "E04",
+     "texto": "Look at what they had. A signal too narrow to come from any star. It came and went with the telescope. And its pitch was slowly drifting, the way it would if the transmitter were on something that moves. Like a planet."
+    }
+   ]
+  },
+  {
+   "id": "E05_E05",
+   "texto": "And the nearest star has a planet. It's called Proxima b. It's probably not much bigger than Earth. And it orbits at a distance where water could be liquid.",
+   "voz": "And the nearest star has a planet. It's called Proxima B. It's probably not much bigger than Earth. And it orbits at a distance where water could be liquid.",
+   "pausa": 0.75,
+   "lineas": [
+    "E05"
+   ],
+   "frases": [
+    {
+     "id": "E05",
+     "texto": "And the nearest star has a planet. It's called Proxima b. It's probably not much bigger than Earth. And it orbits at a distance where water could be liquid."
+    }
+   ]
+  }
+ ]
+}

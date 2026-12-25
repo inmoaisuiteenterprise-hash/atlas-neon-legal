@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 15200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "T08_T09",
+   "texto": "Years later, her supervisor said a colleague had told them, half joking, to burn the records. Bell doesn't remember that. What she does remember is that night. She went back to the charts, and there it was again. A second pulse, from another part of the sky.",
+   "voz": "Years later, her supervisor said a colleague had told them, half joking, to burn the records. Bell doesn't remember that. What she does remember is that night. She went back to the charts, and there it was again. A second pulse, from another part of the sky.",
+   "pausa": 0.75,
+   "lineas": [
+    "T08",
+    "T09"
+   ],
+   "frases": [
+    {
+     "id": "T08",
+     "texto": "Years later, her supervisor said a colleague had told them, half joking, to burn the records. Bell doesn't remember that."
+    },
+    {
+     "id": "T09",
+     "texto": "What she does remember is that night. She went back to the charts, and there it was again. A second pulse, from another part of the sky."
+    }
+   ]
+  },
+  {
+   "id": "T10_T11",
+   "texto": "Two lots of little green men, both calling the same planet, at the same time? No. It wasn't a message. It was a new kind of star. Tiny, crushed, and spinning, sweeping the dark like a lighthouse. We call them pulsars.",
+   "voz": "Two lots of little green men, both calling the same planet, at the same time? No. It wasn't a message. It was a new kind of star. Tiny, crushed, and spinning, sweeping the dark like a lighthouse. We call them pulsars.",
+   "pausa": 0.75,
+   "lineas": [
+    "T10",
+    "T11"
+   ],
+   "frases": [
+    {
+     "id": "T10",
+     "texto": "Two lots of little green men, both calling the same planet, at the same time? No."
+    },
+    {
+     "id": "T11",
+     "texto": "It wasn't a message. It was a new kind of star. Tiny, crushed, and spinning, sweeping the dark like a lighthouse. We call them pulsars."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 15000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "T01_T02",
+   "texto": "In 1967, a student in England found something in the sky that wasn't supposed to be there. A pulse. Every one and a third seconds. So regular, it looked manufactured.",
+   "voz": "In 1967, a student in England found something in the sky that wasn't supposed to be there. A pulse. Every one and a third seconds. So regular, it looked manufactured.",
+   "pausa": 0.75,
+   "lineas": [
+    "T01",
+    "T02"
+   ],
+   "frases": [
+    {
+     "id": "T01",
+     "texto": "In 1967, a student in England found something in the sky that wasn't supposed to be there."
+    },
+    {
+     "id": "T02",
+     "texto": "A pulse. Every one and a third seconds. So regular, it looked manufactured."
+    }
+   ]
+  },
+  {
+   "id": "T03_T03",
+   "texto": "Her name was Jocelyn Bell. She was twenty-four. She'd helped to build the telescope by hand, a field full of posts and wire, and every day she read thirty metres of paper, by eye.",
+   "voz": "Her name was Jocelyn Bell. She was twenty-four. She'd helped to build the telescope by hand, a field full of posts and wire, and every day she read thirty metres of paper, by eye.",
+   "pausa": 0.75,
+   "lineas": [
+    "T03"
+   ],
+   "frases": [
+    {
+     "id": "T03",
+     "texto": "Her name was Jocelyn Bell. She was twenty-four. She'd helped to build the telescope by hand, a field full of posts and wire, and every day she read thirty metres of paper, by eye."
+    }
+   ]
+  }
+ ]
+}

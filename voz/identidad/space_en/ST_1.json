@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 15100,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "T04_T05",
+   "texto": "First, they blamed us. A radar echo off the Moon. A satellite in a strange orbit. A metal building down the road. Nothing fitted. Because this thing didn't keep time with our clocks. It kept time with the stars.",
+   "voz": "First, they blamed us. A radar echo off the Moon. A satellite in a strange orbit. A metal building down the road. Nothing fitted. Because this thing didn't keep time with our clocks. It kept time with the stars.",
+   "pausa": 0.75,
+   "lineas": [
+    "T04",
+    "T05"
+   ],
+   "frases": [
+    {
+     "id": "T04",
+     "texto": "First, they blamed us. A radar echo off the Moon. A satellite in a strange orbit. A metal building down the road. Nothing fitted."
+    },
+    {
+     "id": "T05",
+     "texto": "Because this thing didn't keep time with our clocks. It kept time with the stars."
+    }
+   ]
+  },
+  {
+   "id": "T06_T07",
+   "texto": "So, half as a joke, they gave it a name. L. G. M. Little Green Men. And then somebody asked the question that nobody in the room could answer. If this is real, who do you tell first?",
+   "voz": "So, half as a joke, they gave it a name. L. G. M. Little Green Men. And then somebody asked the question that nobody in the room could answer. If this is real, who do you tell first?",
+   "pausa": 0.75,
+   "lineas": [
+    "T06",
+    "T07"
+   ],
+   "frases": [
+    {
+     "id": "T06",
+     "texto": "So, half as a joke, they gave it a name. LGM. Little Green Men."
+    },
+    {
+     "id": "T07",
+     "texto": "And then somebody asked the question that nobody in the room could answer. If this is real, who do you tell first?"
+    }
+   ]
+  }
+ ]
+}
