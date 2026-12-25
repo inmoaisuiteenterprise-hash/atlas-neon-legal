@@ -1,0 +1,1044 @@
+{
+ "guion": "century_09b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c09_5",
+   "texto": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 106,
+     "expr_st": 3.59,
+     "dur_s": 7.36,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio.  Esperaban arena."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 3.51,
+     "dur_s": 8.16,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio.  Esperaban arena."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 3.21,
+     "dur_s": 7.92,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.811,
+     "transcripcion": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio.  Esperaban arena."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 103,
+     "expr_st": 3.47,
+     "dur_s": 7.6,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.837,
+     "transcripcion": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio.  Esperaban arena."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.49,
+     "dur_s": 8.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.24,
+     "dur_s": 7.6,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.813,
+     "transcripcion": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio.  Esperaban arena."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.22,
+     "p": 0.92
+    },
+    {
+     "w": "2019,",
+     "ini": 0.22,
+     "fin": 1.02,
+     "p": 0.976
+    },
+    {
+     "w": "en",
+     "ini": 1.6,
+     "fin": 1.8,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 1.8,
+     "fin": 1.9,
+     "p": 0.998
+    },
+    {
+     "w": "laboratorio",
+     "ini": 1.9,
+     "fin": 2.44,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 2.44,
+     "fin": 2.56,
+     "p": 0.995
+    },
+    {
+     "w": "Vermont,",
+     "ini": 2.56,
+     "fin": 2.82,
+     "p": 0.874
+    },
+    {
+     "w": "pusieron",
+     "ini": 3.32,
+     "fin": 3.82,
+     "p": 0.987
+    },
+    {
+     "w": "un",
+     "ini": 3.82,
+     "fin": 3.96,
+     "p": 0.996
+    },
+    {
+     "w": "poco",
+     "ini": 3.96,
+     "fin": 4.2,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 4.2,
+     "fin": 4.38,
+     "p": 0.997
+    },
+    {
+     "w": "esa",
+     "ini": 4.38,
+     "fin": 4.52,
+     "p": 0.995
+    },
+    {
+     "w": "tierra",
+     "ini": 4.52,
+     "fin": 4.8,
+     "p": 0.936
+    },
+    {
+     "w": "bajo",
+     "ini": 4.8,
+     "fin": 5.06,
+     "p": 0.977
+    },
+    {
+     "w": "el",
+     "ini": 5.06,
+     "fin": 5.24,
+     "p": 0.999
+    },
+    {
+     "w": "microscopio.",
+     "ini": 5.24,
+     "fin": 5.9,
+     "p": 0.887
+    },
+    {
+     "w": "Esperaban",
+     "ini": 6.44,
+     "fin": 6.94,
+     "p": 0.99
+    },
+    {
+     "w": "arena.",
+     "ini": 6.94,
+     "fin": 7.14,
+     "p": 0.954
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09i",
+     "texto": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena.",
+     "ini": 0.0,
+     "fin": 7.14
+    }
+   ],
+   "final_db": -38.0,
+   "pico_db": -13.5
+  },
+  {
+   "id": "c09_6",
+   "texto": "Había ramitas. Hojas. Musgo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "es",
+     "prob_idioma": 0.902,
+     "f0_hz": 108,
+     "expr_st": 3.11,
+     "dur_s": 3.28,
+     "vocales_s": 2.74,
+     "atasco": true,
+     "total": 2.392,
+     "transcripcion": "Había ramitas, hojas, musgo..."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.55,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.956,
+     "f0_hz": 110,
+     "expr_st": 3.02,
+     "dur_s": 3.36,
+     "vocales_s": 2.68,
+     "atasco": true,
+     "total": 1.93,
+     "transcripcion": "Había ramitas, hojas, musco."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 103,
+     "expr_st": 3.61,
+     "dur_s": 3.2,
+     "vocales_s": 2.81,
+     "atasco": true,
+     "total": 2.441,
+     "transcripcion": "Había ramitas, hojas, musgo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.928,
+     "f0_hz": 102,
+     "expr_st": 4.15,
+     "dur_s": 3.44,
+     "vocales_s": 2.62,
+     "atasco": true,
+     "total": 2.492,
+     "transcripcion": "Había ramitas, hojas, musgo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "es",
+     "prob_idioma": 0.924,
+     "f0_hz": 100,
+     "expr_st": 2.72,
+     "dur_s": 3.52,
+     "vocales_s": 2.56,
+     "atasco": true,
+     "total": 2.353,
+     "transcripcion": "Había ramitas, hojas, musgo."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.922,
+     "f0_hz": 105,
+     "expr_st": 2.27,
+     "dur_s": 4.48,
+     "vocales_s": 2.01,
+     "atasco": true,
+     "total": 2.306,
+     "transcripcion": "Había ramitas, hojas, musgo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Había",
+     "ini": 0.0,
+     "fin": 0.92,
+     "p": 0.716
+    },
+    {
+     "w": "ramitas,",
+     "ini": 0.92,
+     "fin": 1.38,
+     "p": 0.958
+    },
+    {
+     "w": "hojas,",
+     "ini": 2.02,
+     "fin": 2.6,
+     "p": 0.978
+    },
+    {
+     "w": "musgo.",
+     "ini": 3.04,
+     "fin": 3.36,
+     "p": 0.834
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09j",
+     "texto": "Había ramitas. Hojas. Musgo.",
+     "ini": 0.0,
+     "fin": 3.36
+    }
+   ],
+   "final_db": -24.4,
+   "pico_db": -11.6
+  },
+  {
+   "id": "c09_7",
+   "texto": "Bajo la ciudad escondida, bajo casi mil cuatrocientos metros de hielo, había un paisaje. Los análisis lo situaron hace unos cuatrocientos dieciséis mil años. En aquella época, en ese punto exacto, no había hielo.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.853,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 1.98,
+     "dur_s": 13.6,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.541,
+     "transcripcion": "Bajo la ciudad escondida, bajo casi 1400 metros de hielo, había un paisaje.  Los análisis lo situaron hace unos 416.000 años.  En aquella época, en ese punto exacto, no había hielo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.882,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 2.58,
+     "dur_s": 14.72,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.63,
+     "transcripcion": "Bajo la ciudad escondida, bajo casi 1400 metros de hielo, había un paisaje. Los  análisis lo situaron hace unos 416 mil años. En aquella época, en ese punto  exacto, no había hielo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.882,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.49,
+     "dur_s": 13.52,
+     "vocales_s": 5.33,
+     "atasco": false,
+     "total": 2.721,
+     "transcripcion": "Bajo la ciudad escondida, bajo casi 1400 metros de hielo, había un paisaje.  Los análisis lo situaron hace unos 416 mil años.  En aquella época, en ese punto exacto, no había hielo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.882,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 2.54,
+     "dur_s": 14.72,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.626,
+     "transcripcion": "Bajo la ciudad escondida, bajo casi 1400 metros de hielo, había un paisaje. Los  análisis lo situaron hace unos 416 mil años. En aquella época, en ese punto  exacto, no había hielo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.882,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.75,
+     "dur_s": 14.72,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.647,
+     "transcripcion": "Bajo la ciudad escondida, bajo casi 1400 metros de hielo, había un paisaje.  Los análisis lo situaron hace unos 416 mil años.  En aquella época, en ese punto exacto, no había hielo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.882,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.79,
+     "dur_s": 14.48,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.65,
+     "transcripcion": "Bajo la ciudad escondida, bajo casi 1400 metros de hielo, había un paisaje.  Los análisis lo situaron hace unos 416 mil años.  En aquella época, en ese punto exacto, no había hielo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Bajo",
+     "ini": 0.0,
+     "fin": 0.5,
+     "p": 0.918
+    },
+    {
+     "w": "la",
+     "ini": 0.5,
+     "fin": 0.64,
+     "p": 0.778
+    },
+    {
+     "w": "ciudad",
+     "ini": 0.64,
+     "fin": 0.86,
+     "p": 0.996
+    },
+    {
+     "w": "escondida,",
+     "ini": 0.86,
+     "fin": 1.54,
+     "p": 0.989
+    },
+    {
+     "w": "bajo",
+     "ini": 1.88,
+     "fin": 2.06,
+     "p": 0.989
+    },
+    {
+     "w": "casi",
+     "ini": 2.06,
+     "fin": 2.32,
+     "p": 0.998
+    },
+    {
+     "w": "1400",
+     "ini": 2.32,
+     "fin": 2.82,
+     "p": 0.396
+    },
+    {
+     "w": "metros",
+     "ini": 2.82,
+     "fin": 3.48,
+     "p": 0.958
+    },
+    {
+     "w": "de",
+     "ini": 3.48,
+     "fin": 3.74,
+     "p": 0.996
+    },
+    {
+     "w": "hielo,",
+     "ini": 3.74,
+     "fin": 4.2,
+     "p": 0.995
+    },
+    {
+     "w": "había",
+     "ini": 4.48,
+     "fin": 4.68,
+     "p": 0.987
+    },
+    {
+     "w": "un",
+     "ini": 4.68,
+     "fin": 4.9,
+     "p": 0.998
+    },
+    {
+     "w": "paisaje.",
+     "ini": 4.9,
+     "fin": 5.4,
+     "p": 0.999
+    },
+    {
+     "w": "Los",
+     "ini": 6.0,
+     "fin": 6.2,
+     "p": 0.996
+    },
+    {
+     "w": "análisis",
+     "ini": 6.2,
+     "fin": 6.72,
+     "p": 0.994
+    },
+    {
+     "w": "lo",
+     "ini": 6.72,
+     "fin": 6.86,
+     "p": 0.688
+    },
+    {
+     "w": "situaron",
+     "ini": 6.86,
+     "fin": 7.32,
+     "p": 0.993
+    },
+    {
+     "w": "hace",
+     "ini": 7.32,
+     "fin": 7.5,
+     "p": 0.999
+    },
+    {
+     "w": "unos",
+     "ini": 7.5,
+     "fin": 7.64,
+     "p": 0.998
+    },
+    {
+     "w": "416",
+     "ini": 7.64,
+     "fin": 8.56,
+     "p": 0.991
+    },
+    {
+     "w": "mil",
+     "ini": 8.56,
+     "fin": 9.02,
+     "p": 0.59
+    },
+    {
+     "w": "años.",
+     "ini": 9.02,
+     "fin": 9.32,
+     "p": 0.993
+    },
+    {
+     "w": "En",
+     "ini": 9.96,
+     "fin": 10.1,
+     "p": 0.992
+    },
+    {
+     "w": "aquella",
+     "ini": 10.1,
+     "fin": 10.4,
+     "p": 0.997
+    },
+    {
+     "w": "época,",
+     "ini": 10.4,
+     "fin": 10.72,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 11.16,
+     "fin": 11.28,
+     "p": 0.999
+    },
+    {
+     "w": "ese",
+     "ini": 11.28,
+     "fin": 11.42,
+     "p": 0.993
+    },
+    {
+     "w": "punto",
+     "ini": 11.42,
+     "fin": 11.64,
+     "p": 0.998
+    },
+    {
+     "w": "exacto,",
+     "ini": 11.64,
+     "fin": 12.32,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 12.52,
+     "fin": 12.64,
+     "p": 0.998
+    },
+    {
+     "w": "había",
+     "ini": 12.64,
+     "fin": 12.84,
+     "p": 0.993
+    },
+    {
+     "w": "hielo.",
+     "ini": 12.84,
+     "fin": 13.28,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09k",
+     "texto": "Bajo la ciudad escondida, bajo casi mil cuatrocientos metros de hielo, había un paisaje.",
+     "ini": 0.0,
+     "fin": 5.4
+    },
+    {
+     "id": "C09l",
+     "texto": "Los análisis lo situaron hace unos cuatrocientos dieciséis mil años. En aquella época, en ese punto exacto, no había hielo.",
+     "ini": 6.0,
+     "fin": 13.28
+    }
+   ],
+   "final_db": -71.1,
+   "pico_db": -12.9
+  },
+  {
+   "id": "c09_8",
+   "texto": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió Groenlandia bastó para subir el mar al menos un metro y cuarenta. Los hombres que planearon esconder allí seiscientos misiles contaban con una cosa: que el hielo estaría siempre.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.894,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 3.37,
+     "dur_s": 17.28,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.721,
+     "transcripcion": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, sólo lo que perdió Groenland y  abastó para subir el mar al menos un metro y cuarenta. Los hombres que planearon esconder allí  600 misiles contaban con una cosa, que el hielo estaría siempre."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.978,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 93,
+     "expr_st": 2.9,
+     "dur_s": 15.92,
+     "vocales_s": 5.4,
+     "atasco": false,
+     "total": 2.757,
+     "transcripcion": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió  Groenlandia bastó para subir el mar al menos un metro y cuarenta. Los hombres que planearon  esconder allí 600 misiles contaban con una cosa, que el hielo estaría siempre."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.62,
+     "dur_s": 17.04,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 2.729,
+     "transcripcion": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió Groenlandia bastó para subir el mar al menos un metro y cuarenta.  Los hombres que planearon esconder allí 600 misiles contaban con una cosa, que el hielo estaría siempre."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 2.7,
+     "dur_s": 16.72,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.717,
+     "transcripcion": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, sólo lo que perdió  Groenlandia bastó para subir el mar al menos un metro y cuarenta. Los hombres que planearon  esconder allí y seiscientos misiles contaban con una cosa. Que el hielo estaría siempre."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 3.66,
+     "dur_s": 16.32,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió  Groenlandia bastó para subir el mar al menos un metro y cuarenta. Los hombres que planearon  esconder allí 600 misiles contaban con una cosa, que el hielo estaría siempre."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.2,
+     "dur_s": 17.28,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.787,
+     "transcripcion": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió Groenlandia bastó para subir el mar al menos un metro y cuarenta.  Los hombres que planearon esconder allí, 600 misiles contaban con una cosa, que el hielo estaría siempre."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Eso",
+     "ini": 0.0,
+     "fin": 0.7,
+     "p": 0.715
+    },
+    {
+     "w": "no",
+     "ini": 0.7,
+     "fin": 0.86,
+     "p": 0.993
+    },
+    {
+     "w": "dice",
+     "ini": 0.86,
+     "fin": 1.08,
+     "p": 0.998
+    },
+    {
+     "w": "cuándo",
+     "ini": 1.08,
+     "fin": 1.54,
+     "p": 0.789
+    },
+    {
+     "w": "volverá",
+     "ini": 1.54,
+     "fin": 1.96,
+     "p": 0.985
+    },
+    {
+     "w": "a",
+     "ini": 1.96,
+     "fin": 2.0,
+     "p": 0.994
+    },
+    {
+     "w": "pasar.",
+     "ini": 2.0,
+     "fin": 2.26,
+     "p": 0.998
+    },
+    {
+     "w": "Dice",
+     "ini": 3.02,
+     "fin": 3.36,
+     "p": 0.987
+    },
+    {
+     "w": "que",
+     "ini": 3.36,
+     "fin": 3.5,
+     "p": 0.991
+    },
+    {
+     "w": "puede",
+     "ini": 3.5,
+     "fin": 3.68,
+     "p": 0.985
+    },
+    {
+     "w": "pasar.",
+     "ini": 3.68,
+     "fin": 4.04,
+     "p": 0.996
+    },
+    {
+     "w": "Aquella",
+     "ini": 4.6,
+     "fin": 4.96,
+     "p": 0.965
+    },
+    {
+     "w": "vez,",
+     "ini": 4.96,
+     "fin": 5.2,
+     "p": 0.998
+    },
+    {
+     "w": "solo",
+     "ini": 5.62,
+     "fin": 5.84,
+     "p": 0.492
+    },
+    {
+     "w": "lo",
+     "ini": 5.84,
+     "fin": 6.0,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 6.0,
+     "fin": 6.12,
+     "p": 0.998
+    },
+    {
+     "w": "perdió",
+     "ini": 6.12,
+     "fin": 6.48,
+     "p": 0.985
+    },
+    {
+     "w": "Groenlandia",
+     "ini": 6.48,
+     "fin": 7.04,
+     "p": 0.926
+    },
+    {
+     "w": "bastó",
+     "ini": 7.04,
+     "fin": 7.4,
+     "p": 0.876
+    },
+    {
+     "w": "para",
+     "ini": 7.4,
+     "fin": 7.54,
+     "p": 0.996
+    },
+    {
+     "w": "subir",
+     "ini": 7.54,
+     "fin": 7.72,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 7.72,
+     "fin": 7.94,
+     "p": 0.998
+    },
+    {
+     "w": "mar",
+     "ini": 7.94,
+     "fin": 8.08,
+     "p": 0.983
+    },
+    {
+     "w": "al",
+     "ini": 8.08,
+     "fin": 8.26,
+     "p": 0.967
+    },
+    {
+     "w": "menos",
+     "ini": 8.26,
+     "fin": 8.48,
+     "p": 0.989
+    },
+    {
+     "w": "un",
+     "ini": 8.48,
+     "fin": 8.66,
+     "p": 0.88
+    },
+    {
+     "w": "metro",
+     "ini": 8.66,
+     "fin": 8.94,
+     "p": 0.972
+    },
+    {
+     "w": "y",
+     "ini": 8.94,
+     "fin": 9.06,
+     "p": 0.995
+    },
+    {
+     "w": "cuarenta.",
+     "ini": 9.06,
+     "fin": 9.56,
+     "p": 0.957
+    },
+    {
+     "w": "Los",
+     "ini": 10.16,
+     "fin": 10.28,
+     "p": 0.99
+    },
+    {
+     "w": "hombres",
+     "ini": 10.28,
+     "fin": 10.5,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 10.5,
+     "fin": 10.7,
+     "p": 0.995
+    },
+    {
+     "w": "planearon",
+     "ini": 10.7,
+     "fin": 11.16,
+     "p": 0.997
+    },
+    {
+     "w": "esconder",
+     "ini": 11.16,
+     "fin": 11.54,
+     "p": 0.995
+    },
+    {
+     "w": "allí",
+     "ini": 11.54,
+     "fin": 11.82,
+     "p": 0.929
+    },
+    {
+     "w": "600",
+     "ini": 11.82,
+     "fin": 12.0,
+     "p": 0.611
+    },
+    {
+     "w": "misiles",
+     "ini": 12.0,
+     "fin": 12.74,
+     "p": 0.995
+    },
+    {
+     "w": "contaban",
+     "ini": 12.74,
+     "fin": 13.46,
+     "p": 0.953
+    },
+    {
+     "w": "con",
+     "ini": 13.46,
+     "fin": 13.62,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 13.62,
+     "fin": 13.82,
+     "p": 0.997
+    },
+    {
+     "w": "cosa,",
+     "ini": 13.82,
+     "fin": 14.08,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 14.76,
+     "fin": 14.88,
+     "p": 0.972
+    },
+    {
+     "w": "el",
+     "ini": 14.88,
+     "fin": 14.98,
+     "p": 0.974
+    },
+    {
+     "w": "hielo",
+     "ini": 14.98,
+     "fin": 15.24,
+     "p": 0.994
+    },
+    {
+     "w": "estaría",
+     "ini": 15.24,
+     "fin": 15.6,
+     "p": 0.991
+    },
+    {
+     "w": "siempre.",
+     "ini": 15.6,
+     "fin": 15.9,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09m",
+     "texto": "Eso no dice cuándo volverá a pasar. Dice que puede pasar. Aquella vez, solo lo que perdió Groenlandia bastó para subir el mar al menos un metro y cuarenta.",
+     "ini": 0.0,
+     "fin": 9.56
+    },
+    {
+     "id": "C09n",
+     "texto": "Los hombres que planearon esconder allí seiscientos misiles contaban con una cosa: que el hielo estaría siempre.",
+     "ini": 10.16,
+     "fin": 15.9
+    }
+   ],
+   "final_db": -99.2,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.3,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 41.84,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.965,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.978,
+ "media_expr_st": 3.723,
+ "media_f0_hz": 101.25
+}

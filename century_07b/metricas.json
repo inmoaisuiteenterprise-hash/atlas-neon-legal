@@ -1,0 +1,1290 @@
+{
+ "guion": "century_07b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c07_5",
+   "texto": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros. Dos veces. El 9 de julio de 1963 lo apagaron.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.67,
+     "dur_s": 10.96,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros.  Dos veces. El 9 de julio de 1963 lo apagaron."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.47,
+     "dur_s": 10.96,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros.  Dos veces. El 9 de julio de 1963 lo apagaron."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.56,
+     "dur_s": 10.56,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.708,
+     "transcripcion": "Sobre el rector, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros.  Dos veces. El 9 de julio de 1963 lo apagaron."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.5,
+     "dur_s": 11.36,
+     "vocales_s": 3.87,
+     "atasco": false,
+     "total": 2.741,
+     "transcripcion": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros,  dos veces. El 9 de julio de 1963 lo apagaron."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.54,
+     "dur_s": 11.2,
+     "vocales_s": 3.93,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros.  Dos veces, el 9 de julio de 1963 lo apagaron."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 92,
+     "expr_st": 2.64,
+     "dur_s": 11.12,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.755,
+     "transcripcion": "sobre el reactor. Los arcos de metal se deformaron tanto, que hubo que levantarlos casi dos metros.  Dos veces, el 9 de julio de 1963 lo apagaron."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Sobre",
+     "ini": 0.0,
+     "fin": 0.96,
+     "p": 0.769
+    },
+    {
+     "w": "el",
+     "ini": 0.96,
+     "fin": 1.04,
+     "p": 0.988
+    },
+    {
+     "w": "reactor,",
+     "ini": 1.04,
+     "fin": 1.36,
+     "p": 0.599
+    },
+    {
+     "w": "los",
+     "ini": 2.02,
+     "fin": 2.12,
+     "p": 0.975
+    },
+    {
+     "w": "arcos",
+     "ini": 2.12,
+     "fin": 2.46,
+     "p": 0.932
+    },
+    {
+     "w": "de",
+     "ini": 2.46,
+     "fin": 2.6,
+     "p": 0.996
+    },
+    {
+     "w": "metal",
+     "ini": 2.6,
+     "fin": 2.88,
+     "p": 0.97
+    },
+    {
+     "w": "se",
+     "ini": 2.88,
+     "fin": 3.06,
+     "p": 0.997
+    },
+    {
+     "w": "deformaron",
+     "ini": 3.06,
+     "fin": 3.6,
+     "p": 0.997
+    },
+    {
+     "w": "tanto",
+     "ini": 3.6,
+     "fin": 3.82,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 3.82,
+     "fin": 4.1,
+     "p": 0.995
+    },
+    {
+     "w": "hubo",
+     "ini": 4.1,
+     "fin": 4.34,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 4.34,
+     "fin": 4.42,
+     "p": 0.999
+    },
+    {
+     "w": "levantarlos",
+     "ini": 4.42,
+     "fin": 4.98,
+     "p": 0.966
+    },
+    {
+     "w": "casi",
+     "ini": 4.98,
+     "fin": 5.26,
+     "p": 0.997
+    },
+    {
+     "w": "dos",
+     "ini": 5.26,
+     "fin": 5.54,
+     "p": 0.795
+    },
+    {
+     "w": "metros.",
+     "ini": 5.54,
+     "fin": 5.84,
+     "p": 0.995
+    },
+    {
+     "w": "Dos",
+     "ini": 6.62,
+     "fin": 6.84,
+     "p": 0.968
+    },
+    {
+     "w": "veces.",
+     "ini": 6.84,
+     "fin": 7.2,
+     "p": 0.999
+    },
+    {
+     "w": "El",
+     "ini": 7.92,
+     "fin": 8.08,
+     "p": 0.99
+    },
+    {
+     "w": "9",
+     "ini": 8.08,
+     "fin": 8.24,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 8.24,
+     "fin": 8.42,
+     "p": 0.998
+    },
+    {
+     "w": "julio",
+     "ini": 8.42,
+     "fin": 8.76,
+     "p": 0.937
+    },
+    {
+     "w": "de",
+     "ini": 8.76,
+     "fin": 8.86,
+     "p": 0.991
+    },
+    {
+     "w": "1963",
+     "ini": 8.86,
+     "fin": 9.84,
+     "p": 0.997
+    },
+    {
+     "w": "lo",
+     "ini": 9.84,
+     "fin": 10.44,
+     "p": 0.928
+    },
+    {
+     "w": "apagaron.",
+     "ini": 10.44,
+     "fin": 10.88,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07i",
+     "texto": "Sobre el reactor, los arcos de metal se deformaron tanto que hubo que levantarlos casi dos metros. Dos veces.",
+     "ini": 0.0,
+     "fin": 7.2
+    },
+    {
+     "id": "C07j",
+     "texto": "El 9 de julio de 1963 lo apagaron.",
+     "ini": 7.92,
+     "fin": 10.88
+    }
+   ],
+   "final_db": -31.2,
+   "pico_db": -11.7
+  },
+  {
+   "id": "c07_6",
+   "texto": "Al verano siguiente lo desmontaron y se lo llevaron. Pero la radiación alrededor era más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada uno estuviera menos tiempo cerca.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 2.94,
+     "dur_s": 11.68,
+     "vocales_s": 6.16,
+     "atasco": false,
+     "total": 2.785,
+     "transcripcion": "Al verano siguiente lo desmontaron y se lo llevaron, pero la radiación alrededor era  más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada  uno estuviera menos tiempo cerca."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 91,
+     "expr_st": 2.88,
+     "dur_s": 11.84,
+     "vocales_s": 6.08,
+     "atasco": false,
+     "total": 2.779,
+     "transcripcion": "Al verano siguiente lo desmontaron y se lo llevaron, pero la radiación alrededor era  más alta de lo esperado y hubo que repartir el trabajo entre más hombres para que cada  uno estuviera menos tiempo cerca."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.9,
+     "dur_s": 12.08,
+     "vocales_s": 5.96,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "Al verano siguiente lo desmontaron y se lo llevaron, pero la radiación alrededor era  más alta de lo esperado y hubo que repartir el trabajo entre más hombres para que cada  uno estuviera menos tiempo cerca."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.44,
+     "dur_s": 11.84,
+     "vocales_s": 6.08,
+     "atasco": false,
+     "total": 2.735,
+     "transcripcion": "Al verano siguiente lo desmontaron y se lo llevaron, pero la radiación alrededor era  más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada  uno estuviera menos tiempo cerca."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.74,
+     "dur_s": 12.24,
+     "vocales_s": 5.88,
+     "atasco": false,
+     "total": 2.766,
+     "transcripcion": "Al verano siguiente lo desmontaron y se lo llevaron, pero la radiación alrededor era  más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada  uno estuviera menos tiempo cerca."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.68,
+     "dur_s": 12.0,
+     "vocales_s": 6.0,
+     "atasco": false,
+     "total": 2.758,
+     "transcripcion": "Al verano siguiente lo desmontaron y se lo llevaron, pero la radiación alrededor era  más alta de lo esperado y hubo que repartir el trabajo entre más hombres para que cada uno estuviera menos tiempo cerca."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Al",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.815
+    },
+    {
+     "w": "verano",
+     "ini": 0.52,
+     "fin": 0.8,
+     "p": 0.998
+    },
+    {
+     "w": "siguiente",
+     "ini": 0.8,
+     "fin": 1.06,
+     "p": 0.993
+    },
+    {
+     "w": "lo",
+     "ini": 1.06,
+     "fin": 1.42,
+     "p": 0.923
+    },
+    {
+     "w": "desmontaron",
+     "ini": 1.42,
+     "fin": 2.06,
+     "p": 0.989
+    },
+    {
+     "w": "y",
+     "ini": 2.06,
+     "fin": 2.28,
+     "p": 0.973
+    },
+    {
+     "w": "se",
+     "ini": 2.28,
+     "fin": 2.4,
+     "p": 0.996
+    },
+    {
+     "w": "lo",
+     "ini": 2.4,
+     "fin": 2.5,
+     "p": 0.992
+    },
+    {
+     "w": "llevaron,",
+     "ini": 2.5,
+     "fin": 2.92,
+     "p": 0.963
+    },
+    {
+     "w": "pero",
+     "ini": 3.54,
+     "fin": 3.84,
+     "p": 0.989
+    },
+    {
+     "w": "la",
+     "ini": 3.84,
+     "fin": 3.98,
+     "p": 0.996
+    },
+    {
+     "w": "radiación",
+     "ini": 3.98,
+     "fin": 4.44,
+     "p": 0.992
+    },
+    {
+     "w": "alrededor",
+     "ini": 4.44,
+     "fin": 4.66,
+     "p": 0.993
+    },
+    {
+     "w": "era",
+     "ini": 4.66,
+     "fin": 5.22,
+     "p": 0.994
+    },
+    {
+     "w": "más",
+     "ini": 5.22,
+     "fin": 5.42,
+     "p": 0.986
+    },
+    {
+     "w": "alta",
+     "ini": 5.42,
+     "fin": 5.66,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 5.66,
+     "fin": 5.82,
+     "p": 0.992
+    },
+    {
+     "w": "lo",
+     "ini": 5.82,
+     "fin": 5.9,
+     "p": 0.999
+    },
+    {
+     "w": "esperado,",
+     "ini": 5.9,
+     "fin": 6.4,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 6.82,
+     "fin": 7.1,
+     "p": 0.995
+    },
+    {
+     "w": "hubo",
+     "ini": 7.1,
+     "fin": 7.34,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 7.34,
+     "fin": 7.44,
+     "p": 0.999
+    },
+    {
+     "w": "repartir",
+     "ini": 7.44,
+     "fin": 7.94,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 7.94,
+     "fin": 8.04,
+     "p": 0.999
+    },
+    {
+     "w": "trabajo",
+     "ini": 8.04,
+     "fin": 8.34,
+     "p": 0.999
+    },
+    {
+     "w": "entre",
+     "ini": 8.34,
+     "fin": 8.62,
+     "p": 0.997
+    },
+    {
+     "w": "más",
+     "ini": 8.62,
+     "fin": 8.84,
+     "p": 0.988
+    },
+    {
+     "w": "hombres",
+     "ini": 8.84,
+     "fin": 9.1,
+     "p": 0.998
+    },
+    {
+     "w": "para",
+     "ini": 9.1,
+     "fin": 9.34,
+     "p": 0.971
+    },
+    {
+     "w": "que",
+     "ini": 9.34,
+     "fin": 9.48,
+     "p": 0.998
+    },
+    {
+     "w": "cada",
+     "ini": 9.48,
+     "fin": 9.68,
+     "p": 0.999
+    },
+    {
+     "w": "uno",
+     "ini": 9.68,
+     "fin": 9.96,
+     "p": 0.998
+    },
+    {
+     "w": "estuviera",
+     "ini": 9.96,
+     "fin": 10.42,
+     "p": 0.993
+    },
+    {
+     "w": "menos",
+     "ini": 10.42,
+     "fin": 10.6,
+     "p": 0.997
+    },
+    {
+     "w": "tiempo",
+     "ini": 10.6,
+     "fin": 10.92,
+     "p": 0.996
+    },
+    {
+     "w": "cerca.",
+     "ini": 10.92,
+     "fin": 11.22,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07k",
+     "texto": "Al verano siguiente lo desmontaron y se lo llevaron. Pero la radiación alrededor era más alta de lo esperado, y hubo que repartir el trabajo entre más hombres para que cada uno estuviera menos tiempo cerca.",
+     "ini": 0.0,
+     "fin": 11.22
+    }
+   ],
+   "final_db": -74.2,
+   "pico_db": -12.2
+  },
+  {
+   "id": "c07_7",
+   "texto": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del sí de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia 1966, la ciudad se quedó sola.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.69,
+     "dur_s": 16.24,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.709,
+     "transcripcion": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios  militares y porque se dudaba del si de Dinamarca. Los submarinos hacían mejor lo mismo. Hacían  1966. La ciudad se quedó sola."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.91,
+     "dur_s": 15.84,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.757,
+     "transcripcion": "El plan de los misiles también se había descartado, por el hielo, por las disputas entre los  propios militares y porque se dudaba del si de Dinamarca. Los submarinos hacían mejor  lo mismo. Hacia 1966, la ciudad se quedó sola."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.94,
+     "dur_s": 15.68,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.758,
+     "transcripcion": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios  militares y porque se dudaba del si de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia  1966, la ciudad se quedó sola."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.42,
+     "dur_s": 15.68,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.708,
+     "transcripcion": "El plan de los misiles también se había descartado.  Por el hielo, por las disputas entre los propios militares y porque se dudaba del si de Dinamarca.  Los submarinos hacían mejor lo mismo.  Hacia 1966, la ciudad se quedó sola."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 2.92,
+     "dur_s": 15.92,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.757,
+     "transcripcion": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del si de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia 1966, la ciudad se quedó sola."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 2.93,
+     "dur_s": 16.08,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.758,
+     "transcripcion": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios  militares y porque se dudaba del sida de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia 1966,  la ciudad se quedó sola."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.924
+    },
+    {
+     "w": "plan",
+     "ini": 0.68,
+     "fin": 0.9,
+     "p": 0.763
+    },
+    {
+     "w": "de",
+     "ini": 0.9,
+     "fin": 1.02,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 1.02,
+     "fin": 1.12,
+     "p": 0.989
+    },
+    {
+     "w": "misiles",
+     "ini": 1.12,
+     "fin": 1.54,
+     "p": 0.985
+    },
+    {
+     "w": "también",
+     "ini": 1.54,
+     "fin": 1.88,
+     "p": 0.992
+    },
+    {
+     "w": "se",
+     "ini": 1.88,
+     "fin": 2.1,
+     "p": 1.0
+    },
+    {
+     "w": "había",
+     "ini": 2.1,
+     "fin": 2.3,
+     "p": 0.995
+    },
+    {
+     "w": "descartado.",
+     "ini": 2.3,
+     "fin": 2.98,
+     "p": 0.999
+    },
+    {
+     "w": "Por",
+     "ini": 3.54,
+     "fin": 3.84,
+     "p": 0.978
+    },
+    {
+     "w": "el",
+     "ini": 3.84,
+     "fin": 3.96,
+     "p": 0.998
+    },
+    {
+     "w": "hielo,",
+     "ini": 3.96,
+     "fin": 4.36,
+     "p": 0.997
+    },
+    {
+     "w": "por",
+     "ini": 4.74,
+     "fin": 4.92,
+     "p": 0.993
+    },
+    {
+     "w": "las",
+     "ini": 4.92,
+     "fin": 5.06,
+     "p": 0.996
+    },
+    {
+     "w": "disputas",
+     "ini": 5.06,
+     "fin": 5.6,
+     "p": 0.997
+    },
+    {
+     "w": "entre",
+     "ini": 5.6,
+     "fin": 5.76,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 5.76,
+     "fin": 5.94,
+     "p": 0.999
+    },
+    {
+     "w": "propios",
+     "ini": 5.94,
+     "fin": 6.3,
+     "p": 0.999
+    },
+    {
+     "w": "militares",
+     "ini": 6.3,
+     "fin": 6.86,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 6.86,
+     "fin": 7.02,
+     "p": 0.963
+    },
+    {
+     "w": "porque",
+     "ini": 7.02,
+     "fin": 7.26,
+     "p": 0.636
+    },
+    {
+     "w": "se",
+     "ini": 7.26,
+     "fin": 7.42,
+     "p": 0.998
+    },
+    {
+     "w": "dudaba",
+     "ini": 7.42,
+     "fin": 7.76,
+     "p": 0.988
+    },
+    {
+     "w": "del",
+     "ini": 7.76,
+     "fin": 7.94,
+     "p": 0.985
+    },
+    {
+     "w": "sida",
+     "ini": 7.94,
+     "fin": 8.18,
+     "p": 0.365
+    },
+    {
+     "w": "de",
+     "ini": 8.18,
+     "fin": 8.28,
+     "p": 0.428
+    },
+    {
+     "w": "Dinamarca.",
+     "ini": 8.28,
+     "fin": 8.76,
+     "p": 0.958
+    },
+    {
+     "w": "Los",
+     "ini": 9.62,
+     "fin": 9.88,
+     "p": 0.992
+    },
+    {
+     "w": "submarinos",
+     "ini": 9.88,
+     "fin": 10.44,
+     "p": 0.999
+    },
+    {
+     "w": "hacían",
+     "ini": 10.44,
+     "fin": 10.9,
+     "p": 0.993
+    },
+    {
+     "w": "mejor",
+     "ini": 10.9,
+     "fin": 11.18,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 11.18,
+     "fin": 11.32,
+     "p": 0.998
+    },
+    {
+     "w": "mismo.",
+     "ini": 11.32,
+     "fin": 11.56,
+     "p": 0.999
+    },
+    {
+     "w": "Hacia",
+     "ini": 12.36,
+     "fin": 12.54,
+     "p": 0.94
+    },
+    {
+     "w": "1966,",
+     "ini": 12.54,
+     "fin": 13.46,
+     "p": 0.968
+    },
+    {
+     "w": "la",
+     "ini": 14.42,
+     "fin": 14.58,
+     "p": 0.993
+    },
+    {
+     "w": "ciudad",
+     "ini": 14.58,
+     "fin": 14.8,
+     "p": 0.995
+    },
+    {
+     "w": "se",
+     "ini": 14.8,
+     "fin": 15.08,
+     "p": 0.994
+    },
+    {
+     "w": "quedó",
+     "ini": 15.08,
+     "fin": 15.34,
+     "p": 0.999
+    },
+    {
+     "w": "sola.",
+     "ini": 15.34,
+     "fin": 15.6,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07l",
+     "texto": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del sí de Dinamarca. Los submarinos hacían mejor lo mismo.",
+     "ini": 0.0,
+     "fin": 11.56
+    },
+    {
+     "id": "C07m",
+     "texto": "Hacia 1966, la ciudad se quedó sola.",
+     "ini": 12.36,
+     "fin": 15.6
+    }
+   ],
+   "final_db": -98.8,
+   "pico_db": -12.9
+  },
+  {
+   "id": "c07_8",
+   "texto": "Tres años después, un hombre del ejército volvió con una cámara. Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba. El comedor, con las vigas rotas. Una torre de metal, arrugada como papel.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.74,
+     "dur_s": 15.36,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.763,
+     "transcripcion": "Tres años después, un hombre del ejército volvió con una cámara. Austin Kovacs bajó  por una salida de emergencia y fotografió lo que quedaba. El comedor con las vigas  rotas. Una torre de metal, arrugada como papel."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.67,
+     "dur_s": 16.56,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.756,
+     "transcripcion": "Tres años después, un hombre del ejército volvió con una cámara.  Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba.  El comedor con las vigas rotas, una torre de metal arrugada como papel."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.15,
+     "dur_s": 14.72,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.778,
+     "transcripcion": "Tres años después, un hombre del ejército volvió con una cámara.  Austin Cobax bajó por una salida de emergencia y fotografió lo que quedaba.  El comedor, con las vigas rotas.  Una torre de metal, arrugada como papel."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 3.33,
+     "dur_s": 15.04,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "Tres años después, un hombre del ejército volvió con una cámara.  Austin Cobax bajó por una salida de emergencia y fotografió lo que quedaba.  El comedor con las vigas rotas.  Una torre de metal, arrugada como papel."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.27,
+     "dur_s": 15.36,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "Tres años después, un hombre del ejército volvió con una cámara.  Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba.  El comedor, con las vigas rotas.  Una torre de metal, arrugada como papel."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.59,
+     "dur_s": 14.96,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "Tres años después, un hombre del ejército volvió con una cámara.  Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba.  El comedor, con las vigas rotas.  Una torre de metal, arrugada como papel."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Tres",
+     "ini": 0.0,
+     "fin": 1.02,
+     "p": 0.747
+    },
+    {
+     "w": "años",
+     "ini": 1.02,
+     "fin": 1.24,
+     "p": 0.999
+    },
+    {
+     "w": "después,",
+     "ini": 1.24,
+     "fin": 1.64,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 2.18,
+     "fin": 2.44,
+     "p": 0.996
+    },
+    {
+     "w": "hombre",
+     "ini": 2.44,
+     "fin": 2.72,
+     "p": 0.993
+    },
+    {
+     "w": "del",
+     "ini": 2.72,
+     "fin": 2.88,
+     "p": 0.995
+    },
+    {
+     "w": "ejército",
+     "ini": 2.88,
+     "fin": 3.4,
+     "p": 0.939
+    },
+    {
+     "w": "volvió",
+     "ini": 3.4,
+     "fin": 3.76,
+     "p": 0.997
+    },
+    {
+     "w": "con",
+     "ini": 3.76,
+     "fin": 3.92,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 3.92,
+     "fin": 4.1,
+     "p": 0.998
+    },
+    {
+     "w": "cámara.",
+     "ini": 4.1,
+     "fin": 4.44,
+     "p": 0.993
+    },
+    {
+     "w": "Austin",
+     "ini": 5.26,
+     "fin": 5.54,
+     "p": 0.927
+    },
+    {
+     "w": "Kovacs",
+     "ini": 5.54,
+     "fin": 6.02,
+     "p": 0.661
+    },
+    {
+     "w": "bajó",
+     "ini": 6.02,
+     "fin": 6.34,
+     "p": 0.955
+    },
+    {
+     "w": "por",
+     "ini": 6.34,
+     "fin": 6.48,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 6.48,
+     "fin": 6.64,
+     "p": 0.997
+    },
+    {
+     "w": "salida",
+     "ini": 6.64,
+     "fin": 7.02,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 7.02,
+     "fin": 7.14,
+     "p": 0.999
+    },
+    {
+     "w": "emergencia",
+     "ini": 7.14,
+     "fin": 7.78,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 7.78,
+     "fin": 7.96,
+     "p": 0.976
+    },
+    {
+     "w": "fotografió",
+     "ini": 7.96,
+     "fin": 8.56,
+     "p": 0.986
+    },
+    {
+     "w": "lo",
+     "ini": 8.56,
+     "fin": 8.7,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 8.7,
+     "fin": 8.82,
+     "p": 0.999
+    },
+    {
+     "w": "quedaba.",
+     "ini": 8.82,
+     "fin": 9.18,
+     "p": 0.998
+    },
+    {
+     "w": "El",
+     "ini": 9.92,
+     "fin": 10.06,
+     "p": 0.957
+    },
+    {
+     "w": "comedor,",
+     "ini": 10.06,
+     "fin": 10.56,
+     "p": 0.983
+    },
+    {
+     "w": "con",
+     "ini": 11.04,
+     "fin": 11.22,
+     "p": 0.995
+    },
+    {
+     "w": "las",
+     "ini": 11.22,
+     "fin": 11.38,
+     "p": 0.994
+    },
+    {
+     "w": "vigas",
+     "ini": 11.38,
+     "fin": 11.7,
+     "p": 0.839
+    },
+    {
+     "w": "rotas.",
+     "ini": 11.7,
+     "fin": 12.16,
+     "p": 0.981
+    },
+    {
+     "w": "Una",
+     "ini": 12.86,
+     "fin": 13.02,
+     "p": 0.974
+    },
+    {
+     "w": "torre",
+     "ini": 13.02,
+     "fin": 13.38,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 13.38,
+     "fin": 13.48,
+     "p": 0.999
+    },
+    {
+     "w": "metal,",
+     "ini": 13.48,
+     "fin": 13.84,
+     "p": 0.985
+    },
+    {
+     "w": "arrugada",
+     "ini": 14.18,
+     "fin": 14.68,
+     "p": 0.962
+    },
+    {
+     "w": "como",
+     "ini": 14.68,
+     "fin": 14.88,
+     "p": 0.996
+    },
+    {
+     "w": "papel.",
+     "ini": 14.88,
+     "fin": 15.2,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07n",
+     "texto": "Tres años después, un hombre del ejército volvió con una cámara.",
+     "ini": 0.0,
+     "fin": 4.44
+    },
+    {
+     "id": "C07o",
+     "texto": "Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba. El comedor, con las vigas rotas. Una torre de metal, arrugada como papel.",
+     "ini": 5.26,
+     "fin": 15.2
+    }
+   ],
+   "final_db": -32.9,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 54.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.994,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.152,
+ "media_f0_hz": 98.75
+}

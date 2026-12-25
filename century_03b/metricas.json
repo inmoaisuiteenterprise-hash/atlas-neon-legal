@@ -1,0 +1,941 @@
+{
+ "guion": "century_03b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c03_5",
+   "texto": "El reportero se llamaba Walter Wager y escribía para una de las revistas más leídas de Estados Unidos. En su texto decía esto. En el futuro, redes de túneles como estas podrían albergar baterías de cohetes. Cohetes para derribar misiles y bombarderos. También aviones. También paracaidistas.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.35,
+     "dur_s": 19.04,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.702,
+     "transcripcion": "El reportero se llamaba Walter Weijer y escribía para una de las revistas más leídas de Estados Unidos.  En su texto decía esto.  En el futuro redes de túneles como estas podrían albergar baterías de cohetes,  cohetes para derribar misiles y bombarderos, también aviones, también paracaidistas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.736,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.22,
+     "dur_s": 20.16,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.447,
+     "transcripcion": "El reportero se llamaba Walter Weyer y escribía para una de las revistas más leídas de Estados Unidos.  En su texto decía esto.  En el futuro, redes de túneles como estas podrían albergar baterías de cohetes.  Cohetes para derribar misiles y bombarderos.  También aviones. También para caidistas."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 91,
+     "expr_st": 2.57,
+     "dur_s": 18.88,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "El reportero se llamaba Walter Wager y escribía para una de las revistas más leídas de Estados Unidos. En su texto decía esto.  En el futuro, redes de túneles como estas podrían albergar baterías de cohetes, cohetes para derribar misiles y bombarderos, también aviones, también paracaidistas."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 2.32,
+     "dur_s": 19.44,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.699,
+     "transcripcion": "El reportero se llamaba Walter Weyer y escribía para una de las revistas más leídas de Estados Unidos.  En su texto decía esto.  En el futuro, redes de túneles como estas podrían albergar baterías de cohetes,  cohetes para derribar misiles y bombarderos, también aviones, también paracaidistas."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.736,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.83,
+     "dur_s": 18.96,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.509,
+     "transcripcion": "El reportero se llamaba Walter Weyer y escribía para una de las revistas más leídas de Estados Unidos.  En su texto decía esto.  En el futuro, redes de túneles como estas podrían albergar baterías de cohetes,  cohetes para derribar misiles y bombarderos,  también aviones,  también para caidistas."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.736,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.51,
+     "dur_s": 19.28,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.477,
+     "transcripcion": "El reportero se llamaba Walter Weyer y escribía para una de las revistas más leídas de Estados Unidos.  En su texto decía esto.  En el futuro, redes de túneles como estas podrían albergar baterías de cohetes,  cohetes para derribar misiles y bombarderos,  también aviones, también para caidistas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.905
+    },
+    {
+     "w": "reportero",
+     "ini": 0.88,
+     "fin": 1.46,
+     "p": 0.971
+    },
+    {
+     "w": "se",
+     "ini": 1.46,
+     "fin": 1.54,
+     "p": 0.998
+    },
+    {
+     "w": "llamaba",
+     "ini": 1.54,
+     "fin": 1.9,
+     "p": 0.992
+    },
+    {
+     "w": "Walter",
+     "ini": 1.9,
+     "fin": 2.3,
+     "p": 0.878
+    },
+    {
+     "w": "Wager",
+     "ini": 2.3,
+     "fin": 2.78,
+     "p": 0.32
+    },
+    {
+     "w": "y",
+     "ini": 2.78,
+     "fin": 3.34,
+     "p": 0.842
+    },
+    {
+     "w": "escribía",
+     "ini": 3.34,
+     "fin": 3.76,
+     "p": 0.988
+    },
+    {
+     "w": "para",
+     "ini": 3.76,
+     "fin": 3.96,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 3.96,
+     "fin": 4.16,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 4.16,
+     "fin": 4.28,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 4.28,
+     "fin": 4.42,
+     "p": 0.995
+    },
+    {
+     "w": "revistas",
+     "ini": 4.42,
+     "fin": 4.8,
+     "p": 0.997
+    },
+    {
+     "w": "más",
+     "ini": 4.8,
+     "fin": 5.06,
+     "p": 0.985
+    },
+    {
+     "w": "leídas",
+     "ini": 5.06,
+     "fin": 5.52,
+     "p": 0.979
+    },
+    {
+     "w": "de",
+     "ini": 5.52,
+     "fin": 5.6,
+     "p": 0.997
+    },
+    {
+     "w": "Estados",
+     "ini": 5.6,
+     "fin": 5.82,
+     "p": 0.86
+    },
+    {
+     "w": "Unidos.",
+     "ini": 5.82,
+     "fin": 6.24,
+     "p": 0.999
+    },
+    {
+     "w": "En",
+     "ini": 6.84,
+     "fin": 6.98,
+     "p": 0.992
+    },
+    {
+     "w": "su",
+     "ini": 6.98,
+     "fin": 7.12,
+     "p": 0.999
+    },
+    {
+     "w": "texto",
+     "ini": 7.12,
+     "fin": 7.38,
+     "p": 0.999
+    },
+    {
+     "w": "decía",
+     "ini": 7.38,
+     "fin": 7.72,
+     "p": 0.993
+    },
+    {
+     "w": "esto.",
+     "ini": 7.72,
+     "fin": 8.08,
+     "p": 0.986
+    },
+    {
+     "w": "En",
+     "ini": 8.98,
+     "fin": 9.08,
+     "p": 0.434
+    },
+    {
+     "w": "el",
+     "ini": 9.08,
+     "fin": 9.18,
+     "p": 0.996
+    },
+    {
+     "w": "futuro,",
+     "ini": 9.18,
+     "fin": 9.5,
+     "p": 0.997
+    },
+    {
+     "w": "redes",
+     "ini": 10.0,
+     "fin": 10.18,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 10.18,
+     "fin": 10.38,
+     "p": 0.999
+    },
+    {
+     "w": "túneles",
+     "ini": 10.38,
+     "fin": 10.82,
+     "p": 0.989
+    },
+    {
+     "w": "como",
+     "ini": 10.82,
+     "fin": 10.96,
+     "p": 0.995
+    },
+    {
+     "w": "estas",
+     "ini": 10.96,
+     "fin": 11.22,
+     "p": 0.731
+    },
+    {
+     "w": "podrían",
+     "ini": 11.22,
+     "fin": 11.74,
+     "p": 0.991
+    },
+    {
+     "w": "albergar",
+     "ini": 11.74,
+     "fin": 12.18,
+     "p": 0.988
+    },
+    {
+     "w": "baterías",
+     "ini": 12.18,
+     "fin": 12.68,
+     "p": 0.986
+    },
+    {
+     "w": "de",
+     "ini": 12.68,
+     "fin": 12.8,
+     "p": 0.999
+    },
+    {
+     "w": "cohetes,",
+     "ini": 12.8,
+     "fin": 13.32,
+     "p": 0.954
+    },
+    {
+     "w": "cohetes",
+     "ini": 13.62,
+     "fin": 14.18,
+     "p": 0.992
+    },
+    {
+     "w": "para",
+     "ini": 14.18,
+     "fin": 14.34,
+     "p": 0.999
+    },
+    {
+     "w": "derribar",
+     "ini": 14.34,
+     "fin": 14.76,
+     "p": 0.972
+    },
+    {
+     "w": "misiles",
+     "ini": 14.76,
+     "fin": 15.16,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 15.16,
+     "fin": 15.36,
+     "p": 0.997
+    },
+    {
+     "w": "bombarderos,",
+     "ini": 15.36,
+     "fin": 15.88,
+     "p": 0.834
+    },
+    {
+     "w": "también",
+     "ini": 16.32,
+     "fin": 16.5,
+     "p": 0.995
+    },
+    {
+     "w": "aviones,",
+     "ini": 16.5,
+     "fin": 16.9,
+     "p": 0.999
+    },
+    {
+     "w": "también",
+     "ini": 17.46,
+     "fin": 17.74,
+     "p": 0.998
+    },
+    {
+     "w": "paracaidistas.",
+     "ini": 17.74,
+     "fin": 18.42,
+     "p": 0.868
+    }
+   ],
+   "frases": [
+    {
+     "id": "C03h",
+     "texto": "El reportero se llamaba Walter Wager y escribía para una de las revistas más leídas de Estados Unidos. En su texto decía esto.",
+     "ini": 0.0,
+     "fin": 8.08
+    },
+    {
+     "id": "C03i",
+     "texto": "En el futuro, redes de túneles como estas podrían albergar baterías de cohetes.",
+     "ini": 8.98,
+     "fin": 13.32
+    },
+    {
+     "id": "C03j",
+     "texto": "Cohetes para derribar misiles y bombarderos. También aviones. También paracaidistas.",
+     "ini": 13.62,
+     "fin": 18.42
+    }
+   ],
+   "final_db": -97.2,
+   "pico_db": -11.9
+  },
+  {
+   "id": "c03_6",
+   "texto": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo. Wager lo sustituyó por otra frase. Escucha la diferencia. En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.34,
+     "dur_s": 15.68,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.694,
+     "transcripcion": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo.  Weyer lo sustituyó por otra frase. Escucha la diferencia.  En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.29,
+     "dur_s": 16.08,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.689,
+     "transcripcion": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo.  Weijer lo sustituyó por otra frase. Escucha la diferencia.  En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.941,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 2.62,
+     "dur_s": 14.72,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.695,
+     "transcripcion": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo.  Weijer lo sustituyó por otra frase.  Escucha la diferencia.  En el futuro, lo aprendido en Camp Sanchuri podría aplicarse a otras regiones del Ártico."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.941,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 100,
+     "expr_st": 2.46,
+     "dur_s": 15.68,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.677,
+     "transcripcion": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo.  Weijer lo sustituyó por otra frase.  Escucha la diferencia.  En el futuro, lo aprendido en Camp Sanctuary podría aplicarse a otras regiones del Ártico."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.66,
+     "dur_s": 15.28,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.727,
+     "transcripcion": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo.  Weijer lo sustituyó por otra frase. Escucha la diferencia.  En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 2.54,
+     "dur_s": 14.72,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.716,
+     "transcripcion": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo.  Weijer lo sustituyó por otra frase.  Escucha la diferencia.  En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.905
+    },
+    {
+     "w": "el",
+     "ini": 0.74,
+     "fin": 0.86,
+     "p": 0.996
+    },
+    {
+     "w": "verano",
+     "ini": 0.86,
+     "fin": 1.18,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.18,
+     "fin": 1.34,
+     "p": 0.985
+    },
+    {
+     "w": "1960,",
+     "ini": 1.34,
+     "fin": 2.26,
+     "p": 0.993
+    },
+    {
+     "w": "los",
+     "ini": 2.98,
+     "fin": 3.06,
+     "p": 0.99
+    },
+    {
+     "w": "funcionarios",
+     "ini": 3.06,
+     "fin": 3.6,
+     "p": 0.997
+    },
+    {
+     "w": "daneses",
+     "ini": 3.6,
+     "fin": 4.0,
+     "p": 0.881
+    },
+    {
+     "w": "recomendaron",
+     "ini": 4.0,
+     "fin": 4.66,
+     "p": 0.982
+    },
+    {
+     "w": "cambiarlo.",
+     "ini": 4.66,
+     "fin": 5.22,
+     "p": 0.993
+    },
+    {
+     "w": "Weijer",
+     "ini": 6.0,
+     "fin": 6.46,
+     "p": 0.688
+    },
+    {
+     "w": "lo",
+     "ini": 6.46,
+     "fin": 6.6,
+     "p": 0.955
+    },
+    {
+     "w": "sustituyó",
+     "ini": 6.6,
+     "fin": 7.18,
+     "p": 0.947
+    },
+    {
+     "w": "por",
+     "ini": 7.18,
+     "fin": 7.32,
+     "p": 0.99
+    },
+    {
+     "w": "otra",
+     "ini": 7.32,
+     "fin": 7.54,
+     "p": 0.997
+    },
+    {
+     "w": "frase.",
+     "ini": 7.54,
+     "fin": 7.82,
+     "p": 0.998
+    },
+    {
+     "w": "Escucha",
+     "ini": 8.52,
+     "fin": 8.88,
+     "p": 0.84
+    },
+    {
+     "w": "la",
+     "ini": 8.88,
+     "fin": 9.0,
+     "p": 0.997
+    },
+    {
+     "w": "diferencia.",
+     "ini": 9.0,
+     "fin": 9.26,
+     "p": 0.998
+    },
+    {
+     "w": "En",
+     "ini": 10.2,
+     "fin": 10.38,
+     "p": 0.981
+    },
+    {
+     "w": "el",
+     "ini": 10.38,
+     "fin": 10.48,
+     "p": 0.998
+    },
+    {
+     "w": "futuro,",
+     "ini": 10.48,
+     "fin": 10.8,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 11.28,
+     "fin": 11.38,
+     "p": 0.996
+    },
+    {
+     "w": "aprendido",
+     "ini": 11.38,
+     "fin": 11.82,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 11.82,
+     "fin": 11.92,
+     "p": 0.997
+    },
+    {
+     "w": "Camp",
+     "ini": 11.92,
+     "fin": 12.12,
+     "p": 0.92
+    },
+    {
+     "w": "Century",
+     "ini": 12.12,
+     "fin": 12.54,
+     "p": 0.541
+    },
+    {
+     "w": "podría",
+     "ini": 12.54,
+     "fin": 12.96,
+     "p": 0.93
+    },
+    {
+     "w": "aplicarse",
+     "ini": 12.96,
+     "fin": 13.54,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 13.54,
+     "fin": 13.64,
+     "p": 0.998
+    },
+    {
+     "w": "otras",
+     "ini": 13.64,
+     "fin": 13.82,
+     "p": 0.999
+    },
+    {
+     "w": "regiones",
+     "ini": 13.82,
+     "fin": 14.34,
+     "p": 0.995
+    },
+    {
+     "w": "del",
+     "ini": 14.34,
+     "fin": 14.48,
+     "p": 0.988
+    },
+    {
+     "w": "Ártico.",
+     "ini": 14.48,
+     "fin": 14.84,
+     "p": 0.943
+    }
+   ],
+   "frases": [
+    {
+     "id": "C03k",
+     "texto": "En el verano de 1960, los funcionarios daneses recomendaron cambiarlo. Wager lo sustituyó por otra frase. Escucha la diferencia.",
+     "ini": 0.0,
+     "fin": 9.26
+    },
+    {
+     "id": "C03l",
+     "texto": "En el futuro, lo aprendido en Camp Century podría aplicarse a otras regiones del Ártico.",
+     "ini": 10.2,
+     "fin": 14.84
+    }
+   ],
+   "final_db": -99.1,
+   "pico_db": -13.0
+  },
+  {
+   "id": "c03_7",
+   "texto": "No sabemos si Wager había oído algo o solo estaba imaginando. Pero alguien prefirió que el lector no imaginara.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.895,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 3.43,
+     "dur_s": 7.2,
+     "vocales_s": 5.69,
+     "atasco": false,
+     "total": 2.724,
+     "transcripcion": "No sabemos si Weijer había oído algo o sólo estaba imaginando. Pero alguien prefirió que el lector no imaginara."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.947,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 3.18,
+     "dur_s": 7.52,
+     "vocales_s": 5.45,
+     "atasco": false,
+     "total": 2.752,
+     "transcripcion": "No sabemos si Weijer había oído algo o solo estaba imaginando, pero alguien prefirió  que el lector no imaginara."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 3.66,
+     "dur_s": 7.6,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.8,
+     "transcripcion": "No sabemos si Weijer había oído algo o solo estaba imaginando, pero alguien prefirió  que el lector no imaginara."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.947,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 2.89,
+     "dur_s": 7.6,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.723,
+     "transcripcion": "No sabemos si Weijer había oído algo, o solo estaba imaginando.  Pero alguien prefirió que el lector no imaginara."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 94,
+     "expr_st": 2.9,
+     "dur_s": 7.68,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.725,
+     "transcripcion": "No sabemos si Weyer había oído algo, o solo estaba imaginando, pero alguien prefirió que el lector no imaginara."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.895,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.98,
+     "dur_s": 8.48,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.781,
+     "transcripcion": "No sabemos si Weyer había oído algo o sólo estaba imaginando, pero alguien prefirió  que el lector no imaginara."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.731
+    },
+    {
+     "w": "sabemos",
+     "ini": 0.82,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "si",
+     "ini": 1.16,
+     "fin": 1.42,
+     "p": 0.998
+    },
+    {
+     "w": "Weijer",
+     "ini": 1.42,
+     "fin": 1.82,
+     "p": 0.659
+    },
+    {
+     "w": "había",
+     "ini": 1.82,
+     "fin": 2.08,
+     "p": 0.987
+    },
+    {
+     "w": "oído",
+     "ini": 2.08,
+     "fin": 2.38,
+     "p": 0.996
+    },
+    {
+     "w": "algo",
+     "ini": 2.38,
+     "fin": 2.7,
+     "p": 0.992
+    },
+    {
+     "w": "o",
+     "ini": 2.7,
+     "fin": 3.34,
+     "p": 0.452
+    },
+    {
+     "w": "solo",
+     "ini": 3.34,
+     "fin": 3.58,
+     "p": 0.492
+    },
+    {
+     "w": "estaba",
+     "ini": 3.58,
+     "fin": 3.88,
+     "p": 0.992
+    },
+    {
+     "w": "imaginando,",
+     "ini": 3.88,
+     "fin": 4.56,
+     "p": 0.982
+    },
+    {
+     "w": "pero",
+     "ini": 5.22,
+     "fin": 5.46,
+     "p": 0.982
+    },
+    {
+     "w": "alguien",
+     "ini": 5.46,
+     "fin": 5.72,
+     "p": 0.995
+    },
+    {
+     "w": "prefirió",
+     "ini": 5.72,
+     "fin": 6.24,
+     "p": 0.958
+    },
+    {
+     "w": "que",
+     "ini": 6.24,
+     "fin": 6.36,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 6.36,
+     "fin": 6.48,
+     "p": 0.911
+    },
+    {
+     "w": "lector",
+     "ini": 6.48,
+     "fin": 6.74,
+     "p": 0.989
+    },
+    {
+     "w": "no",
+     "ini": 6.74,
+     "fin": 6.94,
+     "p": 0.997
+    },
+    {
+     "w": "imaginara.",
+     "ini": 6.94,
+     "fin": 7.48,
+     "p": 0.988
+    }
+   ],
+   "frases": [
+    {
+     "id": "C03m",
+     "texto": "No sabemos si Wager había oído algo o solo estaba imaginando. Pero alguien prefirió que el lector no imaginara.",
+     "ini": 0.0,
+     "fin": 7.48
+    }
+   ],
+   "final_db": -26.4,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 41.63,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.973,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 2.963,
+ "media_f0_hz": 96.333
+}

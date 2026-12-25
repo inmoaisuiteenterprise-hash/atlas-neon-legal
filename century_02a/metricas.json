@@ -1,0 +1,1362 @@
+{
+ "guion": "century_02a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c02_1",
+   "texto": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva de referencia. Solo blanco.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.68,
+     "dur_s": 16.4,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.732,
+     "transcripcion": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el  viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva  de referencia. Sólo blanco."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 90,
+     "expr_st": 2.26,
+     "dur_s": 15.68,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.691,
+     "transcripcion": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el  viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada  que sirva de referencia. Sólo blanco."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.95,
+     "dur_s": 17.36,
+     "vocales_s": 3.86,
+     "atasco": false,
+     "total": 2.76,
+     "transcripcion": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el  viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva  de referencia. Sólo blanco."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.78,
+     "dur_s": 16.96,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el  viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva  de referencia. Sólo blanco."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.59,
+     "dur_s": 17.68,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el  viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva  de referencia, solo blanco."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.51,
+     "dur_s": 17.68,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 2.715,
+     "transcripcion": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el  viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva  de referencia. Sólo blanco."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Verano",
+     "ini": 0.0,
+     "fin": 0.96,
+     "p": 0.764
+    },
+    {
+     "w": "de",
+     "ini": 0.96,
+     "fin": 1.12,
+     "p": 0.981
+    },
+    {
+     "w": "1959.",
+     "ini": 1.12,
+     "fin": 2.48,
+     "p": 0.977
+    },
+    {
+     "w": "Noroeste",
+     "ini": 3.62,
+     "fin": 4.22,
+     "p": 0.962
+    },
+    {
+     "w": "de",
+     "ini": 4.22,
+     "fin": 4.38,
+     "p": 0.99
+    },
+    {
+     "w": "Groenlandia.",
+     "ini": 4.38,
+     "fin": 5.06,
+     "p": 0.978
+    },
+    {
+     "w": "Aquí",
+     "ini": 5.64,
+     "fin": 5.92,
+     "p": 0.977
+    },
+    {
+     "w": "el",
+     "ini": 5.92,
+     "fin": 6.06,
+     "p": 0.979
+    },
+    {
+     "w": "invierno",
+     "ini": 6.06,
+     "fin": 6.4,
+     "p": 0.993
+    },
+    {
+     "w": "baja",
+     "ini": 6.4,
+     "fin": 6.68,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 6.68,
+     "fin": 6.86,
+     "p": 0.993
+    },
+    {
+     "w": "50",
+     "ini": 6.86,
+     "fin": 7.22,
+     "p": 0.968
+    },
+    {
+     "w": "grados",
+     "ini": 7.22,
+     "fin": 7.7,
+     "p": 0.846
+    },
+    {
+     "w": "bajo",
+     "ini": 7.7,
+     "fin": 7.88,
+     "p": 0.989
+    },
+    {
+     "w": "cero",
+     "ini": 7.88,
+     "fin": 8.3,
+     "p": 0.911
+    },
+    {
+     "w": "y",
+     "ini": 8.3,
+     "fin": 8.74,
+     "p": 0.711
+    },
+    {
+     "w": "el",
+     "ini": 8.74,
+     "fin": 8.84,
+     "p": 0.999
+    },
+    {
+     "w": "viento",
+     "ini": 8.84,
+     "fin": 9.08,
+     "p": 0.996
+    },
+    {
+     "w": "puede",
+     "ini": 9.08,
+     "fin": 9.3,
+     "p": 0.998
+    },
+    {
+     "w": "llegar",
+     "ini": 9.3,
+     "fin": 9.62,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 9.62,
+     "fin": 9.78,
+     "p": 0.997
+    },
+    {
+     "w": "200",
+     "ini": 9.78,
+     "fin": 10.08,
+     "p": 0.964
+    },
+    {
+     "w": "kilómetros",
+     "ini": 10.08,
+     "fin": 10.74,
+     "p": 0.914
+    },
+    {
+     "w": "por",
+     "ini": 10.74,
+     "fin": 10.98,
+     "p": 0.992
+    },
+    {
+     "w": "hora.",
+     "ini": 10.98,
+     "fin": 11.16,
+     "p": 0.999
+    },
+    {
+     "w": "No",
+     "ini": 11.8,
+     "fin": 12.04,
+     "p": 0.993
+    },
+    {
+     "w": "hay",
+     "ini": 12.04,
+     "fin": 12.18,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 12.18,
+     "fin": 12.34,
+     "p": 0.971
+    },
+    {
+     "w": "roca,",
+     "ini": 12.34,
+     "fin": 12.68,
+     "p": 0.994
+    },
+    {
+     "w": "ni",
+     "ini": 12.98,
+     "fin": 13.2,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 13.2,
+     "fin": 13.32,
+     "p": 0.986
+    },
+    {
+     "w": "árbol,",
+     "ini": 13.32,
+     "fin": 13.66,
+     "p": 0.995
+    },
+    {
+     "w": "ni",
+     "ini": 14.0,
+     "fin": 14.18,
+     "p": 0.997
+    },
+    {
+     "w": "nada",
+     "ini": 14.18,
+     "fin": 14.4,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 14.4,
+     "fin": 14.56,
+     "p": 0.995
+    },
+    {
+     "w": "sirva",
+     "ini": 14.56,
+     "fin": 14.86,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 14.86,
+     "fin": 14.98,
+     "p": 0.999
+    },
+    {
+     "w": "referencia.",
+     "ini": 14.98,
+     "fin": 15.58,
+     "p": 0.998
+    },
+    {
+     "w": "Sólo",
+     "ini": 16.22,
+     "fin": 16.6,
+     "p": 0.708
+    },
+    {
+     "w": "blanco.",
+     "ini": 16.6,
+     "fin": 16.94,
+     "p": 0.937
+    }
+   ],
+   "frases": [
+    {
+     "id": "C02a",
+     "texto": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el viento puede llegar a 200 kilómetros por hora.",
+     "ini": 0.0,
+     "fin": 11.16
+    },
+    {
+     "id": "C02b",
+     "texto": "No hay una roca, ni un árbol, ni nada que sirva de referencia. Solo blanco.",
+     "ini": 11.8,
+     "fin": 16.94
+    }
+   ],
+   "final_db": -99.1,
+   "pico_db": -11.1
+  },
+  {
+   "id": "c02_2",
+   "texto": "Y aquí, ingenieros del ejército de Estados Unidos deciden construir una ciudad para unas doscientas personas. No encima del hielo. Dentro.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 9.2,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.721,
+     "transcripcion": "Y aquí, ingenieros del Ejército de Estados Unidos deciden construir una ciudad para  unas 200 personas, no encima del hielo, dentro."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 2.85,
+     "dur_s": 9.28,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.726,
+     "transcripcion": "Y aquí, ingenieros del Ejército de Estados Unidos deciden construir una ciudad para  unas 200 personas, no encima del hielo, dentro."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 106,
+     "expr_st": 3.38,
+     "dur_s": 9.04,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "Y aquí, ingenieros del Ejército de Estados Unidos deciden construir una ciudad para unas 200 personas, no encima del hielo, dentro."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.952,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.84,
+     "dur_s": 8.8,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.725,
+     "transcripcion": "Y aquí, ingenieros del Ejército de Estados Unidos deciden construir una ciudad para unas  200 personas.  No encima del hielo, dentro."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.25,
+     "dur_s": 9.68,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.668,
+     "transcripcion": "Y aquí, ingenieros del Ejército de Estados Unidos deciden construir una ciudad para  unas 200 personas, no encima del hielo, dentro."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.35,
+     "dur_s": 9.28,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.678,
+     "transcripcion": "Y aquí, ingenieros del Ejército de Estados Unidos, deciden construir una ciudad para  unas 200 personas, no encima del hielo, dentro."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.756
+    },
+    {
+     "w": "aquí,",
+     "ini": 0.56,
+     "fin": 0.8,
+     "p": 0.978
+    },
+    {
+     "w": "ingenieros",
+     "ini": 1.12,
+     "fin": 1.7,
+     "p": 0.981
+    },
+    {
+     "w": "del",
+     "ini": 1.7,
+     "fin": 1.8,
+     "p": 0.992
+    },
+    {
+     "w": "Ejército",
+     "ini": 1.8,
+     "fin": 2.3,
+     "p": 0.885
+    },
+    {
+     "w": "de",
+     "ini": 2.3,
+     "fin": 2.42,
+     "p": 0.992
+    },
+    {
+     "w": "Estados",
+     "ini": 2.42,
+     "fin": 2.68,
+     "p": 0.874
+    },
+    {
+     "w": "Unidos",
+     "ini": 2.68,
+     "fin": 3.12,
+     "p": 0.999
+    },
+    {
+     "w": "deciden",
+     "ini": 3.12,
+     "fin": 3.98,
+     "p": 0.622
+    },
+    {
+     "w": "construir",
+     "ini": 3.98,
+     "fin": 4.4,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 4.4,
+     "fin": 4.68,
+     "p": 0.997
+    },
+    {
+     "w": "ciudad",
+     "ini": 4.68,
+     "fin": 5.0,
+     "p": 0.997
+    },
+    {
+     "w": "para",
+     "ini": 5.0,
+     "fin": 5.3,
+     "p": 0.997
+    },
+    {
+     "w": "unas",
+     "ini": 5.3,
+     "fin": 5.48,
+     "p": 0.992
+    },
+    {
+     "w": "200",
+     "ini": 5.48,
+     "fin": 5.76,
+     "p": 0.893
+    },
+    {
+     "w": "personas,",
+     "ini": 5.76,
+     "fin": 6.52,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 7.16,
+     "fin": 7.36,
+     "p": 0.963
+    },
+    {
+     "w": "encima",
+     "ini": 7.36,
+     "fin": 7.68,
+     "p": 0.984
+    },
+    {
+     "w": "del",
+     "ini": 7.68,
+     "fin": 7.94,
+     "p": 0.977
+    },
+    {
+     "w": "hielo,",
+     "ini": 7.94,
+     "fin": 8.32,
+     "p": 0.996
+    },
+    {
+     "w": "dentro.",
+     "ini": 8.64,
+     "fin": 8.86,
+     "p": 0.949
+    }
+   ],
+   "frases": [
+    {
+     "id": "C02c",
+     "texto": "Y aquí, ingenieros del ejército de Estados Unidos deciden construir una ciudad para unas doscientas personas.",
+     "ini": 0.0,
+     "fin": 6.52
+    },
+    {
+     "id": "C02d",
+     "texto": "No encima del hielo. Dentro.",
+     "ini": 7.16,
+     "fin": 8.86
+    }
+   ],
+   "final_db": -29.3,
+   "pico_db": -12.5
+  },
+  {
+   "id": "c02_3",
+   "texto": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los Alpes, abre una zanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima. Esa nieve removida se endurece en unas horas.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.9,
+     "dur_s": 15.68,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.778,
+     "transcripcion": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los alpes,  abre una zanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima.  Esa nieve removida se endurece en unas horas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.92,
+     "dur_s": 15.84,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "El método es casi un juego de playa. Una máquina suiza. Echa para limpiar carreteras en los alpes.  Abre una zanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima.  Esa nieve removida se endurece en unas horas."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.9,
+     "dur_s": 15.36,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.779,
+     "transcripcion": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los alpes, abre una zanja en la nieve.  Se cubre con un arco de metal. Se echa más nieve encima. Esa nieve removida se endurece en unas horas."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.86,
+     "dur_s": 14.96,
+     "vocales_s": 5.35,
+     "atasco": false,
+     "total": 2.775,
+     "transcripcion": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los alpes,  abre una zanja en la nieve. Se cubre con un arco de metal, se echa más nieve encima,  esa nieve removida se endurece en unas horas."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.97,
+     "dur_s": 15.36,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.763,
+     "transcripcion": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los alpes,  abre una sanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima.  Esa nieve removida se endurece en unas horas."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.56,
+     "dur_s": 14.96,
+     "vocales_s": 5.35,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los alpes,  abre una zanja en la nieve, se cubre con un arco de metal, se echa más nieve encima,  esa nieve removida se endurece en unas horas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.925
+    },
+    {
+     "w": "método",
+     "ini": 0.74,
+     "fin": 1.06,
+     "p": 0.994
+    },
+    {
+     "w": "es",
+     "ini": 1.06,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "casi",
+     "ini": 1.26,
+     "fin": 1.44,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 1.44,
+     "fin": 1.68,
+     "p": 0.998
+    },
+    {
+     "w": "juego",
+     "ini": 1.68,
+     "fin": 1.88,
+     "p": 0.981
+    },
+    {
+     "w": "de",
+     "ini": 1.88,
+     "fin": 2.06,
+     "p": 0.999
+    },
+    {
+     "w": "playa.",
+     "ini": 2.06,
+     "fin": 2.54,
+     "p": 0.991
+    },
+    {
+     "w": "Una",
+     "ini": 3.02,
+     "fin": 3.26,
+     "p": 0.969
+    },
+    {
+     "w": "máquina",
+     "ini": 3.26,
+     "fin": 3.6,
+     "p": 0.971
+    },
+    {
+     "w": "suiza,",
+     "ini": 3.6,
+     "fin": 4.04,
+     "p": 0.957
+    },
+    {
+     "w": "hecha",
+     "ini": 4.4,
+     "fin": 4.68,
+     "p": 0.95
+    },
+    {
+     "w": "para",
+     "ini": 4.68,
+     "fin": 4.86,
+     "p": 0.998
+    },
+    {
+     "w": "limpiar",
+     "ini": 4.86,
+     "fin": 5.26,
+     "p": 0.976
+    },
+    {
+     "w": "carreteras",
+     "ini": 5.26,
+     "fin": 5.82,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 5.82,
+     "fin": 5.92,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 5.92,
+     "fin": 6.02,
+     "p": 0.979
+    },
+    {
+     "w": "alpes,",
+     "ini": 6.02,
+     "fin": 6.4,
+     "p": 0.822
+    },
+    {
+     "w": "abre",
+     "ini": 6.78,
+     "fin": 7.0,
+     "p": 0.993
+    },
+    {
+     "w": "una",
+     "ini": 7.0,
+     "fin": 7.22,
+     "p": 0.961
+    },
+    {
+     "w": "zanja",
+     "ini": 7.22,
+     "fin": 7.6,
+     "p": 0.814
+    },
+    {
+     "w": "en",
+     "ini": 7.6,
+     "fin": 7.7,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 7.7,
+     "fin": 7.78,
+     "p": 0.999
+    },
+    {
+     "w": "nieve.",
+     "ini": 7.78,
+     "fin": 8.08,
+     "p": 0.996
+    },
+    {
+     "w": "Se",
+     "ini": 8.82,
+     "fin": 9.04,
+     "p": 0.985
+    },
+    {
+     "w": "cubre",
+     "ini": 9.04,
+     "fin": 9.38,
+     "p": 0.988
+    },
+    {
+     "w": "con",
+     "ini": 9.38,
+     "fin": 9.52,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 9.52,
+     "fin": 9.66,
+     "p": 0.997
+    },
+    {
+     "w": "arco",
+     "ini": 9.66,
+     "fin": 9.94,
+     "p": 0.987
+    },
+    {
+     "w": "de",
+     "ini": 9.94,
+     "fin": 10.04,
+     "p": 0.999
+    },
+    {
+     "w": "metal.",
+     "ini": 10.04,
+     "fin": 10.32,
+     "p": 0.982
+    },
+    {
+     "w": "Se",
+     "ini": 11.0,
+     "fin": 11.22,
+     "p": 0.991
+    },
+    {
+     "w": "echa",
+     "ini": 11.22,
+     "fin": 11.48,
+     "p": 0.875
+    },
+    {
+     "w": "más",
+     "ini": 11.48,
+     "fin": 11.7,
+     "p": 0.959
+    },
+    {
+     "w": "nieve",
+     "ini": 11.7,
+     "fin": 12.0,
+     "p": 0.995
+    },
+    {
+     "w": "encima.",
+     "ini": 12.0,
+     "fin": 12.3,
+     "p": 0.983
+    },
+    {
+     "w": "Esa",
+     "ini": 12.96,
+     "fin": 13.22,
+     "p": 0.956
+    },
+    {
+     "w": "nieve",
+     "ini": 13.22,
+     "fin": 13.44,
+     "p": 0.997
+    },
+    {
+     "w": "removida",
+     "ini": 13.44,
+     "fin": 13.92,
+     "p": 0.836
+    },
+    {
+     "w": "se",
+     "ini": 13.92,
+     "fin": 14.1,
+     "p": 0.987
+    },
+    {
+     "w": "endurece",
+     "ini": 14.1,
+     "fin": 14.54,
+     "p": 0.983
+    },
+    {
+     "w": "en",
+     "ini": 14.54,
+     "fin": 14.66,
+     "p": 0.997
+    },
+    {
+     "w": "unas",
+     "ini": 14.66,
+     "fin": 14.86,
+     "p": 0.994
+    },
+    {
+     "w": "horas.",
+     "ini": 14.86,
+     "fin": 15.08,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "C02e",
+     "texto": "El método es casi un juego de playa. Una máquina suiza, hecha para limpiar carreteras en los Alpes, abre una zanja en la nieve. Se cubre con un arco de metal. Se echa más nieve encima. Esa nieve removida se endurece en unas horas.",
+     "ini": 0.0,
+     "fin": 15.08
+    }
+   ],
+   "final_db": -60.1,
+   "pico_db": -12.8
+  },
+  {
+   "id": "c02_4",
+   "texto": "Y donde había una zanja, hay una calle. Al final serán veintiuna, unos tres kilómetros en total. La principal es más larga que tres campos de fútbol. La llaman Camp Century. Campamento Cien. Porque al principio iba a estar a cien millas del borde del hielo.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.87,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 102,
+     "expr_st": 2.89,
+     "dur_s": 17.76,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.647,
+     "transcripcion": "Y donde había una sanja, hay una calle. Al final serán 21, unos 3 kilómetros en total.  La principal es más larga que 3 campos de fútbol. La llaman Camp Century, campamento 100,  porque al principio iba a estar a 100 millas del borde del hielo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.891,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 1.79,
+     "dur_s": 16.88,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.56,
+     "transcripcion": "Y donde había una sanja, hay una calle. Al final serán 21, unos 3 kilómetros en total.  La principal es más larga que tres campos de fútbol. La llaman Camp Century, Campamento 100,  porque al principio iba a estar a 100 millas del borde del hielo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.891,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.17,
+     "dur_s": 16.56,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.598,
+     "transcripcion": "Y donde había una sanja, hay una calle. Al final serán 21, unos tres kilómetros en total.  La principal es más larga que tres campos de fútbol. La llaman Camp Sanctuary, Campamento 100,  porque al principio iba a estar a 100 millas del borde del hielo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.848,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 106,
+     "expr_st": 3.08,
+     "dur_s": 16.8,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.644,
+     "transcripcion": "Y donde había una sanja, hay una calle. Al final serán 21, unos 3 kilómetros en total.  La principal es más larga que 3 campos de fútbol. La llaman Camp Sanctuary. Campamento  100, porque al principio iba a estar a 100 millas del borde del hielo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.891,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.71,
+     "dur_s": 17.12,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.653,
+     "transcripcion": "Y donde había una sanja, hay una calle, al final serán 21, unos 3 kilómetros en total.  La principal es más larga que tres campos de fútbol. La llaman Camp Century, campamento  100, porque al principio iba a estar a 100 millas del borde del hielo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.891,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 2.12,
+     "dur_s": 18.24,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.593,
+     "transcripcion": "Y donde había una sanja. Hay una calle. Al final serán 21, unos 3 kilómetros en total.  La principal es más larga que tres campos de fútbol. La llaman Camp Century, Campamento 100,  porque al principio iba a estar a 100 millas del borde del hielo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.57
+    },
+    {
+     "w": "donde",
+     "ini": 0.8,
+     "fin": 0.96,
+     "p": 0.964
+    },
+    {
+     "w": "había",
+     "ini": 0.96,
+     "fin": 1.22,
+     "p": 0.992
+    },
+    {
+     "w": "una",
+     "ini": 1.22,
+     "fin": 1.42,
+     "p": 0.978
+    },
+    {
+     "w": "sanja,",
+     "ini": 1.42,
+     "fin": 1.84,
+     "p": 0.832
+    },
+    {
+     "w": "hay",
+     "ini": 2.38,
+     "fin": 2.58,
+     "p": 0.976
+    },
+    {
+     "w": "una",
+     "ini": 2.58,
+     "fin": 2.74,
+     "p": 0.997
+    },
+    {
+     "w": "calle,",
+     "ini": 2.74,
+     "fin": 3.02,
+     "p": 0.996
+    },
+    {
+     "w": "al",
+     "ini": 3.64,
+     "fin": 3.76,
+     "p": 0.976
+    },
+    {
+     "w": "final",
+     "ini": 3.76,
+     "fin": 4.02,
+     "p": 0.996
+    },
+    {
+     "w": "serán",
+     "ini": 4.02,
+     "fin": 4.36,
+     "p": 0.976
+    },
+    {
+     "w": "21,",
+     "ini": 4.36,
+     "fin": 4.7,
+     "p": 0.965
+    },
+    {
+     "w": "unos",
+     "ini": 5.26,
+     "fin": 5.52,
+     "p": 0.983
+    },
+    {
+     "w": "3",
+     "ini": 5.52,
+     "fin": 5.82,
+     "p": 0.806
+    },
+    {
+     "w": "kilómetros",
+     "ini": 5.82,
+     "fin": 6.32,
+     "p": 0.875
+    },
+    {
+     "w": "en",
+     "ini": 6.32,
+     "fin": 6.52,
+     "p": 0.986
+    },
+    {
+     "w": "total.",
+     "ini": 6.52,
+     "fin": 6.78,
+     "p": 0.999
+    },
+    {
+     "w": "La",
+     "ini": 7.64,
+     "fin": 7.9,
+     "p": 0.986
+    },
+    {
+     "w": "principal",
+     "ini": 7.9,
+     "fin": 8.26,
+     "p": 0.997
+    },
+    {
+     "w": "es",
+     "ini": 8.26,
+     "fin": 8.52,
+     "p": 0.996
+    },
+    {
+     "w": "más",
+     "ini": 8.52,
+     "fin": 8.72,
+     "p": 0.978
+    },
+    {
+     "w": "larga",
+     "ini": 8.72,
+     "fin": 9.08,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 9.08,
+     "fin": 9.2,
+     "p": 0.991
+    },
+    {
+     "w": "tres",
+     "ini": 9.2,
+     "fin": 9.4,
+     "p": 0.522
+    },
+    {
+     "w": "campos",
+     "ini": 9.4,
+     "fin": 9.78,
+     "p": 0.984
+    },
+    {
+     "w": "de",
+     "ini": 9.78,
+     "fin": 9.86,
+     "p": 0.999
+    },
+    {
+     "w": "fútbol.",
+     "ini": 9.86,
+     "fin": 10.28,
+     "p": 0.991
+    },
+    {
+     "w": "La",
+     "ini": 10.96,
+     "fin": 11.18,
+     "p": 0.929
+    },
+    {
+     "w": "llaman",
+     "ini": 11.18,
+     "fin": 11.42,
+     "p": 0.997
+    },
+    {
+     "w": "Camp",
+     "ini": 11.42,
+     "fin": 11.74,
+     "p": 0.875
+    },
+    {
+     "w": "Century,",
+     "ini": 11.74,
+     "fin": 12.16,
+     "p": 0.454
+    },
+    {
+     "w": "campamento",
+     "ini": 12.74,
+     "fin": 13.22,
+     "p": 0.838
+    },
+    {
+     "w": "100,",
+     "ini": 13.22,
+     "fin": 13.52,
+     "p": 0.957
+    },
+    {
+     "w": "porque",
+     "ini": 14.1,
+     "fin": 14.3,
+     "p": 0.98
+    },
+    {
+     "w": "al",
+     "ini": 14.3,
+     "fin": 14.44,
+     "p": 0.995
+    },
+    {
+     "w": "principio",
+     "ini": 14.44,
+     "fin": 14.8,
+     "p": 0.998
+    },
+    {
+     "w": "iba",
+     "ini": 14.8,
+     "fin": 15.1,
+     "p": 0.972
+    },
+    {
+     "w": "a",
+     "ini": 15.1,
+     "fin": 15.18,
+     "p": 0.987
+    },
+    {
+     "w": "estar",
+     "ini": 15.18,
+     "fin": 15.34,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 15.34,
+     "fin": 15.5,
+     "p": 0.986
+    },
+    {
+     "w": "100",
+     "ini": 15.5,
+     "fin": 15.62,
+     "p": 0.951
+    },
+    {
+     "w": "millas",
+     "ini": 15.62,
+     "fin": 15.98,
+     "p": 0.956
+    },
+    {
+     "w": "del",
+     "ini": 15.98,
+     "fin": 16.1,
+     "p": 0.994
+    },
+    {
+     "w": "borde",
+     "ini": 16.1,
+     "fin": 16.36,
+     "p": 0.991
+    },
+    {
+     "w": "del",
+     "ini": 16.36,
+     "fin": 16.54,
+     "p": 0.988
+    },
+    {
+     "w": "hielo.",
+     "ini": 16.54,
+     "fin": 16.9,
+     "p": 0.987
+    }
+   ],
+   "frases": [
+    {
+     "id": "C02f",
+     "texto": "Y donde había una zanja, hay una calle.",
+     "ini": 0.0,
+     "fin": 3.02
+    },
+    {
+     "id": "C02g",
+     "texto": "Al final serán veintiuna, unos tres kilómetros en total. La principal es más larga que tres campos de fútbol.",
+     "ini": 3.64,
+     "fin": 10.28
+    },
+    {
+     "id": "C02h",
+     "texto": "La llaman Camp Century. Campamento Cien. Porque al principio iba a estar a cien millas del borde del hielo.",
+     "ini": 10.96,
+     "fin": 16.9
+    }
+   ],
+   "final_db": -76.4,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 59.41,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.955,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.985,
+ "media_f0_hz": 100.5
+}

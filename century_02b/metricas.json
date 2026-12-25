@@ -1,0 +1,327 @@
+{
+ "guion": "century_02b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c02_5",
+   "texto": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a parecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 93,
+     "expr_st": 2.68,
+     "dur_s": 12.4,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.726,
+     "transcripcion": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a aparecer una página de esquelas, los daneses, porque este hielo no es de Estados Unidos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 90,
+     "expr_st": 2.28,
+     "dur_s": 11.92,
+     "vocales_s": 5.54,
+     "atasco": false,
+     "total": 2.688,
+     "transcripcion": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a aparecer una página de esquelas. Los daneses, porque este hielo no es de Estados Unidos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.53,
+     "dur_s": 12.32,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.711,
+     "transcripcion": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas  empezaban a aparecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.83,
+     "dur_s": 12.0,
+     "vocales_s": 5.5,
+     "atasco": false,
+     "total": 2.741,
+     "transcripcion": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas  empezaban a aparecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.51,
+     "dur_s": 12.32,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.709,
+     "transcripcion": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a aparecer una página de esquelas. Los daneses, porque este hielo no es de Estados Unidos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.64,
+     "dur_s": 12.08,
+     "vocales_s": 5.46,
+     "atasco": false,
+     "total": 2.722,
+     "transcripcion": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas  empezaban a aparecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Tampoco",
+     "ini": 0.66,
+     "fin": 1.18,
+     "p": 0.921
+    },
+    {
+     "w": "querían",
+     "ini": 1.18,
+     "fin": 1.54,
+     "p": 0.986
+    },
+    {
+     "w": "ponerle",
+     "ini": 1.54,
+     "fin": 2.0,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 2.0,
+     "fin": 2.1,
+     "p": 0.997
+    },
+    {
+     "w": "nombre",
+     "ini": 2.1,
+     "fin": 2.36,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 2.36,
+     "fin": 2.5,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 2.5,
+     "fin": 2.66,
+     "p": 0.997
+    },
+    {
+     "w": "persona.",
+     "ini": 2.66,
+     "fin": 3.06,
+     "p": 0.999
+    },
+    {
+     "w": "Los",
+     "ini": 3.58,
+     "fin": 3.8,
+     "p": 0.987
+    },
+    {
+     "w": "daneses",
+     "ini": 3.8,
+     "fin": 4.2,
+     "p": 0.856
+    },
+    {
+     "w": "se",
+     "ini": 4.2,
+     "fin": 4.42,
+     "p": 0.983
+    },
+    {
+     "w": "quejaban",
+     "ini": 4.42,
+     "fin": 4.82,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 4.82,
+     "fin": 4.96,
+     "p": 0.986
+    },
+    {
+     "w": "que",
+     "ini": 4.96,
+     "fin": 5.06,
+     "p": 0.998
+    },
+    {
+     "w": "sus",
+     "ini": 5.06,
+     "fin": 5.24,
+     "p": 0.999
+    },
+    {
+     "w": "mapas",
+     "ini": 5.24,
+     "fin": 5.64,
+     "p": 0.997
+    },
+    {
+     "w": "empezaban",
+     "ini": 5.64,
+     "fin": 6.16,
+     "p": 0.972
+    },
+    {
+     "w": "a",
+     "ini": 6.16,
+     "fin": 6.22,
+     "p": 0.997
+    },
+    {
+     "w": "aparecer",
+     "ini": 6.22,
+     "fin": 6.54,
+     "p": 0.815
+    },
+    {
+     "w": "una",
+     "ini": 6.54,
+     "fin": 6.78,
+     "p": 0.993
+    },
+    {
+     "w": "página",
+     "ini": 6.78,
+     "fin": 7.08,
+     "p": 0.983
+    },
+    {
+     "w": "de",
+     "ini": 7.08,
+     "fin": 7.32,
+     "p": 0.999
+    },
+    {
+     "w": "esquelas.",
+     "ini": 7.32,
+     "fin": 7.68,
+     "p": 0.953
+    },
+    {
+     "w": "Los",
+     "ini": 8.4,
+     "fin": 8.64,
+     "p": 0.747
+    },
+    {
+     "w": "daneses.",
+     "ini": 8.64,
+     "fin": 9.08,
+     "p": 0.976
+    },
+    {
+     "w": "Porque",
+     "ini": 9.74,
+     "fin": 10.12,
+     "p": 0.923
+    },
+    {
+     "w": "este",
+     "ini": 10.12,
+     "fin": 10.36,
+     "p": 0.975
+    },
+    {
+     "w": "hielo",
+     "ini": 10.36,
+     "fin": 10.72,
+     "p": 0.993
+    },
+    {
+     "w": "no",
+     "ini": 10.72,
+     "fin": 10.88,
+     "p": 0.989
+    },
+    {
+     "w": "es",
+     "ini": 10.88,
+     "fin": 11.04,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 11.04,
+     "fin": 11.14,
+     "p": 0.996
+    },
+    {
+     "w": "Estados",
+     "ini": 11.14,
+     "fin": 11.38,
+     "p": 0.808
+    },
+    {
+     "w": "Unidos.",
+     "ini": 11.38,
+     "fin": 11.76,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "C02i",
+     "texto": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a parecer una página de esquelas.",
+     "ini": 0.66,
+     "fin": 7.68
+    },
+    {
+     "id": "C02j",
+     "texto": "Los daneses. Porque este hielo no es de Estados Unidos.",
+     "ini": 8.4,
+     "fin": 11.76
+    }
+   ],
+   "final_db": -27.1,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 11.94,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.97,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 2.83,
+ "media_f0_hz": 101.0
+}

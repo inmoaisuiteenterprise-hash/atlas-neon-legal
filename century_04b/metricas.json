@@ -1,0 +1,736 @@
+{
+ "guion": "century_04b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c04_5",
+   "texto": "El agua la sacaban de un pozo que fundían en el propio hielo. Ese pozo abastecía a todo el campamento. Era un mundo entero, limpio, cálido y perfectamente explicable. Una ciudad de la ciencia. Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.17,
+     "dur_s": 18.16,
+     "vocales_s": 5.18,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "El agua la sacaban de un pozo que fundían en el propio hielo.  Ese pozo abastecía a todo el campamento.  Era un mundo entero, limpio, cálido y perfectamente explicable.  Una ciudad de la ciencia.  Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 2.79,
+     "dur_s": 18.72,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.728,
+     "transcripcion": "El agua las acaban de un pozo que fundían en el propio hielo.  Ese pozo abastecía a todo el campamento.  Era un mundo entero, limpio, cálido y perfectamente explicable.  Una ciudad de la ciencia.  Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.92,
+     "dur_s": 17.52,
+     "vocales_s": 5.37,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "El agua la sacaban de un pozo que fundían en el propio hielo.  Ese pozo abastecía a todo el campamento.  Era un mundo entero, limpio, cálido y perfectamente explicable.  Una ciudad de la ciencia.  Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.79,
+     "dur_s": 16.16,
+     "vocales_s": 5.82,
+     "atasco": false,
+     "total": 2.768,
+     "transcripcion": "El agua la sacaban de un pozo que fundían en el propio hielo.  Ese pozo abastecía a todo el campamento.  Era un mundo entero, limpio, cálido y perfectamente explicable.  Una ciudad de la ciencia.  Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.98,
+     "dur_s": 17.68,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "El agua las acaban de un pozo que fundían en el propio hielo.  Ese pozo abastecía a todo el campamento.  Era un mundo entero, limpio, cálido y perfectamente explicable.  Una ciudad de la ciencia.  Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.938,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 93,
+     "expr_st": 3.08,
+     "dur_s": 16.4,
+     "vocales_s": 5.73,
+     "atasco": false,
+     "total": 2.732,
+     "transcripcion": "El agua las acaban de un pozo que fundían en el propio hielo.  Ese pozo abastecía todo el campamento.  Era un mundo entero, limpio, cálido y perfectamente explicable.  Una ciudad de la ciencia.  Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.892
+    },
+    {
+     "w": "agua",
+     "ini": 0.9,
+     "fin": 1.06,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 1.06,
+     "fin": 1.2,
+     "p": 0.432
+    },
+    {
+     "w": "sacaban",
+     "ini": 1.2,
+     "fin": 1.6,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 1.6,
+     "fin": 1.74,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 1.74,
+     "fin": 1.84,
+     "p": 0.998
+    },
+    {
+     "w": "pozo",
+     "ini": 1.84,
+     "fin": 2.16,
+     "p": 0.952
+    },
+    {
+     "w": "que",
+     "ini": 2.16,
+     "fin": 2.3,
+     "p": 0.998
+    },
+    {
+     "w": "fundían",
+     "ini": 2.3,
+     "fin": 2.76,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 2.76,
+     "fin": 2.92,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 2.92,
+     "fin": 3.04,
+     "p": 0.998
+    },
+    {
+     "w": "propio",
+     "ini": 3.04,
+     "fin": 3.3,
+     "p": 0.999
+    },
+    {
+     "w": "hielo.",
+     "ini": 3.3,
+     "fin": 3.82,
+     "p": 0.997
+    },
+    {
+     "w": "Ese",
+     "ini": 4.56,
+     "fin": 4.78,
+     "p": 0.982
+    },
+    {
+     "w": "pozo",
+     "ini": 4.78,
+     "fin": 5.14,
+     "p": 0.996
+    },
+    {
+     "w": "abastecía",
+     "ini": 5.14,
+     "fin": 5.76,
+     "p": 0.887
+    },
+    {
+     "w": "a",
+     "ini": 5.76,
+     "fin": 5.9,
+     "p": 0.992
+    },
+    {
+     "w": "todo",
+     "ini": 5.9,
+     "fin": 6.1,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 6.1,
+     "fin": 6.28,
+     "p": 0.998
+    },
+    {
+     "w": "campamento.",
+     "ini": 6.28,
+     "fin": 6.84,
+     "p": 0.991
+    },
+    {
+     "w": "Era",
+     "ini": 7.46,
+     "fin": 7.62,
+     "p": 0.986
+    },
+    {
+     "w": "un",
+     "ini": 7.62,
+     "fin": 7.78,
+     "p": 0.997
+    },
+    {
+     "w": "mundo",
+     "ini": 7.78,
+     "fin": 8.02,
+     "p": 0.997
+    },
+    {
+     "w": "entero,",
+     "ini": 8.02,
+     "fin": 8.46,
+     "p": 0.997
+    },
+    {
+     "w": "limpio,",
+     "ini": 8.84,
+     "fin": 9.4,
+     "p": 0.999
+    },
+    {
+     "w": "cálido",
+     "ini": 9.82,
+     "fin": 10.26,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 10.26,
+     "fin": 10.36,
+     "p": 0.966
+    },
+    {
+     "w": "perfectamente",
+     "ini": 10.36,
+     "fin": 11.1,
+     "p": 0.997
+    },
+    {
+     "w": "explicable.",
+     "ini": 11.1,
+     "fin": 11.76,
+     "p": 0.985
+    },
+    {
+     "w": "Una",
+     "ini": 12.42,
+     "fin": 12.56,
+     "p": 0.955
+    },
+    {
+     "w": "ciudad",
+     "ini": 12.56,
+     "fin": 12.82,
+     "p": 0.977
+    },
+    {
+     "w": "de",
+     "ini": 12.82,
+     "fin": 13.0,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 13.0,
+     "fin": 13.08,
+     "p": 0.993
+    },
+    {
+     "w": "ciencia.",
+     "ini": 13.08,
+     "fin": 13.5,
+     "p": 0.955
+    },
+    {
+     "w": "Pero",
+     "ini": 14.24,
+     "fin": 14.62,
+     "p": 0.987
+    },
+    {
+     "w": "una",
+     "ini": 14.62,
+     "fin": 14.78,
+     "p": 0.962
+    },
+    {
+     "w": "ciudad",
+     "ini": 14.78,
+     "fin": 15.08,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 15.08,
+     "fin": 15.2,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 15.2,
+     "fin": 15.28,
+     "p": 0.997
+    },
+    {
+     "w": "ciencia",
+     "ini": 15.28,
+     "fin": 15.64,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 15.64,
+     "fin": 15.8,
+     "p": 0.985
+    },
+    {
+     "w": "necesita",
+     "ini": 15.8,
+     "fin": 16.18,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 16.18,
+     "fin": 16.44,
+     "p": 0.998
+    },
+    {
+     "w": "nadie",
+     "ini": 16.44,
+     "fin": 16.68,
+     "p": 0.999
+    },
+    {
+     "w": "corrija",
+     "ini": 16.68,
+     "fin": 17.16,
+     "p": 0.632
+    },
+    {
+     "w": "a",
+     "ini": 17.16,
+     "fin": 17.22,
+     "p": 0.966
+    },
+    {
+     "w": "los",
+     "ini": 17.22,
+     "fin": 17.32,
+     "p": 0.999
+    },
+    {
+     "w": "periodistas.",
+     "ini": 17.32,
+     "fin": 17.84,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "C04i",
+     "texto": "El agua la sacaban de un pozo que fundían en el propio hielo. Ese pozo abastecía a todo el campamento.",
+     "ini": 0.0,
+     "fin": 6.84
+    },
+    {
+     "id": "C04j",
+     "texto": "Era un mundo entero, limpio, cálido y perfectamente explicable. Una ciudad de la ciencia.",
+     "ini": 7.46,
+     "fin": 13.5
+    },
+    {
+     "id": "C04k",
+     "texto": "Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas.",
+     "ini": 14.24,
+     "fin": 17.84
+    }
+   ],
+   "final_db": -89.9,
+   "pico_db": -11.3
+  },
+  {
+   "id": "c04_6",
+   "texto": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres bajar con nosotros a la siguiente, suscríbete a OSCURNA. Y ahora, el periodista al que nadie pudo corregir.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 2.72,
+     "dur_s": 14.64,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.731,
+     "transcripcion": "Hay historias que se tapan solas sin nadie vuelve a buscarlas, aquí las desenterramos.  Si quieres bajar con nosotros a la siguiente, suscríbete a Oscurna.  Y ahora, el periodista al que nadie pudo corregir."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.79,
+     "dur_s": 12.72,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.767,
+     "transcripcion": "Hay historias que se tapan solas si nadie vuelve a buscarlas.  Aquí las desenterramos.  Si quieres bajar con nosotros a la siguiente,  suscríbete a Oscurna.  Y ahora, el periodista al que nadie pudo corregir."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 3.08,
+     "dur_s": 13.68,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.768,
+     "transcripcion": "Hay historias que se tapan solas y nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres  bajar con nosotros a la siguiente, suscríbete a Oscurna. Y ahora, el periodista al que nadie  pudo corregir."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.971,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 94,
+     "expr_st": 3.49,
+     "dur_s": 12.64,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "Hay historias que se tapan solas y nadie vuelve a buscarlas. Aquí las desenterramos.  Si quieres bajar con nosotros a la siguiente, suscríbete a Oscurna y ahora, el periodista al que nadie pudo corregir."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 13.84,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.762,
+     "transcripcion": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos.  Si quieres bajar con nosotros a la siguiente, suscríbete a Oscurna.  Y ahora, el periodista el que nadie pudo corregir."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.971,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 101,
+     "expr_st": 3.24,
+     "dur_s": 13.28,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 2.782,
+     "transcripcion": "Hay historias que se tapan solas y nadie vuelve a buscarlas. Aquí las desenterramos.  Si quieres bajar con nosotros a la siguiente, suscríbete a Oscurna.  Y ahora, el periodista al que nadie pudo corregir."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hay",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.894
+    },
+    {
+     "w": "historias",
+     "ini": 0.9,
+     "fin": 1.3,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 1.3,
+     "fin": 1.44,
+     "p": 0.998
+    },
+    {
+     "w": "se",
+     "ini": 1.44,
+     "fin": 1.56,
+     "p": 1.0
+    },
+    {
+     "w": "tapan",
+     "ini": 1.56,
+     "fin": 1.88,
+     "p": 0.91
+    },
+    {
+     "w": "solas",
+     "ini": 1.88,
+     "fin": 2.24,
+     "p": 0.718
+    },
+    {
+     "w": "y",
+     "ini": 2.24,
+     "fin": 2.34,
+     "p": 0.757
+    },
+    {
+     "w": "nadie",
+     "ini": 2.34,
+     "fin": 2.58,
+     "p": 0.999
+    },
+    {
+     "w": "vuelve",
+     "ini": 2.58,
+     "fin": 2.92,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 2.92,
+     "fin": 2.98,
+     "p": 0.999
+    },
+    {
+     "w": "buscarlas.",
+     "ini": 2.98,
+     "fin": 3.46,
+     "p": 0.979
+    },
+    {
+     "w": "Aquí",
+     "ini": 4.08,
+     "fin": 4.26,
+     "p": 0.946
+    },
+    {
+     "w": "las",
+     "ini": 4.26,
+     "fin": 4.46,
+     "p": 0.993
+    },
+    {
+     "w": "desenterramos.",
+     "ini": 4.46,
+     "fin": 5.1,
+     "p": 0.916
+    },
+    {
+     "w": "Si",
+     "ini": 5.76,
+     "fin": 5.9,
+     "p": 0.995
+    },
+    {
+     "w": "quieres",
+     "ini": 5.9,
+     "fin": 6.14,
+     "p": 0.996
+    },
+    {
+     "w": "bajar",
+     "ini": 6.14,
+     "fin": 6.5,
+     "p": 0.996
+    },
+    {
+     "w": "con",
+     "ini": 6.5,
+     "fin": 6.62,
+     "p": 0.997
+    },
+    {
+     "w": "nosotros",
+     "ini": 6.62,
+     "fin": 6.92,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 6.92,
+     "fin": 7.18,
+     "p": 0.992
+    },
+    {
+     "w": "la",
+     "ini": 7.18,
+     "fin": 7.24,
+     "p": 0.996
+    },
+    {
+     "w": "siguiente,",
+     "ini": 7.24,
+     "fin": 7.56,
+     "p": 0.999
+    },
+    {
+     "w": "suscríbete",
+     "ini": 8.2,
+     "fin": 8.74,
+     "p": 0.981
+    },
+    {
+     "w": "a",
+     "ini": 8.74,
+     "fin": 8.84,
+     "p": 0.996
+    },
+    {
+     "w": "Oscurna",
+     "ini": 8.84,
+     "fin": 9.32,
+     "p": 0.912
+    },
+    {
+     "w": "y",
+     "ini": 9.32,
+     "fin": 9.92,
+     "p": 0.269
+    },
+    {
+     "w": "ahora,",
+     "ini": 9.92,
+     "fin": 10.2,
+     "p": 0.794
+    },
+    {
+     "w": "el",
+     "ini": 10.62,
+     "fin": 10.78,
+     "p": 0.965
+    },
+    {
+     "w": "periodista",
+     "ini": 10.78,
+     "fin": 11.3,
+     "p": 0.988
+    },
+    {
+     "w": "al",
+     "ini": 11.3,
+     "fin": 11.42,
+     "p": 0.976
+    },
+    {
+     "w": "que",
+     "ini": 11.42,
+     "fin": 11.54,
+     "p": 0.998
+    },
+    {
+     "w": "nadie",
+     "ini": 11.54,
+     "fin": 11.8,
+     "p": 1.0
+    },
+    {
+     "w": "pudo",
+     "ini": 11.8,
+     "fin": 12.14,
+     "p": 0.995
+    },
+    {
+     "w": "corregir.",
+     "ini": 12.14,
+     "fin": 12.62,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "C04l",
+     "texto": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres bajar con nosotros a la siguiente, suscríbete a OSCURNA.",
+     "ini": 0.0,
+     "fin": 9.32
+    },
+    {
+     "id": "C04m",
+     "texto": "Y ahora, el periodista al que nadie pudo corregir.",
+     "ini": 9.32,
+     "fin": 12.62
+    }
+   ],
+   "final_db": -24.2,
+   "pico_db": -13.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.1,
+  "ganancia_global_db": -0.8,
+  "duracion_s": 30.94,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.986,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.987,
+ "media_expr_st": 3.33,
+ "media_f0_hz": 97.5
+}

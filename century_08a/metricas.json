@@ -1,0 +1,1398 @@
+{
+ "guion": "century_08a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c08_1",
+   "texto": "Al marcharse dejaron casi todo dentro. Edificios, vías, unos doscientos mil litros de gasóleo, aguas residuales y restos de líquido radiactivo del reactor. El razonamiento era cómodo. Aquí siempre nieva. Cada año, la ciudad estará más honda.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.692,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.42,
+     "dur_s": 16.56,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.426,
+     "transcripcion": "Al marcharse dejaron casi todo dentro, edificios, vías, unos 200 mil litros de gasolio, aguas  residuales y restos de líquido radioactivo del reactor.  El razonamiento era cómodo, aquí siempre nieva, cada año la ciudad estará más onda."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.665,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 2.58,
+     "dur_s": 18.24,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.413,
+     "transcripcion": "Al marcharse dejaron casi todo dentro, edificios, vías, unos 200.000 litros de gasolio, aguas residuales y restos de líquido radioactivo del reactor.  El razonamiento era cómodo. Aquí siempre nieva. Cada año, la ciudad estará más onda."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.692,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 2.7,
+     "dur_s": 16.24,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.452,
+     "transcripcion": "Al marcharse dejaron casi todo dentro. Edificios, vías, unos 200 mil litros de gasolio, aguas residuales y restos de líquido radioactivo del reactor.  El razonamiento era cómodo. Aquí siempre nieva. Cada año, la ciudad estará más onda."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.692,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 1.88,
+     "dur_s": 16.96,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.371,
+     "transcripcion": "Al marcharse dejaron casi todo dentro.  Edificios, vías, unos 200 mil litros de gasolio,  aguas residuales y restos de líquido radioactivo del reactor.  El razonamiento era cómodo.  Aquí siempre nieva.  Cada año, la ciudad estará más onda."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.638,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.36,
+     "dur_s": 16.64,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.364,
+     "transcripcion": "Al marcharse dejaron casi todo dentro, edificios, vías, unos 200.000 litros de gasolio, aguas  residuales y restos de líquido radioactivo del rector.  El razonamiento era cómodo, aquí siempre nieva, cada año la ciudad estará más onda."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.692,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 2.56,
+     "dur_s": 16.32,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.438,
+     "transcripcion": "Al marcharse dejaron casi todo dentro, edificios, vías, unos 200 mil litros de gasolio, aguas  residuales y restos de líquido radioactivo del reactor.  El razonamiento era cómodo, aquí siempre nieva, cada año la ciudad estará más onda."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Al",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.955
+    },
+    {
+     "w": "marcharse",
+     "ini": 0.8,
+     "fin": 1.26,
+     "p": 0.962
+    },
+    {
+     "w": "dejaron",
+     "ini": 1.26,
+     "fin": 1.66,
+     "p": 0.919
+    },
+    {
+     "w": "casi",
+     "ini": 1.66,
+     "fin": 1.88,
+     "p": 0.998
+    },
+    {
+     "w": "todo",
+     "ini": 1.88,
+     "fin": 2.14,
+     "p": 0.996
+    },
+    {
+     "w": "dentro.",
+     "ini": 2.14,
+     "fin": 2.5,
+     "p": 0.985
+    },
+    {
+     "w": "Edificios,",
+     "ini": 3.08,
+     "fin": 3.72,
+     "p": 0.939
+    },
+    {
+     "w": "vías,",
+     "ini": 3.9,
+     "fin": 4.26,
+     "p": 0.824
+    },
+    {
+     "w": "unos",
+     "ini": 4.68,
+     "fin": 4.82,
+     "p": 0.998
+    },
+    {
+     "w": "200",
+     "ini": 4.82,
+     "fin": 5.08,
+     "p": 0.958
+    },
+    {
+     "w": "mil",
+     "ini": 5.08,
+     "fin": 5.5,
+     "p": 0.714
+    },
+    {
+     "w": "litros",
+     "ini": 5.5,
+     "fin": 5.86,
+     "p": 0.945
+    },
+    {
+     "w": "de",
+     "ini": 5.86,
+     "fin": 5.98,
+     "p": 0.997
+    },
+    {
+     "w": "gasolio,",
+     "ini": 5.98,
+     "fin": 6.48,
+     "p": 0.949
+    },
+    {
+     "w": "aguas",
+     "ini": 6.84,
+     "fin": 7.22,
+     "p": 0.997
+    },
+    {
+     "w": "residuales",
+     "ini": 7.22,
+     "fin": 7.84,
+     "p": 0.985
+    },
+    {
+     "w": "y",
+     "ini": 7.84,
+     "fin": 7.94,
+     "p": 0.943
+    },
+    {
+     "w": "restos",
+     "ini": 7.94,
+     "fin": 8.34,
+     "p": 0.987
+    },
+    {
+     "w": "de",
+     "ini": 8.34,
+     "fin": 8.44,
+     "p": 0.982
+    },
+    {
+     "w": "líquido",
+     "ini": 8.44,
+     "fin": 8.8,
+     "p": 0.972
+    },
+    {
+     "w": "radioactivo",
+     "ini": 8.8,
+     "fin": 9.4,
+     "p": 0.911
+    },
+    {
+     "w": "del",
+     "ini": 9.4,
+     "fin": 9.54,
+     "p": 0.99
+    },
+    {
+     "w": "reactor.",
+     "ini": 9.54,
+     "fin": 9.88,
+     "p": 0.669
+    },
+    {
+     "w": "El",
+     "ini": 10.52,
+     "fin": 10.64,
+     "p": 0.993
+    },
+    {
+     "w": "razonamiento",
+     "ini": 10.64,
+     "fin": 11.16,
+     "p": 0.993
+    },
+    {
+     "w": "era",
+     "ini": 11.16,
+     "fin": 11.4,
+     "p": 0.998
+    },
+    {
+     "w": "cómodo.",
+     "ini": 11.4,
+     "fin": 11.96,
+     "p": 0.987
+    },
+    {
+     "w": "Aquí",
+     "ini": 12.34,
+     "fin": 12.56,
+     "p": 0.976
+    },
+    {
+     "w": "siempre",
+     "ini": 12.56,
+     "fin": 12.84,
+     "p": 0.996
+    },
+    {
+     "w": "nieva.",
+     "ini": 12.84,
+     "fin": 13.26,
+     "p": 0.92
+    },
+    {
+     "w": "Cada",
+     "ini": 13.84,
+     "fin": 14.04,
+     "p": 0.986
+    },
+    {
+     "w": "año,",
+     "ini": 14.04,
+     "fin": 14.4,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 14.78,
+     "fin": 14.86,
+     "p": 0.997
+    },
+    {
+     "w": "ciudad",
+     "ini": 14.86,
+     "fin": 15.1,
+     "p": 0.996
+    },
+    {
+     "w": "estará",
+     "ini": 15.1,
+     "fin": 15.68,
+     "p": 0.997
+    },
+    {
+     "w": "más",
+     "ini": 15.68,
+     "fin": 15.86,
+     "p": 0.974
+    },
+    {
+     "w": "onda.",
+     "ini": 15.86,
+     "fin": 16.08,
+     "p": 0.691
+    }
+   ],
+   "frases": [
+    {
+     "id": "C08a",
+     "texto": "Al marcharse dejaron casi todo dentro. Edificios, vías, unos doscientos mil litros de gasóleo, aguas residuales y restos de líquido radiactivo del reactor.",
+     "ini": 0.0,
+     "fin": 9.88
+    },
+    {
+     "id": "C08b",
+     "texto": "El razonamiento era cómodo. Aquí siempre nieva. Cada año, la ciudad estará más honda.",
+     "ini": 10.52,
+     "fin": 15.86
+    }
+   ],
+   "final_db": -28.6,
+   "pico_db": -12.2
+  },
+  {
+   "id": "c08_2",
+   "texto": "En 2016, un grupo de científicos hizo una pregunta incómoda. ¿Y si algún día deja de ser así? Su cálculo decía que, si el planeta se calentaba mucho, el deshielo podía ganar a la nieve hacia 2090. La noticia dio la vuelta al mundo.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.955,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 3.24,
+     "dur_s": 15.6,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.767,
+     "transcripcion": "En 2016, un grupo de científicos hizo una pregunta incómoda.  ¿Hice algún día deja de ser así?  Su cálculo decía que, si el planeta se calentaba mucho, el deshielo podía ganar a la nieve hacia 2090.  La noticia dio la vuelta al mundo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 17.2,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "En 2016, un grupo de científicos hizo una pregunta incómoda, y si algún día deja de ser así.  Su cálculo decía que, si el planeta se calentaba mucho, el deshielo podía ganar a la nieve hacia 2090.  La noticia dio la vuelta al mundo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.956,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.38,
+     "dur_s": 15.84,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.781,
+     "transcripcion": "En 2016, un grupo de científicos hizo una pregunta incómoda.  ¿Y si algún día deja de ser así?  Su cálculo decía que, si el planeta se calentaba mucho, el de cielo podía ganar a la nieve hacia 2090.  La noticia dio la vuelta al mundo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.932,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.04,
+     "dur_s": 17.04,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.724,
+     "transcripcion": "En 2016, un grupo de científicos hizo una pregunta incómoda.  ¿Hice algún día deja de ser así?  Su cálculo decía que, si el planeta se calentaba mucho, el de cielo podía ganar a la nieve hacia 2090.  La noticia dio la vuelta al mundo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 3.34,
+     "dur_s": 17.6,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.822,
+     "transcripcion": "En 2016, un grupo de científicos hizo una pregunta incómoda.  Y si algún día deja de ser así, su cálculo decía que, si el planeta se calentaba mucho,  el deshielo podía ganar a la nieve hacia 2090.  La noticia dio la vuelta al mundo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.956,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.4,
+     "dur_s": 16.08,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.784,
+     "transcripcion": "En 2016, un grupo de científicos hizo una pregunta incómoda. ¿Y si algún día deja de ser así?  Su cálculo decía que, si el planeta se calentaba mucho, el de cielo podía ganar a la nieve hacia 2090.  La noticia dio la vuelta al mundo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.923
+    },
+    {
+     "w": "2016,",
+     "ini": 0.94,
+     "fin": 1.7,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 2.36,
+     "fin": 2.6,
+     "p": 0.996
+    },
+    {
+     "w": "grupo",
+     "ini": 2.6,
+     "fin": 2.82,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 2.82,
+     "fin": 3.0,
+     "p": 0.998
+    },
+    {
+     "w": "científicos",
+     "ini": 3.0,
+     "fin": 3.74,
+     "p": 0.999
+    },
+    {
+     "w": "hizo",
+     "ini": 3.74,
+     "fin": 3.94,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 3.94,
+     "fin": 4.14,
+     "p": 0.998
+    },
+    {
+     "w": "pregunta",
+     "ini": 4.14,
+     "fin": 4.48,
+     "p": 0.993
+    },
+    {
+     "w": "incómoda.",
+     "ini": 4.48,
+     "fin": 5.78,
+     "p": 0.924
+    },
+    {
+     "w": "Y",
+     "ini": 5.94,
+     "fin": 6.2,
+     "p": 0.833
+    },
+    {
+     "w": "si",
+     "ini": 6.2,
+     "fin": 6.28,
+     "p": 0.934
+    },
+    {
+     "w": "algún",
+     "ini": 6.28,
+     "fin": 6.56,
+     "p": 0.998
+    },
+    {
+     "w": "día",
+     "ini": 6.56,
+     "fin": 6.76,
+     "p": 0.999
+    },
+    {
+     "w": "deja",
+     "ini": 6.76,
+     "fin": 7.1,
+     "p": 0.944
+    },
+    {
+     "w": "de",
+     "ini": 7.1,
+     "fin": 7.28,
+     "p": 1.0
+    },
+    {
+     "w": "ser",
+     "ini": 7.28,
+     "fin": 7.46,
+     "p": 0.997
+    },
+    {
+     "w": "así,",
+     "ini": 7.46,
+     "fin": 7.7,
+     "p": 0.998
+    },
+    {
+     "w": "su",
+     "ini": 8.24,
+     "fin": 8.4,
+     "p": 0.994
+    },
+    {
+     "w": "cálculo",
+     "ini": 8.4,
+     "fin": 8.78,
+     "p": 0.998
+    },
+    {
+     "w": "decía",
+     "ini": 8.78,
+     "fin": 9.12,
+     "p": 0.997
+    },
+    {
+     "w": "que,",
+     "ini": 9.12,
+     "fin": 9.42,
+     "p": 0.998
+    },
+    {
+     "w": "si",
+     "ini": 9.9,
+     "fin": 10.06,
+     "p": 0.89
+    },
+    {
+     "w": "el",
+     "ini": 10.06,
+     "fin": 10.16,
+     "p": 0.997
+    },
+    {
+     "w": "planeta",
+     "ini": 10.16,
+     "fin": 10.42,
+     "p": 0.995
+    },
+    {
+     "w": "se",
+     "ini": 10.42,
+     "fin": 10.68,
+     "p": 0.995
+    },
+    {
+     "w": "calentaba",
+     "ini": 10.68,
+     "fin": 11.12,
+     "p": 0.994
+    },
+    {
+     "w": "mucho,",
+     "ini": 11.12,
+     "fin": 11.4,
+     "p": 1.0
+    },
+    {
+     "w": "el",
+     "ini": 12.06,
+     "fin": 12.16,
+     "p": 0.992
+    },
+    {
+     "w": "deshielo",
+     "ini": 12.16,
+     "fin": 12.62,
+     "p": 0.974
+    },
+    {
+     "w": "podía",
+     "ini": 12.62,
+     "fin": 12.86,
+     "p": 0.935
+    },
+    {
+     "w": "ganar",
+     "ini": 12.86,
+     "fin": 13.22,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 13.22,
+     "fin": 13.26,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 13.26,
+     "fin": 13.36,
+     "p": 0.996
+    },
+    {
+     "w": "nieve",
+     "ini": 13.36,
+     "fin": 13.66,
+     "p": 0.994
+    },
+    {
+     "w": "hacia",
+     "ini": 13.66,
+     "fin": 13.86,
+     "p": 0.973
+    },
+    {
+     "w": "2090.",
+     "ini": 13.86,
+     "fin": 14.56,
+     "p": 0.665
+    },
+    {
+     "w": "La",
+     "ini": 15.64,
+     "fin": 15.86,
+     "p": 0.976
+    },
+    {
+     "w": "noticia",
+     "ini": 15.86,
+     "fin": 16.28,
+     "p": 0.99
+    },
+    {
+     "w": "dio",
+     "ini": 16.28,
+     "fin": 16.46,
+     "p": 0.968
+    },
+    {
+     "w": "la",
+     "ini": 16.46,
+     "fin": 16.6,
+     "p": 0.999
+    },
+    {
+     "w": "vuelta",
+     "ini": 16.6,
+     "fin": 16.84,
+     "p": 0.998
+    },
+    {
+     "w": "al",
+     "ini": 16.84,
+     "fin": 17.0,
+     "p": 0.998
+    },
+    {
+     "w": "mundo.",
+     "ini": 17.0,
+     "fin": 17.2,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "C08c",
+     "texto": "En 2016, un grupo de científicos hizo una pregunta incómoda. ¿Y si algún día deja de ser así?",
+     "ini": 0.0,
+     "fin": 7.7
+    },
+    {
+     "id": "C08d",
+     "texto": "Su cálculo decía que, si el planeta se calentaba mucho, el deshielo podía ganar a la nieve hacia 2090. La noticia dio la vuelta al mundo.",
+     "ini": 8.24,
+     "fin": 17.2
+    }
+   ],
+   "final_db": -70.5,
+   "pico_db": -12.3
+  },
+  {
+   "id": "c08_3",
+   "texto": "Lo que casi no se contó fue lo que vino después. Pusieron instrumentos en el lugar. Midieron. Y en 2021 publicaron una corrección: antes de 2100, el deshielo no sacará esos restos a la superficie. La nieve seguirá ganando.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 104,
+     "expr_st": 2.99,
+     "dur_s": 15.6,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "Lo que casi no se contó fue lo que vino después.  Pusieron instrumentos en el lugar, midieron, y en 2021 publicaron una corrección.  Antes de 2100, el deshielo no sacará esos restos a la superficie.  La nieve seguirá ganando."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.881,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.7,
+     "dur_s": 16.8,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.641,
+     "transcripcion": "Lo que casi no se contó fue lo que vino después.  Pusieron instrumentos en el lugar, midieron, y en 2021 publicaron una  corrección. Antes de dos mil cien, el de cielo no sacará esos restos a la  superficie. La nieve seguirá ganando."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.927,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.37,
+     "dur_s": 16.72,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.656,
+     "transcripcion": "Lo que casi no se contó fue lo que vino después.  Pusieron instrumentos en el lugar, midieron y en 2021 publicaron una corrección.  Antes de dos mil cien, el deshielo no sacará esos restos a la superficie.  La nieve seguirá ganando."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.927,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.43,
+     "dur_s": 16.64,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.761,
+     "transcripcion": "Lo que casi no se contó fue lo que vino después.  Pusieron instrumentos en el lugar, midieron,  y en 2021 publicaron una corrección.  Antes de dos mil cien, el deshielo no sacará esos restos a la superficie.  La nieve seguirá ganando."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.57,
+     "dur_s": 16.08,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "Lo que casi no se contó fue lo que vino después, pusieron instrumentos en el lugar, midieron  y en 2021 publicaron una corrección, antes de 2100 el deshielo no sacará esos restos  a la superficie, la nieve seguirá ganando."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.881,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 2.85,
+     "dur_s": 16.64,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.656,
+     "transcripcion": "Lo que casi no se contó fue lo que vino después.  Pusieron instrumentos en el lugar, midieron, y en 2021 publicaron una  corrección. Antes de dos mil cien, el de cielo no sacará esos restos a la  superficie. La nieve seguirá ganando."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.849
+    },
+    {
+     "w": "que",
+     "ini": 0.52,
+     "fin": 0.64,
+     "p": 0.999
+    },
+    {
+     "w": "casi",
+     "ini": 0.64,
+     "fin": 0.88,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 0.88,
+     "fin": 1.08,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 1.08,
+     "fin": 1.2,
+     "p": 0.996
+    },
+    {
+     "w": "contó",
+     "ini": 1.2,
+     "fin": 1.54,
+     "p": 0.993
+    },
+    {
+     "w": "fue",
+     "ini": 1.54,
+     "fin": 1.72,
+     "p": 0.965
+    },
+    {
+     "w": "lo",
+     "ini": 1.72,
+     "fin": 1.84,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 1.84,
+     "fin": 1.98,
+     "p": 0.999
+    },
+    {
+     "w": "vino",
+     "ini": 1.98,
+     "fin": 2.14,
+     "p": 0.998
+    },
+    {
+     "w": "después.",
+     "ini": 2.14,
+     "fin": 2.52,
+     "p": 0.994
+    },
+    {
+     "w": "Pusieron",
+     "ini": 3.28,
+     "fin": 3.86,
+     "p": 0.971
+    },
+    {
+     "w": "instrumentos",
+     "ini": 3.86,
+     "fin": 4.44,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 4.44,
+     "fin": 4.54,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 4.54,
+     "fin": 4.64,
+     "p": 0.995
+    },
+    {
+     "w": "lugar,",
+     "ini": 4.64,
+     "fin": 4.88,
+     "p": 0.999
+    },
+    {
+     "w": "midieron,",
+     "ini": 5.44,
+     "fin": 6.0,
+     "p": 0.993
+    },
+    {
+     "w": "y",
+     "ini": 6.52,
+     "fin": 6.72,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 6.72,
+     "fin": 6.82,
+     "p": 0.989
+    },
+    {
+     "w": "2021",
+     "ini": 6.82,
+     "fin": 7.32,
+     "p": 0.948
+    },
+    {
+     "w": "publicaron",
+     "ini": 7.32,
+     "fin": 8.16,
+     "p": 0.993
+    },
+    {
+     "w": "una",
+     "ini": 8.16,
+     "fin": 8.42,
+     "p": 0.997
+    },
+    {
+     "w": "corrección.",
+     "ini": 8.42,
+     "fin": 8.98,
+     "p": 0.961
+    },
+    {
+     "w": "Antes",
+     "ini": 9.56,
+     "fin": 9.82,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 9.82,
+     "fin": 10.0,
+     "p": 0.99
+    },
+    {
+     "w": "2100,",
+     "ini": 10.0,
+     "fin": 10.58,
+     "p": 0.663
+    },
+    {
+     "w": "el",
+     "ini": 11.06,
+     "fin": 11.16,
+     "p": 0.988
+    },
+    {
+     "w": "deshielo",
+     "ini": 11.16,
+     "fin": 11.58,
+     "p": 0.981
+    },
+    {
+     "w": "no",
+     "ini": 11.58,
+     "fin": 11.7,
+     "p": 0.991
+    },
+    {
+     "w": "sacará",
+     "ini": 11.7,
+     "fin": 12.06,
+     "p": 0.977
+    },
+    {
+     "w": "esos",
+     "ini": 12.06,
+     "fin": 12.26,
+     "p": 0.976
+    },
+    {
+     "w": "restos",
+     "ini": 12.26,
+     "fin": 12.74,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 12.74,
+     "fin": 12.84,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 12.84,
+     "fin": 12.92,
+     "p": 0.997
+    },
+    {
+     "w": "superficie.",
+     "ini": 12.92,
+     "fin": 13.54,
+     "p": 0.999
+    },
+    {
+     "w": "La",
+     "ini": 14.22,
+     "fin": 14.5,
+     "p": 0.962
+    },
+    {
+     "w": "nieve",
+     "ini": 14.5,
+     "fin": 14.8,
+     "p": 0.992
+    },
+    {
+     "w": "seguirá",
+     "ini": 14.8,
+     "fin": 15.14,
+     "p": 0.996
+    },
+    {
+     "w": "ganando.",
+     "ini": 15.14,
+     "fin": 15.5,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "C08e",
+     "texto": "Lo que casi no se contó fue lo que vino después.",
+     "ini": 0.0,
+     "fin": 2.52
+    },
+    {
+     "id": "C08f",
+     "texto": "Pusieron instrumentos en el lugar. Midieron. Y en 2021 publicaron una corrección: antes de 2100, el deshielo no sacará esos restos a la superficie. La nieve seguirá ganando.",
+     "ini": 3.28,
+     "fin": 15.5
+    }
+   ],
+   "final_db": -27.2,
+   "pico_db": -11.3
+  },
+  {
+   "id": "c08_4",
+   "texto": "El peligro inmediato no existe. La pregunta, sí. Porque 2100 no es para siempre. Y para saber qué significa siempre en este lugar, solo había que mirar una cosa que ya tenían. La habían sacado ellos mismos.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.66,
+     "dur_s": 14.16,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.755,
+     "transcripcion": "El peligro inmediato no existe. La pregunta sí, porque 2.100 no es para siempre.  Y para saber qué significa siempre en este lugar, solo había que mirar una cosa que ya tenían.  La habían sacado ellos mismos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.897,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.98,
+     "dur_s": 14.08,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.683,
+     "transcripcion": "El peligro inmediato no existe. La pregunta sí, porque dos mil cien no es para siempre.  Y para saber qué significa siempre en este lugar, sólo había que mirar una cosa que ya tenían.  La habían sacado ellos mismos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 3.3,
+     "dur_s": 13.84,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.793,
+     "transcripcion": "El peligro inmediato no existe. La pregunta sí, porque 2100 no es para siempre.  Y para saber qué significa siempre en este lugar, sólo había que mirar una cosa que ya tenían.  La habían sacado ellos mismos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.78,
+     "dur_s": 14.4,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.738,
+     "transcripcion": "El peligro inmediato no existe. La pregunta sí, porque 2.100 no es para siempre.  Y para saber qué significa siempre en este lugar, sólo había que mirar una cosa que ya tenían.  La habían sacado ellos mismos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.05,
+     "dur_s": 14.48,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.741,
+     "transcripcion": "El peligro inmediato no existe. La pregunta, si. Porque 2100 no es para siempre. Y para saber  qué significa siempre en este lugar, solo había que mirar una cosa que ya tenían. La  habían sacado a ellos mismos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.897,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.84,
+     "dur_s": 14.64,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.669,
+     "transcripcion": "El peligro inmediato no existe. La pregunta, sí, porque dos mil cien no es para siempre.  Y para saber qué significa siempre en este lugar, sólo había que mirar una cosa que ya tenían.  La habían sacado ellos mismos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.38,
+     "p": 0.783
+    },
+    {
+     "w": "peligro",
+     "ini": 0.38,
+     "fin": 0.78,
+     "p": 0.994
+    },
+    {
+     "w": "inmediato",
+     "ini": 0.78,
+     "fin": 1.24,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 1.24,
+     "fin": 1.38,
+     "p": 0.997
+    },
+    {
+     "w": "existe.",
+     "ini": 1.38,
+     "fin": 1.74,
+     "p": 1.0
+    },
+    {
+     "w": "La",
+     "ini": 2.38,
+     "fin": 2.58,
+     "p": 0.987
+    },
+    {
+     "w": "pregunta",
+     "ini": 2.58,
+     "fin": 2.94,
+     "p": 0.999
+    },
+    {
+     "w": "sí,",
+     "ini": 2.94,
+     "fin": 3.3,
+     "p": 0.48
+    },
+    {
+     "w": "porque",
+     "ini": 3.74,
+     "fin": 3.92,
+     "p": 0.985
+    },
+    {
+     "w": "2100",
+     "ini": 3.92,
+     "fin": 4.54,
+     "p": 0.642
+    },
+    {
+     "w": "no",
+     "ini": 4.54,
+     "fin": 4.82,
+     "p": 0.979
+    },
+    {
+     "w": "es",
+     "ini": 4.82,
+     "fin": 4.96,
+     "p": 0.999
+    },
+    {
+     "w": "para",
+     "ini": 4.96,
+     "fin": 5.1,
+     "p": 0.997
+    },
+    {
+     "w": "siempre.",
+     "ini": 5.1,
+     "fin": 5.44,
+     "p": 0.998
+    },
+    {
+     "w": "Y",
+     "ini": 6.18,
+     "fin": 6.3,
+     "p": 0.968
+    },
+    {
+     "w": "para",
+     "ini": 6.3,
+     "fin": 6.48,
+     "p": 0.97
+    },
+    {
+     "w": "saber",
+     "ini": 6.48,
+     "fin": 6.74,
+     "p": 0.999
+    },
+    {
+     "w": "qué",
+     "ini": 6.74,
+     "fin": 6.92,
+     "p": 0.851
+    },
+    {
+     "w": "significa",
+     "ini": 6.92,
+     "fin": 7.32,
+     "p": 0.968
+    },
+    {
+     "w": "siempre",
+     "ini": 7.32,
+     "fin": 7.78,
+     "p": 0.918
+    },
+    {
+     "w": "en",
+     "ini": 7.78,
+     "fin": 7.96,
+     "p": 0.996
+    },
+    {
+     "w": "este",
+     "ini": 7.96,
+     "fin": 8.12,
+     "p": 0.985
+    },
+    {
+     "w": "lugar,",
+     "ini": 8.12,
+     "fin": 8.44,
+     "p": 0.999
+    },
+    {
+     "w": "sólo",
+     "ini": 8.96,
+     "fin": 9.18,
+     "p": 0.58
+    },
+    {
+     "w": "había",
+     "ini": 9.18,
+     "fin": 9.42,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 9.42,
+     "fin": 9.62,
+     "p": 0.999
+    },
+    {
+     "w": "mirar",
+     "ini": 9.62,
+     "fin": 9.9,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 9.9,
+     "fin": 10.0,
+     "p": 0.998
+    },
+    {
+     "w": "cosa",
+     "ini": 10.0,
+     "fin": 10.28,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 10.28,
+     "fin": 10.48,
+     "p": 0.994
+    },
+    {
+     "w": "ya",
+     "ini": 10.48,
+     "fin": 10.66,
+     "p": 0.995
+    },
+    {
+     "w": "tenían.",
+     "ini": 10.66,
+     "fin": 10.92,
+     "p": 0.995
+    },
+    {
+     "w": "La",
+     "ini": 11.8,
+     "fin": 12.06,
+     "p": 0.829
+    },
+    {
+     "w": "habían",
+     "ini": 12.06,
+     "fin": 12.3,
+     "p": 0.978
+    },
+    {
+     "w": "sacado",
+     "ini": 12.3,
+     "fin": 12.78,
+     "p": 0.997
+    },
+    {
+     "w": "ellos",
+     "ini": 12.78,
+     "fin": 12.98,
+     "p": 0.93
+    },
+    {
+     "w": "mismos.",
+     "ini": 12.98,
+     "fin": 13.38,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "C08g",
+     "texto": "El peligro inmediato no existe. La pregunta, sí. Porque 2100 no es para siempre.",
+     "ini": 0.0,
+     "fin": 5.44
+    },
+    {
+     "id": "C08h",
+     "texto": "Y para saber qué significa siempre en este lugar, solo había que mirar una cosa que ya tenían. La habían sacado ellos mismos.",
+     "ini": 6.18,
+     "fin": 13.38
+    }
+   ],
+   "final_db": -68.7,
+   "pico_db": -12.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 64.28,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.916,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.083,
+ "media_f0_hz": 101.25
+}

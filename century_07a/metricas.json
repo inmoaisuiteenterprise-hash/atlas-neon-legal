@@ -1,0 +1,1164 @@
+{
+ "guion": "century_07a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c07_1",
+   "texto": "El hielo parece una roca. Pero se comporta más como una miel muy, muy lenta. Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían. Lo habían calculado. Lo que se quedó corto fue el cálculo del calor.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 2.35,
+     "dur_s": 15.68,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.674,
+     "transcripcion": "El hielo parece una roca, pero se comporta más como una miel muy, muy lenta.  Si se abre un hueco, empieza a cerrarlo.  Los ingenieros los habían, lo habían calculado.  Lo que se quedó corto fue el cálculo del calor."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.36,
+     "dur_s": 15.52,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.826,
+     "transcripcion": "El hielo parece una roca, pero se comporta más como una miel muy, muy lenta.  Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían, lo habían calculado.  Lo que se quedó corto fue el cálculo del calor."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.7,
+     "dur_s": 15.84,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "El hielo parece una roca, pero se comporta más como una miel muy, muy lenta.  Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían, lo habían calculado.  Lo que se quedó corto fue el cálculo del calor."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 2.18,
+     "dur_s": 14.16,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.707,
+     "transcripcion": "El hielo parece una roca, pero se comporta más como una miel muy, muy lenta.  Si se abre un hueco, empieza a cerrarlo.  Los ingenieros lo sabían, lo habían calculado.  Lo que se quedó corto fue el cálculo del calor."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.57,
+     "dur_s": 14.24,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.746,
+     "transcripcion": "El hielo parece una roca, pero se comporta más como una miel muy, muy lenta.  Si se abre un hueco, empieza a cerrarlo.  Los ingenieros lo sabían, lo habían calculado.  Lo que se quedó corto fue el cálculo del calor."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.18,
+     "dur_s": 16.48,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.707,
+     "transcripcion": "El hielo parece una roca, pero se comporta más como una miel muy, muy lenta.  Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían, lo habían calculado.  Lo que se quedó corto fue el cálculo del calor."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.859
+    },
+    {
+     "w": "hielo",
+     "ini": 0.78,
+     "fin": 1.08,
+     "p": 0.995
+    },
+    {
+     "w": "parece",
+     "ini": 1.08,
+     "fin": 1.34,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 1.34,
+     "fin": 1.56,
+     "p": 0.989
+    },
+    {
+     "w": "roca,",
+     "ini": 1.56,
+     "fin": 1.92,
+     "p": 0.995
+    },
+    {
+     "w": "pero",
+     "ini": 2.52,
+     "fin": 2.76,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 2.76,
+     "fin": 2.92,
+     "p": 0.998
+    },
+    {
+     "w": "comporta",
+     "ini": 2.92,
+     "fin": 3.4,
+     "p": 0.998
+    },
+    {
+     "w": "más",
+     "ini": 3.4,
+     "fin": 3.56,
+     "p": 0.95
+    },
+    {
+     "w": "como",
+     "ini": 3.56,
+     "fin": 3.78,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 3.78,
+     "fin": 3.96,
+     "p": 0.992
+    },
+    {
+     "w": "miel",
+     "ini": 3.96,
+     "fin": 4.22,
+     "p": 0.95
+    },
+    {
+     "w": "muy,",
+     "ini": 4.22,
+     "fin": 4.54,
+     "p": 0.997
+    },
+    {
+     "w": "muy",
+     "ini": 4.64,
+     "fin": 4.74,
+     "p": 0.997
+    },
+    {
+     "w": "lenta.",
+     "ini": 4.74,
+     "fin": 5.06,
+     "p": 0.992
+    },
+    {
+     "w": "Si",
+     "ini": 5.86,
+     "fin": 6.2,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 6.2,
+     "fin": 6.36,
+     "p": 0.997
+    },
+    {
+     "w": "abre",
+     "ini": 6.36,
+     "fin": 6.56,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 6.56,
+     "fin": 6.72,
+     "p": 0.999
+    },
+    {
+     "w": "hueco,",
+     "ini": 6.72,
+     "fin": 7.06,
+     "p": 0.988
+    },
+    {
+     "w": "empieza",
+     "ini": 7.46,
+     "fin": 7.78,
+     "p": 0.976
+    },
+    {
+     "w": "a",
+     "ini": 7.78,
+     "fin": 8.04,
+     "p": 0.996
+    },
+    {
+     "w": "cerrarlo.",
+     "ini": 8.04,
+     "fin": 8.5,
+     "p": 0.992
+    },
+    {
+     "w": "Los",
+     "ini": 9.24,
+     "fin": 9.38,
+     "p": 0.994
+    },
+    {
+     "w": "ingenieros",
+     "ini": 9.38,
+     "fin": 9.94,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 9.94,
+     "fin": 10.08,
+     "p": 0.882
+    },
+    {
+     "w": "sabían,",
+     "ini": 10.08,
+     "fin": 10.46,
+     "p": 0.985
+    },
+    {
+     "w": "lo",
+     "ini": 11.32,
+     "fin": 11.44,
+     "p": 0.99
+    },
+    {
+     "w": "habían",
+     "ini": 11.44,
+     "fin": 11.68,
+     "p": 0.998
+    },
+    {
+     "w": "calculado.",
+     "ini": 11.68,
+     "fin": 12.32,
+     "p": 0.995
+    },
+    {
+     "w": "Lo",
+     "ini": 13.18,
+     "fin": 13.3,
+     "p": 0.991
+    },
+    {
+     "w": "que",
+     "ini": 13.3,
+     "fin": 13.4,
+     "p": 0.999
+    },
+    {
+     "w": "se",
+     "ini": 13.4,
+     "fin": 13.52,
+     "p": 0.997
+    },
+    {
+     "w": "quedó",
+     "ini": 13.52,
+     "fin": 13.78,
+     "p": 0.996
+    },
+    {
+     "w": "corto",
+     "ini": 13.78,
+     "fin": 14.16,
+     "p": 0.994
+    },
+    {
+     "w": "fue",
+     "ini": 14.16,
+     "fin": 14.32,
+     "p": 0.963
+    },
+    {
+     "w": "el",
+     "ini": 14.32,
+     "fin": 14.46,
+     "p": 0.996
+    },
+    {
+     "w": "cálculo",
+     "ini": 14.46,
+     "fin": 14.88,
+     "p": 0.994
+    },
+    {
+     "w": "del",
+     "ini": 14.88,
+     "fin": 15.06,
+     "p": 0.988
+    },
+    {
+     "w": "calor.",
+     "ini": 15.06,
+     "fin": 15.34,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07a",
+     "texto": "El hielo parece una roca. Pero se comporta más como una miel muy, muy lenta.",
+     "ini": 0.0,
+     "fin": 5.06
+    },
+    {
+     "id": "C07b",
+     "texto": "Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían. Lo habían calculado.",
+     "ini": 5.86,
+     "fin": 12.32
+    },
+    {
+     "id": "C07c",
+     "texto": "Lo que se quedó corto fue el cálculo del calor.",
+     "ini": 13.18,
+     "fin": 15.34
+    }
+   ],
+   "final_db": -40.4,
+   "pico_db": -12.5
+  },
+  {
+   "id": "c07_2",
+   "texto": "El reactor, las tuberías, las habitaciones templadas, doscientas personas respirando. En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto. De media, el techo se acercaba unos setenta y cinco centímetros al año.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.909,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.81,
+     "dur_s": 18.8,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.681,
+     "transcripcion": "El reactor, las tuberías, las habitaciones templadas, 200 personas respirando.  En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto.  De media, el techo se acercaba unos 75 centímetros al año."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.886,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.18,
+     "dur_s": 18.16,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.595,
+     "transcripcion": "El rector, las tuberías, las habitaciones templadas, 200 personas respirando.  En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto.  De media, el techo se acercaba unos 75 centímetros al año."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.886,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.51,
+     "dur_s": 17.68,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.627,
+     "transcripcion": "El reactor, las tuberías, las habitaciones templadas, 200 personas respirando.  En las anjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto.  De media, el techo se acercaba a unos 75 centímetros al año."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.886,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 3.03,
+     "dur_s": 17.44,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.68,
+     "transcripcion": "El reactor, las tuberías, las habitaciones templadas, 200 personas respirando.  En las anjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto.  De media, el techo se acercaba unos 75 centímetros al año."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.886,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.4,
+     "dur_s": 17.52,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.617,
+     "transcripcion": "El reactor, las tuberías, las habitaciones templadas, 200 personas respirando.  En las anjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto.  De media, el techo se acercaba unos 75 centímetros al año."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.864,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.8,
+     "dur_s": 17.04,
+     "vocales_s": 5.4,
+     "atasco": false,
+     "total": 2.634,
+     "transcripcion": "El rector, las tuberías, las habitaciones templadas, 200 personas respirando.  En las angas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto.  De media, el techo se acercaba a unos 75 centímetros al año."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.919
+    },
+    {
+     "w": "reactor,",
+     "ini": 0.88,
+     "fin": 1.26,
+     "p": 0.563
+    },
+    {
+     "w": "las",
+     "ini": 2.02,
+     "fin": 2.14,
+     "p": 0.992
+    },
+    {
+     "w": "tuberías,",
+     "ini": 2.14,
+     "fin": 2.68,
+     "p": 0.96
+    },
+    {
+     "w": "las",
+     "ini": 3.52,
+     "fin": 3.62,
+     "p": 0.996
+    },
+    {
+     "w": "habitaciones",
+     "ini": 3.62,
+     "fin": 4.16,
+     "p": 0.997
+    },
+    {
+     "w": "templadas,",
+     "ini": 4.16,
+     "fin": 4.78,
+     "p": 0.995
+    },
+    {
+     "w": "200",
+     "ini": 5.42,
+     "fin": 5.64,
+     "p": 0.873
+    },
+    {
+     "w": "personas",
+     "ini": 5.64,
+     "fin": 6.4,
+     "p": 0.997
+    },
+    {
+     "w": "respirando.",
+     "ini": 6.4,
+     "fin": 7.14,
+     "p": 0.997
+    },
+    {
+     "w": "En",
+     "ini": 7.84,
+     "fin": 8.0,
+     "p": 0.993
+    },
+    {
+     "w": "las",
+     "ini": 8.0,
+     "fin": 8.16,
+     "p": 0.981
+    },
+    {
+     "w": "zanjas",
+     "ini": 8.16,
+     "fin": 8.48,
+     "p": 0.713
+    },
+    {
+     "w": "donde",
+     "ini": 8.48,
+     "fin": 8.68,
+     "p": 0.984
+    },
+    {
+     "w": "se",
+     "ini": 8.68,
+     "fin": 8.88,
+     "p": 0.999
+    },
+    {
+     "w": "acumulaba",
+     "ini": 8.88,
+     "fin": 9.34,
+     "p": 0.996
+    },
+    {
+     "w": "ese",
+     "ini": 9.34,
+     "fin": 9.52,
+     "p": 0.972
+    },
+    {
+     "w": "calor,",
+     "ini": 9.52,
+     "fin": 9.84,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 10.6,
+     "fin": 10.72,
+     "p": 0.997
+    },
+    {
+     "w": "nieve",
+     "ini": 10.72,
+     "fin": 10.96,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 10.96,
+     "fin": 11.1,
+     "p": 0.999
+    },
+    {
+     "w": "ablandaba",
+     "ini": 11.1,
+     "fin": 11.58,
+     "p": 0.989
+    },
+    {
+     "w": "y",
+     "ini": 11.58,
+     "fin": 11.7,
+     "p": 0.992
+    },
+    {
+     "w": "cedía",
+     "ini": 11.7,
+     "fin": 12.02,
+     "p": 0.816
+    },
+    {
+     "w": "varias",
+     "ini": 12.02,
+     "fin": 12.26,
+     "p": 0.995
+    },
+    {
+     "w": "veces",
+     "ini": 12.26,
+     "fin": 12.58,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 12.58,
+     "fin": 12.8,
+     "p": 0.991
+    },
+    {
+     "w": "rápido",
+     "ini": 12.8,
+     "fin": 13.14,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 13.14,
+     "fin": 13.34,
+     "p": 0.974
+    },
+    {
+     "w": "lo",
+     "ini": 13.34,
+     "fin": 13.42,
+     "p": 0.999
+    },
+    {
+     "w": "previsto.",
+     "ini": 13.42,
+     "fin": 13.84,
+     "p": 0.999
+    },
+    {
+     "w": "De",
+     "ini": 14.62,
+     "fin": 14.8,
+     "p": 0.994
+    },
+    {
+     "w": "media,",
+     "ini": 14.8,
+     "fin": 15.1,
+     "p": 0.989
+    },
+    {
+     "w": "el",
+     "ini": 15.74,
+     "fin": 15.84,
+     "p": 0.997
+    },
+    {
+     "w": "techo",
+     "ini": 15.84,
+     "fin": 16.12,
+     "p": 0.989
+    },
+    {
+     "w": "se",
+     "ini": 16.12,
+     "fin": 16.24,
+     "p": 0.997
+    },
+    {
+     "w": "acercaba",
+     "ini": 16.24,
+     "fin": 16.64,
+     "p": 0.959
+    },
+    {
+     "w": "unos",
+     "ini": 16.64,
+     "fin": 16.8,
+     "p": 0.919
+    },
+    {
+     "w": "75",
+     "ini": 16.8,
+     "fin": 17.22,
+     "p": 0.982
+    },
+    {
+     "w": "centímetros",
+     "ini": 17.22,
+     "fin": 18.04,
+     "p": 0.912
+    },
+    {
+     "w": "al",
+     "ini": 18.04,
+     "fin": 18.28,
+     "p": 0.987
+    },
+    {
+     "w": "año.",
+     "ini": 18.28,
+     "fin": 18.48,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07d",
+     "texto": "El reactor, las tuberías, las habitaciones templadas, doscientas personas respirando. En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto.",
+     "ini": 0.0,
+     "fin": 13.84
+    },
+    {
+     "id": "C07e",
+     "texto": "De media, el techo se acercaba unos setenta y cinco centímetros al año.",
+     "ini": 14.62,
+     "fin": 18.48
+    }
+   ],
+   "final_db": -81.5,
+   "pico_db": -12.6
+  },
+  {
+   "id": "c07_3",
+   "texto": "Los soldados cortaban nieve a mano, y la nieve volvía. Las zanjas frías aguantaban mejor. Las zanjas donde se vivía se cerraban antes.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.913,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.98,
+     "dur_s": 9.84,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.7,
+     "transcripcion": "Los soldados cortaban nieve a mano y la nieve volvía.  Las angas frías aguantaban mejor, las angas donde se vivía se cerraban antes."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.913,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.57,
+     "dur_s": 9.52,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.659,
+     "transcripcion": "Los soldados cortaban nieve a mano y la nieve volvía. Las sancas frías aguantaban mejor. Las sancas donde se vivía se cerraban antes."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 91,
+     "expr_st": 3.4,
+     "dur_s": 9.92,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.828,
+     "transcripcion": "Los soldados cortaban nieve a mano y la nieve volvía.  Las zanjas frías aguantaban mejor, las zanjas donde se vivía se cerraban antes."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.64,
+     "dur_s": 9.6,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.753,
+     "transcripcion": "Los soldados cortaban nieve a mano y la nieve volvía.  Las zanjas frías aguantaban mejor, las zanjas donde se vivía se cerraban antes."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 2.97,
+     "dur_s": 10.24,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.785,
+     "transcripcion": "Los soldados cortaban nieve a mano y la nieve volvía.  Las zanjas frías aguantaban mejor.  Las zanjas donde se vivía se cerraban antes."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 100,
+     "expr_st": 2.38,
+     "dur_s": 9.76,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.725,
+     "transcripcion": "Los soldados cortaban nieve a mano y la nieve volvía. Las zanjas frías aguantaban mejor, las zanjas donde se vivía se cerraban antes."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.871
+    },
+    {
+     "w": "soldados",
+     "ini": 0.56,
+     "fin": 0.94,
+     "p": 0.997
+    },
+    {
+     "w": "cortaban",
+     "ini": 0.94,
+     "fin": 1.4,
+     "p": 0.991
+    },
+    {
+     "w": "nieve",
+     "ini": 1.4,
+     "fin": 1.72,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 1.72,
+     "fin": 1.8,
+     "p": 0.992
+    },
+    {
+     "w": "mano",
+     "ini": 1.8,
+     "fin": 2.06,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 2.06,
+     "fin": 2.66,
+     "p": 0.706
+    },
+    {
+     "w": "la",
+     "ini": 2.66,
+     "fin": 2.78,
+     "p": 0.998
+    },
+    {
+     "w": "nieve",
+     "ini": 2.78,
+     "fin": 3.04,
+     "p": 0.997
+    },
+    {
+     "w": "volvía.",
+     "ini": 3.04,
+     "fin": 3.48,
+     "p": 0.982
+    },
+    {
+     "w": "Las",
+     "ini": 4.38,
+     "fin": 4.62,
+     "p": 0.99
+    },
+    {
+     "w": "zanjas",
+     "ini": 4.62,
+     "fin": 4.96,
+     "p": 0.724
+    },
+    {
+     "w": "frías",
+     "ini": 4.96,
+     "fin": 5.36,
+     "p": 0.994
+    },
+    {
+     "w": "aguantaban",
+     "ini": 5.36,
+     "fin": 5.94,
+     "p": 0.999
+    },
+    {
+     "w": "mejor,",
+     "ini": 5.94,
+     "fin": 6.24,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 6.88,
+     "fin": 7.06,
+     "p": 0.99
+    },
+    {
+     "w": "zanjas",
+     "ini": 7.06,
+     "fin": 7.48,
+     "p": 0.997
+    },
+    {
+     "w": "donde",
+     "ini": 7.48,
+     "fin": 7.66,
+     "p": 0.987
+    },
+    {
+     "w": "se",
+     "ini": 7.66,
+     "fin": 7.88,
+     "p": 0.999
+    },
+    {
+     "w": "vivía",
+     "ini": 7.88,
+     "fin": 8.26,
+     "p": 0.975
+    },
+    {
+     "w": "se",
+     "ini": 8.26,
+     "fin": 8.74,
+     "p": 0.857
+    },
+    {
+     "w": "cerraban",
+     "ini": 8.74,
+     "fin": 9.2,
+     "p": 0.967
+    },
+    {
+     "w": "antes.",
+     "ini": 9.2,
+     "fin": 9.46,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07f",
+     "texto": "Los soldados cortaban nieve a mano, y la nieve volvía.",
+     "ini": 0.0,
+     "fin": 3.48
+    },
+    {
+     "id": "C07g",
+     "texto": "Las zanjas frías aguantaban mejor. Las zanjas donde se vivía se cerraban antes.",
+     "ini": 4.38,
+     "fin": 9.46
+    }
+   ],
+   "final_db": -83.7,
+   "pico_db": -14.0
+  },
+  {
+   "id": "c07_4",
+   "texto": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.55,
+     "dur_s": 3.76,
+     "vocales_s": 6.12,
+     "atasco": false,
+     "total": 2.741,
+     "transcripcion": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 106,
+     "expr_st": 3.07,
+     "dur_s": 4.32,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 108,
+     "expr_st": 2.66,
+     "dur_s": 3.92,
+     "vocales_s": 5.87,
+     "atasco": false,
+     "total": 2.752,
+     "transcripcion": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.923,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 117,
+     "expr_st": 3.44,
+     "dur_s": 3.84,
+     "vocales_s": 5.99,
+     "atasco": false,
+     "total": 2.746,
+     "transcripcion": "Lo que mantenía viva a la ciudad era lo que le estaba aplastando."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 106,
+     "expr_st": 3.31,
+     "dur_s": 3.68,
+     "vocales_s": 6.25,
+     "atasco": false,
+     "total": 2.816,
+     "transcripcion": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 2.94,
+     "dur_s": 4.24,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.778,
+     "transcripcion": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.779
+    },
+    {
+     "w": "que",
+     "ini": 0.64,
+     "fin": 0.76,
+     "p": 0.999
+    },
+    {
+     "w": "mantenía",
+     "ini": 0.76,
+     "fin": 1.2,
+     "p": 0.989
+    },
+    {
+     "w": "viva",
+     "ini": 1.2,
+     "fin": 1.52,
+     "p": 0.987
+    },
+    {
+     "w": "a",
+     "ini": 1.52,
+     "fin": 1.6,
+     "p": 0.886
+    },
+    {
+     "w": "la",
+     "ini": 1.6,
+     "fin": 1.66,
+     "p": 0.995
+    },
+    {
+     "w": "ciudad",
+     "ini": 1.66,
+     "fin": 1.96,
+     "p": 0.995
+    },
+    {
+     "w": "era",
+     "ini": 1.96,
+     "fin": 2.44,
+     "p": 0.86
+    },
+    {
+     "w": "lo",
+     "ini": 2.44,
+     "fin": 2.6,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 2.6,
+     "fin": 2.7,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 2.7,
+     "fin": 2.82,
+     "p": 0.979
+    },
+    {
+     "w": "estaba",
+     "ini": 2.82,
+     "fin": 3.08,
+     "p": 0.996
+    },
+    {
+     "w": "aplastando.",
+     "ini": 3.08,
+     "fin": 3.66,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07h",
+     "texto": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando.",
+     "ini": 0.0,
+     "fin": 3.66
+    }
+   ],
+   "final_db": -29.3,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.1,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 48.5,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.977,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.22,
+ "media_f0_hz": 96.75
+}

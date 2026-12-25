@@ -1,0 +1,147 @@
+{
+ "guion": "century_05b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c05_5",
+   "texto": "Iceworm. Gusano de hielo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.934,
+     "f0_hz": 93,
+     "expr_st": 4.27,
+     "dur_s": 3.04,
+     "vocales_s": 2.96,
+     "atasco": true,
+     "total": 2.503,
+     "transcripcion": "Iceworm, gusano de hielo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "es",
+     "prob_idioma": 0.951,
+     "f0_hz": 103,
+     "expr_st": 2.19,
+     "dur_s": 2.8,
+     "vocales_s": 3.21,
+     "atasco": true,
+     "total": 2.301,
+     "transcripcion": "Iceworm, gusano de hielo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.75,
+     "parecido_ref": 0.987,
+     "idioma_oido": "es",
+     "prob_idioma": 0.956,
+     "f0_hz": 110,
+     "expr_st": 2.19,
+     "dur_s": 2.4,
+     "vocales_s": 3.75,
+     "atasco": false,
+     "total": 2.449,
+     "transcripcion": "AISORM, gusano de hielo"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "es",
+     "prob_idioma": 0.934,
+     "f0_hz": 92,
+     "expr_st": 1.15,
+     "dur_s": 2.24,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.591,
+     "transcripcion": "Iceworm, gusano de hielo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.75,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.95,
+     "f0_hz": 100,
+     "expr_st": 2.15,
+     "dur_s": 2.48,
+     "vocales_s": 3.63,
+     "atasco": false,
+     "total": 2.443,
+     "transcripcion": "AISORM, gusano de hielo"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.75,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.914,
+     "f0_hz": 98,
+     "expr_st": 1.6,
+     "dur_s": 3.28,
+     "vocales_s": 2.74,
+     "atasco": true,
+     "total": 1.988,
+     "transcripcion": "Aizorm, gusano de hielo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Iceworm,",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.204
+    },
+    {
+     "w": "gusano",
+     "ini": 1.14,
+     "fin": 1.64,
+     "p": 0.893
+    },
+    {
+     "w": "de",
+     "ini": 1.64,
+     "fin": 1.82,
+     "p": 0.996
+    },
+    {
+     "w": "hielo.",
+     "ini": 1.82,
+     "fin": 2.16,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "C05i",
+     "texto": "Iceworm. Gusano de hielo.",
+     "ini": 0.0,
+     "fin": 2.16
+    }
+   ],
+   "final_db": -39.2,
+   "pico_db": -16.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -22.1,
+  "ganancia_global_db": 1.0,
+  "duracion_s": 2.85,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.984,
+ "media_prob_idioma": 0.934,
+ "media_expr_st": 1.15,
+ "media_f0_hz": 92.0
+}

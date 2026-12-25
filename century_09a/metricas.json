@@ -1,0 +1,1458 @@
+{
+ "guion": "century_09a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c09_1",
+   "texto": "En una de las zanjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo. En julio de 1966 lo tocaron. Casi mil cuatrocientos metros. Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.927,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 94,
+     "expr_st": 3.31,
+     "dur_s": 18.16,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "En una de las anjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo.  En julio de 1966 lo tocaron. Casi 1400 metros.  Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.927,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 3.46,
+     "dur_s": 17.6,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "En una de las anjas, durante años, unos ingenieros perforaron, buscaban el fondo del hielo.  En julio de 1966 lo tocaron, casi 1.400 metros.  Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.927,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.44,
+     "dur_s": 17.28,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.761,
+     "transcripcion": "En una de las anjas, durante años, unos ingenieros perforaron, buscaban el fondo del hielo.  En julio de 1966 lo tocaron, casi 1400 metros. Era la primera vez que alguien atravesaba  de arriba abajo una capa de hielo como esta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.927,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.31,
+     "dur_s": 16.88,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.75,
+     "transcripcion": "En una de las anjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo.  En julio de 1966 lo tocaron, casi 1400 metros. Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.927,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 3.0,
+     "dur_s": 16.24,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.719,
+     "transcripcion": "En una de las Sanjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo.  En julio de 1966 lo tocaron, casi 1400 metros. Era la primera vez que alguien atravesaba  de arriba abajo una capa de hielo como esta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.927,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 95,
+     "expr_st": 2.86,
+     "dur_s": 15.44,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.704,
+     "transcripcion": "En una de las anjas, durante años, unos ingenieros perforaron.  Buscaban el fondo del hielo.  En julio de 1966 lo tocaron.  Casi 1400 metros.  Era la primera vez que alguien atravesaba de arriba abajo una  capa de hielo como esta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.905
+    },
+    {
+     "w": "una",
+     "ini": 0.84,
+     "fin": 1.0,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 1.0,
+     "fin": 1.12,
+     "p": 0.996
+    },
+    {
+     "w": "las",
+     "ini": 1.12,
+     "fin": 1.24,
+     "p": 0.982
+    },
+    {
+     "w": "anjas,",
+     "ini": 1.24,
+     "fin": 1.64,
+     "p": 0.574
+    },
+    {
+     "w": "durante",
+     "ini": 2.18,
+     "fin": 2.36,
+     "p": 0.995
+    },
+    {
+     "w": "años,",
+     "ini": 2.36,
+     "fin": 2.84,
+     "p": 0.998
+    },
+    {
+     "w": "unos",
+     "ini": 3.48,
+     "fin": 3.64,
+     "p": 0.998
+    },
+    {
+     "w": "ingenieros",
+     "ini": 3.64,
+     "fin": 4.24,
+     "p": 0.997
+    },
+    {
+     "w": "perforaron,",
+     "ini": 4.24,
+     "fin": 4.78,
+     "p": 0.994
+    },
+    {
+     "w": "buscaban",
+     "ini": 5.42,
+     "fin": 5.92,
+     "p": 0.977
+    },
+    {
+     "w": "el",
+     "ini": 5.92,
+     "fin": 6.08,
+     "p": 0.996
+    },
+    {
+     "w": "fondo",
+     "ini": 6.08,
+     "fin": 6.3,
+     "p": 0.957
+    },
+    {
+     "w": "del",
+     "ini": 6.3,
+     "fin": 6.52,
+     "p": 0.989
+    },
+    {
+     "w": "hielo.",
+     "ini": 6.52,
+     "fin": 6.88,
+     "p": 0.992
+    },
+    {
+     "w": "En",
+     "ini": 7.62,
+     "fin": 7.74,
+     "p": 0.992
+    },
+    {
+     "w": "julio",
+     "ini": 7.74,
+     "fin": 8.08,
+     "p": 0.986
+    },
+    {
+     "w": "de",
+     "ini": 8.08,
+     "fin": 8.16,
+     "p": 0.997
+    },
+    {
+     "w": "1966",
+     "ini": 8.16,
+     "fin": 9.1,
+     "p": 0.988
+    },
+    {
+     "w": "lo",
+     "ini": 9.1,
+     "fin": 9.8,
+     "p": 0.92
+    },
+    {
+     "w": "tocaron,",
+     "ini": 9.8,
+     "fin": 10.32,
+     "p": 0.853
+    },
+    {
+     "w": "casi",
+     "ini": 10.98,
+     "fin": 11.3,
+     "p": 0.988
+    },
+    {
+     "w": "1",
+     "ini": 11.3,
+     "fin": 11.52,
+     "p": 0.463
+    },
+    {
+     "w": ".400",
+     "ini": 11.52,
+     "fin": 11.94,
+     "p": 0.932
+    },
+    {
+     "w": "metros.",
+     "ini": 11.94,
+     "fin": 12.5,
+     "p": 0.962
+    },
+    {
+     "w": "Era",
+     "ini": 13.38,
+     "fin": 13.64,
+     "p": 0.967
+    },
+    {
+     "w": "la",
+     "ini": 13.64,
+     "fin": 13.78,
+     "p": 0.998
+    },
+    {
+     "w": "primera",
+     "ini": 13.78,
+     "fin": 14.06,
+     "p": 0.998
+    },
+    {
+     "w": "vez",
+     "ini": 14.06,
+     "fin": 14.3,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 14.3,
+     "fin": 14.48,
+     "p": 0.999
+    },
+    {
+     "w": "alguien",
+     "ini": 14.48,
+     "fin": 14.72,
+     "p": 0.999
+    },
+    {
+     "w": "atravesaba",
+     "ini": 14.72,
+     "fin": 15.34,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 15.34,
+     "fin": 15.46,
+     "p": 0.994
+    },
+    {
+     "w": "arriba",
+     "ini": 15.46,
+     "fin": 15.68,
+     "p": 0.998
+    },
+    {
+     "w": "abajo",
+     "ini": 15.68,
+     "fin": 16.02,
+     "p": 0.608
+    },
+    {
+     "w": "una",
+     "ini": 16.02,
+     "fin": 16.36,
+     "p": 0.969
+    },
+    {
+     "w": "capa",
+     "ini": 16.36,
+     "fin": 16.72,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 16.72,
+     "fin": 16.8,
+     "p": 0.992
+    },
+    {
+     "w": "hielo",
+     "ini": 16.8,
+     "fin": 17.12,
+     "p": 0.999
+    },
+    {
+     "w": "como",
+     "ini": 17.12,
+     "fin": 17.26,
+     "p": 0.962
+    },
+    {
+     "w": "esta.",
+     "ini": 17.26,
+     "fin": 17.52,
+     "p": 0.711
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09a",
+     "texto": "En una de las zanjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo.",
+     "ini": 0.0,
+     "fin": 6.88
+    },
+    {
+     "id": "C09b",
+     "texto": "En julio de 1966 lo tocaron. Casi mil cuatrocientos metros. Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta.",
+     "ini": 7.62,
+     "fin": 17.52
+    }
+   ],
+   "final_db": -28.8,
+   "pico_db": -11.9
+  },
+  {
+   "id": "c09_2",
+   "texto": "Un investigador danés, Willi Dansgaard, consiguió muestras de aquel cilindro. En él leyó el clima de más de cien mil años, capa a capa, como los anillos de un árbol. La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 3.23,
+     "dur_s": 15.92,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "Un investigador danés, Billy Dansgore, consiguió muestras de aquel cilindro.  En él leyó el clima de más de 100 mil años, capa a capa, como los anillos de un árbol.  La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.909,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 3.07,
+     "dur_s": 15.92,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.705,
+     "transcripcion": "Un investigador danés, Billy Dansgore, consiguió muestras de aquel cilindro. En él leyó el  clima de más de 100.000 años, capa a capa, como los anillos de un árbol. La ciencia que servía  de buena imagen acabó cambiando lo que sabemos del clima."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 3.41,
+     "dur_s": 15.44,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.739,
+     "transcripcion": "Un investigador danés, Billy Dansgore, consiguió muestras de aquel cilindro.  En él leyó el clima de más de 100.000 años, capa a capa, como los anillos de un árbol.  La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.909,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.33,
+     "dur_s": 16.64,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.73,
+     "transcripcion": "Un investigador danés, Billy Dansgore, consiguió muestras de aquel cilindro.  En él leyó el clima de más de 100.000 años, capa a capa, como los anillos de un árbol.  La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.909,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 3.03,
+     "dur_s": 15.84,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.7,
+     "transcripcion": "Un investigador danés, Billy Dansgore, consiguió muestras de aquel cilindro.  En él leyó el clima de más de 100 mil años, capa capa, como los anillos de un árbol.  La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.909,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 3.46,
+     "dur_s": 16.48,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "Un investigador danés, Billy Dansgore, consiguió muestras de aquel cilindro.  En él leyó el clima de más de 100.000 años, capa a capa, como los anillos de un árbol.  La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Un",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.764
+    },
+    {
+     "w": "investigador",
+     "ini": 0.8,
+     "fin": 1.42,
+     "p": 0.994
+    },
+    {
+     "w": "danés,",
+     "ini": 1.42,
+     "fin": 1.9,
+     "p": 0.774
+    },
+    {
+     "w": "Billy",
+     "ini": 2.42,
+     "fin": 2.56,
+     "p": 0.912
+    },
+    {
+     "w": "Dansgore,",
+     "ini": 2.56,
+     "fin": 3.1,
+     "p": 0.701
+    },
+    {
+     "w": "consiguió",
+     "ini": 3.6,
+     "fin": 4.04,
+     "p": 0.99
+    },
+    {
+     "w": "muestras",
+     "ini": 4.04,
+     "fin": 4.44,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 4.44,
+     "fin": 4.56,
+     "p": 0.995
+    },
+    {
+     "w": "aquel",
+     "ini": 4.56,
+     "fin": 4.82,
+     "p": 0.987
+    },
+    {
+     "w": "cilindro.",
+     "ini": 4.82,
+     "fin": 5.36,
+     "p": 0.996
+    },
+    {
+     "w": "En",
+     "ini": 6.2,
+     "fin": 6.38,
+     "p": 0.989
+    },
+    {
+     "w": "él",
+     "ini": 6.38,
+     "fin": 6.52,
+     "p": 0.974
+    },
+    {
+     "w": "leyó",
+     "ini": 6.52,
+     "fin": 6.76,
+     "p": 0.672
+    },
+    {
+     "w": "el",
+     "ini": 6.76,
+     "fin": 6.86,
+     "p": 0.998
+    },
+    {
+     "w": "clima",
+     "ini": 6.86,
+     "fin": 7.16,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 7.16,
+     "fin": 7.28,
+     "p": 0.996
+    },
+    {
+     "w": "más",
+     "ini": 7.28,
+     "fin": 7.44,
+     "p": 0.987
+    },
+    {
+     "w": "de",
+     "ini": 7.44,
+     "fin": 7.6,
+     "p": 0.999
+    },
+    {
+     "w": "100",
+     "ini": 7.6,
+     "fin": 7.74,
+     "p": 0.79
+    },
+    {
+     "w": "mil",
+     "ini": 7.74,
+     "fin": 7.96,
+     "p": 0.397
+    },
+    {
+     "w": "años,",
+     "ini": 7.96,
+     "fin": 8.3,
+     "p": 0.997
+    },
+    {
+     "w": "capa",
+     "ini": 8.92,
+     "fin": 9.2,
+     "p": 0.933
+    },
+    {
+     "w": "a",
+     "ini": 9.2,
+     "fin": 9.3,
+     "p": 0.968
+    },
+    {
+     "w": "capa,",
+     "ini": 9.3,
+     "fin": 9.7,
+     "p": 0.997
+    },
+    {
+     "w": "como",
+     "ini": 10.06,
+     "fin": 10.24,
+     "p": 0.991
+    },
+    {
+     "w": "los",
+     "ini": 10.24,
+     "fin": 10.38,
+     "p": 0.985
+    },
+    {
+     "w": "anillos",
+     "ini": 10.38,
+     "fin": 10.74,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 10.74,
+     "fin": 10.92,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 10.92,
+     "fin": 11.02,
+     "p": 0.997
+    },
+    {
+     "w": "árbol.",
+     "ini": 11.02,
+     "fin": 11.36,
+     "p": 0.998
+    },
+    {
+     "w": "La",
+     "ini": 11.98,
+     "fin": 12.12,
+     "p": 0.955
+    },
+    {
+     "w": "ciencia",
+     "ini": 12.12,
+     "fin": 12.42,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 12.42,
+     "fin": 12.58,
+     "p": 0.977
+    },
+    {
+     "w": "servía",
+     "ini": 12.58,
+     "fin": 12.96,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 12.96,
+     "fin": 13.08,
+     "p": 0.998
+    },
+    {
+     "w": "buena",
+     "ini": 13.08,
+     "fin": 13.24,
+     "p": 0.995
+    },
+    {
+     "w": "imagen",
+     "ini": 13.24,
+     "fin": 13.6,
+     "p": 0.998
+    },
+    {
+     "w": "acabó",
+     "ini": 13.6,
+     "fin": 14.0,
+     "p": 0.93
+    },
+    {
+     "w": "cambiando",
+     "ini": 14.0,
+     "fin": 14.46,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 14.46,
+     "fin": 14.58,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 14.58,
+     "fin": 14.68,
+     "p": 0.999
+    },
+    {
+     "w": "sabemos",
+     "ini": 14.68,
+     "fin": 15.0,
+     "p": 0.999
+    },
+    {
+     "w": "del",
+     "ini": 15.0,
+     "fin": 15.2,
+     "p": 0.995
+    },
+    {
+     "w": "clima.",
+     "ini": 15.2,
+     "fin": 15.54,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09c",
+     "texto": "Un investigador danés, Willi Dansgaard, consiguió muestras de aquel cilindro. En él leyó el clima de más de cien mil años, capa a capa, como los anillos de un árbol.",
+     "ini": 0.0,
+     "fin": 11.36
+    },
+    {
+     "id": "C09d",
+     "texto": "La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima.",
+     "ini": 11.98,
+     "fin": 15.54
+    }
+   ],
+   "final_db": -91.0,
+   "pico_db": -10.9
+  },
+  {
+   "id": "c09_3",
+   "texto": "Pero la perforadora no se paró en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa. Tierra congelada. A casi nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.949,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.4,
+     "dur_s": 14.32,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.68,
+     "transcripcion": "pero la perforadora no separó en el hielo, siguió bajando y trajo unos tres metros y  medio de otra cosa, tierra congelada, a casi nadie le interesó, la cortaron en  trozos y la guardaron en frascos de cristal"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.949,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.46,
+     "dur_s": 14.32,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.686,
+     "transcripcion": "Pero la perforadora no separó en el hielo, siguió bajando y trajo unos tres metros y medio  de otra cosa, tierra congelada, a casi nadie le interesó.  La cortaron en trozos y la guardaron en frascos de cristal."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.92,
+     "dur_s": 14.72,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.68,
+     "transcripcion": "Pero la perforadora no separó en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa.  Tierra congelada. Acá si nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.872,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.73,
+     "dur_s": 14.4,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.635,
+     "transcripcion": "Pero la perforadora no separó en el hielo. Silló bajando y trajo unos tres metros y medio de otra cosa, tierra congelada.  Acá si nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 14.16,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.691,
+     "transcripcion": "Pero la perforadora no separó en el hielo. Siguió bajando y trajo unos tres metros y  medio de otra cosa, tierra congelada. Acá sin nadie le interesó. La cortaron en  trozos y la guardaron en frascos de cristal."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.51,
+     "dur_s": 12.96,
+     "vocales_s": 5.48,
+     "atasco": false,
+     "total": 2.639,
+     "transcripcion": "Pero la perforadora no separó en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa, tierra congelada.  Acá si nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.696
+    },
+    {
+     "w": "la",
+     "ini": 0.58,
+     "fin": 0.74,
+     "p": 0.962
+    },
+    {
+     "w": "perforadora",
+     "ini": 0.74,
+     "fin": 1.34,
+     "p": 0.994
+    },
+    {
+     "w": "no",
+     "ini": 1.34,
+     "fin": 1.6,
+     "p": 0.996
+    },
+    {
+     "w": "separó",
+     "ini": 1.6,
+     "fin": 2.06,
+     "p": 0.887
+    },
+    {
+     "w": "en",
+     "ini": 2.06,
+     "fin": 2.16,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 2.16,
+     "fin": 2.28,
+     "p": 0.999
+    },
+    {
+     "w": "hielo.",
+     "ini": 2.28,
+     "fin": 2.72,
+     "p": 0.996
+    },
+    {
+     "w": "Siguió",
+     "ini": 3.38,
+     "fin": 3.8,
+     "p": 0.867
+    },
+    {
+     "w": "bajando",
+     "ini": 3.8,
+     "fin": 4.28,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 4.28,
+     "fin": 4.72,
+     "p": 0.895
+    },
+    {
+     "w": "trajo",
+     "ini": 4.72,
+     "fin": 5.04,
+     "p": 0.993
+    },
+    {
+     "w": "unos",
+     "ini": 5.04,
+     "fin": 5.22,
+     "p": 0.996
+    },
+    {
+     "w": "tres",
+     "ini": 5.22,
+     "fin": 5.52,
+     "p": 0.745
+    },
+    {
+     "w": "metros",
+     "ini": 5.52,
+     "fin": 5.86,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 5.86,
+     "fin": 6.06,
+     "p": 0.998
+    },
+    {
+     "w": "medio",
+     "ini": 6.06,
+     "fin": 6.3,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 6.3,
+     "fin": 6.46,
+     "p": 0.998
+    },
+    {
+     "w": "otra",
+     "ini": 6.46,
+     "fin": 6.62,
+     "p": 0.999
+    },
+    {
+     "w": "cosa,",
+     "ini": 6.62,
+     "fin": 6.94,
+     "p": 0.996
+    },
+    {
+     "w": "tierra",
+     "ini": 7.44,
+     "fin": 7.74,
+     "p": 0.951
+    },
+    {
+     "w": "congelada.",
+     "ini": 7.74,
+     "fin": 8.38,
+     "p": 0.998
+    },
+    {
+     "w": "Acá",
+     "ini": 9.1,
+     "fin": 9.36,
+     "p": 0.933
+    },
+    {
+     "w": "sin",
+     "ini": 9.36,
+     "fin": 9.48,
+     "p": 0.541
+    },
+    {
+     "w": "nadie",
+     "ini": 9.48,
+     "fin": 9.78,
+     "p": 0.999
+    },
+    {
+     "w": "le",
+     "ini": 9.78,
+     "fin": 9.96,
+     "p": 0.982
+    },
+    {
+     "w": "interesó.",
+     "ini": 9.96,
+     "fin": 10.5,
+     "p": 0.984
+    },
+    {
+     "w": "La",
+     "ini": 11.12,
+     "fin": 11.24,
+     "p": 0.982
+    },
+    {
+     "w": "cortaron",
+     "ini": 11.24,
+     "fin": 11.72,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 11.72,
+     "fin": 11.86,
+     "p": 0.998
+    },
+    {
+     "w": "trozos",
+     "ini": 11.86,
+     "fin": 12.3,
+     "p": 0.985
+    },
+    {
+     "w": "y",
+     "ini": 12.3,
+     "fin": 12.48,
+     "p": 0.981
+    },
+    {
+     "w": "la",
+     "ini": 12.48,
+     "fin": 12.58,
+     "p": 0.991
+    },
+    {
+     "w": "guardaron",
+     "ini": 12.58,
+     "fin": 13.0,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 13.0,
+     "fin": 13.14,
+     "p": 0.985
+    },
+    {
+     "w": "frascos",
+     "ini": 13.14,
+     "fin": 13.54,
+     "p": 0.979
+    },
+    {
+     "w": "de",
+     "ini": 13.54,
+     "fin": 13.6,
+     "p": 0.999
+    },
+    {
+     "w": "cristal.",
+     "ini": 13.6,
+     "fin": 14.0,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09e",
+     "texto": "Pero la perforadora no se paró en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa. Tierra congelada.",
+     "ini": 0.0,
+     "fin": 8.38
+    },
+    {
+     "id": "C09f",
+     "texto": "A casi nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal.",
+     "ini": 9.48,
+     "fin": 14.0
+    }
+   ],
+   "final_db": -68.3,
+   "pico_db": -12.1
+  },
+  {
+   "id": "c09_4",
+   "texto": "Los frascos pasaron de un congelador a otro. De New Hampshire a Búfalo. De Búfalo a Copenhague. Y allí quedaron olvidados un cuarto de siglo. Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía: bajo el hielo.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.64,
+     "dur_s": 16.88,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.754,
+     "transcripcion": "Los frascos pasaron de un congelador a otro, de New Hampshire a Búfalo, de Búfalo a Copenhague,  y allí quedaron olvidados un cuarto de siglo, hasta que hubo que cambiar de sitio la colección,  y alguien abrió unas cajas donde ponía, bajo el hielo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.96,
+     "dur_s": 15.44,
+     "vocales_s": 5.31,
+     "atasco": false,
+     "total": 2.785,
+     "transcripcion": "Los frascos pasaron de un congelador a otro, de New Hampshire a Búfalo, de Búfalo a Copenhague,  y allí quedaron olvidados un cuarto de siglo, hasta que hubo que cambiar de sitio la colección  y alguien abrió unas cajas donde ponía, bajo el hielo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.955,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 98,
+     "expr_st": 3.14,
+     "dur_s": 15.76,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.758,
+     "transcripcion": "Los frascos pasaron de un congelador a otro, de New Hampshire a Búfaló, de Búfaló a Copenhague,  y allí quedaron olvidados un cuarto de siglo.  Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía, bajo el hielo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 16.0,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.748,
+     "transcripcion": "Los frascos pasaron de un congelador a otro, de New Gumshire a Búfalo, de Búfalo a Copenhague,  y allí quedaron olvidados un cuarto de siglo, hasta que hubo que cambiar de sitio la colección,  y alguien abrió unas cajas donde ponía, bajo el hielo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 3.22,
+     "dur_s": 16.08,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.81,
+     "transcripcion": "Los frascos pasaron de un congelador a otro, de New Hampshire a Búfalo, de Búfalo a Copenhague,  y allí quedaron olvidados un cuarto de siglo.  Hasta que hubo que cambiar de sitio la colección y alguien abrió unas cajas donde ponía, bajo el hielo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 3.34,
+     "dur_s": 16.72,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.755,
+     "transcripcion": "Los frascos pasaron de un congelador a otro, de New Gamshir a Búfaló, de Búfaló a Copenhague.  Y allí quedaron olvidados un cuarto de siglo.  Hasta que hubo que cambiar de sitio la colección y alguien abrió unas cajas donde ponía, bajo el hielo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.921
+    },
+    {
+     "w": "frascos",
+     "ini": 0.76,
+     "fin": 1.22,
+     "p": 0.96
+    },
+    {
+     "w": "pasaron",
+     "ini": 1.22,
+     "fin": 1.6,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 1.6,
+     "fin": 1.74,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 1.74,
+     "fin": 1.88,
+     "p": 0.984
+    },
+    {
+     "w": "congelador",
+     "ini": 1.88,
+     "fin": 2.38,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 2.38,
+     "fin": 2.54,
+     "p": 0.995
+    },
+    {
+     "w": "otro,",
+     "ini": 2.54,
+     "fin": 2.78,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 3.64,
+     "fin": 3.72,
+     "p": 0.958
+    },
+    {
+     "w": "New",
+     "ini": 3.72,
+     "fin": 3.94,
+     "p": 0.916
+    },
+    {
+     "w": "Hampshire",
+     "ini": 3.94,
+     "fin": 4.32,
+     "p": 0.983
+    },
+    {
+     "w": "a",
+     "ini": 4.32,
+     "fin": 4.52,
+     "p": 0.977
+    },
+    {
+     "w": "Búfalo,",
+     "ini": 4.52,
+     "fin": 4.84,
+     "p": 0.783
+    },
+    {
+     "w": "de",
+     "ini": 5.4,
+     "fin": 5.62,
+     "p": 0.993
+    },
+    {
+     "w": "Búfalo",
+     "ini": 5.62,
+     "fin": 6.0,
+     "p": 0.978
+    },
+    {
+     "w": "a",
+     "ini": 6.0,
+     "fin": 6.18,
+     "p": 0.979
+    },
+    {
+     "w": "Copenhague,",
+     "ini": 6.18,
+     "fin": 6.68,
+     "p": 0.959
+    },
+    {
+     "w": "y",
+     "ini": 7.34,
+     "fin": 7.38,
+     "p": 0.997
+    },
+    {
+     "w": "allí",
+     "ini": 7.38,
+     "fin": 7.56,
+     "p": 0.995
+    },
+    {
+     "w": "quedaron",
+     "ini": 7.56,
+     "fin": 7.94,
+     "p": 0.994
+    },
+    {
+     "w": "olvidados",
+     "ini": 7.94,
+     "fin": 8.46,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 8.46,
+     "fin": 8.7,
+     "p": 0.896
+    },
+    {
+     "w": "cuarto",
+     "ini": 8.7,
+     "fin": 8.96,
+     "p": 0.936
+    },
+    {
+     "w": "de",
+     "ini": 8.96,
+     "fin": 9.16,
+     "p": 0.988
+    },
+    {
+     "w": "siglo.",
+     "ini": 9.16,
+     "fin": 9.44,
+     "p": 0.987
+    },
+    {
+     "w": "Hasta",
+     "ini": 10.2,
+     "fin": 10.46,
+     "p": 0.958
+    },
+    {
+     "w": "que",
+     "ini": 10.46,
+     "fin": 10.62,
+     "p": 0.98
+    },
+    {
+     "w": "hubo",
+     "ini": 10.62,
+     "fin": 10.84,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 10.84,
+     "fin": 10.9,
+     "p": 0.999
+    },
+    {
+     "w": "cambiar",
+     "ini": 10.9,
+     "fin": 11.16,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 11.16,
+     "fin": 11.36,
+     "p": 0.999
+    },
+    {
+     "w": "sitio",
+     "ini": 11.36,
+     "fin": 11.58,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 11.58,
+     "fin": 11.72,
+     "p": 0.994
+    },
+    {
+     "w": "colección",
+     "ini": 11.72,
+     "fin": 12.24,
+     "p": 0.993
+    },
+    {
+     "w": "y",
+     "ini": 12.24,
+     "fin": 12.78,
+     "p": 0.477
+    },
+    {
+     "w": "alguien",
+     "ini": 12.78,
+     "fin": 13.0,
+     "p": 0.994
+    },
+    {
+     "w": "abrió",
+     "ini": 13.0,
+     "fin": 13.38,
+     "p": 0.995
+    },
+    {
+     "w": "unas",
+     "ini": 13.38,
+     "fin": 13.56,
+     "p": 0.991
+    },
+    {
+     "w": "cajas",
+     "ini": 13.56,
+     "fin": 13.94,
+     "p": 0.995
+    },
+    {
+     "w": "donde",
+     "ini": 13.94,
+     "fin": 14.1,
+     "p": 0.983
+    },
+    {
+     "w": "ponía,",
+     "ini": 14.1,
+     "fin": 14.56,
+     "p": 0.992
+    },
+    {
+     "w": "bajo",
+     "ini": 15.06,
+     "fin": 15.28,
+     "p": 0.982
+    },
+    {
+     "w": "el",
+     "ini": 15.28,
+     "fin": 15.44,
+     "p": 0.999
+    },
+    {
+     "w": "hielo.",
+     "ini": 15.44,
+     "fin": 15.78,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "C09g",
+     "texto": "Los frascos pasaron de un congelador a otro. De New Hampshire a Búfalo. De Búfalo a Copenhague. Y allí quedaron olvidados un cuarto de siglo.",
+     "ini": 0.0,
+     "fin": 9.44
+    },
+    {
+     "id": "C09h",
+     "texto": "Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía: bajo el hielo.",
+     "ini": 10.2,
+     "fin": 15.78
+    }
+   ],
+   "final_db": -74.3,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.9,
+  "duracion_s": 64.37,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.939,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.235,
+ "media_f0_hz": 97.5
+}

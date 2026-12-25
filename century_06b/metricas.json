@@ -1,0 +1,971 @@
+{
+ "guion": "century_06b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c06_5",
+   "texto": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954, y el plan de los misiles tomó forma en 1960, con la ciudad en obras.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.52,
+     "dur_s": 12.48,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.741,
+     "transcripcion": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el  hielo desde 1954 y el plan de los misiles tomó forma en 1960 con la ciudad en obras."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 12.32,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954  y el plan de los misiles tomó forma en 1960, con la ciudad en obras."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.39,
+     "dur_s": 12.08,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.728,
+     "transcripcion": "Aquí conviene ir despacio. El Ejército ya investigaba cómo vivir bajo el hielo desde 1954  y el plan de los misiles tomó forma en 1960, con la ciudad en obras."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.08,
+     "dur_s": 12.16,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954 y el plan de los misiles tomó forma en 1960 con la ciudad en obras."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 3.08,
+     "dur_s": 11.92,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954  y el plan de los misiles tomó forma en 1960 con la ciudad en obras."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.83,
+     "dur_s": 12.48,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.773,
+     "transcripcion": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954  y el plan de los misiles tomó forma en 1960 con la ciudad en obras."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Aquí",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.821
+    },
+    {
+     "w": "conviene",
+     "ini": 0.76,
+     "fin": 1.2,
+     "p": 0.988
+    },
+    {
+     "w": "ir",
+     "ini": 1.2,
+     "fin": 1.42,
+     "p": 0.987
+    },
+    {
+     "w": "despacio.",
+     "ini": 1.42,
+     "fin": 1.98,
+     "p": 0.988
+    },
+    {
+     "w": "El",
+     "ini": 2.84,
+     "fin": 2.96,
+     "p": 0.988
+    },
+    {
+     "w": "ejército",
+     "ini": 2.96,
+     "fin": 3.4,
+     "p": 0.801
+    },
+    {
+     "w": "ya",
+     "ini": 3.4,
+     "fin": 3.56,
+     "p": 0.991
+    },
+    {
+     "w": "investigaba",
+     "ini": 3.56,
+     "fin": 4.14,
+     "p": 0.996
+    },
+    {
+     "w": "cómo",
+     "ini": 4.14,
+     "fin": 4.4,
+     "p": 0.936
+    },
+    {
+     "w": "vivir",
+     "ini": 4.4,
+     "fin": 4.62,
+     "p": 0.998
+    },
+    {
+     "w": "bajo",
+     "ini": 4.62,
+     "fin": 4.9,
+     "p": 0.993
+    },
+    {
+     "w": "el",
+     "ini": 4.9,
+     "fin": 5.06,
+     "p": 0.999
+    },
+    {
+     "w": "hielo",
+     "ini": 5.06,
+     "fin": 5.36,
+     "p": 0.994
+    },
+    {
+     "w": "desde",
+     "ini": 5.36,
+     "fin": 5.52,
+     "p": 0.986
+    },
+    {
+     "w": "1954",
+     "ini": 5.52,
+     "fin": 6.68,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 7.3,
+     "fin": 7.82,
+     "p": 0.446
+    },
+    {
+     "w": "el",
+     "ini": 7.82,
+     "fin": 7.94,
+     "p": 0.998
+    },
+    {
+     "w": "plan",
+     "ini": 7.94,
+     "fin": 8.1,
+     "p": 0.674
+    },
+    {
+     "w": "de",
+     "ini": 8.1,
+     "fin": 8.22,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 8.22,
+     "fin": 8.32,
+     "p": 0.989
+    },
+    {
+     "w": "misiles",
+     "ini": 8.32,
+     "fin": 8.7,
+     "p": 0.992
+    },
+    {
+     "w": "tomó",
+     "ini": 8.7,
+     "fin": 9.06,
+     "p": 0.994
+    },
+    {
+     "w": "forma",
+     "ini": 9.06,
+     "fin": 9.36,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 9.36,
+     "fin": 9.5,
+     "p": 0.999
+    },
+    {
+     "w": "1960,",
+     "ini": 9.5,
+     "fin": 10.32,
+     "p": 0.997
+    },
+    {
+     "w": "con",
+     "ini": 10.96,
+     "fin": 11.14,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 11.14,
+     "fin": 11.28,
+     "p": 0.98
+    },
+    {
+     "w": "ciudad",
+     "ini": 11.28,
+     "fin": 11.5,
+     "p": 0.945
+    },
+    {
+     "w": "en",
+     "ini": 11.5,
+     "fin": 11.7,
+     "p": 0.992
+    },
+    {
+     "w": "obras.",
+     "ini": 11.7,
+     "fin": 11.9,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06h",
+     "texto": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954, y el plan de los misiles tomó forma en 1960, con la ciudad en obras.",
+     "ini": 0.0,
+     "fin": 11.9
+    }
+   ],
+   "final_db": -99.1,
+   "pico_db": -12.5
+  },
+  {
+   "id": "c06_6",
+   "texto": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir. ¿Lo sabía Dinamarca? Conocía el campamento y el reactor. Del plan de los seiscientos misiles, los historiadores no han encontrado que Washington llegara a hablarle.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.979,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.45,
+     "dur_s": 18.0,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.813,
+     "transcripcion": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir.  ¿Lo sabía Dinamarca? Conocía el campamento y el reactor.  Del plan de los 600 misiles, los historiadores no han encontrado que Washington llegara a hablarle."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 17.68,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.751,
+     "transcripcion": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir.  ¿Lo sabía Dinamarca? Conocía el campamento y el rector.  Del plan de los 600 misiles, los historiadores no han encontrado que Washington llegara a hablarle."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.02,
+     "dur_s": 17.12,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.751,
+     "transcripcion": "Así que la ciudad no era un decorado.  La ciencia era real.  Lo que no se contaba era para qué más podía servir.  ¿Lo sabía Dinamarca?  Conocía el campamento y el rector.  Del plan de los 600 misiles,  los historiadores no han encontrado que Washington llegara a hablarle."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.958,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 93,
+     "expr_st": 3.05,
+     "dur_s": 17.36,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.754,
+     "transcripcion": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir.  ¿Lo sabía Dinamarca? Conocía el campamento y el rector.  Del plan de los 600 misiles, los historiadores no han encontrado que Washington llegara a hablarle."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.979,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.05,
+     "dur_s": 17.52,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.774,
+     "transcripcion": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir.  Lo sabía Dinamarca, conocía el campamento y el reactor.  Del plan de los 600 misiles, los historiadores no han encontrado que Washington llegara a hablarle."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.958,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.46,
+     "dur_s": 16.72,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.695,
+     "transcripcion": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir.  Lo sabía Dinamarca. Conocía el campamento y el rector.  Del plan de los 600 misiles, los historiadores no han encontrado que Washington llegara a hablarle."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Así",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.895
+    },
+    {
+     "w": "que",
+     "ini": 0.86,
+     "fin": 1.02,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 1.02,
+     "fin": 1.14,
+     "p": 0.924
+    },
+    {
+     "w": "ciudad",
+     "ini": 1.14,
+     "fin": 1.36,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 1.36,
+     "fin": 1.82,
+     "p": 0.994
+    },
+    {
+     "w": "era",
+     "ini": 1.82,
+     "fin": 2.02,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 2.02,
+     "fin": 2.2,
+     "p": 0.993
+    },
+    {
+     "w": "decorado.",
+     "ini": 2.2,
+     "fin": 2.68,
+     "p": 0.995
+    },
+    {
+     "w": "La",
+     "ini": 3.32,
+     "fin": 3.44,
+     "p": 0.99
+    },
+    {
+     "w": "ciencia",
+     "ini": 3.44,
+     "fin": 3.78,
+     "p": 0.986
+    },
+    {
+     "w": "era",
+     "ini": 3.78,
+     "fin": 4.02,
+     "p": 0.997
+    },
+    {
+     "w": "real.",
+     "ini": 4.02,
+     "fin": 4.32,
+     "p": 0.991
+    },
+    {
+     "w": "Lo",
+     "ini": 5.14,
+     "fin": 5.26,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 5.26,
+     "fin": 5.38,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 5.38,
+     "fin": 5.5,
+     "p": 0.998
+    },
+    {
+     "w": "se",
+     "ini": 5.5,
+     "fin": 5.66,
+     "p": 0.994
+    },
+    {
+     "w": "contaba",
+     "ini": 5.66,
+     "fin": 6.1,
+     "p": 0.993
+    },
+    {
+     "w": "era",
+     "ini": 6.1,
+     "fin": 6.3,
+     "p": 0.976
+    },
+    {
+     "w": "para",
+     "ini": 6.3,
+     "fin": 6.5,
+     "p": 0.975
+    },
+    {
+     "w": "qué",
+     "ini": 6.5,
+     "fin": 6.68,
+     "p": 0.812
+    },
+    {
+     "w": "más",
+     "ini": 6.68,
+     "fin": 6.96,
+     "p": 0.994
+    },
+    {
+     "w": "podía",
+     "ini": 6.96,
+     "fin": 7.32,
+     "p": 0.972
+    },
+    {
+     "w": "servir.",
+     "ini": 7.32,
+     "fin": 7.7,
+     "p": 1.0
+    },
+    {
+     "w": "¿Lo",
+     "ini": 8.42,
+     "fin": 8.6,
+     "p": 0.899
+    },
+    {
+     "w": "sabía",
+     "ini": 8.6,
+     "fin": 8.92,
+     "p": 0.992
+    },
+    {
+     "w": "Dinamarca?",
+     "ini": 8.92,
+     "fin": 9.44,
+     "p": 0.963
+    },
+    {
+     "w": "Conocía",
+     "ini": 10.1,
+     "fin": 10.62,
+     "p": 0.835
+    },
+    {
+     "w": "el",
+     "ini": 10.62,
+     "fin": 10.72,
+     "p": 0.99
+    },
+    {
+     "w": "campamento",
+     "ini": 10.72,
+     "fin": 11.3,
+     "p": 0.983
+    },
+    {
+     "w": "y",
+     "ini": 11.3,
+     "fin": 11.44,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 11.44,
+     "fin": 11.58,
+     "p": 0.998
+    },
+    {
+     "w": "reactor.",
+     "ini": 11.58,
+     "fin": 11.86,
+     "p": 0.641
+    },
+    {
+     "w": "Del",
+     "ini": 12.82,
+     "fin": 12.92,
+     "p": 0.977
+    },
+    {
+     "w": "plan",
+     "ini": 12.92,
+     "fin": 13.18,
+     "p": 0.956
+    },
+    {
+     "w": "de",
+     "ini": 13.18,
+     "fin": 13.32,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 13.32,
+     "fin": 13.44,
+     "p": 0.995
+    },
+    {
+     "w": "600",
+     "ini": 13.44,
+     "fin": 13.68,
+     "p": 0.84
+    },
+    {
+     "w": "misiles,",
+     "ini": 13.68,
+     "fin": 14.3,
+     "p": 0.992
+    },
+    {
+     "w": "los",
+     "ini": 14.94,
+     "fin": 15.02,
+     "p": 0.987
+    },
+    {
+     "w": "historiadores",
+     "ini": 15.02,
+     "fin": 15.56,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 15.56,
+     "fin": 15.86,
+     "p": 0.997
+    },
+    {
+     "w": "han",
+     "ini": 15.86,
+     "fin": 15.96,
+     "p": 0.998
+    },
+    {
+     "w": "encontrado",
+     "ini": 15.96,
+     "fin": 16.44,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 16.44,
+     "fin": 16.6,
+     "p": 0.911
+    },
+    {
+     "w": "Washington",
+     "ini": 16.6,
+     "fin": 16.96,
+     "p": 0.991
+    },
+    {
+     "w": "llegara",
+     "ini": 16.96,
+     "fin": 17.44,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 17.44,
+     "fin": 17.54,
+     "p": 0.982
+    },
+    {
+     "w": "hablarle.",
+     "ini": 17.54,
+     "fin": 17.92,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06i",
+     "texto": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir.",
+     "ini": 0.0,
+     "fin": 7.7
+    },
+    {
+     "id": "C06j",
+     "texto": "¿Lo sabía Dinamarca? Conocía el campamento y el reactor. Del plan de los seiscientos misiles, los historiadores no han encontrado que Washington llegara a hablarle.",
+     "ini": 8.42,
+     "fin": 17.92
+    }
+   ],
+   "final_db": -31.1,
+   "pico_db": -12.6
+  },
+  {
+   "id": "c06_7",
+   "texto": "En esos túneles nunca se instaló un solo misil. Y la razón no fue solo política. Una parte de la respuesta llevaba años acercándose desde las paredes.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.3,
+     "dur_s": 10.16,
+     "vocales_s": 5.31,
+     "atasco": false,
+     "total": 2.72,
+     "transcripcion": "En esos túneles nunca se instaló un solo misil, y la razón no fue solo política.  Una parte de la respuesta llevaba años acercándose desde las paredes."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 2.95,
+     "dur_s": 10.4,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.783,
+     "transcripcion": "En esos túneles nunca se instaló un solo misil. Y la razón no fue solo política.  Una parte de la respuesta llevaba años acercándose desde las paredes."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.65,
+     "dur_s": 10.08,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.755,
+     "transcripcion": "En esos túneles nunca se instaló un solo misil, y la razón no fue solo política.  Una parte de la respuesta llevaba años acercándose desde las paredes."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 3.45,
+     "dur_s": 9.92,
+     "vocales_s": 5.44,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "En esos túneles nunca se instaló un solo misil. Y la razón no fue solo política.  Una parte de la respuesta llevaba años acercándose desde las paredes."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 3.05,
+     "dur_s": 10.16,
+     "vocales_s": 5.31,
+     "atasco": false,
+     "total": 2.795,
+     "transcripcion": "En esos túneles nunca se instaló un solo misil, y la razón no fue solo política.  Una parte de la respuesta llevaba años acercándose desde las paredes."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.03,
+     "dur_s": 10.24,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.793,
+     "transcripcion": "En esos túneles nunca se instaló un solo misil y la razón no fue solo política.  Una parte de la respuesta llevaba años acercándose desde las paredes."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.842
+    },
+    {
+     "w": "esos",
+     "ini": 0.56,
+     "fin": 0.72,
+     "p": 0.988
+    },
+    {
+     "w": "túneles",
+     "ini": 0.72,
+     "fin": 1.26,
+     "p": 0.99
+    },
+    {
+     "w": "nunca",
+     "ini": 1.26,
+     "fin": 1.5,
+     "p": 0.845
+    },
+    {
+     "w": "se",
+     "ini": 1.5,
+     "fin": 1.78,
+     "p": 1.0
+    },
+    {
+     "w": "instaló",
+     "ini": 1.78,
+     "fin": 2.22,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 2.22,
+     "fin": 2.34,
+     "p": 0.996
+    },
+    {
+     "w": "solo",
+     "ini": 2.34,
+     "fin": 2.58,
+     "p": 0.909
+    },
+    {
+     "w": "misil.",
+     "ini": 2.58,
+     "fin": 3.04,
+     "p": 0.978
+    },
+    {
+     "w": "Y",
+     "ini": 3.7,
+     "fin": 3.88,
+     "p": 0.977
+    },
+    {
+     "w": "la",
+     "ini": 3.88,
+     "fin": 3.98,
+     "p": 0.997
+    },
+    {
+     "w": "razón",
+     "ini": 3.98,
+     "fin": 4.26,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 4.26,
+     "fin": 4.48,
+     "p": 0.996
+    },
+    {
+     "w": "fue",
+     "ini": 4.48,
+     "fin": 4.64,
+     "p": 0.998
+    },
+    {
+     "w": "solo",
+     "ini": 4.64,
+     "fin": 4.84,
+     "p": 0.571
+    },
+    {
+     "w": "política.",
+     "ini": 4.84,
+     "fin": 5.26,
+     "p": 0.998
+    },
+    {
+     "w": "Una",
+     "ini": 6.06,
+     "fin": 6.22,
+     "p": 0.99
+    },
+    {
+     "w": "parte",
+     "ini": 6.22,
+     "fin": 6.48,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 6.48,
+     "fin": 6.64,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 6.64,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "respuesta",
+     "ini": 6.74,
+     "fin": 7.1,
+     "p": 0.998
+    },
+    {
+     "w": "llevaba",
+     "ini": 7.1,
+     "fin": 7.62,
+     "p": 0.996
+    },
+    {
+     "w": "años",
+     "ini": 7.62,
+     "fin": 7.96,
+     "p": 0.973
+    },
+    {
+     "w": "acercándose",
+     "ini": 7.96,
+     "fin": 8.68,
+     "p": 0.995
+    },
+    {
+     "w": "desde",
+     "ini": 8.68,
+     "fin": 8.84,
+     "p": 0.983
+    },
+    {
+     "w": "las",
+     "ini": 8.84,
+     "fin": 9.06,
+     "p": 0.988
+    },
+    {
+     "w": "paredes.",
+     "ini": 9.06,
+     "fin": 9.52,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06k",
+     "texto": "En esos túneles nunca se instaló un solo misil. Y la razón no fue solo política.",
+     "ini": 0.0,
+     "fin": 5.26
+    },
+    {
+     "id": "C06l",
+     "texto": "Una parte de la respuesta llevaba años acercándose desde las paredes.",
+     "ini": 6.06,
+     "fin": 9.52
+    }
+   ],
+   "final_db": -67.2,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 40.72,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.993,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.327,
+ "media_f0_hz": 101.0
+}

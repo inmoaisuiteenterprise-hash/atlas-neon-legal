@@ -1,0 +1,303 @@
+{
+ "guion": "century_07c.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c07_9",
+   "texto": "Debajo de una de las fotos escribió: donde antes un hombre podía caminar erguido, ahora solo queda sitio para arrastrarse. Después cayó la nieve de más de cincuenta inviernos.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.931,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.78,
+     "dur_s": 11.68,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.701,
+     "transcripcion": "debajo de una de las fotos escribió donde antes un hombre podía caminar  erguido ahora sólo queda sitio para arrastrarse después cayó la nieve de  más de 50 inviernos"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.931,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.79,
+     "dur_s": 10.88,
+     "vocales_s": 5.33,
+     "atasco": false,
+     "total": 2.701,
+     "transcripcion": "Debajo de una de las fotos escribió, donde antes un hombre podía caminar erguido,  ahora sólo queda sitio para arrastrarse.  Después cayó la nieve de más de 50 inviernos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.931,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 97,
+     "expr_st": 2.65,
+     "dur_s": 10.48,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.687,
+     "transcripcion": "debajo de una de las fotos escribió, donde antes un hombre podía caminar erguido, ahora  sólo queda sitio para arrastrarse, después cayó la nieve de más de 50 inviernos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 3.61,
+     "dur_s": 11.12,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.782,
+     "transcripcion": "debajo de una de las fotos escribió donde antes un hombre podía caminar  erguido ahora sólo queda sitio para arrastrarse después cayó la nieve de  más de 50 inviernos"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.931,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 93,
+     "expr_st": 2.8,
+     "dur_s": 10.72,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 2.703,
+     "transcripcion": "Debajo de una de las fotos escribió, donde antes un hombre podía caminar erguido,  ahora sólo queda sitio para arrastrarse.  Después cayó la nieve de más de 50 inviernos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.966,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 11.52,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.718,
+     "transcripcion": "debajo de una de las fotos escribió donde antes un hombre podía caminar erguido ahora solo queda  sitio para arrastrarse después cayó la nieve de más de 50 inviernos"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "debajo",
+     "ini": 0.0,
+     "fin": 1.02,
+     "p": 0.718
+    },
+    {
+     "w": "de",
+     "ini": 1.02,
+     "fin": 1.18,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 1.18,
+     "fin": 1.36,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 1.36,
+     "fin": 1.5,
+     "p": 0.997
+    },
+    {
+     "w": "las",
+     "ini": 1.5,
+     "fin": 1.64,
+     "p": 0.998
+    },
+    {
+     "w": "fotos",
+     "ini": 1.64,
+     "fin": 1.9,
+     "p": 0.999
+    },
+    {
+     "w": "escribió",
+     "ini": 1.9,
+     "fin": 2.56,
+     "p": 0.96
+    },
+    {
+     "w": "donde",
+     "ini": 2.56,
+     "fin": 3.46,
+     "p": 0.58
+    },
+    {
+     "w": "antes",
+     "ini": 3.46,
+     "fin": 3.8,
+     "p": 0.977
+    },
+    {
+     "w": "un",
+     "ini": 3.8,
+     "fin": 3.98,
+     "p": 0.934
+    },
+    {
+     "w": "hombre",
+     "ini": 3.98,
+     "fin": 4.18,
+     "p": 0.967
+    },
+    {
+     "w": "podía",
+     "ini": 4.18,
+     "fin": 4.54,
+     "p": 0.921
+    },
+    {
+     "w": "caminar",
+     "ini": 4.54,
+     "fin": 4.94,
+     "p": 0.988
+    },
+    {
+     "w": "erguido",
+     "ini": 4.94,
+     "fin": 5.38,
+     "p": 0.947
+    },
+    {
+     "w": "ahora",
+     "ini": 5.38,
+     "fin": 6.0,
+     "p": 0.902
+    },
+    {
+     "w": "sólo",
+     "ini": 6.0,
+     "fin": 6.28,
+     "p": 0.678
+    },
+    {
+     "w": "queda",
+     "ini": 6.28,
+     "fin": 6.54,
+     "p": 0.987
+    },
+    {
+     "w": "sitio",
+     "ini": 6.54,
+     "fin": 6.86,
+     "p": 0.986
+    },
+    {
+     "w": "para",
+     "ini": 6.86,
+     "fin": 7.12,
+     "p": 0.999
+    },
+    {
+     "w": "arrastrarse",
+     "ini": 7.12,
+     "fin": 7.78,
+     "p": 0.991
+    },
+    {
+     "w": "después",
+     "ini": 7.78,
+     "fin": 8.62,
+     "p": 0.942
+    },
+    {
+     "w": "cayó",
+     "ini": 8.62,
+     "fin": 9.0,
+     "p": 0.986
+    },
+    {
+     "w": "la",
+     "ini": 9.0,
+     "fin": 9.12,
+     "p": 0.996
+    },
+    {
+     "w": "nieve",
+     "ini": 9.12,
+     "fin": 9.38,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 9.38,
+     "fin": 9.52,
+     "p": 0.994
+    },
+    {
+     "w": "más",
+     "ini": 9.52,
+     "fin": 9.68,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 9.68,
+     "fin": 9.88,
+     "p": 0.998
+    },
+    {
+     "w": "50",
+     "ini": 9.88,
+     "fin": 10.16,
+     "p": 0.914
+    },
+    {
+     "w": "inviernos",
+     "ini": 10.16,
+     "fin": 10.78,
+     "p": 0.773
+    }
+   ],
+   "frases": [
+    {
+     "id": "C07p",
+     "texto": "Debajo de una de las fotos escribió: donde antes un hombre podía caminar erguido, ahora solo queda sitio para arrastrarse.",
+     "ini": 0.0,
+     "fin": 7.78
+    },
+    {
+     "id": "C07q",
+     "texto": "Después cayó la nieve de más de cincuenta inviernos.",
+     "ini": 7.78,
+     "fin": 10.78
+    }
+   ],
+   "final_db": -99.3,
+   "pico_db": -13.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 11.01,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.931,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.61,
+ "media_f0_hz": 94.0
+}

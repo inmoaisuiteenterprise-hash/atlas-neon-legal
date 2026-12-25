@@ -1,0 +1,598 @@
+{
+ "guion": "century_01a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c01_1",
+   "texto": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear. Estaba dentro del hielo. Y no era un secreto. El ejército que la construyó la enseñó en televisión. Lo que no se enseñó fue un párrafo.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.46,
+     "dur_s": 14.08,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear. Estaba dentro del hielo y no era un secreto.  El ejército que la construyó la enseñó en televisión. Lo que no se enseñó fue un párrafo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 96,
+     "expr_st": 2.95,
+     "dur_s": 13.76,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.784,
+     "transcripcion": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear, estaba dentro del hielo y no era un secreto.  El ejército que la construyó la enseñó en televisión. Lo que no se enseñó fue un párrafo."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.88,
+     "dur_s": 14.08,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.777,
+     "transcripcion": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear.  Estaba dentro del hielo y no era un secreto.  El ejército que la construyó la enseñó en televisión.  Lo que no se enseñó fue un párrafo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.98,
+     "dur_s": 13.12,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.787,
+     "transcripcion": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear.  Estaba dentro del hielo y no era un secreto.  El ejército que la construyó la enseñó en televisión.  Lo que no se enseñó fue un párrafo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.914,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.12,
+     "dur_s": 13.28,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.716,
+     "transcripcion": "Esta ciudad tenía biblioteca, capilla y un rector nuclear.  Estaba dentro del hielo y no era un secreto.  El ejército que la construyó la enseñó en televisión.  Lo que nos enseñó fue un párrafo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 99,
+     "expr_st": 2.91,
+     "dur_s": 13.04,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.752,
+     "transcripcion": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear.  Estaba dentro del hielo y no era un secreto.  El ejército que la construyó le enseñó en televisión.  Lo que no se enseñó fue un párrafo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Esta",
+     "ini": 0.0,
+     "fin": 0.96,
+     "p": 0.873
+    },
+    {
+     "w": "ciudad",
+     "ini": 0.96,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "tenía",
+     "ini": 1.26,
+     "fin": 1.64,
+     "p": 0.964
+    },
+    {
+     "w": "biblioteca,",
+     "ini": 1.64,
+     "fin": 2.32,
+     "p": 0.994
+    },
+    {
+     "w": "capilla",
+     "ini": 2.64,
+     "fin": 3.14,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 3.14,
+     "fin": 3.3,
+     "p": 0.978
+    },
+    {
+     "w": "un",
+     "ini": 3.3,
+     "fin": 3.4,
+     "p": 0.988
+    },
+    {
+     "w": "reactor",
+     "ini": 3.4,
+     "fin": 3.66,
+     "p": 0.778
+    },
+    {
+     "w": "nuclear.",
+     "ini": 3.66,
+     "fin": 4.16,
+     "p": 0.995
+    },
+    {
+     "w": "Estaba",
+     "ini": 4.86,
+     "fin": 5.3,
+     "p": 0.976
+    },
+    {
+     "w": "dentro",
+     "ini": 5.3,
+     "fin": 5.58,
+     "p": 0.983
+    },
+    {
+     "w": "del",
+     "ini": 5.58,
+     "fin": 5.82,
+     "p": 0.985
+    },
+    {
+     "w": "hielo",
+     "ini": 5.82,
+     "fin": 6.3,
+     "p": 0.993
+    },
+    {
+     "w": "y",
+     "ini": 6.3,
+     "fin": 6.98,
+     "p": 0.37
+    },
+    {
+     "w": "no",
+     "ini": 6.98,
+     "fin": 7.14,
+     "p": 0.998
+    },
+    {
+     "w": "era",
+     "ini": 7.14,
+     "fin": 7.26,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 7.26,
+     "fin": 7.38,
+     "p": 0.995
+    },
+    {
+     "w": "secreto.",
+     "ini": 7.38,
+     "fin": 7.94,
+     "p": 0.999
+    },
+    {
+     "w": "El",
+     "ini": 8.48,
+     "fin": 8.74,
+     "p": 0.985
+    },
+    {
+     "w": "ejército",
+     "ini": 8.74,
+     "fin": 9.2,
+     "p": 0.936
+    },
+    {
+     "w": "que",
+     "ini": 9.2,
+     "fin": 9.36,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 9.36,
+     "fin": 9.46,
+     "p": 0.994
+    },
+    {
+     "w": "construyó",
+     "ini": 9.46,
+     "fin": 10.02,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 10.02,
+     "fin": 10.1,
+     "p": 0.81
+    },
+    {
+     "w": "enseñó",
+     "ini": 10.1,
+     "fin": 10.5,
+     "p": 0.989
+    },
+    {
+     "w": "en",
+     "ini": 10.5,
+     "fin": 10.58,
+     "p": 0.999
+    },
+    {
+     "w": "televisión.",
+     "ini": 10.58,
+     "fin": 11.2,
+     "p": 0.961
+    },
+    {
+     "w": "Lo",
+     "ini": 11.96,
+     "fin": 12.18,
+     "p": 0.984
+    },
+    {
+     "w": "que",
+     "ini": 12.18,
+     "fin": 12.3,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 12.3,
+     "fin": 12.46,
+     "p": 0.488
+    },
+    {
+     "w": "se",
+     "ini": 12.46,
+     "fin": 12.58,
+     "p": 0.982
+    },
+    {
+     "w": "enseñó",
+     "ini": 12.58,
+     "fin": 13.0,
+     "p": 0.977
+    },
+    {
+     "w": "fue",
+     "ini": 13.0,
+     "fin": 13.16,
+     "p": 0.986
+    },
+    {
+     "w": "un",
+     "ini": 13.16,
+     "fin": 13.3,
+     "p": 0.998
+    },
+    {
+     "w": "párrafo.",
+     "ini": 13.3,
+     "fin": 13.76,
+     "p": 0.975
+    }
+   ],
+   "frases": [
+    {
+     "id": "C01a",
+     "texto": "Esta ciudad tenía biblioteca, capilla y un reactor nuclear. Estaba dentro del hielo.",
+     "ini": 0.0,
+     "fin": 6.3
+    },
+    {
+     "id": "C01b",
+     "texto": "Y no era un secreto. El ejército que la construyó la enseñó en televisión.",
+     "ini": 6.3,
+     "fin": 11.2
+    },
+    {
+     "id": "C01c",
+     "texto": "Lo que no se enseñó fue un párrafo.",
+     "ini": 11.96,
+     "fin": 13.76
+    }
+   ],
+   "final_db": -77.2,
+   "pico_db": -11.3
+  },
+  {
+   "id": "c01_2",
+   "texto": "Lo había escrito un periodista. Alguien en Copenhague recomendó quitarlo. Y desapareció antes de llegar al quiosco. Para entender qué decía, hay que bajar.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.22,
+     "dur_s": 10.32,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "Lo había escrito un periodista, alguien en Copenhague recomendó quitarlo y desapareció  antes de llegar al kiosco para entender qué decía hay que bajar."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 102,
+     "expr_st": 2.99,
+     "dur_s": 10.32,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.747,
+     "transcripcion": "Lo había escrito un periodista. Alguien en Copenhague recomendó quitarlo y desapareció  antes de llegar al kiosco. Para entender qué decía, hay que bajar."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 2.91,
+     "dur_s": 10.4,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.739,
+     "transcripcion": "Lo había escrito un periodista.  Alguien en Copenhague recomendó quitarlo  y desapareció antes de llegar al kiosco.  Para entender qué decía, hay que bajar."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.86,
+     "dur_s": 11.52,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.692,
+     "transcripcion": "Lo había escrito un periodista, alguien en Copenhague recomendó quitarlo y desapareció  antes de llegar al kiosco, para entender que decía, hay que bajar."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 2.3,
+     "dur_s": 11.12,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.677,
+     "transcripcion": "Lo había escrito un periodista, alguien en Copenhague recomendó quitarlo y desapareció  antes de llegar al kiosco, para entender qué decía, hay que bajar."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 110,
+     "expr_st": 3.26,
+     "dur_s": 11.12,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.774,
+     "transcripcion": "Lo había escrito un periodista.  Alguien en Copenhague recomendó quitarlo  y desapareció antes de llegar al kiosco.  Para entender qué decía, hay que bajar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.789
+    },
+    {
+     "w": "había",
+     "ini": 0.58,
+     "fin": 0.78,
+     "p": 0.997
+    },
+    {
+     "w": "escrito",
+     "ini": 0.78,
+     "fin": 1.16,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 1.16,
+     "fin": 1.38,
+     "p": 0.993
+    },
+    {
+     "w": "periodista.",
+     "ini": 1.38,
+     "fin": 1.96,
+     "p": 0.994
+    },
+    {
+     "w": "Alguien",
+     "ini": 2.62,
+     "fin": 2.92,
+     "p": 0.989
+    },
+    {
+     "w": "en",
+     "ini": 2.92,
+     "fin": 3.04,
+     "p": 0.968
+    },
+    {
+     "w": "Copenhague",
+     "ini": 3.04,
+     "fin": 3.56,
+     "p": 0.926
+    },
+    {
+     "w": "recomendó",
+     "ini": 3.56,
+     "fin": 4.42,
+     "p": 0.835
+    },
+    {
+     "w": "quitarlo",
+     "ini": 4.42,
+     "fin": 4.9,
+     "p": 0.99
+    },
+    {
+     "w": "y",
+     "ini": 4.9,
+     "fin": 5.78,
+     "p": 0.532
+    },
+    {
+     "w": "desapareció",
+     "ini": 5.78,
+     "fin": 6.42,
+     "p": 0.995
+    },
+    {
+     "w": "antes",
+     "ini": 6.42,
+     "fin": 6.64,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 6.64,
+     "fin": 6.82,
+     "p": 0.998
+    },
+    {
+     "w": "llegar",
+     "ini": 6.82,
+     "fin": 7.04,
+     "p": 0.997
+    },
+    {
+     "w": "al",
+     "ini": 7.04,
+     "fin": 7.24,
+     "p": 0.993
+    },
+    {
+     "w": "kiosco.",
+     "ini": 7.24,
+     "fin": 7.68,
+     "p": 0.846
+    },
+    {
+     "w": "Para",
+     "ini": 8.64,
+     "fin": 9.16,
+     "p": 0.865
+    },
+    {
+     "w": "entender",
+     "ini": 9.16,
+     "fin": 9.46,
+     "p": 0.998
+    },
+    {
+     "w": "qué",
+     "ini": 9.46,
+     "fin": 9.7,
+     "p": 0.751
+    },
+    {
+     "w": "decía,",
+     "ini": 9.7,
+     "fin": 10.08,
+     "p": 0.997
+    },
+    {
+     "w": "hay",
+     "ini": 10.48,
+     "fin": 10.58,
+     "p": 0.968
+    },
+    {
+     "w": "que",
+     "ini": 10.58,
+     "fin": 10.68,
+     "p": 0.996
+    },
+    {
+     "w": "bajar.",
+     "ini": 10.68,
+     "fin": 11.06,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "C01d",
+     "texto": "Lo había escrito un periodista. Alguien en Copenhague recomendó quitarlo. Y desapareció antes de llegar al quiosco.",
+     "ini": 0.0,
+     "fin": 7.24
+    },
+    {
+     "id": "C01e",
+     "texto": "Para entender qué decía, hay que bajar.",
+     "ini": 8.64,
+     "fin": 11.06
+    }
+   ],
+   "final_db": -35.4,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 25.27,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.979,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 3.36,
+ "media_f0_hz": 106.5
+}

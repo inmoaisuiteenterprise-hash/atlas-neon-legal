@@ -1,0 +1,1284 @@
+{
+ "guion": "century_06a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "c06_1",
+   "texto": "Para entenderlo, piensa en el juego de los tres vasos y la bola. Si alguien los mueve bastante rápido, no sabes dónde está. Ahora cambia los vasos por túneles. Y la bola, por un misil nuclear.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 103,
+     "expr_st": 3.09,
+     "dur_s": 13.04,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.799,
+     "transcripcion": "Para entenderlo, piensa en el juego de los tres vasos y la bola.  Si alguien los mueve bastante rápido, no sabes dónde está.  Ahora cambia los vasos por túneles y la bola por un misil nuclear."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 2.7,
+     "dur_s": 13.68,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.76,
+     "transcripcion": "Para entenderlo, piensa en el juego de los tres vasos y la bola.  Si alguien los mueve bastante rápido, no sabes dónde está.  Ahora cambia los vasos por túneles y la bola por un misil nuclear."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.88,
+     "dur_s": 13.12,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.778,
+     "transcripcion": "Para entenderlo, piensa en el juego de los tres vasos y la bola.  Si alguien los mueve bastante rápido, no sabes dónde está.  Ahora cambia los vasos por túneles.  Y la bola, por un misil nuclear."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.29,
+     "dur_s": 13.6,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.72,
+     "transcripcion": "Para entenderlo, piensa en el juego de los tres vasos y la bola.  Si alguien los mueve bastante rápido, no sabes dónde está.  Ahora cambia los vasos por túneles y la bola por un misil nuclear."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.7,
+     "dur_s": 12.32,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.76,
+     "transcripcion": "Para entenderlo, piensa en el juego de los tres vasos y la bola.  Si alguien los mueve bastante rápido, no sabes dónde está.  Ahora cambia los vasos por túneles y la bola por un misil nuclear."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.99,
+     "dur_s": 12.24,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "Para entenderlo, piensa en el juego de los tres vasos y la bola.  Si alguien los mueve bastante rápido, no sabes dónde está.  Ahora cambia los vasos por túneles y la bola por un misil nuclear."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Para",
+     "ini": 0.0,
+     "fin": 0.28,
+     "p": 0.878
+    },
+    {
+     "w": "entenderlo,",
+     "ini": 0.28,
+     "fin": 0.88,
+     "p": 0.996
+    },
+    {
+     "w": "piensa",
+     "ini": 1.36,
+     "fin": 1.7,
+     "p": 0.972
+    },
+    {
+     "w": "en",
+     "ini": 1.7,
+     "fin": 1.8,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 1.8,
+     "fin": 1.88,
+     "p": 0.998
+    },
+    {
+     "w": "juego",
+     "ini": 1.88,
+     "fin": 2.08,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 2.08,
+     "fin": 2.26,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 2.26,
+     "fin": 2.38,
+     "p": 0.997
+    },
+    {
+     "w": "tres",
+     "ini": 2.38,
+     "fin": 2.6,
+     "p": 0.839
+    },
+    {
+     "w": "vasos",
+     "ini": 2.6,
+     "fin": 3.02,
+     "p": 0.97
+    },
+    {
+     "w": "y",
+     "ini": 3.02,
+     "fin": 3.14,
+     "p": 0.986
+    },
+    {
+     "w": "la",
+     "ini": 3.14,
+     "fin": 3.24,
+     "p": 0.997
+    },
+    {
+     "w": "bola.",
+     "ini": 3.24,
+     "fin": 3.46,
+     "p": 0.989
+    },
+    {
+     "w": "Si",
+     "ini": 4.22,
+     "fin": 4.48,
+     "p": 0.978
+    },
+    {
+     "w": "alguien",
+     "ini": 4.48,
+     "fin": 4.8,
+     "p": 0.996
+    },
+    {
+     "w": "los",
+     "ini": 4.8,
+     "fin": 4.98,
+     "p": 0.991
+    },
+    {
+     "w": "mueve",
+     "ini": 4.98,
+     "fin": 5.32,
+     "p": 0.998
+    },
+    {
+     "w": "bastante",
+     "ini": 5.32,
+     "fin": 5.6,
+     "p": 0.997
+    },
+    {
+     "w": "rápido,",
+     "ini": 5.6,
+     "fin": 6.12,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 6.7,
+     "fin": 6.82,
+     "p": 0.964
+    },
+    {
+     "w": "sabes",
+     "ini": 6.82,
+     "fin": 7.06,
+     "p": 0.998
+    },
+    {
+     "w": "dónde",
+     "ini": 7.06,
+     "fin": 7.3,
+     "p": 0.791
+    },
+    {
+     "w": "está.",
+     "ini": 7.3,
+     "fin": 7.66,
+     "p": 0.996
+    },
+    {
+     "w": "Ahora",
+     "ini": 8.64,
+     "fin": 8.82,
+     "p": 0.987
+    },
+    {
+     "w": "cambia",
+     "ini": 8.82,
+     "fin": 9.18,
+     "p": 0.985
+    },
+    {
+     "w": "los",
+     "ini": 9.18,
+     "fin": 9.28,
+     "p": 0.991
+    },
+    {
+     "w": "vasos",
+     "ini": 9.28,
+     "fin": 9.66,
+     "p": 0.995
+    },
+    {
+     "w": "por",
+     "ini": 9.66,
+     "fin": 9.84,
+     "p": 0.977
+    },
+    {
+     "w": "túneles",
+     "ini": 9.84,
+     "fin": 10.34,
+     "p": 0.99
+    },
+    {
+     "w": "y",
+     "ini": 10.34,
+     "fin": 10.9,
+     "p": 0.822
+    },
+    {
+     "w": "la",
+     "ini": 10.9,
+     "fin": 11.04,
+     "p": 0.997
+    },
+    {
+     "w": "bola",
+     "ini": 11.04,
+     "fin": 11.32,
+     "p": 0.997
+    },
+    {
+     "w": "por",
+     "ini": 11.32,
+     "fin": 12.12,
+     "p": 0.534
+    },
+    {
+     "w": "un",
+     "ini": 12.12,
+     "fin": 12.24,
+     "p": 0.998
+    },
+    {
+     "w": "misil",
+     "ini": 12.24,
+     "fin": 12.56,
+     "p": 0.951
+    },
+    {
+     "w": "nuclear.",
+     "ini": 12.56,
+     "fin": 12.76,
+     "p": 0.981
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06a",
+     "texto": "Para entenderlo, piensa en el juego de los tres vasos y la bola. Si alguien los mueve bastante rápido, no sabes dónde está.",
+     "ini": 0.0,
+     "fin": 7.66
+    },
+    {
+     "id": "C06b",
+     "texto": "Ahora cambia los vasos por túneles. Y la bola, por un misil nuclear.",
+     "ini": 8.64,
+     "fin": 12.76
+    }
+   ],
+   "final_db": -33.5,
+   "pico_db": -11.4
+  },
+  {
+   "id": "c06_2",
+   "texto": "El plan imaginaba unos cuatro mil kilómetros de túneles bajo Groenlandia. Es, en línea recta, más que de Madrid a Moscú. Dentro, trenes. Sobre los trenes, hasta seiscientos misiles, cambiando de sitio entre unos dos mil puntos de lanzamiento. La zona ocupaba unas tres veces Dinamarca.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.891,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.94,
+     "dur_s": 18.96,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.676,
+     "transcripcion": "El plan imaginaba unos 4.000 kilómetros de túneles bajo Groenlandia. Es en línea recta más que de  Madrid a Moscú. Dentro, trenes. Sobre los trenes, hasta 600 misiles, cambiando de sitio entre  unos 2.000 puntos de lanzamiento. La zona ocupaba unas tres veces Dinamarca."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.891,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 3.41,
+     "dur_s": 19.36,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.722,
+     "transcripcion": "El plan imaginaba unos 4.000 kilómetros de túneles bajo Groenlandia. Es en línea recta, más que de Madrid a Moscú, dentro, trenes, sobre los trenes, hasta 600 misiles, cambiando de sitio entre unos 2.000 puntos de lanzamiento. La zona ocupaba unas tres veces Dinamarca."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.935,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.49,
+     "dur_s": 18.72,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.674,
+     "transcripcion": "El plan imaginaba unos 4 mil kilómetros de túneles bajo Groenlandia. Es en línea recta, más que de Madrid a Moscú.  Dentro, trenes, sobre los trenes, hasta 600 misiles, cambiando de sitio entre unos 2 mil puntos de lanzamiento.  La zona ocupaba unas tres veces Dinamarca."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.891,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.49,
+     "dur_s": 21.04,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.631,
+     "transcripcion": "El plan imaginaba unos 4.000 kilómetros de túneles bajo Groenlandia. Es, en línea recta, más que de Madrid a Moscú.  Dentro, trenes. Sobre los trenes, hasta 600 misiles, cambiando de sitio entre unos 2.000 puntos de lanzamiento.  La zona ocupaba unas tres veces Dinamarca."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.891,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.9,
+     "dur_s": 18.88,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.674,
+     "transcripcion": "El plan imaginaba unos 4.000 kilómetros de túneles bajo Groenlandia. Es en línea recta, más que de  Madrid a Moscú. Dentro, trenes. Sobre los trenes, hasta 600 misiles, cambiando de sitio entre unos  2.000 puntos de lanzamiento. La zona ocupaba unas tres veces Dinamarca."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.891,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 94,
+     "expr_st": 2.47,
+     "dur_s": 18.72,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.629,
+     "transcripcion": "El plan imaginaba unos 4.000 kilómetros de túneles bajo Groenlandia. Es en línea recta,  más que de Madrid a Moscú. Dentro, trenes. Sobre los trenes, hasta 600 misiles,  cambiando de sitio entre unos 2.000 puntos de lanzamiento. La zona ocupaba unas tres veces dinamarca."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.94
+    },
+    {
+     "w": "plan",
+     "ini": 0.66,
+     "fin": 0.92,
+     "p": 0.884
+    },
+    {
+     "w": "imaginaba",
+     "ini": 0.92,
+     "fin": 1.52,
+     "p": 0.998
+    },
+    {
+     "w": "unos",
+     "ini": 1.52,
+     "fin": 1.74,
+     "p": 0.952
+    },
+    {
+     "w": "4",
+     "ini": 1.74,
+     "fin": 2.04,
+     "p": 0.429
+    },
+    {
+     "w": ".000",
+     "ini": 2.04,
+     "fin": 2.34,
+     "p": 0.733
+    },
+    {
+     "w": "kilómetros",
+     "ini": 2.34,
+     "fin": 2.86,
+     "p": 0.921
+    },
+    {
+     "w": "de",
+     "ini": 2.86,
+     "fin": 3.06,
+     "p": 0.999
+    },
+    {
+     "w": "túneles",
+     "ini": 3.06,
+     "fin": 3.52,
+     "p": 0.992
+    },
+    {
+     "w": "bajo",
+     "ini": 3.52,
+     "fin": 3.72,
+     "p": 0.991
+    },
+    {
+     "w": "Groenlandia.",
+     "ini": 3.72,
+     "fin": 4.52,
+     "p": 0.968
+    },
+    {
+     "w": "Es",
+     "ini": 5.04,
+     "fin": 5.32,
+     "p": 0.977
+    },
+    {
+     "w": "en",
+     "ini": 5.32,
+     "fin": 5.66,
+     "p": 0.727
+    },
+    {
+     "w": "línea",
+     "ini": 5.66,
+     "fin": 5.88,
+     "p": 0.996
+    },
+    {
+     "w": "recta,",
+     "ini": 5.88,
+     "fin": 6.34,
+     "p": 0.996
+    },
+    {
+     "w": "más",
+     "ini": 6.74,
+     "fin": 7.02,
+     "p": 0.955
+    },
+    {
+     "w": "que",
+     "ini": 7.02,
+     "fin": 7.2,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 7.2,
+     "fin": 7.32,
+     "p": 0.987
+    },
+    {
+     "w": "Madrid",
+     "ini": 7.32,
+     "fin": 7.54,
+     "p": 0.936
+    },
+    {
+     "w": "a",
+     "ini": 7.54,
+     "fin": 7.82,
+     "p": 0.988
+    },
+    {
+     "w": "Moscú,",
+     "ini": 7.82,
+     "fin": 8.32,
+     "p": 0.996
+    },
+    {
+     "w": "dentro,",
+     "ini": 8.78,
+     "fin": 9.14,
+     "p": 0.968
+    },
+    {
+     "w": "trenes,",
+     "ini": 9.56,
+     "fin": 10.02,
+     "p": 0.97
+    },
+    {
+     "w": "sobre",
+     "ini": 10.46,
+     "fin": 10.76,
+     "p": 0.991
+    },
+    {
+     "w": "los",
+     "ini": 10.76,
+     "fin": 10.94,
+     "p": 0.999
+    },
+    {
+     "w": "trenes,",
+     "ini": 10.94,
+     "fin": 11.54,
+     "p": 0.994
+    },
+    {
+     "w": "hasta",
+     "ini": 11.72,
+     "fin": 11.9,
+     "p": 0.998
+    },
+    {
+     "w": "600",
+     "ini": 11.9,
+     "fin": 12.32,
+     "p": 0.983
+    },
+    {
+     "w": "misiles,",
+     "ini": 12.32,
+     "fin": 12.9,
+     "p": 0.996
+    },
+    {
+     "w": "cambiando",
+     "ini": 13.4,
+     "fin": 13.86,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 13.86,
+     "fin": 14.0,
+     "p": 0.996
+    },
+    {
+     "w": "sitio",
+     "ini": 14.0,
+     "fin": 14.28,
+     "p": 0.986
+    },
+    {
+     "w": "entre",
+     "ini": 14.28,
+     "fin": 14.5,
+     "p": 0.972
+    },
+    {
+     "w": "unos",
+     "ini": 14.5,
+     "fin": 14.7,
+     "p": 0.994
+    },
+    {
+     "w": "2",
+     "ini": 14.7,
+     "fin": 14.9,
+     "p": 0.672
+    },
+    {
+     "w": ".000",
+     "ini": 14.9,
+     "fin": 15.1,
+     "p": 0.954
+    },
+    {
+     "w": "puntos",
+     "ini": 15.1,
+     "fin": 15.4,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 15.4,
+     "fin": 15.58,
+     "p": 0.938
+    },
+    {
+     "w": "lanzamiento.",
+     "ini": 15.58,
+     "fin": 16.12,
+     "p": 0.999
+    },
+    {
+     "w": "La",
+     "ini": 16.78,
+     "fin": 16.9,
+     "p": 0.988
+    },
+    {
+     "w": "zona",
+     "ini": 16.9,
+     "fin": 17.14,
+     "p": 0.996
+    },
+    {
+     "w": "ocupaba",
+     "ini": 17.14,
+     "fin": 17.64,
+     "p": 0.995
+    },
+    {
+     "w": "unas",
+     "ini": 17.64,
+     "fin": 17.86,
+     "p": 0.992
+    },
+    {
+     "w": "tres",
+     "ini": 17.86,
+     "fin": 18.14,
+     "p": 0.817
+    },
+    {
+     "w": "veces",
+     "ini": 18.14,
+     "fin": 18.46,
+     "p": 0.999
+    },
+    {
+     "w": "Dinamarca.",
+     "ini": 18.46,
+     "fin": 19.08,
+     "p": 0.831
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06c",
+     "texto": "El plan imaginaba unos cuatro mil kilómetros de túneles bajo Groenlandia. Es, en línea recta, más que de Madrid a Moscú.",
+     "ini": 0.0,
+     "fin": 8.32
+    },
+    {
+     "id": "C06d",
+     "texto": "Dentro, trenes. Sobre los trenes, hasta seiscientos misiles, cambiando de sitio entre unos dos mil puntos de lanzamiento.",
+     "ini": 8.78,
+     "fin": 16.12
+    },
+    {
+     "id": "C06e",
+     "texto": "La zona ocupaba unas tres veces Dinamarca.",
+     "ini": 16.78,
+     "fin": 19.08
+    }
+   ],
+   "final_db": -97.9,
+   "pico_db": -13.0
+  },
+  {
+   "id": "c06_3",
+   "texto": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.87,
+     "dur_s": 11.2,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.774,
+     "transcripcion": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra.  Y si sabe que siempre recibirá respuesta, quizá no ataque."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.37,
+     "dur_s": 9.6,
+     "vocales_s": 5.52,
+     "atasco": false,
+     "total": 2.725,
+     "transcripcion": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra.  Y si sabe que siempre recibirá respuesta, quizá no ataque."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 3.2,
+     "dur_s": 10.8,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.809,
+     "transcripcion": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra.  Y si sabe que siempre recibirá respuesta, quizá no ataque."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.56,
+     "dur_s": 10.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.744,
+     "transcripcion": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra.  Y si sabe que siempre recibirá respuesta, quizá no ataque."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 102,
+     "expr_st": 2.91,
+     "dur_s": 10.08,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.779,
+     "transcripcion": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra,  y si sabe que siempre recibirá respuesta, quizá no ataque."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.28,
+     "dur_s": 10.72,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.716,
+     "transcripcion": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no  encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.832
+    },
+    {
+     "w": "idea",
+     "ini": 0.9,
+     "fin": 1.14,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 1.14,
+     "fin": 1.38,
+     "p": 0.994
+    },
+    {
+     "w": "fría",
+     "ini": 1.38,
+     "fin": 1.74,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 1.74,
+     "fin": 1.84,
+     "p": 0.998
+    },
+    {
+     "w": "sencilla.",
+     "ini": 1.84,
+     "fin": 2.32,
+     "p": 0.998
+    },
+    {
+     "w": "Si",
+     "ini": 2.86,
+     "fin": 3.1,
+     "p": 0.974
+    },
+    {
+     "w": "el",
+     "ini": 3.1,
+     "fin": 3.22,
+     "p": 0.998
+    },
+    {
+     "w": "enemigo",
+     "ini": 3.22,
+     "fin": 3.6,
+     "p": 0.998
+    },
+    {
+     "w": "ataca",
+     "ini": 3.6,
+     "fin": 3.92,
+     "p": 0.961
+    },
+    {
+     "w": "primero,",
+     "ini": 3.92,
+     "fin": 4.26,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 4.78,
+     "fin": 4.98,
+     "p": 0.989
+    },
+    {
+     "w": "puede",
+     "ini": 4.98,
+     "fin": 5.24,
+     "p": 0.997
+    },
+    {
+     "w": "destruir",
+     "ini": 5.24,
+     "fin": 5.82,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 5.82,
+     "fin": 5.94,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 5.94,
+     "fin": 6.04,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 6.04,
+     "fin": 6.16,
+     "p": 0.997
+    },
+    {
+     "w": "encuentra.",
+     "ini": 6.16,
+     "fin": 6.58,
+     "p": 0.997
+    },
+    {
+     "w": "Y",
+     "ini": 7.5,
+     "fin": 7.66,
+     "p": 0.975
+    },
+    {
+     "w": "si",
+     "ini": 7.66,
+     "fin": 7.76,
+     "p": 0.977
+    },
+    {
+     "w": "sabe",
+     "ini": 7.76,
+     "fin": 8.02,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 8.02,
+     "fin": 8.18,
+     "p": 0.997
+    },
+    {
+     "w": "siempre",
+     "ini": 8.18,
+     "fin": 8.46,
+     "p": 0.997
+    },
+    {
+     "w": "recibirá",
+     "ini": 8.46,
+     "fin": 9.0,
+     "p": 0.983
+    },
+    {
+     "w": "respuesta,",
+     "ini": 9.0,
+     "fin": 9.36,
+     "p": 0.988
+    },
+    {
+     "w": "quizá",
+     "ini": 10.04,
+     "fin": 10.26,
+     "p": 0.971
+    },
+    {
+     "w": "no",
+     "ini": 10.26,
+     "fin": 10.36,
+     "p": 0.997
+    },
+    {
+     "w": "ataque.",
+     "ini": 10.36,
+     "fin": 10.68,
+     "p": 0.742
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06f",
+     "texto": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque.",
+     "ini": 0.0,
+     "fin": 10.68
+    }
+   ],
+   "final_db": -30.4,
+   "pico_db": -12.4
+  },
+  {
+   "id": "c06_4",
+   "texto": "Camp Century tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve. Uno de los documentos la presenta como el primer paso hacia ese sistema.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 94,
+     "expr_st": 3.4,
+     "dur_s": 10.4,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.83,
+     "transcripcion": "Camp Century tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve.  Uno de los documentos la presenta como el primer paso hacia ese sistema."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.966,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 94,
+     "expr_st": 3.51,
+     "dur_s": 10.48,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "Camp Sanctuary tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve.  Uno de los documentos la presenta como el primer paso hacia ese sistema."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.966,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.969,
+     "f0_hz": 98,
+     "expr_st": 2.93,
+     "dur_s": 10.08,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.747,
+     "transcripcion": "Camp Sanctuary tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve.  Uno de los documentos la presenta como el primer paso hacia ese sistema."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.966,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 91,
+     "expr_st": 3.79,
+     "dur_s": 10.32,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "Camp Sanchuri tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve.  Uno de los documentos la presenta como el primer paso hacia ese sistema."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.966,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 95,
+     "expr_st": 3.86,
+     "dur_s": 9.92,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "Camp Senchuri tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve.  Uno de los documentos la presenta como el primer paso hacia ese sistema."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.966,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 3.44,
+     "dur_s": 10.4,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.799,
+     "transcripcion": "Camp Sanchuri tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve.  Uno de los documentos la presenta como el primer paso hacia ese sistema."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Camp",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.463
+    },
+    {
+     "w": "Senchuri",
+     "ini": 0.88,
+     "fin": 1.36,
+     "p": 0.661
+    },
+    {
+     "w": "tenía",
+     "ini": 1.36,
+     "fin": 1.64,
+     "p": 0.916
+    },
+    {
+     "w": "luz,",
+     "ini": 1.64,
+     "fin": 1.96,
+     "p": 0.987
+    },
+    {
+     "w": "agua,",
+     "ini": 2.52,
+     "fin": 2.9,
+     "p": 0.986
+    },
+    {
+     "w": "una",
+     "ini": 3.38,
+     "fin": 3.48,
+     "p": 0.979
+    },
+    {
+     "w": "vía",
+     "ini": 3.48,
+     "fin": 3.76,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 3.76,
+     "fin": 3.9,
+     "p": 0.998
+    },
+    {
+     "w": "tren",
+     "ini": 3.9,
+     "fin": 4.12,
+     "p": 0.978
+    },
+    {
+     "w": "de",
+     "ini": 4.12,
+     "fin": 4.28,
+     "p": 0.978
+    },
+    {
+     "w": "ensayo",
+     "ini": 4.28,
+     "fin": 4.7,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 4.7,
+     "fin": 4.82,
+     "p": 0.989
+    },
+    {
+     "w": "calles",
+     "ini": 4.82,
+     "fin": 5.2,
+     "p": 0.987
+    },
+    {
+     "w": "bajo",
+     "ini": 5.2,
+     "fin": 5.36,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 5.36,
+     "fin": 5.54,
+     "p": 0.999
+    },
+    {
+     "w": "nieve.",
+     "ini": 5.54,
+     "fin": 5.84,
+     "p": 0.997
+    },
+    {
+     "w": "Uno",
+     "ini": 6.44,
+     "fin": 6.62,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 6.62,
+     "fin": 6.76,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 6.76,
+     "fin": 6.88,
+     "p": 0.999
+    },
+    {
+     "w": "documentos",
+     "ini": 6.88,
+     "fin": 7.46,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 7.46,
+     "fin": 7.56,
+     "p": 0.985
+    },
+    {
+     "w": "presenta",
+     "ini": 7.56,
+     "fin": 8.08,
+     "p": 0.991
+    },
+    {
+     "w": "como",
+     "ini": 8.08,
+     "fin": 8.24,
+     "p": 0.993
+    },
+    {
+     "w": "el",
+     "ini": 8.24,
+     "fin": 8.36,
+     "p": 0.997
+    },
+    {
+     "w": "primer",
+     "ini": 8.36,
+     "fin": 8.58,
+     "p": 0.999
+    },
+    {
+     "w": "paso",
+     "ini": 8.58,
+     "fin": 8.92,
+     "p": 0.998
+    },
+    {
+     "w": "hacia",
+     "ini": 8.92,
+     "fin": 9.16,
+     "p": 0.998
+    },
+    {
+     "w": "ese",
+     "ini": 9.16,
+     "fin": 9.38,
+     "p": 0.989
+    },
+    {
+     "w": "sistema.",
+     "ini": 9.38,
+     "fin": 9.74,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "C06g",
+     "texto": "Camp Century tenía luz, agua, una vía de tren de ensayo y calles bajo la nieve. Uno de los documentos la presenta como el primer paso hacia ese sistema.",
+     "ini": 0.0,
+     "fin": 9.74
+    }
+   ],
+   "final_db": -32.8,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": -1.3,
+  "duracion_s": 54.04,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.964,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.39,
+ "media_f0_hz": 98.5
+}
