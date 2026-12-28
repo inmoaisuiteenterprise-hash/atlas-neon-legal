@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 74500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d02_5",
+   "texto": "Un marinero de Londres, Charles Eyre, trepa por uno de ellos. Está a unos metros de la pared. Podría cruzar con una cuerda. Pero la cuerda se queda corta. Y al ir a cortar otra, se les cae el cuchillo.",
+   "voz": "Un marinero de Londres, Charls Er, trepa por uno de ellos. Está a unos metros de la pared. Podría cruzar con una cuerda. Pero la cuerda se queda corta. Y al ir a cortar otra, se les cae el cuchillo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D02g",
+     "texto": "Un marinero de Londres, Charles Eyre, trepa por uno de ellos. Está a unos metros de la pared. Podría cruzar con una cuerda."
+    },
+    {
+     "id": "D02h",
+     "texto": "Pero la cuerda se queda corta. Y al ir a cortar otra, se les cae el cuchillo."
+    }
+   ]
+  },
+  {
+   "id": "d06_2",
+   "texto": "Con eso y con la lona de las velas quieren hacer un bote. Falta coserlo, y no hay agujas. Las hacen con huesos de ala. Los afilan en una roca y les abren el ojo con un trozo de alambre.",
+   "voz": "Con eso y con la lona de las velas quieren hacer un bote. Falta coserlo, y no hay agujas. Las hacen con huesos de ala. Los afilan en una roca y les abren el ojo con un trozo de alambre.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D06c",
+     "texto": "Con eso y con la lona de las velas quieren hacer un bote. Falta coserlo, y no hay agujas."
+    },
+    {
+     "id": "D06d",
+     "texto": "Las hacen con huesos de ala. Los afilan en una roca y les abren el ojo con un trozo de alambre."
+    }
+   ]
+  },
+  {
+   "id": "d09_5",
+   "texto": "Quedan las dos cerillas, mojadas. Pasan tres días intentando secarlas. La primera se deshace. La segunda también. Sin fuego no pueden avisar. Desde la playa ven el humo de sus compañeros, que les hacen señales. Y no tienen cómo contestar.",
+   "voz": "Quedan las dos cerillas, mojadas. Pasan tres días intentando secarlas. La primera se deshace. La segunda también. Sin fuego no pueden avisar. Desde la playa ven el humo de sus compañeros, que les hacen señales. Y no tienen cómo contestar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D09i",
+     "texto": "Quedan las dos cerillas, mojadas. Pasan tres días intentando secarlas. La primera se deshace. La segunda también."
+    },
+    {
+     "id": "D09j",
+     "texto": "Sin fuego no pueden avisar. Desde la playa ven el humo de sus compañeros, que les hacen señales. Y no tienen cómo contestar."
+    }
+   ]
+  }
+ ]
+}

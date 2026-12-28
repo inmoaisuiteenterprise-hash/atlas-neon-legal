@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 75500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d03_1",
+   "texto": "Es Michael Pul, un marinero de unos diecinueve años. Otro grupo ha conseguido saltar a tierra desde el palo de popa, a oscuras. Le lanzan un cabo. Y uno a uno, por encima del agua, los que quedan van pasando al acantilado.",
+   "voz": "Es Máikel Pul, un marinero de unos diecinueve años. Otro grupo ha conseguido saltar a tierra desde el palo de popa, a oscuras. Le lanzan un cabo. Y uno a uno, por encima del agua, los que quedan van pasando al acantilado.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D03a",
+     "texto": "Es Michael Pul, un marinero de unos diecinueve años. Otro grupo ha conseguido saltar a tierra desde el palo de popa, a oscuras."
+    },
+    {
+     "id": "D03b",
+     "texto": "Le lanzan un cabo. Y uno a uno, por encima del agua, los que quedan van pasando al acantilado."
+    }
+   ]
+  },
+  {
+   "id": "d06_4",
+   "texto": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a OSCURNA. Ahora hay que saber si esto flota. Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+   "voz": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a Oscurna. Ahora hay que saber si esto flota. Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D06f",
+     "texto": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a OSCURNA. Ahora hay que saber si esto flota."
+    },
+    {
+     "id": "D06g",
+     "texto": "Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar."
+    }
+   ]
+  },
+  {
+   "id": "d10_2",
+   "texto": "Y en un claro encuentran un árbol al que le falta una rama. Alguien la cortó con un hacha, hace años. Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar. Un poste. Con letras. Al depósito, cuatro millas.",
+   "voz": "Y en un claro encuentran un árbol al que le falta una rama. Alguien la cortó con un hacha, hace años. Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar. Un poste. Con letras. Al depósito, cuatro millas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D10c",
+     "texto": "Y en un claro encuentran un árbol al que le falta una rama. Alguien la cortó con un hacha, hace años."
+    },
+    {
+     "id": "D10d",
+     "texto": "Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar. Un poste. Con letras."
+    },
+    {
+     "id": "D10e",
+     "texto": "Al depósito, cuatro millas."
+    }
+   ]
+  }
+ ]
+}

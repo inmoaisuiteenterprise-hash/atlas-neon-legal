@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 72500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d02_1",
+   "texto": "El Dundonald había salido de Sídney en febrero de 1907. Cuatro mástiles, casco de acero, un cargamento de trigo y veintiocho personas a bordo.",
+   "voz": "El Dándonald había salido de Sídni en febrero de mil novecientos siete. Cuatro mástiles, casco de acero, un cargamento de trigo y veintiocho personas a bordo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D02a",
+     "texto": "El Dundonald había salido de Sídney en febrero de 1907. Cuatro mástiles, casco de acero, un cargamento de trigo y veintiocho personas a bordo."
+    }
+   ]
+  },
+  {
+   "id": "d05_3",
+   "texto": "Y viene el invierno. El segundo oficial, McLaughlin, lleva un diario. Escribe que, si es duro, creen que van a morir. La solución no es construir una casa. Es cavarla.",
+   "voz": "Y viene el invierno. El segundo oficial, Maclóflin, lleva un diario. Escribe que, si es duro, creen que van a morir. La solución no es construir una casa. Es cavarla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D05e",
+     "texto": "Y viene el invierno. El segundo oficial, McLaughlin, lleva un diario. Escribe que, si es duro, creen que van a morir."
+    },
+    {
+     "id": "D05f",
+     "texto": "La solución no es construir una casa. Es cavarla."
+    }
+   ]
+  },
+  {
+   "id": "d09_1",
+   "texto": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes de que logre alejarse. La lona queda hecha jirones. Para otro intento solo tienen uno. Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse.",
+   "voz": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes de que logre alejarse. La lona queda hecha jirones. Para otro intento solo tienen uno. Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D09a",
+     "texto": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes de que logre alejarse. La lona queda hecha jirones. Para otro intento solo tienen uno."
+    },
+    {
+     "id": "D09b",
+     "texto": "Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse."
+    }
+   ]
+  },
+  {
+   "id": "d13_1",
+   "texto": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto. Son dos de los cuatro que cruzaron con la brasa, Eyre y Grattan. Y entre ellos, un bote hecho de ramas. Hoy se conserva en un museo de Christchurch, en Nueva Zelanda.",
+   "voz": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto. Son dos de los cuatro que cruzaron con la brasa, Er y Grátan. Y entre ellos, un bote hecho de ramas. Hoy se conserva en un museo de Cráistcherch, en Nueva Zelanda.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D13a",
+     "texto": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto."
+    },
+    {
+     "id": "D13b",
+     "texto": "Son dos de los cuatro que cruzaron con la brasa, Eyre y Grattan. Y entre ellos, un bote hecho de ramas."
+    },
+    {
+     "id": "D13c",
+     "texto": "Hoy se conserva en un museo de Christchurch, en Nueva Zelanda."
+    }
+   ]
+  }
+ ]
+}

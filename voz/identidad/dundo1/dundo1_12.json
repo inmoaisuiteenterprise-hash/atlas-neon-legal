@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 77000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d03_4",
+   "texto": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda.",
+   "voz": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D03h",
+     "texto": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda."
+    }
+   ]
+  },
+  {
+   "id": "d07_3",
+   "texto": "Remos de verdad. En la orilla lo entienden enseguida: han encontrado el depósito. No. Los habían tallado con restos del propio Dundonald, que el mar había llevado hasta allí. La caseta no la han visto. Y han gastado cuatro cerillas. Quedan dos.",
+   "voz": "Remos de verdad. En la orilla lo entienden enseguida: han encontrado el depósito. No. Los habían tallado con restos del propio Dándonald, que el mar había llevado hasta allí. La caseta no la han visto. Y han gastado cuatro cerillas. Quedan dos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D07e",
+     "texto": "Remos de verdad. En la orilla lo entienden enseguida: han encontrado el depósito."
+    },
+    {
+     "id": "D07f",
+     "texto": "No. Los habían tallado con restos del propio Dundonald, que el mar había llevado hasta allí."
+    },
+    {
+     "id": "D07g",
+     "texto": "La caseta no la han visto. Y han gastado cuatro cerillas. Quedan dos."
+    }
+   ]
+  },
+  {
+   "id": "d11_1",
+   "texto": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote. Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una pandilla de poetas, bromeaba Eyre.",
+   "voz": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote. Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una pandilla de poetas, bromeaba Er.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D11a",
+     "texto": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote."
+    },
+    {
+     "id": "D11b",
+     "texto": "Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una pandilla de poetas, bromeaba Eyre."
+    }
+   ]
+  }
+ ]
+}

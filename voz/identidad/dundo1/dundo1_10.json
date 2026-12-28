@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 76000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d03_2",
+   "texto": "Arriba se cuentan. Son dieciséis. El capitán y su hijo, de dieciséis años, no están. Pero si buscas esta historia, unas fuentes dicen que llegaron a tierra dieciséis hombres. Y otras, que diecisiete. La diferencia tiene nombre: Walter Low.",
+   "voz": "Arriba se cuentan. Son dieciséis. El capitán y su hijo, de dieciséis años, no están. Pero si buscas esta historia, unas fuentes dicen que llegaron a tierra dieciséis hombres. Y otras, que diecisiete. La diferencia tiene nombre: Uólter Lóu.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D03c",
+     "texto": "Arriba se cuentan. Son dieciséis. El capitán y su hijo, de dieciséis años, no están."
+    },
+    {
+     "id": "D03d",
+     "texto": "Pero si buscas esta historia, unas fuentes dicen que llegaron a tierra dieciséis hombres. Y otras, que diecisiete."
+    },
+    {
+     "id": "D03e",
+     "texto": "La diferencia tiene nombre: Walter Low."
+    }
+   ]
+  },
+  {
+   "id": "d07_1",
+   "texto": "31 de julio. En pleno invierno del sur, tres hombres se meten en él: Pul, Ellis y Marino. Llevan seis cerillas. Han acordado una señal. Si llegan, encenderán un fuego en la isla grande.",
+   "voz": "Treinta y uno de julio. En pleno invierno del sur, tres hombres se meten en él: Pul, Élis y Marino. Llevan seis cerillas. Han acordado una señal. Si llegan, encenderán un fuego en la isla grande.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D07a",
+     "texto": "31 de julio. En pleno invierno del sur, tres hombres se meten en él: Pul, Ellis y Marino. Llevan seis cerillas."
+    },
+    {
+     "id": "D07b",
+     "texto": "Han acordado una señal. Si llegan, encenderán un fuego en la isla grande."
+    }
+   ]
+  },
+  {
+   "id": "d10_3",
+   "texto": "Son poco más de seis kilómetros. Cuando llegan, encuentran casetas blancas, galleta, carne en lata, mantas, trajes, botas. Y un bote de madera. Al día siguiente aparece algo más. Dos docenas de cajas de cerillas.",
+   "voz": "Son poco más de seis kilómetros. Cuando llegan, encuentran casetas blancas, galleta, carne en lata, mantas, trajes, botas. Y un bote de madera. Al día siguiente aparece algo más. Dos docenas de cajas de cerillas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D10f",
+     "texto": "Son poco más de seis kilómetros. Cuando llegan, encuentran casetas blancas, galleta, carne en lata, mantas, trajes, botas. Y un bote de madera."
+    },
+    {
+     "id": "D10g",
+     "texto": "Al día siguiente aparece algo más. Dos docenas de cajas de cerillas."
+    }
+   ]
+  }
+ ]
+}

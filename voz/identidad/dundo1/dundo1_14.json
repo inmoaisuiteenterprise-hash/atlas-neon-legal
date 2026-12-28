@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 78000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d04_2",
+   "texto": "Así que salen a buscarla. Mojados, sin comer, muchos sin zapatos. La niebla no deja ver a pocos metros. A la mañana siguiente llegan a lo más alto. Y entonces la ven. La isla principal es la otra.",
+   "voz": "Así que salen a buscarla. Mojados, sin comer, muchos sin zapatos. La niebla no deja ver a pocos metros. A la mañana siguiente llegan a lo más alto. Y entonces la ven. La isla principal es la otra.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D04c",
+     "texto": "Así que salen a buscarla. Mojados, sin comer, muchos sin zapatos. La niebla no deja ver a pocos metros."
+    },
+    {
+     "id": "D04d",
+     "texto": "A la mañana siguiente llegan a lo más alto. Y entonces la ven."
+    },
+    {
+     "id": "D04e",
+     "texto": "La isla principal es la otra."
+    }
+   ]
+  },
+  {
+   "id": "d08_1",
+   "texto": "A finales de agosto, al caer la tarde, alguien grita desde la hierba. Un barco. Tres mástiles. Y viene directo hacia la isla. Corren a la hoguera del monte y la cargan hasta que ruge. Otros agitan los brazos entre las rocas. El barco sigue acercándose.",
+   "voz": "A finales de agosto, al caer la tarde, alguien grita desde la hierba. Un barco. Tres mástiles. Y viene directo hacia la isla. Corren a la hoguera del monte y la cargan hasta que ruge. Otros agitan los brazos entre las rocas. El barco sigue acercándose.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D08a",
+     "texto": "A finales de agosto, al caer la tarde, alguien grita desde la hierba."
+    },
+    {
+     "id": "D08b",
+     "texto": "Un barco. Tres mástiles. Y viene directo hacia la isla."
+    },
+    {
+     "id": "D08c",
+     "texto": "Corren a la hoguera del monte y la cargan hasta que ruge. Otros agitan los brazos entre las rocas."
+    },
+    {
+     "id": "D08d",
+     "texto": "El barco sigue acercándose."
+    }
+   ]
+  },
+  {
+   "id": "d11_3",
+   "texto": "Y de pronto hay un bote de madera, una vela, y cuatro tipos con el pelo cortado y ropa nueva. Ellos los reconocen a todos. Pero los once de la orilla no tienen ni idea de quiénes son.",
+   "voz": "Y de pronto hay un bote de madera, una vela, y cuatro tipos con el pelo cortado y ropa nueva. Ellos los reconocen a todos. Pero los once de la orilla no tienen ni idea de quiénes son.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D11e",
+     "texto": "Y de pronto hay un bote de madera, una vela, y cuatro tipos con el pelo cortado y ropa nueva."
+    },
+    {
+     "id": "D11f",
+     "texto": "Ellos los reconocen a todos. Pero los once de la orilla no tienen ni idea de quiénes son."
+    }
+   ]
+  }
+ ]
+}
