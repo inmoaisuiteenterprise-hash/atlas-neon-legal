@@ -1,0 +1,688 @@
+{
+ "guion": "DG_20.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W13a_W13d",
+   "texto": "So. Four signs that somebody else was there. The slate probably belonged to a man from the Invercauld. The smoke may never have been smoke. Musgrave had his doubts, and mist clings to those mountains. But nobody could ever prove it. The board has no explanation.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 92,
+     "expr_st": 2.64,
+     "dur_s": 15.28,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "So, four signs that somebody else was there.  The slate probably belonged to a man from the Invercalled.  The smoke may never have been smoke.  Musgrave had his doubts and missed clings to those mountains,  but nobody could ever prove it.  The board has no explanation."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 2.4,
+     "dur_s": 14.96,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "So, four signs that somebody else was there.  The slate probably belonged to a man from the Invercalled.  The smoke may never have been smoke.  Musgrave had his doubts and missed clings to those mountains.  But nobody could ever prove it.  The board has no explanation."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 92,
+     "expr_st": 2.61,
+     "dur_s": 16.24,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "So, four signs that somebody else was there.  The slate probably belonged to a man from the Invercalled.  The smoke may never have been smoke.  Musgrave had his doubts and missed clings to those mountains.  But nobody could ever prove it.  The board has no explanation."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 2.51,
+     "dur_s": 15.76,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "So, four signs that somebody else was there, the slate probably belonged to a man from the Invercalled.  The smoke may never have been smoke.  Musgrave had his doubts and missed clings to those mountains, but nobody could ever prove it.  The board has no explanation."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 87,
+     "expr_st": 2.94,
+     "dur_s": 16.0,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "So, four signs that somebody else was there.  The slate probably belonged to a man from the Invercalled.  The smoke may never have been smoke.  Musgrave had his doubts and missed clings to those mountains.  But nobody could ever prove it.  The board has no explanation."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 2.79,
+     "dur_s": 15.52,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "So, four signs that somebody else was there.  The slate probably belonged to a man from the Invercalled.  The smoke may never have been smoke.  Musgrave had his doubts and missed clings to those mountains.  But nobody could ever prove it.  The board has no explanation."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "So,",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.765
+    },
+    {
+     "w": "four",
+     "ini": 1.06,
+     "fin": 1.38,
+     "p": 0.798
+    },
+    {
+     "w": "signs",
+     "ini": 1.38,
+     "fin": 1.72,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 1.72,
+     "fin": 2.0,
+     "p": 0.992
+    },
+    {
+     "w": "somebody",
+     "ini": 2.0,
+     "fin": 2.3,
+     "p": 0.978
+    },
+    {
+     "w": "else",
+     "ini": 2.3,
+     "fin": 2.52,
+     "p": 0.994
+    },
+    {
+     "w": "was",
+     "ini": 2.52,
+     "fin": 2.72,
+     "p": 0.998
+    },
+    {
+     "w": "there.",
+     "ini": 2.72,
+     "fin": 2.96,
+     "p": 0.999
+    },
+    {
+     "w": "The",
+     "ini": 3.8,
+     "fin": 3.9,
+     "p": 0.981
+    },
+    {
+     "w": "slate",
+     "ini": 3.9,
+     "fin": 4.12,
+     "p": 0.621
+    },
+    {
+     "w": "probably",
+     "ini": 4.12,
+     "fin": 4.48,
+     "p": 0.991
+    },
+    {
+     "w": "belonged",
+     "ini": 4.48,
+     "fin": 4.84,
+     "p": 0.988
+    },
+    {
+     "w": "to",
+     "ini": 4.84,
+     "fin": 5.06,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 5.06,
+     "fin": 5.16,
+     "p": 0.992
+    },
+    {
+     "w": "man",
+     "ini": 5.16,
+     "fin": 5.34,
+     "p": 0.998
+    },
+    {
+     "w": "from",
+     "ini": 5.34,
+     "fin": 5.52,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 5.52,
+     "fin": 5.66,
+     "p": 0.963
+    },
+    {
+     "w": "Invercalled.",
+     "ini": 5.66,
+     "fin": 6.08,
+     "p": 0.77
+    },
+    {
+     "w": "The",
+     "ini": 6.74,
+     "fin": 6.88,
+     "p": 0.988
+    },
+    {
+     "w": "smoke",
+     "ini": 6.88,
+     "fin": 7.12,
+     "p": 0.951
+    },
+    {
+     "w": "may",
+     "ini": 7.12,
+     "fin": 7.3,
+     "p": 0.997
+    },
+    {
+     "w": "never",
+     "ini": 7.3,
+     "fin": 7.48,
+     "p": 0.984
+    },
+    {
+     "w": "have",
+     "ini": 7.48,
+     "fin": 7.64,
+     "p": 0.99
+    },
+    {
+     "w": "been",
+     "ini": 7.64,
+     "fin": 7.76,
+     "p": 0.999
+    },
+    {
+     "w": "smoke.",
+     "ini": 7.76,
+     "fin": 8.08,
+     "p": 0.984
+    },
+    {
+     "w": "Musgrave",
+     "ini": 8.88,
+     "fin": 9.36,
+     "p": 0.965
+    },
+    {
+     "w": "had",
+     "ini": 9.36,
+     "fin": 9.48,
+     "p": 0.996
+    },
+    {
+     "w": "his",
+     "ini": 9.48,
+     "fin": 9.6,
+     "p": 0.99
+    },
+    {
+     "w": "doubts",
+     "ini": 9.6,
+     "fin": 9.88,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 9.88,
+     "fin": 10.34,
+     "p": 0.799
+    },
+    {
+     "w": "missed",
+     "ini": 10.34,
+     "fin": 10.58,
+     "p": 0.913
+    },
+    {
+     "w": "clings",
+     "ini": 10.58,
+     "fin": 10.98,
+     "p": 0.991
+    },
+    {
+     "w": "to",
+     "ini": 10.98,
+     "fin": 11.14,
+     "p": 0.999
+    },
+    {
+     "w": "those",
+     "ini": 11.14,
+     "fin": 11.3,
+     "p": 0.996
+    },
+    {
+     "w": "mountains.",
+     "ini": 11.3,
+     "fin": 11.62,
+     "p": 0.998
+    },
+    {
+     "w": "But",
+     "ini": 12.5,
+     "fin": 12.68,
+     "p": 0.996
+    },
+    {
+     "w": "nobody",
+     "ini": 12.68,
+     "fin": 12.96,
+     "p": 0.982
+    },
+    {
+     "w": "could",
+     "ini": 12.96,
+     "fin": 13.2,
+     "p": 0.997
+    },
+    {
+     "w": "ever",
+     "ini": 13.2,
+     "fin": 13.34,
+     "p": 0.99
+    },
+    {
+     "w": "prove",
+     "ini": 13.34,
+     "fin": 13.66,
+     "p": 0.999
+    },
+    {
+     "w": "it.",
+     "ini": 13.66,
+     "fin": 13.84,
+     "p": 0.999
+    },
+    {
+     "w": "The",
+     "ini": 14.44,
+     "fin": 14.52,
+     "p": 0.994
+    },
+    {
+     "w": "board",
+     "ini": 14.52,
+     "fin": 14.76,
+     "p": 0.834
+    },
+    {
+     "w": "has",
+     "ini": 14.76,
+     "fin": 14.94,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 14.94,
+     "fin": 15.1,
+     "p": 0.999
+    },
+    {
+     "w": "explanation.",
+     "ini": 15.1,
+     "fin": 15.44,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "W13a",
+     "texto": "So. Four signs that somebody else was there.",
+     "ini": 0.0,
+     "fin": 2.96
+    },
+    {
+     "id": "W13b",
+     "texto": "The slate probably belonged to a man from the Invercauld.",
+     "ini": 3.8,
+     "fin": 5.66
+    },
+    {
+     "id": "W13c",
+     "texto": "The smoke may never have been smoke. Musgrave had his doubts, and mist clings to those mountains. But nobody could ever prove it.",
+     "ini": 6.74,
+     "fin": 13.84
+    },
+    {
+     "id": "W13d",
+     "texto": "The board has no explanation.",
+     "ini": 14.44,
+     "fin": 15.44
+    }
+   ],
+   "final_db": -66.4,
+   "pico_db": -11.8
+  },
+  {
+   "id": "W13e",
+   "texto": "And the dogs? Whalers. Settlers. A ship that nobody wrote down. Raynal called it a problem they could not solve. More than a hundred and sixty years later, neither can we.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.839,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.04,
+     "dur_s": 11.76,
+     "vocales_s": 3.83,
+     "atasco": false,
+     "total": 2.728,
+     "transcripcion": "And the dogs, whalers, settlers, a ship that nobody wrote down.  Rainel called it a problem they could not solve.  More than 160 years later, neither can we."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.839,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.55,
+     "dur_s": 11.92,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "And the dogs, whalers, settlers, a ship that nobody wrote down.  Reinal called it a problem they could not solve.  More than 160 years later, neither can we."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.839,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 2.54,
+     "dur_s": 11.44,
+     "vocales_s": 3.93,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "And the dogs? Whalers? Settlers. A ship that nobody wrote down.  Reinal called it a problem they could not solve more than 160 years later.  Neither can we."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.839,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 91,
+     "expr_st": 2.19,
+     "dur_s": 12.24,
+     "vocales_s": 3.68,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "and the dogs, whalers, settlers, a ship that nobody wrote down.  Reinal called it a problem they could not solve.  More than 160 years later, neither can we."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.839,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.31,
+     "dur_s": 10.16,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.782,
+     "transcripcion": "and the dogs, whalers, settlers, a ship that nobody wrote down.  Reinal called it a problem they could not solve.  More than 160 years later, neither can we."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.839,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.66,
+     "dur_s": 11.44,
+     "vocales_s": 3.93,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "and the dogs, whalers, settlers, a ship that nobody wrote down.  Reinal called it a problem they could not solve.  More than 160 years later, neither can we."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "and",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.689
+    },
+    {
+     "w": "the",
+     "ini": 0.42,
+     "fin": 0.52,
+     "p": 0.985
+    },
+    {
+     "w": "dogs,",
+     "ini": 0.52,
+     "fin": 0.9,
+     "p": 0.96
+    },
+    {
+     "w": "whalers,",
+     "ini": 1.4,
+     "fin": 1.96,
+     "p": 0.95
+    },
+    {
+     "w": "settlers,",
+     "ini": 2.36,
+     "fin": 2.74,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 3.4,
+     "fin": 3.52,
+     "p": 0.99
+    },
+    {
+     "w": "ship",
+     "ini": 3.52,
+     "fin": 3.8,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 3.8,
+     "fin": 3.98,
+     "p": 0.992
+    },
+    {
+     "w": "nobody",
+     "ini": 3.98,
+     "fin": 4.26,
+     "p": 0.995
+    },
+    {
+     "w": "wrote",
+     "ini": 4.26,
+     "fin": 4.58,
+     "p": 0.993
+    },
+    {
+     "w": "down.",
+     "ini": 4.58,
+     "fin": 4.9,
+     "p": 0.999
+    },
+    {
+     "w": "Reinal",
+     "ini": 5.52,
+     "fin": 5.9,
+     "p": 0.329
+    },
+    {
+     "w": "called",
+     "ini": 5.9,
+     "fin": 6.2,
+     "p": 0.993
+    },
+    {
+     "w": "it",
+     "ini": 6.2,
+     "fin": 6.34,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 6.34,
+     "fin": 6.4,
+     "p": 0.991
+    },
+    {
+     "w": "problem",
+     "ini": 6.4,
+     "fin": 6.8,
+     "p": 0.984
+    },
+    {
+     "w": "they",
+     "ini": 6.8,
+     "fin": 7.0,
+     "p": 0.991
+    },
+    {
+     "w": "could",
+     "ini": 7.0,
+     "fin": 7.12,
+     "p": 0.991
+    },
+    {
+     "w": "not",
+     "ini": 7.12,
+     "fin": 7.3,
+     "p": 0.999
+    },
+    {
+     "w": "solve.",
+     "ini": 7.3,
+     "fin": 7.76,
+     "p": 0.998
+    },
+    {
+     "w": "More",
+     "ini": 8.14,
+     "fin": 8.38,
+     "p": 0.988
+    },
+    {
+     "w": "than",
+     "ini": 8.38,
+     "fin": 8.58,
+     "p": 0.995
+    },
+    {
+     "w": "160",
+     "ini": 8.58,
+     "fin": 9.26,
+     "p": 0.871
+    },
+    {
+     "w": "years",
+     "ini": 9.26,
+     "fin": 9.62,
+     "p": 0.998
+    },
+    {
+     "w": "later,",
+     "ini": 9.62,
+     "fin": 9.96,
+     "p": 0.998
+    },
+    {
+     "w": "neither",
+     "ini": 10.44,
+     "fin": 10.66,
+     "p": 0.994
+    },
+    {
+     "w": "can",
+     "ini": 10.66,
+     "fin": 10.94,
+     "p": 0.998
+    },
+    {
+     "w": "we.",
+     "ini": 10.94,
+     "fin": 11.14,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "W13e",
+     "texto": "And the dogs? Whalers. Settlers. A ship that nobody wrote down. Raynal called it a problem they could not solve. More than a hundred and sixty years later, neither can we.",
+     "ini": 0.0,
+     "fin": 11.14
+    }
+   ],
+   "final_db": -51.7,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 28.43,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.898,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.987,
+ "media_expr_st": 2.8,
+ "media_f0_hz": 94.0
+}

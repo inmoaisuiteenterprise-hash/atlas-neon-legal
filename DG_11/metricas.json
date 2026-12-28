@@ -1,0 +1,652 @@
+{
+ "guion": "DG_11.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W07d",
+   "texto": "In May of 1865, a Portuguese ship springs a leak off the north coast, sends a boat ashore, and finds them. It takes the three men away. In the south, nobody ever knows.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.972,
+     "f0_hz": 96,
+     "expr_st": 3.02,
+     "dur_s": 11.84,
+     "vocales_s": 3.55,
+     "atasco": false,
+     "total": 3.09,
+     "transcripcion": "In May of 1865, a Portuguese ship springs a leak off the north coast,  sends a boat ashore, and finds them.  It takes the three men away.  In the south, nobody ever knows."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.21,
+     "dur_s": 11.44,
+     "vocales_s": 3.67,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "In May of 1865, a Portuguese ship springs a leak off the North Coast,  sends a boat ashore, and finds them.  It takes the three men away.  In the South, nobody ever knows."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 1.8,
+     "dur_s": 11.68,
+     "vocales_s": 3.6,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "In May of 1865, a Portuguese ship springs a leak off the North Coast, sends a boat ashore, and finds them.  It takes the three men away. In the South, nobody ever knows."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 105,
+     "expr_st": 2.13,
+     "dur_s": 11.6,
+     "vocales_s": 3.62,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "In May of 1865, a Portuguese ship springs a leak off the North Coast, sends a boat ashore, and finds them.  It takes the three men away. In the South, nobody ever knows."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 101,
+     "expr_st": 2.25,
+     "dur_s": 11.2,
+     "vocales_s": 3.75,
+     "atasco": false,
+     "total": 2.935,
+     "transcripcion": "In May of 1865, a Portuguese ship springs a leak off the North Coast,  sends a boat ashore, and finds them.  It takes the three men away.  In the South, nobody ever knows."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 1.92,
+     "dur_s": 11.52,
+     "vocales_s": 3.65,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "In May of 1865, a Portuguese ship springs a leak off the North Coast, sends a boat ashore, and finds them.  It takes the three men away.  In the South, nobody ever knows."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.32,
+     "p": 0.964
+    },
+    {
+     "w": "May",
+     "ini": 0.32,
+     "fin": 0.54,
+     "p": 0.97
+    },
+    {
+     "w": "of",
+     "ini": 0.54,
+     "fin": 0.68,
+     "p": 0.988
+    },
+    {
+     "w": "1865,",
+     "ini": 0.68,
+     "fin": 1.62,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 2.06,
+     "fin": 2.16,
+     "p": 0.997
+    },
+    {
+     "w": "Portuguese",
+     "ini": 2.16,
+     "fin": 2.5,
+     "p": 0.974
+    },
+    {
+     "w": "ship",
+     "ini": 2.5,
+     "fin": 2.96,
+     "p": 0.978
+    },
+    {
+     "w": "springs",
+     "ini": 2.96,
+     "fin": 3.28,
+     "p": 0.979
+    },
+    {
+     "w": "a",
+     "ini": 3.28,
+     "fin": 3.52,
+     "p": 0.993
+    },
+    {
+     "w": "leak",
+     "ini": 3.52,
+     "fin": 3.68,
+     "p": 0.988
+    },
+    {
+     "w": "off",
+     "ini": 3.68,
+     "fin": 3.84,
+     "p": 0.99
+    },
+    {
+     "w": "the",
+     "ini": 3.84,
+     "fin": 4.0,
+     "p": 0.996
+    },
+    {
+     "w": "north",
+     "ini": 4.0,
+     "fin": 4.16,
+     "p": 0.47
+    },
+    {
+     "w": "coast,",
+     "ini": 4.16,
+     "fin": 4.54,
+     "p": 0.992
+    },
+    {
+     "w": "sends",
+     "ini": 4.82,
+     "fin": 5.06,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 5.06,
+     "fin": 5.24,
+     "p": 0.998
+    },
+    {
+     "w": "boat",
+     "ini": 5.24,
+     "fin": 5.4,
+     "p": 0.849
+    },
+    {
+     "w": "ashore,",
+     "ini": 5.4,
+     "fin": 5.8,
+     "p": 0.997
+    },
+    {
+     "w": "and",
+     "ini": 6.08,
+     "fin": 6.16,
+     "p": 0.997
+    },
+    {
+     "w": "finds",
+     "ini": 6.16,
+     "fin": 6.44,
+     "p": 0.997
+    },
+    {
+     "w": "them.",
+     "ini": 6.44,
+     "fin": 6.72,
+     "p": 0.998
+    },
+    {
+     "w": "It",
+     "ini": 7.68,
+     "fin": 7.84,
+     "p": 0.993
+    },
+    {
+     "w": "takes",
+     "ini": 7.84,
+     "fin": 8.04,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 8.04,
+     "fin": 8.2,
+     "p": 0.997
+    },
+    {
+     "w": "three",
+     "ini": 8.2,
+     "fin": 8.42,
+     "p": 0.952
+    },
+    {
+     "w": "men",
+     "ini": 8.42,
+     "fin": 8.6,
+     "p": 0.998
+    },
+    {
+     "w": "away.",
+     "ini": 8.6,
+     "fin": 8.88,
+     "p": 0.999
+    },
+    {
+     "w": "In",
+     "ini": 9.66,
+     "fin": 9.82,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 9.82,
+     "fin": 9.9,
+     "p": 0.999
+    },
+    {
+     "w": "south,",
+     "ini": 9.9,
+     "fin": 10.2,
+     "p": 0.668
+    },
+    {
+     "w": "nobody",
+     "ini": 10.66,
+     "fin": 10.98,
+     "p": 0.997
+    },
+    {
+     "w": "ever",
+     "ini": 10.98,
+     "fin": 11.18,
+     "p": 0.997
+    },
+    {
+     "w": "knows.",
+     "ini": 11.18,
+     "fin": 11.46,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "W07d",
+     "texto": "In May of 1865, a Portuguese ship springs a leak off the north coast, sends a boat ashore, and finds them. It takes the three men away. In the south, nobody ever knows.",
+     "ini": 0.0,
+     "fin": 11.46
+    }
+   ],
+   "final_db": -65.7,
+   "pico_db": -12.1
+  },
+  {
+   "id": "W08a_W08b",
+   "texto": "Two months later, the others stop waiting too. They've rebuilt their small boat, and on July 19th, three of the five sail for New Zealand. Five days of open water. More than two hundred and fifty miles. They make it.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.9,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.6,
+     "dur_s": 13.84,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.903,
+     "transcripcion": "Two months later, the others stop waiting too.  They've rebuilt their small boat and on July 19th, three of the five sail for New Zealand.  Five days of open water, more than 250 miles.  They make it."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.875,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.25,
+     "dur_s": 12.56,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.8,
+     "transcripcion": "Two months later, the others stop waiting too.  They've rebuilt their small boat and on July 19, three of the five sail for New Zealand.  Five days of open water, more than 250 miles, they make it."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 1.94,
+     "dur_s": 15.04,
+     "vocales_s": 3.66,
+     "atasco": false,
+     "total": 2.77,
+     "transcripcion": "Two months later the others stop waiting, too  They've rebuilt their small boat and on July 19th three of the five sail for New Zealand  Five days of open water  More than 250 miles they make it"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.875,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.45,
+     "dur_s": 14.64,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "Two months later, the others stop waiting too.  They've rebuilt their small boat and on July 19, three of the five sail for New Zealand.  Five days of open water, more than 250 miles.  They make it."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.9,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 89,
+     "expr_st": 2.87,
+     "dur_s": 14.08,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 2.961,
+     "transcripcion": "Two months later, the others stop waiting too.  They've rebuilt their small boat and on July 19th, three of the five sail for New Zealand.  Five days of open water, more than 250 miles, they make it."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.9,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.38,
+     "dur_s": 13.76,
+     "vocales_s": 4.0,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "Two months later, the others stop waiting too.  They've rebuilt their small boat and on July 19th, three of the five sail for New Zealand.  Five days of open water, more than 250 miles, they make it."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Two",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.884
+    },
+    {
+     "w": "months",
+     "ini": 0.66,
+     "fin": 0.84,
+     "p": 0.997
+    },
+    {
+     "w": "later,",
+     "ini": 0.84,
+     "fin": 1.16,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 1.6,
+     "fin": 1.68,
+     "p": 0.994
+    },
+    {
+     "w": "others",
+     "ini": 1.68,
+     "fin": 1.9,
+     "p": 0.981
+    },
+    {
+     "w": "stop",
+     "ini": 1.9,
+     "fin": 2.14,
+     "p": 0.697
+    },
+    {
+     "w": "waiting",
+     "ini": 2.14,
+     "fin": 2.42,
+     "p": 0.992
+    },
+    {
+     "w": "too.",
+     "ini": 2.42,
+     "fin": 2.76,
+     "p": 0.407
+    },
+    {
+     "w": "They've",
+     "ini": 3.76,
+     "fin": 4.0,
+     "p": 0.962
+    },
+    {
+     "w": "rebuilt",
+     "ini": 4.0,
+     "fin": 4.3,
+     "p": 0.986
+    },
+    {
+     "w": "their",
+     "ini": 4.3,
+     "fin": 4.52,
+     "p": 0.998
+    },
+    {
+     "w": "small",
+     "ini": 4.52,
+     "fin": 4.82,
+     "p": 0.998
+    },
+    {
+     "w": "boat",
+     "ini": 4.82,
+     "fin": 5.14,
+     "p": 0.998
+    },
+    {
+     "w": "and",
+     "ini": 5.14,
+     "fin": 5.62,
+     "p": 0.661
+    },
+    {
+     "w": "on",
+     "ini": 5.62,
+     "fin": 5.74,
+     "p": 0.919
+    },
+    {
+     "w": "July",
+     "ini": 5.74,
+     "fin": 5.94,
+     "p": 0.99
+    },
+    {
+     "w": "19th,",
+     "ini": 5.94,
+     "fin": 6.94,
+     "p": 0.843
+    },
+    {
+     "w": "three",
+     "ini": 6.96,
+     "fin": 7.26,
+     "p": 0.948
+    },
+    {
+     "w": "of",
+     "ini": 7.26,
+     "fin": 7.42,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 7.42,
+     "fin": 7.5,
+     "p": 0.996
+    },
+    {
+     "w": "five",
+     "ini": 7.5,
+     "fin": 7.76,
+     "p": 0.961
+    },
+    {
+     "w": "sail",
+     "ini": 7.76,
+     "fin": 8.02,
+     "p": 0.984
+    },
+    {
+     "w": "for",
+     "ini": 8.02,
+     "fin": 8.22,
+     "p": 0.983
+    },
+    {
+     "w": "New",
+     "ini": 8.22,
+     "fin": 8.32,
+     "p": 0.994
+    },
+    {
+     "w": "Zealand.",
+     "ini": 8.32,
+     "fin": 8.66,
+     "p": 0.997
+    },
+    {
+     "w": "Five",
+     "ini": 9.34,
+     "fin": 9.62,
+     "p": 0.974
+    },
+    {
+     "w": "days",
+     "ini": 9.62,
+     "fin": 9.86,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 9.86,
+     "fin": 10.04,
+     "p": 0.999
+    },
+    {
+     "w": "open",
+     "ini": 10.04,
+     "fin": 10.22,
+     "p": 0.996
+    },
+    {
+     "w": "water,",
+     "ini": 10.22,
+     "fin": 10.56,
+     "p": 0.993
+    },
+    {
+     "w": "more",
+     "ini": 11.18,
+     "fin": 11.36,
+     "p": 0.996
+    },
+    {
+     "w": "than",
+     "ini": 11.36,
+     "fin": 11.52,
+     "p": 0.996
+    },
+    {
+     "w": "250",
+     "ini": 11.52,
+     "fin": 12.22,
+     "p": 0.968
+    },
+    {
+     "w": "miles,",
+     "ini": 12.22,
+     "fin": 12.6,
+     "p": 0.991
+    },
+    {
+     "w": "they",
+     "ini": 13.48,
+     "fin": 13.6,
+     "p": 0.984
+    },
+    {
+     "w": "make",
+     "ini": 13.6,
+     "fin": 13.8,
+     "p": 0.998
+    },
+    {
+     "w": "it.",
+     "ini": 13.8,
+     "fin": 13.94,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "W08a",
+     "texto": "Two months later, the others stop waiting too. They've rebuilt their small boat, and on July 19th, three of the five sail for New Zealand.",
+     "ini": 0.0,
+     "fin": 8.66
+    },
+    {
+     "id": "W08b",
+     "texto": "Five days of open water. More than two hundred and fifty miles. They make it.",
+     "ini": 9.34,
+     "fin": 13.94
+    }
+   ],
+   "final_db": -50.5,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.8,
+  "duracion_s": 26.48,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.95,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.98,
+ "media_expr_st": 2.945,
+ "media_f0_hz": 92.5
+}

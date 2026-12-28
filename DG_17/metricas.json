@@ -1,0 +1,622 @@
+{
+ "guion": "DG_17.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W10b",
+   "texto": "But no people. And one of the crews makes a point that's hard to argue with. Anyone desperate enough to make smoke would have come running at the sight of a ship.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.969,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 2.94,
+     "dur_s": 7.76,
+     "vocales_s": 6.06,
+     "atasco": false,
+     "total": 3.031,
+     "transcripcion": "But no people, and one of the crews makes a point that's hard to argue with.  Anyone desperate enough to make smoke would have come running at the site of a ship."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.969,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.86,
+     "dur_s": 8.4,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 3.027,
+     "transcripcion": "But no people and one of the crews makes a point. That's hard to argue with  Anyone desperate enough to make smoke would have come running at the site of a ship"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.969,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 112,
+     "expr_st": 2.45,
+     "dur_s": 8.16,
+     "vocales_s": 5.76,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "but no people, and one of the crews makes a point that's hard to argue with.  Anyone desperate enough to make smoke would have come running at the side of a ship."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.969,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.96,
+     "dur_s": 7.6,
+     "vocales_s": 6.18,
+     "atasco": false,
+     "total": 3.034,
+     "transcripcion": "But no people, and one of the crews makes a point that's hard to argue with.  Anyone desperate enough to make smoke would have come running at the side of a ship."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.969,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 2.74,
+     "dur_s": 7.68,
+     "vocales_s": 6.12,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "But no people, and one of the crews makes a point that's hard to argue with.  Anyone desperate enough to make smoke would have come running at the site of a ship."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.969,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.43,
+     "dur_s": 8.4,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "But no people and one of the crews makes a point that's hard to argue with  Anyone desperate enough to make smoke would have come running at the site of a ship"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "But",
+     "ini": 0.0,
+     "fin": 0.44,
+     "p": 0.686
+    },
+    {
+     "w": "no",
+     "ini": 0.44,
+     "fin": 0.6,
+     "p": 0.977
+    },
+    {
+     "w": "people,",
+     "ini": 0.6,
+     "fin": 0.92,
+     "p": 0.987
+    },
+    {
+     "w": "and",
+     "ini": 1.32,
+     "fin": 1.42,
+     "p": 0.997
+    },
+    {
+     "w": "one",
+     "ini": 1.42,
+     "fin": 1.58,
+     "p": 0.997
+    },
+    {
+     "w": "of",
+     "ini": 1.58,
+     "fin": 1.66,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 1.66,
+     "fin": 1.76,
+     "p": 0.998
+    },
+    {
+     "w": "crews",
+     "ini": 1.76,
+     "fin": 1.96,
+     "p": 0.968
+    },
+    {
+     "w": "makes",
+     "ini": 1.96,
+     "fin": 2.22,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 2.22,
+     "fin": 2.34,
+     "p": 0.996
+    },
+    {
+     "w": "point",
+     "ini": 2.34,
+     "fin": 2.58,
+     "p": 0.999
+    },
+    {
+     "w": "that's",
+     "ini": 2.58,
+     "fin": 2.86,
+     "p": 0.977
+    },
+    {
+     "w": "hard",
+     "ini": 2.86,
+     "fin": 3.04,
+     "p": 0.999
+    },
+    {
+     "w": "to",
+     "ini": 3.04,
+     "fin": 3.18,
+     "p": 0.999
+    },
+    {
+     "w": "argue",
+     "ini": 3.18,
+     "fin": 3.4,
+     "p": 0.996
+    },
+    {
+     "w": "with.",
+     "ini": 3.4,
+     "fin": 3.68,
+     "p": 0.998
+    },
+    {
+     "w": "Anyone",
+     "ini": 4.18,
+     "fin": 4.58,
+     "p": 0.988
+    },
+    {
+     "w": "desperate",
+     "ini": 4.58,
+     "fin": 4.98,
+     "p": 0.994
+    },
+    {
+     "w": "enough",
+     "ini": 4.98,
+     "fin": 5.26,
+     "p": 0.989
+    },
+    {
+     "w": "to",
+     "ini": 5.26,
+     "fin": 5.42,
+     "p": 0.999
+    },
+    {
+     "w": "make",
+     "ini": 5.42,
+     "fin": 5.56,
+     "p": 0.998
+    },
+    {
+     "w": "smoke",
+     "ini": 5.56,
+     "fin": 5.88,
+     "p": 0.989
+    },
+    {
+     "w": "would",
+     "ini": 5.88,
+     "fin": 6.1,
+     "p": 0.93
+    },
+    {
+     "w": "have",
+     "ini": 6.1,
+     "fin": 6.18,
+     "p": 0.841
+    },
+    {
+     "w": "come",
+     "ini": 6.18,
+     "fin": 6.32,
+     "p": 0.997
+    },
+    {
+     "w": "running",
+     "ini": 6.32,
+     "fin": 6.6,
+     "p": 0.999
+    },
+    {
+     "w": "at",
+     "ini": 6.6,
+     "fin": 6.74,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 6.74,
+     "fin": 6.84,
+     "p": 0.999
+    },
+    {
+     "w": "side",
+     "ini": 6.84,
+     "fin": 7.06,
+     "p": 0.359
+    },
+    {
+     "w": "of",
+     "ini": 7.06,
+     "fin": 7.14,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 7.14,
+     "fin": 7.22,
+     "p": 0.972
+    },
+    {
+     "w": "ship.",
+     "ini": 7.22,
+     "fin": 7.42,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "W10b",
+     "texto": "But no people. And one of the crews makes a point that's hard to argue with. Anyone desperate enough to make smoke would have come running at the sight of a ship.",
+     "ini": 0.0,
+     "fin": 7.42
+    }
+   ],
+   "final_db": -36.2,
+   "pico_db": -12.4
+  },
+  {
+   "id": "W11a",
+   "texto": "Then, in 1866, another ship is lost on those islands. The General Grant. Her survivors spend a year and a half there, and some of them live for a time in Musgrave's old house.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 88,
+     "expr_st": 1.99,
+     "dur_s": 11.2,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "Then in 1866 another ship is lost on those islands the general grant her survivors spend a year and a half there and  Some of them live for a time in Musgraves old house"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.8,
+     "dur_s": 12.48,
+     "vocales_s": 3.85,
+     "atasco": false,
+     "total": 3.043,
+     "transcripcion": "Then, in 1866, another ship is lost on those islands, the General Grant.  Her survivors spend a year and a half there, and some of them live for a time in Musgrave's  old house."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.32,
+     "dur_s": 11.6,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "Then, in 1866, another ship is lost on those islands.  The general grant.  Her survivors spend a year and a half there, and some of them live for a time in Musgrave's  old house."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 90,
+     "expr_st": 1.74,
+     "dur_s": 11.28,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Then, in 1866, another ship is lost on those islands.  The General Grant.  Her survivors spend a year and a half there, and some of them live for a time in Musgrave's  old house."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 2.7,
+     "dur_s": 11.36,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 3.022,
+     "transcripcion": "Then in 1866, another ship is lost on those islands, the General Grant.  Her survivors spend a year and a half there, and some of them live for a time in Musgrave's old house."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.4,
+     "dur_s": 10.8,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "Then in 1866 another ship is lost on those islands, the General Grant.  Her survivors spend a year and a half there, and some of them live for a time in Musgrave's old house."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Then,",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.952
+    },
+    {
+     "w": "in",
+     "ini": 0.72,
+     "fin": 0.84,
+     "p": 0.996
+    },
+    {
+     "w": "1866,",
+     "ini": 0.84,
+     "fin": 1.94,
+     "p": 0.995
+    },
+    {
+     "w": "another",
+     "ini": 2.64,
+     "fin": 2.86,
+     "p": 0.996
+    },
+    {
+     "w": "ship",
+     "ini": 2.86,
+     "fin": 3.2,
+     "p": 0.999
+    },
+    {
+     "w": "is",
+     "ini": 3.2,
+     "fin": 3.36,
+     "p": 0.899
+    },
+    {
+     "w": "lost",
+     "ini": 3.36,
+     "fin": 3.62,
+     "p": 0.999
+    },
+    {
+     "w": "on",
+     "ini": 3.62,
+     "fin": 3.84,
+     "p": 0.996
+    },
+    {
+     "w": "those",
+     "ini": 3.84,
+     "fin": 4.02,
+     "p": 0.982
+    },
+    {
+     "w": "islands,",
+     "ini": 4.02,
+     "fin": 4.32,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 5.32,
+     "fin": 5.42,
+     "p": 0.964
+    },
+    {
+     "w": "General",
+     "ini": 5.42,
+     "fin": 5.72,
+     "p": 0.778
+    },
+    {
+     "w": "Grant.",
+     "ini": 5.72,
+     "fin": 6.06,
+     "p": 0.992
+    },
+    {
+     "w": "Her",
+     "ini": 7.42,
+     "fin": 7.54,
+     "p": 0.988
+    },
+    {
+     "w": "survivors",
+     "ini": 7.54,
+     "fin": 7.94,
+     "p": 0.989
+    },
+    {
+     "w": "spend",
+     "ini": 7.94,
+     "fin": 8.32,
+     "p": 0.86
+    },
+    {
+     "w": "a",
+     "ini": 8.32,
+     "fin": 8.44,
+     "p": 0.992
+    },
+    {
+     "w": "year",
+     "ini": 8.44,
+     "fin": 8.64,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 8.64,
+     "fin": 8.76,
+     "p": 0.941
+    },
+    {
+     "w": "a",
+     "ini": 8.76,
+     "fin": 8.86,
+     "p": 0.99
+    },
+    {
+     "w": "half",
+     "ini": 8.86,
+     "fin": 9.1,
+     "p": 0.999
+    },
+    {
+     "w": "there,",
+     "ini": 9.1,
+     "fin": 9.32,
+     "p": 0.995
+    },
+    {
+     "w": "and",
+     "ini": 9.72,
+     "fin": 9.88,
+     "p": 0.995
+    },
+    {
+     "w": "some",
+     "ini": 9.88,
+     "fin": 10.1,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 10.1,
+     "fin": 10.22,
+     "p": 0.995
+    },
+    {
+     "w": "them",
+     "ini": 10.22,
+     "fin": 10.32,
+     "p": 0.998
+    },
+    {
+     "w": "live",
+     "ini": 10.32,
+     "fin": 10.54,
+     "p": 0.995
+    },
+    {
+     "w": "for",
+     "ini": 10.54,
+     "fin": 10.74,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 10.74,
+     "fin": 10.82,
+     "p": 0.996
+    },
+    {
+     "w": "time",
+     "ini": 10.82,
+     "fin": 11.06,
+     "p": 0.999
+    },
+    {
+     "w": "in",
+     "ini": 11.06,
+     "fin": 11.22,
+     "p": 0.994
+    },
+    {
+     "w": "Musgrave's",
+     "ini": 11.22,
+     "fin": 11.72,
+     "p": 0.895
+    },
+    {
+     "w": "old",
+     "ini": 11.72,
+     "fin": 11.84,
+     "p": 0.873
+    },
+    {
+     "w": "house.",
+     "ini": 11.84,
+     "fin": 12.14,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "W11a",
+     "texto": "Then, in 1866, another ship is lost on those islands. The General Grant. Her survivors spend a year and a half there, and some of them live for a time in Musgrave's old house.",
+     "ini": 0.0,
+     "fin": 12.14
+    }
+   ],
+   "final_db": -70.8,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 20.56,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.984,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 2.88,
+ "media_f0_hz": 100.0
+}

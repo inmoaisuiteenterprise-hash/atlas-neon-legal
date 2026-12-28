@@ -1,0 +1,351 @@
+{
+ "guion": "DG_22.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W14c",
+   "texto": "It began with a few marks in the mud. Five men looked at them, and understood that somebody had been there before them. And because they told the world, the next ones to be lost there were found.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.31,
+     "dur_s": 9.68,
+     "vocales_s": 5.58,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "It began with a few marks in the mud.  Five men looked at them and understood that somebody had been there before them.  And because they told the world, the next ones to be lost, they were found."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 107,
+     "expr_st": 2.58,
+     "dur_s": 10.4,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.993,
+     "transcripcion": "It began with a few marks in the mud.  Five men looked at them and understood that somebody had been there before them.  And because they told the world, the next ones to be lost there were found."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.32,
+     "dur_s": 11.28,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "It began with a few marks in the mud.  Five men looked at them and understood that somebody had been there before them,  and because they told the world, the next ones to be lost there were found."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 94,
+     "expr_st": 2.47,
+     "dur_s": 10.8,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.98,
+     "transcripcion": "It began with a few marks in the mud.  Five men looked at them and understood that somebody had been there before them.  And because they told the world, the next ones to be lost there were found."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 2.15,
+     "dur_s": 10.64,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "It began with a few marks in the mud, five men looked at them  and understood that somebody had been there before them,  and because they told the world, the next ones to be lost there were found."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.974,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 91,
+     "expr_st": 2.07,
+     "dur_s": 10.4,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "It began with a few marks in the mud.  Five men looked at them and understood that somebody had been there before them.  And because they told the world, the next ones to be lost, they were found."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "It",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.878
+    },
+    {
+     "w": "began",
+     "ini": 0.4,
+     "fin": 0.7,
+     "p": 0.998
+    },
+    {
+     "w": "with",
+     "ini": 0.7,
+     "fin": 0.88,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 0.88,
+     "fin": 0.98,
+     "p": 0.991
+    },
+    {
+     "w": "few",
+     "ini": 0.98,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "marks",
+     "ini": 1.16,
+     "fin": 1.46,
+     "p": 0.992
+    },
+    {
+     "w": "in",
+     "ini": 1.46,
+     "fin": 1.64,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 1.64,
+     "fin": 1.72,
+     "p": 0.998
+    },
+    {
+     "w": "mud.",
+     "ini": 1.72,
+     "fin": 1.96,
+     "p": 0.998
+    },
+    {
+     "w": "Five",
+     "ini": 2.6,
+     "fin": 2.78,
+     "p": 0.972
+    },
+    {
+     "w": "men",
+     "ini": 2.78,
+     "fin": 3.08,
+     "p": 0.999
+    },
+    {
+     "w": "looked",
+     "ini": 3.08,
+     "fin": 3.32,
+     "p": 0.995
+    },
+    {
+     "w": "at",
+     "ini": 3.32,
+     "fin": 3.52,
+     "p": 0.999
+    },
+    {
+     "w": "them",
+     "ini": 3.52,
+     "fin": 3.72,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 3.72,
+     "fin": 4.12,
+     "p": 0.812
+    },
+    {
+     "w": "understood",
+     "ini": 4.12,
+     "fin": 4.5,
+     "p": 0.996
+    },
+    {
+     "w": "that",
+     "ini": 4.5,
+     "fin": 4.74,
+     "p": 0.989
+    },
+    {
+     "w": "somebody",
+     "ini": 4.74,
+     "fin": 5.08,
+     "p": 0.988
+    },
+    {
+     "w": "had",
+     "ini": 5.08,
+     "fin": 5.28,
+     "p": 0.998
+    },
+    {
+     "w": "been",
+     "ini": 5.28,
+     "fin": 5.46,
+     "p": 0.999
+    },
+    {
+     "w": "there",
+     "ini": 5.46,
+     "fin": 5.62,
+     "p": 0.993
+    },
+    {
+     "w": "before",
+     "ini": 5.62,
+     "fin": 5.92,
+     "p": 0.999
+    },
+    {
+     "w": "them.",
+     "ini": 5.92,
+     "fin": 6.24,
+     "p": 0.999
+    },
+    {
+     "w": "And",
+     "ini": 6.72,
+     "fin": 6.84,
+     "p": 0.964
+    },
+    {
+     "w": "because",
+     "ini": 6.84,
+     "fin": 7.08,
+     "p": 0.975
+    },
+    {
+     "w": "they",
+     "ini": 7.08,
+     "fin": 7.3,
+     "p": 0.998
+    },
+    {
+     "w": "told",
+     "ini": 7.3,
+     "fin": 7.52,
+     "p": 0.987
+    },
+    {
+     "w": "the",
+     "ini": 7.52,
+     "fin": 7.7,
+     "p": 0.999
+    },
+    {
+     "w": "world,",
+     "ini": 7.7,
+     "fin": 8.0,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 8.4,
+     "fin": 8.5,
+     "p": 0.993
+    },
+    {
+     "w": "next",
+     "ini": 8.5,
+     "fin": 8.74,
+     "p": 0.997
+    },
+    {
+     "w": "ones",
+     "ini": 8.74,
+     "fin": 8.92,
+     "p": 0.985
+    },
+    {
+     "w": "to",
+     "ini": 8.92,
+     "fin": 9.1,
+     "p": 0.998
+    },
+    {
+     "w": "be",
+     "ini": 9.1,
+     "fin": 9.2,
+     "p": 0.998
+    },
+    {
+     "w": "lost",
+     "ini": 9.2,
+     "fin": 9.46,
+     "p": 0.998
+    },
+    {
+     "w": "there",
+     "ini": 9.46,
+     "fin": 9.68,
+     "p": 0.801
+    },
+    {
+     "w": "were",
+     "ini": 9.68,
+     "fin": 9.82,
+     "p": 0.993
+    },
+    {
+     "w": "found.",
+     "ini": 9.82,
+     "fin": 10.14,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "W14c",
+     "texto": "It began with a few marks in the mud. Five men looked at them, and understood that somebody had been there before them. And because they told the world, the next ones to be lost there were found.",
+     "ini": 0.0,
+     "fin": 10.14
+    }
+   ],
+   "final_db": -32.3,
+   "pico_db": -11.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -17.4,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 10.77,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.984,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.58,
+ "media_f0_hz": 107.0
+}

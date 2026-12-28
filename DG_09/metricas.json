@@ -1,0 +1,610 @@
+{
+ "guion": "DG_09.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W06e_W06f",
+   "texto": "To show above those hills, the smoke would have had to climb almost five thousand feet. Maybe one of them climbed a summit. Maybe the clouds caught the glow. But from that beach, the best signal on the island was invisible.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.951,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 106,
+     "expr_st": 2.4,
+     "dur_s": 12.16,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "To show above those hills the smoke would have had to climb almost 5,000 feet  Maybe one of them climbed a summit  Maybe the clouds caught the glow but from that beach the best signal on the island was invisible"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.951,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.4,
+     "dur_s": 13.04,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "To show above those hills, the smoke would have had to climb almost 5,000 feet.  Maybe one of them climbed a summit, maybe the clouds caught the glow,  but from that beach, the best signal on the island was invisible."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.951,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.83,
+     "dur_s": 12.08,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 3.198,
+     "transcripcion": "To show above those hills the smoke would have had to climb almost 5,000 feet  Maybe one of them climbed a summit. Maybe the clouds caught the glow  But from that beach the best signal on the island was invisible"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.951,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 2.11,
+     "dur_s": 12.72,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "To show above those hills the smoke would have had to climb almost 5,000 feet  Maybe one of them climbed a summit. Maybe the clouds caught the glow  But from that beach the best signal on the island was invisible"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.951,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 105,
+     "expr_st": 2.79,
+     "dur_s": 12.08,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "to show above those hills the smoke would have had to climb almost 5,000 feet.  Maybe one of them climbed a summit, maybe the clouds caught the glow,  but from that beach the best signal on the island was invisible."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.951,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 2.39,
+     "dur_s": 11.6,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "To show above those hills, the smoke would have had to climb almost 5,000 feet.  Maybe one of them climbed a summit. Maybe the clouds caught the glow.  But from that beach, the best signal on the island was invisible."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "To",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.952
+    },
+    {
+     "w": "show",
+     "ini": 0.52,
+     "fin": 0.72,
+     "p": 0.999
+    },
+    {
+     "w": "above",
+     "ini": 0.72,
+     "fin": 0.96,
+     "p": 0.993
+    },
+    {
+     "w": "those",
+     "ini": 0.96,
+     "fin": 1.2,
+     "p": 0.991
+    },
+    {
+     "w": "hills",
+     "ini": 1.2,
+     "fin": 1.5,
+     "p": 0.978
+    },
+    {
+     "w": "the",
+     "ini": 1.5,
+     "fin": 1.72,
+     "p": 0.599
+    },
+    {
+     "w": "smoke",
+     "ini": 1.72,
+     "fin": 2.0,
+     "p": 0.997
+    },
+    {
+     "w": "would",
+     "ini": 2.0,
+     "fin": 2.14,
+     "p": 0.992
+    },
+    {
+     "w": "have",
+     "ini": 2.14,
+     "fin": 2.26,
+     "p": 0.986
+    },
+    {
+     "w": "had",
+     "ini": 2.26,
+     "fin": 2.4,
+     "p": 0.991
+    },
+    {
+     "w": "to",
+     "ini": 2.4,
+     "fin": 2.52,
+     "p": 0.999
+    },
+    {
+     "w": "climb",
+     "ini": 2.52,
+     "fin": 2.74,
+     "p": 0.998
+    },
+    {
+     "w": "almost",
+     "ini": 2.74,
+     "fin": 3.02,
+     "p": 0.995
+    },
+    {
+     "w": "5",
+     "ini": 3.02,
+     "fin": 3.38,
+     "p": 0.632
+    },
+    {
+     "w": ",000",
+     "ini": 3.38,
+     "fin": 3.74,
+     "p": 0.988
+    },
+    {
+     "w": "feet",
+     "ini": 3.74,
+     "fin": 4.0,
+     "p": 0.978
+    },
+    {
+     "w": "Maybe",
+     "ini": 4.0,
+     "fin": 4.82,
+     "p": 0.353
+    },
+    {
+     "w": "one",
+     "ini": 4.82,
+     "fin": 5.06,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 5.06,
+     "fin": 5.14,
+     "p": 1.0
+    },
+    {
+     "w": "them",
+     "ini": 5.14,
+     "fin": 5.24,
+     "p": 0.999
+    },
+    {
+     "w": "climbed",
+     "ini": 5.24,
+     "fin": 5.46,
+     "p": 0.973
+    },
+    {
+     "w": "a",
+     "ini": 5.46,
+     "fin": 5.62,
+     "p": 0.857
+    },
+    {
+     "w": "summit.",
+     "ini": 5.62,
+     "fin": 5.88,
+     "p": 0.996
+    },
+    {
+     "w": "Maybe",
+     "ini": 6.36,
+     "fin": 6.84,
+     "p": 0.976
+    },
+    {
+     "w": "the",
+     "ini": 6.84,
+     "fin": 7.0,
+     "p": 0.999
+    },
+    {
+     "w": "clouds",
+     "ini": 7.0,
+     "fin": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "caught",
+     "ini": 7.3,
+     "fin": 7.56,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 7.56,
+     "fin": 7.74,
+     "p": 0.999
+    },
+    {
+     "w": "glow",
+     "ini": 7.74,
+     "fin": 7.98,
+     "p": 0.978
+    },
+    {
+     "w": "But",
+     "ini": 7.98,
+     "fin": 8.92,
+     "p": 0.441
+    },
+    {
+     "w": "from",
+     "ini": 8.92,
+     "fin": 9.12,
+     "p": 0.999
+    },
+    {
+     "w": "that",
+     "ini": 9.12,
+     "fin": 9.3,
+     "p": 1.0
+    },
+    {
+     "w": "beach",
+     "ini": 9.3,
+     "fin": 9.6,
+     "p": 0.962
+    },
+    {
+     "w": "the",
+     "ini": 9.6,
+     "fin": 10.12,
+     "p": 0.782
+    },
+    {
+     "w": "best",
+     "ini": 10.12,
+     "fin": 10.38,
+     "p": 0.998
+    },
+    {
+     "w": "signal",
+     "ini": 10.38,
+     "fin": 10.76,
+     "p": 0.999
+    },
+    {
+     "w": "on",
+     "ini": 10.76,
+     "fin": 10.94,
+     "p": 1.0
+    },
+    {
+     "w": "the",
+     "ini": 10.94,
+     "fin": 11.04,
+     "p": 1.0
+    },
+    {
+     "w": "island",
+     "ini": 11.04,
+     "fin": 11.26,
+     "p": 0.965
+    },
+    {
+     "w": "was",
+     "ini": 11.26,
+     "fin": 11.46,
+     "p": 0.999
+    },
+    {
+     "w": "invisible",
+     "ini": 11.46,
+     "fin": 11.78,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "W06e",
+     "texto": "To show above those hills, the smoke would have had to climb almost five thousand feet.",
+     "ini": 0.0,
+     "fin": 4.0
+    },
+    {
+     "id": "W06f",
+     "texto": "Maybe one of them climbed a summit. Maybe the clouds caught the glow. But from that beach, the best signal on the island was invisible.",
+     "ini": 4.0,
+     "fin": 11.78
+    }
+   ],
+   "final_db": -40.2,
+   "pico_db": -11.9
+  },
+  {
+   "id": "W06g",
+   "texto": "If you'd rather check the terrain than take a story on trust, subscribe to Obscurna. The strangest sign is still to come.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.955,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.19,
+     "dur_s": 7.28,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "If you'd rather check the terrain than take a story on trust, subscribe to Ubskirna.  The strangest sign is still to come."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.955,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 91,
+     "expr_st": 1.96,
+     "dur_s": 7.28,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "If you'd rather check the terrain than take a story on trust, subscribe to Obskerna.  The strangest sign is still to come."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.955,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.01,
+     "dur_s": 6.08,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "If you'd rather check the terrain than take a story on trust, subscribe to Ubskirna.  The strangest sign is still to come."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.955,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.01,
+     "dur_s": 7.12,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "If you'd rather check the terrain than take a story on trust, subscribe to Obskerna.  The strangest sign is still to come."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.955,
+     "parecido_ref": 0.977,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 111,
+     "expr_st": 2.94,
+     "dur_s": 6.56,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 3.008,
+     "transcripcion": "If you'd rather check the terrain than take a story on trust, subscribe to Upskirna.  The strangest sign is still to come."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.955,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.26,
+     "dur_s": 6.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "If you'd rather check the terrain than take a story on trust, subscribe to Obskirna.  The strangest sign is still to come."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "If",
+     "ini": 0.0,
+     "fin": 0.26,
+     "p": 0.842
+    },
+    {
+     "w": "you'd",
+     "ini": 0.26,
+     "fin": 0.46,
+     "p": 0.985
+    },
+    {
+     "w": "rather",
+     "ini": 0.46,
+     "fin": 0.62,
+     "p": 0.999
+    },
+    {
+     "w": "check",
+     "ini": 0.62,
+     "fin": 0.88,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 0.88,
+     "fin": 1.04,
+     "p": 0.992
+    },
+    {
+     "w": "terrain",
+     "ini": 1.04,
+     "fin": 1.38,
+     "p": 0.991
+    },
+    {
+     "w": "than",
+     "ini": 1.38,
+     "fin": 1.56,
+     "p": 0.922
+    },
+    {
+     "w": "take",
+     "ini": 1.56,
+     "fin": 1.74,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 1.74,
+     "fin": 1.82,
+     "p": 0.997
+    },
+    {
+     "w": "story",
+     "ini": 1.82,
+     "fin": 2.14,
+     "p": 0.996
+    },
+    {
+     "w": "on",
+     "ini": 2.14,
+     "fin": 2.28,
+     "p": 0.992
+    },
+    {
+     "w": "trust,",
+     "ini": 2.28,
+     "fin": 2.6,
+     "p": 0.868
+    },
+    {
+     "w": "subscribe",
+     "ini": 2.86,
+     "fin": 3.4,
+     "p": 0.987
+    },
+    {
+     "w": "to",
+     "ini": 3.4,
+     "fin": 3.64,
+     "p": 0.997
+    },
+    {
+     "w": "Upskirna.",
+     "ini": 3.64,
+     "fin": 4.2,
+     "p": 0.675
+    },
+    {
+     "w": "The",
+     "ini": 4.62,
+     "fin": 4.74,
+     "p": 0.989
+    },
+    {
+     "w": "strangest",
+     "ini": 4.74,
+     "fin": 5.26,
+     "p": 0.997
+    },
+    {
+     "w": "sign",
+     "ini": 5.26,
+     "fin": 5.56,
+     "p": 0.995
+    },
+    {
+     "w": "is",
+     "ini": 5.56,
+     "fin": 5.74,
+     "p": 0.995
+    },
+    {
+     "w": "still",
+     "ini": 5.74,
+     "fin": 5.98,
+     "p": 0.986
+    },
+    {
+     "w": "to",
+     "ini": 5.98,
+     "fin": 6.12,
+     "p": 0.999
+    },
+    {
+     "w": "come.",
+     "ini": 6.12,
+     "fin": 6.34,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "W06g",
+     "texto": "If you'd rather check the terrain than take a story on trust, subscribe to Obscurna. The strangest sign is still to come.",
+     "ini": 0.0,
+     "fin": 6.34
+    }
+   ],
+   "final_db": -60.8,
+   "pico_db": -12.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 19.38,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.953,
+ "media_parecido_ref": 0.982,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.385,
+ "media_f0_hz": 106.0
+}

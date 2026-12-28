@@ -1,0 +1,718 @@
+{
+ "guion": "DG_04.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W03e",
+   "texto": "Musgrave works it out like a detective. If a male and a female had been left here, there would be more dogs by now. So these two, he decides, were left here by someone.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 2.5,
+     "dur_s": 9.76,
+     "vocales_s": 5.43,
+     "atasco": false,
+     "total": 2.982,
+     "transcripcion": "Musgrave works it out like a detective.  If a male and a female had been left here,  there would be more dogs by now.  So these two, he decides, were left here by someone."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 117,
+     "expr_st": 2.7,
+     "dur_s": 9.84,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 3.019,
+     "transcripcion": "Musgrave works it out like a detective.  If a male and a female had been left here, there would be more dogs by now.  So these two, he decides, were left here by someone."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 104,
+     "expr_st": 2.21,
+     "dur_s": 9.84,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Musgrave works it out like a detective if a male and a female had been left here  There would be more dogs by now so these two he decides were left here by someone"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.95,
+     "dur_s": 9.84,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 3.073,
+     "transcripcion": "Musgrave works it out like a detective.  If a male and a female had been left here, there would be more dogs by now.  So these two, he decides, were left here by someone."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 106,
+     "expr_st": 2.65,
+     "dur_s": 10.16,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 3.01,
+     "transcripcion": "Musgrave works it out like a detective.  If a male and a female had been left here, there would be more dogs by now.  So these two, he decides, were left here by someone."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 1.83,
+     "dur_s": 10.32,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "Musgrave works it out like a detective.  If a male and a female had been left here,  there would be more dogs by now.  So these two, he decides, were left here by someone."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Musgrave",
+     "ini": 0.44,
+     "fin": 0.86,
+     "p": 0.922
+    },
+    {
+     "w": "works",
+     "ini": 0.86,
+     "fin": 1.08,
+     "p": 0.995
+    },
+    {
+     "w": "it",
+     "ini": 1.08,
+     "fin": 1.28,
+     "p": 0.996
+    },
+    {
+     "w": "out",
+     "ini": 1.28,
+     "fin": 1.42,
+     "p": 0.998
+    },
+    {
+     "w": "like",
+     "ini": 1.42,
+     "fin": 1.64,
+     "p": 0.985
+    },
+    {
+     "w": "a",
+     "ini": 1.64,
+     "fin": 1.72,
+     "p": 0.996
+    },
+    {
+     "w": "detective.",
+     "ini": 1.72,
+     "fin": 2.1,
+     "p": 0.993
+    },
+    {
+     "w": "If",
+     "ini": 2.62,
+     "fin": 2.78,
+     "p": 0.986
+    },
+    {
+     "w": "a",
+     "ini": 2.78,
+     "fin": 2.9,
+     "p": 0.996
+    },
+    {
+     "w": "male",
+     "ini": 2.9,
+     "fin": 3.16,
+     "p": 0.998
+    },
+    {
+     "w": "and",
+     "ini": 3.16,
+     "fin": 3.32,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 3.32,
+     "fin": 3.4,
+     "p": 0.954
+    },
+    {
+     "w": "female",
+     "ini": 3.4,
+     "fin": 3.68,
+     "p": 0.999
+    },
+    {
+     "w": "had",
+     "ini": 3.68,
+     "fin": 3.9,
+     "p": 0.997
+    },
+    {
+     "w": "been",
+     "ini": 3.9,
+     "fin": 4.06,
+     "p": 0.999
+    },
+    {
+     "w": "left",
+     "ini": 4.06,
+     "fin": 4.28,
+     "p": 0.999
+    },
+    {
+     "w": "here,",
+     "ini": 4.28,
+     "fin": 4.54,
+     "p": 0.998
+    },
+    {
+     "w": "there",
+     "ini": 4.92,
+     "fin": 5.08,
+     "p": 0.987
+    },
+    {
+     "w": "would",
+     "ini": 5.08,
+     "fin": 5.18,
+     "p": 0.996
+    },
+    {
+     "w": "be",
+     "ini": 5.18,
+     "fin": 5.3,
+     "p": 0.998
+    },
+    {
+     "w": "more",
+     "ini": 5.3,
+     "fin": 5.48,
+     "p": 0.999
+    },
+    {
+     "w": "dogs",
+     "ini": 5.48,
+     "fin": 5.82,
+     "p": 0.993
+    },
+    {
+     "w": "by",
+     "ini": 5.82,
+     "fin": 6.02,
+     "p": 0.999
+    },
+    {
+     "w": "now.",
+     "ini": 6.02,
+     "fin": 6.3,
+     "p": 0.999
+    },
+    {
+     "w": "So",
+     "ini": 6.76,
+     "fin": 6.96,
+     "p": 0.993
+    },
+    {
+     "w": "these",
+     "ini": 6.96,
+     "fin": 7.18,
+     "p": 0.944
+    },
+    {
+     "w": "two,",
+     "ini": 7.18,
+     "fin": 7.5,
+     "p": 0.985
+    },
+    {
+     "w": "he",
+     "ini": 7.68,
+     "fin": 7.76,
+     "p": 0.998
+    },
+    {
+     "w": "decides,",
+     "ini": 7.76,
+     "fin": 8.14,
+     "p": 0.996
+    },
+    {
+     "w": "were",
+     "ini": 8.54,
+     "fin": 8.64,
+     "p": 0.991
+    },
+    {
+     "w": "left",
+     "ini": 8.64,
+     "fin": 8.84,
+     "p": 0.999
+    },
+    {
+     "w": "here",
+     "ini": 8.84,
+     "fin": 9.02,
+     "p": 0.998
+    },
+    {
+     "w": "by",
+     "ini": 9.02,
+     "fin": 9.18,
+     "p": 0.999
+    },
+    {
+     "w": "someone.",
+     "ini": 9.18,
+     "fin": 9.5,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "W03e",
+     "texto": "Musgrave works it out like a detective. If a male and a female had been left here, there would be more dogs by now. So these two, he decides, were left here by someone.",
+     "ini": 0.44,
+     "fin": 9.5
+    }
+   ],
+   "final_db": -78.8,
+   "pico_db": -12.2
+  },
+  {
+   "id": "W03f_W03g",
+   "texto": "Raynal has a theory. Whalers, perhaps. Or settlers. There had been a small colony in the far north of the island, and it had failed more than ten years before. They go on hearing them bark, some nights. But they never find out whose dogs they were.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.55,
+     "dur_s": 14.4,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "Reinal has a theory. Wailers, perhaps, or settlers.  There had been a small colony in the far north of the island,  and it had failed more than ten years before.  They go on hearing them bark some nights,  but they never find out whose dogs they were."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 93,
+     "expr_st": 2.19,
+     "dur_s": 14.24,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Reinal has a theory. Wailers, perhaps, or settlers.  There had been a small colony in the far north of the island,  and it had failed more than ten years before.  They go on hearing them bark some nights,  but they never find out whose dogs they were."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.979,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 1.88,
+     "dur_s": 13.92,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Reinal has a theory, whalers perhaps, or settlers.  There had been a small colony in the far north of the island, and it had failed more than  ten years before.  They go on hearing them bark some nights, but they never find out whose dogs they were."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.979,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.02,
+     "dur_s": 14.96,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "Reinal has a theory, whalers perhaps, or settlers.  There had been a small colony in the far north of the island,  and it had failed more than ten years before.  They go on hearing them bark some nights,  but they never find out whose dogs they were."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.0,
+     "dur_s": 13.76,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "Reinal has a theory, Whalers perhaps or Settlers, there had been a small colony in the far north of the island and it had failed more than 10 years before.  They go on hearing them bark some nights, but they never find out whose dogs they were."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 105,
+     "expr_st": 2.55,
+     "dur_s": 15.04,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.949,
+     "transcripcion": "Reinal has a theory. Wailers, perhaps, or settlers.  There had been a small colony in the far north of the island,  and it had failed more than ten years before.  They go on hearing them bark some nights.  But they never find out whose dogs they were."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Reinal",
+     "ini": 0.0,
+     "fin": 0.46,
+     "p": 0.393
+    },
+    {
+     "w": "has",
+     "ini": 0.46,
+     "fin": 0.72,
+     "p": 0.988
+    },
+    {
+     "w": "a",
+     "ini": 0.72,
+     "fin": 0.84,
+     "p": 0.995
+    },
+    {
+     "w": "theory.",
+     "ini": 0.84,
+     "fin": 1.18,
+     "p": 0.998
+    },
+    {
+     "w": "Wailers,",
+     "ini": 1.8,
+     "fin": 2.22,
+     "p": 0.72
+    },
+    {
+     "w": "perhaps,",
+     "ini": 2.24,
+     "fin": 2.52,
+     "p": 0.996
+    },
+    {
+     "w": "or",
+     "ini": 2.98,
+     "fin": 3.06,
+     "p": 0.981
+    },
+    {
+     "w": "settlers.",
+     "ini": 3.06,
+     "fin": 3.4,
+     "p": 0.943
+    },
+    {
+     "w": "There",
+     "ini": 4.44,
+     "fin": 4.66,
+     "p": 0.989
+    },
+    {
+     "w": "had",
+     "ini": 4.66,
+     "fin": 4.76,
+     "p": 0.971
+    },
+    {
+     "w": "been",
+     "ini": 4.76,
+     "fin": 4.9,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 4.9,
+     "fin": 4.98,
+     "p": 0.997
+    },
+    {
+     "w": "small",
+     "ini": 4.98,
+     "fin": 5.28,
+     "p": 0.998
+    },
+    {
+     "w": "colony",
+     "ini": 5.28,
+     "fin": 5.76,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 5.76,
+     "fin": 5.92,
+     "p": 0.987
+    },
+    {
+     "w": "the",
+     "ini": 5.92,
+     "fin": 6.02,
+     "p": 0.998
+    },
+    {
+     "w": "far",
+     "ini": 6.02,
+     "fin": 6.28,
+     "p": 0.997
+    },
+    {
+     "w": "north",
+     "ini": 6.28,
+     "fin": 6.52,
+     "p": 0.934
+    },
+    {
+     "w": "of",
+     "ini": 6.52,
+     "fin": 6.74,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 6.74,
+     "fin": 6.84,
+     "p": 0.997
+    },
+    {
+     "w": "island,",
+     "ini": 6.84,
+     "fin": 7.12,
+     "p": 0.959
+    },
+    {
+     "w": "and",
+     "ini": 7.72,
+     "fin": 7.86,
+     "p": 0.986
+    },
+    {
+     "w": "it",
+     "ini": 7.86,
+     "fin": 7.96,
+     "p": 0.995
+    },
+    {
+     "w": "had",
+     "ini": 7.96,
+     "fin": 8.08,
+     "p": 0.993
+    },
+    {
+     "w": "failed",
+     "ini": 8.08,
+     "fin": 8.32,
+     "p": 0.995
+    },
+    {
+     "w": "more",
+     "ini": 8.32,
+     "fin": 8.56,
+     "p": 0.997
+    },
+    {
+     "w": "than",
+     "ini": 8.56,
+     "fin": 8.74,
+     "p": 0.998
+    },
+    {
+     "w": "ten",
+     "ini": 8.74,
+     "fin": 8.98,
+     "p": 0.655
+    },
+    {
+     "w": "years",
+     "ini": 8.98,
+     "fin": 9.2,
+     "p": 0.998
+    },
+    {
+     "w": "before.",
+     "ini": 9.2,
+     "fin": 9.56,
+     "p": 0.997
+    },
+    {
+     "w": "They",
+     "ini": 10.22,
+     "fin": 10.38,
+     "p": 0.99
+    },
+    {
+     "w": "go",
+     "ini": 10.38,
+     "fin": 10.52,
+     "p": 0.987
+    },
+    {
+     "w": "on",
+     "ini": 10.52,
+     "fin": 10.66,
+     "p": 0.991
+    },
+    {
+     "w": "hearing",
+     "ini": 10.66,
+     "fin": 10.88,
+     "p": 0.999
+    },
+    {
+     "w": "them",
+     "ini": 10.88,
+     "fin": 11.12,
+     "p": 0.987
+    },
+    {
+     "w": "bark",
+     "ini": 11.12,
+     "fin": 11.36,
+     "p": 0.992
+    },
+    {
+     "w": "some",
+     "ini": 11.36,
+     "fin": 11.66,
+     "p": 0.957
+    },
+    {
+     "w": "nights.",
+     "ini": 11.66,
+     "fin": 11.96,
+     "p": 0.993
+    },
+    {
+     "w": "But",
+     "ini": 12.86,
+     "fin": 13.1,
+     "p": 0.992
+    },
+    {
+     "w": "they",
+     "ini": 13.1,
+     "fin": 13.2,
+     "p": 0.988
+    },
+    {
+     "w": "never",
+     "ini": 13.2,
+     "fin": 13.38,
+     "p": 0.999
+    },
+    {
+     "w": "find",
+     "ini": 13.38,
+     "fin": 13.66,
+     "p": 0.931
+    },
+    {
+     "w": "out",
+     "ini": 13.66,
+     "fin": 13.82,
+     "p": 0.996
+    },
+    {
+     "w": "whose",
+     "ini": 13.82,
+     "fin": 13.98,
+     "p": 0.886
+    },
+    {
+     "w": "dogs",
+     "ini": 13.98,
+     "fin": 14.28,
+     "p": 0.996
+    },
+    {
+     "w": "they",
+     "ini": 14.28,
+     "fin": 14.52,
+     "p": 0.998
+    },
+    {
+     "w": "were.",
+     "ini": 14.52,
+     "fin": 14.7,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "W03f",
+     "texto": "Raynal has a theory. Whalers, perhaps. Or settlers. There had been a small colony in the far north of the island, and it had failed more than ten years before.",
+     "ini": 0.46,
+     "fin": 9.56
+    },
+    {
+     "id": "W03g",
+     "texto": "They go on hearing them bark, some nights. But they never find out whose dogs they were.",
+     "ini": 10.22,
+     "fin": 14.7
+    }
+   ],
+   "final_db": -71.2,
+   "pico_db": -10.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.3,
+  "ganancia_global_db": 1.0,
+  "duracion_s": 25.49,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.978,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.75,
+ "media_f0_hz": 102.0
+}

@@ -1,0 +1,550 @@
+{
+ "guion": "DG_18.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W11b_W11c",
+   "texto": "And one day, dogs come up to the door. One of them is a bulldog. Its ears had been cropped. So it had once belonged to somebody. The survivors decide the dogs haven't been on the island for long.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 1.9,
+     "dur_s": 11.68,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "And one day, dogs come up to the door.  One of them is a bulldog.  Its ears had been cropped, so it had once belonged to somebody.  The survivors decide the dogs haven't been on the island for long."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.59,
+     "dur_s": 11.2,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "And one day, dogs come up to the door, one of them is a bulldog.  Its ears had been cropped, so it had once belonged to somebody.  The survivors decide that dogs haven't been on the island for long."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 94,
+     "expr_st": 2.39,
+     "dur_s": 12.24,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.965,
+     "transcripcion": "And one day, dogs come up to the door.  One of them is a bulldog.  Its ears had been cropped, so it had once belonged to somebody.  The survivors decide the dogs haven't been on the island for long."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 2.41,
+     "dur_s": 11.12,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "And one day dogs come up to the door. One of them is a bulldog. Its ears had been cropped.  So it had once belonged to somebody. The survivors decide the dogs haven't been on the island for long."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 96,
+     "expr_st": 2.22,
+     "dur_s": 11.68,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "And one day dogs come up to the door.  One of them is a bulldog.  Its ears had been cropped, so it had once belonged to somebody.  The survivors decide the dogs haven't been on the island for long."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 94,
+     "expr_st": 2.42,
+     "dur_s": 13.44,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "And one day, dogs come up to the door.  One of them is a bulldog.  Its ears had been cropped, so it had once belonged to somebody.  The survivors decide the dogs haven't been on the island for long."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.38,
+     "p": 0.386
+    },
+    {
+     "w": "one",
+     "ini": 0.38,
+     "fin": 0.58,
+     "p": 0.977
+    },
+    {
+     "w": "day,",
+     "ini": 0.58,
+     "fin": 0.8,
+     "p": 0.998
+    },
+    {
+     "w": "dogs",
+     "ini": 0.84,
+     "fin": 1.16,
+     "p": 0.995
+    },
+    {
+     "w": "come",
+     "ini": 1.16,
+     "fin": 1.4,
+     "p": 0.924
+    },
+    {
+     "w": "up",
+     "ini": 1.4,
+     "fin": 1.52,
+     "p": 0.995
+    },
+    {
+     "w": "to",
+     "ini": 1.52,
+     "fin": 1.66,
+     "p": 0.974
+    },
+    {
+     "w": "the",
+     "ini": 1.66,
+     "fin": 1.74,
+     "p": 0.996
+    },
+    {
+     "w": "door,",
+     "ini": 1.74,
+     "fin": 2.02,
+     "p": 0.998
+    },
+    {
+     "w": "one",
+     "ini": 2.46,
+     "fin": 2.68,
+     "p": 0.944
+    },
+    {
+     "w": "of",
+     "ini": 2.68,
+     "fin": 2.8,
+     "p": 0.998
+    },
+    {
+     "w": "them",
+     "ini": 2.8,
+     "fin": 2.92,
+     "p": 0.998
+    },
+    {
+     "w": "is",
+     "ini": 2.92,
+     "fin": 3.02,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 3.02,
+     "fin": 3.12,
+     "p": 0.998
+    },
+    {
+     "w": "bulldog.",
+     "ini": 3.12,
+     "fin": 3.54,
+     "p": 0.959
+    },
+    {
+     "w": "Its",
+     "ini": 4.14,
+     "fin": 4.26,
+     "p": 0.859
+    },
+    {
+     "w": "ears",
+     "ini": 4.26,
+     "fin": 4.5,
+     "p": 0.994
+    },
+    {
+     "w": "had",
+     "ini": 4.5,
+     "fin": 4.68,
+     "p": 0.975
+    },
+    {
+     "w": "been",
+     "ini": 4.68,
+     "fin": 4.82,
+     "p": 0.999
+    },
+    {
+     "w": "cropped,",
+     "ini": 4.82,
+     "fin": 5.28,
+     "p": 0.982
+    },
+    {
+     "w": "so",
+     "ini": 5.58,
+     "fin": 5.86,
+     "p": 0.993
+    },
+    {
+     "w": "it",
+     "ini": 5.86,
+     "fin": 6.02,
+     "p": 0.991
+    },
+    {
+     "w": "had",
+     "ini": 6.02,
+     "fin": 6.1,
+     "p": 0.994
+    },
+    {
+     "w": "once",
+     "ini": 6.1,
+     "fin": 6.3,
+     "p": 0.998
+    },
+    {
+     "w": "belonged",
+     "ini": 6.3,
+     "fin": 6.62,
+     "p": 0.984
+    },
+    {
+     "w": "to",
+     "ini": 6.62,
+     "fin": 6.84,
+     "p": 0.997
+    },
+    {
+     "w": "somebody.",
+     "ini": 6.84,
+     "fin": 7.18,
+     "p": 0.995
+    },
+    {
+     "w": "The",
+     "ini": 8.14,
+     "fin": 8.22,
+     "p": 0.989
+    },
+    {
+     "w": "survivors",
+     "ini": 8.22,
+     "fin": 8.56,
+     "p": 0.985
+    },
+    {
+     "w": "decide",
+     "ini": 8.56,
+     "fin": 8.98,
+     "p": 0.966
+    },
+    {
+     "w": "that",
+     "ini": 8.98,
+     "fin": 9.16,
+     "p": 0.677
+    },
+    {
+     "w": "dogs",
+     "ini": 9.16,
+     "fin": 9.44,
+     "p": 0.977
+    },
+    {
+     "w": "haven't",
+     "ini": 9.44,
+     "fin": 9.82,
+     "p": 0.986
+    },
+    {
+     "w": "been",
+     "ini": 9.82,
+     "fin": 9.92,
+     "p": 0.999
+    },
+    {
+     "w": "on",
+     "ini": 9.92,
+     "fin": 10.04,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 10.04,
+     "fin": 10.12,
+     "p": 0.997
+    },
+    {
+     "w": "island",
+     "ini": 10.12,
+     "fin": 10.4,
+     "p": 0.986
+    },
+    {
+     "w": "for",
+     "ini": 10.4,
+     "fin": 10.56,
+     "p": 0.998
+    },
+    {
+     "w": "long.",
+     "ini": 10.56,
+     "fin": 10.84,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "W11b",
+     "texto": "And one day, dogs come up to the door. One of them is a bulldog.",
+     "ini": 0.0,
+     "fin": 3.54
+    },
+    {
+     "id": "W11c",
+     "texto": "Its ears had been cropped. So it had once belonged to somebody. The survivors decide the dogs haven't been on the island for long.",
+     "ini": 4.14,
+     "fin": 10.84
+    }
+   ],
+   "final_db": -52.3,
+   "pico_db": -13.5
+  },
+  {
+   "id": "W11d",
+   "texto": "But a dog that was part bulldog had been seen there, three years earlier.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 101,
+     "expr_st": 2.93,
+     "dur_s": 3.76,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 3.056,
+     "transcripcion": "But a dog that was part bulldog had been seen there three years earlier."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.972,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 94,
+     "expr_st": 2.13,
+     "dur_s": 3.84,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.885,
+     "transcripcion": "But a dog that was part bulldog had been seen there three years earlier."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 96,
+     "expr_st": 2.27,
+     "dur_s": 3.92,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "But a dog that was part bulldog had been seen there three years earlier."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.67,
+     "dur_s": 4.08,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 3.007,
+     "transcripcion": "But a dog that was part bulldog had been seen there three years earlier"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 106,
+     "expr_st": 2.19,
+     "dur_s": 4.72,
+     "vocales_s": 3.6,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "But a dog that was part bulldog had been seen there, three years earlier."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 1.6,
+     "dur_s": 3.6,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.794,
+     "transcripcion": "But a dog that was part bulldog had been seen there three years earlier"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "But",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.651
+    },
+    {
+     "w": "a",
+     "ini": 0.4,
+     "fin": 0.5,
+     "p": 0.985
+    },
+    {
+     "w": "dog",
+     "ini": 0.5,
+     "fin": 0.8,
+     "p": 0.995
+    },
+    {
+     "w": "that",
+     "ini": 0.8,
+     "fin": 0.98,
+     "p": 0.974
+    },
+    {
+     "w": "was",
+     "ini": 0.98,
+     "fin": 1.12,
+     "p": 0.997
+    },
+    {
+     "w": "part",
+     "ini": 1.12,
+     "fin": 1.3,
+     "p": 0.975
+    },
+    {
+     "w": "bulldog",
+     "ini": 1.3,
+     "fin": 1.76,
+     "p": 0.896
+    },
+    {
+     "w": "had",
+     "ini": 1.76,
+     "fin": 1.9,
+     "p": 0.99
+    },
+    {
+     "w": "been",
+     "ini": 1.9,
+     "fin": 2.02,
+     "p": 0.998
+    },
+    {
+     "w": "seen",
+     "ini": 2.02,
+     "fin": 2.26,
+     "p": 0.995
+    },
+    {
+     "w": "there",
+     "ini": 2.26,
+     "fin": 2.5,
+     "p": 0.996
+    },
+    {
+     "w": "three",
+     "ini": 2.5,
+     "fin": 2.72,
+     "p": 0.81
+    },
+    {
+     "w": "years",
+     "ini": 2.72,
+     "fin": 2.92,
+     "p": 0.999
+    },
+    {
+     "w": "earlier.",
+     "ini": 2.92,
+     "fin": 3.28,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "W11d",
+     "texto": "But a dog that was part bulldog had been seen there, three years earlier.",
+     "ini": 0.0,
+     "fin": 3.28
+    }
+   ],
+   "final_db": -65.6,
+   "pico_db": -12.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.8,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 15.62,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.987,
+ "media_parecido_ref": 0.984,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 2.76,
+ "media_f0_hz": 98.5
+}

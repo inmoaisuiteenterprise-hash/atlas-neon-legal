@@ -1,0 +1,784 @@
+{
+ "guion": "DG_01.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W01d_W01e",
+   "texto": "Dogs don't swim to an island like this one. Somebody brought them. But who? And before this is over, the island will give up three more signs of somebody else. Smoke on a mountain. A name on a slate. And a message, written in charcoal.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 91,
+     "expr_st": 2.93,
+     "dur_s": 14.08,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 3.072,
+     "transcripcion": "Dogs don't swim to an island like this one.  Somebody brought them, but who?  And before this is over, the island will give up three more signs of somebody else.  Smoke on a mountain, a name on a slate, and a message written in charcoal."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.974,
+     "f0_hz": 103,
+     "expr_st": 2.52,
+     "dur_s": 16.56,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.987,
+     "transcripcion": "Dogs don't swim to an island like this one, somebody brought them.  But who, and before this is over, the island will give up three more signs of somebody else.  Smoke on a mountain, a name on a slate, and a message written in charcoal."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 102,
+     "expr_st": 2.96,
+     "dur_s": 14.08,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 3.074,
+     "transcripcion": "Dogs don't swim to an island like this one, somebody brought them, but who?  And before this is over, the island will give up three more signs of somebody else.  Smoke on a mountain, a name on a slate, and a message written in charcoal."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.7,
+     "dur_s": 15.68,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 3.022,
+     "transcripcion": "Dogs don't swim to an island like this one, somebody brought them, but who?  And before this is over, the island will give up three more signs of somebody else.  Smoke on a mountain, a name on a slate, and a message written in charcoal."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 105,
+     "expr_st": 3.18,
+     "dur_s": 14.88,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 3.113,
+     "transcripcion": "Dogs don't swim to an island like this one, somebody brought them, but who?  And before this is over, the island will give up three more signs of somebody else.  Smoke on a mountain, a name on a slate, and a message written in charcoal."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.965,
+     "f0_hz": 97,
+     "expr_st": 2.22,
+     "dur_s": 14.32,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "Dogs don't swim to an island like this one somebody brought them but who and before this is over  The island will give up three more signs of somebody else  Smoke on a mountain a name on a slate and a message written in charcoal"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Dogs",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.809
+    },
+    {
+     "w": "don't",
+     "ini": 0.64,
+     "fin": 1.0,
+     "p": 0.994
+    },
+    {
+     "w": "swim",
+     "ini": 1.0,
+     "fin": 1.22,
+     "p": 0.998
+    },
+    {
+     "w": "to",
+     "ini": 1.22,
+     "fin": 1.42,
+     "p": 0.997
+    },
+    {
+     "w": "an",
+     "ini": 1.42,
+     "fin": 1.54,
+     "p": 0.997
+    },
+    {
+     "w": "island",
+     "ini": 1.54,
+     "fin": 1.76,
+     "p": 0.96
+    },
+    {
+     "w": "like",
+     "ini": 1.76,
+     "fin": 1.96,
+     "p": 0.995
+    },
+    {
+     "w": "this",
+     "ini": 1.96,
+     "fin": 2.18,
+     "p": 0.999
+    },
+    {
+     "w": "one,",
+     "ini": 2.18,
+     "fin": 2.4,
+     "p": 0.996
+    },
+    {
+     "w": "somebody",
+     "ini": 3.0,
+     "fin": 3.36,
+     "p": 0.979
+    },
+    {
+     "w": "brought",
+     "ini": 3.36,
+     "fin": 3.64,
+     "p": 0.986
+    },
+    {
+     "w": "them,",
+     "ini": 3.64,
+     "fin": 3.92,
+     "p": 0.999
+    },
+    {
+     "w": "but",
+     "ini": 4.52,
+     "fin": 4.68,
+     "p": 0.987
+    },
+    {
+     "w": "who?",
+     "ini": 4.68,
+     "fin": 4.92,
+     "p": 0.995
+    },
+    {
+     "w": "And",
+     "ini": 5.6,
+     "fin": 5.74,
+     "p": 0.956
+    },
+    {
+     "w": "before",
+     "ini": 5.74,
+     "fin": 5.98,
+     "p": 0.992
+    },
+    {
+     "w": "this",
+     "ini": 5.98,
+     "fin": 6.2,
+     "p": 0.997
+    },
+    {
+     "w": "is",
+     "ini": 6.2,
+     "fin": 6.32,
+     "p": 0.999
+    },
+    {
+     "w": "over,",
+     "ini": 6.32,
+     "fin": 6.58,
+     "p": 1.0
+    },
+    {
+     "w": "the",
+     "ini": 6.94,
+     "fin": 7.04,
+     "p": 0.991
+    },
+    {
+     "w": "island",
+     "ini": 7.04,
+     "fin": 7.3,
+     "p": 0.952
+    },
+    {
+     "w": "will",
+     "ini": 7.3,
+     "fin": 7.5,
+     "p": 0.996
+    },
+    {
+     "w": "give",
+     "ini": 7.5,
+     "fin": 7.68,
+     "p": 0.999
+    },
+    {
+     "w": "up",
+     "ini": 7.68,
+     "fin": 7.8,
+     "p": 0.994
+    },
+    {
+     "w": "three",
+     "ini": 7.8,
+     "fin": 8.06,
+     "p": 0.874
+    },
+    {
+     "w": "more",
+     "ini": 8.06,
+     "fin": 8.28,
+     "p": 0.999
+    },
+    {
+     "w": "signs",
+     "ini": 8.28,
+     "fin": 8.62,
+     "p": 0.995
+    },
+    {
+     "w": "of",
+     "ini": 8.62,
+     "fin": 8.76,
+     "p": 0.996
+    },
+    {
+     "w": "somebody",
+     "ini": 8.76,
+     "fin": 9.1,
+     "p": 0.992
+    },
+    {
+     "w": "else.",
+     "ini": 9.1,
+     "fin": 9.36,
+     "p": 0.997
+    },
+    {
+     "w": "Smoke",
+     "ini": 9.98,
+     "fin": 10.22,
+     "p": 0.871
+    },
+    {
+     "w": "on",
+     "ini": 10.22,
+     "fin": 10.48,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 10.48,
+     "fin": 10.56,
+     "p": 0.994
+    },
+    {
+     "w": "mountain,",
+     "ini": 10.56,
+     "fin": 10.84,
+     "p": 0.988
+    },
+    {
+     "w": "a",
+     "ini": 11.58,
+     "fin": 11.68,
+     "p": 0.983
+    },
+    {
+     "w": "name",
+     "ini": 11.68,
+     "fin": 11.94,
+     "p": 0.997
+    },
+    {
+     "w": "on",
+     "ini": 11.94,
+     "fin": 12.1,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 12.1,
+     "fin": 12.22,
+     "p": 0.995
+    },
+    {
+     "w": "slate,",
+     "ini": 12.22,
+     "fin": 12.48,
+     "p": 0.991
+    },
+    {
+     "w": "and",
+     "ini": 13.0,
+     "fin": 13.1,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 13.1,
+     "fin": 13.18,
+     "p": 0.998
+    },
+    {
+     "w": "message",
+     "ini": 13.18,
+     "fin": 13.52,
+     "p": 0.998
+    },
+    {
+     "w": "written",
+     "ini": 13.52,
+     "fin": 14.08,
+     "p": 0.928
+    },
+    {
+     "w": "in",
+     "ini": 14.08,
+     "fin": 14.28,
+     "p": 0.999
+    },
+    {
+     "w": "charcoal.",
+     "ini": 14.28,
+     "fin": 14.58,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "W01d",
+     "texto": "Dogs don't swim to an island like this one. Somebody brought them. But who?",
+     "ini": 0.0,
+     "fin": 4.92
+    },
+    {
+     "id": "W01e",
+     "texto": "And before this is over, the island will give up three more signs of somebody else. Smoke on a mountain. A name on a slate. And a message, written in charcoal.",
+     "ini": 5.6,
+     "fin": 14.58
+    }
+   ],
+   "final_db": -40.3,
+   "pico_db": -11.5
+  },
+  {
+   "id": "W02a_W02b",
+   "texto": "On the night of January 2nd, 1864, a storm drives the schooner Grafton onto the rocks of Auckland Island, nearly three hundred miles south of New Zealand. Five men make it ashore. The captain, Thomas Musgrave. A Frenchman, François Raynal. A Norwegian, an Englishman, and a Portuguese.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.915,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.31,
+     "dur_s": 18.16,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 3.057,
+     "transcripcion": "On the night of January 2nd, 1864, a storm drives the schooner-grafton onto the rocks of  Auckland Island, nearly 300 miles south of New Zealand. Five men make it ashore. The captain,  Thomas Musgrave, a Frenchman Francois Reynel, a Norwegian, an Englishman, and a Portuguese."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.894,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 90,
+     "expr_st": 1.81,
+     "dur_s": 19.28,
+     "vocales_s": 3.89,
+     "atasco": false,
+     "total": 2.734,
+     "transcripcion": "On the night of January 2nd, 1864, a storm drives the schooner-graften onto the rocks of Auckland Island,  nearly 300 miles south of New Zealand.  Five men make it ashore.  The captain, Thomas Musgrave.  A Frenchman, Francois Rainel.  A Norwegian, an Englishman, and a Portuguese."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.936,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 96,
+     "expr_st": 1.66,
+     "dur_s": 19.12,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 2.748,
+     "transcripcion": "On the night of January 2nd, 1864, a storm drives the Schooner Grafton onto the rocks of Auckland Island,  nearly 300 miles south of New Zealand.  Five men make it ashore.  The captain, Thomas Musgrave, a Frenchman, François Rainel, a Norwegian, an Englishman, and a Portuguese."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.894,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 98,
+     "expr_st": 2.26,
+     "dur_s": 19.84,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "On the night of January 2, 1864, a storm drives the schooner Grafton onto the rocks of Auckland Island,  nearly 300 miles south of New Zealand. Five men make it ashore.  The captain, Thomas Musgrave, a Frenchman, Francois Rénal, a Norwegian, an Englishman, and a Portuguese."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.915,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.981,
+     "f0_hz": 99,
+     "expr_st": 2.06,
+     "dur_s": 19.04,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "On the night of January 2nd, 1864, a storm drives the schooner-grafton onto the rocks  of Auckland Island, nearly 300 miles south of New Zealand.  Five men make it ashore.  The captain, Thomas Musgrave, a Frenchman, Francois Reynel, a Norwegian, an Englishman,  and a Portuguese."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.915,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 95,
+     "expr_st": 2.81,
+     "dur_s": 19.04,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "On the night of January 2nd, 1864, a storm drives the schooner-grafton onto the rocks of Auckland  Island, nearly 300 miles south of New Zealand. Five men make it ashore. The captain, Thomas  Musgrave. A Frenchman, Francois Reynald. A Norwegian, an Englishman, and a Portuguese."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "On",
+     "ini": 0.0,
+     "fin": 0.24,
+     "p": 0.972
+    },
+    {
+     "w": "the",
+     "ini": 0.24,
+     "fin": 0.34,
+     "p": 0.994
+    },
+    {
+     "w": "night",
+     "ini": 0.34,
+     "fin": 0.58,
+     "p": 0.996
+    },
+    {
+     "w": "of",
+     "ini": 0.58,
+     "fin": 0.7,
+     "p": 0.998
+    },
+    {
+     "w": "January",
+     "ini": 0.7,
+     "fin": 1.04,
+     "p": 0.827
+    },
+    {
+     "w": "2nd,",
+     "ini": 1.04,
+     "fin": 1.82,
+     "p": 0.757
+    },
+    {
+     "w": "1864,",
+     "ini": 2.0,
+     "fin": 3.0,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 3.64,
+     "fin": 3.74,
+     "p": 0.991
+    },
+    {
+     "w": "storm",
+     "ini": 3.74,
+     "fin": 4.0,
+     "p": 0.999
+    },
+    {
+     "w": "drives",
+     "ini": 4.0,
+     "fin": 4.32,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 4.32,
+     "fin": 4.52,
+     "p": 0.99
+    },
+    {
+     "w": "schooner",
+     "ini": 4.52,
+     "fin": 4.88,
+     "p": 0.891
+    },
+    {
+     "w": "-grafton",
+     "ini": 4.88,
+     "fin": 5.32,
+     "p": 0.752
+    },
+    {
+     "w": "onto",
+     "ini": 5.32,
+     "fin": 5.52,
+     "p": 0.932
+    },
+    {
+     "w": "the",
+     "ini": 5.52,
+     "fin": 5.7,
+     "p": 0.997
+    },
+    {
+     "w": "rocks",
+     "ini": 5.7,
+     "fin": 5.96,
+     "p": 0.988
+    },
+    {
+     "w": "of",
+     "ini": 5.96,
+     "fin": 6.12,
+     "p": 0.998
+    },
+    {
+     "w": "Auckland",
+     "ini": 6.12,
+     "fin": 6.36,
+     "p": 0.982
+    },
+    {
+     "w": "Island,",
+     "ini": 6.36,
+     "fin": 6.78,
+     "p": 0.895
+    },
+    {
+     "w": "nearly",
+     "ini": 7.2,
+     "fin": 7.4,
+     "p": 0.994
+    },
+    {
+     "w": "300",
+     "ini": 7.4,
+     "fin": 7.84,
+     "p": 0.957
+    },
+    {
+     "w": "miles",
+     "ini": 7.84,
+     "fin": 8.12,
+     "p": 0.99
+    },
+    {
+     "w": "south",
+     "ini": 8.12,
+     "fin": 8.42,
+     "p": 0.982
+    },
+    {
+     "w": "of",
+     "ini": 8.42,
+     "fin": 8.6,
+     "p": 0.999
+    },
+    {
+     "w": "New",
+     "ini": 8.6,
+     "fin": 8.72,
+     "p": 0.997
+    },
+    {
+     "w": "Zealand.",
+     "ini": 8.72,
+     "fin": 9.06,
+     "p": 0.998
+    },
+    {
+     "w": "Five",
+     "ini": 9.68,
+     "fin": 9.92,
+     "p": 0.971
+    },
+    {
+     "w": "men",
+     "ini": 9.92,
+     "fin": 10.16,
+     "p": 0.998
+    },
+    {
+     "w": "make",
+     "ini": 10.16,
+     "fin": 10.36,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 10.36,
+     "fin": 10.46,
+     "p": 0.999
+    },
+    {
+     "w": "ashore.",
+     "ini": 10.46,
+     "fin": 10.84,
+     "p": 0.995
+    },
+    {
+     "w": "The",
+     "ini": 11.34,
+     "fin": 11.42,
+     "p": 0.992
+    },
+    {
+     "w": "captain,",
+     "ini": 11.42,
+     "fin": 11.7,
+     "p": 0.767
+    },
+    {
+     "w": "Thomas",
+     "ini": 12.1,
+     "fin": 12.34,
+     "p": 0.995
+    },
+    {
+     "w": "Musgrave,",
+     "ini": 12.34,
+     "fin": 13.0,
+     "p": 0.978
+    },
+    {
+     "w": "a",
+     "ini": 13.34,
+     "fin": 13.44,
+     "p": 0.991
+    },
+    {
+     "w": "Frenchman",
+     "ini": 13.44,
+     "fin": 13.86,
+     "p": 0.989
+    },
+    {
+     "w": "Francois",
+     "ini": 13.86,
+     "fin": 14.58,
+     "p": 0.618
+    },
+    {
+     "w": "Reynel,",
+     "ini": 14.58,
+     "fin": 14.92,
+     "p": 0.35
+    },
+    {
+     "w": "a",
+     "ini": 15.52,
+     "fin": 15.6,
+     "p": 0.973
+    },
+    {
+     "w": "Norwegian,",
+     "ini": 15.6,
+     "fin": 15.88,
+     "p": 0.983
+    },
+    {
+     "w": "an",
+     "ini": 16.4,
+     "fin": 16.5,
+     "p": 0.954
+    },
+    {
+     "w": "Englishman,",
+     "ini": 16.5,
+     "fin": 17.06,
+     "p": 0.996
+    },
+    {
+     "w": "and",
+     "ini": 17.26,
+     "fin": 17.32,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 17.32,
+     "fin": 17.36,
+     "p": 0.985
+    },
+    {
+     "w": "Portuguese.",
+     "ini": 17.36,
+     "fin": 17.62,
+     "p": 0.986
+    }
+   ],
+   "frases": [
+    {
+     "id": "W02a",
+     "texto": "On the night of January 2nd, 1864, a storm drives the schooner Grafton onto the rocks of Auckland Island, nearly three hundred miles south of New Zealand.",
+     "ini": 0.0,
+     "fin": 9.06
+    },
+    {
+     "id": "W02b",
+     "texto": "Five men make it ashore. The captain, Thomas Musgrave. A Frenchman, François Raynal. A Norwegian, an Englishman, and a Portuguese.",
+     "ini": 9.68,
+     "fin": 17.62
+    }
+   ],
+   "final_db": -82.4,
+   "pico_db": -10.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 33.69,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.958,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.987,
+ "media_expr_st": 3.245,
+ "media_f0_hz": 102.0
+}

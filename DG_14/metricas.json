@@ -1,0 +1,622 @@
+{
+ "guion": "DG_14.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W09a_W09b",
+   "texto": "So on the way home, he searches the coast. He sees no smoke. He sees no one. Then bad weather pushes them into the northern harbor. And there, in a house half in ruins, they find a man. He did not survive.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.63,
+     "dur_s": 12.32,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 3.01,
+     "transcripcion": "So on the way home he searches the coast he sees no smoke he sees no one then bad weather pushes them into the northern harbor and  There in a house half in ruins they find a man. He did not survive"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 2.85,
+     "dur_s": 11.76,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 3.049,
+     "transcripcion": "So on the way home he searches the coast he sees no smoke he sees no one then bad weather pushes them into the northern harbor and  There in a house half in ruins. They find a man. He did not survive"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 1.98,
+     "dur_s": 13.36,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.885,
+     "transcripcion": "So on the way home, he searches the coast, he sees no smoke, he sees no one.  Then bad weather pushes them into the northern harbor.  And there in a house half in ruins, they find a man. He did not survive."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 1.95,
+     "dur_s": 11.2,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "So on the way home, he searches the coast, he sees no smoke, he sees no one.  Then bad weather pushes them into the northern harbor,  and there, in a house half in ruins, they find a man.  He did not survive."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.16,
+     "dur_s": 12.32,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "So on the way home he searches the coast he sees no smoke he sees no one then bad weather pushes them into the northern harbor and  There in a house half in ruins they find a man. He did not survive"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 91,
+     "expr_st": 3.05,
+     "dur_s": 14.08,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 3.093,
+     "transcripcion": "So on the way home, he searches the coast.  He sees no smoke, he sees no one.  Then bad weather pushes them into the northern harbor.  And there, in a house half in ruins, they find a man.  He did not survive."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "So",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.888
+    },
+    {
+     "w": "on",
+     "ini": 0.48,
+     "fin": 0.64,
+     "p": 0.906
+    },
+    {
+     "w": "the",
+     "ini": 0.64,
+     "fin": 0.72,
+     "p": 0.991
+    },
+    {
+     "w": "way",
+     "ini": 0.72,
+     "fin": 0.88,
+     "p": 1.0
+    },
+    {
+     "w": "home,",
+     "ini": 0.88,
+     "fin": 1.24,
+     "p": 0.999
+    },
+    {
+     "w": "he",
+     "ini": 1.62,
+     "fin": 1.72,
+     "p": 0.987
+    },
+    {
+     "w": "searches",
+     "ini": 1.72,
+     "fin": 2.06,
+     "p": 0.986
+    },
+    {
+     "w": "the",
+     "ini": 2.06,
+     "fin": 2.26,
+     "p": 0.999
+    },
+    {
+     "w": "coast.",
+     "ini": 2.26,
+     "fin": 2.54,
+     "p": 0.983
+    },
+    {
+     "w": "He",
+     "ini": 3.26,
+     "fin": 3.38,
+     "p": 0.995
+    },
+    {
+     "w": "sees",
+     "ini": 3.38,
+     "fin": 3.6,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 3.6,
+     "fin": 3.82,
+     "p": 0.999
+    },
+    {
+     "w": "smoke,",
+     "ini": 3.82,
+     "fin": 4.12,
+     "p": 0.999
+    },
+    {
+     "w": "he",
+     "ini": 4.56,
+     "fin": 4.6,
+     "p": 0.994
+    },
+    {
+     "w": "sees",
+     "ini": 4.6,
+     "fin": 4.8,
+     "p": 0.992
+    },
+    {
+     "w": "no",
+     "ini": 4.8,
+     "fin": 5.06,
+     "p": 0.999
+    },
+    {
+     "w": "one.",
+     "ini": 5.06,
+     "fin": 5.28,
+     "p": 0.993
+    },
+    {
+     "w": "Then",
+     "ini": 5.82,
+     "fin": 5.94,
+     "p": 0.991
+    },
+    {
+     "w": "bad",
+     "ini": 5.94,
+     "fin": 6.24,
+     "p": 0.928
+    },
+    {
+     "w": "weather",
+     "ini": 6.24,
+     "fin": 6.5,
+     "p": 0.998
+    },
+    {
+     "w": "pushes",
+     "ini": 6.5,
+     "fin": 6.88,
+     "p": 0.997
+    },
+    {
+     "w": "them",
+     "ini": 6.88,
+     "fin": 7.16,
+     "p": 0.999
+    },
+    {
+     "w": "into",
+     "ini": 7.16,
+     "fin": 7.34,
+     "p": 0.991
+    },
+    {
+     "w": "the",
+     "ini": 7.34,
+     "fin": 7.48,
+     "p": 0.998
+    },
+    {
+     "w": "northern",
+     "ini": 7.48,
+     "fin": 7.72,
+     "p": 0.669
+    },
+    {
+     "w": "harbor.",
+     "ini": 7.72,
+     "fin": 8.06,
+     "p": 0.751
+    },
+    {
+     "w": "And",
+     "ini": 8.68,
+     "fin": 8.88,
+     "p": 0.988
+    },
+    {
+     "w": "there,",
+     "ini": 8.88,
+     "fin": 9.14,
+     "p": 0.991
+    },
+    {
+     "w": "in",
+     "ini": 9.56,
+     "fin": 9.8,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 9.8,
+     "fin": 9.9,
+     "p": 0.996
+    },
+    {
+     "w": "house",
+     "ini": 9.9,
+     "fin": 10.12,
+     "p": 0.975
+    },
+    {
+     "w": "half",
+     "ini": 10.12,
+     "fin": 10.36,
+     "p": 0.992
+    },
+    {
+     "w": "in",
+     "ini": 10.36,
+     "fin": 10.5,
+     "p": 0.985
+    },
+    {
+     "w": "ruins,",
+     "ini": 10.5,
+     "fin": 10.76,
+     "p": 0.999
+    },
+    {
+     "w": "they",
+     "ini": 11.28,
+     "fin": 11.38,
+     "p": 0.996
+    },
+    {
+     "w": "find",
+     "ini": 11.38,
+     "fin": 11.66,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 11.66,
+     "fin": 11.76,
+     "p": 0.998
+    },
+    {
+     "w": "man.",
+     "ini": 11.76,
+     "fin": 12.04,
+     "p": 0.998
+    },
+    {
+     "w": "He",
+     "ini": 12.96,
+     "fin": 13.12,
+     "p": 0.993
+    },
+    {
+     "w": "did",
+     "ini": 13.12,
+     "fin": 13.24,
+     "p": 0.998
+    },
+    {
+     "w": "not",
+     "ini": 13.24,
+     "fin": 13.4,
+     "p": 1.0
+    },
+    {
+     "w": "survive.",
+     "ini": 13.4,
+     "fin": 13.68,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "W09a",
+     "texto": "So on the way home, he searches the coast. He sees no smoke. He sees no one.",
+     "ini": 0.0,
+     "fin": 5.28
+    },
+    {
+     "id": "W09b",
+     "texto": "Then bad weather pushes them into the northern harbor. And there, in a house half in ruins, they find a man. He did not survive.",
+     "ini": 5.82,
+     "fin": 13.68
+    }
+   ],
+   "final_db": -58.2,
+   "pico_db": -12.1
+  },
+  {
+   "id": "W09c",
+   "texto": "He isn't one of theirs. Beside him is a slate, covered in scratches. Only one word can still be read. A name. James.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.89,
+     "dur_s": 8.32,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 3.062,
+     "transcripcion": "He isn't one of theirs. Beside him is a slate covered in scratches.  Only one word can still be read. A name, James."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 110,
+     "expr_st": 3.17,
+     "dur_s": 9.52,
+     "vocales_s": 3.57,
+     "atasco": false,
+     "total": 3.116,
+     "transcripcion": "He isn't one of theirs. Beside him is a slate, covered in scratches, only one word can still be read.  A name, James."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 112,
+     "expr_st": 3.31,
+     "dur_s": 9.04,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 3.146,
+     "transcripcion": "He isn't one of theirs. Beside him is a slate covered in scratches.  Only one word can still be read. A name. James."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 104,
+     "expr_st": 2.18,
+     "dur_s": 9.12,
+     "vocales_s": 3.73,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "He isn't one of theirs beside him is a slate covered in scratches only one word can still be read a name  James"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 93,
+     "expr_st": 2.44,
+     "dur_s": 9.52,
+     "vocales_s": 3.57,
+     "atasco": false,
+     "total": 2.93,
+     "transcripcion": "He isn't one of theirs beside him as a slate covered in scratches only one word can still be read a name James"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 101,
+     "expr_st": 2.47,
+     "dur_s": 9.76,
+     "vocales_s": 3.48,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "He isn't one of theirs beside him is a slate covered in scratches only one word can still be read a name James"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "He",
+     "ini": 0.0,
+     "fin": 0.28,
+     "p": 0.837
+    },
+    {
+     "w": "isn't",
+     "ini": 0.28,
+     "fin": 0.6,
+     "p": 0.994
+    },
+    {
+     "w": "one",
+     "ini": 0.6,
+     "fin": 0.72,
+     "p": 0.995
+    },
+    {
+     "w": "of",
+     "ini": 0.72,
+     "fin": 0.88,
+     "p": 0.999
+    },
+    {
+     "w": "theirs.",
+     "ini": 0.88,
+     "fin": 1.1,
+     "p": 0.975
+    },
+    {
+     "w": "Beside",
+     "ini": 1.66,
+     "fin": 2.1,
+     "p": 0.987
+    },
+    {
+     "w": "him",
+     "ini": 2.1,
+     "fin": 2.22,
+     "p": 0.995
+    },
+    {
+     "w": "is",
+     "ini": 2.22,
+     "fin": 2.32,
+     "p": 0.979
+    },
+    {
+     "w": "a",
+     "ini": 2.32,
+     "fin": 2.44,
+     "p": 0.992
+    },
+    {
+     "w": "slate",
+     "ini": 2.44,
+     "fin": 2.72,
+     "p": 0.989
+    },
+    {
+     "w": "covered",
+     "ini": 2.72,
+     "fin": 3.38,
+     "p": 0.599
+    },
+    {
+     "w": "in",
+     "ini": 3.38,
+     "fin": 3.58,
+     "p": 0.999
+    },
+    {
+     "w": "scratches.",
+     "ini": 3.58,
+     "fin": 4.0,
+     "p": 0.991
+    },
+    {
+     "w": "Only",
+     "ini": 4.68,
+     "fin": 4.9,
+     "p": 0.985
+    },
+    {
+     "w": "one",
+     "ini": 4.9,
+     "fin": 5.18,
+     "p": 0.994
+    },
+    {
+     "w": "word",
+     "ini": 5.18,
+     "fin": 5.48,
+     "p": 0.998
+    },
+    {
+     "w": "can",
+     "ini": 5.48,
+     "fin": 5.66,
+     "p": 0.996
+    },
+    {
+     "w": "still",
+     "ini": 5.66,
+     "fin": 5.92,
+     "p": 0.989
+    },
+    {
+     "w": "be",
+     "ini": 5.92,
+     "fin": 6.06,
+     "p": 0.999
+    },
+    {
+     "w": "read.",
+     "ini": 6.06,
+     "fin": 6.38,
+     "p": 0.997
+    },
+    {
+     "w": "A",
+     "ini": 7.06,
+     "fin": 7.16,
+     "p": 0.973
+    },
+    {
+     "w": "name.",
+     "ini": 7.16,
+     "fin": 7.5,
+     "p": 0.858
+    },
+    {
+     "w": "James.",
+     "ini": 8.22,
+     "fin": 8.52,
+     "p": 0.944
+    }
+   ],
+   "frases": [
+    {
+     "id": "W09c",
+     "texto": "He isn't one of theirs. Beside him is a slate, covered in scratches. Only one word can still be read. A name. James.",
+     "ini": 0.0,
+     "fin": 8.52
+    }
+   ],
+   "final_db": -70.4,
+   "pico_db": -10.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 23.93,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.989,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.18,
+ "media_f0_hz": 101.5
+}

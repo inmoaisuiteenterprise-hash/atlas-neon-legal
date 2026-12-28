@@ -1,0 +1,574 @@
+{
+ "guion": "DG_15.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "W09d",
+   "texto": "In October, news arrives by mail that another ship, the Invercauld, was lost there too. And a Melbourne newspaper closes the case. No doubt, it says, the smoke came from their camp.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.969,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 87,
+     "expr_st": 2.31,
+     "dur_s": 11.36,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "In October, news arrives by mail that another ship, the Invercalled, was lost there too.  And a Melbourne newspaper closes the case, no doubt it says, the smoke came from their camp."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.969,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 1.76,
+     "dur_s": 10.56,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.799,
+     "transcripcion": "In October, news arrives by mail that another ship, the Invercald, was lost there, too.  And a Melbourne newspaper closes the case.  No doubt, it says, the smoke came from their camp."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.969,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.34,
+     "dur_s": 9.92,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "In October, news arrives by mail that another ship, the Invercalled, was lost there too.  And a Melbourne newspaper closes the case, no doubt it says, the smoke came from their camp."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.969,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 94,
+     "expr_st": 3.02,
+     "dur_s": 11.12,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 3.059,
+     "transcripcion": "In October, news arrives by mail that another ship.  The Invercald was lost there too, and a Melbourne newspaper closes the case.  No doubt it says, the smoke came from their camp."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.969,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 2.86,
+     "dur_s": 11.76,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "In October, news arrives by mail that another ship, the Invercald, was lost there too, and  a Melbourne newspaper closes the case.  No doubt it says the smoke came from their camp."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.969,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 92,
+     "expr_st": 2.34,
+     "dur_s": 10.96,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "In October news arrives by mail that another ship the Invercalled was lost there too and a Melbourne newspaper closes the case  No doubt it says the smoke came from their camp"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.46,
+     "p": 0.798
+    },
+    {
+     "w": "October,",
+     "ini": 0.46,
+     "fin": 0.84,
+     "p": 0.994
+    },
+    {
+     "w": "news",
+     "ini": 1.34,
+     "fin": 1.68,
+     "p": 0.993
+    },
+    {
+     "w": "arrives",
+     "ini": 1.68,
+     "fin": 2.1,
+     "p": 0.985
+    },
+    {
+     "w": "by",
+     "ini": 2.1,
+     "fin": 2.38,
+     "p": 0.998
+    },
+    {
+     "w": "mail",
+     "ini": 2.38,
+     "fin": 2.74,
+     "p": 0.994
+    },
+    {
+     "w": "that",
+     "ini": 2.74,
+     "fin": 2.9,
+     "p": 0.844
+    },
+    {
+     "w": "another",
+     "ini": 2.9,
+     "fin": 3.14,
+     "p": 0.992
+    },
+    {
+     "w": "ship.",
+     "ini": 3.14,
+     "fin": 3.5,
+     "p": 0.999
+    },
+    {
+     "w": "The",
+     "ini": 4.1,
+     "fin": 4.2,
+     "p": 0.981
+    },
+    {
+     "w": "Invercald",
+     "ini": 4.2,
+     "fin": 4.74,
+     "p": 0.711
+    },
+    {
+     "w": "was",
+     "ini": 4.74,
+     "fin": 4.94,
+     "p": 0.993
+    },
+    {
+     "w": "lost",
+     "ini": 4.94,
+     "fin": 5.24,
+     "p": 0.997
+    },
+    {
+     "w": "there",
+     "ini": 5.24,
+     "fin": 5.46,
+     "p": 0.982
+    },
+    {
+     "w": "too,",
+     "ini": 5.46,
+     "fin": 5.74,
+     "p": 0.618
+    },
+    {
+     "w": "and",
+     "ini": 6.32,
+     "fin": 6.46,
+     "p": 0.987
+    },
+    {
+     "w": "a",
+     "ini": 6.46,
+     "fin": 6.54,
+     "p": 0.975
+    },
+    {
+     "w": "Melbourne",
+     "ini": 6.54,
+     "fin": 6.76,
+     "p": 0.967
+    },
+    {
+     "w": "newspaper",
+     "ini": 6.76,
+     "fin": 7.12,
+     "p": 0.995
+    },
+    {
+     "w": "closes",
+     "ini": 7.12,
+     "fin": 7.6,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 7.6,
+     "fin": 7.82,
+     "p": 0.999
+    },
+    {
+     "w": "case.",
+     "ini": 7.82,
+     "fin": 8.1,
+     "p": 0.999
+    },
+    {
+     "w": "No",
+     "ini": 8.54,
+     "fin": 8.64,
+     "p": 0.977
+    },
+    {
+     "w": "doubt",
+     "ini": 8.64,
+     "fin": 8.86,
+     "p": 0.999
+    },
+    {
+     "w": "it",
+     "ini": 8.86,
+     "fin": 9.0,
+     "p": 0.791
+    },
+    {
+     "w": "says,",
+     "ini": 9.0,
+     "fin": 9.24,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 9.76,
+     "fin": 9.88,
+     "p": 0.458
+    },
+    {
+     "w": "smoke",
+     "ini": 9.88,
+     "fin": 10.12,
+     "p": 0.99
+    },
+    {
+     "w": "came",
+     "ini": 10.12,
+     "fin": 10.38,
+     "p": 0.999
+    },
+    {
+     "w": "from",
+     "ini": 10.38,
+     "fin": 10.52,
+     "p": 0.999
+    },
+    {
+     "w": "their",
+     "ini": 10.52,
+     "fin": 10.66,
+     "p": 0.988
+    },
+    {
+     "w": "camp.",
+     "ini": 10.66,
+     "fin": 10.9,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "W09d",
+     "texto": "In October, news arrives by mail that another ship, the Invercauld, was lost there too. And a Melbourne newspaper closes the case. No doubt, it says, the smoke came from their camp.",
+     "ini": 0.0,
+     "fin": 10.9
+    }
+   ],
+   "final_db": -52.2,
+   "pico_db": -11.8
+  },
+  {
+   "id": "W09e",
+   "texto": "Except it couldn't have. The last men of the Invercauld left in May. The smoke was in August. They had been gone for three months.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.923,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 2.52,
+     "dur_s": 7.92,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "Except it couldn't have.  The last men of the Inver called left in May.  The smoke was in August.  They had been gone for three months."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.96,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 93,
+     "expr_st": 2.1,
+     "dur_s": 8.0,
+     "vocales_s": 4.0,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Except it couldn't have, the last men of the Invercalled left in May, the smoke was in August, they had been gone for three months."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.96,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.3,
+     "dur_s": 8.08,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "except it couldn't have. The last men of the Invercalled left in May. The smoke was in August.  They had been gone for three months."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.96,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.976,
+     "f0_hz": 94,
+     "expr_st": 2.06,
+     "dur_s": 7.76,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "Except it couldn't have.  The last men of the Invercalled left in May.  The smoke was in August.  They had been gone for three months."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.923,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.09,
+     "dur_s": 7.92,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 3.027,
+     "transcripcion": "Except it couldn't have. The last men of the Inver called left in May. The smoke was in August. They had been gone for three months"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.96,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.79,
+     "dur_s": 7.76,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 3.0,
+     "transcripcion": "Except it couldn't have.  The last men of the Invercalled left in May.  The smoke was in August.  They had been gone for three months."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Except",
+     "ini": 0.0,
+     "fin": 0.44,
+     "p": 0.747
+    },
+    {
+     "w": "it",
+     "ini": 0.44,
+     "fin": 0.62,
+     "p": 0.911
+    },
+    {
+     "w": "couldn't",
+     "ini": 0.62,
+     "fin": 0.94,
+     "p": 0.994
+    },
+    {
+     "w": "have.",
+     "ini": 0.94,
+     "fin": 1.12,
+     "p": 0.998
+    },
+    {
+     "w": "The",
+     "ini": 1.62,
+     "fin": 1.84,
+     "p": 0.989
+    },
+    {
+     "w": "last",
+     "ini": 1.84,
+     "fin": 2.12,
+     "p": 0.983
+    },
+    {
+     "w": "men",
+     "ini": 2.12,
+     "fin": 2.38,
+     "p": 0.652
+    },
+    {
+     "w": "of",
+     "ini": 2.38,
+     "fin": 2.5,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 2.5,
+     "fin": 2.6,
+     "p": 0.993
+    },
+    {
+     "w": "Inver",
+     "ini": 2.6,
+     "fin": 2.78,
+     "p": 0.737
+    },
+    {
+     "w": "called",
+     "ini": 2.78,
+     "fin": 3.04,
+     "p": 0.57
+    },
+    {
+     "w": "left",
+     "ini": 3.04,
+     "fin": 3.32,
+     "p": 0.987
+    },
+    {
+     "w": "in",
+     "ini": 3.32,
+     "fin": 3.48,
+     "p": 0.995
+    },
+    {
+     "w": "May.",
+     "ini": 3.48,
+     "fin": 3.74,
+     "p": 0.95
+    },
+    {
+     "w": "The",
+     "ini": 4.5,
+     "fin": 4.62,
+     "p": 0.989
+    },
+    {
+     "w": "smoke",
+     "ini": 4.62,
+     "fin": 4.88,
+     "p": 0.937
+    },
+    {
+     "w": "was",
+     "ini": 4.88,
+     "fin": 5.08,
+     "p": 0.998
+    },
+    {
+     "w": "in",
+     "ini": 5.08,
+     "fin": 5.18,
+     "p": 0.979
+    },
+    {
+     "w": "August.",
+     "ini": 5.18,
+     "fin": 5.38,
+     "p": 0.983
+    },
+    {
+     "w": "They",
+     "ini": 6.28,
+     "fin": 6.44,
+     "p": 0.988
+    },
+    {
+     "w": "had",
+     "ini": 6.44,
+     "fin": 6.56,
+     "p": 0.992
+    },
+    {
+     "w": "been",
+     "ini": 6.56,
+     "fin": 6.68,
+     "p": 0.998
+    },
+    {
+     "w": "gone",
+     "ini": 6.68,
+     "fin": 6.88,
+     "p": 0.998
+    },
+    {
+     "w": "for",
+     "ini": 6.88,
+     "fin": 7.06,
+     "p": 0.997
+    },
+    {
+     "w": "three",
+     "ini": 7.06,
+     "fin": 7.32,
+     "p": 0.722
+    },
+    {
+     "w": "months",
+     "ini": 7.32,
+     "fin": 7.56,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "W09e",
+     "texto": "Except it couldn't have. The last men of the Invercauld left in May. The smoke was in August. They had been gone for three months.",
+     "ini": 0.0,
+     "fin": 7.56
+    }
+   ],
+   "final_db": -72.8,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 1.4,
+  "duracion_s": 19.73,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.946,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.055,
+ "media_f0_hz": 95.0
+}
