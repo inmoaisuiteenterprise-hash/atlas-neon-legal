@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 22800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W06e_W06f",
+   "texto": "To show above those hills, the smoke would have had to climb almost five thousand feet. Maybe one of them climbed a summit. Maybe the clouds caught the glow. But from that beach, the best signal on the island was invisible.",
+   "voz": "To show above those hills, the smoke would have had to climb almost five thousand feet. Maybe one of them climbed a summit. Maybe the clouds caught the glow. But from that beach, the best signal on the island was invisible.",
+   "pausa": 0.75,
+   "lineas": [
+    "W06e",
+    "W06f"
+   ],
+   "frases": [
+    {
+     "id": "W06e",
+     "texto": "To show above those hills, the smoke would have had to climb almost five thousand feet."
+    },
+    {
+     "id": "W06f",
+     "texto": "Maybe one of them climbed a summit. Maybe the clouds caught the glow. But from that beach, the best signal on the island was invisible."
+    }
+   ]
+  },
+  {
+   "id": "W06g",
+   "texto": "If you'd rather check the terrain than take a story on trust, subscribe to Obscurna. The strangest sign is still to come.",
+   "voz": "If you'd rather check the terrain than take a story on trust, subscribe to Obscurna. The strangest sign is still to come.",
+   "pausa": 0.75,
+   "lineas": [
+    "W06g"
+   ],
+   "frases": [
+    {
+     "id": "W06g",
+     "texto": "If you'd rather check the terrain than take a story on trust, subscribe to Obscurna. The strangest sign is still to come."
+    }
+   ]
+  }
+ ]
+}

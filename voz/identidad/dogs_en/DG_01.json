@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 21200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W01d_W01e",
+   "texto": "Dogs don't swim to an island like this one. Somebody brought them. But who? And before this is over, the island will give up three more signs of somebody else. Smoke on a mountain. A name on a slate. And a message, written in charcoal.",
+   "voz": "Dogs don't swim to an island like this one. Somebody brought them. But who? And before this is over, the island will give up three more signs of somebody else. Smoke on a mountain. A name on a slate. And a message, written in charcoal.",
+   "pausa": 0.75,
+   "lineas": [
+    "W01d",
+    "W01e"
+   ],
+   "frases": [
+    {
+     "id": "W01d",
+     "texto": "Dogs don't swim to an island like this one. Somebody brought them. But who?"
+    },
+    {
+     "id": "W01e",
+     "texto": "And before this is over, the island will give up three more signs of somebody else. Smoke on a mountain. A name on a slate. And a message, written in charcoal."
+    }
+   ]
+  },
+  {
+   "id": "W02a_W02b",
+   "texto": "On the night of January 2nd, 1864, a storm drives the schooner Grafton onto the rocks of Auckland Island, nearly three hundred miles south of New Zealand. Five men make it ashore. The captain, Thomas Musgrave. A Frenchman, François Raynal. A Norwegian, an Englishman, and a Portuguese.",
+   "voz": "On the night of January 2nd, 1864, a storm drives the schooner Grafton onto the rocks of Auckland Island, nearly three hundred miles south of New Zealand. Five men make it ashore. The captain, Thomas Musgrave. A Frenchman, Francois Raynal. A Norwegian, an Englishman, and a Portuguese.",
+   "pausa": 0.75,
+   "lineas": [
+    "W02a",
+    "W02b"
+   ],
+   "frases": [
+    {
+     "id": "W02a",
+     "texto": "On the night of January 2nd, 1864, a storm drives the schooner Grafton onto the rocks of Auckland Island, nearly three hundred miles south of New Zealand."
+    },
+    {
+     "id": "W02b",
+     "texto": "Five men make it ashore. The captain, Thomas Musgrave. A Frenchman, François Raynal. A Norwegian, an Englishman, and a Portuguese."
+    }
+   ]
+  }
+ ]
+}

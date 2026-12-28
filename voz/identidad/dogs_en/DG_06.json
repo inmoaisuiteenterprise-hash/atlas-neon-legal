@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 22200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W04d_W04e",
+   "texto": "And here's what nobody on that island knew. Nineteen men in the north, with nothing. Five men in the south, with a house and a chimney. Less than twenty miles apart. So the dogs didn't come from the Invercauld. They were there first.",
+   "voz": "And here's what nobody on that island knew. Nineteen men in the north, with nothing. Five men in the south, with a house and a chimney. Less than twenty miles apart. So the dogs didn't come from the Invercauld. They were there first.",
+   "pausa": 0.75,
+   "lineas": [
+    "W04d",
+    "W04e"
+   ],
+   "frases": [
+    {
+     "id": "W04d",
+     "texto": "And here's what nobody on that island knew. Nineteen men in the north, with nothing. Five men in the south, with a house and a chimney. Less than twenty miles apart."
+    },
+    {
+     "id": "W04e",
+     "texto": "So the dogs didn't come from the Invercauld. They were there first."
+    }
+   ]
+  },
+  {
+   "id": "W05a",
+   "texto": "Then it gets stranger. For months, at the top of his diary, Musgrave writes the name of the place where he believes he's living. Sarah's Bosom.",
+   "voz": "Then it gets stranger. For months, at the top of his diary, Musgrave writes the name of the place where he believes he's living. Sarah's Bosom.",
+   "pausa": 0.75,
+   "lineas": [
+    "W05a"
+   ],
+   "frases": [
+    {
+     "id": "W05a",
+     "texto": "Then it gets stranger. For months, at the top of his diary, Musgrave writes the name of the place where he believes he's living. Sarah's Bosom."
+    }
+   ]
+  }
+ ]
+}

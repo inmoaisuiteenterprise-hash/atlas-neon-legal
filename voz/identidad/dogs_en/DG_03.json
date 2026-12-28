@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 21600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W03a_W03b",
+   "texto": "Then, on that morning in April, a sailor comes running into the house. He has left another man in the forest, keeping watch. By the time Musgrave gets there, the dogs are gone. All he finds is the tracks.",
+   "voz": "Then, on that morning in April, a sailor comes running into the house. He has left another man in the forest, keeping watch. By the time Musgrave gets there, the dogs are gone. All he finds is the tracks.",
+   "pausa": 0.75,
+   "lineas": [
+    "W03a",
+    "W03b"
+   ],
+   "frases": [
+    {
+     "id": "W03a",
+     "texto": "Then, on that morning in April, a sailor comes running into the house. He has left another man in the forest, keeping watch."
+    },
+    {
+     "id": "W03b",
+     "texto": "By the time Musgrave gets there, the dogs are gone. All he finds is the tracks."
+    }
+   ]
+  },
+  {
+   "id": "W03c_W03d",
+   "texto": "Raynal writes down what the men saw. One was a black and white sheepdog, with a long, feathered tail. The other was smaller. Part bulldog. Remember the bulldog.",
+   "voz": "Raynal writes down what the men saw. One was a black and white sheepdog, with a long, feathered tail. The other was smaller. Part bulldog. Remember the bulldog.",
+   "pausa": 0.75,
+   "lineas": [
+    "W03c",
+    "W03d"
+   ],
+   "frases": [
+    {
+     "id": "W03c",
+     "texto": "Raynal writes down what the men saw. One was a black and white sheepdog, with a long, feathered tail. The other was smaller. Part bulldog."
+    },
+    {
+     "id": "W03d",
+     "texto": "Remember the bulldog."
+    }
+   ]
+  }
+ ]
+}

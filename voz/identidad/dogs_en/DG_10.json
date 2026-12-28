@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 23000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W07a",
+   "texto": "In the south, the five men write their rules in the captain's Bible, and choose a leader. They make soap, and shoes. Raynal builds a working forge out of pieces of the ship.",
+   "voz": "In the south, the five men write their rules in the captain's Bible, and choose a leader. They make soap, and shoes. Raynal builds a working forge out of pieces of the ship.",
+   "pausa": 0.75,
+   "lineas": [
+    "W07a"
+   ],
+   "frases": [
+    {
+     "id": "W07a",
+     "texto": "In the south, the five men write their rules in the captain's Bible, and choose a leader. They make soap, and shoes. Raynal builds a working forge out of pieces of the ship."
+    }
+   ]
+  },
+  {
+   "id": "W07b_W07c",
+   "texto": "In the north, there are roots, limpets, and cold. By the end of August, three men are left. It's tempting to call that a lesson about character. But five of them had a ship at their front door. The others had a box of matches.",
+   "voz": "In the north, there are roots, limpets, and cold. By the end of August, three men are left. It's tempting to call that a lesson about character. But five of them had a ship at their front door. The others had a box of matches.",
+   "pausa": 0.75,
+   "lineas": [
+    "W07b",
+    "W07c"
+   ],
+   "frases": [
+    {
+     "id": "W07b",
+     "texto": "In the north, there are roots, limpets, and cold. By the end of August, three men are left."
+    },
+    {
+     "id": "W07c",
+     "texto": "It's tempting to call that a lesson about character. But five of them had a ship at their front door. The others had a box of matches."
+    }
+   ]
+  }
+ ]
+}

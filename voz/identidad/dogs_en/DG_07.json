@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 22400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W05b",
+   "texto": "That harbor was real. It was where the old colony had stood. But it was in the north. Musgrave was in the south. He had the name of one place, and his feet in another.",
+   "voz": "That harbor was real. It was where the old colony had stood. But it was in the north. Musgrave was in the south. He had the name of one place, and his feet in another.",
+   "pausa": 0.75,
+   "lineas": [
+    "W05b"
+   ],
+   "frases": [
+    {
+     "id": "W05b",
+     "texto": "That harbor was real. It was where the old colony had stood. But it was in the north. Musgrave was in the south. He had the name of one place, and his feet in another."
+    }
+   ]
+  },
+  {
+   "id": "W05c",
+   "texto": "On September 4th, he writes that he has been waiting for a ship for eight months. At the real Sarah's Bosom, or very close to it, three men were waiting for the same thing.",
+   "voz": "On September 4th, he writes that he has been waiting for a ship for eight months. At the real Sarah's Bosom, or very close to it, three men were waiting for the same thing.",
+   "pausa": 0.75,
+   "lineas": [
+    "W05c"
+   ],
+   "frases": [
+    {
+     "id": "W05c",
+     "texto": "On September 4th, he writes that he has been waiting for a ship for eight months. At the real Sarah's Bosom, or very close to it, three men were waiting for the same thing."
+    }
+   ]
+  }
+ ]
+}

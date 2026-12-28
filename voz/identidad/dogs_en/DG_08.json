@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 22600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W06a_W06b",
+   "texto": "In October, Musgrave and Raynal climb the mountains. On the way back, they set fire to the dry grass. It burns all night. It would have been a good beacon, he writes, for anyone near the island.",
+   "voz": "In October, Musgrave and Raynal climb the mountains. On the way back, they set fire to the dry grass. It burns all night. It would have been a good beacon, he writes, for anyone near the island.",
+   "pausa": 0.75,
+   "lineas": [
+    "W06a",
+    "W06b"
+   ],
+   "frases": [
+    {
+     "id": "W06a",
+     "texto": "In October, Musgrave and Raynal climb the mountains. On the way back, they set fire to the dry grass."
+    },
+    {
+     "id": "W06b",
+     "texto": "It burns all night. It would have been a good beacon, he writes, for anyone near the island."
+    }
+   ]
+  },
+  {
+   "id": "W06c_W06d",
+   "texto": "There were three men near the island. Could they have seen it? We tested it, using satellite measurements of the real terrain. From the old settlement, the view to the south is blocked after little more than a mile.",
+   "voz": "There were three men near the island. Could they have seen it? We tested it, using satellite measurements of the real terrain. From the old settlement, the view to the south is blocked after little more than a mile.",
+   "pausa": 0.75,
+   "lineas": [
+    "W06c",
+    "W06d"
+   ],
+   "frases": [
+    {
+     "id": "W06c",
+     "texto": "There were three men near the island. Could they have seen it?"
+    },
+    {
+     "id": "W06d",
+     "texto": "We tested it, using satellite measurements of the real terrain. From the old settlement, the view to the south is blocked after little more than a mile."
+    }
+   ]
+  }
+ ]
+}

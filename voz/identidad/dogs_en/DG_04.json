@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 21800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W03e",
+   "texto": "Musgrave works it out like a detective. If a male and a female had been left here, there would be more dogs by now. So these two, he decides, were left here by someone.",
+   "voz": "Musgrave works it out like a detective. If a male and a female had been left here, there would be more dogs by now. So these two, he decides, were left here by someone.",
+   "pausa": 0.75,
+   "lineas": [
+    "W03e"
+   ],
+   "frases": [
+    {
+     "id": "W03e",
+     "texto": "Musgrave works it out like a detective. If a male and a female had been left here, there would be more dogs by now. So these two, he decides, were left here by someone."
+    }
+   ]
+  },
+  {
+   "id": "W03f_W03g",
+   "texto": "Raynal has a theory. Whalers, perhaps. Or settlers. There had been a small colony in the far north of the island, and it had failed more than ten years before. They go on hearing them bark, some nights. But they never find out whose dogs they were.",
+   "voz": "Raynal has a theory. Whalers, perhaps. Or settlers. There had been a small colony in the far north of the island, and it had failed more than ten years before. They go on hearing them bark, some nights. But they never find out whose dogs they were.",
+   "pausa": 0.75,
+   "lineas": [
+    "W03f",
+    "W03g"
+   ],
+   "frases": [
+    {
+     "id": "W03f",
+     "texto": "Raynal has a theory. Whalers, perhaps. Or settlers. There had been a small colony in the far north of the island, and it had failed more than ten years before."
+    },
+    {
+     "id": "W03g",
+     "texto": "They go on hearing them bark, some nights. But they never find out whose dogs they were."
+    }
+   ]
+  }
+ ]
+}

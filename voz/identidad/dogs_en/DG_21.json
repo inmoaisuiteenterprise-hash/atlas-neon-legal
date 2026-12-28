@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 25200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W14a",
+   "texto": "But a doubtful column of smoke, and a name on a slate, made people go and look. And they left supplies behind, for whoever came next.",
+   "voz": "But a doubtful column of smoke, and a name on a slate, made people go and look. And they left supplies behind, for whoever came next.",
+   "pausa": 0.75,
+   "lineas": [
+    "W14a"
+   ],
+   "frases": [
+    {
+     "id": "W14a",
+     "texto": "But a doubtful column of smoke, and a name on a slate, made people go and look. And they left supplies behind, for whoever came next."
+    }
+   ]
+  },
+  {
+   "id": "W14b",
+   "texto": "Somebody did. In 1905, the Anjou was wrecked there. Her twenty-two men took shelter in the same cove where Musgrave had anchored on the night of the smoke. Nine days later, they found a depot, with food and blankets. Every one of them lived.",
+   "voz": "Somebody did. In 1905, the Anjou was wrecked there. Her twenty-two men took shelter in the same cove where Musgrave had anchored on the night of the smoke. Nine days later, they found a depot, with food and blankets. Every one of them lived.",
+   "pausa": 0.75,
+   "lineas": [
+    "W14b"
+   ],
+   "frases": [
+    {
+     "id": "W14b",
+     "texto": "Somebody did. In 1905, the Anjou was wrecked there. Her twenty-two men took shelter in the same cove where Musgrave had anchored on the night of the smoke. Nine days later, they found a depot, with food and blankets. Every one of them lived."
+    }
+   ]
+  }
+ ]
+}

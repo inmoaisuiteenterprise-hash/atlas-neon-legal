@@ -1,0 +1,31 @@
+{
+ "trabajo": "dogs_en",
+ "guiones": [
+  "DG_00",
+  "DG_01",
+  "DG_02",
+  "DG_03",
+  "DG_04",
+  "DG_05",
+  "DG_06",
+  "DG_07",
+  "DG_08",
+  "DG_09",
+  "DG_10",
+  "DG_11",
+  "DG_12",
+  "DG_13",
+  "DG_14",
+  "DG_15",
+  "DG_16",
+  "DG_17",
+  "DG_18",
+  "DG_19",
+  "DG_20",
+  "DG_21",
+  "DG_22"
+ ],
+ "comparar": {
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 24400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W10b",
+   "texto": "But no people. And one of the crews makes a point that's hard to argue with. Anyone desperate enough to make smoke would have come running at the sight of a ship.",
+   "voz": "But no people. And one of the crews makes a point that's hard to argue with. Anyone desperate enough to make smoke would have come running at the sight of a ship.",
+   "pausa": 0.75,
+   "lineas": [
+    "W10b"
+   ],
+   "frases": [
+    {
+     "id": "W10b",
+     "texto": "But no people. And one of the crews makes a point that's hard to argue with. Anyone desperate enough to make smoke would have come running at the sight of a ship."
+    }
+   ]
+  },
+  {
+   "id": "W11a",
+   "texto": "Then, in 1866, another ship is lost on those islands. The General Grant. Her survivors spend a year and a half there, and some of them live for a time in Musgrave's old house.",
+   "voz": "Then, in 1866, another ship is lost on those islands. The General Grant. Her survivors spend a year and a half there, and some of them live for a time in Musgrave's old house.",
+   "pausa": 0.75,
+   "lineas": [
+    "W11a"
+   ],
+   "frases": [
+    {
+     "id": "W11a",
+     "texto": "Then, in 1866, another ship is lost on those islands. The General Grant. Her survivors spend a year and a half there, and some of them live for a time in Musgrave's old house."
+    }
+   ]
+  }
+ ]
+}
