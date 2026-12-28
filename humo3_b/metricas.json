@@ -1,0 +1,536 @@
+{
+ "guion": "humo3_b.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h00_2",
+   "texto": "Más de un año después, cuando casi todos se habían marchado, alguien vio humo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.929,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 102,
+     "expr_st": 2.88,
+     "dur_s": 5.12,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "Más de un año después, cuando casi todo se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.929,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 3.13,
+     "dur_s": 4.56,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 3.041,
+     "transcripcion": "Más de un año después, cuando casi todo se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.929,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 2.61,
+     "dur_s": 5.28,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "Más de un año después, cuando casi todo se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 97,
+     "expr_st": 3.39,
+     "dur_s": 5.12,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.163,
+     "transcripcion": "Más de un año después, cuando casi todos se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.786,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 102,
+     "expr_st": 3.01,
+     "dur_s": 5.12,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Más de un año después, cuando casi todo se había enmerchado, alguien vio humo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.929,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 96,
+     "expr_st": 3.6,
+     "dur_s": 5.2,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 3.136,
+     "transcripcion": "Más de un año después, cuando casi todo se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.929,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 104,
+     "expr_st": 3.19,
+     "dur_s": 4.64,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 3.05,
+     "transcripcion": "Más de un año después, cuando casi todo se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.929,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.73,
+     "dur_s": 5.04,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.961,
+     "transcripcion": "Más de un año después, cuando casi todo se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 8,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 109,
+     "expr_st": 3.27,
+     "dur_s": 5.28,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 3.141,
+     "transcripcion": "Más de un año después, cuando casi todos se habían marchado, alguien vio humo."
+    },
+    {
+     "toma": 9,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 103,
+     "expr_st": 3.01,
+     "dur_s": 5.44,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 3.089,
+     "transcripcion": "Más de un año después, cuando casi todos se habían marchado, alguien vio humo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Más",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.894
+    },
+    {
+     "w": "de",
+     "ini": 0.86,
+     "fin": 1.0,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 1.0,
+     "fin": 1.14,
+     "p": 0.979
+    },
+    {
+     "w": "año",
+     "ini": 1.14,
+     "fin": 1.28,
+     "p": 0.999
+    },
+    {
+     "w": "después,",
+     "ini": 1.28,
+     "fin": 1.62,
+     "p": 0.996
+    },
+    {
+     "w": "cuando",
+     "ini": 2.16,
+     "fin": 2.34,
+     "p": 0.99
+    },
+    {
+     "w": "casi",
+     "ini": 2.34,
+     "fin": 2.6,
+     "p": 0.996
+    },
+    {
+     "w": "todos",
+     "ini": 2.6,
+     "fin": 2.92,
+     "p": 0.717
+    },
+    {
+     "w": "se",
+     "ini": 2.92,
+     "fin": 3.14,
+     "p": 0.978
+    },
+    {
+     "w": "habían",
+     "ini": 3.14,
+     "fin": 3.34,
+     "p": 0.998
+    },
+    {
+     "w": "marchado,",
+     "ini": 3.34,
+     "fin": 3.86,
+     "p": 0.988
+    },
+    {
+     "w": "alguien",
+     "ini": 4.36,
+     "fin": 4.56,
+     "p": 0.989
+    },
+    {
+     "w": "vio",
+     "ini": 4.56,
+     "fin": 4.86,
+     "p": 0.969
+    },
+    {
+     "w": "humo.",
+     "ini": 4.86,
+     "fin": 5.1,
+     "p": 0.97
+    }
+   ],
+   "frases": [
+    {
+     "id": "H00_2",
+     "texto": "Más de un año después, cuando casi todos se habían marchado, alguien vio humo.",
+     "ini": 0.0,
+     "fin": 5.1
+    }
+   ],
+   "final_db": -20.6,
+   "pico_db": -13.6
+  },
+  {
+   "id": "h00_3",
+   "texto": "Más de un año después, alguien vio humo en la montaña. Y nadie en la isla dijo haberlo encendido.",
+   "elegida": 9,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.8,
+     "dur_s": 6.32,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 3.046,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 97,
+     "expr_st": 2.84,
+     "dur_s": 6.0,
+     "vocales_s": 5.5,
+     "atasco": false,
+     "total": 3.054,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 100,
+     "expr_st": 2.69,
+     "dur_s": 6.48,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.57,
+     "dur_s": 6.8,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 3.0,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 2.96,
+     "dur_s": 6.48,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 3.078,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.85,
+     "dur_s": 6.32,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 3.058,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.72,
+     "dur_s": 6.56,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 3.03,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.12,
+     "dur_s": 6.56,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 3.109,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 8,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 3.47,
+     "dur_s": 6.16,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 3.18,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña, y nadie en la isla dijo haberlo encendido."
+    },
+    {
+     "toma": 9,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 3.5,
+     "dur_s": 7.28,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 3.186,
+     "transcripcion": "Más de un año después, alguien vio humo en la montaña y nadie en la isla dijo haberlo encendido."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Más",
+     "ini": 0.0,
+     "fin": 1.1,
+     "p": 0.907
+    },
+    {
+     "w": "de",
+     "ini": 1.1,
+     "fin": 1.2,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 1.2,
+     "fin": 1.32,
+     "p": 0.981
+    },
+    {
+     "w": "año",
+     "ini": 1.32,
+     "fin": 1.44,
+     "p": 0.999
+    },
+    {
+     "w": "después,",
+     "ini": 1.44,
+     "fin": 1.86,
+     "p": 0.995
+    },
+    {
+     "w": "alguien",
+     "ini": 2.36,
+     "fin": 2.72,
+     "p": 0.995
+    },
+    {
+     "w": "vio",
+     "ini": 2.72,
+     "fin": 3.0,
+     "p": 0.98
+    },
+    {
+     "w": "humo",
+     "ini": 3.0,
+     "fin": 3.3,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 3.3,
+     "fin": 3.36,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 3.36,
+     "fin": 3.44,
+     "p": 0.997
+    },
+    {
+     "w": "montaña",
+     "ini": 3.44,
+     "fin": 4.62,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 4.62,
+     "fin": 4.82,
+     "p": 0.51
+    },
+    {
+     "w": "nadie",
+     "ini": 4.82,
+     "fin": 5.1,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 5.1,
+     "fin": 5.26,
+     "p": 0.981
+    },
+    {
+     "w": "la",
+     "ini": 5.26,
+     "fin": 5.38,
+     "p": 0.997
+    },
+    {
+     "w": "isla",
+     "ini": 5.38,
+     "fin": 5.74,
+     "p": 0.993
+    },
+    {
+     "w": "dijo",
+     "ini": 5.74,
+     "fin": 6.34,
+     "p": 0.976
+    },
+    {
+     "w": "haberlo",
+     "ini": 6.34,
+     "fin": 6.74,
+     "p": 0.979
+    },
+    {
+     "w": "encendido.",
+     "ini": 6.74,
+     "fin": 7.2,
+     "p": 0.963
+    }
+   ],
+   "frases": [
+    {
+     "id": "H00_3",
+     "texto": "Más de un año después, alguien vio humo en la montaña. Y nadie en la isla dijo haberlo encendido.",
+     "ini": 0.0,
+     "fin": 7.2
+    }
+   ],
+   "final_db": -28.2,
+   "pico_db": -12.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 12.72,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.445,
+ "media_f0_hz": 98.5
+}

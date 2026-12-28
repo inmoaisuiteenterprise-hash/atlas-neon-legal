@@ -1,0 +1,15 @@
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+Loaded the voice encoder model on cpu in 0.01 seconds.
+	humo3_a	humo3_b	ref_a_es_e
+humo3_a	1.000	0.996	0.990
+humo3_b	0.996	1.000	0.991
+ref_a_es_eq	0.990	0.991	1.000
+Resemblyzer
+	humo3_a	humo3_b	ref_a_es_e
+humo3_a	1.000	0.954	0.932
+humo3_b	0.954	1.000	0.925
+ref_a_es_eq	0.932	0.925	1.000

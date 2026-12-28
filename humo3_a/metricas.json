@@ -1,0 +1,275 @@
+{
+ "guion": "humo3_a.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "h00_1",
+   "texto": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí.",
+   "elegida": 8,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.82,
+     "dur_s": 8.08,
+     "vocales_s": 3.47,
+     "atasco": false,
+     "total": 3.055,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.63,
+     "dur_s": 7.6,
+     "vocales_s": 3.68,
+     "atasco": false,
+     "total": 3.014,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 94,
+     "expr_st": 3.81,
+     "dur_s": 7.76,
+     "vocales_s": 3.61,
+     "atasco": false,
+     "total": 3.251,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 2.79,
+     "dur_s": 8.08,
+     "vocales_s": 3.47,
+     "atasco": false,
+     "total": 3.046,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.938,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 3.09,
+     "dur_s": 7.68,
+     "vocales_s": 3.65,
+     "atasco": false,
+     "total": 3.045,
+     "transcripcion": "En 1864, dos barcos neufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.59,
+     "dur_s": 6.8,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 3.209,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 96,
+     "expr_st": 3.5,
+     "dur_s": 6.48,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 3.188,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 106,
+     "expr_st": 3.83,
+     "dur_s": 7.84,
+     "vocales_s": 3.57,
+     "atasco": false,
+     "total": 3.257,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 8,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 105,
+     "expr_st": 4.0,
+     "dur_s": 7.76,
+     "vocales_s": 3.61,
+     "atasco": false,
+     "total": 3.288,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    },
+    {
+     "toma": 9,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 3.51,
+     "dur_s": 7.68,
+     "vocales_s": 3.65,
+     "atasco": false,
+     "total": 3.191,
+     "transcripcion": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.827
+    },
+    {
+     "w": "1864,",
+     "ini": 0.84,
+     "fin": 2.3,
+     "p": 0.971
+    },
+    {
+     "w": "dos",
+     "ini": 2.9,
+     "fin": 3.2,
+     "p": 0.958
+    },
+    {
+     "w": "barcos",
+     "ini": 3.2,
+     "fin": 3.62,
+     "p": 0.984
+    },
+    {
+     "w": "naufragaron",
+     "ini": 3.62,
+     "fin": 4.28,
+     "p": 0.886
+    },
+    {
+     "w": "en",
+     "ini": 4.28,
+     "fin": 4.42,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 4.42,
+     "fin": 4.52,
+     "p": 0.998
+    },
+    {
+     "w": "misma",
+     "ini": 4.52,
+     "fin": 4.7,
+     "p": 0.998
+    },
+    {
+     "w": "isla.",
+     "ini": 4.7,
+     "fin": 5.1,
+     "p": 0.995
+    },
+    {
+     "w": "Ninguno",
+     "ini": 5.72,
+     "fin": 6.32,
+     "p": 0.969
+    },
+    {
+     "w": "supo",
+     "ini": 6.32,
+     "fin": 6.64,
+     "p": 0.974
+    },
+    {
+     "w": "que",
+     "ini": 6.64,
+     "fin": 6.78,
+     "p": 0.963
+    },
+    {
+     "w": "el",
+     "ini": 6.78,
+     "fin": 6.9,
+     "p": 0.983
+    },
+    {
+     "w": "otro",
+     "ini": 6.9,
+     "fin": 7.06,
+     "p": 0.996
+    },
+    {
+     "w": "estaba",
+     "ini": 7.06,
+     "fin": 7.36,
+     "p": 0.978
+    },
+    {
+     "w": "allí.",
+     "ini": 7.36,
+     "fin": 7.64,
+     "p": 0.99
+    }
+   ],
+   "frases": [
+    {
+     "id": "H00_1",
+     "texto": "En 1864, dos barcos naufragaron en la misma isla. Ninguno supo que el otro estaba allí.",
+     "ini": 0.0,
+     "fin": 7.64
+    }
+   ],
+   "final_db": -36.6,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 8.09,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 4.0,
+ "media_f0_hz": 105.0
+}
