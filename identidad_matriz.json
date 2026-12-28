@@ -1,0 +1,141 @@
+{
+ "etiquetas": [
+  "dundo2_00",
+  "dundo2_01",
+  "dundo2_02",
+  "dundo2_03",
+  "dundo2_04",
+  "dundo2_05",
+  "ref_a_es_eq"
+ ],
+ "coseno": {
+  "dundo2_00": {
+   "dundo2_00": 1.0,
+   "dundo2_01": 0.995,
+   "dundo2_02": 0.997,
+   "dundo2_03": 0.998,
+   "dundo2_04": 0.998,
+   "dundo2_05": 0.997,
+   "ref_a_es_eq": 0.99
+  },
+  "dundo2_01": {
+   "dundo2_00": 0.995,
+   "dundo2_01": 1.0,
+   "dundo2_02": 0.997,
+   "dundo2_03": 0.997,
+   "dundo2_04": 0.997,
+   "dundo2_05": 0.997,
+   "ref_a_es_eq": 0.991
+  },
+  "dundo2_02": {
+   "dundo2_00": 0.997,
+   "dundo2_01": 0.997,
+   "dundo2_02": 1.0,
+   "dundo2_03": 0.998,
+   "dundo2_04": 0.998,
+   "dundo2_05": 0.998,
+   "ref_a_es_eq": 0.993
+  },
+  "dundo2_03": {
+   "dundo2_00": 0.998,
+   "dundo2_01": 0.997,
+   "dundo2_02": 0.998,
+   "dundo2_03": 1.0,
+   "dundo2_04": 0.999,
+   "dundo2_05": 0.998,
+   "ref_a_es_eq": 0.992
+  },
+  "dundo2_04": {
+   "dundo2_00": 0.998,
+   "dundo2_01": 0.997,
+   "dundo2_02": 0.998,
+   "dundo2_03": 0.999,
+   "dundo2_04": 1.0,
+   "dundo2_05": 0.998,
+   "ref_a_es_eq": 0.992
+  },
+  "dundo2_05": {
+   "dundo2_00": 0.997,
+   "dundo2_01": 0.997,
+   "dundo2_02": 0.998,
+   "dundo2_03": 0.998,
+   "dundo2_04": 0.998,
+   "dundo2_05": 1.0,
+   "ref_a_es_eq": 0.992
+  },
+  "ref_a_es_eq": {
+   "dundo2_00": 0.99,
+   "dundo2_01": 0.991,
+   "dundo2_02": 0.993,
+   "dundo2_03": 0.992,
+   "dundo2_04": 0.992,
+   "dundo2_05": 0.992,
+   "ref_a_es_eq": 1.0
+  }
+ },
+ "coseno_resemblyzer": {
+  "dundo2_00": {
+   "dundo2_00": 1.0,
+   "dundo2_01": 0.959,
+   "dundo2_02": 0.974,
+   "dundo2_03": 0.986,
+   "dundo2_04": 0.985,
+   "dundo2_05": 0.973,
+   "ref_a_es_eq": 0.95
+  },
+  "dundo2_01": {
+   "dundo2_00": 0.959,
+   "dundo2_01": 1.0,
+   "dundo2_02": 0.953,
+   "dundo2_03": 0.956,
+   "dundo2_04": 0.965,
+   "dundo2_05": 0.955,
+   "ref_a_es_eq": 0.906
+  },
+  "dundo2_02": {
+   "dundo2_00": 0.974,
+   "dundo2_01": 0.953,
+   "dundo2_02": 1.0,
+   "dundo2_03": 0.982,
+   "dundo2_04": 0.981,
+   "dundo2_05": 0.976,
+   "ref_a_es_eq": 0.953
+  },
+  "dundo2_03": {
+   "dundo2_00": 0.986,
+   "dundo2_01": 0.956,
+   "dundo2_02": 0.982,
+   "dundo2_03": 1.0,
+   "dundo2_04": 0.987,
+   "dundo2_05": 0.98,
+   "ref_a_es_eq": 0.955
+  },
+  "dundo2_04": {
+   "dundo2_00": 0.985,
+   "dundo2_01": 0.965,
+   "dundo2_02": 0.981,
+   "dundo2_03": 0.987,
+   "dundo2_04": 1.0,
+   "dundo2_05": 0.983,
+   "ref_a_es_eq": 0.95
+  },
+  "dundo2_05": {
+   "dundo2_00": 0.973,
+   "dundo2_01": 0.955,
+   "dundo2_02": 0.976,
+   "dundo2_03": 0.98,
+   "dundo2_04": 0.983,
+   "dundo2_05": 1.0,
+   "ref_a_es_eq": 0.947
+  },
+  "ref_a_es_eq": {
+   "dundo2_00": 0.95,
+   "dundo2_01": 0.906,
+   "dundo2_02": 0.953,
+   "dundo2_03": 0.955,
+   "dundo2_04": 0.95,
+   "dundo2_05": 0.947,
+   "ref_a_es_eq": 1.0
+  }
+ }
+}

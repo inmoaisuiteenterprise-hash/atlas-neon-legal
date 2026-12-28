@@ -1,0 +1,486 @@
+{
+ "guion": "dundo2_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d01_2y",
+   "texto": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.",
+   "elegida": 6,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.17,
+     "dur_s": 5.76,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.809,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 104,
+     "expr_st": 2.61,
+     "dur_s": 6.16,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad con su vela."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.49,
+     "dur_s": 5.6,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.858,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.32,
+     "dur_s": 5.76,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.05,
+     "dur_s": 5.44,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.792,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.38,
+     "dur_s": 5.68,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad con su vela."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.65,
+     "dur_s": 5.2,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad con su vela."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.44,
+     "dur_s": 5.2,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.851,
+     "transcripcion": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Ahora",
+     "ini": 0.0,
+     "fin": 0.28,
+     "p": 0.744
+    },
+    {
+     "w": "vuelven",
+     "ini": 0.28,
+     "fin": 0.74,
+     "p": 0.991
+    },
+    {
+     "w": "con",
+     "ini": 0.74,
+     "fin": 0.9,
+     "p": 0.989
+    },
+    {
+     "w": "ropa",
+     "ini": 0.9,
+     "fin": 1.24,
+     "p": 0.942
+    },
+    {
+     "w": "nueva,",
+     "ini": 1.24,
+     "fin": 1.46,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 2.08,
+     "fin": 2.2,
+     "p": 0.93
+    },
+    {
+     "w": "pelo",
+     "ini": 2.2,
+     "fin": 2.42,
+     "p": 0.997
+    },
+    {
+     "w": "cortado",
+     "ini": 2.42,
+     "fin": 2.98,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 2.98,
+     "fin": 3.16,
+     "p": 0.954
+    },
+    {
+     "w": "un",
+     "ini": 3.16,
+     "fin": 3.26,
+     "p": 0.998
+    },
+    {
+     "w": "bote",
+     "ini": 3.26,
+     "fin": 3.56,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.56,
+     "fin": 3.66,
+     "p": 0.998
+    },
+    {
+     "w": "verdad",
+     "ini": 3.66,
+     "fin": 4.0,
+     "p": 0.993
+    },
+    {
+     "w": "con",
+     "ini": 4.0,
+     "fin": 4.5,
+     "p": 0.752
+    },
+    {
+     "w": "su",
+     "ini": 4.5,
+     "fin": 4.68,
+     "p": 0.925
+    },
+    {
+     "w": "vela.",
+     "ini": 4.68,
+     "fin": 4.98,
+     "p": 0.978
+    }
+   ],
+   "frases": [
+    {
+     "id": "D01e",
+     "texto": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.",
+     "ini": 0.0,
+     "fin": 4.98
+    }
+   ],
+   "final_db": -69.8,
+   "pico_db": -12.1
+  },
+  {
+   "id": "d06_4y",
+   "texto": "Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.944,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.59,
+     "dur_s": 6.24,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "Flota, pero le entra agua todo el tiempo y el borde queda a sólo unos centímetros del mar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 106,
+     "expr_st": 2.8,
+     "dur_s": 5.76,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "Flota, pero le entra agua todo el tiempo y el borde queda a solo unos centímetros del mar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.41,
+     "dur_s": 6.24,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "Flota, pero le entra agua todo el tiempo y el borde queda a solo unos centímetros del mar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 113,
+     "expr_st": 3.1,
+     "dur_s": 6.56,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "Flota, pero le entra agua todo el tiempo y el borde queda a solo unos centímetros del mar."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.944,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.01,
+     "dur_s": 6.48,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.733,
+     "transcripcion": "Flota. Pero le entra agua todo el tiempo y el borde queda solo unos centímetros del mar."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.944,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.25,
+     "dur_s": 6.56,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "Flota, pero le entra agua todo el tiempo y el borde queda a sólo unos centímetros del mar."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 2.9,
+     "dur_s": 6.48,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Flota. Pero le entra agua todo el tiempo y el borde queda a solo unos centímetros del mar."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 1.72,
+     "dur_s": 6.56,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "Flota, pero le entra agua todo el tiempo y el borde queda a solo unos centímetros del mar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Flota,",
+     "ini": 0.7,
+     "fin": 1.2,
+     "p": 0.903
+    },
+    {
+     "w": "pero",
+     "ini": 1.82,
+     "fin": 2.18,
+     "p": 0.989
+    },
+    {
+     "w": "le",
+     "ini": 2.18,
+     "fin": 2.34,
+     "p": 0.99
+    },
+    {
+     "w": "entra",
+     "ini": 2.34,
+     "fin": 2.6,
+     "p": 0.999
+    },
+    {
+     "w": "agua",
+     "ini": 2.6,
+     "fin": 2.92,
+     "p": 0.935
+    },
+    {
+     "w": "todo",
+     "ini": 2.92,
+     "fin": 3.18,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 3.18,
+     "fin": 3.4,
+     "p": 0.999
+    },
+    {
+     "w": "tiempo",
+     "ini": 3.4,
+     "fin": 3.74,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 3.74,
+     "fin": 4.24,
+     "p": 0.838
+    },
+    {
+     "w": "el",
+     "ini": 4.24,
+     "fin": 4.34,
+     "p": 0.998
+    },
+    {
+     "w": "borde",
+     "ini": 4.34,
+     "fin": 4.58,
+     "p": 0.982
+    },
+    {
+     "w": "queda",
+     "ini": 4.58,
+     "fin": 4.9,
+     "p": 0.974
+    },
+    {
+     "w": "a",
+     "ini": 4.9,
+     "fin": 5.04,
+     "p": 0.917
+    },
+    {
+     "w": "solo",
+     "ini": 5.04,
+     "fin": 5.26,
+     "p": 0.527
+    },
+    {
+     "w": "unos",
+     "ini": 5.26,
+     "fin": 5.46,
+     "p": 0.993
+    },
+    {
+     "w": "centímetros",
+     "ini": 5.46,
+     "fin": 6.08,
+     "p": 0.991
+    },
+    {
+     "w": "del",
+     "ini": 6.08,
+     "fin": 6.32,
+     "p": 0.995
+    },
+    {
+     "w": "mar.",
+     "ini": 6.32,
+     "fin": 6.46,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "D06g",
+     "texto": "Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+     "ini": 0.7,
+     "fin": 6.46
+    }
+   ],
+   "final_db": -34.4,
+   "pico_db": -13.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 12.25,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.987,
+ "media_expr_st": 2.875,
+ "media_f0_hz": 106.5
+}

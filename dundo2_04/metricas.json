@@ -1,0 +1,744 @@
+{
+ "guion": "dundo2_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d11_1x",
+   "texto": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote. Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una pandilla de poetas, bromeaba Eyre.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.723,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 92,
+     "expr_st": 3.74,
+     "dur_s": 13.76,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.772,
+     "transcripcion": "Podrían quedarse allí secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Pareciamos una pandilla de poetas, broméabaer."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.749,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 3.61,
+     "dur_s": 14.96,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.779,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Parecíamos una pandilla de poetas, bromeabaer."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.749,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 93,
+     "expr_st": 2.56,
+     "dur_s": 14.4,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.623,
+     "transcripcion": "podrían quedarse allí secos y con comida lo que hacen es ponerle una  vela al bote antes se ponen la ropa que han encontrado y se cortan el pelo y la  barba parecíamos una pandilla de poetas bromeabaer"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.723,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 13.76,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.635,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Pareciamos una pandilla de poetas, bromeabaer."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.749,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 3.29,
+     "dur_s": 14.48,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.731,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Parecíamos una pandilla de poetas, bromeabaer."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.723,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.34,
+     "dur_s": 14.08,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.713,
+     "transcripcion": "Podrían quedarse allí, secos y con comida.  Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Pareciamos una pandilla de poetas, bromeabaer."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.749,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.56,
+     "dur_s": 13.6,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.621,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Parecíamos una pandilla de poetas, bromeabaer."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.749,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 14.24,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.652,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Parecíamos una pandilla de poetas, bromeabaer."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Podrían",
+     "ini": 0.0,
+     "fin": 1.08,
+     "p": 0.846
+    },
+    {
+     "w": "quedarse",
+     "ini": 1.08,
+     "fin": 1.52,
+     "p": 0.999
+    },
+    {
+     "w": "allí,",
+     "ini": 1.52,
+     "fin": 1.8,
+     "p": 0.993
+    },
+    {
+     "w": "secos",
+     "ini": 2.28,
+     "fin": 2.68,
+     "p": 0.987
+    },
+    {
+     "w": "y",
+     "ini": 2.68,
+     "fin": 2.8,
+     "p": 0.99
+    },
+    {
+     "w": "con",
+     "ini": 2.8,
+     "fin": 2.92,
+     "p": 0.999
+    },
+    {
+     "w": "comida.",
+     "ini": 2.92,
+     "fin": 3.22,
+     "p": 0.986
+    },
+    {
+     "w": "Lo",
+     "ini": 4.1,
+     "fin": 4.4,
+     "p": 0.991
+    },
+    {
+     "w": "que",
+     "ini": 4.4,
+     "fin": 4.52,
+     "p": 0.998
+    },
+    {
+     "w": "hacen",
+     "ini": 4.52,
+     "fin": 4.7,
+     "p": 0.998
+    },
+    {
+     "w": "es",
+     "ini": 4.7,
+     "fin": 4.96,
+     "p": 0.989
+    },
+    {
+     "w": "ponerle",
+     "ini": 4.96,
+     "fin": 5.36,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 5.36,
+     "fin": 5.52,
+     "p": 0.997
+    },
+    {
+     "w": "vela",
+     "ini": 5.52,
+     "fin": 5.82,
+     "p": 0.979
+    },
+    {
+     "w": "al",
+     "ini": 5.82,
+     "fin": 5.9,
+     "p": 0.998
+    },
+    {
+     "w": "bote.",
+     "ini": 5.9,
+     "fin": 6.2,
+     "p": 0.981
+    },
+    {
+     "w": "Antes",
+     "ini": 7.16,
+     "fin": 7.46,
+     "p": 0.948
+    },
+    {
+     "w": "se",
+     "ini": 7.46,
+     "fin": 7.66,
+     "p": 0.978
+    },
+    {
+     "w": "ponen",
+     "ini": 7.66,
+     "fin": 7.92,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 7.92,
+     "fin": 8.04,
+     "p": 0.993
+    },
+    {
+     "w": "ropa",
+     "ini": 8.04,
+     "fin": 8.34,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 8.34,
+     "fin": 8.48,
+     "p": 0.997
+    },
+    {
+     "w": "han",
+     "ini": 8.48,
+     "fin": 8.62,
+     "p": 0.98
+    },
+    {
+     "w": "encontrado",
+     "ini": 8.62,
+     "fin": 9.2,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 9.2,
+     "fin": 9.56,
+     "p": 0.759
+    },
+    {
+     "w": "se",
+     "ini": 9.56,
+     "fin": 9.68,
+     "p": 0.998
+    },
+    {
+     "w": "cortan",
+     "ini": 9.68,
+     "fin": 10.0,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 10.0,
+     "fin": 10.1,
+     "p": 0.995
+    },
+    {
+     "w": "pelo",
+     "ini": 10.1,
+     "fin": 10.32,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 10.32,
+     "fin": 10.5,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 10.5,
+     "fin": 10.6,
+     "p": 0.998
+    },
+    {
+     "w": "barba.",
+     "ini": 10.6,
+     "fin": 10.92,
+     "p": 0.976
+    },
+    {
+     "w": "Parecíamos",
+     "ini": 11.72,
+     "fin": 12.3,
+     "p": 0.821
+    },
+    {
+     "w": "una",
+     "ini": 12.3,
+     "fin": 12.58,
+     "p": 0.998
+    },
+    {
+     "w": "pandilla",
+     "ini": 12.58,
+     "fin": 12.96,
+     "p": 0.981
+    },
+    {
+     "w": "de",
+     "ini": 12.96,
+     "fin": 13.1,
+     "p": 0.999
+    },
+    {
+     "w": "poetas,",
+     "ini": 13.1,
+     "fin": 13.64,
+     "p": 0.981
+    },
+    {
+     "w": "bromeabaer.",
+     "ini": 13.92,
+     "fin": 14.58,
+     "p": 0.807
+    }
+   ],
+   "frases": [
+    {
+     "id": "D11a",
+     "texto": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.",
+     "ini": 0.0,
+     "fin": 6.2
+    },
+    {
+     "id": "D11b",
+     "texto": "Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una pandilla de poetas, bromeaba Eyre.",
+     "ini": 7.16,
+     "fin": 13.64
+    }
+   ],
+   "final_db": -98.3,
+   "pico_db": -12.1
+  },
+  {
+   "id": "d02_3x",
+   "texto": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco. La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita: tierra.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 3.06,
+     "dur_s": 14.88,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 104,
+     "expr_st": 3.23,
+     "dur_s": 14.64,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.4,
+     "dur_s": 13.68,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.53,
+     "dur_s": 14.0,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 3.31,
+     "dur_s": 14.8,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 2.984,
+     "transcripcion": "El sol lleva dos días sin aparecer.  Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 2.82,
+     "dur_s": 15.12,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "El sol lleva dos días sin aparecer, sin sol y sin brújula.  Nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 3.02,
+     "dur_s": 14.24,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "El sol lleva dos días sin aparecer, sin sol y sin brújula, nadie sabe con exactitud  dónde está el barco. La noche del seis al siete de marzo, media hora después de  medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.96,
+     "dur_s": 13.52,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigia grita, tierra."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.822
+    },
+    {
+     "w": "sol",
+     "ini": 0.76,
+     "fin": 0.96,
+     "p": 0.777
+    },
+    {
+     "w": "lleva",
+     "ini": 0.96,
+     "fin": 1.26,
+     "p": 0.996
+    },
+    {
+     "w": "dos",
+     "ini": 1.26,
+     "fin": 1.56,
+     "p": 0.963
+    },
+    {
+     "w": "días",
+     "ini": 1.56,
+     "fin": 1.82,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 1.82,
+     "fin": 2.0,
+     "p": 0.943
+    },
+    {
+     "w": "aparecer.",
+     "ini": 2.0,
+     "fin": 2.42,
+     "p": 0.984
+    },
+    {
+     "w": "Sin",
+     "ini": 3.52,
+     "fin": 3.8,
+     "p": 0.987
+    },
+    {
+     "w": "sol",
+     "ini": 3.8,
+     "fin": 4.14,
+     "p": 0.978
+    },
+    {
+     "w": "y",
+     "ini": 4.14,
+     "fin": 4.28,
+     "p": 0.993
+    },
+    {
+     "w": "sin",
+     "ini": 4.28,
+     "fin": 4.42,
+     "p": 0.997
+    },
+    {
+     "w": "brújula,",
+     "ini": 4.42,
+     "fin": 4.86,
+     "p": 0.967
+    },
+    {
+     "w": "nadie",
+     "ini": 5.42,
+     "fin": 5.6,
+     "p": 0.995
+    },
+    {
+     "w": "sabe",
+     "ini": 5.6,
+     "fin": 5.88,
+     "p": 0.999
+    },
+    {
+     "w": "con",
+     "ini": 5.88,
+     "fin": 6.12,
+     "p": 0.991
+    },
+    {
+     "w": "exactitud",
+     "ini": 6.12,
+     "fin": 6.68,
+     "p": 0.994
+    },
+    {
+     "w": "dónde",
+     "ini": 6.68,
+     "fin": 6.96,
+     "p": 0.841
+    },
+    {
+     "w": "está",
+     "ini": 6.96,
+     "fin": 7.26,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 7.26,
+     "fin": 7.36,
+     "p": 0.999
+    },
+    {
+     "w": "barco.",
+     "ini": 7.36,
+     "fin": 7.7,
+     "p": 0.996
+    },
+    {
+     "w": "La",
+     "ini": 8.66,
+     "fin": 8.86,
+     "p": 0.979
+    },
+    {
+     "w": "noche",
+     "ini": 8.86,
+     "fin": 9.08,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 9.08,
+     "fin": 9.3,
+     "p": 0.978
+    },
+    {
+     "w": "6",
+     "ini": 9.3,
+     "fin": 9.52,
+     "p": 0.527
+    },
+    {
+     "w": "al",
+     "ini": 9.52,
+     "fin": 9.72,
+     "p": 0.986
+    },
+    {
+     "w": "7",
+     "ini": 9.72,
+     "fin": 9.96,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 9.96,
+     "fin": 10.14,
+     "p": 0.996
+    },
+    {
+     "w": "marzo,",
+     "ini": 10.14,
+     "fin": 10.54,
+     "p": 0.981
+    },
+    {
+     "w": "media",
+     "ini": 10.94,
+     "fin": 11.14,
+     "p": 0.986
+    },
+    {
+     "w": "hora",
+     "ini": 11.14,
+     "fin": 11.38,
+     "p": 0.995
+    },
+    {
+     "w": "después",
+     "ini": 11.38,
+     "fin": 11.66,
+     "p": 0.986
+    },
+    {
+     "w": "de",
+     "ini": 11.66,
+     "fin": 11.88,
+     "p": 0.999
+    },
+    {
+     "w": "medianoche,",
+     "ini": 11.88,
+     "fin": 12.46,
+     "p": 0.971
+    },
+    {
+     "w": "el",
+     "ini": 12.86,
+     "fin": 12.96,
+     "p": 0.94
+    },
+    {
+     "w": "vigía",
+     "ini": 12.96,
+     "fin": 13.26,
+     "p": 0.625
+    },
+    {
+     "w": "grita,",
+     "ini": 13.26,
+     "fin": 13.62,
+     "p": 0.995
+    },
+    {
+     "w": "tierra.",
+     "ini": 14.16,
+     "fin": 14.4,
+     "p": 0.122
+    }
+   ],
+   "frases": [
+    {
+     "id": "D02c",
+     "texto": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.",
+     "ini": 0.0,
+     "fin": 7.7
+    },
+    {
+     "id": "D02d",
+     "texto": "La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita: tierra.",
+     "ini": 8.66,
+     "fin": 14.4
+    }
+   ],
+   "final_db": -82.2,
+   "pico_db": -11.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.8,
+  "duracion_s": 29.71,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.875,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.46,
+ "media_f0_hz": 95.0
+}

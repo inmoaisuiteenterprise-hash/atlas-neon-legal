@@ -1,0 +1,756 @@
+{
+ "guion": "dundo2_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d10_1x",
+   "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca. Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+   "elegida": 6,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.85,
+     "dur_s": 13.92,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "No pueden volver, así que echan a andar, con zapatos hechos de piel de foca, unos 25  kilómetros de barro imatorral, según ER, tan espeso que a ratos avanzan por encima  de las copas y se caen dentro."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.45,
+     "dur_s": 13.44,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "no pueden volver así que echan a andar con zapatos hechos de piel de foca unos 25  kilómetros de barro y matorral según her tan espeso que a ratos avanzan por  encima de las copas y se caen dentro"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.872,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.99,
+     "dur_s": 13.6,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.809,
+     "transcripcion": "no pueden volver, así que echan a andar con zapatos hechos de piel de foca, unos 25  kilómetros de barro imatorral, según ER, tan espeso que ratos avanzan por encima de las copas y se caen dentro."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.87,
+     "dur_s": 13.76,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.844,
+     "transcripcion": "No pueden volver, así que echan a andar con zapatos hechos de piel de foca, unos 25 kilómetros de barro y matorral, seguner.  Tan espeso que a ratos avanzan por encima de las copas y se caen dentro."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.897,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 2.64,
+     "dur_s": 14.8,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.783,
+     "transcripcion": "No pueden volver, así que echan a andar con zapatos hechos de piel de foca, unos 25 kilómetros  de barro imatorral, según ER, tan espeso que a ratos avanzan por encima de las copas  y se caen dentro."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.91,
+     "dur_s": 13.68,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.824,
+     "transcripcion": "No pueden volver, así que echan a andar, con zapatos hechos de piel de foca, unos 25  kilómetros de barro imatorral, según ER, tan espeso que a ratos avanzan por encima  de las copas y se caen dentro."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.94,
+     "dur_s": 13.92,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "No pueden volver, así que echan a andar, con zapatos hechos de piel de foca, unos 25  kilómetros de barro y matorral, según ER, tan espeso que a ratos avanzan por encima  de las copas y se caen dentro."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.08,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "No pueden volver, así que echan andar con zapatos hechos de piel de foca, unos 25 kilómetros  de barro y matorral, según air, tan espeso que a ratos avanzan por encima de las copas  y se caen dentro."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.728
+    },
+    {
+     "w": "pueden",
+     "ini": 0.82,
+     "fin": 1.12,
+     "p": 0.975
+    },
+    {
+     "w": "volver,",
+     "ini": 1.12,
+     "fin": 1.44,
+     "p": 0.992
+    },
+    {
+     "w": "así",
+     "ini": 2.08,
+     "fin": 2.34,
+     "p": 0.973
+    },
+    {
+     "w": "que",
+     "ini": 2.34,
+     "fin": 2.54,
+     "p": 0.997
+    },
+    {
+     "w": "echan",
+     "ini": 2.54,
+     "fin": 2.74,
+     "p": 0.941
+    },
+    {
+     "w": "a",
+     "ini": 2.74,
+     "fin": 2.86,
+     "p": 0.966
+    },
+    {
+     "w": "andar,",
+     "ini": 2.86,
+     "fin": 3.14,
+     "p": 0.992
+    },
+    {
+     "w": "con",
+     "ini": 3.66,
+     "fin": 3.8,
+     "p": 0.994
+    },
+    {
+     "w": "zapatos",
+     "ini": 3.8,
+     "fin": 4.24,
+     "p": 0.98
+    },
+    {
+     "w": "hechos",
+     "ini": 4.24,
+     "fin": 4.54,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 4.54,
+     "fin": 4.72,
+     "p": 0.998
+    },
+    {
+     "w": "piel",
+     "ini": 4.72,
+     "fin": 4.96,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 4.96,
+     "fin": 5.08,
+     "p": 0.98
+    },
+    {
+     "w": "foca,",
+     "ini": 5.08,
+     "fin": 5.44,
+     "p": 0.993
+    },
+    {
+     "w": "unos",
+     "ini": 6.14,
+     "fin": 6.28,
+     "p": 0.981
+    },
+    {
+     "w": "25",
+     "ini": 6.28,
+     "fin": 6.8,
+     "p": 0.987
+    },
+    {
+     "w": "kilómetros",
+     "ini": 6.8,
+     "fin": 7.4,
+     "p": 0.854
+    },
+    {
+     "w": "de",
+     "ini": 7.4,
+     "fin": 7.58,
+     "p": 0.998
+    },
+    {
+     "w": "barro",
+     "ini": 7.58,
+     "fin": 7.88,
+     "p": 0.989
+    },
+    {
+     "w": "y",
+     "ini": 7.88,
+     "fin": 7.96,
+     "p": 0.59
+    },
+    {
+     "w": "matorral,",
+     "ini": 7.96,
+     "fin": 8.48,
+     "p": 0.935
+    },
+    {
+     "w": "según",
+     "ini": 8.76,
+     "fin": 9.1,
+     "p": 0.7
+    },
+    {
+     "w": "ER,",
+     "ini": 9.1,
+     "fin": 9.32,
+     "p": 0.452
+    },
+    {
+     "w": "tan",
+     "ini": 10.04,
+     "fin": 10.18,
+     "p": 0.947
+    },
+    {
+     "w": "espeso",
+     "ini": 10.18,
+     "fin": 10.62,
+     "p": 0.972
+    },
+    {
+     "w": "que",
+     "ini": 10.62,
+     "fin": 10.72,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 10.72,
+     "fin": 10.8,
+     "p": 0.969
+    },
+    {
+     "w": "ratos",
+     "ini": 10.8,
+     "fin": 11.1,
+     "p": 0.949
+    },
+    {
+     "w": "avanzan",
+     "ini": 11.1,
+     "fin": 11.48,
+     "p": 0.989
+    },
+    {
+     "w": "por",
+     "ini": 11.48,
+     "fin": 11.62,
+     "p": 0.999
+    },
+    {
+     "w": "encima",
+     "ini": 11.62,
+     "fin": 11.9,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 11.9,
+     "fin": 12.04,
+     "p": 0.999
+    },
+    {
+     "w": "las",
+     "ini": 12.04,
+     "fin": 12.18,
+     "p": 0.995
+    },
+    {
+     "w": "copas",
+     "ini": 12.18,
+     "fin": 12.64,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 12.64,
+     "fin": 13.0,
+     "p": 0.766
+    },
+    {
+     "w": "se",
+     "ini": 13.0,
+     "fin": 13.12,
+     "p": 0.999
+    },
+    {
+     "w": "caen",
+     "ini": 13.12,
+     "fin": 13.4,
+     "p": 0.99
+    },
+    {
+     "w": "dentro.",
+     "ini": 13.4,
+     "fin": 13.7,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "D10a",
+     "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca.",
+     "ini": 0.0,
+     "fin": 5.44
+    },
+    {
+     "id": "D10b",
+     "texto": "Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+     "ini": 6.14,
+     "fin": 13.7
+    }
+   ],
+   "final_db": -69.7,
+   "pico_db": -12.0
+  },
+  {
+   "id": "d12_2x",
+   "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio. Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.94,
+     "dur_s": 15.92,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido. Han pasado 254 días desde el  naufragio. Lo primero que piden es tabaco. El barco va lleno, les deja comida y unos días  después vuelve a por ellos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 98,
+     "expr_st": 3.27,
+     "dur_s": 15.92,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.953,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno.  Les deja comida y unos días después, vuelve a por ellos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 91,
+     "expr_st": 2.71,
+     "dur_s": 16.16,
+     "vocales_s": 3.9,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno.  Les deja comida y unos días después, vuelve a por ellos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.16,
+     "dur_s": 16.08,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "Los 15 corren al muelle, que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno, les deja comida, y unos días después, vuelve a por ellos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 3.22,
+     "dur_s": 15.68,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno.  Les deja comida y unos días después vuelve a por ellos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.25,
+     "dur_s": 15.44,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.898,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden estábaco.  El barco va lleno, les deja comida y unos días después vuelve a por ellos."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.86,
+     "dur_s": 16.16,
+     "vocales_s": 3.9,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden estábaco.  El barco va lleno, les deja comida y unos días después vuelve a por ellos."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 92,
+     "expr_st": 2.73,
+     "dur_s": 14.56,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.872,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno.  Les deja comida y unos días después, vuelve a por ellos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.811
+    },
+    {
+     "w": "15",
+     "ini": 0.76,
+     "fin": 1.04,
+     "p": 0.655
+    },
+    {
+     "w": "corren",
+     "ini": 1.04,
+     "fin": 1.52,
+     "p": 0.973
+    },
+    {
+     "w": "al",
+     "ini": 1.52,
+     "fin": 1.62,
+     "p": 0.994
+    },
+    {
+     "w": "muelle",
+     "ini": 1.62,
+     "fin": 1.92,
+     "p": 0.969
+    },
+    {
+     "w": "que",
+     "ini": 1.92,
+     "fin": 2.18,
+     "p": 0.933
+    },
+    {
+     "w": "ellos",
+     "ini": 2.18,
+     "fin": 2.4,
+     "p": 0.998
+    },
+    {
+     "w": "mismos",
+     "ini": 2.4,
+     "fin": 2.68,
+     "p": 0.988
+    },
+    {
+     "w": "han",
+     "ini": 2.68,
+     "fin": 2.92,
+     "p": 0.995
+    },
+    {
+     "w": "construido.",
+     "ini": 2.92,
+     "fin": 3.68,
+     "p": 0.985
+    },
+    {
+     "w": "Han",
+     "ini": 4.32,
+     "fin": 4.6,
+     "p": 0.933
+    },
+    {
+     "w": "pasado",
+     "ini": 4.6,
+     "fin": 4.9,
+     "p": 0.999
+    },
+    {
+     "w": "254",
+     "ini": 4.9,
+     "fin": 6.2,
+     "p": 0.965
+    },
+    {
+     "w": "días",
+     "ini": 6.2,
+     "fin": 6.52,
+     "p": 0.995
+    },
+    {
+     "w": "desde",
+     "ini": 6.52,
+     "fin": 6.76,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 6.76,
+     "fin": 6.94,
+     "p": 0.981
+    },
+    {
+     "w": "naufragio.",
+     "ini": 6.94,
+     "fin": 7.5,
+     "p": 0.765
+    },
+    {
+     "w": "Lo",
+     "ini": 8.2,
+     "fin": 8.4,
+     "p": 0.979
+    },
+    {
+     "w": "primero",
+     "ini": 8.4,
+     "fin": 8.68,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 8.68,
+     "fin": 8.88,
+     "p": 0.998
+    },
+    {
+     "w": "piden",
+     "ini": 8.88,
+     "fin": 9.14,
+     "p": 0.979
+    },
+    {
+     "w": "es",
+     "ini": 9.14,
+     "fin": 9.36,
+     "p": 0.377
+    },
+    {
+     "w": "tabaco.",
+     "ini": 9.36,
+     "fin": 9.68,
+     "p": 0.973
+    },
+    {
+     "w": "El",
+     "ini": 10.64,
+     "fin": 10.76,
+     "p": 0.981
+    },
+    {
+     "w": "barco",
+     "ini": 10.76,
+     "fin": 11.06,
+     "p": 0.996
+    },
+    {
+     "w": "va",
+     "ini": 11.06,
+     "fin": 11.16,
+     "p": 0.997
+    },
+    {
+     "w": "lleno.",
+     "ini": 11.16,
+     "fin": 11.5,
+     "p": 0.996
+    },
+    {
+     "w": "Les",
+     "ini": 12.26,
+     "fin": 12.34,
+     "p": 0.959
+    },
+    {
+     "w": "deja",
+     "ini": 12.34,
+     "fin": 12.62,
+     "p": 0.986
+    },
+    {
+     "w": "comida",
+     "ini": 12.62,
+     "fin": 12.96,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 12.96,
+     "fin": 13.38,
+     "p": 0.853
+    },
+    {
+     "w": "unos",
+     "ini": 13.38,
+     "fin": 13.54,
+     "p": 0.932
+    },
+    {
+     "w": "días",
+     "ini": 13.54,
+     "fin": 13.74,
+     "p": 0.994
+    },
+    {
+     "w": "después,",
+     "ini": 13.74,
+     "fin": 14.14,
+     "p": 0.995
+    },
+    {
+     "w": "vuelve",
+     "ini": 14.7,
+     "fin": 15.08,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 15.08,
+     "fin": 15.16,
+     "p": 0.993
+    },
+    {
+     "w": "por",
+     "ini": 15.16,
+     "fin": 15.32,
+     "p": 0.992
+    },
+    {
+     "w": "ellos.",
+     "ini": 15.32,
+     "fin": 15.52,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "D12c",
+     "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio.",
+     "ini": 0.0,
+     "fin": 7.5
+    },
+    {
+     "id": "D12d",
+     "texto": "Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+     "ini": 8.2,
+     "fin": 15.52
+    }
+   ],
+   "final_db": -71.8,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.3,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 30.0,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.962,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.105,
+ "media_f0_hz": 96.5
+}

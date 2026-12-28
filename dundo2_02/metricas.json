@@ -1,0 +1,588 @@
+{
+ "guion": "dundo2_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d01_2z",
+   "texto": "¿De dónde han sacado todo eso, en medio del océano Austral?",
+   "elegida": 7,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.97,
+     "f0_hz": 91,
+     "expr_st": 3.1,
+     "dur_s": 4.72,
+     "vocales_s": 4.24,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "¿De dónde han sacado todo eso, en medio del océano austral?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.7,
+     "dur_s": 4.0,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "¿De dónde han sacado todo eso en medio del océano austral?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 1.85,
+     "dur_s": 4.4,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "¿De dónde han sacado todo eso? En medio del océano austral."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 93,
+     "expr_st": 3.45,
+     "dur_s": 3.92,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 3.003,
+     "transcripcion": "¿De dónde han sacado todo eso en medio del Océano Austral?"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 96,
+     "expr_st": 2.11,
+     "dur_s": 3.92,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.802,
+     "transcripcion": "¿De dónde han sacado todo eso, en medio del océano austral?"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.971,
+     "f0_hz": 101,
+     "expr_st": 3.16,
+     "dur_s": 3.92,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "¿De dónde han sacado todo eso, en medio del océano austral?"
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 96,
+     "expr_st": 1.92,
+     "dur_s": 3.92,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.774,
+     "transcripcion": "¿De dónde han sacado todo eso en medio del Océano Austral?"
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 93,
+     "expr_st": 3.58,
+     "dur_s": 4.0,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "¿De dónde han sacado todo eso en medio del océano austral?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "¿De",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.828
+    },
+    {
+     "w": "dónde",
+     "ini": 0.68,
+     "fin": 0.86,
+     "p": 0.895
+    },
+    {
+     "w": "han",
+     "ini": 0.86,
+     "fin": 1.12,
+     "p": 0.985
+    },
+    {
+     "w": "sacado",
+     "ini": 1.12,
+     "fin": 1.56,
+     "p": 0.999
+    },
+    {
+     "w": "todo",
+     "ini": 1.56,
+     "fin": 1.76,
+     "p": 0.992
+    },
+    {
+     "w": "eso",
+     "ini": 1.76,
+     "fin": 2.1,
+     "p": 0.988
+    },
+    {
+     "w": "en",
+     "ini": 2.1,
+     "fin": 2.74,
+     "p": 0.84
+    },
+    {
+     "w": "medio",
+     "ini": 2.74,
+     "fin": 2.98,
+     "p": 0.995
+    },
+    {
+     "w": "del",
+     "ini": 2.98,
+     "fin": 3.16,
+     "p": 0.902
+    },
+    {
+     "w": "océano",
+     "ini": 3.16,
+     "fin": 3.56,
+     "p": 0.803
+    },
+    {
+     "w": "austral?",
+     "ini": 3.56,
+     "fin": 3.9,
+     "p": 0.959
+    }
+   ],
+   "frases": [
+    {
+     "id": "D01f",
+     "texto": "¿De dónde han sacado todo eso, en medio del océano Austral?",
+     "ini": 0.0,
+     "fin": 3.9
+    }
+   ],
+   "final_db": -26.6,
+   "pico_db": -14.1
+  },
+  {
+   "id": "d05_2x",
+   "texto": "Comen aves marinas y raíces. Y atrapan albatros, pero no todos para comer. A algunos les atan un trozo de vela al cuello, con un mensaje escrito, y los sueltan. No hemos encontrado noticia de que ninguno llegara a nadie.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.925,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 3.48,
+     "dur_s": 15.6,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "Comen aves marinas y raíces y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vel al cuello con un mensaje escrito y lo sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.95,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.5,
+     "dur_s": 14.72,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.816,
+     "transcripcion": "Comen aves marinas y raíces, y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vel al cuello, con un mensaje escrito, y los sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 14.32,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "Comen aves marinas y raíces, y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vel al cuello, con un mensaje escrito, y los sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.95,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 14.64,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "comen aves marinas y raíces y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vela al cuello, con un mensaje escrito, y lo sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.34,
+     "dur_s": 14.64,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "Come naves marinas y raíces y atrapan albatros, pero no todos para comer.  A algunos les atan un trozo de vela al cuello con un mensaje escrito y lo sueltan.  No hemos encontrado noticia de que ninguno llegará a nadie."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.925,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 97,
+     "expr_st": 2.79,
+     "dur_s": 14.8,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "Comen aves marinas y raíces y atrapan albatros, pero no todos para comer, algunos les atan  un trozo de vel al cuello con un mensaje escrito y lo sueltan. No hemos encontrado noticia de  que ninguno llegara a nadie."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 100,
+     "expr_st": 3.21,
+     "dur_s": 14.8,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Comen aves marinas y raíces y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vela al cuello con un mensaje escrito y lo sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.925,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 14.96,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Comen aves marinas y raíces, y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vel al cuello, con un mensaje escrito, y lo sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Comen",
+     "ini": 0.0,
+     "fin": 1.28,
+     "p": 0.629
+    },
+    {
+     "w": "aves",
+     "ini": 1.28,
+     "fin": 1.5,
+     "p": 0.979
+    },
+    {
+     "w": "marinas",
+     "ini": 1.5,
+     "fin": 1.92,
+     "p": 0.97
+    },
+    {
+     "w": "y",
+     "ini": 1.92,
+     "fin": 2.1,
+     "p": 0.993
+    },
+    {
+     "w": "raíces",
+     "ini": 2.1,
+     "fin": 2.62,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 2.62,
+     "fin": 3.44,
+     "p": 0.542
+    },
+    {
+     "w": "atrapan",
+     "ini": 3.44,
+     "fin": 3.86,
+     "p": 0.979
+    },
+    {
+     "w": "albatros,",
+     "ini": 3.86,
+     "fin": 4.34,
+     "p": 0.968
+    },
+    {
+     "w": "pero",
+     "ini": 4.74,
+     "fin": 4.9,
+     "p": 0.992
+    },
+    {
+     "w": "no",
+     "ini": 4.9,
+     "fin": 5.08,
+     "p": 0.996
+    },
+    {
+     "w": "todos",
+     "ini": 5.08,
+     "fin": 5.38,
+     "p": 0.996
+    },
+    {
+     "w": "para",
+     "ini": 5.38,
+     "fin": 5.64,
+     "p": 0.98
+    },
+    {
+     "w": "comer.",
+     "ini": 5.64,
+     "fin": 5.96,
+     "p": 0.998
+    },
+    {
+     "w": "Algunos",
+     "ini": 6.78,
+     "fin": 7.4,
+     "p": 0.995
+    },
+    {
+     "w": "les",
+     "ini": 7.4,
+     "fin": 7.52,
+     "p": 0.842
+    },
+    {
+     "w": "atan",
+     "ini": 7.52,
+     "fin": 7.84,
+     "p": 0.929
+    },
+    {
+     "w": "un",
+     "ini": 7.84,
+     "fin": 7.94,
+     "p": 0.998
+    },
+    {
+     "w": "trozo",
+     "ini": 7.94,
+     "fin": 8.26,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 8.26,
+     "fin": 8.4,
+     "p": 0.998
+    },
+    {
+     "w": "vel",
+     "ini": 8.4,
+     "fin": 8.5,
+     "p": 0.923
+    },
+    {
+     "w": "al",
+     "ini": 8.5,
+     "fin": 8.64,
+     "p": 0.817
+    },
+    {
+     "w": "cuello",
+     "ini": 8.64,
+     "fin": 9.08,
+     "p": 0.99
+    },
+    {
+     "w": "con",
+     "ini": 9.08,
+     "fin": 9.6,
+     "p": 0.602
+    },
+    {
+     "w": "un",
+     "ini": 9.6,
+     "fin": 9.72,
+     "p": 0.999
+    },
+    {
+     "w": "mensaje",
+     "ini": 9.72,
+     "fin": 10.12,
+     "p": 0.999
+    },
+    {
+     "w": "escrito",
+     "ini": 10.12,
+     "fin": 10.5,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 10.5,
+     "fin": 11.18,
+     "p": 0.902
+    },
+    {
+     "w": "lo",
+     "ini": 11.18,
+     "fin": 11.3,
+     "p": 0.791
+    },
+    {
+     "w": "sueltan.",
+     "ini": 11.3,
+     "fin": 11.82,
+     "p": 0.957
+    },
+    {
+     "w": "No",
+     "ini": 12.48,
+     "fin": 12.8,
+     "p": 0.865
+    },
+    {
+     "w": "hemos",
+     "ini": 12.8,
+     "fin": 12.94,
+     "p": 0.999
+    },
+    {
+     "w": "encontrado",
+     "ini": 12.94,
+     "fin": 13.48,
+     "p": 0.998
+    },
+    {
+     "w": "noticia",
+     "ini": 13.48,
+     "fin": 13.96,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 13.96,
+     "fin": 14.08,
+     "p": 0.983
+    },
+    {
+     "w": "que",
+     "ini": 14.08,
+     "fin": 14.18,
+     "p": 0.998
+    },
+    {
+     "w": "ninguno",
+     "ini": 14.18,
+     "fin": 14.56,
+     "p": 0.992
+    },
+    {
+     "w": "llegara",
+     "ini": 14.56,
+     "fin": 14.92,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 14.92,
+     "fin": 15.04,
+     "p": 0.986
+    },
+    {
+     "w": "nadie.",
+     "ini": 15.04,
+     "fin": 15.24,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "D05c",
+     "texto": "Comen aves marinas y raíces. Y atrapan albatros, pero no todos para comer.",
+     "ini": 0.0,
+     "fin": 5.96
+    },
+    {
+     "id": "D05d",
+     "texto": "A algunos les atan un trozo de vela al cuello, con un mensaje escrito, y los sueltan. No hemos encontrado noticia de que ninguno llegara a nadie.",
+     "ini": 6.78,
+     "fin": 15.24
+    }
+   ],
+   "final_db": -66.4,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 19.32,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.963,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.982,
+ "media_expr_st": 3.53,
+ "media_f0_hz": 96.0
+}

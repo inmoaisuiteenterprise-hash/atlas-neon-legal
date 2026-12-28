@@ -1,0 +1,600 @@
+{
+ "guion": "dundo2_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d13_3x",
+   "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 11.92,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio, o si alguien, en su cubierta,  miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.93,
+     "dur_s": 10.96,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio.  O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 10.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio, o si alguien en su cubierta miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.78,
+     "dur_s": 10.32,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio, o si alguien, en su  cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.87,
+     "dur_s": 10.72,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio, o si alguien, en su  cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.968,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.12,
+     "dur_s": 10.24,
+     "vocales_s": 5.18,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio, o si alguien, en su cubierta, miró una mancha grisa en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.69,
+     "dur_s": 10.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio.  O si alguien en su cubierta miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.9,
+     "dur_s": 10.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio, o si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Queda",
+     "ini": 0.0,
+     "fin": 1.04,
+     "p": 0.783
+    },
+    {
+     "w": "algo",
+     "ini": 1.04,
+     "fin": 1.34,
+     "p": 0.979
+    },
+    {
+     "w": "que",
+     "ini": 1.34,
+     "fin": 1.52,
+     "p": 0.998
+    },
+    {
+     "w": "ninguno",
+     "ini": 1.52,
+     "fin": 1.96,
+     "p": 0.994
+    },
+    {
+     "w": "pudo",
+     "ini": 1.96,
+     "fin": 2.32,
+     "p": 0.997
+    },
+    {
+     "w": "saber.",
+     "ini": 2.32,
+     "fin": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "Si",
+     "ini": 3.46,
+     "fin": 3.76,
+     "p": 0.965
+    },
+    {
+     "w": "aquel",
+     "ini": 3.76,
+     "fin": 4.04,
+     "p": 0.974
+    },
+    {
+     "w": "barco",
+     "ini": 4.04,
+     "fin": 4.38,
+     "p": 0.975
+    },
+    {
+     "w": "de",
+     "ini": 4.38,
+     "fin": 4.5,
+     "p": 0.997
+    },
+    {
+     "w": "agosto",
+     "ini": 4.5,
+     "fin": 4.84,
+     "p": 0.771
+    },
+    {
+     "w": "los",
+     "ini": 4.84,
+     "fin": 5.0,
+     "p": 0.986
+    },
+    {
+     "w": "vio,",
+     "ini": 5.0,
+     "fin": 5.3,
+     "p": 0.986
+    },
+    {
+     "w": "o",
+     "ini": 6.02,
+     "fin": 6.16,
+     "p": 0.982
+    },
+    {
+     "w": "si",
+     "ini": 6.16,
+     "fin": 6.3,
+     "p": 0.994
+    },
+    {
+     "w": "alguien,",
+     "ini": 6.3,
+     "fin": 6.66,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 7.02,
+     "fin": 7.14,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 7.14,
+     "fin": 7.26,
+     "p": 0.997
+    },
+    {
+     "w": "cubierta,",
+     "ini": 7.26,
+     "fin": 7.78,
+     "p": 0.997
+    },
+    {
+     "w": "miró",
+     "ini": 8.24,
+     "fin": 8.58,
+     "p": 0.985
+    },
+    {
+     "w": "una",
+     "ini": 8.58,
+     "fin": 8.76,
+     "p": 0.997
+    },
+    {
+     "w": "mancha",
+     "ini": 8.76,
+     "fin": 9.14,
+     "p": 0.993
+    },
+    {
+     "w": "gris",
+     "ini": 9.14,
+     "fin": 9.44,
+     "p": 0.816
+    },
+    {
+     "w": "en",
+     "ini": 9.44,
+     "fin": 9.56,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 9.56,
+     "fin": 9.68,
+     "p": 0.994
+    },
+    {
+     "w": "ladera",
+     "ini": 9.68,
+     "fin": 10.1,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 10.1,
+     "fin": 10.54,
+     "p": 0.845
+    },
+    {
+     "w": "pensó",
+     "ini": 10.54,
+     "fin": 10.98,
+     "p": 0.988
+    },
+    {
+     "w": "que",
+     "ini": 10.98,
+     "fin": 11.1,
+     "p": 0.996
+    },
+    {
+     "w": "era",
+     "ini": 11.1,
+     "fin": 11.28,
+     "p": 0.993
+    },
+    {
+     "w": "niebla.",
+     "ini": 11.28,
+     "fin": 11.62,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "D13f",
+     "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+     "ini": 0.0,
+     "fin": 11.62
+    }
+   ],
+   "final_db": -72.5,
+   "pico_db": -11.4
+  },
+  {
+   "id": "d08_3x",
+   "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.32,
+     "dur_s": 8.16,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de abordo que menciona el humo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.913,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 3.0,
+     "dur_s": 8.8,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de  abordo que mencione el humo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.87,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.61,
+     "dur_s": 8.16,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco ni un cuaderno de  abordo que menciona el humo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 92,
+     "expr_st": 3.16,
+     "dur_s": 8.08,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de  abordo que menciona el humo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 4.02,
+     "dur_s": 7.44,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "Es verdad, no lo sabemos, no hemos encontrado el nombre de aquel barco, ni un cuaderno de  abordo que menciona el humo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.87,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 3.06,
+     "dur_s": 6.96,
+     "vocales_s": 5.6,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "¿Es verdad? No lo sabemos.  No hemos encontrado el nombre de aquel barco, ni un cuaderno de abordo que menciona el humo."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 3.78,
+     "dur_s": 8.72,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Es verdad, no lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de abordo que menciona el humo."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 97,
+     "expr_st": 3.04,
+     "dur_s": 8.16,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de abordo que menciona el humo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.642
+    },
+    {
+     "w": "verdad,",
+     "ini": 0.42,
+     "fin": 0.76,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 1.36,
+     "fin": 1.54,
+     "p": 0.964
+    },
+    {
+     "w": "lo",
+     "ini": 1.54,
+     "fin": 1.68,
+     "p": 0.993
+    },
+    {
+     "w": "sabemos,",
+     "ini": 1.68,
+     "fin": 2.06,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 2.74,
+     "fin": 3.02,
+     "p": 0.979
+    },
+    {
+     "w": "hemos",
+     "ini": 3.02,
+     "fin": 3.16,
+     "p": 0.998
+    },
+    {
+     "w": "encontrado",
+     "ini": 3.16,
+     "fin": 3.8,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 3.8,
+     "fin": 3.92,
+     "p": 0.998
+    },
+    {
+     "w": "nombre",
+     "ini": 3.92,
+     "fin": 4.16,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 4.16,
+     "fin": 4.34,
+     "p": 0.992
+    },
+    {
+     "w": "aquel",
+     "ini": 4.34,
+     "fin": 4.58,
+     "p": 0.986
+    },
+    {
+     "w": "barco,",
+     "ini": 4.58,
+     "fin": 5.0,
+     "p": 0.994
+    },
+    {
+     "w": "ni",
+     "ini": 5.3,
+     "fin": 5.54,
+     "p": 0.993
+    },
+    {
+     "w": "un",
+     "ini": 5.54,
+     "fin": 5.66,
+     "p": 0.997
+    },
+    {
+     "w": "cuaderno",
+     "ini": 5.66,
+     "fin": 6.14,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 6.14,
+     "fin": 6.22,
+     "p": 0.997
+    },
+    {
+     "w": "abordo",
+     "ini": 6.22,
+     "fin": 6.5,
+     "p": 0.846
+    },
+    {
+     "w": "que",
+     "ini": 6.5,
+     "fin": 6.68,
+     "p": 0.989
+    },
+    {
+     "w": "menciona",
+     "ini": 6.68,
+     "fin": 7.12,
+     "p": 0.684
+    },
+    {
+     "w": "el",
+     "ini": 7.12,
+     "fin": 7.2,
+     "p": 0.978
+    },
+    {
+     "w": "humo.",
+     "ini": 7.2,
+     "fin": 7.42,
+     "p": 0.964
+    }
+   ],
+   "frases": [
+    {
+     "id": "D08h",
+     "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+     "ini": 0.0,
+     "fin": 7.42
+    }
+   ],
+   "final_db": -23.3,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 19.83,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.935,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.49,
+ "media_f0_hz": 98.5
+}
