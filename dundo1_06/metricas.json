@@ -1,0 +1,1320 @@
+{
+ "guion": "dundo1_06.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d02_4",
+   "texto": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado, como un cajón en su mueble. El casco se hunde. Lo único que sigue fuera del agua son los mástiles.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.69,
+     "dur_s": 12.08,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta de la  cantilado como un cajón en su mueble. El casco se hunde. Lo único que sigue fuera  del agua son los mástiles."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.03,
+     "dur_s": 13.52,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado,  como un cajón en su mueble. El casco se hunde. Lo único que sigue fuera del agua son los mástiles."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 12.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado, como un cajón en su mueble.  El casco se hunde. Lo único que sigue fuera del agua son los mástiles."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.63,
+     "dur_s": 13.92,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado,  como un cajón en su mueble. El casco se hunde. Lo único que sigue fuera del agua son los mástiles."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.67,
+     "dur_s": 13.04,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.891,
+     "transcripcion": "Intentan girar, no hay espacio. El mar mete el barco de popa en una grieta del acantilado, como un cajón en su mueble.  El casco se hunde, lo único que sigue fuera del agua son los mástiles."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.47,
+     "dur_s": 14.72,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del  acantilado, como un cajón en su mueble. El casco se hunde. Lo único que sigue  fuera del agua son los mástiles."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Intentan",
+     "ini": 0.6,
+     "fin": 1.04,
+     "p": 0.957
+    },
+    {
+     "w": "girar.",
+     "ini": 1.04,
+     "fin": 1.46,
+     "p": 0.997
+    },
+    {
+     "w": "No",
+     "ini": 1.96,
+     "fin": 2.08,
+     "p": 0.977
+    },
+    {
+     "w": "hay",
+     "ini": 2.08,
+     "fin": 2.22,
+     "p": 0.998
+    },
+    {
+     "w": "espacio.",
+     "ini": 2.22,
+     "fin": 2.54,
+     "p": 0.991
+    },
+    {
+     "w": "El",
+     "ini": 3.22,
+     "fin": 3.36,
+     "p": 0.984
+    },
+    {
+     "w": "mar",
+     "ini": 3.36,
+     "fin": 3.52,
+     "p": 0.981
+    },
+    {
+     "w": "mete",
+     "ini": 3.52,
+     "fin": 3.76,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 3.76,
+     "fin": 3.88,
+     "p": 0.992
+    },
+    {
+     "w": "barco",
+     "ini": 3.88,
+     "fin": 4.16,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 4.16,
+     "fin": 4.26,
+     "p": 0.998
+    },
+    {
+     "w": "popa",
+     "ini": 4.26,
+     "fin": 4.6,
+     "p": 0.876
+    },
+    {
+     "w": "en",
+     "ini": 4.6,
+     "fin": 4.7,
+     "p": 0.994
+    },
+    {
+     "w": "una",
+     "ini": 4.7,
+     "fin": 4.82,
+     "p": 0.998
+    },
+    {
+     "w": "grieta",
+     "ini": 4.82,
+     "fin": 5.16,
+     "p": 0.968
+    },
+    {
+     "w": "de",
+     "ini": 5.16,
+     "fin": 5.24,
+     "p": 0.495
+    },
+    {
+     "w": "la",
+     "ini": 5.24,
+     "fin": 5.34,
+     "p": 0.733
+    },
+    {
+     "w": "cantilado",
+     "ini": 5.34,
+     "fin": 5.88,
+     "p": 0.863
+    },
+    {
+     "w": "como",
+     "ini": 5.88,
+     "fin": 6.48,
+     "p": 0.395
+    },
+    {
+     "w": "un",
+     "ini": 6.48,
+     "fin": 6.62,
+     "p": 0.997
+    },
+    {
+     "w": "cajón",
+     "ini": 6.62,
+     "fin": 6.96,
+     "p": 0.963
+    },
+    {
+     "w": "en",
+     "ini": 6.96,
+     "fin": 7.06,
+     "p": 0.994
+    },
+    {
+     "w": "su",
+     "ini": 7.06,
+     "fin": 7.16,
+     "p": 0.994
+    },
+    {
+     "w": "mueble.",
+     "ini": 7.16,
+     "fin": 7.48,
+     "p": 0.99
+    },
+    {
+     "w": "El",
+     "ini": 8.06,
+     "fin": 8.18,
+     "p": 0.986
+    },
+    {
+     "w": "casco",
+     "ini": 8.18,
+     "fin": 8.52,
+     "p": 0.992
+    },
+    {
+     "w": "se",
+     "ini": 8.52,
+     "fin": 8.66,
+     "p": 0.999
+    },
+    {
+     "w": "hunde.",
+     "ini": 8.66,
+     "fin": 8.88,
+     "p": 0.979
+    },
+    {
+     "w": "Lo",
+     "ini": 9.52,
+     "fin": 9.62,
+     "p": 0.994
+    },
+    {
+     "w": "único",
+     "ini": 9.62,
+     "fin": 9.86,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 9.86,
+     "fin": 10.04,
+     "p": 0.999
+    },
+    {
+     "w": "sigue",
+     "ini": 10.04,
+     "fin": 10.22,
+     "p": 0.996
+    },
+    {
+     "w": "fuera",
+     "ini": 10.22,
+     "fin": 10.44,
+     "p": 0.996
+    },
+    {
+     "w": "del",
+     "ini": 10.44,
+     "fin": 10.66,
+     "p": 0.998
+    },
+    {
+     "w": "agua",
+     "ini": 10.66,
+     "fin": 10.9,
+     "p": 0.999
+    },
+    {
+     "w": "son",
+     "ini": 10.9,
+     "fin": 11.28,
+     "p": 0.902
+    },
+    {
+     "w": "los",
+     "ini": 11.28,
+     "fin": 11.42,
+     "p": 0.999
+    },
+    {
+     "w": "mástiles.",
+     "ini": 11.42,
+     "fin": 11.8,
+     "p": 0.818
+    }
+   ],
+   "frases": [
+    {
+     "id": "D02e",
+     "texto": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado, como un cajón en su mueble.",
+     "ini": 0.6,
+     "fin": 7.48
+    },
+    {
+     "id": "D02f",
+     "texto": "El casco se hunde. Lo único que sigue fuera del agua son los mástiles.",
+     "ini": 8.06,
+     "fin": 11.8
+    }
+   ],
+   "final_db": -46.2,
+   "pico_db": -11.4
+  },
+  {
+   "id": "d06_1",
+   "texto": "La tienen delante cada mañana. Y las aves de las que viven empiezan a marcharse. En la isla solo crece un arbusto de ramas torcidas. No hay medio metro recto del que sacar una tabla. Pero juntas, esas curvas pueden formar unas costillas.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 105,
+     "expr_st": 3.2,
+     "dur_s": 16.88,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "La tienen delante cada mañana, y las aves de las que viven empiezan a marcharse.  En la isla solo crece un arbusto de ramas torcidas.  No hay medio metro recto del que sacar una tabla.  Pero juntas, esas curvas pueden formar unas costillas."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.25,
+     "dur_s": 15.2,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.977,
+     "transcripcion": "La tienen delante cada mañana, y las aves de las que viven empiezan a marcharse.  En la isla solo crece un arbusto de ramas torcidas.  No hay medio metro recto del que sacar una tabla, pero juntas, esas curvas pueden formar unas costillas."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.25,
+     "dur_s": 17.2,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "La tienen delante cada mañana. Y las aves de las que viven empiezan a marcharse.  En la isla solo crece un arbusto de ramas torcidas.  No hay medio metro recto del que sacar una tabla.  Pero juntas, esas curvas pueden formar unas costillas."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 103,
+     "expr_st": 3.53,
+     "dur_s": 15.2,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 3.02,
+     "transcripcion": "La tienen delante cada mañana.  Y las aves de las que viven empiezan a marcharse.  En la isla solo crece un arbusto de ramas torcidas.  No hay medio metro recto del que sacar una tabla.  Pero juntas, esas curvas pueden formar unas costillas."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 3.42,
+     "dur_s": 16.16,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 3.004,
+     "transcripcion": "La tienen delante cada mañana, y las aves de las que viven empiezan a marcharse.  En la isla solo crece un arbusto de ramas torcidas.  No hay medio metro recto del que sacar una tabla.  Pero juntas, esas curvas pueden formar unas costillas."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.65,
+     "dur_s": 14.96,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.889,
+     "transcripcion": "La tienen delante cada mañana, y las aves de las que viven empiezan a marcharse.  En la isla solo crece un arbusto de ramas torcidas.  No hay medio metro recto del que sacar una tabla.  Pero juntas, esas curvas pueden formar unas costillas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.785
+    },
+    {
+     "w": "tienen",
+     "ini": 0.76,
+     "fin": 0.98,
+     "p": 0.937
+    },
+    {
+     "w": "delante",
+     "ini": 0.98,
+     "fin": 1.46,
+     "p": 0.97
+    },
+    {
+     "w": "cada",
+     "ini": 1.46,
+     "fin": 1.66,
+     "p": 0.992
+    },
+    {
+     "w": "mañana.",
+     "ini": 1.66,
+     "fin": 2.0,
+     "p": 0.998
+    },
+    {
+     "w": "Y",
+     "ini": 2.64,
+     "fin": 2.9,
+     "p": 0.973
+    },
+    {
+     "w": "las",
+     "ini": 2.9,
+     "fin": 3.06,
+     "p": 0.931
+    },
+    {
+     "w": "aves",
+     "ini": 3.06,
+     "fin": 3.3,
+     "p": 0.971
+    },
+    {
+     "w": "de",
+     "ini": 3.3,
+     "fin": 3.42,
+     "p": 0.991
+    },
+    {
+     "w": "las",
+     "ini": 3.42,
+     "fin": 3.54,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 3.54,
+     "fin": 3.68,
+     "p": 0.992
+    },
+    {
+     "w": "viven",
+     "ini": 3.68,
+     "fin": 3.94,
+     "p": 0.984
+    },
+    {
+     "w": "empiezan",
+     "ini": 3.94,
+     "fin": 4.38,
+     "p": 0.982
+    },
+    {
+     "w": "a",
+     "ini": 4.38,
+     "fin": 4.42,
+     "p": 0.998
+    },
+    {
+     "w": "marcharse.",
+     "ini": 4.42,
+     "fin": 4.86,
+     "p": 0.99
+    },
+    {
+     "w": "En",
+     "ini": 5.52,
+     "fin": 5.66,
+     "p": 0.992
+    },
+    {
+     "w": "la",
+     "ini": 5.66,
+     "fin": 5.8,
+     "p": 0.996
+    },
+    {
+     "w": "isla",
+     "ini": 5.8,
+     "fin": 6.06,
+     "p": 0.987
+    },
+    {
+     "w": "solo",
+     "ini": 6.06,
+     "fin": 6.26,
+     "p": 0.74
+    },
+    {
+     "w": "crece",
+     "ini": 6.26,
+     "fin": 6.62,
+     "p": 0.974
+    },
+    {
+     "w": "un",
+     "ini": 6.62,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "arbusto",
+     "ini": 6.74,
+     "fin": 7.12,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 7.12,
+     "fin": 7.28,
+     "p": 0.998
+    },
+    {
+     "w": "ramas",
+     "ini": 7.28,
+     "fin": 7.62,
+     "p": 0.978
+    },
+    {
+     "w": "torcidas.",
+     "ini": 7.62,
+     "fin": 8.06,
+     "p": 0.973
+    },
+    {
+     "w": "No",
+     "ini": 8.58,
+     "fin": 8.84,
+     "p": 0.991
+    },
+    {
+     "w": "hay",
+     "ini": 8.84,
+     "fin": 8.96,
+     "p": 0.999
+    },
+    {
+     "w": "medio",
+     "ini": 8.96,
+     "fin": 9.26,
+     "p": 0.997
+    },
+    {
+     "w": "metro",
+     "ini": 9.26,
+     "fin": 9.54,
+     "p": 0.867
+    },
+    {
+     "w": "recto",
+     "ini": 9.54,
+     "fin": 9.98,
+     "p": 0.969
+    },
+    {
+     "w": "del",
+     "ini": 9.98,
+     "fin": 10.08,
+     "p": 0.941
+    },
+    {
+     "w": "que",
+     "ini": 10.08,
+     "fin": 10.22,
+     "p": 0.996
+    },
+    {
+     "w": "sacar",
+     "ini": 10.22,
+     "fin": 10.46,
+     "p": 0.706
+    },
+    {
+     "w": "una",
+     "ini": 10.46,
+     "fin": 10.68,
+     "p": 0.982
+    },
+    {
+     "w": "tabla.",
+     "ini": 10.68,
+     "fin": 11.08,
+     "p": 0.998
+    },
+    {
+     "w": "Pero",
+     "ini": 11.6,
+     "fin": 11.86,
+     "p": 0.988
+    },
+    {
+     "w": "juntas,",
+     "ini": 11.86,
+     "fin": 12.44,
+     "p": 0.968
+    },
+    {
+     "w": "esas",
+     "ini": 12.76,
+     "fin": 12.94,
+     "p": 0.982
+    },
+    {
+     "w": "curvas",
+     "ini": 12.94,
+     "fin": 13.42,
+     "p": 0.991
+    },
+    {
+     "w": "pueden",
+     "ini": 13.42,
+     "fin": 13.76,
+     "p": 0.988
+    },
+    {
+     "w": "formar",
+     "ini": 13.76,
+     "fin": 14.18,
+     "p": 0.999
+    },
+    {
+     "w": "unas",
+     "ini": 14.18,
+     "fin": 14.3,
+     "p": 0.985
+    },
+    {
+     "w": "costillas.",
+     "ini": 14.3,
+     "fin": 14.78,
+     "p": 0.987
+    }
+   ],
+   "frases": [
+    {
+     "id": "D06a",
+     "texto": "La tienen delante cada mañana. Y las aves de las que viven empiezan a marcharse.",
+     "ini": 0.0,
+     "fin": 4.86
+    },
+    {
+     "id": "D06b",
+     "texto": "En la isla solo crece un arbusto de ramas torcidas. No hay medio metro recto del que sacar una tabla. Pero juntas, esas curvas pueden formar unas costillas.",
+     "ini": 5.52,
+     "fin": 14.78
+    }
+   ],
+   "final_db": -77.9,
+   "pico_db": -11.4
+  },
+  {
+   "id": "d09_4",
+   "texto": "Y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos metros de la orilla. Eyre se lanza a por el fuego. Lo tiene casi en las manos cuando se vuelca. Un siseo. Y se apaga.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.907,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 3.04,
+     "dur_s": 14.56,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "Y llegan. La costa está llena de rocas.  Una ola levanta el bote y lo rompe a unos metros de la orilla.  Erse lanza por el fuego.  Lo tiene casi en las manos cuando se vuelca.  Un ciseo y se apaga."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.93,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.82,
+     "dur_s": 14.24,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos metros de la orilla.  Er se lanza por el fuego. Lo tiene casi en las manos cuando se vuelca. Un ciseo y se apaga."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.93,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.97,
+     "dur_s": 14.24,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "Y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos  metros de la orilla. Er se lanza por el fuego. Lo tiene casi en las manos cuando se vuelca.  Un ciseo y se apaga."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.907,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.84,
+     "dur_s": 14.96,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.822,
+     "transcripcion": "Y llegan. La costa está llena de rocas, una ola levanta el bote y lo rompe a unos  metros de la orilla. Erce lanza por el fuego, lo tiene casi en las manos cuando se vuelca,  un ciseo y se apaga."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.93,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.77,
+     "dur_s": 14.72,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "Y llegan. La costa está llena de rocas.  Una ola levanta el bote y lo rompe a unos metros de la orilla.  Er se lanza por el fuego.  Lo tiene casi en las manos cuando se vuelca.  Un ciseo y se apaga."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.93,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.14,
+     "dur_s": 14.96,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.891,
+     "transcripcion": "Y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos metros de la orilla.  Er se lanza por el fuego. Lo tiene casi en las manos cuando se vuelca. Un ciseo. Y se apaga."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "y",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.209
+    },
+    {
+     "w": "llegan.",
+     "ini": 0.42,
+     "fin": 0.82,
+     "p": 0.989
+    },
+    {
+     "w": "La",
+     "ini": 1.5,
+     "fin": 1.8,
+     "p": 0.939
+    },
+    {
+     "w": "costa",
+     "ini": 1.8,
+     "fin": 2.1,
+     "p": 0.994
+    },
+    {
+     "w": "está",
+     "ini": 2.1,
+     "fin": 2.22,
+     "p": 0.938
+    },
+    {
+     "w": "llena",
+     "ini": 2.22,
+     "fin": 2.52,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 2.52,
+     "fin": 2.64,
+     "p": 0.999
+    },
+    {
+     "w": "rocas.",
+     "ini": 2.64,
+     "fin": 2.98,
+     "p": 0.995
+    },
+    {
+     "w": "Una",
+     "ini": 3.66,
+     "fin": 3.94,
+     "p": 0.968
+    },
+    {
+     "w": "ola",
+     "ini": 3.94,
+     "fin": 4.16,
+     "p": 0.972
+    },
+    {
+     "w": "levanta",
+     "ini": 4.16,
+     "fin": 4.56,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 4.56,
+     "fin": 4.64,
+     "p": 0.998
+    },
+    {
+     "w": "bote",
+     "ini": 4.64,
+     "fin": 4.92,
+     "p": 0.992
+    },
+    {
+     "w": "y",
+     "ini": 4.92,
+     "fin": 5.34,
+     "p": 0.925
+    },
+    {
+     "w": "lo",
+     "ini": 5.34,
+     "fin": 5.42,
+     "p": 0.993
+    },
+    {
+     "w": "rompe",
+     "ini": 5.42,
+     "fin": 5.74,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 5.74,
+     "fin": 5.8,
+     "p": 0.992
+    },
+    {
+     "w": "unos",
+     "ini": 5.8,
+     "fin": 5.96,
+     "p": 0.999
+    },
+    {
+     "w": "metros",
+     "ini": 5.96,
+     "fin": 6.28,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 6.28,
+     "fin": 6.48,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 6.48,
+     "fin": 6.6,
+     "p": 0.999
+    },
+    {
+     "w": "orilla.",
+     "ini": 6.6,
+     "fin": 6.92,
+     "p": 0.997
+    },
+    {
+     "w": "Er",
+     "ini": 7.64,
+     "fin": 7.9,
+     "p": 0.566
+    },
+    {
+     "w": "se",
+     "ini": 7.9,
+     "fin": 8.06,
+     "p": 0.578
+    },
+    {
+     "w": "lanza",
+     "ini": 8.06,
+     "fin": 8.38,
+     "p": 0.983
+    },
+    {
+     "w": "por",
+     "ini": 8.38,
+     "fin": 8.56,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 8.56,
+     "fin": 8.66,
+     "p": 0.998
+    },
+    {
+     "w": "fuego.",
+     "ini": 8.66,
+     "fin": 8.9,
+     "p": 0.999
+    },
+    {
+     "w": "Lo",
+     "ini": 9.74,
+     "fin": 9.84,
+     "p": 0.974
+    },
+    {
+     "w": "tiene",
+     "ini": 9.84,
+     "fin": 10.02,
+     "p": 0.999
+    },
+    {
+     "w": "casi",
+     "ini": 10.02,
+     "fin": 10.26,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 10.26,
+     "fin": 10.42,
+     "p": 0.994
+    },
+    {
+     "w": "las",
+     "ini": 10.42,
+     "fin": 10.52,
+     "p": 0.991
+    },
+    {
+     "w": "manos",
+     "ini": 10.52,
+     "fin": 10.8,
+     "p": 0.999
+    },
+    {
+     "w": "cuando",
+     "ini": 10.8,
+     "fin": 11.04,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 11.04,
+     "fin": 11.24,
+     "p": 0.999
+    },
+    {
+     "w": "vuelca.",
+     "ini": 11.24,
+     "fin": 11.6,
+     "p": 0.976
+    },
+    {
+     "w": "Un",
+     "ini": 12.12,
+     "fin": 12.3,
+     "p": 0.958
+    },
+    {
+     "w": "ciseo",
+     "ini": 12.3,
+     "fin": 12.84,
+     "p": 0.763
+    },
+    {
+     "w": "y",
+     "ini": 12.84,
+     "fin": 13.52,
+     "p": 0.512
+    },
+    {
+     "w": "se",
+     "ini": 13.52,
+     "fin": 13.64,
+     "p": 0.996
+    },
+    {
+     "w": "apaga.",
+     "ini": 13.64,
+     "fin": 13.98,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "D09f",
+     "texto": "Y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos metros de la orilla.",
+     "ini": 0.0,
+     "fin": 6.92
+    },
+    {
+     "id": "D09g",
+     "texto": "Eyre se lanza a por el fuego. Lo tiene casi en las manos cuando se vuelca.",
+     "ini": 7.9,
+     "fin": 11.6
+    },
+    {
+     "id": "D09h",
+     "texto": "Un siseo. Y se apaga.",
+     "ini": 12.12,
+     "fin": 13.98
+    }
+   ],
+   "final_db": -67.7,
+   "pico_db": -12.6
+  },
+  {
+   "id": "d13_4",
+   "texto": "Ellos cavaron con las manos para pasar un invierno. Medio siglo después, un ejército cavó una ciudad entera dentro del hielo.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 2.86,
+     "dur_s": 8.48,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Ellos cavaron con las manos para pasar un invierno.  Medio siglo después, un ejército cabó una ciudad entera dentro del hielo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.68,
+     "dur_s": 8.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.846,
+     "transcripcion": "Ellos cavaron con las manos para pasar un invierno.  Medio siglo después, un ejército cabó una ciudad entera dentro del hielo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 3.14,
+     "dur_s": 8.08,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Ellos cavaron con las manos para pasar un invierno, medio siglo después, un  ejército cabó una ciudad entera dentro del hielo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.94,
+     "dur_s": 8.08,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Ellos cavaron con las manos para pasar un invierno.  Medio siglo después, un ejército cabó una ciudad entera dentro del hielo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.05,
+     "dur_s": 7.6,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "Ellos cavaron con las manos para pasar un invierno.  Medio siglo después, un ejército cabó una ciudad entera dentro del hielo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.57,
+     "dur_s": 9.04,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.828,
+     "transcripcion": "Ellos cavaron con las manos para pasar un invierno.  Medio siglo después, un ejército cabó una ciudad entera dentro del hielo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Ellos",
+     "ini": 0.0,
+     "fin": 1.12,
+     "p": 0.937
+    },
+    {
+     "w": "cavaron",
+     "ini": 1.12,
+     "fin": 1.48,
+     "p": 0.975
+    },
+    {
+     "w": "con",
+     "ini": 1.48,
+     "fin": 1.62,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 1.62,
+     "fin": 1.8,
+     "p": 0.995
+    },
+    {
+     "w": "manos",
+     "ini": 1.8,
+     "fin": 2.02,
+     "p": 0.999
+    },
+    {
+     "w": "para",
+     "ini": 2.02,
+     "fin": 2.24,
+     "p": 0.997
+    },
+    {
+     "w": "pasar",
+     "ini": 2.24,
+     "fin": 2.52,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 2.52,
+     "fin": 2.68,
+     "p": 0.996
+    },
+    {
+     "w": "invierno,",
+     "ini": 2.68,
+     "fin": 3.08,
+     "p": 0.994
+    },
+    {
+     "w": "medio",
+     "ini": 3.74,
+     "fin": 4.1,
+     "p": 0.966
+    },
+    {
+     "w": "siglo",
+     "ini": 4.1,
+     "fin": 4.38,
+     "p": 0.97
+    },
+    {
+     "w": "después,",
+     "ini": 4.38,
+     "fin": 4.78,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 5.36,
+     "fin": 5.58,
+     "p": 0.983
+    },
+    {
+     "w": "ejército",
+     "ini": 5.58,
+     "fin": 6.02,
+     "p": 0.968
+    },
+    {
+     "w": "cabó",
+     "ini": 6.02,
+     "fin": 6.4,
+     "p": 0.671
+    },
+    {
+     "w": "una",
+     "ini": 6.4,
+     "fin": 6.58,
+     "p": 0.973
+    },
+    {
+     "w": "ciudad",
+     "ini": 6.58,
+     "fin": 6.82,
+     "p": 0.998
+    },
+    {
+     "w": "entera",
+     "ini": 6.82,
+     "fin": 7.3,
+     "p": 0.996
+    },
+    {
+     "w": "dentro",
+     "ini": 7.3,
+     "fin": 7.54,
+     "p": 0.956
+    },
+    {
+     "w": "del",
+     "ini": 7.54,
+     "fin": 7.82,
+     "p": 0.986
+    },
+    {
+     "w": "hielo.",
+     "ini": 7.82,
+     "fin": 8.06,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "D13g",
+     "texto": "Ellos cavaron con las manos para pasar un invierno. Medio siglo después, un ejército cavó una ciudad entera dentro del hielo.",
+     "ini": 0.0,
+     "fin": 8.06
+    }
+   ],
+   "final_db": -31.1,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 49.83,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.951,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.545,
+ "media_f0_hz": 99.25
+}

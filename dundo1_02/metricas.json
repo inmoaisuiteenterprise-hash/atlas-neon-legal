@@ -1,0 +1,930 @@
+{
+ "guion": "dundo1_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d01_3",
+   "texto": "La respuesta llevaba todo ese tiempo delante de ellos.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 2.64,
+     "dur_s": 3.28,
+     "vocales_s": 5.79,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "La respuesta llevaba todo ese tiempo delante de ellos."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 2.66,
+     "dur_s": 3.36,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "La respuesta llevaba todo ese tiempo delante de ellos."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.48,
+     "dur_s": 3.84,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 3.002,
+     "transcripcion": "La respuesta llevaba todo ese tiempo delante de ellos."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.25,
+     "dur_s": 3.36,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 2.82,
+     "transcripcion": "La respuesta llevaba todo ese tiempo delante de ellos."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 107,
+     "expr_st": 3.09,
+     "dur_s": 3.36,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "La respuesta llevaba todo ese tiempo delante de ellos."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 2.51,
+     "dur_s": 3.28,
+     "vocales_s": 5.79,
+     "atasco": false,
+     "total": 2.858,
+     "transcripcion": "La respuesta llevaba todo ese tiempo delante de ellos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 1.12,
+     "p": 0.895
+    },
+    {
+     "w": "respuesta",
+     "ini": 1.12,
+     "fin": 1.46,
+     "p": 0.998
+    },
+    {
+     "w": "llevaba",
+     "ini": 1.46,
+     "fin": 1.98,
+     "p": 0.996
+    },
+    {
+     "w": "todo",
+     "ini": 1.98,
+     "fin": 2.22,
+     "p": 0.995
+    },
+    {
+     "w": "ese",
+     "ini": 2.22,
+     "fin": 2.48,
+     "p": 0.994
+    },
+    {
+     "w": "tiempo",
+     "ini": 2.48,
+     "fin": 2.86,
+     "p": 0.999
+    },
+    {
+     "w": "delante",
+     "ini": 2.86,
+     "fin": 3.3,
+     "p": 0.981
+    },
+    {
+     "w": "de",
+     "ini": 3.3,
+     "fin": 3.42,
+     "p": 0.999
+    },
+    {
+     "w": "ellos.",
+     "ini": 3.42,
+     "fin": 3.66,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "D01g",
+     "texto": "La respuesta llevaba todo ese tiempo delante de ellos.",
+     "ini": 0.0,
+     "fin": 3.66
+    }
+   ],
+   "final_db": -31.9,
+   "pico_db": -14.8
+  },
+  {
+   "id": "d05_2",
+   "texto": "Comen aves marinas y raíces. Y atrapan albatros, pero no todos para comer. A algunos les atan un trozo de vela al cuello, con un mensaje escrito, y los sueltan. No hemos encontrado noticia de que ninguno llegara a nadie.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.925,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 100,
+     "expr_st": 2.65,
+     "dur_s": 14.4,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.812,
+     "transcripcion": "Comen aves marinas y raíces y atrapan albatros, pero no todos para comer, algunos les atan un  trozo de vel al cuello, con un mensaje escrito y lo sueltan. No hemos encontrado noticia de  que ninguno llegara a nadie."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.95,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.65,
+     "dur_s": 16.16,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "Comen aves marinas y raíces y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vela al cuello con un mensaje escrito y lo sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.28,
+     "dur_s": 14.88,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.782,
+     "transcripcion": "Comen aves marinas y raíces y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vel al cuello, con un mensaje escrito y los sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.89,
+     "dur_s": 15.76,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "Comen aves marinas y raíces y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vela al cuello, con un mensaje escrito y los sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.45,
+     "dur_s": 14.56,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "comen aves marinas y raíces, y atrapan albatros, pero no todos para comer.  Algunos les atan un trozo de vela al cuello, con un mensaje escrito y los sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 101,
+     "expr_st": 3.23,
+     "dur_s": 16.16,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Comen aves marinas y raíces, y atrapan albatros, pero no todos para comer.  A algunos les atan un trozo de vel al cuello, con un mensaje escrito, y los sueltan.  No hemos encontrado noticia de que ninguno llegara a nadie."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Comen",
+     "ini": 0.0,
+     "fin": 1.08,
+     "p": 0.688
+    },
+    {
+     "w": "aves",
+     "ini": 1.08,
+     "fin": 1.3,
+     "p": 0.977
+    },
+    {
+     "w": "marinas",
+     "ini": 1.3,
+     "fin": 1.74,
+     "p": 0.969
+    },
+    {
+     "w": "y",
+     "ini": 1.74,
+     "fin": 1.94,
+     "p": 0.994
+    },
+    {
+     "w": "raíces",
+     "ini": 1.94,
+     "fin": 2.44,
+     "p": 0.978
+    },
+    {
+     "w": "y",
+     "ini": 2.44,
+     "fin": 3.32,
+     "p": 0.454
+    },
+    {
+     "w": "atrapan",
+     "ini": 3.32,
+     "fin": 3.78,
+     "p": 0.965
+    },
+    {
+     "w": "albatros,",
+     "ini": 3.78,
+     "fin": 4.28,
+     "p": 0.957
+    },
+    {
+     "w": "pero",
+     "ini": 4.86,
+     "fin": 5.06,
+     "p": 0.987
+    },
+    {
+     "w": "no",
+     "ini": 5.06,
+     "fin": 5.28,
+     "p": 0.996
+    },
+    {
+     "w": "todos",
+     "ini": 5.28,
+     "fin": 5.52,
+     "p": 0.997
+    },
+    {
+     "w": "para",
+     "ini": 5.52,
+     "fin": 5.82,
+     "p": 0.994
+    },
+    {
+     "w": "comer.",
+     "ini": 5.82,
+     "fin": 6.14,
+     "p": 0.999
+    },
+    {
+     "w": "Algunos",
+     "ini": 7.04,
+     "fin": 7.58,
+     "p": 0.981
+    },
+    {
+     "w": "les",
+     "ini": 7.58,
+     "fin": 7.7,
+     "p": 0.837
+    },
+    {
+     "w": "atan",
+     "ini": 7.7,
+     "fin": 8.02,
+     "p": 0.923
+    },
+    {
+     "w": "un",
+     "ini": 8.02,
+     "fin": 8.12,
+     "p": 0.998
+    },
+    {
+     "w": "trozo",
+     "ini": 8.12,
+     "fin": 8.46,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 8.46,
+     "fin": 8.58,
+     "p": 0.998
+    },
+    {
+     "w": "vela",
+     "ini": 8.58,
+     "fin": 8.84,
+     "p": 0.85
+    },
+    {
+     "w": "al",
+     "ini": 8.84,
+     "fin": 8.94,
+     "p": 0.993
+    },
+    {
+     "w": "cuello",
+     "ini": 8.94,
+     "fin": 9.36,
+     "p": 0.989
+    },
+    {
+     "w": "con",
+     "ini": 9.36,
+     "fin": 9.78,
+     "p": 0.641
+    },
+    {
+     "w": "un",
+     "ini": 9.78,
+     "fin": 9.92,
+     "p": 0.999
+    },
+    {
+     "w": "mensaje",
+     "ini": 9.92,
+     "fin": 10.36,
+     "p": 0.999
+    },
+    {
+     "w": "escrito",
+     "ini": 10.36,
+     "fin": 10.72,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 10.72,
+     "fin": 11.36,
+     "p": 0.948
+    },
+    {
+     "w": "lo",
+     "ini": 11.36,
+     "fin": 11.46,
+     "p": 0.761
+    },
+    {
+     "w": "sueltan.",
+     "ini": 11.46,
+     "fin": 11.98,
+     "p": 0.964
+    },
+    {
+     "w": "No",
+     "ini": 12.66,
+     "fin": 12.98,
+     "p": 0.899
+    },
+    {
+     "w": "hemos",
+     "ini": 12.98,
+     "fin": 13.18,
+     "p": 0.999
+    },
+    {
+     "w": "encontrado",
+     "ini": 13.18,
+     "fin": 13.78,
+     "p": 0.998
+    },
+    {
+     "w": "noticia",
+     "ini": 13.78,
+     "fin": 14.26,
+     "p": 0.985
+    },
+    {
+     "w": "de",
+     "ini": 14.26,
+     "fin": 14.4,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 14.4,
+     "fin": 14.5,
+     "p": 0.992
+    },
+    {
+     "w": "ninguno",
+     "ini": 14.5,
+     "fin": 14.92,
+     "p": 0.991
+    },
+    {
+     "w": "llegara",
+     "ini": 14.92,
+     "fin": 15.34,
+     "p": 0.963
+    },
+    {
+     "w": "a",
+     "ini": 15.34,
+     "fin": 15.44,
+     "p": 0.993
+    },
+    {
+     "w": "nadie.",
+     "ini": 15.44,
+     "fin": 15.68,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "D05c",
+     "texto": "Comen aves marinas y raíces. Y atrapan albatros, pero no todos para comer.",
+     "ini": 0.0,
+     "fin": 6.14
+    },
+    {
+     "id": "D05d",
+     "texto": "A algunos les atan un trozo de vela al cuello, con un mensaje escrito, y los sueltan. No hemos encontrado noticia de que ninguno llegara a nadie.",
+     "ini": 7.04,
+     "fin": 15.68
+    }
+   ],
+   "final_db": -99.1,
+   "pico_db": -11.4
+  },
+  {
+   "id": "d08_5",
+   "texto": "Lo que sí sabemos es lo que hicieron los de tierra. Volver a coser.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.729,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 102,
+     "expr_st": 2.7,
+     "dur_s": 4.88,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.617,
+     "transcripcion": "Lo que sí sabemos es lo que hicieron los de tierra, volver a cocer."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.27,
+     "dur_s": 4.08,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "Lo que sí sabemos es lo que hicieron los de tierra, volver a coser."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.729,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.72,
+     "dur_s": 4.32,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.622,
+     "transcripcion": "Lo que sí sabemos es lo que hicieron los de tierra. Volver a cocer."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 2.68,
+     "dur_s": 4.96,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "Lo que sí sabemos es lo que hicieron los de tierra. Volver a coser."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.729,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 90,
+     "expr_st": 3.44,
+     "dur_s": 5.12,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.729,
+     "transcripcion": "Lo que sí sabemos es lo que hicieron los de tierra, volver a cocer."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.729,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.81,
+     "dur_s": 4.56,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.635,
+     "transcripcion": "Lo que sí sabemos es lo que hicieron los de tierra, volver a cocer."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.7,
+     "p": 0.842
+    },
+    {
+     "w": "que",
+     "ini": 0.7,
+     "fin": 0.84,
+     "p": 0.998
+    },
+    {
+     "w": "sí",
+     "ini": 0.84,
+     "fin": 1.0,
+     "p": 0.937
+    },
+    {
+     "w": "sabemos",
+     "ini": 1.0,
+     "fin": 1.4,
+     "p": 0.999
+    },
+    {
+     "w": "es",
+     "ini": 1.4,
+     "fin": 1.96,
+     "p": 0.619
+    },
+    {
+     "w": "lo",
+     "ini": 1.96,
+     "fin": 2.08,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 2.08,
+     "fin": 2.2,
+     "p": 0.999
+    },
+    {
+     "w": "hicieron",
+     "ini": 2.2,
+     "fin": 2.56,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 2.56,
+     "fin": 2.74,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 2.74,
+     "fin": 2.9,
+     "p": 0.989
+    },
+    {
+     "w": "tierra.",
+     "ini": 2.9,
+     "fin": 3.2,
+     "p": 0.916
+    },
+    {
+     "w": "Volver",
+     "ini": 4.1,
+     "fin": 4.48,
+     "p": 0.956
+    },
+    {
+     "w": "a",
+     "ini": 4.48,
+     "fin": 4.6,
+     "p": 0.989
+    },
+    {
+     "w": "coser.",
+     "ini": 4.6,
+     "fin": 4.9,
+     "p": 0.727
+    }
+   ],
+   "frases": [
+    {
+     "id": "D08k",
+     "texto": "Lo que sí sabemos es lo que hicieron los de tierra. Volver a coser.",
+     "ini": 0.0,
+     "fin": 4.9
+    }
+   ],
+   "final_db": -31.5,
+   "pico_db": -12.9
+  },
+  {
+   "id": "d12_3",
+   "texto": "En Londres ya preparaban los certificados de defunción cuando la familia de Eyre recibió un telegrama. Dos palabras. Rescatado. Charlie.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.95,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 93,
+     "expr_st": 2.34,
+     "dur_s": 9.76,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "En Londres ya preparaban los certificados de defunción cuando la familia de R  recibió un telegrama. Dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.95,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 1.61,
+     "dur_s": 9.04,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.682,
+     "transcripcion": "En Londres ya preparaban los certificados de defunción cuando la familia de él  recibió un telegrama. Dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 96,
+     "expr_st": 2.57,
+     "dur_s": 9.68,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "En Londres ya preparaban los certificados de defunción, cuando la familia de ER  recibió un telegrama. Dos palabras, rescatado. Charlie."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.95,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.07,
+     "dur_s": 9.36,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "En Londres ya preparaban los certificados de defunción cuando la familia de Er  recibió un telegrama. Dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.95,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 1.44,
+     "dur_s": 9.52,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.656,
+     "transcripcion": "En Londres ya preparaban los certificados de defunción cuando la familia de él  recibió un telegrama. Dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.95,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 90,
+     "expr_st": 2.9,
+     "dur_s": 10.24,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "En Londres ya preparaban los certificados de defunción cuando la familia de ER  recibió un telegrama. Dos palabras. Rescatado. Charlie."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.924
+    },
+    {
+     "w": "Londres",
+     "ini": 0.72,
+     "fin": 1.1,
+     "p": 0.994
+    },
+    {
+     "w": "ya",
+     "ini": 1.1,
+     "fin": 1.22,
+     "p": 0.964
+    },
+    {
+     "w": "preparaban",
+     "ini": 1.22,
+     "fin": 1.74,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 1.74,
+     "fin": 1.84,
+     "p": 0.995
+    },
+    {
+     "w": "certificados",
+     "ini": 1.84,
+     "fin": 2.56,
+     "p": 0.987
+    },
+    {
+     "w": "de",
+     "ini": 2.56,
+     "fin": 2.7,
+     "p": 0.998
+    },
+    {
+     "w": "defunción",
+     "ini": 2.7,
+     "fin": 3.22,
+     "p": 0.983
+    },
+    {
+     "w": "cuando",
+     "ini": 3.22,
+     "fin": 3.44,
+     "p": 0.94
+    },
+    {
+     "w": "la",
+     "ini": 3.44,
+     "fin": 3.66,
+     "p": 0.995
+    },
+    {
+     "w": "familia",
+     "ini": 3.66,
+     "fin": 4.04,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 4.04,
+     "fin": 4.2,
+     "p": 0.97
+    },
+    {
+     "w": "Er",
+     "ini": 4.2,
+     "fin": 4.46,
+     "p": 0.21
+    },
+    {
+     "w": "recibió",
+     "ini": 4.46,
+     "fin": 5.3,
+     "p": 0.705
+    },
+    {
+     "w": "un",
+     "ini": 5.3,
+     "fin": 5.4,
+     "p": 0.996
+    },
+    {
+     "w": "telegrama.",
+     "ini": 5.4,
+     "fin": 6.34,
+     "p": 0.962
+    },
+    {
+     "w": "Dos",
+     "ini": 6.36,
+     "fin": 6.66,
+     "p": 0.939
+    },
+    {
+     "w": "palabras.",
+     "ini": 6.66,
+     "fin": 6.98,
+     "p": 0.996
+    },
+    {
+     "w": "Rescatado.",
+     "ini": 7.7,
+     "fin": 8.36,
+     "p": 0.908
+    },
+    {
+     "w": "Charlie.",
+     "ini": 8.82,
+     "fin": 9.16,
+     "p": 0.488
+    }
+   ],
+   "frases": [
+    {
+     "id": "D12e",
+     "texto": "En Londres ya preparaban los certificados de defunción cuando la familia de Eyre recibió un telegrama. Dos palabras. Rescatado. Charlie.",
+     "ini": 0.0,
+     "fin": 9.16
+    }
+   ],
+   "final_db": -41.2,
+   "pico_db": -13.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": -1.1,
+  "duracion_s": 34.46,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.975,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.22,
+ "media_f0_hz": 100.5
+}

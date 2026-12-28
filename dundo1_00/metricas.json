@@ -1,0 +1,1254 @@
+{
+ "guion": "dundo1_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d01_1",
+   "texto": "Once náufragos ven acercarse un bote. Llevan siete meses esperando este momento. Pero no reconocen a los hombres que vienen a bordo. Y los conocen a todos. Son cuatro de los suyos.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.879,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 94,
+     "expr_st": 2.68,
+     "dur_s": 11.92,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.773,
+     "transcripcion": "11 náufragos ven a acercarse un bote, llevan 7 meses esperando este momento, pero no reconocen  a los hombres que vienen a bordo, y los conocen a todos, son 4 de los suyos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.853,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.54,
+     "dur_s": 11.84,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.724,
+     "transcripcion": "11 náufragos ven a acercarse a un bote, llevan 7 meses esperando este momento, pero no reconocen  a los hombres que vienen a bordo y los conocen a todos, son 4 de los suyos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.879,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 3.78,
+     "dur_s": 14.0,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "11 náufragos ven a acercarse un bote, llevan 7 meses esperando este momento, pero no reconocen  a los hombres que vienen a bordo, y los conocen a todos, son 4 de los suyos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.912,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 97,
+     "expr_st": 2.77,
+     "dur_s": 11.84,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.819,
+     "transcripcion": "11 náufragos ven a acercarse a un bote, llevan siete meses esperando este momento, pero no reconocen a los hombres que vienen a bordo y los conocen a todos, son cuatro de los suyos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.939,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 98,
+     "expr_st": 3.08,
+     "dur_s": 12.8,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.892,
+     "transcripcion": "11 náufragos ven a acercarse un bote. Llevan siete meses esperando este momento.  Pero no reconocen a los hombres que vienen a bordo y los conocen a todos. Son cuatro de los suyos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 109,
+     "expr_st": 3.11,
+     "dur_s": 12.16,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "11 náufragos ven a acercarse un bote. Llevan siete meses esperando este momento, pero no reconocen a los hombres que vienen a bordo y los conocen a todos, son cuatro de los suyos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "11",
+     "ini": 0.92,
+     "fin": 1.48,
+     "p": 0.433
+    },
+    {
+     "w": "náufragos",
+     "ini": 1.48,
+     "fin": 2.04,
+     "p": 0.915
+    },
+    {
+     "w": "ven",
+     "ini": 2.04,
+     "fin": 2.18,
+     "p": 0.985
+    },
+    {
+     "w": "a",
+     "ini": 2.18,
+     "fin": 2.32,
+     "p": 0.796
+    },
+    {
+     "w": "acercarse",
+     "ini": 2.32,
+     "fin": 2.78,
+     "p": 0.993
+    },
+    {
+     "w": "un",
+     "ini": 2.78,
+     "fin": 2.92,
+     "p": 0.523
+    },
+    {
+     "w": "bote,",
+     "ini": 2.92,
+     "fin": 3.22,
+     "p": 0.988
+    },
+    {
+     "w": "llevan",
+     "ini": 3.94,
+     "fin": 4.42,
+     "p": 0.97
+    },
+    {
+     "w": "7",
+     "ini": 4.42,
+     "fin": 4.64,
+     "p": 0.566
+    },
+    {
+     "w": "meses",
+     "ini": 4.64,
+     "fin": 5.04,
+     "p": 0.999
+    },
+    {
+     "w": "esperando",
+     "ini": 5.04,
+     "fin": 5.46,
+     "p": 0.993
+    },
+    {
+     "w": "este",
+     "ini": 5.46,
+     "fin": 5.82,
+     "p": 0.975
+    },
+    {
+     "w": "momento,",
+     "ini": 5.82,
+     "fin": 6.24,
+     "p": 0.999
+    },
+    {
+     "w": "pero",
+     "ini": 7.0,
+     "fin": 7.36,
+     "p": 0.975
+    },
+    {
+     "w": "no",
+     "ini": 7.36,
+     "fin": 7.52,
+     "p": 0.997
+    },
+    {
+     "w": "reconocen",
+     "ini": 7.52,
+     "fin": 8.08,
+     "p": 0.938
+    },
+    {
+     "w": "a",
+     "ini": 8.08,
+     "fin": 8.16,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 8.16,
+     "fin": 8.3,
+     "p": 0.999
+    },
+    {
+     "w": "hombres",
+     "ini": 8.3,
+     "fin": 8.58,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 8.58,
+     "fin": 8.8,
+     "p": 0.991
+    },
+    {
+     "w": "vienen",
+     "ini": 8.8,
+     "fin": 9.08,
+     "p": 0.985
+    },
+    {
+     "w": "a",
+     "ini": 9.08,
+     "fin": 9.24,
+     "p": 0.976
+    },
+    {
+     "w": "bordo,",
+     "ini": 9.24,
+     "fin": 9.48,
+     "p": 0.989
+    },
+    {
+     "w": "y",
+     "ini": 10.42,
+     "fin": 10.62,
+     "p": 0.979
+    },
+    {
+     "w": "los",
+     "ini": 10.62,
+     "fin": 10.74,
+     "p": 0.99
+    },
+    {
+     "w": "conocen",
+     "ini": 10.74,
+     "fin": 11.2,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 11.2,
+     "fin": 11.28,
+     "p": 0.997
+    },
+    {
+     "w": "todos,",
+     "ini": 11.28,
+     "fin": 11.52,
+     "p": 0.997
+    },
+    {
+     "w": "son",
+     "ini": 12.3,
+     "fin": 12.58,
+     "p": 0.988
+    },
+    {
+     "w": "4",
+     "ini": 12.58,
+     "fin": 12.88,
+     "p": 0.596
+    },
+    {
+     "w": "de",
+     "ini": 12.88,
+     "fin": 13.08,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 13.08,
+     "fin": 13.22,
+     "p": 0.99
+    },
+    {
+     "w": "suyos.",
+     "ini": 13.22,
+     "fin": 13.66,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "D01a",
+     "texto": "Once náufragos ven acercarse un bote. Llevan siete meses esperando este momento.",
+     "ini": 1.48,
+     "fin": 6.24
+    },
+    {
+     "id": "D01b",
+     "texto": "Pero no reconocen a los hombres que vienen a bordo.",
+     "ini": 7.0,
+     "fin": 9.48
+    },
+    {
+     "id": "D01c",
+     "texto": "Y los conocen a todos. Son cuatro de los suyos.",
+     "ini": 10.42,
+     "fin": 13.66
+    }
+   ],
+   "final_db": -75.9,
+   "pico_db": -13.1
+  },
+  {
+   "id": "d04_4",
+   "texto": "El primer oficial, Jabez Peters, tenía unos sesenta años y había llegado muy débil. Murió antes de que acabara marzo. Quedan quince. No tienen barco, ni herramientas, ni un solo árbol para construir nada.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.912,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 106,
+     "expr_st": 2.79,
+     "dur_s": 14.08,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.819,
+     "transcripcion": "El primer oficial, James Peters, tenía unos 60 años y había llegado muy débil, murió antes de que acabara marzo.  Quedan 15, no tienen barco, ni herramientas, ni un solo árbol para construir nada."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.912,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 3.24,
+     "dur_s": 14.8,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "El primer oficial, James Peters, tenía unos 60 años y había llegado muy débil.  Murió antes de que acabara marzo.  Quedan 15. No tienen barco, ni herramientas, ni un solo árbol para construir nada."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.912,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.01,
+     "dur_s": 14.96,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "El primer oficial, James Peters, tenía unos 60 años y había llegado muy débil, murió  antes de que acabara marzo.  Quedan 15, no tienen barco, ni herramientas, ni un solo árbol para construir nada."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.912,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 104,
+     "expr_st": 3.04,
+     "dur_s": 15.6,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "El primer oficial, James Peters, tenía unos 60 años y había llegado muy débil, murió  antes de que acabara marzo.  Quedan 15.  No tienen barco, ni herramientas, ni un solo árbol para construir nada."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.912,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 101,
+     "expr_st": 3.1,
+     "dur_s": 15.36,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "El primer oficial, James Peters, tenía unos 60 años y había llegado muy débil, murió  antes de que acabara marzo.  Quedan 15, no tienen barco, ni herramientas, ni un solo árbol para construir nada."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.912,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 106,
+     "expr_st": 3.09,
+     "dur_s": 15.28,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "El primer oficial, Javis Peters, tenía unos 60 años y había llegado muy débil, murió  antes de que acabara marzo, quedan 15, no tienen barco, ni herramientas, ni un solo árbol  para construir nada."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.84
+    },
+    {
+     "w": "primer",
+     "ini": 0.74,
+     "fin": 1.0,
+     "p": 0.948
+    },
+    {
+     "w": "oficial,",
+     "ini": 1.0,
+     "fin": 1.48,
+     "p": 0.996
+    },
+    {
+     "w": "James",
+     "ini": 2.04,
+     "fin": 2.32,
+     "p": 0.208
+    },
+    {
+     "w": "Peters,",
+     "ini": 2.32,
+     "fin": 2.76,
+     "p": 0.932
+    },
+    {
+     "w": "tenía",
+     "ini": 3.28,
+     "fin": 3.64,
+     "p": 0.985
+    },
+    {
+     "w": "unos",
+     "ini": 3.64,
+     "fin": 3.88,
+     "p": 0.993
+    },
+    {
+     "w": "60",
+     "ini": 3.88,
+     "fin": 4.24,
+     "p": 0.936
+    },
+    {
+     "w": "años",
+     "ini": 4.24,
+     "fin": 4.66,
+     "p": 1.0
+    },
+    {
+     "w": "y",
+     "ini": 4.66,
+     "fin": 4.84,
+     "p": 0.987
+    },
+    {
+     "w": "había",
+     "ini": 4.84,
+     "fin": 5.02,
+     "p": 0.996
+    },
+    {
+     "w": "llegado",
+     "ini": 5.02,
+     "fin": 5.46,
+     "p": 0.998
+    },
+    {
+     "w": "muy",
+     "ini": 5.46,
+     "fin": 5.66,
+     "p": 0.999
+    },
+    {
+     "w": "débil.",
+     "ini": 5.66,
+     "fin": 6.02,
+     "p": 0.987
+    },
+    {
+     "w": "Murió",
+     "ini": 6.68,
+     "fin": 7.06,
+     "p": 0.956
+    },
+    {
+     "w": "antes",
+     "ini": 7.06,
+     "fin": 7.36,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 7.36,
+     "fin": 7.54,
+     "p": 0.992
+    },
+    {
+     "w": "que",
+     "ini": 7.54,
+     "fin": 7.62,
+     "p": 0.991
+    },
+    {
+     "w": "acabara",
+     "ini": 7.62,
+     "fin": 8.0,
+     "p": 0.986
+    },
+    {
+     "w": "marzo.",
+     "ini": 8.0,
+     "fin": 8.42,
+     "p": 0.916
+    },
+    {
+     "w": "Quedan",
+     "ini": 9.1,
+     "fin": 9.34,
+     "p": 0.95
+    },
+    {
+     "w": "15.",
+     "ini": 9.34,
+     "fin": 9.62,
+     "p": 0.926
+    },
+    {
+     "w": "No",
+     "ini": 10.18,
+     "fin": 10.42,
+     "p": 0.986
+    },
+    {
+     "w": "tienen",
+     "ini": 10.42,
+     "fin": 10.62,
+     "p": 0.643
+    },
+    {
+     "w": "barco,",
+     "ini": 10.62,
+     "fin": 11.12,
+     "p": 0.992
+    },
+    {
+     "w": "ni",
+     "ini": 11.4,
+     "fin": 11.6,
+     "p": 0.998
+    },
+    {
+     "w": "herramientas,",
+     "ini": 11.6,
+     "fin": 12.28,
+     "p": 0.998
+    },
+    {
+     "w": "ni",
+     "ini": 12.6,
+     "fin": 12.78,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 12.78,
+     "fin": 12.9,
+     "p": 0.998
+    },
+    {
+     "w": "solo",
+     "ini": 12.9,
+     "fin": 13.1,
+     "p": 0.965
+    },
+    {
+     "w": "árbol",
+     "ini": 13.1,
+     "fin": 13.46,
+     "p": 0.996
+    },
+    {
+     "w": "para",
+     "ini": 13.46,
+     "fin": 13.68,
+     "p": 0.994
+    },
+    {
+     "w": "construir",
+     "ini": 13.68,
+     "fin": 14.1,
+     "p": 0.993
+    },
+    {
+     "w": "nada.",
+     "ini": 14.1,
+     "fin": 14.46,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "D04h",
+     "texto": "El primer oficial, Jabez Peters, tenía unos sesenta años y había llegado muy débil. Murió antes de que acabara marzo.",
+     "ini": 0.0,
+     "fin": 8.42
+    },
+    {
+     "id": "D04i",
+     "texto": "Quedan quince. No tienen barco, ni herramientas, ni un solo árbol para construir nada.",
+     "ini": 9.1,
+     "fin": 14.46
+    }
+   ],
+   "final_db": -76.1,
+   "pico_db": -11.0
+  },
+  {
+   "id": "d08_3",
+   "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.87,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 3.88,
+     "dur_s": 8.16,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.94,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de  abordo que menciona el humo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.94,
+     "dur_s": 8.4,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.949,
+     "transcripcion": "Es verdad, no lo sabemos, no hemos encontrado el nombre de aquel barco, ni un cuaderno  de abordo que mencioné el humo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.87,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 94,
+     "expr_st": 3.54,
+     "dur_s": 8.48,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de  abordo que menciona el humo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.913,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 3.06,
+     "dur_s": 8.24,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.859,
+     "transcripcion": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de abordo que mencione el humo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.84,
+     "dur_s": 7.36,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "Es verdad, no lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de abordo que menciona el humo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.87,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 3.39,
+     "dur_s": 7.44,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Es verdad, no lo sabemos, no hemos encontrado el nombre de aquel barco, ni un cuaderno de  abordo que menciona el humo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.56,
+     "fin": 1.08,
+     "p": 0.677
+    },
+    {
+     "w": "verdad,",
+     "ini": 1.08,
+     "fin": 1.4,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 2.16,
+     "fin": 2.36,
+     "p": 0.969
+    },
+    {
+     "w": "lo",
+     "ini": 2.36,
+     "fin": 2.48,
+     "p": 0.994
+    },
+    {
+     "w": "sabemos,",
+     "ini": 2.48,
+     "fin": 2.86,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 3.62,
+     "fin": 3.86,
+     "p": 0.989
+    },
+    {
+     "w": "hemos",
+     "ini": 3.86,
+     "fin": 4.04,
+     "p": 0.998
+    },
+    {
+     "w": "encontrado",
+     "ini": 4.04,
+     "fin": 4.68,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 4.68,
+     "fin": 4.8,
+     "p": 0.998
+    },
+    {
+     "w": "nombre",
+     "ini": 4.8,
+     "fin": 5.06,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 5.06,
+     "fin": 5.22,
+     "p": 0.995
+    },
+    {
+     "w": "aquel",
+     "ini": 5.22,
+     "fin": 5.48,
+     "p": 0.99
+    },
+    {
+     "w": "barco,",
+     "ini": 5.48,
+     "fin": 5.88,
+     "p": 0.993
+    },
+    {
+     "w": "ni",
+     "ini": 6.2,
+     "fin": 6.42,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 6.42,
+     "fin": 6.54,
+     "p": 0.998
+    },
+    {
+     "w": "cuaderno",
+     "ini": 6.54,
+     "fin": 7.02,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 7.02,
+     "fin": 7.12,
+     "p": 0.998
+    },
+    {
+     "w": "abordo",
+     "ini": 7.12,
+     "fin": 7.42,
+     "p": 0.793
+    },
+    {
+     "w": "que",
+     "ini": 7.42,
+     "fin": 7.58,
+     "p": 0.991
+    },
+    {
+     "w": "mencioné",
+     "ini": 7.58,
+     "fin": 8.06,
+     "p": 0.645
+    },
+    {
+     "w": "el",
+     "ini": 8.06,
+     "fin": 8.16,
+     "p": 0.849
+    },
+    {
+     "w": "humo.",
+     "ini": 8.16,
+     "fin": 8.38,
+     "p": 0.955
+    }
+   ],
+   "frases": [
+    {
+     "id": "D08h",
+     "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+     "ini": 0.56,
+     "fin": 8.38
+    }
+   ],
+   "final_db": -27.0,
+   "pico_db": -10.4
+  },
+  {
+   "id": "d12_1",
+   "texto": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera con una sola palabra. Bienvenidos. El 16 de noviembre entra en la bahía un vapor, el Hinemoa. Lleva científicos que vienen a estudiar plantas, rocas y aves.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.97,
+     "dur_s": 16.24,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "En pocos viajes están todos en la isla grande.  Allí levantan un mástil y cosen una bandera con una sola palabra.  Bienvenidos.  El 16 de noviembre entra en la bahía un vapor, el Shinemoa.  Lleva científicos que vienen a estudiar plantas, rocas y aves."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.956,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.67,
+     "dur_s": 17.36,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera  con una sola palabra. Bienvenidos. El 16 de noviembre entra en la bahía un vapor, el  gine moa. Lleva científicos que vienen a estudiar plantas, rocas y aves."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.956,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.82,
+     "dur_s": 17.68,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera  con una sola palabra. Bienvenidos. El 16 de noviembre entra en la bahía un vapor, el  Chine Moa. Lleva científicos que vienen a estudiar plantas, rocas y aves."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 2.98,
+     "dur_s": 16.48,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera con una sola palabra.  Bienvenidos. El 16 de noviembre entra en la Bahía un vapor, el Ginemoa.  Lleva científicos que vienen a estudiar plantas, rocas y aves."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.977,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 3.03,
+     "dur_s": 18.08,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera  con una sola palabra. Bienvenidos. El 16 de noviembre entra en la bahía un vapor. El  ginemoa. Lleva científicos que vienen a estudiar plantas, rocas y aves."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.977,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.14,
+     "dur_s": 17.76,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "En pocos viajes están todos en la isla grande.  Allí levantan un mástil y cosen una bandera con una sola palabra. Bienvenidos.  El 16 de noviembre entra en la bahía un vapor, el Ginemoa.  Lleva científicos que vienen a estudiar plantas, rocas y aves."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.971
+    },
+    {
+     "w": "pocos",
+     "ini": 0.86,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "viajes",
+     "ini": 1.16,
+     "fin": 1.52,
+     "p": 0.996
+    },
+    {
+     "w": "están",
+     "ini": 1.52,
+     "fin": 1.84,
+     "p": 0.965
+    },
+    {
+     "w": "todos",
+     "ini": 1.84,
+     "fin": 2.16,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 2.16,
+     "fin": 2.4,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 2.4,
+     "fin": 2.52,
+     "p": 0.995
+    },
+    {
+     "w": "isla",
+     "ini": 2.52,
+     "fin": 2.78,
+     "p": 0.854
+    },
+    {
+     "w": "grande.",
+     "ini": 2.78,
+     "fin": 3.1,
+     "p": 0.866
+    },
+    {
+     "w": "Allí",
+     "ini": 3.78,
+     "fin": 4.16,
+     "p": 0.981
+    },
+    {
+     "w": "levantan",
+     "ini": 4.16,
+     "fin": 4.56,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 4.56,
+     "fin": 4.66,
+     "p": 0.998
+    },
+    {
+     "w": "mástil",
+     "ini": 4.66,
+     "fin": 5.12,
+     "p": 0.97
+    },
+    {
+     "w": "y",
+     "ini": 5.12,
+     "fin": 5.44,
+     "p": 0.941
+    },
+    {
+     "w": "cosen",
+     "ini": 5.44,
+     "fin": 5.78,
+     "p": 0.797
+    },
+    {
+     "w": "una",
+     "ini": 5.78,
+     "fin": 5.96,
+     "p": 0.998
+    },
+    {
+     "w": "bandera",
+     "ini": 5.96,
+     "fin": 6.34,
+     "p": 0.996
+    },
+    {
+     "w": "con",
+     "ini": 6.34,
+     "fin": 6.52,
+     "p": 0.992
+    },
+    {
+     "w": "una",
+     "ini": 6.52,
+     "fin": 6.66,
+     "p": 0.997
+    },
+    {
+     "w": "sola",
+     "ini": 6.66,
+     "fin": 6.86,
+     "p": 0.998
+    },
+    {
+     "w": "palabra.",
+     "ini": 6.86,
+     "fin": 7.26,
+     "p": 0.999
+    },
+    {
+     "w": "Bienvenidos.",
+     "ini": 7.98,
+     "fin": 8.48,
+     "p": 0.903
+    },
+    {
+     "w": "El",
+     "ini": 9.42,
+     "fin": 9.76,
+     "p": 0.983
+    },
+    {
+     "w": "16",
+     "ini": 9.76,
+     "fin": 10.14,
+     "p": 0.984
+    },
+    {
+     "w": "de",
+     "ini": 10.14,
+     "fin": 10.32,
+     "p": 0.998
+    },
+    {
+     "w": "noviembre",
+     "ini": 10.32,
+     "fin": 10.76,
+     "p": 0.982
+    },
+    {
+     "w": "entra",
+     "ini": 10.76,
+     "fin": 11.16,
+     "p": 0.934
+    },
+    {
+     "w": "en",
+     "ini": 11.16,
+     "fin": 11.3,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 11.3,
+     "fin": 11.38,
+     "p": 0.921
+    },
+    {
+     "w": "bahía",
+     "ini": 11.38,
+     "fin": 11.7,
+     "p": 0.764
+    },
+    {
+     "w": "un",
+     "ini": 11.7,
+     "fin": 11.82,
+     "p": 0.751
+    },
+    {
+     "w": "vapor,",
+     "ini": 11.82,
+     "fin": 12.08,
+     "p": 0.943
+    },
+    {
+     "w": "el",
+     "ini": 12.78,
+     "fin": 12.9,
+     "p": 0.964
+    },
+    {
+     "w": "Ginemoa.",
+     "ini": 12.9,
+     "fin": 13.48,
+     "p": 0.56
+    },
+    {
+     "w": "Lleva",
+     "ini": 13.98,
+     "fin": 14.26,
+     "p": 0.965
+    },
+    {
+     "w": "científicos",
+     "ini": 14.26,
+     "fin": 14.9,
+     "p": 0.972
+    },
+    {
+     "w": "que",
+     "ini": 14.9,
+     "fin": 15.0,
+     "p": 0.998
+    },
+    {
+     "w": "vienen",
+     "ini": 15.0,
+     "fin": 15.22,
+     "p": 0.989
+    },
+    {
+     "w": "a",
+     "ini": 15.22,
+     "fin": 15.4,
+     "p": 0.998
+    },
+    {
+     "w": "estudiar",
+     "ini": 15.4,
+     "fin": 15.74,
+     "p": 0.998
+    },
+    {
+     "w": "plantas,",
+     "ini": 15.74,
+     "fin": 16.32,
+     "p": 0.997
+    },
+    {
+     "w": "rocas",
+     "ini": 16.66,
+     "fin": 16.92,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 16.92,
+     "fin": 17.12,
+     "p": 0.982
+    },
+    {
+     "w": "aves.",
+     "ini": 17.12,
+     "fin": 17.36,
+     "p": 0.974
+    }
+   ],
+   "frases": [
+    {
+     "id": "D12a",
+     "texto": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera con una sola palabra. Bienvenidos.",
+     "ini": 0.0,
+     "fin": 8.48
+    },
+    {
+     "id": "D12b",
+     "texto": "El 16 de noviembre entra en la bahía un vapor, el Hinemoa. Lleva científicos que vienen a estudiar plantas, rocas y aves.",
+     "ini": 9.42,
+     "fin": 17.36
+    }
+   ],
+   "final_db": -95.2,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 53.99,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.909,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.525,
+ "media_f0_hz": 99.5
+}

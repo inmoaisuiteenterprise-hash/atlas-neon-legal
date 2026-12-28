@@ -1,0 +1,1133 @@
+{
+ "guion": "dundo1_09.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d03_1",
+   "texto": "Es Michael Pul, un marinero de unos diecinueve años. Otro grupo ha conseguido saltar a tierra desde el palo de popa, a oscuras. Le lanzan un cabo. Y uno a uno, por encima del agua, los que quedan van pasando al acantilado.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.952,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 3.4,
+     "dur_s": 15.04,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Es Michael Poole, un marinero de unos 19 años.  Otro grupo ha conseguido saltar a tierra desde el palo de popa a oscuras.  Le lanzan un cabo.  Y uno a uno, por encima del agua, los que quedan van pasando al acantilado."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.05,
+     "dur_s": 15.12,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "Es Michael Poole, un marinero de unos 19 años, otro grupo ha conseguido saltar a tierra desde el palo de popa, a oscuras, le lanzan un cabo, y uno a uno, por encima del agua, los que quedan van pasando al acantilado."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.952,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.46,
+     "dur_s": 16.32,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.961,
+     "transcripcion": "Es Michael Poole. Un marinero de unos 19 años. Otro grupo ha conseguido saltar a  tierra desde el palo de popa, a oscuras. Le lanzan un cabo. Y uno a uno, por encima del  agua, los que quedan van pasando al acantilado."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.56,
+     "dur_s": 15.6,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.826,
+     "transcripcion": "Es Michael Poole, un marinero de unos 19 años.  Otro grupo ha conseguido saltar a tierra desde el palo de popa a oscuras.  Le lanzan un cabo y uno a uno por encima del agua los que quedan van pasando al acantilado."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 2.54,
+     "dur_s": 15.76,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.822,
+     "transcripcion": "Es Michael Poole, un marinero de unos 19 años, otro grupo ha conseguido saltar a tierra  desde el palo de popa, a oscuras, le lanzan un cabo, y uno a uno, por encima del agua,  los que quedan van pasando al acantilado."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.952,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 3.48,
+     "dur_s": 15.28,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "Es Michael Poole, un marinero de unos 19 años. Otro grupo ha conseguido saltar a  tierra desde el palo de popa a oscuras. Le lanzan un cabo y uno a uno por encima  del agua los que quedan van pasando al acantilado."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.743
+    },
+    {
+     "w": "Michael",
+     "ini": 0.84,
+     "fin": 1.1,
+     "p": 0.816
+    },
+    {
+     "w": "Poole,",
+     "ini": 1.1,
+     "fin": 1.52,
+     "p": 0.709
+    },
+    {
+     "w": "un",
+     "ini": 2.02,
+     "fin": 2.14,
+     "p": 0.997
+    },
+    {
+     "w": "marinero",
+     "ini": 2.14,
+     "fin": 2.6,
+     "p": 0.887
+    },
+    {
+     "w": "de",
+     "ini": 2.6,
+     "fin": 2.72,
+     "p": 0.999
+    },
+    {
+     "w": "unos",
+     "ini": 2.72,
+     "fin": 2.88,
+     "p": 0.999
+    },
+    {
+     "w": "19",
+     "ini": 2.88,
+     "fin": 3.36,
+     "p": 0.936
+    },
+    {
+     "w": "años.",
+     "ini": 3.36,
+     "fin": 3.76,
+     "p": 0.998
+    },
+    {
+     "w": "Otro",
+     "ini": 4.48,
+     "fin": 4.84,
+     "p": 0.994
+    },
+    {
+     "w": "grupo",
+     "ini": 4.84,
+     "fin": 5.08,
+     "p": 0.999
+    },
+    {
+     "w": "ha",
+     "ini": 5.08,
+     "fin": 5.28,
+     "p": 0.998
+    },
+    {
+     "w": "conseguido",
+     "ini": 5.28,
+     "fin": 5.74,
+     "p": 0.998
+    },
+    {
+     "w": "saltar",
+     "ini": 5.74,
+     "fin": 6.14,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 6.14,
+     "fin": 6.2,
+     "p": 0.996
+    },
+    {
+     "w": "tierra",
+     "ini": 6.2,
+     "fin": 6.48,
+     "p": 0.988
+    },
+    {
+     "w": "desde",
+     "ini": 6.48,
+     "fin": 6.72,
+     "p": 0.977
+    },
+    {
+     "w": "el",
+     "ini": 6.72,
+     "fin": 6.9,
+     "p": 0.963
+    },
+    {
+     "w": "palo",
+     "ini": 6.9,
+     "fin": 7.16,
+     "p": 0.942
+    },
+    {
+     "w": "de",
+     "ini": 7.16,
+     "fin": 7.24,
+     "p": 0.998
+    },
+    {
+     "w": "popa",
+     "ini": 7.24,
+     "fin": 7.64,
+     "p": 0.81
+    },
+    {
+     "w": "a",
+     "ini": 7.64,
+     "fin": 8.06,
+     "p": 0.678
+    },
+    {
+     "w": "oscuras.",
+     "ini": 8.06,
+     "fin": 8.46,
+     "p": 0.973
+    },
+    {
+     "w": "Le",
+     "ini": 9.14,
+     "fin": 9.36,
+     "p": 0.965
+    },
+    {
+     "w": "lanzan",
+     "ini": 9.36,
+     "fin": 9.74,
+     "p": 0.982
+    },
+    {
+     "w": "un",
+     "ini": 9.74,
+     "fin": 9.84,
+     "p": 0.974
+    },
+    {
+     "w": "cabo",
+     "ini": 9.84,
+     "fin": 10.08,
+     "p": 0.872
+    },
+    {
+     "w": "y",
+     "ini": 10.08,
+     "fin": 10.98,
+     "p": 0.374
+    },
+    {
+     "w": "uno",
+     "ini": 10.98,
+     "fin": 11.18,
+     "p": 0.928
+    },
+    {
+     "w": "a",
+     "ini": 11.18,
+     "fin": 11.36,
+     "p": 0.98
+    },
+    {
+     "w": "uno",
+     "ini": 11.36,
+     "fin": 11.6,
+     "p": 0.995
+    },
+    {
+     "w": "por",
+     "ini": 11.6,
+     "fin": 12.12,
+     "p": 0.67
+    },
+    {
+     "w": "encima",
+     "ini": 12.12,
+     "fin": 12.38,
+     "p": 0.999
+    },
+    {
+     "w": "del",
+     "ini": 12.38,
+     "fin": 12.62,
+     "p": 0.998
+    },
+    {
+     "w": "agua",
+     "ini": 12.62,
+     "fin": 12.86,
+     "p": 1.0
+    },
+    {
+     "w": "los",
+     "ini": 12.86,
+     "fin": 13.48,
+     "p": 0.519
+    },
+    {
+     "w": "que",
+     "ini": 13.48,
+     "fin": 13.64,
+     "p": 0.999
+    },
+    {
+     "w": "quedan",
+     "ini": 13.64,
+     "fin": 13.94,
+     "p": 0.996
+    },
+    {
+     "w": "van",
+     "ini": 13.94,
+     "fin": 14.06,
+     "p": 0.989
+    },
+    {
+     "w": "pasando",
+     "ini": 14.06,
+     "fin": 14.4,
+     "p": 0.996
+    },
+    {
+     "w": "al",
+     "ini": 14.4,
+     "fin": 14.62,
+     "p": 0.869
+    },
+    {
+     "w": "acantilado.",
+     "ini": 14.62,
+     "fin": 15.14,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "D03a",
+     "texto": "Es Michael Pul, un marinero de unos diecinueve años. Otro grupo ha conseguido saltar a tierra desde el palo de popa, a oscuras.",
+     "ini": 0.0,
+     "fin": 8.46
+    },
+    {
+     "id": "D03b",
+     "texto": "Le lanzan un cabo. Y uno a uno, por encima del agua, los que quedan van pasando al acantilado.",
+     "ini": 9.14,
+     "fin": 15.14
+    }
+   ],
+   "final_db": -44.6,
+   "pico_db": -12.0
+  },
+  {
+   "id": "d06_4",
+   "texto": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a OSCURNA. Ahora hay que saber si esto flota. Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.978,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.81,
+     "dur_s": 17.84,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "Las historias que contamos aquí también se cosen así, puntada a puntada.  Si quieres ver la próxima, suscríbete a Oscurna.  Ahora hay que saber si esto flota. Flota.  Pero le entra agua todo el tiempo, y el borde queda a sólo unos centímetros del mar."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.956,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 104,
+     "expr_st": 2.8,
+     "dur_s": 15.92,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "Las historias que contamos aquí también se cosen así, puntada apuntada.  Si quieres ver la próxima, suscríbete a Oscurna.  Ahora hay que saber si esto flota, flota, pero le entra agua todo el tiempo y el borde  queda a solo unos centímetros del mar."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.933,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 105,
+     "expr_st": 3.34,
+     "dur_s": 16.64,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Las historias que contamos aquí también se cosen así, puntada apuntada.  Si quieres ver la próxima, suscríbete a Oscurna.  Ahora hay que saber si esto flota. Flota.  Pero le entra agua todo el tiempo y el borde queda a sólo unos centímetros del mar."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.933,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.79,
+     "dur_s": 18.0,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Las historias que contamos aquí también se cosen así, puntada apuntada.  Si quieres ver la próxima, suscríbete a Oscurna.  Ahora hay que saber si esto flota.  Flota.  Pero le entra agua todo el tiempo y el borde queda solo unos centímetros del mar."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.911,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.4,
+     "dur_s": 16.32,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.761,
+     "transcripcion": "Las historias que contamos aquí también se cocen así, puntada apuntada.  Si quieres ver la próxima, suscríbete a Oscurna.  Ahora hay que saber si esto flota, flota,  pero le entra agua todo el tiempo y el borde queda a sólo unos centímetros del mar."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.956,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.91,
+     "dur_s": 16.56,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.881,
+     "transcripcion": "Las historias que contamos aquí también se cosen así, puntada apuntada.  Si quieres ver la próxima, suscríbete a Oscurna.  Ahora hay que saber si esto flota, flota, pero le entra agua todo el tiempo  y el borde queda a solo unos centímetros del mar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Las",
+     "ini": 0.0,
+     "fin": 0.62,
+     "p": 0.842
+    },
+    {
+     "w": "historias",
+     "ini": 0.62,
+     "fin": 1.06,
+     "p": 0.993
+    },
+    {
+     "w": "que",
+     "ini": 1.06,
+     "fin": 1.18,
+     "p": 0.994
+    },
+    {
+     "w": "contamos",
+     "ini": 1.18,
+     "fin": 1.6,
+     "p": 0.997
+    },
+    {
+     "w": "aquí",
+     "ini": 1.6,
+     "fin": 1.82,
+     "p": 0.984
+    },
+    {
+     "w": "también",
+     "ini": 1.82,
+     "fin": 2.14,
+     "p": 0.972
+    },
+    {
+     "w": "se",
+     "ini": 2.14,
+     "fin": 2.42,
+     "p": 0.992
+    },
+    {
+     "w": "cosen",
+     "ini": 2.42,
+     "fin": 2.7,
+     "p": 0.724
+    },
+    {
+     "w": "así,",
+     "ini": 2.7,
+     "fin": 2.94,
+     "p": 0.986
+    },
+    {
+     "w": "puntada",
+     "ini": 3.46,
+     "fin": 3.88,
+     "p": 0.979
+    },
+    {
+     "w": "apuntada.",
+     "ini": 3.88,
+     "fin": 4.4,
+     "p": 0.872
+    },
+    {
+     "w": "Si",
+     "ini": 5.18,
+     "fin": 5.38,
+     "p": 0.984
+    },
+    {
+     "w": "quieres",
+     "ini": 5.38,
+     "fin": 5.62,
+     "p": 0.996
+    },
+    {
+     "w": "ver",
+     "ini": 5.62,
+     "fin": 5.82,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 5.82,
+     "fin": 5.94,
+     "p": 0.995
+    },
+    {
+     "w": "próxima,",
+     "ini": 5.94,
+     "fin": 6.22,
+     "p": 0.993
+    },
+    {
+     "w": "suscríbete",
+     "ini": 6.84,
+     "fin": 7.38,
+     "p": 0.979
+    },
+    {
+     "w": "a",
+     "ini": 7.38,
+     "fin": 7.5,
+     "p": 0.996
+    },
+    {
+     "w": "Oscurna.",
+     "ini": 7.5,
+     "fin": 7.98,
+     "p": 0.9
+    },
+    {
+     "w": "Ahora",
+     "ini": 8.8,
+     "fin": 9.08,
+     "p": 0.983
+    },
+    {
+     "w": "hay",
+     "ini": 9.08,
+     "fin": 9.26,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 9.26,
+     "fin": 9.32,
+     "p": 0.998
+    },
+    {
+     "w": "saber",
+     "ini": 9.32,
+     "fin": 9.58,
+     "p": 0.999
+    },
+    {
+     "w": "si",
+     "ini": 9.58,
+     "fin": 9.82,
+     "p": 0.995
+    },
+    {
+     "w": "esto",
+     "ini": 9.82,
+     "fin": 10.04,
+     "p": 0.988
+    },
+    {
+     "w": "flota.",
+     "ini": 10.04,
+     "fin": 10.38,
+     "p": 0.984
+    },
+    {
+     "w": "Flota.",
+     "ini": 11.04,
+     "fin": 11.44,
+     "p": 0.908
+    },
+    {
+     "w": "Pero",
+     "ini": 12.16,
+     "fin": 12.42,
+     "p": 0.991
+    },
+    {
+     "w": "le",
+     "ini": 12.42,
+     "fin": 12.58,
+     "p": 0.984
+    },
+    {
+     "w": "entra",
+     "ini": 12.58,
+     "fin": 12.74,
+     "p": 0.996
+    },
+    {
+     "w": "agua",
+     "ini": 12.74,
+     "fin": 13.06,
+     "p": 0.933
+    },
+    {
+     "w": "todo",
+     "ini": 13.06,
+     "fin": 13.28,
+     "p": 0.989
+    },
+    {
+     "w": "el",
+     "ini": 13.28,
+     "fin": 13.46,
+     "p": 0.999
+    },
+    {
+     "w": "tiempo",
+     "ini": 13.46,
+     "fin": 13.72,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 13.72,
+     "fin": 14.32,
+     "p": 0.614
+    },
+    {
+     "w": "el",
+     "ini": 14.32,
+     "fin": 14.44,
+     "p": 0.998
+    },
+    {
+     "w": "borde",
+     "ini": 14.44,
+     "fin": 14.66,
+     "p": 0.971
+    },
+    {
+     "w": "queda",
+     "ini": 14.66,
+     "fin": 15.0,
+     "p": 0.986
+    },
+    {
+     "w": "a",
+     "ini": 15.0,
+     "fin": 15.12,
+     "p": 0.59
+    },
+    {
+     "w": "sólo",
+     "ini": 15.12,
+     "fin": 15.32,
+     "p": 0.364
+    },
+    {
+     "w": "unos",
+     "ini": 15.32,
+     "fin": 15.56,
+     "p": 0.971
+    },
+    {
+     "w": "centímetros",
+     "ini": 15.56,
+     "fin": 16.12,
+     "p": 0.989
+    },
+    {
+     "w": "del",
+     "ini": 16.12,
+     "fin": 16.34,
+     "p": 0.995
+    },
+    {
+     "w": "mar.",
+     "ini": 16.34,
+     "fin": 16.52,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "D06f",
+     "texto": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a OSCURNA. Ahora hay que saber si esto flota.",
+     "ini": 0.0,
+     "fin": 10.38
+    },
+    {
+     "id": "D06g",
+     "texto": "Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+     "ini": 11.04,
+     "fin": 16.52
+    }
+   ],
+   "final_db": -33.3,
+   "pico_db": -12.6
+  },
+  {
+   "id": "d10_2",
+   "texto": "Y en un claro encuentran un árbol al que le falta una rama. Alguien la cortó con un hacha, hace años. Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar. Un poste. Con letras. Al depósito, cuatro millas.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 2.6,
+     "dur_s": 15.84,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "Y en un claro encuentran un árbol al que le falta una rama.  Alguien la cortó con un hacha hace años.  Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar.  Un poste, con letras, al depósito cuatro millas."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 16.72,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Y en un claro encuentran un árbol al que le falta una rama.  Alguien la cortó con un hacha hace años.  Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar,  un poste, con letras, al depósito, cuatro millas."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.97,
+     "dur_s": 17.76,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "Y en un claro encuentran un árbol al que le falta una rama.  Alguien la cortó con un hacha hace años.  Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar.  Un poste con letras. Al depósito, cuatro millas."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 92,
+     "expr_st": 2.93,
+     "dur_s": 16.64,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "Y en un claro encuentran un árbol al que le falta una rama.  Alguien la cortó con un hacha hace años.  Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar.  Un poste con letras. Al depósito, cuatro millas."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.11,
+     "dur_s": 17.52,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "Y en un claro encuentran un árbol al que le falta una rama.  Alguien la cortó con un hacha hace años.  Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar.  Un poste con letras.  Al depósito, cuatro millas."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.86,
+     "dur_s": 17.76,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Y en un claro encuentran un árbol al que le falta una rama.  Alguien la cortó con un hacha. Hace años.  Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar.  Un poste. Con letras. Al depósito, cuatro millas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.617
+    },
+    {
+     "w": "en",
+     "ini": 0.56,
+     "fin": 0.68,
+     "p": 0.955
+    },
+    {
+     "w": "un",
+     "ini": 0.68,
+     "fin": 0.78,
+     "p": 0.997
+    },
+    {
+     "w": "claro",
+     "ini": 0.78,
+     "fin": 1.04,
+     "p": 0.961
+    },
+    {
+     "w": "encuentran",
+     "ini": 1.04,
+     "fin": 1.66,
+     "p": 0.942
+    },
+    {
+     "w": "un",
+     "ini": 1.66,
+     "fin": 1.8,
+     "p": 0.989
+    },
+    {
+     "w": "árbol",
+     "ini": 1.8,
+     "fin": 2.08,
+     "p": 0.996
+    },
+    {
+     "w": "al",
+     "ini": 2.08,
+     "fin": 2.2,
+     "p": 0.983
+    },
+    {
+     "w": "que",
+     "ini": 2.2,
+     "fin": 2.34,
+     "p": 0.992
+    },
+    {
+     "w": "le",
+     "ini": 2.34,
+     "fin": 2.44,
+     "p": 0.988
+    },
+    {
+     "w": "falta",
+     "ini": 2.44,
+     "fin": 2.7,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 2.7,
+     "fin": 2.94,
+     "p": 0.995
+    },
+    {
+     "w": "rama.",
+     "ini": 2.94,
+     "fin": 3.3,
+     "p": 0.977
+    },
+    {
+     "w": "Alguien",
+     "ini": 3.88,
+     "fin": 4.2,
+     "p": 0.984
+    },
+    {
+     "w": "la",
+     "ini": 4.2,
+     "fin": 4.32,
+     "p": 0.986
+    },
+    {
+     "w": "cortó",
+     "ini": 4.32,
+     "fin": 4.72,
+     "p": 0.977
+    },
+    {
+     "w": "con",
+     "ini": 4.72,
+     "fin": 4.86,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 4.86,
+     "fin": 5.0,
+     "p": 0.885
+    },
+    {
+     "w": "hacha",
+     "ini": 5.0,
+     "fin": 5.3,
+     "p": 0.978
+    },
+    {
+     "w": "hace",
+     "ini": 5.3,
+     "fin": 5.92,
+     "p": 0.571
+    },
+    {
+     "w": "años.",
+     "ini": 5.92,
+     "fin": 6.3,
+     "p": 0.998
+    },
+    {
+     "w": "Más",
+     "ini": 7.0,
+     "fin": 7.28,
+     "p": 0.922
+    },
+    {
+     "w": "adelante,",
+     "ini": 7.28,
+     "fin": 7.7,
+     "p": 0.997
+    },
+    {
+     "w": "al",
+     "ini": 8.26,
+     "fin": 8.42,
+     "p": 0.991
+    },
+    {
+     "w": "otro",
+     "ini": 8.42,
+     "fin": 8.62,
+     "p": 0.999
+    },
+    {
+     "w": "lado",
+     "ini": 8.62,
+     "fin": 8.84,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 8.84,
+     "fin": 9.02,
+     "p": 0.993
+    },
+    {
+     "w": "un",
+     "ini": 9.02,
+     "fin": 9.16,
+     "p": 0.997
+    },
+    {
+     "w": "arroyo,",
+     "ini": 9.16,
+     "fin": 9.66,
+     "p": 0.968
+    },
+    {
+     "w": "algo",
+     "ini": 9.98,
+     "fin": 10.18,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 10.18,
+     "fin": 10.36,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 10.36,
+     "fin": 10.48,
+     "p": 0.993
+    },
+    {
+     "w": "isla",
+     "ini": 10.48,
+     "fin": 10.8,
+     "p": 0.954
+    },
+    {
+     "w": "no",
+     "ini": 10.8,
+     "fin": 10.98,
+     "p": 0.998
+    },
+    {
+     "w": "puede",
+     "ini": 10.98,
+     "fin": 11.2,
+     "p": 0.995
+    },
+    {
+     "w": "fabricar.",
+     "ini": 11.2,
+     "fin": 11.82,
+     "p": 0.997
+    },
+    {
+     "w": "Un",
+     "ini": 12.48,
+     "fin": 12.62,
+     "p": 0.851
+    },
+    {
+     "w": "poste",
+     "ini": 12.62,
+     "fin": 13.14,
+     "p": 0.966
+    },
+    {
+     "w": "con",
+     "ini": 13.14,
+     "fin": 13.9,
+     "p": 0.277
+    },
+    {
+     "w": "letras.",
+     "ini": 13.9,
+     "fin": 14.36,
+     "p": 0.995
+    },
+    {
+     "w": "Al",
+     "ini": 15.04,
+     "fin": 15.24,
+     "p": 0.981
+    },
+    {
+     "w": "depósito,",
+     "ini": 15.24,
+     "fin": 15.82,
+     "p": 0.982
+    },
+    {
+     "w": "cuatro",
+     "ini": 16.24,
+     "fin": 16.42,
+     "p": 0.829
+    },
+    {
+     "w": "millas.",
+     "ini": 16.42,
+     "fin": 16.96,
+     "p": 0.958
+    }
+   ],
+   "frases": [
+    {
+     "id": "D10c",
+     "texto": "Y en un claro encuentran un árbol al que le falta una rama. Alguien la cortó con un hacha, hace años.",
+     "ini": 0.0,
+     "fin": 6.3
+    },
+    {
+     "id": "D10d",
+     "texto": "Más adelante, al otro lado de un arroyo, algo que la isla no puede fabricar. Un poste. Con letras.",
+     "ini": 7.0,
+     "fin": 14.36
+    },
+    {
+     "id": "D10e",
+     "texto": "Al depósito, cuatro millas.",
+     "ini": 15.04,
+     "fin": 16.96
+    }
+   ],
+   "final_db": -72.1,
+   "pico_db": -13.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 50.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.962,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.987,
+ "media_expr_st": 3.31,
+ "media_f0_hz": 99.333
+}

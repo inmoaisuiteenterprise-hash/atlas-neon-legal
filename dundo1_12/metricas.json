@@ -1,0 +1,971 @@
+{
+ "guion": "dundo1_12.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d03_4",
+   "texto": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 3.82,
+     "dur_s": 6.8,
+     "vocales_s": 5.88,
+     "atasco": false,
+     "total": 3.06,
+     "transcripcion": "unos lo cuentan y otros no, pero sin ese primer paso quizá no habría habido nadie en la roca para recoger la cuerda"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 94,
+     "expr_st": 3.8,
+     "dur_s": 7.12,
+     "vocales_s": 5.62,
+     "atasco": false,
+     "total": 3.059,
+     "transcripcion": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 3.17,
+     "dur_s": 7.68,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "unos lo cuentan y otros no, pero sin ese primer paso quizá no habría habido nadie en la roca para recoger la cuerda."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 105,
+     "expr_st": 3.27,
+     "dur_s": 7.28,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 2.978,
+     "transcripcion": "Unos lo cuentan y otros no, pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.54,
+     "dur_s": 7.76,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 3.02,
+     "transcripcion": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.25,
+     "dur_s": 7.52,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.974,
+     "transcripcion": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "unos",
+     "ini": 0.0,
+     "fin": 0.36,
+     "p": 0.282
+    },
+    {
+     "w": "lo",
+     "ini": 0.36,
+     "fin": 0.6,
+     "p": 0.973
+    },
+    {
+     "w": "cuentan",
+     "ini": 0.6,
+     "fin": 1.0,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 1.0,
+     "fin": 1.1,
+     "p": 0.98
+    },
+    {
+     "w": "otros",
+     "ini": 1.1,
+     "fin": 1.28,
+     "p": 0.998
+    },
+    {
+     "w": "no,",
+     "ini": 1.28,
+     "fin": 1.56,
+     "p": 0.981
+    },
+    {
+     "w": "pero",
+     "ini": 1.9,
+     "fin": 2.42,
+     "p": 0.99
+    },
+    {
+     "w": "sin",
+     "ini": 2.42,
+     "fin": 2.58,
+     "p": 0.954
+    },
+    {
+     "w": "ese",
+     "ini": 2.58,
+     "fin": 2.78,
+     "p": 0.986
+    },
+    {
+     "w": "primer",
+     "ini": 2.78,
+     "fin": 3.06,
+     "p": 0.997
+    },
+    {
+     "w": "paso",
+     "ini": 3.06,
+     "fin": 3.46,
+     "p": 0.997
+    },
+    {
+     "w": "quizá",
+     "ini": 3.46,
+     "fin": 4.12,
+     "p": 0.743
+    },
+    {
+     "w": "no",
+     "ini": 4.12,
+     "fin": 4.26,
+     "p": 0.994
+    },
+    {
+     "w": "habría",
+     "ini": 4.26,
+     "fin": 4.56,
+     "p": 0.994
+    },
+    {
+     "w": "habido",
+     "ini": 4.56,
+     "fin": 4.82,
+     "p": 0.985
+    },
+    {
+     "w": "nadie",
+     "ini": 4.82,
+     "fin": 5.12,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 5.12,
+     "fin": 5.28,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 5.28,
+     "fin": 5.36,
+     "p": 0.983
+    },
+    {
+     "w": "roca",
+     "ini": 5.36,
+     "fin": 5.64,
+     "p": 0.982
+    },
+    {
+     "w": "para",
+     "ini": 5.64,
+     "fin": 5.84,
+     "p": 0.996
+    },
+    {
+     "w": "recoger",
+     "ini": 5.84,
+     "fin": 6.28,
+     "p": 0.991
+    },
+    {
+     "w": "la",
+     "ini": 6.28,
+     "fin": 6.4,
+     "p": 0.993
+    },
+    {
+     "w": "cuerda",
+     "ini": 6.4,
+     "fin": 6.72,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "D03h",
+     "texto": "Unos lo cuentan y otros no. Pero sin ese primer paso, quizá no habría habido nadie en la roca para recoger la cuerda.",
+     "ini": 0.0,
+     "fin": 6.72
+    }
+   ],
+   "final_db": -28.8,
+   "pico_db": -12.2
+  },
+  {
+   "id": "d07_3",
+   "texto": "Remos de verdad. En la orilla lo entienden enseguida: han encontrado el depósito. No. Los habían tallado con restos del propio Dundonald, que el mar había llevado hasta allí. La caseta no la han visto. Y han gastado cuatro cerillas. Quedan dos.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.976,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.44,
+     "dur_s": 16.72,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Remos de verdad. En la orilla lo entienden enseguida. Han encontrado el depósito. No. Los habían tallado con  restos del propio Dandanald que el mar había llevado hasta allí. La caseta no la han visto y han  gastado cuatro cerillas. Quedan dos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.976,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 3.06,
+     "dur_s": 17.92,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Remos de verdad. En la orilla lo entienden enseguida. Han encontrado el depósito. No. Los habían tallado con restos del propio Dandanald, que el mar había llevado hasta allí. La caseta no la han visto. Y han gastado cuatro cerillas. Quedan dos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.976,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 100,
+     "expr_st": 2.35,
+     "dur_s": 16.72,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.82,
+     "transcripcion": "Remos de verdad, en la orilla lo entienden enseguida. Han encontrado el depósito, no, los habían tallado con restos del propio Dandanald que el mar había llevado hasta allí. La caseta no la han visto y han gastado cuatro cerillas, quedan dos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 93,
+     "expr_st": 2.17,
+     "dur_s": 18.08,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.791,
+     "transcripcion": "Remos de verdad. En la orilla lo entienden enseguida. Han encontrado el depósito. No. Los  habían tallado con restos del propio Dandonald que el mar había llevado hasta allí. La caseta  no la han visto y han gastado cuatro cerillas. Quedan dos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.976,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.87,
+     "dur_s": 16.96,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "Remos de verdad. En la orilla lo entienden enseguida. Han encontrado el depósito.  No. Los habían tallado con restos del propio Dandanald que el mar había llevado hasta allí.  La caseta no la han visto y han gastado cuatro cerillas. Quedan dos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.98,
+     "dur_s": 18.72,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "Remos de verdad. En la orilla lo entienden enseguida. Han encontrado el depósito. No. Los habían tallado con restos del propio Dandanald que el mar había llevado hasta allí. La caseta no la han visto. Y han gastado cuatro cerillas. Quedan dos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Remos",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.673
+    },
+    {
+     "w": "de",
+     "ini": 0.82,
+     "fin": 0.92,
+     "p": 0.934
+    },
+    {
+     "w": "verdad.",
+     "ini": 0.92,
+     "fin": 1.2,
+     "p": 0.957
+    },
+    {
+     "w": "En",
+     "ini": 2.02,
+     "fin": 2.16,
+     "p": 0.982
+    },
+    {
+     "w": "la",
+     "ini": 2.16,
+     "fin": 2.28,
+     "p": 0.973
+    },
+    {
+     "w": "orilla",
+     "ini": 2.28,
+     "fin": 2.54,
+     "p": 0.996
+    },
+    {
+     "w": "lo",
+     "ini": 2.54,
+     "fin": 2.68,
+     "p": 0.985
+    },
+    {
+     "w": "entienden",
+     "ini": 2.68,
+     "fin": 3.14,
+     "p": 0.991
+    },
+    {
+     "w": "enseguida.",
+     "ini": 3.14,
+     "fin": 3.68,
+     "p": 0.983
+    },
+    {
+     "w": "Han",
+     "ini": 4.54,
+     "fin": 4.72,
+     "p": 0.684
+    },
+    {
+     "w": "encontrado",
+     "ini": 4.72,
+     "fin": 5.24,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 5.24,
+     "fin": 5.38,
+     "p": 0.995
+    },
+    {
+     "w": "depósito.",
+     "ini": 5.38,
+     "fin": 5.9,
+     "p": 0.977
+    },
+    {
+     "w": "No.",
+     "ini": 6.5,
+     "fin": 6.68,
+     "p": 0.962
+    },
+    {
+     "w": "Los",
+     "ini": 7.46,
+     "fin": 7.46,
+     "p": 0.943
+    },
+    {
+     "w": "habían",
+     "ini": 7.46,
+     "fin": 7.8,
+     "p": 0.963
+    },
+    {
+     "w": "tallado",
+     "ini": 7.8,
+     "fin": 8.2,
+     "p": 0.993
+    },
+    {
+     "w": "con",
+     "ini": 8.2,
+     "fin": 8.36,
+     "p": 0.998
+    },
+    {
+     "w": "restos",
+     "ini": 8.36,
+     "fin": 8.78,
+     "p": 0.98
+    },
+    {
+     "w": "del",
+     "ini": 8.78,
+     "fin": 8.92,
+     "p": 0.984
+    },
+    {
+     "w": "propio",
+     "ini": 8.92,
+     "fin": 9.18,
+     "p": 0.997
+    },
+    {
+     "w": "Dandanald,",
+     "ini": 9.18,
+     "fin": 9.8,
+     "p": 0.632
+    },
+    {
+     "w": "que",
+     "ini": 10.1,
+     "fin": 10.36,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 10.36,
+     "fin": 10.52,
+     "p": 0.998
+    },
+    {
+     "w": "mar",
+     "ini": 10.52,
+     "fin": 10.64,
+     "p": 0.975
+    },
+    {
+     "w": "había",
+     "ini": 10.64,
+     "fin": 10.9,
+     "p": 0.985
+    },
+    {
+     "w": "llevado",
+     "ini": 10.9,
+     "fin": 11.36,
+     "p": 0.996
+    },
+    {
+     "w": "hasta",
+     "ini": 11.36,
+     "fin": 11.54,
+     "p": 0.998
+    },
+    {
+     "w": "allí.",
+     "ini": 11.54,
+     "fin": 11.82,
+     "p": 0.991
+    },
+    {
+     "w": "La",
+     "ini": 12.58,
+     "fin": 12.7,
+     "p": 0.987
+    },
+    {
+     "w": "caseta",
+     "ini": 12.7,
+     "fin": 13.1,
+     "p": 0.939
+    },
+    {
+     "w": "no",
+     "ini": 13.1,
+     "fin": 13.36,
+     "p": 0.989
+    },
+    {
+     "w": "la",
+     "ini": 13.36,
+     "fin": 13.5,
+     "p": 0.981
+    },
+    {
+     "w": "han",
+     "ini": 13.5,
+     "fin": 13.64,
+     "p": 0.99
+    },
+    {
+     "w": "visto.",
+     "ini": 13.64,
+     "fin": 13.9,
+     "p": 0.997
+    },
+    {
+     "w": "Y",
+     "ini": 14.66,
+     "fin": 14.9,
+     "p": 0.964
+    },
+    {
+     "w": "han",
+     "ini": 14.9,
+     "fin": 15.04,
+     "p": 0.994
+    },
+    {
+     "w": "gastado",
+     "ini": 15.04,
+     "fin": 15.48,
+     "p": 0.998
+    },
+    {
+     "w": "cuatro",
+     "ini": 15.48,
+     "fin": 15.72,
+     "p": 0.939
+    },
+    {
+     "w": "cerillas.",
+     "ini": 15.72,
+     "fin": 16.26,
+     "p": 0.908
+    },
+    {
+     "w": "Quedan",
+     "ini": 16.96,
+     "fin": 17.3,
+     "p": 0.946
+    },
+    {
+     "w": "dos.",
+     "ini": 17.3,
+     "fin": 17.46,
+     "p": 0.958
+    }
+   ],
+   "frases": [
+    {
+     "id": "D07e",
+     "texto": "Remos de verdad. En la orilla lo entienden enseguida: han encontrado el depósito.",
+     "ini": 0.0,
+     "fin": 5.9
+    },
+    {
+     "id": "D07f",
+     "texto": "No. Los habían tallado con restos del propio Dundonald, que el mar había llevado hasta allí.",
+     "ini": 6.5,
+     "fin": 11.82
+    },
+    {
+     "id": "D07g",
+     "texto": "La caseta no la han visto. Y han gastado cuatro cerillas. Quedan dos.",
+     "ini": 12.58,
+     "fin": 17.46
+    }
+   ],
+   "final_db": -81.4,
+   "pico_db": -12.7
+  },
+  {
+   "id": "d11_1",
+   "texto": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote. Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una pandilla de poetas, bromeaba Eyre.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.749,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 93,
+     "expr_st": 2.02,
+     "dur_s": 14.32,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.542,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Parecíamos una pandilla de poetas, bromeabaer."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.723,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 2.52,
+     "dur_s": 13.6,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.589,
+     "transcripcion": "Podrían quedarse allí secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Pareciemos una pandilla de  poetas, Bromeabaer."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.723,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.71,
+     "dur_s": 14.4,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.619,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Pareciemos una pandilla de poetas, Bromea Baer."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.723,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.52,
+     "dur_s": 13.52,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.589,
+     "transcripcion": "Podrían quedarse allí, secos y con comida.  Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Pareciamos una pandilla de poetas, Bromea Baer."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.749,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 2.32,
+     "dur_s": 13.36,
+     "vocales_s": 5.31,
+     "atasco": false,
+     "total": 2.584,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una  pandilla de poetas, bromeabaer."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.723,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 2.85,
+     "dur_s": 13.6,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.638,
+     "transcripcion": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.  Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba.  Pareciamos una pandilla de poetas, Bromea Baer."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Podrían",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.849
+    },
+    {
+     "w": "quedarse",
+     "ini": 0.64,
+     "fin": 1.06,
+     "p": 0.999
+    },
+    {
+     "w": "allí,",
+     "ini": 1.06,
+     "fin": 1.32,
+     "p": 0.994
+    },
+    {
+     "w": "secos",
+     "ini": 1.76,
+     "fin": 2.2,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 2.2,
+     "fin": 2.38,
+     "p": 0.979
+    },
+    {
+     "w": "con",
+     "ini": 2.38,
+     "fin": 2.54,
+     "p": 0.999
+    },
+    {
+     "w": "comida.",
+     "ini": 2.54,
+     "fin": 2.88,
+     "p": 0.995
+    },
+    {
+     "w": "Lo",
+     "ini": 3.58,
+     "fin": 3.76,
+     "p": 0.991
+    },
+    {
+     "w": "que",
+     "ini": 3.76,
+     "fin": 3.9,
+     "p": 0.998
+    },
+    {
+     "w": "hacen",
+     "ini": 3.9,
+     "fin": 4.1,
+     "p": 0.997
+    },
+    {
+     "w": "es",
+     "ini": 4.1,
+     "fin": 4.3,
+     "p": 0.996
+    },
+    {
+     "w": "ponerle",
+     "ini": 4.3,
+     "fin": 4.72,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 4.72,
+     "fin": 4.88,
+     "p": 0.99
+    },
+    {
+     "w": "vela",
+     "ini": 4.88,
+     "fin": 5.2,
+     "p": 0.974
+    },
+    {
+     "w": "al",
+     "ini": 5.2,
+     "fin": 5.24,
+     "p": 0.998
+    },
+    {
+     "w": "bote.",
+     "ini": 5.24,
+     "fin": 5.52,
+     "p": 0.989
+    },
+    {
+     "w": "Antes",
+     "ini": 6.18,
+     "fin": 6.42,
+     "p": 0.962
+    },
+    {
+     "w": "se",
+     "ini": 6.42,
+     "fin": 6.62,
+     "p": 0.981
+    },
+    {
+     "w": "ponen",
+     "ini": 6.62,
+     "fin": 6.92,
+     "p": 0.985
+    },
+    {
+     "w": "la",
+     "ini": 6.92,
+     "fin": 7.02,
+     "p": 0.985
+    },
+    {
+     "w": "ropa",
+     "ini": 7.02,
+     "fin": 7.3,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 7.3,
+     "fin": 7.42,
+     "p": 0.996
+    },
+    {
+     "w": "han",
+     "ini": 7.42,
+     "fin": 7.54,
+     "p": 0.994
+    },
+    {
+     "w": "encontrado",
+     "ini": 7.54,
+     "fin": 8.1,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 8.1,
+     "fin": 8.44,
+     "p": 0.714
+    },
+    {
+     "w": "se",
+     "ini": 8.44,
+     "fin": 8.56,
+     "p": 0.997
+    },
+    {
+     "w": "cortan",
+     "ini": 8.56,
+     "fin": 8.92,
+     "p": 0.988
+    },
+    {
+     "w": "el",
+     "ini": 8.92,
+     "fin": 9.02,
+     "p": 0.996
+    },
+    {
+     "w": "pelo",
+     "ini": 9.02,
+     "fin": 9.28,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 9.28,
+     "fin": 9.54,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 9.54,
+     "fin": 9.66,
+     "p": 0.998
+    },
+    {
+     "w": "barba.",
+     "ini": 9.66,
+     "fin": 9.96,
+     "p": 0.985
+    },
+    {
+     "w": "Pareciamos",
+     "ini": 10.64,
+     "fin": 11.16,
+     "p": 0.878
+    },
+    {
+     "w": "una",
+     "ini": 11.16,
+     "fin": 11.42,
+     "p": 0.997
+    },
+    {
+     "w": "pandilla",
+     "ini": 11.42,
+     "fin": 11.86,
+     "p": 0.975
+    },
+    {
+     "w": "de",
+     "ini": 11.86,
+     "fin": 11.98,
+     "p": 0.999
+    },
+    {
+     "w": "poetas,",
+     "ini": 11.98,
+     "fin": 12.54,
+     "p": 0.98
+    },
+    {
+     "w": "Bromea",
+     "ini": 12.8,
+     "fin": 13.22,
+     "p": 0.617
+    },
+    {
+     "w": "Baer.",
+     "ini": 13.22,
+     "fin": 13.5,
+     "p": 0.716
+    }
+   ],
+   "frases": [
+    {
+     "id": "D11a",
+     "texto": "Podrían quedarse allí, secos y con comida. Lo que hacen es ponerle una vela al bote.",
+     "ini": 0.0,
+     "fin": 5.52
+    },
+    {
+     "id": "D11b",
+     "texto": "Antes se ponen la ropa que han encontrado y se cortan el pelo y la barba. Parecíamos una pandilla de poetas, bromeaba Eyre.",
+     "ini": 6.18,
+     "fin": 12.54
+    }
+   ],
+   "final_db": -30.1,
+   "pico_db": -11.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 39.57,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.9,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.243,
+ "media_f0_hz": 103.333
+}

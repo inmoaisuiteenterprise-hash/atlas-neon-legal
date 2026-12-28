@@ -1,0 +1,1218 @@
+{
+ "guion": "dundo1_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d02_3",
+   "texto": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco. La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita: tierra.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 2.9,
+     "dur_s": 15.2,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 102,
+     "expr_st": 2.89,
+     "dur_s": 14.56,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud  dónde está el barco. La noche del 6 al 7 de marzo, media hora después de medianoche,  el vigía grita, tierra."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 2.53,
+     "dur_s": 14.4,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud  dónde está el barco. La noche del 6 al 7 de marzo, media hora después de medianoche,  el vigía grita, tierra."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.78,
+     "dur_s": 15.12,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud  dónde está el barco. La noche del 6 al 7 de marzo, media hora después de  medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.52,
+     "dur_s": 14.4,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.  La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita, tierra."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.36,
+     "dur_s": 12.96,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "El sol lleva dos días sin aparecer, sin sol y sin brújula, nadie sabe con exactitud  dónde está el barco. La noche del seis al siete de marzo, media hora después de  medianoche, el vigía grita, tierra."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.803
+    },
+    {
+     "w": "sol",
+     "ini": 0.6,
+     "fin": 0.78,
+     "p": 0.74
+    },
+    {
+     "w": "lleva",
+     "ini": 0.78,
+     "fin": 1.02,
+     "p": 0.998
+    },
+    {
+     "w": "dos",
+     "ini": 1.02,
+     "fin": 1.28,
+     "p": 0.943
+    },
+    {
+     "w": "días",
+     "ini": 1.28,
+     "fin": 1.56,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 1.56,
+     "fin": 1.78,
+     "p": 0.981
+    },
+    {
+     "w": "aparecer.",
+     "ini": 1.78,
+     "fin": 2.2,
+     "p": 0.981
+    },
+    {
+     "w": "Sin",
+     "ini": 3.18,
+     "fin": 3.42,
+     "p": 0.992
+    },
+    {
+     "w": "sol",
+     "ini": 3.42,
+     "fin": 3.72,
+     "p": 0.979
+    },
+    {
+     "w": "y",
+     "ini": 3.72,
+     "fin": 3.92,
+     "p": 0.995
+    },
+    {
+     "w": "sin",
+     "ini": 3.92,
+     "fin": 4.06,
+     "p": 0.997
+    },
+    {
+     "w": "brújula,",
+     "ini": 4.06,
+     "fin": 4.5,
+     "p": 0.975
+    },
+    {
+     "w": "nadie",
+     "ini": 5.0,
+     "fin": 5.18,
+     "p": 0.995
+    },
+    {
+     "w": "sabe",
+     "ini": 5.18,
+     "fin": 5.5,
+     "p": 0.999
+    },
+    {
+     "w": "con",
+     "ini": 5.5,
+     "fin": 5.74,
+     "p": 0.994
+    },
+    {
+     "w": "exactitud",
+     "ini": 5.74,
+     "fin": 6.38,
+     "p": 0.997
+    },
+    {
+     "w": "dónde",
+     "ini": 6.38,
+     "fin": 6.72,
+     "p": 0.801
+    },
+    {
+     "w": "está",
+     "ini": 6.72,
+     "fin": 7.04,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 7.04,
+     "fin": 7.14,
+     "p": 0.999
+    },
+    {
+     "w": "barco.",
+     "ini": 7.14,
+     "fin": 7.5,
+     "p": 0.994
+    },
+    {
+     "w": "La",
+     "ini": 8.42,
+     "fin": 8.66,
+     "p": 0.975
+    },
+    {
+     "w": "noche",
+     "ini": 8.66,
+     "fin": 8.88,
+     "p": 0.996
+    },
+    {
+     "w": "del",
+     "ini": 8.88,
+     "fin": 9.1,
+     "p": 0.984
+    },
+    {
+     "w": "6",
+     "ini": 9.1,
+     "fin": 9.36,
+     "p": 0.477
+    },
+    {
+     "w": "al",
+     "ini": 9.36,
+     "fin": 9.56,
+     "p": 0.98
+    },
+    {
+     "w": "7",
+     "ini": 9.56,
+     "fin": 9.84,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 9.84,
+     "fin": 10.02,
+     "p": 0.997
+    },
+    {
+     "w": "marzo,",
+     "ini": 10.02,
+     "fin": 10.42,
+     "p": 0.97
+    },
+    {
+     "w": "media",
+     "ini": 10.82,
+     "fin": 11.08,
+     "p": 0.988
+    },
+    {
+     "w": "hora",
+     "ini": 11.08,
+     "fin": 11.38,
+     "p": 0.996
+    },
+    {
+     "w": "después",
+     "ini": 11.38,
+     "fin": 11.72,
+     "p": 0.987
+    },
+    {
+     "w": "de",
+     "ini": 11.72,
+     "fin": 11.96,
+     "p": 0.999
+    },
+    {
+     "w": "medianoche,",
+     "ini": 11.96,
+     "fin": 12.62,
+     "p": 0.965
+    },
+    {
+     "w": "el",
+     "ini": 12.98,
+     "fin": 13.06,
+     "p": 0.952
+    },
+    {
+     "w": "vigía",
+     "ini": 13.06,
+     "fin": 13.42,
+     "p": 0.728
+    },
+    {
+     "w": "grita,",
+     "ini": 13.42,
+     "fin": 13.8,
+     "p": 0.995
+    },
+    {
+     "w": "tierra.",
+     "ini": 14.44,
+     "fin": 14.72,
+     "p": 0.204
+    }
+   ],
+   "frases": [
+    {
+     "id": "D02c",
+     "texto": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco.",
+     "ini": 0.0,
+     "fin": 7.5
+    },
+    {
+     "id": "D02d",
+     "texto": "La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita: tierra.",
+     "ini": 8.42,
+     "fin": 14.72
+    }
+   ],
+   "final_db": -81.0,
+   "pico_db": -12.2
+  },
+  {
+   "id": "d05_5",
+   "texto": "Así se ve el campamento en una foto auténtica de aquel año. Parecen montones de hierba. Son sus casas. Y esa línea clara del fondo es la isla donde está la comida.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 10.32,
+     "vocales_s": 5.62,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "Así se ve el campamento en una foto auténtica de aquel año.  Parecen montones de hierba, son sus casas, y esa línea clara del fondo es la isla donde está la comida."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 3.08,
+     "dur_s": 10.08,
+     "vocales_s": 5.75,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "Así se ve el campamento en una foto auténtica de aquel año.  Parecen montones de hierba, son sus casas, y esa línea clara del fondo es la isla donde  está la comida."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 3.1,
+     "dur_s": 10.8,
+     "vocales_s": 5.37,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "Así se ve el campamento en una foto auténtica de aquel año.  Parecen montones de hierba.  Son sus casas.  Y esa línea clara del fondo es la isla donde está la comida."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.87,
+     "dur_s": 11.2,
+     "vocales_s": 5.18,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "Así se ve el campamento en una foto auténtica de aquel año.  Parecen montones de hierba.  Son sus casas y esa línea clara del fondo es la isla donde está la comida."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.4,
+     "dur_s": 10.24,
+     "vocales_s": 5.66,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "Así se ve el campamento en una foto auténtica de aquel año, parecen montones de hierba,  son sus casas, y esa línea clara del fondo es la isla donde está la comida."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 93,
+     "expr_st": 3.2,
+     "dur_s": 10.0,
+     "vocales_s": 5.8,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "Así se ve el campamento en una foto auténtica de aquel año.  Parecen montones de hierba, son sus casas, y esa línea clara del fondo es la isla donde  está la comida."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Así",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.856
+    },
+    {
+     "w": "se",
+     "ini": 0.66,
+     "fin": 0.84,
+     "p": 0.997
+    },
+    {
+     "w": "ve",
+     "ini": 0.84,
+     "fin": 0.98,
+     "p": 0.987
+    },
+    {
+     "w": "el",
+     "ini": 0.98,
+     "fin": 1.08,
+     "p": 0.998
+    },
+    {
+     "w": "campamento",
+     "ini": 1.08,
+     "fin": 1.7,
+     "p": 0.993
+    },
+    {
+     "w": "en",
+     "ini": 1.7,
+     "fin": 1.84,
+     "p": 0.988
+    },
+    {
+     "w": "una",
+     "ini": 1.84,
+     "fin": 2.0,
+     "p": 0.997
+    },
+    {
+     "w": "foto",
+     "ini": 2.0,
+     "fin": 2.24,
+     "p": 0.997
+    },
+    {
+     "w": "auténtica",
+     "ini": 2.24,
+     "fin": 2.88,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 2.88,
+     "fin": 2.98,
+     "p": 0.995
+    },
+    {
+     "w": "aquel",
+     "ini": 2.98,
+     "fin": 3.22,
+     "p": 0.993
+    },
+    {
+     "w": "año.",
+     "ini": 3.22,
+     "fin": 3.44,
+     "p": 0.997
+    },
+    {
+     "w": "Parecen",
+     "ini": 3.86,
+     "fin": 4.32,
+     "p": 0.856
+    },
+    {
+     "w": "montones",
+     "ini": 4.32,
+     "fin": 4.76,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 4.76,
+     "fin": 4.92,
+     "p": 0.999
+    },
+    {
+     "w": "hierba,",
+     "ini": 4.92,
+     "fin": 5.28,
+     "p": 0.982
+    },
+    {
+     "w": "son",
+     "ini": 5.62,
+     "fin": 5.86,
+     "p": 0.983
+    },
+    {
+     "w": "sus",
+     "ini": 5.86,
+     "fin": 6.08,
+     "p": 0.997
+    },
+    {
+     "w": "casas,",
+     "ini": 6.08,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 6.82,
+     "fin": 7.06,
+     "p": 0.987
+    },
+    {
+     "w": "esa",
+     "ini": 7.06,
+     "fin": 7.2,
+     "p": 0.987
+    },
+    {
+     "w": "línea",
+     "ini": 7.2,
+     "fin": 7.42,
+     "p": 0.986
+    },
+    {
+     "w": "clara",
+     "ini": 7.42,
+     "fin": 7.76,
+     "p": 0.997
+    },
+    {
+     "w": "del",
+     "ini": 7.76,
+     "fin": 7.9,
+     "p": 0.987
+    },
+    {
+     "w": "fondo",
+     "ini": 7.9,
+     "fin": 8.18,
+     "p": 0.995
+    },
+    {
+     "w": "es",
+     "ini": 8.18,
+     "fin": 8.42,
+     "p": 0.982
+    },
+    {
+     "w": "la",
+     "ini": 8.42,
+     "fin": 8.56,
+     "p": 0.999
+    },
+    {
+     "w": "isla",
+     "ini": 8.56,
+     "fin": 8.84,
+     "p": 0.989
+    },
+    {
+     "w": "donde",
+     "ini": 8.84,
+     "fin": 9.0,
+     "p": 0.984
+    },
+    {
+     "w": "está",
+     "ini": 9.0,
+     "fin": 9.26,
+     "p": 0.992
+    },
+    {
+     "w": "la",
+     "ini": 9.26,
+     "fin": 9.38,
+     "p": 0.998
+    },
+    {
+     "w": "comida.",
+     "ini": 9.38,
+     "fin": 9.6,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "D05i",
+     "texto": "Así se ve el campamento en una foto auténtica de aquel año. Parecen montones de hierba. Son sus casas.",
+     "ini": 0.0,
+     "fin": 6.74
+    },
+    {
+     "id": "D05j",
+     "texto": "Y esa línea clara del fondo es la isla donde está la comida.",
+     "ini": 6.82,
+     "fin": 9.6
+    }
+   ],
+   "final_db": -65.5,
+   "pico_db": -12.0
+  },
+  {
+   "id": "d09_3",
+   "texto": "Es octubre. Cruzan más de seis kilómetros de océano en una cesta de lona. Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.69,
+     "dur_s": 10.4,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.892,
+     "transcripcion": "Es octubre, cruzan más de seis kilómetros de océano en una cesta de lona.  Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 3.0,
+     "dur_s": 10.24,
+     "vocales_s": 5.47,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "Es octubre. Cruzan más de seis kilómetros de océano en una cesta de lona. Cuando se acaban  las ramitas, le arrancan astillas al propio bote para alimentar la brasa."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 2.45,
+     "dur_s": 10.4,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.858,
+     "transcripcion": "Es octubre, cruzan más de seis kilómetros de océano en una cesta de lona, cuando se  acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.55,
+     "dur_s": 10.4,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "es octubre cruzan más de seis kilómetros de océano en una cesta de lona cuando se  acaban las ramitas le arrancan astillas al propio bote para alimentar la  brasa"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.72,
+     "dur_s": 10.64,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.898,
+     "transcripcion": "Es octubre, cruzan más de seis kilómetros de océano en una cesta de lona.  Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.766,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 2.91,
+     "dur_s": 10.32,
+     "vocales_s": 5.43,
+     "atasco": false,
+     "total": 2.692,
+     "transcripcion": "Es octubre. Cruzan más de seis kilómetros de océano en una cesta de lona.  Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la braza."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.62,
+     "p": 0.813
+    },
+    {
+     "w": "octubre.",
+     "ini": 0.62,
+     "fin": 1.08,
+     "p": 0.945
+    },
+    {
+     "w": "Cruzan",
+     "ini": 1.56,
+     "fin": 1.98,
+     "p": 0.717
+    },
+    {
+     "w": "más",
+     "ini": 1.98,
+     "fin": 2.18,
+     "p": 0.984
+    },
+    {
+     "w": "de",
+     "ini": 2.18,
+     "fin": 2.38,
+     "p": 0.999
+    },
+    {
+     "w": "seis",
+     "ini": 2.38,
+     "fin": 2.56,
+     "p": 0.681
+    },
+    {
+     "w": "kilómetros",
+     "ini": 2.56,
+     "fin": 3.12,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 3.12,
+     "fin": 3.3,
+     "p": 0.996
+    },
+    {
+     "w": "océano",
+     "ini": 3.3,
+     "fin": 3.78,
+     "p": 0.948
+    },
+    {
+     "w": "en",
+     "ini": 3.78,
+     "fin": 4.0,
+     "p": 0.972
+    },
+    {
+     "w": "una",
+     "ini": 4.0,
+     "fin": 4.16,
+     "p": 0.995
+    },
+    {
+     "w": "cesta",
+     "ini": 4.16,
+     "fin": 4.48,
+     "p": 0.834
+    },
+    {
+     "w": "de",
+     "ini": 4.48,
+     "fin": 4.6,
+     "p": 0.965
+    },
+    {
+     "w": "lona.",
+     "ini": 4.6,
+     "fin": 4.88,
+     "p": 0.96
+    },
+    {
+     "w": "Cuando",
+     "ini": 5.5,
+     "fin": 5.68,
+     "p": 0.985
+    },
+    {
+     "w": "se",
+     "ini": 5.68,
+     "fin": 5.9,
+     "p": 0.999
+    },
+    {
+     "w": "acaban",
+     "ini": 5.9,
+     "fin": 6.22,
+     "p": 0.991
+    },
+    {
+     "w": "las",
+     "ini": 6.22,
+     "fin": 6.34,
+     "p": 0.994
+    },
+    {
+     "w": "ramitas,",
+     "ini": 6.34,
+     "fin": 6.76,
+     "p": 0.974
+    },
+    {
+     "w": "le",
+     "ini": 7.22,
+     "fin": 7.28,
+     "p": 0.98
+    },
+    {
+     "w": "arrancan",
+     "ini": 7.28,
+     "fin": 7.64,
+     "p": 0.978
+    },
+    {
+     "w": "astillas",
+     "ini": 7.64,
+     "fin": 8.04,
+     "p": 0.926
+    },
+    {
+     "w": "al",
+     "ini": 8.04,
+     "fin": 8.26,
+     "p": 0.994
+    },
+    {
+     "w": "propio",
+     "ini": 8.26,
+     "fin": 8.46,
+     "p": 0.989
+    },
+    {
+     "w": "bote",
+     "ini": 8.46,
+     "fin": 8.84,
+     "p": 0.985
+    },
+    {
+     "w": "para",
+     "ini": 8.84,
+     "fin": 9.06,
+     "p": 0.993
+    },
+    {
+     "w": "alimentar",
+     "ini": 9.06,
+     "fin": 9.52,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 9.52,
+     "fin": 9.62,
+     "p": 0.996
+    },
+    {
+     "w": "brasa.",
+     "ini": 9.62,
+     "fin": 9.92,
+     "p": 0.873
+    }
+   ],
+   "frases": [
+    {
+     "id": "D09e",
+     "texto": "Es octubre. Cruzan más de seis kilómetros de océano en una cesta de lona. Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa.",
+     "ini": 0.0,
+     "fin": 9.92
+    }
+   ],
+   "final_db": -73.0,
+   "pico_db": -13.2
+  },
+  {
+   "id": "d13_3",
+   "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 97,
+     "expr_st": 2.9,
+     "dur_s": 11.36,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio, o si alguien en su cubierta  miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.4,
+     "dur_s": 10.88,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio o si alguien en su cubierta  miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 105,
+     "expr_st": 2.61,
+     "dur_s": 10.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.879,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio, o si alguien en su cubierta  miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 2.65,
+     "dur_s": 11.2,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio, o si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.48,
+     "dur_s": 10.16,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "Queda algo que ninguno pudo saber, si aquel barco de agosto los vio, o si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 3.22,
+     "dur_s": 11.04,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio, o si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Queda",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.804
+    },
+    {
+     "w": "algo",
+     "ini": 0.86,
+     "fin": 1.14,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 1.14,
+     "fin": 1.32,
+     "p": 0.999
+    },
+    {
+     "w": "ninguno",
+     "ini": 1.32,
+     "fin": 1.76,
+     "p": 0.993
+    },
+    {
+     "w": "pudo",
+     "ini": 1.76,
+     "fin": 2.04,
+     "p": 0.992
+    },
+    {
+     "w": "saber.",
+     "ini": 2.04,
+     "fin": 2.32,
+     "p": 1.0
+    },
+    {
+     "w": "Si",
+     "ini": 3.28,
+     "fin": 3.6,
+     "p": 0.95
+    },
+    {
+     "w": "aquel",
+     "ini": 3.6,
+     "fin": 3.84,
+     "p": 0.977
+    },
+    {
+     "w": "barco",
+     "ini": 3.84,
+     "fin": 4.14,
+     "p": 0.965
+    },
+    {
+     "w": "de",
+     "ini": 4.14,
+     "fin": 4.24,
+     "p": 0.998
+    },
+    {
+     "w": "agosto",
+     "ini": 4.24,
+     "fin": 4.56,
+     "p": 0.81
+    },
+    {
+     "w": "los",
+     "ini": 4.56,
+     "fin": 4.74,
+     "p": 0.979
+    },
+    {
+     "w": "vio,",
+     "ini": 4.74,
+     "fin": 5.04,
+     "p": 0.987
+    },
+    {
+     "w": "o",
+     "ini": 5.7,
+     "fin": 5.86,
+     "p": 0.981
+    },
+    {
+     "w": "si",
+     "ini": 5.86,
+     "fin": 5.98,
+     "p": 0.993
+    },
+    {
+     "w": "alguien,",
+     "ini": 5.98,
+     "fin": 6.28,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 6.62,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 6.74,
+     "fin": 6.86,
+     "p": 0.998
+    },
+    {
+     "w": "cubierta,",
+     "ini": 6.86,
+     "fin": 7.38,
+     "p": 0.998
+    },
+    {
+     "w": "miró",
+     "ini": 7.84,
+     "fin": 8.08,
+     "p": 0.987
+    },
+    {
+     "w": "una",
+     "ini": 8.08,
+     "fin": 8.24,
+     "p": 0.997
+    },
+    {
+     "w": "mancha",
+     "ini": 8.24,
+     "fin": 8.56,
+     "p": 0.991
+    },
+    {
+     "w": "gris",
+     "ini": 8.56,
+     "fin": 8.88,
+     "p": 0.895
+    },
+    {
+     "w": "en",
+     "ini": 8.88,
+     "fin": 9.0,
+     "p": 0.993
+    },
+    {
+     "w": "una",
+     "ini": 9.0,
+     "fin": 9.14,
+     "p": 0.994
+    },
+    {
+     "w": "ladera",
+     "ini": 9.14,
+     "fin": 9.56,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 9.56,
+     "fin": 9.98,
+     "p": 0.841
+    },
+    {
+     "w": "pensó",
+     "ini": 9.98,
+     "fin": 10.34,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 10.34,
+     "fin": 10.46,
+     "p": 0.997
+    },
+    {
+     "w": "era",
+     "ini": 10.46,
+     "fin": 10.6,
+     "p": 0.99
+    },
+    {
+     "w": "niebla.",
+     "ini": 10.6,
+     "fin": 10.96,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "D13f",
+     "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+     "ini": 0.0,
+     "fin": 10.96
+    }
+   ],
+   "final_db": -28.5,
+   "pico_db": -12.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 47.01,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.08,
+ "media_f0_hz": 98.0
+}

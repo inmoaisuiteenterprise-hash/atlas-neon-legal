@@ -1,0 +1,1097 @@
+{
+ "guion": "dundo1_14.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d04_2",
+   "texto": "Así que salen a buscarla. Mojados, sin comer, muchos sin zapatos. La niebla no deja ver a pocos metros. A la mañana siguiente llegan a lo más alto. Y entonces la ven. La isla principal es la otra.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 94,
+     "expr_st": 2.37,
+     "dur_s": 13.44,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.844,
+     "transcripcion": "Así que salen a buscarla.  Mojados, sin comer,  muchos sin zapatos.  La niebla no deja ver a pocos metros.  A la mañana siguiente llegan a lo más alto.  Y entonces la ven.  La isla principal es la otra."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 2.18,
+     "dur_s": 13.44,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "Así que salen a buscarla. Mojados, sin comer, muchos sin zapatos.  La niebla no deja ver a pocos metros. A la mañana siguiente llegan a lo más alto.  Y entonces la ven. La isla principal es la otra."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.66,
+     "dur_s": 14.24,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.889,
+     "transcripcion": "Así que salen a buscarla, mojados sin comer, muchos sin zapatos.  La niebla no deja ver a pocos metros.  A la mañana siguiente llegan a lo más alto.  Y entonces la ven, la isla principal es la otra."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 2.7,
+     "dur_s": 14.0,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Así que salen a buscarla, mojados sin comer, mucho sin zapatos.  La niebla no deja ver a pocos metros.  A la mañana siguiente llegan a lo más alto.  Y entonces la ven, la isla principal es la otra."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 3.42,
+     "dur_s": 14.4,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 3.0,
+     "transcripcion": "Así que salen a buscarla.  Mojados, sin comer, muchos sin zapatos, la niebla no deja ver a pocos metros.  A la mañana siguiente llegan a lo más alto.  Y entonces la ven, la isla principal es la otra."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.86,
+     "dur_s": 14.8,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Así que salen a buscarla. Mojados, sin comer, muchos sin zapatos.  La niebla no deja ver a pocos metros. A la mañana siguiente llegan a lo más alto.  Y entonces la ven. La isla principal es la otra."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Así",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.742
+    },
+    {
+     "w": "que",
+     "ini": 0.68,
+     "fin": 0.84,
+     "p": 0.995
+    },
+    {
+     "w": "salen",
+     "ini": 0.84,
+     "fin": 1.14,
+     "p": 0.979
+    },
+    {
+     "w": "a",
+     "ini": 1.14,
+     "fin": 1.22,
+     "p": 0.999
+    },
+    {
+     "w": "buscarla.",
+     "ini": 1.22,
+     "fin": 1.68,
+     "p": 0.989
+    },
+    {
+     "w": "Mojados,",
+     "ini": 2.5,
+     "fin": 3.02,
+     "p": 0.947
+    },
+    {
+     "w": "sin",
+     "ini": 3.38,
+     "fin": 3.52,
+     "p": 0.999
+    },
+    {
+     "w": "comer,",
+     "ini": 3.52,
+     "fin": 3.8,
+     "p": 0.998
+    },
+    {
+     "w": "muchos",
+     "ini": 4.3,
+     "fin": 4.5,
+     "p": 0.722
+    },
+    {
+     "w": "sin",
+     "ini": 4.5,
+     "fin": 4.74,
+     "p": 0.917
+    },
+    {
+     "w": "zapatos,",
+     "ini": 4.74,
+     "fin": 5.16,
+     "p": 0.977
+    },
+    {
+     "w": "la",
+     "ini": 5.7,
+     "fin": 5.9,
+     "p": 0.931
+    },
+    {
+     "w": "niebla",
+     "ini": 5.9,
+     "fin": 6.2,
+     "p": 0.994
+    },
+    {
+     "w": "no",
+     "ini": 6.2,
+     "fin": 6.4,
+     "p": 0.997
+    },
+    {
+     "w": "deja",
+     "ini": 6.4,
+     "fin": 6.64,
+     "p": 0.996
+    },
+    {
+     "w": "ver",
+     "ini": 6.64,
+     "fin": 6.84,
+     "p": 0.962
+    },
+    {
+     "w": "a",
+     "ini": 6.84,
+     "fin": 6.94,
+     "p": 0.997
+    },
+    {
+     "w": "pocos",
+     "ini": 6.94,
+     "fin": 7.28,
+     "p": 0.997
+    },
+    {
+     "w": "metros.",
+     "ini": 7.28,
+     "fin": 7.52,
+     "p": 0.998
+    },
+    {
+     "w": "A",
+     "ini": 8.16,
+     "fin": 8.4,
+     "p": 0.986
+    },
+    {
+     "w": "la",
+     "ini": 8.4,
+     "fin": 8.46,
+     "p": 0.999
+    },
+    {
+     "w": "mañana",
+     "ini": 8.46,
+     "fin": 8.72,
+     "p": 0.999
+    },
+    {
+     "w": "siguiente",
+     "ini": 8.72,
+     "fin": 9.04,
+     "p": 0.998
+    },
+    {
+     "w": "llegan",
+     "ini": 9.04,
+     "fin": 9.66,
+     "p": 0.968
+    },
+    {
+     "w": "a",
+     "ini": 9.66,
+     "fin": 9.74,
+     "p": 0.981
+    },
+    {
+     "w": "lo",
+     "ini": 9.74,
+     "fin": 9.84,
+     "p": 0.998
+    },
+    {
+     "w": "más",
+     "ini": 9.84,
+     "fin": 10.02,
+     "p": 0.953
+    },
+    {
+     "w": "alto.",
+     "ini": 10.02,
+     "fin": 10.28,
+     "p": 0.999
+    },
+    {
+     "w": "Y",
+     "ini": 11.2,
+     "fin": 11.46,
+     "p": 0.968
+    },
+    {
+     "w": "entonces",
+     "ini": 11.46,
+     "fin": 11.76,
+     "p": 0.976
+    },
+    {
+     "w": "la",
+     "ini": 11.76,
+     "fin": 12.04,
+     "p": 0.984
+    },
+    {
+     "w": "ven,",
+     "ini": 12.04,
+     "fin": 12.24,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 12.84,
+     "fin": 13.06,
+     "p": 0.968
+    },
+    {
+     "w": "isla",
+     "ini": 13.06,
+     "fin": 13.32,
+     "p": 0.991
+    },
+    {
+     "w": "principal",
+     "ini": 13.32,
+     "fin": 13.7,
+     "p": 0.988
+    },
+    {
+     "w": "es",
+     "ini": 13.7,
+     "fin": 13.94,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 13.94,
+     "fin": 14.06,
+     "p": 0.998
+    },
+    {
+     "w": "otra.",
+     "ini": 14.06,
+     "fin": 14.28,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "D04c",
+     "texto": "Así que salen a buscarla. Mojados, sin comer, muchos sin zapatos. La niebla no deja ver a pocos metros.",
+     "ini": 0.0,
+     "fin": 7.52
+    },
+    {
+     "id": "D04d",
+     "texto": "A la mañana siguiente llegan a lo más alto. Y entonces la ven.",
+     "ini": 8.16,
+     "fin": 12.24
+    },
+    {
+     "id": "D04e",
+     "texto": "La isla principal es la otra.",
+     "ini": 12.84,
+     "fin": 14.28
+    }
+   ],
+   "final_db": -26.1,
+   "pico_db": -11.3
+  },
+  {
+   "id": "d08_1",
+   "texto": "A finales de agosto, al caer la tarde, alguien grita desde la hierba. Un barco. Tres mástiles. Y viene directo hacia la isla. Corren a la hoguera del monte y la cargan hasta que ruge. Otros agitan los brazos entre las rocas. El barco sigue acercándose.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.39,
+     "dur_s": 17.76,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "A finales de agosto, al caer la tarde, alguien grita desde la hierba.  Un barco, tres mástiles, y viene directo hacia la isla.  Corren a la hoguera del monte y la cargan hasta que ruje.  Otros agitan los brazos entre las rocas.  El barco sigue acercándose."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.77,
+     "dur_s": 16.0,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "A finales de agosto, al caer la tarde, alguien grita desde la hierba.  Un barco, tres mástiles, y viene directo hacia la isla.  Corren a la hoguera del monte y la cargan hasta que ruge.  Otros agitan los brazos entre las rocas. El barco sigue acercándose."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 102,
+     "expr_st": 2.89,
+     "dur_s": 17.44,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "A finales de agosto, al caer la tarde, alguien grita desde la hierba.  Un barco, tres mástiles, y viene directo hacia la isla.  Corren a la hoguera del monte y la cargan hasta que ruje.  Otros agitan los brazos entre las rocas, el barco sigue acercándose."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.71,
+     "dur_s": 16.96,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.896,
+     "transcripcion": "A finales de agosto, al caer la tarde, alguien grita desde la hierba.  Un barco, tres mástiles, y viene directo hacia la isla.  Corren a la hoguera del monte y la cargan hasta que ruge.  Otros agitan los brazos entre las rocas.  El barco sigue acercándose."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 103,
+     "expr_st": 2.95,
+     "dur_s": 16.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "a finales de agosto al caer la tarde alguien grita desde la hierba un barco tres mástiles y viene  directo hacia la isla corren a la hoguera del monte y la cargan hasta que ruje otros agitan  los brazos entre las rocas el barco sigue acercándose"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.978,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.4,
+     "dur_s": 18.16,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "A finales de agosto, al caer la tarde, alguien grita desde la hierba.  Un barco, tres mástiles, y viene directo hacia la isla,  corren a la hoguera del monte y la cargan hasta que ruje.  Otros agitan los brazos entre las rocas.  El barco sigue acercándose."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "a",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.119
+    },
+    {
+     "w": "finales",
+     "ini": 0.58,
+     "fin": 0.96,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 0.96,
+     "fin": 1.04,
+     "p": 0.999
+    },
+    {
+     "w": "agosto",
+     "ini": 1.04,
+     "fin": 1.4,
+     "p": 0.984
+    },
+    {
+     "w": "al",
+     "ini": 1.4,
+     "fin": 1.92,
+     "p": 0.516
+    },
+    {
+     "w": "caer",
+     "ini": 1.92,
+     "fin": 2.2,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 2.2,
+     "fin": 2.32,
+     "p": 0.83
+    },
+    {
+     "w": "tarde",
+     "ini": 2.32,
+     "fin": 2.56,
+     "p": 0.999
+    },
+    {
+     "w": "alguien",
+     "ini": 2.56,
+     "fin": 3.26,
+     "p": 0.948
+    },
+    {
+     "w": "grita",
+     "ini": 3.26,
+     "fin": 3.66,
+     "p": 0.995
+    },
+    {
+     "w": "desde",
+     "ini": 3.66,
+     "fin": 3.84,
+     "p": 0.991
+    },
+    {
+     "w": "la",
+     "ini": 3.84,
+     "fin": 4.02,
+     "p": 0.994
+    },
+    {
+     "w": "hierba",
+     "ini": 4.02,
+     "fin": 4.38,
+     "p": 0.969
+    },
+    {
+     "w": "un",
+     "ini": 4.38,
+     "fin": 5.14,
+     "p": 0.695
+    },
+    {
+     "w": "barco",
+     "ini": 5.14,
+     "fin": 5.58,
+     "p": 0.996
+    },
+    {
+     "w": "tres",
+     "ini": 5.58,
+     "fin": 6.32,
+     "p": 0.686
+    },
+    {
+     "w": "mástiles",
+     "ini": 6.32,
+     "fin": 6.8,
+     "p": 0.897
+    },
+    {
+     "w": "y",
+     "ini": 6.8,
+     "fin": 7.4,
+     "p": 0.969
+    },
+    {
+     "w": "viene",
+     "ini": 7.4,
+     "fin": 7.6,
+     "p": 0.993
+    },
+    {
+     "w": "directo",
+     "ini": 7.6,
+     "fin": 8.0,
+     "p": 0.997
+    },
+    {
+     "w": "hacia",
+     "ini": 8.0,
+     "fin": 8.14,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 8.14,
+     "fin": 8.3,
+     "p": 0.997
+    },
+    {
+     "w": "isla",
+     "ini": 8.3,
+     "fin": 8.62,
+     "p": 0.997
+    },
+    {
+     "w": "corren",
+     "ini": 8.62,
+     "fin": 9.42,
+     "p": 0.924
+    },
+    {
+     "w": "a",
+     "ini": 9.42,
+     "fin": 9.52,
+     "p": 0.985
+    },
+    {
+     "w": "la",
+     "ini": 9.52,
+     "fin": 9.6,
+     "p": 0.997
+    },
+    {
+     "w": "hoguera",
+     "ini": 9.6,
+     "fin": 9.88,
+     "p": 0.941
+    },
+    {
+     "w": "del",
+     "ini": 9.88,
+     "fin": 10.02,
+     "p": 0.994
+    },
+    {
+     "w": "monte",
+     "ini": 10.02,
+     "fin": 10.3,
+     "p": 0.974
+    },
+    {
+     "w": "y",
+     "ini": 10.3,
+     "fin": 10.82,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 10.82,
+     "fin": 10.92,
+     "p": 0.995
+    },
+    {
+     "w": "cargan",
+     "ini": 10.92,
+     "fin": 11.26,
+     "p": 0.982
+    },
+    {
+     "w": "hasta",
+     "ini": 11.26,
+     "fin": 11.46,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 11.46,
+     "fin": 11.6,
+     "p": 0.989
+    },
+    {
+     "w": "ruje",
+     "ini": 11.6,
+     "fin": 11.98,
+     "p": 0.716
+    },
+    {
+     "w": "otros",
+     "ini": 11.98,
+     "fin": 12.6,
+     "p": 0.975
+    },
+    {
+     "w": "agitan",
+     "ini": 12.6,
+     "fin": 13.04,
+     "p": 0.945
+    },
+    {
+     "w": "los",
+     "ini": 13.04,
+     "fin": 13.2,
+     "p": 0.999
+    },
+    {
+     "w": "brazos",
+     "ini": 13.2,
+     "fin": 13.54,
+     "p": 0.996
+    },
+    {
+     "w": "entre",
+     "ini": 13.54,
+     "fin": 13.78,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 13.78,
+     "fin": 13.98,
+     "p": 0.998
+    },
+    {
+     "w": "rocas",
+     "ini": 13.98,
+     "fin": 14.3,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 14.3,
+     "fin": 14.86,
+     "p": 0.95
+    },
+    {
+     "w": "barco",
+     "ini": 14.86,
+     "fin": 15.16,
+     "p": 0.999
+    },
+    {
+     "w": "sigue",
+     "ini": 15.16,
+     "fin": 15.4,
+     "p": 0.995
+    },
+    {
+     "w": "acercándose",
+     "ini": 15.4,
+     "fin": 16.04,
+     "p": 0.986
+    }
+   ],
+   "frases": [
+    {
+     "id": "D08a",
+     "texto": "A finales de agosto, al caer la tarde, alguien grita desde la hierba.",
+     "ini": 0.0,
+     "fin": 4.38
+    },
+    {
+     "id": "D08b",
+     "texto": "Un barco. Tres mástiles. Y viene directo hacia la isla.",
+     "ini": 4.38,
+     "fin": 8.62
+    },
+    {
+     "id": "D08c",
+     "texto": "Corren a la hoguera del monte y la cargan hasta que ruge. Otros agitan los brazos entre las rocas.",
+     "ini": 8.62,
+     "fin": 14.3
+    },
+    {
+     "id": "D08d",
+     "texto": "El barco sigue acercándose.",
+     "ini": 14.3,
+     "fin": 16.04
+    }
+   ],
+   "final_db": -68.2,
+   "pico_db": -12.7
+  },
+  {
+   "id": "d11_3",
+   "texto": "Y de pronto hay un bote de madera, una vela, y cuatro tipos con el pelo cortado y ropa nueva. Ellos los reconocen a todos. Pero los once de la orilla no tienen ni idea de quiénes son.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.03,
+     "dur_s": 12.24,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Y de pronto hay un bote de madera, una vela y cuatro tipos con el pelo cortado y ropa nueva.  Ellos los reconocen a todos, pero los once de la orilla no tienen ni idea de quiénes son."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.3,
+     "dur_s": 11.04,
+     "vocales_s": 5.71,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "Y de pronto hay un bote de madera, una vela y cuatro tipos con el pelo cortado y ropa nueva.  Ellos los reconocen a todos, pero los once de la orilla no tienen ni idea de quiénes son."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.97,
+     "dur_s": 11.68,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Y de pronto hay un bote de madera, una vela y cuatro tipos con el pelo cortado y ropa nueva.  Ellos lo reconocen a todos, pero los once de la orilla no tienen ni idea de quiénes son."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 3.13,
+     "dur_s": 11.6,
+     "vocales_s": 5.43,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "Y de pronto hay un bote de madera, una vela y cuatro tipos con el pelo cortado y ropa nueva.  Ellos los reconocen a todos, pero los once de la orilla no tienen ni idea de quiénes son."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 93,
+     "expr_st": 3.09,
+     "dur_s": 12.0,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.953,
+     "transcripcion": "Y de pronto hay un bote de madera, una vela y cuatro tipos con el pelo cortado y ropa nueva.  Ellos los reconocen a todos, pero los once de la orilla no tienen ni idea de quiénes son."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.13,
+     "dur_s": 11.04,
+     "vocales_s": 5.71,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Y de pronto hay un bote de madera, una vela y cuatro tipos con el pelo cortado y ropa nueva.  Ellos los reconocen a todos, pero los once de la orilla no tienen ni idea de quiénes son."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.14,
+     "p": 0.724
+    },
+    {
+     "w": "de",
+     "ini": 0.14,
+     "fin": 0.24,
+     "p": 0.985
+    },
+    {
+     "w": "pronto",
+     "ini": 0.24,
+     "fin": 0.5,
+     "p": 0.999
+    },
+    {
+     "w": "hay",
+     "ini": 0.5,
+     "fin": 0.72,
+     "p": 0.966
+    },
+    {
+     "w": "un",
+     "ini": 0.72,
+     "fin": 0.84,
+     "p": 0.998
+    },
+    {
+     "w": "bote",
+     "ini": 0.84,
+     "fin": 1.1,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 1.1,
+     "fin": 1.2,
+     "p": 0.998
+    },
+    {
+     "w": "madera,",
+     "ini": 1.2,
+     "fin": 1.6,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 2.08,
+     "fin": 2.2,
+     "p": 0.992
+    },
+    {
+     "w": "vela",
+     "ini": 2.2,
+     "fin": 2.82,
+     "p": 0.977
+    },
+    {
+     "w": "y",
+     "ini": 2.82,
+     "fin": 3.04,
+     "p": 0.713
+    },
+    {
+     "w": "cuatro",
+     "ini": 3.04,
+     "fin": 3.26,
+     "p": 0.961
+    },
+    {
+     "w": "tipos",
+     "ini": 3.26,
+     "fin": 3.64,
+     "p": 0.991
+    },
+    {
+     "w": "con",
+     "ini": 3.64,
+     "fin": 3.86,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 3.86,
+     "fin": 4.0,
+     "p": 0.995
+    },
+    {
+     "w": "pelo",
+     "ini": 4.0,
+     "fin": 4.18,
+     "p": 0.996
+    },
+    {
+     "w": "cortado",
+     "ini": 4.18,
+     "fin": 4.72,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 4.72,
+     "fin": 4.86,
+     "p": 0.993
+    },
+    {
+     "w": "ropa",
+     "ini": 4.86,
+     "fin": 5.12,
+     "p": 0.998
+    },
+    {
+     "w": "nueva.",
+     "ini": 5.12,
+     "fin": 5.38,
+     "p": 0.998
+    },
+    {
+     "w": "Ellos",
+     "ini": 5.92,
+     "fin": 6.24,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 6.24,
+     "fin": 6.38,
+     "p": 0.969
+    },
+    {
+     "w": "reconocen",
+     "ini": 6.38,
+     "fin": 6.98,
+     "p": 0.921
+    },
+    {
+     "w": "a",
+     "ini": 6.98,
+     "fin": 7.06,
+     "p": 0.998
+    },
+    {
+     "w": "todos,",
+     "ini": 7.06,
+     "fin": 7.32,
+     "p": 0.998
+    },
+    {
+     "w": "pero",
+     "ini": 8.02,
+     "fin": 8.32,
+     "p": 0.992
+    },
+    {
+     "w": "los",
+     "ini": 8.32,
+     "fin": 8.48,
+     "p": 0.985
+    },
+    {
+     "w": "once",
+     "ini": 8.48,
+     "fin": 8.74,
+     "p": 0.654
+    },
+    {
+     "w": "de",
+     "ini": 8.74,
+     "fin": 8.92,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 8.92,
+     "fin": 9.04,
+     "p": 0.99
+    },
+    {
+     "w": "orilla",
+     "ini": 9.04,
+     "fin": 9.34,
+     "p": 0.993
+    },
+    {
+     "w": "no",
+     "ini": 9.34,
+     "fin": 9.56,
+     "p": 0.992
+    },
+    {
+     "w": "tienen",
+     "ini": 9.56,
+     "fin": 9.84,
+     "p": 0.979
+    },
+    {
+     "w": "ni",
+     "ini": 9.84,
+     "fin": 10.1,
+     "p": 0.987
+    },
+    {
+     "w": "idea",
+     "ini": 10.1,
+     "fin": 10.32,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 10.32,
+     "fin": 10.44,
+     "p": 0.999
+    },
+    {
+     "w": "quiénes",
+     "ini": 10.44,
+     "fin": 10.82,
+     "p": 0.909
+    },
+    {
+     "w": "son.",
+     "ini": 10.82,
+     "fin": 10.96,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "D11e",
+     "texto": "Y de pronto hay un bote de madera, una vela, y cuatro tipos con el pelo cortado y ropa nueva.",
+     "ini": 0.0,
+     "fin": 5.38
+    },
+    {
+     "id": "D11f",
+     "texto": "Ellos los reconocen a todos. Pero los once de la orilla no tienen ni idea de quiénes son.",
+     "ini": 5.92,
+     "fin": 10.96
+    }
+   ],
+   "final_db": -26.7,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -1.4,
+  "duracion_s": 42.91,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.993,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.223,
+ "media_f0_hz": 99.667
+}

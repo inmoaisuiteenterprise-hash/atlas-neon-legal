@@ -1,0 +1,1392 @@
+{
+ "guion": "dundo1_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d01_2",
+   "texto": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona. Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela. ¿De dónde han sacado todo eso, en medio del océano Austral?",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.99,
+     "dur_s": 13.2,
+     "vocales_s": 5.76,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Habían salido de esta isla hacía sólo unos días, en un bote hecho de ramas y lona.  Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.  ¿De dónde han sacado todo eso, en medio del océano austral?"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.909,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.42,
+     "dur_s": 14.48,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.763,
+     "transcripcion": "Habían salido de esta isla hacía sólo unos días en un bote hecho de Rá Masilona.  Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.  ¿De dónde han sacado todo eso en medio del océano austral?"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.54,
+     "dur_s": 14.88,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "Habían salido de esta isla hacía sólo unos días en un bote hecho de rama  silona. Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad con su  vela. ¿De dónde han sacado todo eso, en medio del océano austral?"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.11,
+     "dur_s": 14.4,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "Habían salido de esta isla hacía sólo unos días en un bote hecho de Ramacilona.  Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.  ¿De dónde han sacado todo eso en medio del océano austral?"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.55,
+     "dur_s": 14.56,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.781,
+     "transcripcion": "Habían salido de esta isla hacía sólo unos días en un bote hecho de rama  silona. Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su  vela. ¿De dónde han sacado todo eso en medio del océano austral?"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 3.23,
+     "dur_s": 15.36,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Habían salido de esta isla hacía sólo unos días en un bote hecho de Rama  Silona. Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su  vela. ¿De dónde han sacado todo eso en medio del Océano Austral?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Habían",
+     "ini": 0.0,
+     "fin": 0.44,
+     "p": 0.846
+    },
+    {
+     "w": "salido",
+     "ini": 0.44,
+     "fin": 0.84,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 0.84,
+     "fin": 1.0,
+     "p": 0.995
+    },
+    {
+     "w": "esta",
+     "ini": 1.0,
+     "fin": 1.16,
+     "p": 0.976
+    },
+    {
+     "w": "isla",
+     "ini": 1.16,
+     "fin": 1.5,
+     "p": 0.992
+    },
+    {
+     "w": "hacía",
+     "ini": 1.5,
+     "fin": 1.8,
+     "p": 0.781
+    },
+    {
+     "w": "sólo",
+     "ini": 1.8,
+     "fin": 2.08,
+     "p": 0.505
+    },
+    {
+     "w": "unos",
+     "ini": 2.08,
+     "fin": 2.3,
+     "p": 0.997
+    },
+    {
+     "w": "días,",
+     "ini": 2.3,
+     "fin": 2.6,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 3.16,
+     "fin": 3.26,
+     "p": 0.992
+    },
+    {
+     "w": "un",
+     "ini": 3.26,
+     "fin": 3.36,
+     "p": 0.998
+    },
+    {
+     "w": "bote",
+     "ini": 3.36,
+     "fin": 3.6,
+     "p": 0.992
+    },
+    {
+     "w": "hecho",
+     "ini": 3.6,
+     "fin": 3.84,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 3.84,
+     "fin": 3.96,
+     "p": 0.998
+    },
+    {
+     "w": "ramas",
+     "ini": 3.96,
+     "fin": 4.28,
+     "p": 0.601
+    },
+    {
+     "w": "y",
+     "ini": 4.28,
+     "fin": 4.42,
+     "p": 0.886
+    },
+    {
+     "w": "lona.",
+     "ini": 4.42,
+     "fin": 4.66,
+     "p": 0.957
+    },
+    {
+     "w": "Ahora",
+     "ini": 5.3,
+     "fin": 5.56,
+     "p": 0.968
+    },
+    {
+     "w": "vuelven",
+     "ini": 5.56,
+     "fin": 5.96,
+     "p": 0.993
+    },
+    {
+     "w": "con",
+     "ini": 5.96,
+     "fin": 6.1,
+     "p": 0.994
+    },
+    {
+     "w": "ropa",
+     "ini": 6.1,
+     "fin": 6.38,
+     "p": 0.993
+    },
+    {
+     "w": "nueva,",
+     "ini": 6.38,
+     "fin": 6.64,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 7.06,
+     "fin": 7.14,
+     "p": 0.993
+    },
+    {
+     "w": "pelo",
+     "ini": 7.14,
+     "fin": 7.32,
+     "p": 0.997
+    },
+    {
+     "w": "cortado",
+     "ini": 7.32,
+     "fin": 7.8,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 7.8,
+     "fin": 7.9,
+     "p": 0.964
+    },
+    {
+     "w": "un",
+     "ini": 7.9,
+     "fin": 8.0,
+     "p": 0.994
+    },
+    {
+     "w": "bote",
+     "ini": 8.0,
+     "fin": 8.24,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 8.24,
+     "fin": 8.34,
+     "p": 0.997
+    },
+    {
+     "w": "verdad,",
+     "ini": 8.34,
+     "fin": 8.62,
+     "p": 0.995
+    },
+    {
+     "w": "con",
+     "ini": 9.06,
+     "fin": 9.2,
+     "p": 0.932
+    },
+    {
+     "w": "su",
+     "ini": 9.2,
+     "fin": 9.34,
+     "p": 0.939
+    },
+    {
+     "w": "vela.",
+     "ini": 9.34,
+     "fin": 9.66,
+     "p": 0.973
+    },
+    {
+     "w": "¿De",
+     "ini": 10.12,
+     "fin": 10.26,
+     "p": 0.958
+    },
+    {
+     "w": "dónde",
+     "ini": 10.26,
+     "fin": 10.4,
+     "p": 0.827
+    },
+    {
+     "w": "han",
+     "ini": 10.4,
+     "fin": 10.6,
+     "p": 0.992
+    },
+    {
+     "w": "sacado",
+     "ini": 10.6,
+     "fin": 11.0,
+     "p": 0.999
+    },
+    {
+     "w": "todo",
+     "ini": 11.0,
+     "fin": 11.18,
+     "p": 0.994
+    },
+    {
+     "w": "eso,",
+     "ini": 11.18,
+     "fin": 11.46,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 11.88,
+     "fin": 11.96,
+     "p": 0.998
+    },
+    {
+     "w": "medio",
+     "ini": 11.96,
+     "fin": 12.16,
+     "p": 0.994
+    },
+    {
+     "w": "del",
+     "ini": 12.16,
+     "fin": 12.34,
+     "p": 0.98
+    },
+    {
+     "w": "océano",
+     "ini": 12.34,
+     "fin": 12.72,
+     "p": 0.89
+    },
+    {
+     "w": "austral?",
+     "ini": 12.72,
+     "fin": 13.1,
+     "p": 0.978
+    }
+   ],
+   "frases": [
+    {
+     "id": "D01d",
+     "texto": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona.",
+     "ini": 0.0,
+     "fin": 4.66
+    },
+    {
+     "id": "D01e",
+     "texto": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.",
+     "ini": 5.3,
+     "fin": 9.66
+    },
+    {
+     "id": "D01f",
+     "texto": "¿De dónde han sacado todo eso, en medio del océano Austral?",
+     "ini": 10.12,
+     "fin": 13.1
+    }
+   ],
+   "final_db": -23.0,
+   "pico_db": -12.9
+  },
+  {
+   "id": "d05_1",
+   "texto": "Lo primero es el fuego. Llevan unas pocas cerillas, y están empapadas. Las secan durante tres días. Prende una. Y desde esa mañana se turnan, de dos en dos, para que el fuego no se apague nunca.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.53,
+     "dur_s": 14.32,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.842,
+     "transcripcion": "Lo primero es el fuego. Llevan unas pocas herillas y están empapadas, las secan durante tres días.  Prende una y desde esa mañana se turnan de dos en dos para que el fuego no se apague nunca."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.9,
+     "dur_s": 12.8,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "Lo primero es el fuego. Llevan unas pocas cerillas y están empapadas.  Las secan durante tres días, prende una y desde esa mañana se turnan de dos en dos para que el fuego no se apague nunca."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 104,
+     "expr_st": 2.86,
+     "dur_s": 14.32,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "Lo primero es el fuego. Llevan unas pocas cerillas y están empapadas. Las secan durante tres días.  Prende una y desde esa mañana se turnan, de dos en dos, para que el fuego no se apague nunca."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.16,
+     "dur_s": 13.44,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.813,
+     "transcripcion": "Lo primero es el fuego. Llevan unas pocas cerillas y están empapadas. Las secan durante tres días,  prende una y desde esa mañana se turnan de dos en dos para que el fuego no se apague nunca."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.38,
+     "dur_s": 13.76,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "Lo primero es el fuego. Llevan unas pocas cerillas y están empapadas. Las secan durante tres días. Prende una y desde esa mañana se turnan de dos en dos para que el fuego no se apague nunca."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.48,
+     "dur_s": 14.08,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "Lo primero es el fuego. Llevan unas pocas cerillas y están empapadas. Las secan durante tres días.  Prende una. Y desde esa mañana se turnan, de dos en dos, para que el fuego no se apague nunca."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.831
+    },
+    {
+     "w": "primero",
+     "ini": 0.6,
+     "fin": 0.9,
+     "p": 0.997
+    },
+    {
+     "w": "es",
+     "ini": 0.9,
+     "fin": 1.14,
+     "p": 0.984
+    },
+    {
+     "w": "el",
+     "ini": 1.14,
+     "fin": 1.24,
+     "p": 0.999
+    },
+    {
+     "w": "fuego.",
+     "ini": 1.24,
+     "fin": 1.46,
+     "p": 0.999
+    },
+    {
+     "w": "Llevan",
+     "ini": 2.4,
+     "fin": 2.7,
+     "p": 0.963
+    },
+    {
+     "w": "unas",
+     "ini": 2.7,
+     "fin": 2.9,
+     "p": 0.993
+    },
+    {
+     "w": "pocas",
+     "ini": 2.9,
+     "fin": 3.26,
+     "p": 0.998
+    },
+    {
+     "w": "cerillas",
+     "ini": 3.26,
+     "fin": 3.7,
+     "p": 0.781
+    },
+    {
+     "w": "y",
+     "ini": 3.7,
+     "fin": 4.18,
+     "p": 0.864
+    },
+    {
+     "w": "están",
+     "ini": 4.18,
+     "fin": 4.38,
+     "p": 0.993
+    },
+    {
+     "w": "empapadas.",
+     "ini": 4.38,
+     "fin": 4.94,
+     "p": 0.992
+    },
+    {
+     "w": "Las",
+     "ini": 5.4,
+     "fin": 5.64,
+     "p": 0.772
+    },
+    {
+     "w": "secan",
+     "ini": 5.64,
+     "fin": 5.94,
+     "p": 0.891
+    },
+    {
+     "w": "durante",
+     "ini": 5.94,
+     "fin": 6.1,
+     "p": 0.998
+    },
+    {
+     "w": "tres",
+     "ini": 6.1,
+     "fin": 6.48,
+     "p": 0.696
+    },
+    {
+     "w": "días,",
+     "ini": 6.48,
+     "fin": 6.72,
+     "p": 0.997
+    },
+    {
+     "w": "prende",
+     "ini": 7.3,
+     "fin": 7.6,
+     "p": 0.945
+    },
+    {
+     "w": "una",
+     "ini": 7.6,
+     "fin": 7.8,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 7.8,
+     "fin": 8.46,
+     "p": 0.546
+    },
+    {
+     "w": "desde",
+     "ini": 8.46,
+     "fin": 8.62,
+     "p": 0.97
+    },
+    {
+     "w": "esa",
+     "ini": 8.62,
+     "fin": 8.88,
+     "p": 0.984
+    },
+    {
+     "w": "mañana",
+     "ini": 8.88,
+     "fin": 9.1,
+     "p": 0.995
+    },
+    {
+     "w": "se",
+     "ini": 9.1,
+     "fin": 9.38,
+     "p": 0.993
+    },
+    {
+     "w": "turnan",
+     "ini": 9.38,
+     "fin": 9.88,
+     "p": 0.903
+    },
+    {
+     "w": "de",
+     "ini": 9.88,
+     "fin": 10.3,
+     "p": 0.708
+    },
+    {
+     "w": "dos",
+     "ini": 10.3,
+     "fin": 10.48,
+     "p": 0.849
+    },
+    {
+     "w": "en",
+     "ini": 10.48,
+     "fin": 10.64,
+     "p": 0.993
+    },
+    {
+     "w": "dos",
+     "ini": 10.64,
+     "fin": 10.88,
+     "p": 0.997
+    },
+    {
+     "w": "para",
+     "ini": 10.88,
+     "fin": 11.32,
+     "p": 0.922
+    },
+    {
+     "w": "que",
+     "ini": 11.32,
+     "fin": 11.46,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 11.46,
+     "fin": 11.56,
+     "p": 0.999
+    },
+    {
+     "w": "fuego",
+     "ini": 11.56,
+     "fin": 11.74,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 11.74,
+     "fin": 11.98,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 11.98,
+     "fin": 12.12,
+     "p": 0.998
+    },
+    {
+     "w": "apague",
+     "ini": 12.12,
+     "fin": 12.38,
+     "p": 0.993
+    },
+    {
+     "w": "nunca.",
+     "ini": 12.38,
+     "fin": 12.58,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "D05a",
+     "texto": "Lo primero es el fuego. Llevan unas pocas cerillas, y están empapadas.",
+     "ini": 0.0,
+     "fin": 4.94
+    },
+    {
+     "id": "D05b",
+     "texto": "Las secan durante tres días. Prende una. Y desde esa mañana se turnan, de dos en dos, para que el fuego no se apague nunca.",
+     "ini": 5.4,
+     "fin": 12.58
+    }
+   ],
+   "final_db": -26.5,
+   "pico_db": -12.7
+  },
+  {
+   "id": "d08_4",
+   "texto": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento: hace zigzag. Quizá nunca iba hacia ellos. Quizá solo le tocaba girar. Y desde cubierta, con esa luz, el humo pudo parecer niebla.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 3.37,
+     "dur_s": 14.48,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "Hay otra explicación, un velero no puede avanzar de frente contra el viento, hace zigzag, quizá  nunca iba hacia ellos, quizá solo le tocaba girar y desde cubierta, con esa luz, el humo pudo parecer niebla."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 3.38,
+     "dur_s": 15.28,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento.  Hace zigzag. Quizá nunca iba hacia ellos. Quizá sólo le tocaba girar. Y desde cubierta,  con esa luz, el humo pudo parecer niebla."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.2,
+     "dur_s": 15.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento.  Hace zigzag, quizá nunca iba hacia ellos, quizá sólo le tocaba girar. Y desde cubierta,  con esa luz, el humo pudo parecer niebla."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 107,
+     "expr_st": 3.09,
+     "dur_s": 14.8,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento.  Hace zigzag. Quizá nunca iba hacia ellos. Quizá sólo le tocaba girar.  Y desde cubierta, con esa luz, el humo pudo parecer niebla."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 107,
+     "expr_st": 3.57,
+     "dur_s": 14.8,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 3.023,
+     "transcripcion": "Hay otra explicación, un velero no puede avanzar de frente contra el viento, hace zigzag, quizá  nunca iba hacia ellos, quizá solo le tocaba girar, y desde cubierta, con esa luz, el humo  pudo parecer niebla."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.919,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 105,
+     "expr_st": 2.97,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento.  Hace zig-zag. Quizá nunca iba hacia ellos. Quizá sólo le tocaba girar.  Y desde cubierta, con esa luz, el humo pudo parecer niebla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hay",
+     "ini": 0.0,
+     "fin": 0.24,
+     "p": 0.91
+    },
+    {
+     "w": "otra",
+     "ini": 0.24,
+     "fin": 0.42,
+     "p": 0.999
+    },
+    {
+     "w": "explicación,",
+     "ini": 0.42,
+     "fin": 1.1,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 1.62,
+     "fin": 1.78,
+     "p": 0.956
+    },
+    {
+     "w": "velero",
+     "ini": 1.78,
+     "fin": 2.1,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 2.1,
+     "fin": 2.32,
+     "p": 0.995
+    },
+    {
+     "w": "puede",
+     "ini": 2.32,
+     "fin": 2.58,
+     "p": 0.997
+    },
+    {
+     "w": "avanzar",
+     "ini": 2.58,
+     "fin": 3.02,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 3.02,
+     "fin": 3.12,
+     "p": 0.991
+    },
+    {
+     "w": "frente",
+     "ini": 3.12,
+     "fin": 3.36,
+     "p": 0.998
+    },
+    {
+     "w": "contra",
+     "ini": 3.36,
+     "fin": 3.72,
+     "p": 0.987
+    },
+    {
+     "w": "el",
+     "ini": 3.72,
+     "fin": 3.88,
+     "p": 0.998
+    },
+    {
+     "w": "viento,",
+     "ini": 3.88,
+     "fin": 4.22,
+     "p": 0.997
+    },
+    {
+     "w": "hace",
+     "ini": 4.74,
+     "fin": 5.02,
+     "p": 0.973
+    },
+    {
+     "w": "zigzag,",
+     "ini": 5.02,
+     "fin": 5.58,
+     "p": 0.78
+    },
+    {
+     "w": "quizá",
+     "ini": 6.24,
+     "fin": 6.66,
+     "p": 0.844
+    },
+    {
+     "w": "nunca",
+     "ini": 6.66,
+     "fin": 6.84,
+     "p": 0.995
+    },
+    {
+     "w": "iba",
+     "ini": 6.84,
+     "fin": 7.24,
+     "p": 0.984
+    },
+    {
+     "w": "hacia",
+     "ini": 7.24,
+     "fin": 7.46,
+     "p": 0.992
+    },
+    {
+     "w": "ellos,",
+     "ini": 7.46,
+     "fin": 7.76,
+     "p": 0.996
+    },
+    {
+     "w": "quizá",
+     "ini": 8.58,
+     "fin": 8.92,
+     "p": 0.945
+    },
+    {
+     "w": "solo",
+     "ini": 8.92,
+     "fin": 9.12,
+     "p": 0.693
+    },
+    {
+     "w": "le",
+     "ini": 9.12,
+     "fin": 9.3,
+     "p": 0.996
+    },
+    {
+     "w": "tocaba",
+     "ini": 9.3,
+     "fin": 9.62,
+     "p": 0.831
+    },
+    {
+     "w": "girar,",
+     "ini": 9.62,
+     "fin": 10.12,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 10.68,
+     "fin": 10.76,
+     "p": 0.997
+    },
+    {
+     "w": "desde",
+     "ini": 10.76,
+     "fin": 10.92,
+     "p": 0.941
+    },
+    {
+     "w": "cubierta,",
+     "ini": 10.92,
+     "fin": 11.54,
+     "p": 0.996
+    },
+    {
+     "w": "con",
+     "ini": 11.98,
+     "fin": 12.08,
+     "p": 0.996
+    },
+    {
+     "w": "esa",
+     "ini": 12.08,
+     "fin": 12.24,
+     "p": 0.997
+    },
+    {
+     "w": "luz,",
+     "ini": 12.24,
+     "fin": 12.52,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 13.06,
+     "fin": 13.18,
+     "p": 0.998
+    },
+    {
+     "w": "humo",
+     "ini": 13.18,
+     "fin": 13.42,
+     "p": 0.99
+    },
+    {
+     "w": "pudo",
+     "ini": 13.42,
+     "fin": 13.68,
+     "p": 0.996
+    },
+    {
+     "w": "parecer",
+     "ini": 13.68,
+     "fin": 13.96,
+     "p": 0.992
+    },
+    {
+     "w": "niebla.",
+     "ini": 13.96,
+     "fin": 14.4,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "D08i",
+     "texto": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento: hace zigzag. Quizá nunca iba hacia ellos. Quizá solo le tocaba girar.",
+     "ini": 0.0,
+     "fin": 10.12
+    },
+    {
+     "id": "D08j",
+     "texto": "Y desde cubierta, con esa luz, el humo pudo parecer niebla.",
+     "ini": 10.68,
+     "fin": 14.4
+    }
+   ],
+   "final_db": -71.8,
+   "pico_db": -11.8
+  },
+  {
+   "id": "d12_2",
+   "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio. Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.28,
+     "dur_s": 13.84,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno, les deja comida y unos días después vuelve a por ellos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 96,
+     "expr_st": 2.67,
+     "dur_s": 14.64,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido. Han pasado 254 días desde el  naufragio. Lo primero que piden es tabaco. El barco va lleno, les deja comida y unos  días después vuelve a por ellos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.76,
+     "dur_s": 15.6,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido, han pasado 254 días desde el naufragio.  Lo primero que piden estábaco, el barco va lleno, les deja comida y unos días después vuelve a por ellos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 3.15,
+     "dur_s": 15.28,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el laufragio.  Lo primero que piden es tabaco.  El barco va lleno.  Les deja comida ahí unos días después.  Vuelve a por ellos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 93,
+     "expr_st": 2.48,
+     "dur_s": 14.64,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno, les deja comida y unos días después vuelve a por ellos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.68,
+     "dur_s": 15.28,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "Los 15 corren al muelle que ellos mismos han construido.  Han pasado 254 días desde el naufragio.  Lo primero que piden es tabaco.  El barco va lleno.  Les deja comida y unos días después vuelve a por ellos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.38,
+     "p": 0.826
+    },
+    {
+     "w": "15",
+     "ini": 0.38,
+     "fin": 0.62,
+     "p": 0.808
+    },
+    {
+     "w": "corren",
+     "ini": 0.62,
+     "fin": 1.06,
+     "p": 0.96
+    },
+    {
+     "w": "al",
+     "ini": 1.06,
+     "fin": 1.14,
+     "p": 0.994
+    },
+    {
+     "w": "muelle",
+     "ini": 1.14,
+     "fin": 1.42,
+     "p": 0.958
+    },
+    {
+     "w": "que",
+     "ini": 1.42,
+     "fin": 1.62,
+     "p": 0.931
+    },
+    {
+     "w": "ellos",
+     "ini": 1.62,
+     "fin": 1.84,
+     "p": 0.998
+    },
+    {
+     "w": "mismos",
+     "ini": 1.84,
+     "fin": 2.08,
+     "p": 0.986
+    },
+    {
+     "w": "han",
+     "ini": 2.08,
+     "fin": 2.34,
+     "p": 0.995
+    },
+    {
+     "w": "construido.",
+     "ini": 2.34,
+     "fin": 3.04,
+     "p": 0.99
+    },
+    {
+     "w": "Han",
+     "ini": 3.56,
+     "fin": 3.88,
+     "p": 0.913
+    },
+    {
+     "w": "pasado",
+     "ini": 3.88,
+     "fin": 4.14,
+     "p": 0.999
+    },
+    {
+     "w": "254",
+     "ini": 4.14,
+     "fin": 5.36,
+     "p": 0.965
+    },
+    {
+     "w": "días",
+     "ini": 5.36,
+     "fin": 5.7,
+     "p": 0.994
+    },
+    {
+     "w": "desde",
+     "ini": 5.7,
+     "fin": 5.92,
+     "p": 0.988
+    },
+    {
+     "w": "el",
+     "ini": 5.92,
+     "fin": 6.1,
+     "p": 0.989
+    },
+    {
+     "w": "naufragio.",
+     "ini": 6.1,
+     "fin": 6.66,
+     "p": 0.816
+    },
+    {
+     "w": "Lo",
+     "ini": 7.2,
+     "fin": 7.42,
+     "p": 0.985
+    },
+    {
+     "w": "primero",
+     "ini": 7.42,
+     "fin": 7.66,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 7.66,
+     "fin": 7.84,
+     "p": 0.998
+    },
+    {
+     "w": "piden",
+     "ini": 7.84,
+     "fin": 8.12,
+     "p": 0.96
+    },
+    {
+     "w": "es",
+     "ini": 8.12,
+     "fin": 8.32,
+     "p": 0.348
+    },
+    {
+     "w": "tabaco.",
+     "ini": 8.32,
+     "fin": 8.66,
+     "p": 0.938
+    },
+    {
+     "w": "El",
+     "ini": 9.3,
+     "fin": 9.52,
+     "p": 0.986
+    },
+    {
+     "w": "barco",
+     "ini": 9.52,
+     "fin": 9.82,
+     "p": 0.995
+    },
+    {
+     "w": "va",
+     "ini": 9.82,
+     "fin": 9.92,
+     "p": 0.998
+    },
+    {
+     "w": "lleno,",
+     "ini": 9.92,
+     "fin": 10.3,
+     "p": 0.993
+    },
+    {
+     "w": "les",
+     "ini": 10.68,
+     "fin": 10.86,
+     "p": 0.986
+    },
+    {
+     "w": "deja",
+     "ini": 10.86,
+     "fin": 11.1,
+     "p": 0.993
+    },
+    {
+     "w": "comida",
+     "ini": 11.1,
+     "fin": 11.4,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 11.4,
+     "fin": 11.84,
+     "p": 0.72
+    },
+    {
+     "w": "unos",
+     "ini": 11.84,
+     "fin": 11.98,
+     "p": 0.978
+    },
+    {
+     "w": "días",
+     "ini": 11.98,
+     "fin": 12.22,
+     "p": 0.994
+    },
+    {
+     "w": "después",
+     "ini": 12.22,
+     "fin": 12.58,
+     "p": 0.994
+    },
+    {
+     "w": "vuelve",
+     "ini": 12.58,
+     "fin": 13.06,
+     "p": 0.962
+    },
+    {
+     "w": "a",
+     "ini": 13.06,
+     "fin": 13.12,
+     "p": 0.992
+    },
+    {
+     "w": "por",
+     "ini": 13.12,
+     "fin": 13.28,
+     "p": 0.993
+    },
+    {
+     "w": "ellos.",
+     "ini": 13.28,
+     "fin": 13.44,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "D12c",
+     "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio.",
+     "ini": 0.0,
+     "fin": 6.66
+    },
+    {
+     "id": "D12d",
+     "texto": "Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+     "ini": 7.2,
+     "fin": 13.44
+    }
+   ],
+   "final_db": -72.0,
+   "pico_db": -12.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 56.31,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.988,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.185,
+ "media_f0_hz": 99.5
+}

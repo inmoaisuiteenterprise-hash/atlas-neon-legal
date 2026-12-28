@@ -1,0 +1,1308 @@
+{
+ "guion": "dundo1_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d02_1",
+   "texto": "El Dundonald había salido de Sídney en febrero de 1907. Cuatro mástiles, casco de acero, un cargamento de trigo y veintiocho personas a bordo.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.84,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.73,
+     "dur_s": 10.08,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.739,
+     "transcripcion": "El Dan Donald había salido de Sydney en febrero de 1907. Cuatro mástiles, casco de acero, un cargamento de trigo y 28 personas a bordo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.875,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 1.99,
+     "dur_s": 10.48,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.664,
+     "transcripcion": "El Dandanald había salido de Sydney en febrero de 1907. Cuatro mástiles, casco de acero, un cargamento de trigo y 28 personas a bordo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.84,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 102,
+     "expr_st": 2.71,
+     "dur_s": 10.08,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.737,
+     "transcripcion": "El Dandon Alda había salido de Sydney en febrero de 1907, cuatro mástiles, casco de acero, un cargamento de trigo y 28 personas a bordo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.84,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.49,
+     "dur_s": 10.08,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.704,
+     "transcripcion": "El Dandon Alda había salido de Sydney en febrero de 1907.  Cuatro mástiles, casco de acero, un cargamento de trigo y 28 personas a bordo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.875,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 2.72,
+     "dur_s": 10.48,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.773,
+     "transcripcion": "El Dandanald había salido de Sydney en febrero de 1907. Cuatro mástiles, casco de acero, un  cargamento de trigo y 28 personas a bordo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.09,
+     "dur_s": 10.32,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.72,
+     "transcripcion": "El Dandonald había salido de Sydney en febrero de 1907.  Cuatro mástiles, casco de acero, un cargamento de trigo y veintiocho personas a bordo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.904
+    },
+    {
+     "w": "Dandanald",
+     "ini": 0.82,
+     "fin": 1.38,
+     "p": 0.465
+    },
+    {
+     "w": "había",
+     "ini": 1.38,
+     "fin": 1.66,
+     "p": 0.984
+    },
+    {
+     "w": "salido",
+     "ini": 1.66,
+     "fin": 2.14,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 2.14,
+     "fin": 2.3,
+     "p": 0.989
+    },
+    {
+     "w": "Sydney",
+     "ini": 2.3,
+     "fin": 2.58,
+     "p": 0.806
+    },
+    {
+     "w": "en",
+     "ini": 2.58,
+     "fin": 2.82,
+     "p": 0.986
+    },
+    {
+     "w": "febrero",
+     "ini": 2.82,
+     "fin": 3.22,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 3.22,
+     "fin": 3.34,
+     "p": 0.983
+    },
+    {
+     "w": "1907.",
+     "ini": 3.34,
+     "fin": 4.38,
+     "p": 0.981
+    },
+    {
+     "w": "Cuatro",
+     "ini": 5.14,
+     "fin": 5.5,
+     "p": 0.92
+    },
+    {
+     "w": "mástiles,",
+     "ini": 5.5,
+     "fin": 5.96,
+     "p": 0.866
+    },
+    {
+     "w": "casco",
+     "ini": 6.46,
+     "fin": 6.82,
+     "p": 0.924
+    },
+    {
+     "w": "de",
+     "ini": 6.82,
+     "fin": 6.94,
+     "p": 0.998
+    },
+    {
+     "w": "acero,",
+     "ini": 6.94,
+     "fin": 7.28,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 7.7,
+     "fin": 7.78,
+     "p": 0.992
+    },
+    {
+     "w": "cargamento",
+     "ini": 7.78,
+     "fin": 8.24,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 8.24,
+     "fin": 8.44,
+     "p": 0.999
+    },
+    {
+     "w": "trigo",
+     "ini": 8.44,
+     "fin": 8.76,
+     "p": 0.989
+    },
+    {
+     "w": "y",
+     "ini": 8.76,
+     "fin": 8.86,
+     "p": 0.981
+    },
+    {
+     "w": "28",
+     "ini": 8.86,
+     "fin": 9.26,
+     "p": 0.683
+    },
+    {
+     "w": "personas",
+     "ini": 9.26,
+     "fin": 9.76,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 9.76,
+     "fin": 9.96,
+     "p": 0.981
+    },
+    {
+     "w": "bordo.",
+     "ini": 9.96,
+     "fin": 10.16,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "D02a",
+     "texto": "El Dundonald había salido de Sídney en febrero de 1907. Cuatro mástiles, casco de acero, un cargamento de trigo y veintiocho personas a bordo.",
+     "ini": 0.0,
+     "fin": 10.16
+    }
+   ],
+   "final_db": -70.4,
+   "pico_db": -11.6
+  },
+  {
+   "id": "d05_3",
+   "texto": "Y viene el invierno. El segundo oficial, McLaughlin, lleva un diario. Escribe que, si es duro, creen que van a morir. La solución no es construir una casa. Es cavarla.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.7,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 109,
+     "expr_st": 3.12,
+     "dur_s": 12.96,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.657,
+     "transcripcion": "Y viene el invierno. El segundo oficial, MacLoughlin, lleva un diario. Escribe que si es duro, creen  que van a morir. La solución no es construir una casa. Escavarla."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.767,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 101,
+     "expr_st": 3.06,
+     "dur_s": 12.32,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.714,
+     "transcripcion": "Y viene el invierno. El segundo oficial McLaughlin lleva un diario. Escribe que si es duro, creen que van a morir.  La solución no es construir una casa, es cabarla."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.7,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 2.97,
+     "dur_s": 13.36,
+     "vocales_s": 3.82,
+     "atasco": false,
+     "total": 2.634,
+     "transcripcion": "Y bien el invierno, el segundo oficial, McLaughlin, lleva un diario. Escribe que si es duro, creen  que van a morir. La solución no es construir una casa. Escabarla."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.733,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 117,
+     "expr_st": 3.48,
+     "dur_s": 13.12,
+     "vocales_s": 3.89,
+     "atasco": false,
+     "total": 2.74,
+     "transcripcion": "Y viene el invierno. El segundo oficial, McLaughlin, lleva un diario. Escribe que,  si es duro, creen que van a morir. La solución no es construir una casa. Escavarla."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.767,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.69,
+     "dur_s": 12.96,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.66,
+     "transcripcion": "Y viene el invierno. El segundo oficial, McLaughlin, lleva un diario. Escribe que, si es duro, creen  que van a morir. La solución no es construir una casa, es cabarla."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.733,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 107,
+     "expr_st": 3.25,
+     "dur_s": 12.8,
+     "vocales_s": 3.98,
+     "atasco": false,
+     "total": 2.707,
+     "transcripcion": "Y viene el invierno. El segundo oficial, MacLoughlin, lleva un diario. Escribe que, si es duro, creen que van a morir.  La solución no es construir una casa, es cabarla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 1.04,
+     "p": 0.667
+    },
+    {
+     "w": "viene",
+     "ini": 1.04,
+     "fin": 1.32,
+     "p": 0.983
+    },
+    {
+     "w": "el",
+     "ini": 1.32,
+     "fin": 1.48,
+     "p": 0.994
+    },
+    {
+     "w": "invierno.",
+     "ini": 1.48,
+     "fin": 1.88,
+     "p": 0.959
+    },
+    {
+     "w": "El",
+     "ini": 2.62,
+     "fin": 2.78,
+     "p": 0.944
+    },
+    {
+     "w": "segundo",
+     "ini": 2.78,
+     "fin": 3.06,
+     "p": 0.964
+    },
+    {
+     "w": "oficial,",
+     "ini": 3.06,
+     "fin": 3.46,
+     "p": 0.992
+    },
+    {
+     "w": "McLaughlin,",
+     "ini": 4.06,
+     "fin": 4.7,
+     "p": 0.724
+    },
+    {
+     "w": "lleva",
+     "ini": 4.98,
+     "fin": 5.26,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 5.26,
+     "fin": 5.46,
+     "p": 0.986
+    },
+    {
+     "w": "diario.",
+     "ini": 5.46,
+     "fin": 5.8,
+     "p": 0.996
+    },
+    {
+     "w": "Escribe",
+     "ini": 6.54,
+     "fin": 6.9,
+     "p": 0.969
+    },
+    {
+     "w": "que,",
+     "ini": 6.9,
+     "fin": 7.14,
+     "p": 0.975
+    },
+    {
+     "w": "si",
+     "ini": 7.64,
+     "fin": 7.82,
+     "p": 0.913
+    },
+    {
+     "w": "es",
+     "ini": 7.82,
+     "fin": 7.94,
+     "p": 0.999
+    },
+    {
+     "w": "duro,",
+     "ini": 7.94,
+     "fin": 8.24,
+     "p": 0.998
+    },
+    {
+     "w": "creen",
+     "ini": 8.58,
+     "fin": 8.78,
+     "p": 0.969
+    },
+    {
+     "w": "que",
+     "ini": 8.78,
+     "fin": 8.9,
+     "p": 0.999
+    },
+    {
+     "w": "van",
+     "ini": 8.9,
+     "fin": 9.06,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 9.06,
+     "fin": 9.14,
+     "p": 0.999
+    },
+    {
+     "w": "morir.",
+     "ini": 9.14,
+     "fin": 9.48,
+     "p": 0.999
+    },
+    {
+     "w": "La",
+     "ini": 10.06,
+     "fin": 10.18,
+     "p": 0.977
+    },
+    {
+     "w": "solución",
+     "ini": 10.18,
+     "fin": 10.62,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 10.62,
+     "fin": 10.8,
+     "p": 0.992
+    },
+    {
+     "w": "es",
+     "ini": 10.8,
+     "fin": 10.92,
+     "p": 0.999
+    },
+    {
+     "w": "construir",
+     "ini": 10.92,
+     "fin": 11.34,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 11.34,
+     "fin": 11.56,
+     "p": 0.999
+    },
+    {
+     "w": "casa.",
+     "ini": 11.56,
+     "fin": 11.82,
+     "p": 0.996
+    },
+    {
+     "w": "Escavarla.",
+     "ini": 12.56,
+     "fin": 13.1,
+     "p": 0.782
+    }
+   ],
+   "frases": [
+    {
+     "id": "D05e",
+     "texto": "Y viene el invierno. El segundo oficial, McLaughlin, lleva un diario. Escribe que, si es duro, creen que van a morir.",
+     "ini": 0.0,
+     "fin": 9.48
+    },
+    {
+     "id": "D05f",
+     "texto": "La solución no es construir una casa. Es cavarla.",
+     "ini": 10.06,
+     "fin": 11.82
+    }
+   ],
+   "final_db": -25.8,
+   "pico_db": -12.2
+  },
+  {
+   "id": "d09_1",
+   "texto": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes de que logre alejarse. La lona queda hecha jirones. Para otro intento solo tienen uno. Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.956,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.15,
+     "dur_s": 16.32,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes de que logre alejarse.  La lona queda hecha a girones. Para otro intento solo tienen uno.  Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.933,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 102,
+     "expr_st": 2.76,
+     "dur_s": 17.36,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.837,
+     "transcripcion": "han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes de  que logre alejarse. La lona queda hecha a girones. Para otro intento sólo tienen uno. Algunos ya  no creen en el viaje. Ni siquiera bajan todos a despedirse."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 17.12,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes  de que logre alejarse. La lona queda hecha girones, para otro intento solo tienen uno.  Algunos ya no creen en el viaje, ni siquiera bajan todos a despedirse."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.956,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 98,
+     "expr_st": 2.46,
+     "dur_s": 17.28,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.814,
+     "transcripcion": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes  de que logre alejarse. La lona queda hecha a girones. Para otro intento solo tienen uno.  Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.977,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.93,
+     "dur_s": 18.24,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes  de que logre alejarse. La lona queda hecha girones. Para otro intento solo tienen uno.  Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.956,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 99,
+     "expr_st": 2.87,
+     "dur_s": 16.88,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes  de que logre alejarse. La lona queda hecha a girones. Para otro intento solo tienen uno.  Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Han",
+     "ini": 0.0,
+     "fin": 0.18,
+     "p": 0.782
+    },
+    {
+     "w": "construido",
+     "ini": 0.18,
+     "fin": 0.74,
+     "p": 0.986
+    },
+    {
+     "w": "más",
+     "ini": 0.74,
+     "fin": 0.96,
+     "p": 0.968
+    },
+    {
+     "w": "botes.",
+     "ini": 0.96,
+     "fin": 1.32,
+     "p": 0.746
+    },
+    {
+     "w": "A",
+     "ini": 2.0,
+     "fin": 2.12,
+     "p": 0.972
+    },
+    {
+     "w": "finales",
+     "ini": 2.12,
+     "fin": 2.5,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 2.5,
+     "fin": 2.58,
+     "p": 0.998
+    },
+    {
+     "w": "septiembre,",
+     "ini": 2.58,
+     "fin": 3.12,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 3.48,
+     "fin": 3.64,
+     "p": 0.962
+    },
+    {
+     "w": "ola",
+     "ini": 3.64,
+     "fin": 3.86,
+     "p": 0.971
+    },
+    {
+     "w": "estrella",
+     "ini": 3.86,
+     "fin": 4.3,
+     "p": 0.992
+    },
+    {
+     "w": "uno",
+     "ini": 4.3,
+     "fin": 4.52,
+     "p": 0.424
+    },
+    {
+     "w": "contra",
+     "ini": 4.52,
+     "fin": 4.82,
+     "p": 0.986
+    },
+    {
+     "w": "las",
+     "ini": 4.82,
+     "fin": 5.02,
+     "p": 0.997
+    },
+    {
+     "w": "rocas",
+     "ini": 5.02,
+     "fin": 5.34,
+     "p": 0.991
+    },
+    {
+     "w": "antes",
+     "ini": 5.34,
+     "fin": 5.8,
+     "p": 0.865
+    },
+    {
+     "w": "de",
+     "ini": 5.8,
+     "fin": 5.96,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 5.96,
+     "fin": 6.04,
+     "p": 0.998
+    },
+    {
+     "w": "logre",
+     "ini": 6.04,
+     "fin": 6.34,
+     "p": 0.975
+    },
+    {
+     "w": "alejarse.",
+     "ini": 6.34,
+     "fin": 6.84,
+     "p": 0.994
+    },
+    {
+     "w": "La",
+     "ini": 7.6,
+     "fin": 7.86,
+     "p": 0.991
+    },
+    {
+     "w": "lona",
+     "ini": 7.86,
+     "fin": 8.1,
+     "p": 0.966
+    },
+    {
+     "w": "queda",
+     "ini": 8.1,
+     "fin": 8.32,
+     "p": 0.995
+    },
+    {
+     "w": "hecha",
+     "ini": 8.32,
+     "fin": 8.64,
+     "p": 0.966
+    },
+    {
+     "w": "a",
+     "ini": 8.64,
+     "fin": 8.8,
+     "p": 0.6
+    },
+    {
+     "w": "girones.",
+     "ini": 8.8,
+     "fin": 9.18,
+     "p": 0.805
+    },
+    {
+     "w": "Para",
+     "ini": 9.74,
+     "fin": 9.92,
+     "p": 0.997
+    },
+    {
+     "w": "otro",
+     "ini": 9.92,
+     "fin": 10.12,
+     "p": 0.997
+    },
+    {
+     "w": "intento",
+     "ini": 10.12,
+     "fin": 10.6,
+     "p": 0.988
+    },
+    {
+     "w": "solo",
+     "ini": 10.6,
+     "fin": 10.78,
+     "p": 0.559
+    },
+    {
+     "w": "tienen",
+     "ini": 10.78,
+     "fin": 11.06,
+     "p": 0.987
+    },
+    {
+     "w": "uno.",
+     "ini": 11.06,
+     "fin": 11.34,
+     "p": 0.986
+    },
+    {
+     "w": "Algunos",
+     "ini": 12.22,
+     "fin": 12.74,
+     "p": 0.995
+    },
+    {
+     "w": "ya",
+     "ini": 12.74,
+     "fin": 12.88,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 12.88,
+     "fin": 13.02,
+     "p": 0.999
+    },
+    {
+     "w": "creen",
+     "ini": 13.02,
+     "fin": 13.3,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 13.3,
+     "fin": 13.4,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 13.4,
+     "fin": 13.5,
+     "p": 0.999
+    },
+    {
+     "w": "viaje.",
+     "ini": 13.5,
+     "fin": 13.78,
+     "p": 0.997
+    },
+    {
+     "w": "Ni",
+     "ini": 14.4,
+     "fin": 14.54,
+     "p": 0.965
+    },
+    {
+     "w": "siquiera",
+     "ini": 14.54,
+     "fin": 14.86,
+     "p": 0.992
+    },
+    {
+     "w": "bajan",
+     "ini": 14.86,
+     "fin": 15.2,
+     "p": 0.996
+    },
+    {
+     "w": "todos",
+     "ini": 15.2,
+     "fin": 15.44,
+     "p": 0.988
+    },
+    {
+     "w": "a",
+     "ini": 15.44,
+     "fin": 15.64,
+     "p": 0.998
+    },
+    {
+     "w": "despedirse.",
+     "ini": 15.64,
+     "fin": 16.14,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "D09a",
+     "texto": "Han construido más botes. A finales de septiembre, una ola estrella uno contra las rocas antes de que logre alejarse. La lona queda hecha jirones. Para otro intento solo tienen uno.",
+     "ini": 0.0,
+     "fin": 11.34
+    },
+    {
+     "id": "D09b",
+     "texto": "Algunos ya no creen en el viaje. Ni siquiera bajan todos a despedirse.",
+     "ini": 12.22,
+     "fin": 16.14
+    }
+   ],
+   "final_db": -33.5,
+   "pico_db": -12.7
+  },
+  {
+   "id": "d13_1",
+   "texto": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto. Son dos de los cuatro que cruzaron con la brasa, Eyre y Grattan. Y entre ellos, un bote hecho de ramas. Hoy se conserva en un museo de Christchurch, en Nueva Zelanda.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.955,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 100,
+     "expr_st": 3.26,
+     "dur_s": 16.24,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto.  Son dos de los cuatro que cruzaron con la abraza, Er y Grattan.  Y entre ellos, un bote hecho de ramas. Hoy se conserva en un museo de Christchurch en Nueva Zelanda."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.97,
+     "dur_s": 17.2,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "Los científicos quisieron ver la isla pequeña, junto al mar encontraron esto.  Son dos de los cuatro que cruzaron con la brasa, Err y Grattan.  Y entre ellos un bote hecho de ramas.  Hoy se conserva en un museo de Christchurch en Nueva Zelanda."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.932,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 3.05,
+     "dur_s": 16.4,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto.  Son dos de los cuatro que cruzaron con la brasa, Erigratan, y entre ellos un bote hecho de ramas.  Hoy se conserva en un museo de Christchurch en Nueva Zelanda."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.932,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.64,
+     "dur_s": 16.4,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.819,
+     "transcripcion": "Los científicos quisieron ver la isla pequeña.  Junto al mar encontraron esto.  Son dos de los cuatro que cruzaron con la brasa,  Erigratan, y entre ellos, un bote hecho de ramas.  Hoy se conserva en un museo de Christchurch, en Nueva Zelanda."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.977,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.59,
+     "dur_s": 17.44,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 3.007,
+     "transcripcion": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto.  Son dos de los cuatro que cruzaron con la brasa, Er y Grattan, y entre ellos un bote hecho de ramas.  Hoy se conserva en un museo de Christchurch en Nueva Zelanda."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.932,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.24,
+     "dur_s": 15.84,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto.  Son dos de los cuatro que cruzaron con la braza, Eric Grattan, y entre ellos un bote hecho de ramas.  Hoy se conserva en un museo de Christchurch en Nueva Zelanda."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.916
+    },
+    {
+     "w": "científicos",
+     "ini": 0.8,
+     "fin": 1.42,
+     "p": 0.994
+    },
+    {
+     "w": "quisieron",
+     "ini": 1.42,
+     "fin": 1.8,
+     "p": 0.993
+    },
+    {
+     "w": "ver",
+     "ini": 1.8,
+     "fin": 2.0,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 2.0,
+     "fin": 2.18,
+     "p": 0.992
+    },
+    {
+     "w": "isla",
+     "ini": 2.18,
+     "fin": 2.44,
+     "p": 0.814
+    },
+    {
+     "w": "pequeña.",
+     "ini": 2.44,
+     "fin": 2.76,
+     "p": 0.987
+    },
+    {
+     "w": "Junto",
+     "ini": 3.74,
+     "fin": 4.06,
+     "p": 0.919
+    },
+    {
+     "w": "al",
+     "ini": 4.06,
+     "fin": 4.16,
+     "p": 0.972
+    },
+    {
+     "w": "mar",
+     "ini": 4.16,
+     "fin": 4.3,
+     "p": 0.982
+    },
+    {
+     "w": "encontraron",
+     "ini": 4.3,
+     "fin": 4.9,
+     "p": 0.983
+    },
+    {
+     "w": "esto.",
+     "ini": 4.9,
+     "fin": 5.12,
+     "p": 0.984
+    },
+    {
+     "w": "Son",
+     "ini": 5.98,
+     "fin": 6.24,
+     "p": 0.987
+    },
+    {
+     "w": "dos",
+     "ini": 6.24,
+     "fin": 6.46,
+     "p": 0.905
+    },
+    {
+     "w": "de",
+     "ini": 6.46,
+     "fin": 6.6,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 6.6,
+     "fin": 6.72,
+     "p": 0.999
+    },
+    {
+     "w": "cuatro",
+     "ini": 6.72,
+     "fin": 6.98,
+     "p": 0.977
+    },
+    {
+     "w": "que",
+     "ini": 6.98,
+     "fin": 7.16,
+     "p": 0.995
+    },
+    {
+     "w": "cruzaron",
+     "ini": 7.16,
+     "fin": 7.56,
+     "p": 0.992
+    },
+    {
+     "w": "con",
+     "ini": 7.56,
+     "fin": 7.72,
+     "p": 0.991
+    },
+    {
+     "w": "la",
+     "ini": 7.72,
+     "fin": 7.86,
+     "p": 0.978
+    },
+    {
+     "w": "brasa,",
+     "ini": 7.86,
+     "fin": 8.2,
+     "p": 0.625
+    },
+    {
+     "w": "Er",
+     "ini": 8.8,
+     "fin": 9.0,
+     "p": 0.239
+    },
+    {
+     "w": "y",
+     "ini": 9.0,
+     "fin": 9.24,
+     "p": 0.638
+    },
+    {
+     "w": "Grattan,",
+     "ini": 9.24,
+     "fin": 9.6,
+     "p": 0.565
+    },
+    {
+     "w": "y",
+     "ini": 10.08,
+     "fin": 10.38,
+     "p": 0.985
+    },
+    {
+     "w": "entre",
+     "ini": 10.38,
+     "fin": 10.62,
+     "p": 0.923
+    },
+    {
+     "w": "ellos",
+     "ini": 10.62,
+     "fin": 10.94,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 10.94,
+     "fin": 11.56,
+     "p": 0.554
+    },
+    {
+     "w": "bote",
+     "ini": 11.56,
+     "fin": 11.86,
+     "p": 0.985
+    },
+    {
+     "w": "hecho",
+     "ini": 11.86,
+     "fin": 12.1,
+     "p": 0.977
+    },
+    {
+     "w": "de",
+     "ini": 12.1,
+     "fin": 12.22,
+     "p": 0.999
+    },
+    {
+     "w": "ramas.",
+     "ini": 12.22,
+     "fin": 12.68,
+     "p": 0.979
+    },
+    {
+     "w": "Hoy",
+     "ini": 13.62,
+     "fin": 13.92,
+     "p": 0.994
+    },
+    {
+     "w": "se",
+     "ini": 13.92,
+     "fin": 14.06,
+     "p": 0.998
+    },
+    {
+     "w": "conserva",
+     "ini": 14.06,
+     "fin": 14.54,
+     "p": 0.986
+    },
+    {
+     "w": "en",
+     "ini": 14.54,
+     "fin": 14.62,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 14.62,
+     "fin": 14.74,
+     "p": 0.99
+    },
+    {
+     "w": "museo",
+     "ini": 14.74,
+     "fin": 15.12,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 15.12,
+     "fin": 15.22,
+     "p": 0.993
+    },
+    {
+     "w": "Christchurch",
+     "ini": 15.22,
+     "fin": 15.86,
+     "p": 0.933
+    },
+    {
+     "w": "en",
+     "ini": 15.86,
+     "fin": 16.42,
+     "p": 0.619
+    },
+    {
+     "w": "Nueva",
+     "ini": 16.42,
+     "fin": 16.66,
+     "p": 0.998
+    },
+    {
+     "w": "Zelanda.",
+     "ini": 16.66,
+     "fin": 17.06,
+     "p": 0.927
+    }
+   ],
+   "frases": [
+    {
+     "id": "D13a",
+     "texto": "Los científicos quisieron ver la isla pequeña. Junto al mar encontraron esto.",
+     "ini": 0.0,
+     "fin": 5.12
+    },
+    {
+     "id": "D13b",
+     "texto": "Son dos de los cuatro que cruzaron con la brasa, Eyre y Grattan. Y entre ellos, un bote hecho de ramas.",
+     "ini": 5.98,
+     "fin": 12.68
+    },
+    {
+     "id": "D13c",
+     "texto": "Hoy se conserva en un museo de Christchurch, en Nueva Zelanda.",
+     "ini": 13.62,
+     "fin": 17.06
+    }
+   ],
+   "final_db": -77.4,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 58.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.885,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.235,
+ "media_f0_hz": 103.5
+}

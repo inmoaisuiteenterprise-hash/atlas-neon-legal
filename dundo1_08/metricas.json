@@ -1,0 +1,803 @@
+{
+ "guion": "dundo1_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d02_6",
+   "texto": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 98,
+     "expr_st": 3.03,
+     "dur_s": 6.24,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Pasan la noche allí arriba, una hora antes del amanecer, desde la roca alguien les habla."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 95,
+     "expr_st": 2.66,
+     "dur_s": 6.64,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Pasan la noche allí arriba, una hora antes del amanecer, desde la roca, alguien les habla."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 3.44,
+     "dur_s": 6.96,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 3.001,
+     "transcripcion": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.44,
+     "dur_s": 6.8,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 96,
+     "expr_st": 3.74,
+     "dur_s": 7.04,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 3.046,
+     "transcripcion": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 101,
+     "expr_st": 3.38,
+     "dur_s": 6.56,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "Pasan la noche allí arriba, una hora antes del amanecer, desde la roca, alguien les habla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Pasan",
+     "ini": 0.0,
+     "fin": 1.06,
+     "p": 0.863
+    },
+    {
+     "w": "la",
+     "ini": 1.06,
+     "fin": 1.16,
+     "p": 0.991
+    },
+    {
+     "w": "noche",
+     "ini": 1.16,
+     "fin": 1.44,
+     "p": 0.999
+    },
+    {
+     "w": "allí",
+     "ini": 1.44,
+     "fin": 1.72,
+     "p": 0.948
+    },
+    {
+     "w": "arriba.",
+     "ini": 1.72,
+     "fin": 2.08,
+     "p": 0.994
+    },
+    {
+     "w": "Una",
+     "ini": 3.04,
+     "fin": 3.32,
+     "p": 0.918
+    },
+    {
+     "w": "hora",
+     "ini": 3.32,
+     "fin": 3.54,
+     "p": 0.997
+    },
+    {
+     "w": "antes",
+     "ini": 3.54,
+     "fin": 3.86,
+     "p": 0.996
+    },
+    {
+     "w": "del",
+     "ini": 3.86,
+     "fin": 4.08,
+     "p": 0.476
+    },
+    {
+     "w": "amanecer,",
+     "ini": 4.08,
+     "fin": 4.58,
+     "p": 0.993
+    },
+    {
+     "w": "desde",
+     "ini": 5.04,
+     "fin": 5.14,
+     "p": 0.972
+    },
+    {
+     "w": "la",
+     "ini": 5.14,
+     "fin": 5.34,
+     "p": 0.961
+    },
+    {
+     "w": "roca,",
+     "ini": 5.34,
+     "fin": 5.7,
+     "p": 0.988
+    },
+    {
+     "w": "alguien",
+     "ini": 6.2,
+     "fin": 6.42,
+     "p": 0.993
+    },
+    {
+     "w": "les",
+     "ini": 6.42,
+     "fin": 6.62,
+     "p": 0.988
+    },
+    {
+     "w": "habla.",
+     "ini": 6.62,
+     "fin": 6.88,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "D02i",
+     "texto": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla.",
+     "ini": 0.0,
+     "fin": 6.88
+    }
+   ],
+   "final_db": -34.7,
+   "pico_db": -13.5
+  },
+  {
+   "id": "d06_3",
+   "texto": "Si el hueso está seco, la aguja dura menos de cinco minutos. Un hombre pasa el día fabricándolas para que otro pueda coser.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.99,
+     "dur_s": 8.0,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "Si el hueso está seco, la aguja dura menos de cinco minutos. Un hombre pasa el día fabricándolas para que otro pueda coser."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.757,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 107,
+     "expr_st": 3.83,
+     "dur_s": 8.24,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "Si el hueso está seco, la aguja dura menos de cinco minutos.  Un hombre pasa el día fabricándolas para que otro pueda cocer."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 2.44,
+     "dur_s": 8.16,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "Si el hueso está seco, la aguja dura menos de cinco minutos.  Un hombre pasa el día fabricándolas para que otro pueda coser."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.09,
+     "dur_s": 8.32,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "Si el hueso está seco, la aguja dura menos de cinco minutos.  Un hombre pasa el día fabricándolas para que otro pueda coser."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 2.81,
+     "dur_s": 8.48,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "Si el hueso está seco, la aguja dura menos de cinco minutos.  Un hombre pasa el día fabricándolas para que otro pueda coser."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.757,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.62,
+     "dur_s": 7.92,
+     "vocales_s": 5.43,
+     "atasco": false,
+     "total": 2.635,
+     "transcripcion": "Si el hueso está seco, la aguja dura menos de cinco minutos.  Un hombre pasa el día fabricándolas para que otro pueda cocer."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.911
+    },
+    {
+     "w": "el",
+     "ini": 0.78,
+     "fin": 0.88,
+     "p": 0.999
+    },
+    {
+     "w": "hueso",
+     "ini": 0.88,
+     "fin": 1.14,
+     "p": 0.992
+    },
+    {
+     "w": "está",
+     "ini": 1.14,
+     "fin": 1.32,
+     "p": 0.968
+    },
+    {
+     "w": "seco,",
+     "ini": 1.32,
+     "fin": 1.8,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 2.24,
+     "fin": 2.34,
+     "p": 0.994
+    },
+    {
+     "w": "aguja",
+     "ini": 2.34,
+     "fin": 2.66,
+     "p": 0.977
+    },
+    {
+     "w": "dura",
+     "ini": 2.66,
+     "fin": 2.9,
+     "p": 0.997
+    },
+    {
+     "w": "menos",
+     "ini": 2.9,
+     "fin": 3.16,
+     "p": 0.965
+    },
+    {
+     "w": "de",
+     "ini": 3.16,
+     "fin": 3.4,
+     "p": 0.999
+    },
+    {
+     "w": "cinco",
+     "ini": 3.4,
+     "fin": 3.62,
+     "p": 0.622
+    },
+    {
+     "w": "minutos.",
+     "ini": 3.62,
+     "fin": 4.06,
+     "p": 0.998
+    },
+    {
+     "w": "Un",
+     "ini": 5.04,
+     "fin": 5.36,
+     "p": 0.986
+    },
+    {
+     "w": "hombre",
+     "ini": 5.36,
+     "fin": 5.58,
+     "p": 0.988
+    },
+    {
+     "w": "pasa",
+     "ini": 5.58,
+     "fin": 5.88,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 5.88,
+     "fin": 6.06,
+     "p": 0.961
+    },
+    {
+     "w": "día",
+     "ini": 6.06,
+     "fin": 6.22,
+     "p": 0.998
+    },
+    {
+     "w": "fabricándolas",
+     "ini": 6.22,
+     "fin": 6.96,
+     "p": 0.934
+    },
+    {
+     "w": "para",
+     "ini": 6.96,
+     "fin": 7.22,
+     "p": 0.977
+    },
+    {
+     "w": "que",
+     "ini": 7.22,
+     "fin": 7.38,
+     "p": 0.994
+    },
+    {
+     "w": "otro",
+     "ini": 7.38,
+     "fin": 7.58,
+     "p": 0.998
+    },
+    {
+     "w": "pueda",
+     "ini": 7.58,
+     "fin": 7.88,
+     "p": 0.988
+    },
+    {
+     "w": "coser.",
+     "ini": 7.88,
+     "fin": 8.24,
+     "p": 0.761
+    }
+   ],
+   "frases": [
+    {
+     "id": "D06e",
+     "texto": "Si el hueso está seco, la aguja dura menos de cinco minutos. Un hombre pasa el día fabricándolas para que otro pueda coser.",
+     "ini": 0.0,
+     "fin": 8.24
+    }
+   ],
+   "final_db": -38.8,
+   "pico_db": -11.3
+  },
+  {
+   "id": "d10_1",
+   "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca. Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.99,
+     "dur_s": 14.24,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "No pueden volver, así que echan a andar, con zapatos hechos de piel de foca, unos 25 kilómetros  de barro y matorral, según ER, tan espeso que a ratos avanzan por encima de las copas  y se caen dentro."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.05,
+     "dur_s": 13.76,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "no pueden volver así que echan a andar con zapatos hechos de piel de foca unos 25  kilómetros de barro y matorral según her tan espeso que a ratos avanzan por  encima de las copas y se caen dentro"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.81,
+     "dur_s": 14.16,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "no pueden volver así que echan a andar con zapatos hechos de piel de foca unos  25 kilómetros de barro y matorral según her tan espeso que a ratos avanzan por  encima de las copas y se caen dentro"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 3.11,
+     "dur_s": 13.92,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "No pueden volver, así que echan a andar, con zapatos hechos de piel de foca, unos 25  kilómetros de barro y matorral, según ER, tan espeso que a ratos avanzan por encima  de las copas y se caen dentro."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.949,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.58,
+     "dur_s": 13.76,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.974,
+     "transcripcion": "No pueden volver, así que echan a andar con zapatos hechos de piel de foca, unos 25 kilómetros  de barro y matorral, según ER, tan espeso que a ratos avanzan por encima de las copas  y se caen dentro."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.949,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.05,
+     "dur_s": 13.12,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "no pueden volver así que echan a andar con zapatos hechos de piel de foca unos 25  kilómetros de barro y matorral según her tan espeso que a ratos avanzan por  encima de las copas y se caen dentro"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.636
+    },
+    {
+     "w": "pueden",
+     "ini": 0.64,
+     "fin": 0.92,
+     "p": 0.97
+    },
+    {
+     "w": "volver,",
+     "ini": 0.92,
+     "fin": 1.2,
+     "p": 0.991
+    },
+    {
+     "w": "así",
+     "ini": 1.8,
+     "fin": 2.0,
+     "p": 0.979
+    },
+    {
+     "w": "que",
+     "ini": 2.0,
+     "fin": 2.18,
+     "p": 0.997
+    },
+    {
+     "w": "echan",
+     "ini": 2.18,
+     "fin": 2.42,
+     "p": 0.867
+    },
+    {
+     "w": "a",
+     "ini": 2.42,
+     "fin": 2.58,
+     "p": 0.999
+    },
+    {
+     "w": "andar",
+     "ini": 2.58,
+     "fin": 2.82,
+     "p": 0.995
+    },
+    {
+     "w": "con",
+     "ini": 2.82,
+     "fin": 3.26,
+     "p": 0.844
+    },
+    {
+     "w": "zapatos",
+     "ini": 3.26,
+     "fin": 3.76,
+     "p": 0.987
+    },
+    {
+     "w": "hechos",
+     "ini": 3.76,
+     "fin": 4.06,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 4.06,
+     "fin": 4.24,
+     "p": 0.999
+    },
+    {
+     "w": "piel",
+     "ini": 4.24,
+     "fin": 4.5,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 4.5,
+     "fin": 4.64,
+     "p": 0.989
+    },
+    {
+     "w": "foca,",
+     "ini": 4.64,
+     "fin": 5.0,
+     "p": 0.989
+    },
+    {
+     "w": "unos",
+     "ini": 5.5,
+     "fin": 5.68,
+     "p": 0.993
+    },
+    {
+     "w": "25",
+     "ini": 5.68,
+     "fin": 6.24,
+     "p": 0.985
+    },
+    {
+     "w": "kilómetros",
+     "ini": 6.24,
+     "fin": 6.92,
+     "p": 0.935
+    },
+    {
+     "w": "de",
+     "ini": 6.92,
+     "fin": 7.1,
+     "p": 0.998
+    },
+    {
+     "w": "barro",
+     "ini": 7.1,
+     "fin": 7.4,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 7.4,
+     "fin": 7.5,
+     "p": 0.457
+    },
+    {
+     "w": "matorral,",
+     "ini": 7.5,
+     "fin": 8.0,
+     "p": 0.914
+    },
+    {
+     "w": "según",
+     "ini": 8.28,
+     "fin": 8.5,
+     "p": 0.987
+    },
+    {
+     "w": "ER,",
+     "ini": 8.5,
+     "fin": 8.76,
+     "p": 0.302
+    },
+    {
+     "w": "tan",
+     "ini": 9.46,
+     "fin": 9.6,
+     "p": 0.941
+    },
+    {
+     "w": "espeso",
+     "ini": 9.6,
+     "fin": 10.08,
+     "p": 0.969
+    },
+    {
+     "w": "que",
+     "ini": 10.08,
+     "fin": 10.22,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 10.22,
+     "fin": 10.32,
+     "p": 0.956
+    },
+    {
+     "w": "ratos",
+     "ini": 10.32,
+     "fin": 10.66,
+     "p": 0.966
+    },
+    {
+     "w": "avanzan",
+     "ini": 10.66,
+     "fin": 11.08,
+     "p": 0.992
+    },
+    {
+     "w": "por",
+     "ini": 11.08,
+     "fin": 11.24,
+     "p": 0.999
+    },
+    {
+     "w": "encima",
+     "ini": 11.24,
+     "fin": 11.52,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 11.52,
+     "fin": 11.68,
+     "p": 0.999
+    },
+    {
+     "w": "las",
+     "ini": 11.68,
+     "fin": 11.82,
+     "p": 0.996
+    },
+    {
+     "w": "copas",
+     "ini": 11.82,
+     "fin": 12.32,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 12.32,
+     "fin": 12.7,
+     "p": 0.908
+    },
+    {
+     "w": "se",
+     "ini": 12.7,
+     "fin": 12.84,
+     "p": 0.999
+    },
+    {
+     "w": "caen",
+     "ini": 12.84,
+     "fin": 13.1,
+     "p": 0.972
+    },
+    {
+     "w": "dentro.",
+     "ini": 13.1,
+     "fin": 13.38,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "D10a",
+     "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca.",
+     "ini": 0.0,
+     "fin": 5.0
+    },
+    {
+     "id": "D10b",
+     "texto": "Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+     "ini": 5.5,
+     "fin": 13.38
+    }
+   ],
+   "final_db": -74.4,
+   "pico_db": -11.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 29.39,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.983,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.47,
+ "media_f0_hz": 97.667
+}
