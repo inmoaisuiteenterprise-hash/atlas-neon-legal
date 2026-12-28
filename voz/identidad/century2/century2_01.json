@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 61500,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c03_2r",
+   "texto": "Dinamarca aún no había contestado. Y las obras ya habían empezado. El embajador lo llamó un error espantoso. Eso es lo que sabemos hoy.",
+   "voz": "Dinamarca aún no había contestado. Y las obras ya habían empezado. El embajador lo llamó un error espantoso. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c02_4r",
+   "texto": "Y donde había una zanja, hay una calle. Al final serán veintiuna, unos tres kilómetros en total. La principal es más larga que tres campos de fútbol. La llaman Camp Century. Campamento Cien. Porque al principio iba a estar a cien millas del borde del hielo. Eso es lo que sabemos hoy.",
+   "voz": "Y donde había una zanja, hay una calle. Al final serán veintiuna, unos tres kilómetros en total. La principal es más larga que tres campos de fútbol. La llaman Camp Sénchuri. Campamento Cien. Porque al principio iba a estar a cien millas del borde del hielo. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

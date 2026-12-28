@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 66000,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c09_9r",
+   "texto": "La prueba de lo contrario salió de su propia base. Y pasó décadas en un congelador. Eso es lo que sabemos hoy.",
+   "voz": "La prueba de lo contrario salió de su propia base. Y pasó décadas en un congelador. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c07_9r",
+   "texto": "Debajo de una de las fotos escribió: donde antes un hombre podía caminar erguido, ahora solo queda sitio para arrastrarse. Después cayó la nieve de más de cincuenta inviernos. Eso es lo que sabemos hoy.",
+   "voz": "Debajo de una de las fotos escribió: donde antes un hombre podía caminar erguido, ahora solo queda sitio para arrastrarse. Después cayó la nieve de más de cincuenta inviernos. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 67000,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c10_2r",
+   "texto": "¿Cuántas respuestas estarán ahora mismo en un frasco, con una etiqueta que nadie ha vuelto a leer? Eso es lo que sabemos hoy.",
+   "voz": "¿Cuántas respuestas estarán ahora mismo en un frasco, con una etiqueta que nadie ha vuelto a leer? Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c09_4r",
+   "texto": "Los frascos pasaron de un congelador a otro. De New Hampshire a Búfalo. De Búfalo a Copenhague. Y allí quedaron olvidados un cuarto de siglo. Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía: bajo el hielo. Eso es lo que sabemos hoy.",
+   "voz": "Los frascos pasaron de un congelador a otro. De Niu Jámpshir a Búfalo. De Búfalo a Copenhague. Y allí quedaron olvidados un cuarto de siglo. Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía: bajo el hielo. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

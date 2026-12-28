@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 63500,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c06_3r",
+   "texto": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque. Eso es lo que sabemos hoy.",
+   "voz": "La idea era fría y sencilla. Si el enemigo ataca primero, no puede destruir lo que no encuentra. Y si sabe que siempre recibirá respuesta, quizá no ataque. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c04_6r",
+   "texto": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres bajar con nosotros a la siguiente, suscríbete a OSCURNA. Y ahora, el periodista al que nadie pudo corregir. Eso es lo que sabemos hoy.",
+   "voz": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres bajar con nosotros a la siguiente, suscríbete a Oscurna. Y ahora, el periodista al que nadie pudo corregir. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

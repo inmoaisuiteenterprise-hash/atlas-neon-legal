@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 65000,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c09_2r",
+   "texto": "Un investigador danés, Willi Dansgaard, consiguió muestras de aquel cilindro. En él leyó el clima de más de cien mil años, capa a capa, como los anillos de un árbol. La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima. Eso es lo que sabemos hoy.",
+   "voz": "Un investigador danés, Víli Dánsgor, consiguió muestras de aquel cilindro. En él leyó el clima de más de cien mil años, capa a capa, como los anillos de un árbol. La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c07_2r",
+   "texto": "El reactor, las tuberías, las habitaciones templadas, doscientas personas respirando. En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto. De media, el techo se acercaba unos setenta y cinco centímetros al año. Eso es lo que sabemos hoy.",
+   "voz": "El reactor, las tuberías, las habitaciones templadas, doscientas personas respirando. En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto. De media, el techo se acercaba unos setenta y cinco centímetros al año. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

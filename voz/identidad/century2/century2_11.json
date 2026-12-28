@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 66500,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c10_1r",
+   "texto": "Volvamos al párrafo. Lo quitaron porque invitaba a preguntarse qué podía haber debajo de aquella nieve. Tenían razón en una cosa: lo importante estaba debajo. Solo que mucho más abajo de lo que nadie miraba. Eso es lo que sabemos hoy.",
+   "voz": "Volvamos al párrafo. Lo quitaron porque invitaba a preguntarse qué podía haber debajo de aquella nieve. Tenían razón en una cosa: lo importante estaba debajo. Solo que mucho más abajo de lo que nadie miraba. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c09_3r",
+   "texto": "Pero la perforadora no se paró en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa. Tierra congelada. A casi nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal. Eso es lo que sabemos hoy.",
+   "voz": "Pero la perforadora no se paró en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa. Tierra congelada. A casi nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

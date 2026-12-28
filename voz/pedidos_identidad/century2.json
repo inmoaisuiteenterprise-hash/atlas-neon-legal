@@ -1,0 +1,21 @@
+{
+ "trabajo": "century2",
+ "guiones": [
+  "century2_00",
+  "century2_01",
+  "century2_02",
+  "century2_03",
+  "century2_04",
+  "century2_05",
+  "century2_06",
+  "century2_07",
+  "century2_08",
+  "century2_09",
+  "century2_10",
+  "century2_11",
+  "century2_12"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}
