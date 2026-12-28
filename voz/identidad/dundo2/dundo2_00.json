@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 91000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d01_2x",
+   "texto": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona.",
+   "voz": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D01d",
+     "texto": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona."
+    }
+   ]
+  },
+  {
+   "id": "d06_4x",
+   "texto": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a OSCURNA. Ahora hay que saber si esto flota.",
+   "voz": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a Oscurna. Ahora hay que saber si esto flota.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D06f",
+     "texto": "Las historias que contamos aquí también se cosen así, puntada a puntada. Si quieres ver la próxima, suscríbete a OSCURNA. Ahora hay que saber si esto flota."
+    }
+   ]
+  }
+ ]
+}

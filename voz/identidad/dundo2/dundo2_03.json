@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 92500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d10_1x",
+   "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca. Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+   "voz": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca. Unos veinticinco kilómetros de barro y matorral, según Er. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D10a",
+     "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca."
+    },
+    {
+     "id": "D10b",
+     "texto": "Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro."
+    }
+   ]
+  },
+  {
+   "id": "d12_2x",
+   "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio. Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+   "voz": "Los quince corren al muelle que ellos mismos han construido. Han pasado doscientos cincuenta y cuatro días desde el naufragio. Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D12c",
+     "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio."
+    },
+    {
+     "id": "D12d",
+     "texto": "Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos."
+    }
+   ]
+  }
+ ]
+}
