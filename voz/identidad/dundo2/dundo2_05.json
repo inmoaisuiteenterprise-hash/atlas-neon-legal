@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 93500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d13_3x",
+   "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+   "voz": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D13f",
+     "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    }
+   ]
+  },
+  {
+   "id": "d08_3x",
+   "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+   "voz": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D08h",
+     "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo."
+    }
+   ]
+  }
+ ]
+}

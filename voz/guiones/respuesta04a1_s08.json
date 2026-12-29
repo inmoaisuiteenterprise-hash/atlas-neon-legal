@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Con antenas como las nuestras, las fugas de nuestra telefonía móvil apenas se distinguirían a unos cuatro años luz.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Los haces de radar apuntados a otros planetas, breves y estrechos, llegarían mucho más lejos: hasta unos doce mil años luz.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pero hay otra forma de que nos vean. Sin escuchar nada.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Cuando un planeta pasa por delante de su estrella, la luz de esa estrella baja un poco. Así hemos descubierto miles de mundos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En dos mil veintiuno, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol?",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Encontraron mil setecientas quince estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Desde allí, alguien con telescopios algo mejores que los nuestros podría analizar el aire de la Tierra a través de esa luz.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

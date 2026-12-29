@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "August, nineteen thirty. An icy island in the middle of the Arctic, so remote that almost no one ever sets foot on it.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A Norwegian sealing ship edges toward the shore, and a few men go ashore.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In the snow, they see something that shouldn't be there.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The bow of a boat. Half buried in the ice.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Inside is a boat hook with an engraving: “Ahn-dray's Polar Expedition.”",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A few yards away, they find two men. They had been dead for thirty-three years.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Weeks later, on the same island, something even more unsettling turns up. A tin box. Rolls of film. Never developed.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "When they were developed, the world finally saw what had happened up there: the last months of three men who had vanished into the sky.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "What those photos show, we know. What they don't show… is still a mystery.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "This is Obscurna.",
+   "pausa": 0.6
+  }
+ ]
+}

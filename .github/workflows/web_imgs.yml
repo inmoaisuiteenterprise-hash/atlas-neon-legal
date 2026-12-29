@@ -1,0 +1,57 @@
+# Fotos de páginas web concretas (para uso legítimo documental, decidido por el titular del canal): descarga, reduce a ≤1600 px y hace hojas de contacto. Rama temporal.
+# webimg/pedido.json: {"rama": "...", "paginas": ["https://..."], "max": 120}
+name: "Web · fotos de página"
+on:
+  push:
+    branches: [main]
+    paths: ["webimg/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p /tmp/o/img && cd /tmp/o
+          python3 - <<'PY'
+          import json, os, re, urllib.request, urllib.parse, time, io, html
+          from PIL import Image, ImageDraw
+          Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/webimg/pedido.json")); UA = {"User-Agent": "Mozilla/5.0 (documentary research)"}
+          def get(u):
+              for k in range(5):
+                  try: return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90).read()
+                  except Exception as e: print("reintento", k, u[:90], str(e)[:60], flush=True); time.sleep(8 * (k + 1))
+          out, vistos = [], set()
+          for pg in Q["paginas"]:
+              h = get(pg)
+              if not h: continue
+              h = h.decode("utf-8", "ignore"); slug = pg.rstrip("/").split("/")[-1]
+              for m in re.finditer(r'<img[^>]+>', h):
+                  tag = m.group(0); src = re.search(r'(?:data-src|src)="([^"]+)"', tag)
+                  if not src: continue
+                  u = urllib.parse.urljoin(pg, html.unescape(src.group(1)))
+                  if not re.search(r"\.(jpe?g|png)(\?|$)", u, re.I) or u in vistos: continue
+                  vistos.add(u); alt = re.search(r'(?:alt|title)="([^"]*)"', tag)
+                  # enlace a la versión grande si la miniatura está dentro de <a href=...jpg>
+                  pre = h[max(0, m.start() - 400):m.start()]; big = re.findall(r'<a[^>]+href="([^"]+\.(?:jpe?g|png))"', pre, re.I)
+                  if big: u = urllib.parse.urljoin(pg, html.unescape(big[-1]))
+                  d = get(u); time.sleep(1)
+                  if not d: continue
+                  try: im = Image.open(io.BytesIO(d)).convert("RGB")
+                  except Exception: continue
+                  if min(im.size) < 300: continue
+                  im.thumbnail((1600, 1600)); n = f"{slug}_{len([o for o in out if o['pagina'] == pg]):03d}.jpg"; im.save("img/" + n, quality=90)
+                  out.append(dict(archivo=n, url=u, pagina=pg, alt=html.unescape(alt.group(1)) if alt else "", w=im.width, h=im.height)); print(n, out[-1]["alt"][:80], flush=True)
+                  if len([o for o in out if o["pagina"] == pg]) >= Q.get("max", 120): break
+          json.dump(out, open("lista.json", "w"), ensure_ascii=False, indent=1)
+          for k in range(0, len(out), 30):   # hojas de contacto numeradas
+              H = Image.new("RGB", (6 * 320, 5 * 240), (20, 20, 20)); d = ImageDraw.Draw(H)
+              for j, o in enumerate(out[k:k + 30]):
+                  im = Image.open("img/" + o["archivo"]); im.thumbnail((310, 200)); H.paste(im, ((j % 6) * 320 + 5, (j // 6) * 240 + 5)); d.text(((j % 6) * 320 + 6, (j // 6) * 240 + 210), o["archivo"], fill=(255, 220, 0))
+              H.save(f"hoja_{k // 30:02d}.jpg", quality=85)
+          PY
+          git init -q -b "$(python3 -c "import json;print(json.load(open('$GITHUB_WORKSPACE/webimg/pedido.json'))['rama'])")" && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "fotos de página"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" HEAD

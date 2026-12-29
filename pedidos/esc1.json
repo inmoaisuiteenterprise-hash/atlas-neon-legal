@@ -1,0 +1,141 @@
+{
+"nombre": "esc1",
+"trabajos": [
+{
+"id": "entreabre",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=entreabre python3 escenas.py",
+"saca": [
+"/tmp/m/m3/entreabre_*",
+"/tmp/m/m3u/entreabre.npy"
+]
+},
+{
+"id": "cinco",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=cinco python3 escenas.py",
+"saca": [
+"/tmp/m/m3/cinco_*",
+"/tmp/m/m3u/cinco.npy"
+]
+},
+{
+"id": "puertas",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=puertas python3 escenas.py",
+"saca": [
+"/tmp/m/m3/puertas_*",
+"/tmp/m/m3u/puertas.npy"
+]
+},
+{
+"id": "estante",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=estante python3 escenas.py",
+"saca": [
+"/tmp/m/m3/estante_*",
+"/tmp/m/m3u/estante.npy"
+]
+},
+{
+"id": "claustro",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=claustro python3 escenas.py",
+"saca": [
+"/tmp/m/m3/claustro_*",
+"/tmp/m/m3u/claustro.npy"
+]
+},
+{
+"id": "sobre2",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=sobre2 python3 escenas.py",
+"saca": [
+"/tmp/m/m3/sobre2_*",
+"/tmp/m/m3u/sobre2.npy"
+]
+},
+{
+"id": "plumas",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=plumas python3 escenas.py",
+"saca": [
+"/tmp/m/m3/plumas_*",
+"/tmp/m/m3u/plumas.npy"
+]
+},
+{
+"id": "lupa",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=lupa python3 escenas.py",
+"saca": [
+"/tmp/m/m3/lupa_*",
+"/tmp/m/m3u/lupa.npy"
+]
+},
+{
+"id": "cajon",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=cajon python3 escenas.py",
+"saca": [
+"/tmp/m/m3/cajon_*",
+"/tmp/m/m3u/cajon.npy"
+]
+},
+{
+"id": "abierto",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=abierto python3 escenas.py",
+"saca": [
+"/tmp/m/m3/abierto_*",
+"/tmp/m/m3u/abierto.npy"
+]
+},
+{
+"id": "dados",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=dados python3 escenas.py",
+"saca": [
+"/tmp/m/m3/dados_*",
+"/tmp/m/m3u/dados.npy"
+]
+},
+{
+"id": "rejilla",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=rejilla python3 escenas.py",
+"saca": [
+"/tmp/m/m3/rejilla_*",
+"/tmp/m/m3u/rejilla.npy"
+]
+},
+{
+"id": "monedas",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=monedas python3 escenas.py",
+"saca": [
+"/tmp/m/m3/monedas_*",
+"/tmp/m/m3u/monedas.npy"
+]
+},
+{
+"id": "aguja",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=aguja python3 escenas.py",
+"saca": [
+"/tmp/m/m3/aguja_*",
+"/tmp/m/m3u/aguja.npy"
+]
+},
+{
+"id": "cartan",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=cartan python3 escenas.py",
+"saca": [
+"/tmp/m/m3/cartan_*",
+"/tmp/m/m3u/cartan.npy"
+]
+},
+{
+"id": "vitrina",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=vitrina python3 escenas.py",
+"saca": [
+"/tmp/m/m3/vitrina_*",
+"/tmp/m/m3u/vitrina.npy"
+]
+},
+{
+"id": "objetos",
+"cmd": "cd /mnt/project-files/voynich/codigo/motor && SPP=72 VAR=objetos python3 escenas.py",
+"saca": [
+"/tmp/m/m3/objetos_*",
+"/tmp/m/m3u/objetos.npy"
+]
+}
+]
+}

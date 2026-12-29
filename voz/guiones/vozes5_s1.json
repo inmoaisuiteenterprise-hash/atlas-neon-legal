@@ -1,0 +1,24 @@
+{
+ "modo": "diseno",
+ "instruct": "Hombre de España, unos cuarenta años, castellano peninsular sin acento regional, timbre de barítono cálido. Suena a una persona real narrando su propio documental, no a una lectura: habla con naturalidad, como si lo contara de memoria a alguien que le escucha con atención. Tono ligeramente grave y con profundidad, sin forzarlo. Transmite intriga con sutileza, nunca teatral ni de tráiler. Pausas naturales y cambios de entonación propios de la conversación; varía un poco el ritmo. Voz cálida, limpia y agradable de escuchar durante treinta minutos.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Están las mochilas. La comida. Las botas…",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una experta forense del laboratorio de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+   "pausa": 0.7
+  }
+ ]
+}

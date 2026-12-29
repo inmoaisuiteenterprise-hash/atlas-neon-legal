@@ -1,0 +1,49 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Octubre de mil novecientos sesenta y nueve. Un hombre llama en directo a un programa matinal de televisión, el de Jim Dunbar, y dice ser el Zodiaco.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pide hablar con el abogado más famoso de San Francisco, Melvin Belli. Se hace llamar «Sam». Dice que tiene dolores de cabeza. Que no quiere ir a la cámara de gas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Belli acude a una cita en Daly City. Nadie aparece.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Más tarde se supo que aquella llamada la había hecho un paciente de un hospital psiquiátrico.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pero el verdadero Zodiaco estaba mirando.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "El ocho de noviembre de mil novecientos sesenta y nueve, el Chronicle recibe una tarjeta con un nuevo cifrado: trescientos cuarenta símbolos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Esta vez, los Harden no pudieron. Ni la Marina, ni el FBI, ni los criptógrafos aficionados que lo intentaron durante décadas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Algunos llegaron a pensar que no significaba nada. Que era una burla.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "En Navidad, el Zodiaco escribe al propio Belli. Le manda otro trozo de la camisa de Paul Stine… y le pide ayuda. Dice que no puede controlarse, que teme volver a matar.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Nunca hubo una segunda carta para Belli.",
+   "pausa": 1.0
+  }
+ ]
+}

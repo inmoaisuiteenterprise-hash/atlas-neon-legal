@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "C10_C10",
+   "texto": "It's fiction. There's no evidence the universe works like that. The trouble is, the only sure way to find out is to make a noise.",
+   "voz": "It's fiction. There's no evidence the universe works like that. The trouble is, the only sure way to find out is to make a noise.",
+   "pausa": 0.75,
+   "lineas": [
+    "C10"
+   ],
+   "frases": [
+    {
+     "id": "C10",
+     "texto": "It's fiction. There's no evidence the universe works like that. The trouble is, the only sure way to find out is to make a noise."
+    }
+   ]
+  },
+  {
+   "id": "C11_C12",
+   "texto": "And we keep making it. In October 2017, from the far north of Norway, another group sent a message to a star just twelve light years away. It's still travelling. It gets there around 2030. And if anyone answers straight away, we'll know in about 2042.",
+   "voz": "And we keep making it. In October 2017, from the far north of Norway, another group sent a message to a star just twelve light years away. It's still travelling. It gets there around 2030. And if anyone answers straight away, we'll know in about 2042.",
+   "pausa": 0.75,
+   "lineas": [
+    "C11",
+    "C12"
+   ],
+   "frases": [
+    {
+     "id": "C11",
+     "texto": "And we keep making it. In October 2017, from the far north of Norway, another group sent a message to a star just twelve light years away."
+    },
+    {
+     "id": "C12",
+     "texto": "It's still travelling. It gets there around 2030. And if anyone answers straight away, we'll know in about 2042."
+    }
+   ]
+  }
+ ]
+}

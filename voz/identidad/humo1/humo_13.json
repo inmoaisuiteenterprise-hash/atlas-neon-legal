@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 10200,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h13_1",
+   "texto": "En 1866 naufraga allí otro barco, el General Grant. Sus supervivientes pasan año y medio en las islas. Algunos se instalan un tiempo en la casa de Musgrave. Contarán que unos perros se acercaron a su cabaña. Uno era un bulldog.",
+   "voz": "En mil ochocientos sesenta y seis naufraga allí otro barco, el Yéneral Grant. Sus supervivientes pasan año y medio en las islas. Algunos se instalan un tiempo en la casa de Másgreiv. Contarán que unos perros se acercaron a su cabaña. Uno era un bulldog.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H13a",
+     "texto": "En 1866 naufraga allí otro barco, el General Grant. Sus supervivientes pasan año y medio en las islas. Algunos se instalan un tiempo en la casa de Musgrave."
+    },
+    {
+     "id": "H13b",
+     "texto": "Contarán que unos perros se acercaron a su cabaña. Uno era un bulldog."
+    }
+   ]
+  },
+  {
+   "id": "h13_2",
+   "texto": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón. Minerva. Cuatro hombres, un oficial. Leith. 10 de mayo de 1864. 25 de marzo de 1865.",
+   "voz": "Y en mil ochocientos sesenta y siete, en una punta del norte, encuentran una tabla escrita con carbón. Minerva. Cuatro hombres, un oficial. Liiz. diez de mayo de mil ochocientos sesenta y cuatro. veinticinco de marzo de mil ochocientos sesenta y cinco.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H13c",
+     "texto": "Y en 1867, en una punta del norte, encuentran una tabla escrita con carbón."
+    },
+    {
+     "id": "H13d",
+     "texto": "Minerva. Cuatro hombres, un oficial. Leith. 10 de mayo de 1864. 25 de marzo de 1865."
+    }
+   ]
+  },
+  {
+   "id": "h13_3",
+   "texto": "Leith es un puerto de Escocia. Y el 10 de mayo de 1864 es la misma noche en que se perdió el Invercauld. ¿Dos barcos la misma noche, en la misma isla? ¿O alguien del Invercauld dejando un mensaje que no sabemos leer?",
+   "voz": "Liiz es un puerto de Escocia. Y el diez de mayo de mil ochocientos sesenta y cuatro es la misma noche en que se perdió el Ínvercold. ¿Dos barcos la misma noche, en la misma isla? ¿O alguien del Ínvercold dejando un mensaje que no sabemos leer?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H13e",
+     "texto": "Leith es un puerto de Escocia. Y el 10 de mayo de 1864 es la misma noche en que se perdió el Invercauld."
+    },
+    {
+     "id": "H13f",
+     "texto": "¿Dos barcos la misma noche, en la misma isla? ¿O alguien del Invercauld dejando un mensaje que no sabemos leer?"
+    }
+   ]
+  },
+  {
+   "id": "h13_4",
+   "texto": "No hemos encontrado ningún registro que lo aclare. Y la última fecha también es anterior al humo. Cinco meses.",
+   "voz": "No hemos encontrado ningún registro que lo aclare. Y la última fecha también es anterior al humo. Cinco meses.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H13g",
+     "texto": "No hemos encontrado ningún registro que lo aclare. Y la última fecha también es anterior al humo. Cinco meses."
+    }
+   ]
+  }
+ ]
+}

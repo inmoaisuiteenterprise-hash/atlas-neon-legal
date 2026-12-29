@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 14000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "J01_J02",
+   "texto": "So let's go back to that night in 2019, and change one thing. This time, it's real. What comes next is imagined. But almost every step of it has already happened once.",
+   "voz": "So let's go back to that night in 2019, and change one thing. This time, it's real. What comes next is imagined. But almost every step of it has already happened once.",
+   "pausa": 0.75,
+   "lineas": [
+    "J01",
+    "J02"
+   ],
+   "frases": [
+    {
+     "id": "J01",
+     "texto": "So let's go back to that night in 2019, and change one thing. This time, it's real."
+    },
+    {
+     "id": "J02",
+     "texto": "What comes next is imagined. But almost every step of it has already happened once."
+    }
+   ]
+  },
+  {
+   "id": "J03_J04",
+   "texto": "The first days, nobody believes it. They look for the satellite, the loose cable, the microwave. And somebody in the room asks who you tell first. Just like Cambridge. The first weeks, it leaks. Just like 2020.",
+   "voz": "The first days, nobody believes it. They look for the satellite, the loose cable, the microwave. And somebody in the room asks who you tell first. Just like Cambridge. The first weeks, it leaks. Just like 2020.",
+   "pausa": 0.75,
+   "lineas": [
+    "J03",
+    "J04"
+   ],
+   "frases": [
+    {
+     "id": "J03",
+     "texto": "The first days, nobody believes it. They look for the satellite, the loose cable, the microwave. And somebody in the room asks who you tell first. Just like Cambridge."
+    },
+    {
+     "id": "J04",
+     "texto": "The first weeks, it leaks. Just like 2020."
+    }
+   ]
+  }
+ ]
+}

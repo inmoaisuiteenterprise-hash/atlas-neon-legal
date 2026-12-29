@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Nadie tiene esa legitimidad. Todavía.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y aunque llegáramos a un acuerdo, una respuesta no vendría con instrucciones.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "No sabríamos quién la envió.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Ni cuándo: podría haber salido hace siglos.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Ni si quien la envió sigue existiendo.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Ni siquiera si iba dirigida a nosotros. Podría ser una conversación ajena… o un faro que alguien dejó encendido.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y quizá no sabríamos leerla. En Creta hay una escritura, el lineal A, que seguimos sin descifrar. Y la escribieron personas como nosotros.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "Queda una condición que nadie puede negociar: nada viaja más rápido que la luz.",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

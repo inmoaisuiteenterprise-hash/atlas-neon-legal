@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "They were alive. They had food, rifles, sledges and the boat.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They spent several days by the balloon, getting ready for the march. They loaded the sledges with more than two hundred kilos each.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And the sledges kept breaking. They had to leave food and gear behind, until they were down to about one hundred thirty kilos per sledge.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On July twenty-second they started walking. Their goal was Franz Josef Land, an archipelago to the southeast.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And this is where the cruelest part of the story begins.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Today we know there was another option. The Shoo-oyana islands, north of Svalbard, were much closer.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A study published in twenty twenty-four in the journal Polar Record looks at why Ahn-dray chose the long way: his idea of how the ice drifted turned out to be wrong.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They walked southeast, day after day, hauling the sledges between blocks of ice, channels of open water and pressure ridges.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But the ice they were walking on was moving too. And it was moving the other way.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They walked for hours. And when they worked out their position, they found they were farther away than when they started.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On August fourth they accepted it and changed course: toward Shoo-oyana, a group of islands north of Svalbard.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But the drift carried them off again.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "For food, they hunted seals, walruses and polar bears.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And despite everything, there are moments in Ahn-dray's diary that are almost happy. One day in August he wrote a single word: “Paradise!”",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Strindberg, on the other hand, was writing for someone else. Many of his notes are messages to Anna. Letters she could only read if he came home.",
+   "pausa": 0.6
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Following that direction, a kilometre and a half from the tent, at the edge of the forest, stands a large Siberian pine.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In Russian reports it's simply called the cedar.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "At the foot of the tree are the remains of a small fire.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And two bodies: Yuri Doroshenko and Yuri Krivonishchenko.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They're wearing very little.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Almost only their underwear.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Branches on the pine are broken up to about five metres high.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "As if someone had climbed it to get firewood… or to look back toward the tent.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Between the tree and the tent, the next ones are found.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Igor Dyatlov, about three hundred metres away.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Zinaida Kolmogorova, about six hundred and thirty.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And on March the fifth, under the snow, Rustem Slobodin, about four hundred and eighty.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "All three lie on the line between the forest and the tent.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The way they were lying made investigators believe they had been trying to get back.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Four are still missing.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "For weeks, searchers probe snow that in places is several metres deep.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "And in the meantime, the prosecutors start asking questions.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

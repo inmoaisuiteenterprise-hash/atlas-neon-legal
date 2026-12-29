@@ -1,0 +1,61 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Cuatro semanas después llegan las tres cartas del principio, y con ellas un criptograma de cuatrocientos ocho símbolos repartido en tres trozos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El jefe de la policía de Vallejo, Jack Stiltz, responde en público: no está convencido de que el autor de la carta sea el asesino. Le pide más datos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Mientras tanto, el cifrado se convierte en un desafío. Lo estudian la Marina, el FBI y cientos de aficionados.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Quien lo resuelve, en menos de una semana, es un matrimonio de Salinas: Donald Harden, profesor de instituto, y su mujer, Bettye. Ninguno de los dos es criptógrafo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Bettye tiene una intuición. Alguien tan desesperado por llamar la atención empezaría hablando de sí mismo, con la palabra «yo». Y en algún momento usaría la palabra «matar».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Buscan esas palabras entre los símbolos. Encajan.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Descubren además el truco: el autor usaba varios símbolos distintos para cada letra frecuente, para que nadie pudiera descifrarlo contando repeticiones.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El texto, lleno de faltas, decía que para él aquello era un juego. Que el hombre es el animal más peligroso de todos. Y que, cuando muriera, todas sus víctimas le servirían como esclavos en el más allá.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Pero el nombre que había prometido no estaba. Las últimas dieciocho letras no formaban ninguna palabra.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El cuatro de agosto, el Examiner recibe otra carta. Es la respuesta al jefe Stiltz: tres páginas con más detalles que solo el autor podía conocer.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Empieza así: «Querido editor, aquí habla el Zodiaco».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Es la primera vez que usa ese nombre. Y firma con el símbolo que se convertirá en su marca: un círculo atravesado por una cruz, como el punto de mira de un arma.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Desde ese momento, el caso tenía nombre. Y en septiembre, el hombre que lo firmaba iba a hacer algo que nadie esperaba: dejarse ver.",
+   "pausa": 1.0
+  }
+ ]
+}

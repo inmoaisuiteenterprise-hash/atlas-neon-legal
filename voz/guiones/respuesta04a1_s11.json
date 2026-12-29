@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Rodeó la columna con tinta roja y escribió una sola palabra.",
+   "pausa": 1.1
+  },
+  {
+   "texto": "Había algo más inquietante: la frecuencia.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Estaba muy cerca de mil cuatrocientos veinte megahercios, la línea del hidrógeno.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Es la frecuencia a la que emite el elemento más abundante del universo. En mil novecientos cincuenta y nueve, dos físicos propusieron que una civilización que quisiera ser oída podría elegirla.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía en una franja tan fina.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y entonces, el detalle que no encaja.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Big Ir miraba el cielo con dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos, con unos minutos de diferencia.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Apareció en uno solo.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

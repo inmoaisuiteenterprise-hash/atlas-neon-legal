@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 91500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d01_2y",
+   "texto": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.",
+   "voz": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D01e",
+     "texto": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela."
+    }
+   ]
+  },
+  {
+   "id": "d06_4y",
+   "texto": "Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+   "voz": "Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D06g",
+     "texto": "Flota. Pero le entra agua todo el tiempo, y el borde queda a solo unos centímetros del mar."
+    }
+   ]
+  }
+ ]
+}

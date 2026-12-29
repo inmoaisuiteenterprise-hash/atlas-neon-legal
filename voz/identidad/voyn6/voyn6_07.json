@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 214500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "z02_3",
+   "texto": "Y de pronto, algo que sí reconoces. Un castillo. Un toro. Dos peces. Un cazador con una ballesta. El libro te deja creer que lo entiendes.",
+   "voz": "Y de pronto, algo que sí reconoces. Un castillo. Un toro. Dos peces. Un cazador con una ballesta. El libro te deja creer que lo entiendes.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02d",
+     "texto": "Y de pronto, algo que sí reconoces. Un castillo. Un toro. Dos peces. Un cazador con una ballesta. El libro te deja creer que lo entiendes."
+    }
+   ]
+  },
+  {
+   "id": "z09_4",
+   "texto": "Davis y otro investigador creen que alguien lo cosió mal, quizá en el mismo siglo en que se escribió. No todos los especialistas lo aceptan. Pero si tienen razón, quien lo cosió ya no sabía leerlo.",
+   "voz": "Déivis y otro investigador creen que alguien lo cosió mal, quizá en el mismo siglo en que se escribió. No todos los especialistas lo aceptan. Pero si tienen razón, quien lo cosió ya no sabía leerlo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V09e",
+     "texto": "Davis y otro investigador creen que alguien lo cosió mal, quizá en el mismo siglo en que se escribió. No todos los especialistas lo aceptan. Pero si tienen razón, quien lo cosió ya no sabía leerlo."
+    }
+   ]
+  }
+ ]
+}

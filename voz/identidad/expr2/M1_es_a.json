@@ -1,0 +1,40 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "bloques": [
+  {
+   "id": "f01",
+   "texto": "Pero hay una posibilidad todavía más incómoda. Que alguien ya nos haya oído… y haya decidido no contestar. No hay ninguna prueba de que haya ocurrido. Pero, con lo que sabemos hoy, tampoco se puede descartar.",
+   "voz": "Pero hay una posibilidad todavía más incómoda. Que alguien ya nos haya oído… y haya decidido no contestar. No hay ninguna prueba de que haya ocurrido. Pero, con lo que sabemos hoy, tampoco se puede descartar.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f02",
+   "texto": "En 2021, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol? Encontraron 1.715 estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años. Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "voz": "En dos mil veintiuno, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol? Encontraron mil setecientas quince estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años. Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f03",
+   "texto": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía en una franja tan fina. Y entonces, el detalle que no encaja. Big Ear miraba el cielo con dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos, con unos minutos de diferencia. Apareció en uno solo.",
+   "voz": "Además, ocupaba un único canal estrecho. La naturaleza rara vez concentra tanta energía en una franja tan fina. Y entonces, el detalle que no encaja. Big Íar miraba el cielo con dos receptores, uno detrás de otro. Una fuente fija tendría que haber aparecido en los dos, con unos minutos de diferencia. Apareció en uno solo.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f04",
+   "texto": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo? Se ha propuesto de todo. Que la vida inteligente sea muy rara. Que las civilizaciones duren poco. Que usen señales que no sabemos buscar.",
+   "voz": "Si la galaxia es tan antigua y tan grande, ¿dónde está todo el mundo? Se ha propuesto de todo. Que la vida inteligente sea muy rara. Que las civilizaciones duren poco. Que usen señales que no sabemos buscar.",
+   "pausa": 1.0
+  },
+  {
+   "id": "f05",
+   "texto": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico, ni si lo seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese bosque, lo más seguro es callar. Y quien se deja ver, corre peligro.",
+   "voz": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico, ni si lo seguirá siendo cuando llegue su respuesta. La conclusión de la novela es fría. En ese bosque, lo más seguro es callar. Y quien se deja ver, corre peligro.",
+   "pausa": 1.0
+  }
+ ],
+ "ref": "refs/ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "tomas": 3,
+ "semilla": 5000
+}

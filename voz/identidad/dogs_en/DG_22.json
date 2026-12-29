@@ -1,0 +1,33 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 25400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W14c",
+   "texto": "It began with a few marks in the mud. Five men looked at them, and understood that somebody had been there before them. And because they told the world, the next ones to be lost there were found.",
+   "voz": "It began with a few marks in the mud. Five men looked at them, and understood that somebody had been there before them. And because they told the world, the next ones to be lost there were found.",
+   "pausa": 0.75,
+   "lineas": [
+    "W14c"
+   ],
+   "frases": [
+    {
+     "id": "W14c",
+     "texto": "It began with a few marks in the mud. Five men looked at them, and understood that somebody had been there before them. And because they told the world, the next ones to be lost there were found."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+# B-roll real (vídeo en movimiento) con licencia libre verificable: Wikimedia Commons (PD/CC0/CC BY/CC BY-SA), NASA (dominio público), Internet Archive (Prelinger, PD).
+# fase «catalogo»: candidatos por tema con hoja de contacto; fase «cortes»: corta los planos elegidos y extrae fotogramas JPG para el render.
+name: "B-roll"
+on:
+  push:
+    branches: [main]
+    paths: ["broll/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          mkdir -p /tmp/r && cd /tmp/r
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request, urllib.parse
+          Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/broll/pedido.json")); UA = {"User-Agent": "AtlasNeonBot/1.0 (github.com/inmoaisuiteenterprise-hash)"}
+          def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=180).read()
+          def js(u): return json.loads(get(u))
+          OKL = re.compile(r"(public domain|cc0|cc[- ]by(-sa)?[- ]?[0-9.]*$|cc[- ]by(-sa)? [0-9.]+|pd-|^pd$)", re.I)
+          def commons(q, n=8):
+              u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:video", "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mediatype", "iiextmetadatafilter": "LicenseShortName|Artist|UsageTerms"})
+              out = []
+              for p in (js(u).get("query", {}).get("pages", {}) or {}).values():
+                  ii = (p.get("imageinfo") or [{}])[0]; lic = ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+                  if not OKL.search(lic) or "nc" in lic.lower() or "nd" in lic.lower(): continue
+                  art = re.sub("<[^>]+>", "", ((ii.get("extmetadata") or {}).get("Artist") or {}).get("value", ""))[:120]
+                  out.append(dict(src="commons", t=p["title"], url=ii.get("url"), lic=lic, autor=art, pag="https://commons.wikimedia.org/wiki/" + urllib.parse.quote(p["title"])))
+              return out
+          def nasa(q, n=5):
+              out = []
+              for it in js("https://images-api.nasa.gov/search?" + urllib.parse.urlencode({"q": q, "media_type": "video"}))["collection"]["items"][:n]:
+                  d = it["data"][0]; nid = d["nasa_id"]
+                  try: fs = js(it["href"])
+                  except Exception: continue
+                  mp4 = [f for f in fs if f.endswith(".mp4") and ("~medium" in f or "~small" in f or "~orig" in f)]
+                  mp4.sort(key=lambda f: (0 if "~medium" in f else 1 if "~small" in f else 2))
+                  if mp4: out.append(dict(src="nasa", t=d.get("title"), url=mp4[0].replace("http://", "https://"), lic="NASA (public domain)", autor=d.get("center", "NASA"), pag=f"https://images.nasa.gov/details/{urllib.parse.quote(nid)}"))
+              return out
+          def ia(q, n=4):
+              if re.fullmatch(r"[A-Za-z0-9_]+", q) and not " " in q: ids = [q]
+              else: ids = [d["identifier"] for d in js("https://archive.org/advancedsearch.php?" + urllib.parse.urlencode({"q": f"collection:prelinger AND ({q}) AND licenseurl:*publicdomain*", "fl[]": "identifier", "rows": n, "output": "json"}))["response"]["docs"]]
+              out = []
+              for i in ids:
+                  m = js(f"https://archive.org/metadata/{i}"); fs = sorted([f for f in m.get("files", []) if f["name"].lower().endswith(".mp4")], key=lambda f: -int(f.get("size", 0)) if int(f.get("size", 0)) < 2e9 else 0)
+                  if fs: out.append(dict(src="ia", t=m["metadata"].get("title"), url=f"https://archive.org/download/{i}/{urllib.parse.quote(fs[0]['name'])}", lic="Public Domain (Prelinger Archives)", autor="Prelinger Archives / Internet Archive", pag=f"https://archive.org/details/{i}"))
+              return out
+          def pexels(q, n=6):
+              k = os.environ.get("PEXELS_API_KEY"); out = []
+              if not k: return out
+              r = json.loads(urllib.request.urlopen(urllib.request.Request("https://api.pexels.com/videos/search?" + urllib.parse.urlencode({"query": q, "per_page": n, "size": "medium"}), headers={"Authorization": k, **UA}), timeout=60).read())
+              for v in r.get("videos", []):
+                  fs = sorted([f for f in v["video_files"] if (f.get("height") or 0) >= 1080 and f.get("file_type") == "video/mp4"], key=lambda f: f["height"])
+                  if fs: out.append(dict(src="pexels", t=v["url"].rstrip("/").split("/")[-1], url=fs[0]["link"], lic="Pexels License (free use)", autor=v["user"]["name"], pag=v["url"]))
+              return out
+          def pixabay(q, n=6):
+              k = os.environ.get("PIXABAY_API_KEY"); out = []
+              if not k: return out
+              r = js("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": k, "q": q, "per_page": max(3, n)}))
+              for v in r.get("hits", []):
+                  f = v["videos"].get("large") or v["videos"].get("medium")
+                  if f and f.get("url") and (f.get("height") or 0) >= 1080: out.append(dict(src="pixabay", t=v["tags"], url=f["url"], lic="Pixabay Content License", autor=v["user"], pag=v["pageURL"]))
+              return out
+          if Q["fase"] == "catalogo":
+              cat = {}; os.makedirs("hojas", exist_ok=True)
+              for tema, fuentes in Q["temas"].items():
+                  cands = []
+                  for f, q in fuentes.items():
+                      try: cands += {"commons": commons, "nasa": nasa, "ia": ia, "pexels": pexels, "pixabay": pixabay}[f](q)
+                      except Exception as e: print("fallo", tema, f, e)
+                  for j, c in enumerate(cands[:10]):
+                      k = f"{tema}_{j}"; c["k"] = k
+                      try:
+                          r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-t", "160", "-i", c["url"], "-vf", "fps=1/3,scale=200:-2,tile=6x3", "-frames:v", "1", f"hojas/{k}.jpg"], timeout=240, capture_output=True)
+                          p = subprocess.run(["ffprobe", "-v", "error", "-user_agent", UA["User-Agent"], "-show_entries", "format=duration:stream=width,height", "-of", "json", c["url"]], capture_output=True, text=True, timeout=120)
+                      except subprocess.TimeoutExpired: print("lento, sin hoja:", k); cat[k] = c; continue
+                      try: pj = json.loads(p.stdout); c["dur"] = float(pj["format"]["duration"]); c["wh"] = [s.get("width") for s in pj["streams"] if s.get("width")][:1] + [s.get("height") for s in pj["streams"] if s.get("height")][:1]
+                      except Exception: pass
+                      cat[k] = c
+              json.dump(cat, open("catalogo.json", "w"), indent=1)
+          elif Q["fase"] == "verificar":   # descarga oficial de un archivo y huella (md5, duración, huella de audio) para comprobar licencias
+              os.makedirs("verif", exist_ok=True); R = {}
+              for k, u in Q["urls"].items():
+                  f = f"verif/{k}"; open(f, "wb").write(get(u)); import hashlib
+                  R[k] = dict(url=u, bytes=os.path.getsize(f), md5=hashlib.md5(open(f, "rb").read()).hexdigest(),
+                              ffprobe=subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:format_tags", "-of", "json", f], capture_output=True, text=True).stdout)
+              json.dump(R, open("verif/verificacion.json", "w"), indent=1); json.dump(R, open("catalogo.json", "w"), indent=1)
+          elif Q["fase"] == "revisar":   # hojas de contacto repartidas por toda la duración (24 fotogramas con su segundo)
+              os.makedirs("hojas", exist_ok=True)
+              for k, c in Q["revisar"].items():
+                  d = c.get("dur") or 600; ts = [round(d * (i + 0.5) / 24, 1) for i in range(24)]; fr = []
+                  for j, t in enumerate(ts):
+                      f = f"/tmp/fr_{j}.jpg"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-ss", str(t), "-i", c["url"], "-frames:v", "1", "-vf", f"scale=240:-2,drawtext=text='{t}':x=4:y=4:fontsize=14:fontcolor=yellow:box=1:boxcolor=black", f], timeout=120)
+                      if os.path.exists(f): fr.append(f)
+                  if fr: subprocess.run(["ffmpeg", "-v", "error", "-y"] + sum([["-i", f] for f in fr], []) + ["-filter_complex", "".join(f"[{i}:v]scale=240:180,setsar=1[v{i}];" for i in range(len(fr))) + "".join(f"[v{i}]" for i in range(len(fr))) + f"xstack=inputs={len(fr)}:layout=" + "|".join(f"{(i % 6) * 240}_{(i // 6) * 180}" for i in range(len(fr))), f"hojas/{k}.jpg"], timeout=120)
+                  for f in fr: os.remove(f)
+              json.dump(Q["revisar"], open("catalogo.json", "w"), indent=1)
+          else:   # cortes: fragmentos de 4-6 s envejecidos (noir, negros levantados, tinte por época, grano móvil, viñeta, zoom 100→106 %, sin audio)
+              os.makedirs("clips", exist_ok=True)
+              TINTE = {"frio": "colorbalance=rs=-0.05:gs=-0.01:bs=0.08:rm=-0.02:bm=0.03:rh=0.01", "sepia": "colorbalance=rs=-0.02:bs=0.05:rh=0.06:gh=0.03:bh=-0.05", "moderno": "colorbalance=rs=-0.04:bs=0.06:bm=0.02"}
+              for c in Q.get("cortes", []):
+                  n = int(c["d"] * 24); hist = c.get("epoca", "frio") != "moderno"
+                  vf = ("scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,fps=24," f"zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps=24,"
+                        "hue=s=0.36,curves=all='0/0.065 0.25/0.21 0.5/0.5 0.75/0.79 1/0.95'," + TINTE[c.get("epoca", "frio")] + "," + ("gblur=sigma=0.3,fps=20,fps=24," if hist else "") + "noise=alls=9:allf=t+u,vignette=angle=PI/4.4,format=yuv420p")
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA["User-Agent"], "-ss", str(c["a"]), "-t", str(c["d"]), "-i", c["url"], "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", f"clips/{c['n']}.mp4"], timeout=900)
+              os.makedirs("sonidos", exist_ok=True); son = []
+              for q in Q.get("sonidos", []):   # Openverse: solo CC0 / dominio público
+                  try: r = js("https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode({"q": q, "license": "cc0,pdm", "page_size": 3}))
+                  except Exception as e: print("openverse", q, e); continue
+                  for k, a in enumerate(r.get("results", [])[:2]):
+                      f = f"sonidos/{re.sub('[^a-z0-9]+', '_', q.lower())}_{k}.mp3"
+                      try: open(f, "wb").write(get(a["url"])); son.append(dict(f=f, q=q, t=a.get("title"), lic=a.get("license"), autor=a.get("creator"), pag=a.get("foreign_landing_url")))
+                      except Exception as e: print("descarga", q, e)
+              json.dump(dict(cortes=Q.get("cortes", []), sonidos=son), open("clips/creditos.json", "w"), indent=1, ensure_ascii=False)
+          PY
+          du -sh /tmp/r; cd /tmp/r; git init -q -b broll; git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com
+          git add -A && git commit -qm "B-roll libre" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" broll

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 14200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "J09_J10",
+   "texto": "The nearest star is a little over four light years away. So the reply takes four years to get there. And whatever comes back takes four more. That's no message for our distant descendants. Most of us would still be here when it landed.",
+   "voz": "The nearest star is a little over four light years away. So the reply takes four years to get there. And whatever comes back takes four more. That's no message for our distant descendants. Most of us would still be here when it landed.",
+   "pausa": 0.75,
+   "lineas": [
+    "J09",
+    "J10"
+   ],
+   "frases": [
+    {
+     "id": "J09",
+     "texto": "The nearest star is a little over four light years away. So the reply takes four years to get there. And whatever comes back takes four more."
+    },
+    {
+     "id": "J10",
+     "texto": "That's no message for our distant descendants. Most of us would still be here when it landed."
+    }
+   ]
+  },
+  {
+   "id": "K01_K03",
+   "texto": "So, who answers? On paper, all of us do. Together, after talking it over. In practice, whoever gets there first.",
+   "voz": "So, who answers? On paper, all of us do. Together, after talking it over. In practice, whoever gets there first.",
+   "pausa": 0.75,
+   "lineas": [
+    "K01",
+    "K02",
+    "K03"
+   ],
+   "frases": [
+    {
+     "id": "K01",
+     "texto": "So, who answers?"
+    },
+    {
+     "id": "K02",
+     "texto": "On paper, all of us do. Together, after talking it over."
+    },
+    {
+     "id": "K03",
+     "texto": "In practice, whoever gets there first."
+    }
+   ]
+  }
+ ]
+}

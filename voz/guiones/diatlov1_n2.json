@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "No todos los que han estudiado el caso aceptan esta idea. Vladislav Karélin, aquel buscador de mil novecientos cincuenta y nueve, nunca creyó en la avalancha. Otros críticos recuerdan que la pendiente es suave y que, en más de un centenar de expediciones posteriores, casi nadie había descrito allí avalanchas.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y en dos mil diecinueve, una expedición sueco-rusa repitió la ruta en invierno. Uno de sus miembros, el arqueólogo Richard Holmgren, defiende otra explicación natural: vientos catabáticos, el aire helado que cae ladera abajo con mucha fuerza, capaces por sí solos de destrozar la tienda y empujar al grupo a huir.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Es decir: el debate actual ya no es entre lo natural y lo misterioso. Es entre distintas explicaciones naturales. La propia fiscalía, al reabrir el caso, llegó a contar setenta y cinco versiones distintas. Y redujo las serias a tres: una avalancha, una placa de nieve o un viento huracanado.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "En su rueda de prensa, Kuriákov dijo algo más. Que fue una lucha heroica. Que no hubo pánico. Y que, en esas circunstancias, no tenían ninguna posibilidad de salvarse.",
+   "pausa": 0.42
+  }
+ ]
+}

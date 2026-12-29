@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 97500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w01_2",
+   "texto": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio. Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.",
+   "voz": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio. Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01d",
+     "texto": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio."
+    },
+    {
+     "id": "V01e",
+     "texto": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta."
+    }
+   ]
+  },
+  {
+   "id": "w05_6",
+   "texto": "Lo había intentado él también. Pero de eso, en su carta, no dice nada. Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+   "voz": "Lo había intentado él también. Pero de eso, en su carta, no dice nada. Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05l",
+     "texto": "Lo había intentado él también. Pero de eso, en su carta, no dice nada."
+    },
+    {
+     "id": "V05m",
+     "texto": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara."
+    }
+   ]
+  }
+ ]
+}

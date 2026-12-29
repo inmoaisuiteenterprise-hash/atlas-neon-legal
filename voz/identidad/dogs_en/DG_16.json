@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 24200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W09f",
+   "texto": "And James? A doctor who examined the remains believed he had died more than a year before. Later writers think he was an officer from the Invercauld. If the doctor was right, he didn't light that fire either.",
+   "voz": "And James? A doctor who examined the remains believed he had died more than a year before. Later writers think he was an officer from the Invercauld. If the doctor was right, he didn't light that fire either.",
+   "pausa": 0.75,
+   "lineas": [
+    "W09f"
+   ],
+   "frases": [
+    {
+     "id": "W09f",
+     "texto": "And James? A doctor who examined the remains believed he had died more than a year before. Later writers think he was an officer from the Invercauld. If the doctor was right, he didn't light that fire either."
+    }
+   ]
+  },
+  {
+   "id": "W10a",
+   "texto": "Two ships go out to search the island. They find a boat with no name. A hut, built without an axe. And a fallen pole, with white grass tied to the end. A signal.",
+   "voz": "Two ships go out to search the island. They find a boat with no name. A hut, built without an axe. And a fallen pole, with white grass tied to the end. A signal.",
+   "pausa": 0.75,
+   "lineas": [
+    "W10a"
+   ],
+   "frases": [
+    {
+     "id": "W10a",
+     "texto": "Two ships go out to search the island. They find a boat with no name. A hut, built without an axe. And a fallen pole, with white grass tied to the end. A signal."
+    }
+   ]
+  }
+ ]
+}

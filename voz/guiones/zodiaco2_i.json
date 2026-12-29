@@ -1,0 +1,65 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Veintidós de marzo de mil novecientos setenta. Casi medianoche. Kathleen Johns conduce por la carretera ciento treinta y dos, cerca de Modesto, camino de casa de su madre.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Lleva a su hija de diez meses en el coche. Está embarazada de siete meses.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un coche detrás de ella le hace señales con las luces. Ella se detiene. El conductor le dice que una de sus ruedas se tambalea y se ofrece a arreglarla.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cuando Kathleen vuelve a arrancar, la rueda se sale.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "El mismo hombre se ofrece a llevarla a una gasolinera. Ella sube a su coche con la niña.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pasan por delante de varias gasolineras. Él no se detiene. Apenas habla.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Durante cerca de dos horas recorren carreteras secundarias del valle.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En un cruce, el coche frena. Kathleen salta con su hija en brazos, corre por un campo y se esconde en una acequia.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Alguien que pasa la lleva hasta la comisaría de Patterson. Y allí, en la pared, Kathleen ve un cartel de búsqueda. El retrato robot del Zodiaco.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "«Es el hombre que me ha llevado», dice. Su coche, abandonado en la carretera, apareció quemado.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Meses después, una carta del Zodiaco hablaría de un viaje «bastante interesante» con una mujer y su bebé. Aun así, todavía se discute si fue él.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Lo que sí es seguro es lo que llegó al Chronicle el veinte de abril de mil novecientos setenta. Una carta que empezaba preguntando si ya habían descifrado su último mensaje.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Debajo, una frase: «Mi nombre es…». Y después, trece símbolos.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Ese cifrado de trece símbolos no se ha resuelto jamás.",
+   "pausa": 1.0
+  }
+ ]
+}

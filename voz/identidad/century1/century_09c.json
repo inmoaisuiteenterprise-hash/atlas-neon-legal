@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 29500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c09_9",
+   "texto": "La prueba de lo contrario salió de su propia base. Y pasó décadas en un congelador.",
+   "voz": "La prueba de lo contrario salió de su propia base. Y pasó décadas en un congelador.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09o",
+     "texto": "La prueba de lo contrario salió de su propia base. Y pasó décadas en un congelador."
+    }
+   ]
+  }
+ ]
+}

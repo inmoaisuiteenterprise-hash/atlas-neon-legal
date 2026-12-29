@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "¿Y si te casabas mal? En la Islandia de las sagas, divorciarse era sorprendentemente sencillo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según la saga de Njál, bastaba con nombrar testigos junto a la cama… y otra vez en la puerta de casa, y declararte divorciada.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "En la saga de Laxdal, Gudrún le cose a su marido una camisa con un escote enorme… y se divorcia de él por vestir como una mujer. Se quedó con la mitad de los bienes.",
+   "pausa": 0.45
+  }
+ ]
+}

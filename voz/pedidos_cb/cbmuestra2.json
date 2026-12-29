@@ -1,0 +1,44 @@
+{
+ "trabajo": "cbmuestra2",
+ "nota": "15-12 20:51 Ilias: que se exprese según cada momento, con tensión",
+ "variantes": [
+  {
+   "id": "es_dinamica",
+   "lang": "es",
+   "ref": "ref_vox4_l2.wav",
+   "lineas": [
+    "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+    "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+    "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota.",
+    "Tres de ellos tienen lesiones internas graves… casi sin marcas externas. El forense comparó la fuerza con la de un accidente de tráfico.",
+    "Entonces, ¿qué hizo que nueve personas abandonaran el único refugio que tenían?"
+   ],
+   "animo": [
+    "tension",
+    "contexto",
+    "tension",
+    "revelacion",
+    "calma"
+   ]
+  },
+  {
+   "id": "en_dinamica",
+   "lang": "en",
+   "ref": "ref_obscurna_en_b.wav",
+   "lineas": [
+    "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+    "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+    "Outside, footprints led downhill. Socks. Bare feet. A single boot.",
+    "Three of them had severe internal injuries… with almost no external marks. The examiner compared the force to a car crash.",
+    "So what made nine people leave the only shelter they had?"
+   ],
+   "animo": [
+    "tension",
+    "contexto",
+    "tension",
+    "revelacion",
+    "calma"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 86500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e04_1",
+   "texto": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres. Arriba solo llegaron dos.",
+   "voz": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres. Arriba solo llegaron dos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04a",
+     "texto": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres. Arriba solo llegaron dos."
+    }
+   ]
+  },
+  {
+   "id": "e08_3",
+   "texto": "Puntada a puntada. Así se hacen también estas historias. Si quieres que te contemos la próxima, suscríbete a OSCURNA. Y ahora, alguien tiene que subirse a eso.",
+   "voz": "Puntada a puntada. Así se hacen también estas historias. Si quieres que te contemos la próxima, suscríbete a Oscurna. Y ahora, alguien tiene que subirse a eso.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08e",
+     "texto": "Puntada a puntada. Así se hacen también estas historias. Si quieres que te contemos la próxima, suscríbete a OSCURNA."
+    },
+    {
+     "id": "E08f",
+     "texto": "Y ahora, alguien tiene que subirse a eso."
+    }
+   ]
+  },
+  {
+   "id": "e12_3",
+   "texto": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado. Han caminado en círculo. Al final ven dos tejados blancos. Se acercan sin hacer ruido. Dentro del matorral, algo se mueve.",
+   "voz": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado. Han caminado en círculo. Al final ven dos tejados blancos. Se acercan sin hacer ruido. Dentro del matorral, algo se mueve.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12f",
+     "texto": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado. Han caminado en círculo."
+    },
+    {
+     "id": "E12g",
+     "texto": "Al final ven dos tejados blancos. Se acercan sin hacer ruido. Dentro del matorral, algo se mueve."
+    }
+   ]
+  }
+ ]
+}

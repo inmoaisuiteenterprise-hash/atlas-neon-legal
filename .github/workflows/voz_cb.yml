@@ -1,0 +1,59 @@
+# Voz con Chatterbox Multilingual (Resemble AI, licencia MIT) en CPU. Repositorio público: sin secretos y sin coste.
+# Se lanza al subir voz/pedidos_cb/<trabajo>.json: {"trabajo": "...", "variantes": [{"id","lang","ref","exag","cfg","lineas":[...]}]}
+# Deja el audio en la rama salidas-<trabajo>/<id>/. No publica nada.
+name: "Voz Chatterbox · muestras"
+on:
+  push:
+    branches: [main]
+    paths: ["voz/pedidos_cb/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+      trabajo: ${{ steps.p.outputs.trabajo }}
+      pedido: ${{ steps.p.outputs.pedido }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- voz/pedidos_cb | tail -1); [ -n "$f" ] || f=$(ls -t voz/pedidos_cb/*.json | head -1)
+          python3 -c "import json;p=json.load(open('$f'));print('ids='+json.dumps([v['id'] for v in p['variantes']]));print('trabajo='+p['trabajo']);print('pedido=$f')" >> $GITHUB_OUTPUT
+  voz:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts faster-whisper soundfile --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Variante ${{ matrix.id }}
+        run: python voz/chatterbox/cb.py ${{ needs.plan.outputs.pedido }} ${{ matrix.id }} out/${{ matrix.id }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "cb-${{ matrix.id }}", path: out }
+  juntar:
+    needs: [plan, voz]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: "cb-*", path: salida, merge-multiple: true }
+      - name: Guardar en salidas-${{ needs.plan.outputs.trabajo }}
+        run: |
+          cd salida && ls
+          git init -q -b salidas-${{ needs.plan.outputs.trabajo }} && git add -A
+          git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Muestras ${{ needs.plan.outputs.trabajo }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" salidas-${{ needs.plan.outputs.trabajo }}

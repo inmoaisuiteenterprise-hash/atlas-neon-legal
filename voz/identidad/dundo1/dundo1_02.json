@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 72000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d01_3",
+   "texto": "La respuesta llevaba todo ese tiempo delante de ellos.",
+   "voz": "La respuesta llevaba todo ese tiempo delante de ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D01g",
+     "texto": "La respuesta llevaba todo ese tiempo delante de ellos."
+    }
+   ]
+  },
+  {
+   "id": "d05_2",
+   "texto": "Comen aves marinas y raíces. Y atrapan albatros, pero no todos para comer. A algunos les atan un trozo de vela al cuello, con un mensaje escrito, y los sueltan. No hemos encontrado noticia de que ninguno llegara a nadie.",
+   "voz": "Comen aves marinas y raíces. Y atrapan albatros, pero no todos para comer. A algunos les atan un trozo de vela al cuello, con un mensaje escrito, y los sueltan. No hemos encontrado noticia de que ninguno llegara a nadie.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D05c",
+     "texto": "Comen aves marinas y raíces. Y atrapan albatros, pero no todos para comer."
+    },
+    {
+     "id": "D05d",
+     "texto": "A algunos les atan un trozo de vela al cuello, con un mensaje escrito, y los sueltan. No hemos encontrado noticia de que ninguno llegara a nadie."
+    }
+   ]
+  },
+  {
+   "id": "d08_5",
+   "texto": "Lo que sí sabemos es lo que hicieron los de tierra. Volver a coser.",
+   "voz": "Lo que sí sabemos es lo que hicieron los de tierra. Volver a coser.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D08k",
+     "texto": "Lo que sí sabemos es lo que hicieron los de tierra. Volver a coser."
+    }
+   ]
+  },
+  {
+   "id": "d12_3",
+   "texto": "En Londres ya preparaban los certificados de defunción cuando la familia de Eyre recibió un telegrama. Dos palabras. Rescatado. Charlie.",
+   "voz": "En Londres ya preparaban los certificados de defunción cuando la familia de Er recibió un telegrama. Dos palabras. Rescatado. Chárli.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D12e",
+     "texto": "En Londres ya preparaban los certificados de defunción cuando la familia de Eyre recibió un telegrama. Dos palabras. Rescatado. Charlie."
+    }
+   ]
+  }
+ ]
+}

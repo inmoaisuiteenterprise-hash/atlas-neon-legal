@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 85500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e03_3",
+   "texto": "Es John Judge, otro marinero. Los dos pasan allí la noche, a nueve metros de la roca, con una cuerda que no llega y un cuchillo que se les acaba de caer.",
+   "voz": "Es Yon Yách, otro marinero. Los dos pasan allí la noche, a nueve metros de la roca, con una cuerda que no llega y un cuchillo que se les acaba de caer.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03e",
+     "texto": "Es John Judge, otro marinero. Los dos pasan allí la noche, a nueve metros de la roca, con una cuerda que no llega y un cuchillo que se les acaba de caer."
+    }
+   ]
+  },
+  {
+   "id": "e08_1",
+   "texto": "Cuando el invierno avanza, las aves de las que comen empiezan a marcharse. Quedarse también es morir. En la isla solo hay un arbusto de ramas torcidas. Ninguna sirve para hacer una tabla. Pero atadas unas con otras parecen costillas.",
+   "voz": "Cuando el invierno avanza, las aves de las que comen empiezan a marcharse. Quedarse también es morir. En la isla solo hay un arbusto de ramas torcidas. Ninguna sirve para hacer una tabla. Pero atadas unas con otras parecen costillas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08a",
+     "texto": "Cuando el invierno avanza, las aves de las que comen empiezan a marcharse. Quedarse también es morir."
+    },
+    {
+     "id": "E08b",
+     "texto": "En la isla solo hay un arbusto de ramas torcidas. Ninguna sirve para hacer una tabla. Pero atadas unas con otras parecen costillas."
+    }
+   ]
+  },
+  {
+   "id": "e12_1",
+   "texto": "Sin bote y sin fuego, solo pueden avanzar. Unos veinticinco kilómetros de barro y de un bosque donde no se ve el suelo. Hasta que encuentran una tabla blanca, con letras. Al depósito, cuatro millas.",
+   "voz": "Sin bote y sin fuego, solo pueden avanzar. Unos veinticinco kilómetros de barro y de un bosque donde no se ve el suelo. Hasta que encuentran una tabla blanca, con letras. Al depósito, cuatro millas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12a",
+     "texto": "Sin bote y sin fuego, solo pueden avanzar. Unos veinticinco kilómetros de barro y de un bosque donde no se ve el suelo."
+    },
+    {
+     "id": "E12b",
+     "texto": "Hasta que encuentran una tabla blanca, con letras. Al depósito, cuatro millas."
+    }
+   ]
+  }
+ ]
+}

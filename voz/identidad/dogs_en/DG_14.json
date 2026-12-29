@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 23800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W09a_W09b",
+   "texto": "So on the way home, he searches the coast. He sees no smoke. He sees no one. Then bad weather pushes them into the northern harbor. And there, in a house half in ruins, they find a man. He did not survive.",
+   "voz": "So on the way home, he searches the coast. He sees no smoke. He sees no one. Then bad weather pushes them into the northern harbor. And there, in a house half in ruins, they find a man. He did not survive.",
+   "pausa": 0.75,
+   "lineas": [
+    "W09a",
+    "W09b"
+   ],
+   "frases": [
+    {
+     "id": "W09a",
+     "texto": "So on the way home, he searches the coast. He sees no smoke. He sees no one."
+    },
+    {
+     "id": "W09b",
+     "texto": "Then bad weather pushes them into the northern harbor. And there, in a house half in ruins, they find a man. He did not survive."
+    }
+   ]
+  },
+  {
+   "id": "W09c",
+   "texto": "He isn't one of theirs. Beside him is a slate, covered in scratches. Only one word can still be read. A name. James.",
+   "voz": "He isn't one of theirs. Beside him is a slate, covered in scratches. Only one word can still be read. A name. James.",
+   "pausa": 0.75,
+   "lineas": [
+    "W09c"
+   ],
+   "frases": [
+    {
+     "id": "W09c",
+     "texto": "He isn't one of theirs. Beside him is a slate, covered in scratches. Only one word can still be read. A name. James."
+    }
+   ]
+  }
+ ]
+}

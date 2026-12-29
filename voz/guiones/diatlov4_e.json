@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Los nueve siguen hacia el norte, por el valle del río Lózva y después por el del Auspía. Abren camino por turnos, porque la nieve está blanda y profunda. Avanzan pocos kilómetros al día. Por la noche montan una tienda grande, cosida con dos tiendas unidas, y encienden una pequeña estufa de metal.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "El treinta y uno de enero llegan al límite del bosque. Más arriba ya no hay árboles: solo nieve, roca y viento. Allí construyen un almacén, un depósito con comida y material que no van a necesitar para subir, y piensan recoger a la vuelta.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "La última entrada del diario del grupo, escrita ese día, habla de cansancio, de viento fuerte y de lo difícil que fue encontrar un sitio para dormir.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Uno de febrero. Salen tarde. Recorren unos dos o tres kilómetros. Y hacia las cinco de la tarde montan la tienda en la ladera este de una montaña que los mapas soviéticos de la época llamaban «cota mil setenta y nueve». Los mánsi, el pueblo indígena de la región, la llaman Jólat Siájl, un nombre que suele traducirse como «montaña muerta».",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Las fotos de esa tarde se revelaron después. En una de las últimas, varios miembros del grupo cavan en la nieve de la ladera para hacer una plataforma donde levantar la tienda.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Retenga esa imagen. Sesenta y dos años después, se convirtió en el centro de la explicación científica más seria del caso.",
+   "pausa": 0.54
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

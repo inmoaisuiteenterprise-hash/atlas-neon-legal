@@ -1,0 +1,44 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The problem with the avalanche seemed obvious. The slope above the tent is gentle. The rescuers saw no avalanche debris. And the tent was still partly standing.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "In twenty nineteen, Russian prosecutors reopened the case. In July twenty twenty, prosecutor Andrei Kuryakov presented the conclusion: an avalanche forced the group out of the tent, and almost zero visibility stopped them finding their way back.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "According to his reconstruction, visibility that night was about sixteen metres.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "A few months later, in January twenty twenty-one, two Swiss researchers published a peer-reviewed study of the mechanism: Johan Gome, of the Swiss Federal Institute of Technology in Lausanne, and Alexander Poozrin, of ETH Zurich.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Their idea starts with that photograph: the group cut into the slope to make a platform for the tent. That cut weakened the snow above it. Then, for hours, wind blowing down the slope kept depositing more snow higher up. Until a relatively small slab broke loose… and fell onto the tent.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Not a huge avalanche you'd see from far away. A slab of compacted snow, that could slide a few metres and crush part of the tent.",
+   "pausa": 0.54
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

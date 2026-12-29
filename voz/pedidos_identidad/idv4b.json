@@ -1,0 +1,28 @@
+{
+ "trabajo": "idv4b",
+ "guiones": [],
+ "comparar": {
+  "A_en_cast": "salidas-identidad-idv1b:A_en_cast/muestra.wav",
+  "A_en_prueba": "salidas-identidad-idv1b:A_en_prueba/muestra.wav",
+  "A_es_cast": "salidas-identidad-idv1b:A_es_cast/muestra.wav",
+  "A_es_prueba": "salidas-identidad-idv1b:A_es_prueba/muestra.wav",
+  "Ai_es_cast": "salidas-identidad-idv1b:Ai_es_cast/muestra.wav",
+  "Ai_es_prueba": "salidas-identidad-idv1b:Ai_es_prueba/muestra.wav",
+  "B_es_cast": "salidas-identidad-idv1b:B_es_cast/muestra.wav",
+  "B_es_prueba": "salidas-identidad-idv1b:B_es_prueba/muestra.wav",
+  "B_en_cast": "salidas-identidad-idv1b:B_en_cast/muestra.wav",
+  "B_en_prueba": "salidas-identidad-idv1b:B_en_prueba/muestra.wav",
+  "C_en_cast": "salidas-identidad-idv2:C_en_cast/muestra.wav",
+  "C_en_prueba": "salidas-identidad-idv2:C_en_prueba/muestra.wav",
+  "C_es_cast": "salidas-identidad-idv2:C_es_cast/muestra.wav",
+  "C_es_prueba": "salidas-identidad-idv2:C_es_prueba/muestra.wav",
+  "A2_es_cast": "salidas-identidad-idv3:A2_es_cast/muestra.wav",
+  "A2_es_prueba": "salidas-identidad-idv3:A2_es_prueba/muestra.wav",
+  "A3_es_cast": "salidas-identidad-idv3:A3_es_cast/muestra.wav",
+  "A3_es_prueba": "salidas-identidad-idv3:A3_es_prueba/muestra.wav",
+  "prod_en_andree": "salidas-andree_en5:a",
+  "prod_es_exp04": "salidas-respuesta04:a1a",
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav",
+  "ref_es_l2": "voz/refs/ref_vox4_l2.wav"
+ }
+}

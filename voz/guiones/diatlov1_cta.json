@@ -1,0 +1,18 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Aquí la naturaleza dejó preguntas. En San Francisco, alguien dejó cartas. Un hombre que firmaba con un círculo y una cruz, que envió cifrados a los periódicos… y al que nunca nadie puso nombre.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Su historia te la cuento en este vídeo.",
+   "pausa": 0.6
+  }
+ ]
+}

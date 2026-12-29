@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "In September, with winter closing in, they made a different decision.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "On September twelfth they settled on a large ice floe and let the current carry them.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "On the floe they began building a shelter of snow and ice, to get through the winter.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "For the first time, the drift was on their side. They were moving toward land.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "But on October second, the floe split apart. Right beneath the shelter.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "They saved what they could. And the only land within reach was an island almost entirely covered by a glacier.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Kveet-oya. White Island.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "On October fifth they set foot on it. Eighty-three days after the Eagle came down on the ice.",
+   "pausa": 0.5
+  }
+ ]
+}

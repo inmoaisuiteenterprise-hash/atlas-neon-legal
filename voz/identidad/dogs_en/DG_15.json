@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 24000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W09d",
+   "texto": "In October, news arrives by mail that another ship, the Invercauld, was lost there too. And a Melbourne newspaper closes the case. No doubt, it says, the smoke came from their camp.",
+   "voz": "In October, news arrives by mail that another ship, the Invercauld, was lost there too. And a Melbourne newspaper closes the case. No doubt, it says, the smoke came from their camp.",
+   "pausa": 0.75,
+   "lineas": [
+    "W09d"
+   ],
+   "frases": [
+    {
+     "id": "W09d",
+     "texto": "In October, news arrives by mail that another ship, the Invercauld, was lost there too. And a Melbourne newspaper closes the case. No doubt, it says, the smoke came from their camp."
+    }
+   ]
+  },
+  {
+   "id": "W09e",
+   "texto": "Except it couldn't have. The last men of the Invercauld left in May. The smoke was in August. They had been gone for three months.",
+   "voz": "Except it couldn't have. The last men of the Invercauld left in May. The smoke was in August. They had been gone for three months.",
+   "pausa": 0.75,
+   "lineas": [
+    "W09e"
+   ],
+   "frases": [
+    {
+     "id": "W09e",
+     "texto": "Except it couldn't have. The last men of the Invercauld left in May. The smoke was in August. They had been gone for three months."
+    }
+   ]
+  }
+ ]
+}

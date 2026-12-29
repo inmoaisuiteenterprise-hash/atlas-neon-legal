@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The balloon was ordered in Paris, from the workshop of Henri La-shahm-bruh.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "It was made of varnished silk, three layers thick, and more than twenty meters across. For the flight of eighteen ninety-seven it was enlarged to hold about four thousand eight hundred cubic meters of hydrogen.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Beneath it hung a wicker basket with everything they'd need for months: food, rifles, sledges, a small folding boat, scientific instruments, and a camera.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Because hydrogen burns, cooking on board was out of the question. They carried a stove that was lowered several meters below the basket and lit from a distance.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Fully inflated, the balloon could lift more than five tons.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "At first, the balloon was called “Luh Pole Nor.” Then it was renamed. Ur-nen. In English: the Eagle.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The base was on Danes Island, in the northwest of Svalbard.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "There they put up a wooden hangar, built in pieces in Sweden and shipped north, to shield the balloon from the wind while it was being filled.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They made the hydrogen right there, pouring sulfuric acid over iron filings.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The remains of that base can still be seen today, in the bay of Veer-go-hamna.",
+   "pausa": 0.6
+  }
+ ]
+}

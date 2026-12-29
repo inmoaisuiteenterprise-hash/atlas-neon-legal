@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Y hay una idea más oscura, que conviene presentar como lo que es.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En dos mil ocho, el escritor chino Liu Tsishin publicó una novela titulada El bosque oscuro.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En ella, el universo es un bosque de noche donde cada civilización se esconde, porque revelar su posición sería peligroso.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Su punto de partida son dos premisas que el propio libro llama axiomas.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Toda civilización quiere, ante todo, sobrevivir. Y toda civilización crece, pero la materia del universo no.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "A eso añade la distancia. Entre estrellas, nadie puede saber si el otro es pacífico, ni si lo seguirá siendo cuando llegue su respuesta.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y la tecnología da saltos: quien hoy parece inofensivo, dentro de unos siglos quizá ya no lo sea.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La conclusión de la novela es fría. En ese bosque, lo más seguro es callar. Y quien se deja ver, corre peligro.",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

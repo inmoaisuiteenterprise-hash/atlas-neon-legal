@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 135000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w08_9",
+   "texto": "Si todo eso es cierto, nunca estuvo bien cosido. Y los autores llegan a una conclusión inquietante: quien lo cosió ya no era capaz de leerlo. La clave no se habría ido perdiendo con los siglos. Se habría perdido en menos de cien años.",
+   "voz": "Si todo eso es cierto, nunca estuvo bien cosido. Y los autores llegan a una conclusión inquietante: quien lo cosió ya no era capaz de leerlo. La clave no se habría ido perdiendo con los siglos. Se habría perdido en menos de cien años.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08l",
+     "texto": "Si todo eso es cierto, nunca estuvo bien cosido. Y los autores llegan a una conclusión inquietante: quien lo cosió ya no era capaz de leerlo. La clave no se habría ido perdiendo con los siglos. Se habría perdido en menos de cien años."
+    }
+   ]
+  }
+ ]
+}

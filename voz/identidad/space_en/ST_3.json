@@ -1,0 +1,38 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 15300,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "T12_T13",
+   "texto": "But for a few weeks, a handful of people had a secret they couldn't explain. And nobody has ever really settled their question. If one day the signal is real… who would you call first?",
+   "voz": "But for a few weeks, a handful of people had a secret they couldn't explain. And nobody has ever really settled their question. If one day the signal is real… who would you call first?",
+   "pausa": 0.75,
+   "lineas": [
+    "T12",
+    "T13"
+   ],
+   "frases": [
+    {
+     "id": "T12",
+     "texto": "But for a few weeks, a handful of people had a secret they couldn't explain. And nobody has ever really settled their question."
+    },
+    {
+     "id": "T13",
+     "texto": "If one day the signal is real… who would you call first?"
+    }
+   ]
+  }
+ ]
+}

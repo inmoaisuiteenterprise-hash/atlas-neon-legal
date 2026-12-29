@@ -1,0 +1,46 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 9060,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "tk8",
+   "texto": "In October, they reached a small island buried under a glacier. A few days later, the diaries stop.",
+   "pausa": 1.0,
+   "lineas": [
+    8
+   ],
+   "frases": [
+    {
+     "id": "l08",
+     "texto": "In October, they reached a small island buried under a glacier. A few days later, the diaries stop."
+    }
+   ]
+  },
+  {
+   "id": "tk9",
+   "texto": "They still had food. They still had fuel. And why they never left that island, no document tells us.",
+   "pausa": 1.2,
+   "lineas": [
+    9
+   ],
+   "frases": [
+    {
+     "id": "l09",
+     "texto": "They still had food. They still had fuel. And why they never left that island, no document tells us."
+    }
+   ]
+  }
+ ]
+}

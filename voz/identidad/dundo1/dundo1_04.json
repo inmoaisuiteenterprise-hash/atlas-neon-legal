@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 73000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d02_2",
+   "texto": "Iba hacia Inglaterra por el sur del Pacífico. Y desde el principio todo sale mal: temporales, viento en contra y una brújula que empieza a girar sin sentido.",
+   "voz": "Iba hacia Inglaterra por el sur del Pacífico. Y desde el principio todo sale mal: temporales, viento en contra y una brújula que empieza a girar sin sentido.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D02b",
+     "texto": "Iba hacia Inglaterra por el sur del Pacífico. Y desde el principio todo sale mal: temporales, viento en contra y una brújula que empieza a girar sin sentido."
+    }
+   ]
+  },
+  {
+   "id": "d05_4",
+   "texto": "McLaughlin apunta que el primero en hacerlo fue Pul: un agujero de unos dos metros, un techo de palos y, encima, la propia hierba de la isla. Los demás miran el invento. Llueve. Dentro se está seco. Y todos empiezan a cavar.",
+   "voz": "Maclóflin apunta que el primero en hacerlo fue Pul: un agujero de unos dos metros, un techo de palos y, encima, la propia hierba de la isla. Los demás miran el invento. Llueve. Dentro se está seco. Y todos empiezan a cavar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D05g",
+     "texto": "McLaughlin apunta que el primero en hacerlo fue Pul: un agujero de unos dos metros, un techo de palos y, encima, la propia hierba de la isla."
+    },
+    {
+     "id": "D05h",
+     "texto": "Los demás miran el invento. Llueve. Dentro se está seco. Y todos empiezan a cavar."
+    }
+   ]
+  },
+  {
+   "id": "d09_2",
+   "texto": "Pero cuatro hombres insisten: Knudsen, Walters, Grattan y Eyre. Y esta vez no van a fiarse de dos cerillas. Eyre corta un bloque de tierra con hierba, abre un hueco, lo forra de piedras y mete dentro un fuego encendido. Lo suben al bote.",
+   "voz": "Pero cuatro hombres insisten: Nudsen, Uólters, Grátan y Er. Y esta vez no van a fiarse de dos cerillas. Er corta un bloque de tierra con hierba, abre un hueco, lo forra de piedras y mete dentro un fuego encendido. Lo suben al bote.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D09c",
+     "texto": "Pero cuatro hombres insisten: Knudsen, Walters, Grattan y Eyre. Y esta vez no van a fiarse de dos cerillas."
+    },
+    {
+     "id": "D09d",
+     "texto": "Eyre corta un bloque de tierra con hierba, abre un hueco, lo forra de piedras y mete dentro un fuego encendido. Lo suben al bote."
+    }
+   ]
+  },
+  {
+   "id": "d13_2",
+   "texto": "También volvieron a por Jabez Peters. Está enterrado en la isla grande, la que él buscaba. Eyre tuvo dos hijas. A una la llamó Hinemoa. A la otra, Dundonald.",
+   "voz": "También volvieron a por Yéibes Píters. Está enterrado en la isla grande, la que él buscaba. Er tuvo dos hijas. A una la llamó Jinemóa. A la otra, Dándonald.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D13d",
+     "texto": "También volvieron a por Jabez Peters. Está enterrado en la isla grande, la que él buscaba."
+    },
+    {
+     "id": "D13e",
+     "texto": "Eyre tuvo dos hijas. A una la llamó Hinemoa. A la otra, Dundonald."
+    }
+   ]
+  }
+ ]
+}

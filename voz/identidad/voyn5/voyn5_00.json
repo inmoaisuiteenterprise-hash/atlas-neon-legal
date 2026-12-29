@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 177000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "y01_3",
+   "texto": "Esa frase también se ha cortado. Continúa, pero no en esta página. Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo. Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro?",
+   "voz": "Esa frase también se ha cortado. Continúa, pero no en esta página. Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo. Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01e",
+     "texto": "Esa frase también se ha cortado. Continúa, pero no en esta página."
+    },
+    {
+     "id": "V01f",
+     "texto": "Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo."
+    },
+    {
+     "id": "V01g",
+     "texto": "Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 14100,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "J05_J06",
+   "texto": "The first months, everyone turns a telescope to the same point. The signal is in the sky. Nobody owns it, and nobody can hide it. The first year, we argue about what it says. Just like 2023.",
+   "voz": "The first months, everyone turns a telescope to the same point. The signal is in the sky. Nobody owns it, and nobody can hide it. The first year, we argue about what it says. Just like 2023.",
+   "pausa": 0.75,
+   "lineas": [
+    "J05",
+    "J06"
+   ],
+   "frases": [
+    {
+     "id": "J05",
+     "texto": "The first months, everyone turns a telescope to the same point. The signal is in the sky. Nobody owns it, and nobody can hide it."
+    },
+    {
+     "id": "J06",
+     "texto": "The first year, we argue about what it says. Just like 2023."
+    }
+   ]
+  },
+  {
+   "id": "J07_J08",
+   "texto": "And somewhere in that year, while the world is being consulted, a small group with a powerful enough dish gets tired of waiting. Just like 1974. Just like 2017.",
+   "voz": "And somewhere in that year, while the world is being consulted, a small group with a powerful enough dish gets tired of waiting. Just like 1974. Just like 2017.",
+   "pausa": 0.75,
+   "lineas": [
+    "J07",
+    "J08"
+   ],
+   "frases": [
+    {
+     "id": "J07",
+     "texto": "And somewhere in that year, while the world is being consulted, a small group with a powerful enough dish gets tired of waiting."
+    },
+    {
+     "id": "J08",
+     "texto": "Just like 1974. Just like 2017."
+    }
+   ]
+  }
+ ]
+}

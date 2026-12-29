@@ -1,0 +1,65 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Thirty-three years after three men vanished in the Arctic, their film was still waiting in the ice. Undeveloped.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "July, eighteen ninety-seven. Three Swedes lifted off from Svalbard in a hydrogen balloon called the Eagle.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "The plan was to drift across the North Pole, and come down somewhere on the other side of the world.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Within hours, the balloon was in trouble. It was leaking gas. Fog froze on the fabric, and it grew heavier.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "After about two days, much of it spent bumping along the ice, it came down for good.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "What followed was not a crash. It was a walk. Almost three months across the frozen sea, hauling sledges and a canvas boat.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "And here is what they could not see. They were marching about three kilometres a day.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "But the ice beneath their feet was moving too. Faster than they could walk, and in a direction they had not chosen.",
+   "pausa": 1.1
+  },
+  {
+   "texto": "In October, they reached a small island buried under a glacier. A few days later, the diaries stop.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "They still had food. They still had fuel. And why they never left that island, no document tells us.",
+   "pausa": 1.2
+  },
+  {
+   "texto": "So what really happened in those final days? The full investigation is on Obscurna.",
+   "pausa": 0
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

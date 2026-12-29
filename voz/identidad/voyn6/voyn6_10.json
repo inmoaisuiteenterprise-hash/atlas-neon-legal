@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 216000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "z02_6",
+   "texto": "Y alrededor de todo eso, unas treinta y cinco mil palabras. No parecen garabatos. El trazo corre seguido, como el de quien sabe lo que escribe.",
+   "voz": "Y alrededor de todo eso, unas treinta y cinco mil palabras. No parecen garabatos. El trazo corre seguido, como el de quien sabe lo que escribe.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02h",
+     "texto": "Y alrededor de todo eso, unas treinta y cinco mil palabras. No parecen garabatos. El trazo corre seguido, como el de quien sabe lo que escribe."
+    }
+   ]
+  }
+ ]
+}

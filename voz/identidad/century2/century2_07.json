@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 64500,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c07_8r",
+   "texto": "Tres años después, un hombre del ejército volvió con una cámara. Austin Kovacs bajó por una salida de emergencia y fotografió lo que quedaba. El comedor, con las vigas rotas. Una torre de metal, arrugada como papel. Eso es lo que sabemos hoy.",
+   "voz": "Tres años después, un hombre del ejército volvió con una cámara. Óstin Cóvacs bajó por una salida de emergencia y fotografió lo que quedaba. El comedor, con las vigas rotas. Una torre de metal, arrugada como papel. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c06_6r",
+   "texto": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir. ¿Lo sabía Dinamarca? Conocía el campamento y el reactor. Del plan de los seiscientos misiles, los historiadores no han encontrado que Washington llegara a hablarle. Eso es lo que sabemos hoy.",
+   "voz": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir. ¿Lo sabía Dinamarca? Conocía el campamento y el reactor. Del plan de los seiscientos misiles, los historiadores no han encontrado que Washington llegara a hablarle. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

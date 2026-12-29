@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Próxima Centauri está a cuatro años luz y cuarto. Una pregunta tarda más de cuatro años en llegar. La respuesta, más de ocho en volver.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Quien preguntara, todavía estaría ahí para escuchar.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "A cuarenta años luz, la distancia de Trápist uno, una conversación de una sola frase dura ochenta años.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Quien envía la pregunta ya no escucha la respuesta. La escuchan sus nietos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "A mil años luz, ida y vuelta: dos mil años.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Si alguien hubiera enviado una pregunta así en la época del Imperio romano, la respuesta llegaría ahora.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y todas estas cifras son el mejor caso posible: suponen que la otra parte responde en el mismo instante, sin dudar, sin consultar a nadie.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Nosotros mismos, según nuestro propio protocolo, no lo haríamos.",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

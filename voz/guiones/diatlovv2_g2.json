@@ -1,0 +1,40 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Sobre la lona de la tienda, Slobtsóv encuentra una linterna. La enciende: funciona. Debajo de ella hay una capa de nieve de unos centímetros. Encima, ninguna.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Dentro, el inventario es casi normal. Las mochilas, nueve pares de botas, chaquetas acolchadas, mantas, comida. La estufa está junto a la entrada, con un hacha y una sierra. Delante de la entrada, un par de esquís atados.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El informe de la búsqueda añade un dato técnico: la tienda está montada en una pendiente de unos dieciocho a veinte grados, con la entrada mirando hacia el paso.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Es decir: no hay desorden de pelea, ni señales de robo. Hay una tienda montada con cuidado, y abandonada de repente. Más tarde, la tienda se trasladó a Ívdel y volvió a montarse para examinarla. Los carretes de las cámaras se revelaron.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y en esas fotos no hay nada fuera de lo normal: caras cansadas, bosque, nieve, un grupo de amigos haciendo lo que había ido a hacer.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 25000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W13a_W13d",
+   "texto": "So. Four signs that somebody else was there. The slate probably belonged to a man from the Invercauld. The smoke may never have been smoke. Musgrave had his doubts, and mist clings to those mountains. But nobody could ever prove it. The board has no explanation.",
+   "voz": "So. Four signs that somebody else was there. The slate probably belonged to a man from the Invercauld. The smoke may never have been smoke. Musgrave had his doubts, and mist clings to those mountains. But nobody could ever prove it. The board has no explanation.",
+   "pausa": 0.75,
+   "lineas": [
+    "W13a",
+    "W13b",
+    "W13c",
+    "W13d"
+   ],
+   "frases": [
+    {
+     "id": "W13a",
+     "texto": "So. Four signs that somebody else was there."
+    },
+    {
+     "id": "W13b",
+     "texto": "The slate probably belonged to a man from the Invercauld."
+    },
+    {
+     "id": "W13c",
+     "texto": "The smoke may never have been smoke. Musgrave had his doubts, and mist clings to those mountains. But nobody could ever prove it."
+    },
+    {
+     "id": "W13d",
+     "texto": "The board has no explanation."
+    }
+   ]
+  },
+  {
+   "id": "W13e",
+   "texto": "And the dogs? Whalers. Settlers. A ship that nobody wrote down. Raynal called it a problem they could not solve. More than a hundred and sixty years later, neither can we.",
+   "voz": "And the dogs? Whalers. Settlers. A ship that nobody wrote down. Raynal called it a problem they could not solve. More than a hundred and sixty years later, neither can we.",
+   "pausa": 0.75,
+   "lineas": [
+    "W13e"
+   ],
+   "frases": [
+    {
+     "id": "W13e",
+     "texto": "And the dogs? Whalers. Settlers. A ship that nobody wrote down. Raynal called it a problem they could not solve. More than a hundred and sixty years later, neither can we."
+    }
+   ]
+  }
+ ]
+}

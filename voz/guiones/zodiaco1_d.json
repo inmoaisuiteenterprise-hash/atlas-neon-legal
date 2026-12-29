@@ -1,0 +1,57 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Cuatro semanas después llegan las tres cartas del principio.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El Vallejo Times-Herald, el San Francisco Chronicle y el San Francisco Examiner reciben cada uno un tercio de un criptograma de cuatrocientos ocho símbolos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La policía pide ayuda a la Marina y al FBI. Pero quien lo resuelve no es ningún experto.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Es un profesor de instituto de Salinas, Donald Harden, y sobre todo su mujer, Bettye.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Bettye pensó como él. Un hombre que necesita tanta atención empezaría el mensaje hablando de sí mismo, con la palabra «yo». Y en algún momento escribiría la palabra «matar».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Tenía razón.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El mensaje, lleno de faltas de ortografía, decía que matar le gustaba más que cazar animales, porque el hombre es el animal más peligroso.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y que, cuando muriera, todas sus víctimas renacerían en el paraíso como sus esclavos.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Pero el nombre que había prometido no aparecía. Las últimas dieciocho letras del cifrado no formaban ninguna palabra.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Mientras tanto, el Examiner había recibido otra carta. La policía le había pedido que demostrara que era el autor, y él contestó con más detalles de los crímenes.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La carta empezaba así: «Querido editor, aquí habla el Zodiaco».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Era la primera vez que usaba ese nombre. Y firmaba con un símbolo: un círculo atravesado por una cruz, como una mira telescópica.",
+   "pausa": 0.5
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Hacia el cinco de octubre consiguen poner pie en la isla.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En el almanaque de Strindberg las anotaciones se vuelven cada vez más cortas. Tormenta de nieve. Reconocimiento. Mudanza.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El ocho de octubre, Andrée escribe su última entrada clara. Habla de recoger madera de deriva y huesos de ballena.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Están pensando en pasar el invierno allí.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Después, el silencio.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La última nota conocida de Strindberg es del diecisiete de octubre. Apenas una hora: las siete y media de la mañana… y la palabra casa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Al día siguiente, Andrée habría cumplido cuarenta y tres años.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Strindberg fue el primero en morir.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Sus compañeros lo llevaron a una grieta entre las rocas y lo cubrieron con piedras.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Poco después, murieron los otros dos. Cómo y por qué… es la pregunta que nadie ha podido responder.",
+   "pausa": 0.5
+  }
+ ]
+}

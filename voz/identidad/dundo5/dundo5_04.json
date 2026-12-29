@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 84000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e02_3",
+   "texto": "Charles Eyre, un marinero inglés, no olvidará ese sonido. Era un aullido hueco, dirá, y no había manera de no escucharlo. Después llega la ola. El barco baja con ella, y el agua se cierra por encima.",
+   "voz": "Charls Er, un marinero inglés, no olvidará ese sonido. Era un aullido hueco, dirá, y no había manera de no escucharlo. Después llega la ola. El barco baja con ella, y el agua se cierra por encima.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E02f",
+     "texto": "Charles Eyre, un marinero inglés, no olvidará ese sonido. Era un aullido hueco, dirá, y no había manera de no escucharlo."
+    },
+    {
+     "id": "E02g",
+     "texto": "Después llega la ola. El barco baja con ella, y el agua se cierra por encima."
+    }
+   ]
+  },
+  {
+   "id": "e07_1",
+   "texto": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas. Si se apaga, mueren. El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir.",
+   "voz": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas. Si se apaga, mueren. El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07a",
+     "texto": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas. Si se apaga, mueren."
+    },
+    {
+     "id": "E07b",
+     "texto": "El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir."
+    }
+   ]
+  },
+  {
+   "id": "e11_2",
+   "texto": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas. Eyre se lanza a por el fuego. Casi lo toca. Un siseo. Y se apaga.",
+   "voz": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas. Er se lanza a por el fuego. Casi lo toca. Un siseo. Y se apaga.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E11c",
+     "texto": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas."
+    },
+    {
+     "id": "E11d",
+     "texto": "Eyre se lanza a por el fuego. Casi lo toca. Un siseo. Y se apaga."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Antes de que terminara el análisis, la noticia se filtró a la prensa.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Meses después, los artículos científicos concluyeron que era una interferencia de tecnología humana.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "El sistema funcionó. Pero mostró lo frágil que es el silencio mientras se verifica.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pero supongamos que esta sí. Supongamos que todo se confirma.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La pregunta deja de ser científica. ¿Quién decide qué hacemos ahora?",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y antes de cualquier norma, hay una pregunta incómoda: ¿quién se enteraría primero?",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Lo que sigue es un escenario. No hay ninguna prueba de que algo así haya ocurrido nunca.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Los primeros serían unas pocas personas delante de una pantalla, en un observatorio.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

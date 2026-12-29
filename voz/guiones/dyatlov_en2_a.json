@@ -1,0 +1,123 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "February the twenty-sixth, nineteen fifty-nine.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "The northern Ural Mountains.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "A search party is skiing across a bare, treeless slope, the snow up to their knees.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For days now, they've been looking for nine students who never came home.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "And then they see it.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "A tent.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Half collapsed, half buried in snow.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "There's no one inside.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The backpacks are still there.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "The food.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Their boots…",
+   "pausa": 1.15
+  },
+  {
+   "texto": "And along one side of the canvas, long slashes.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Downhill, in the snow, there are footprints.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Bare feet.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Socks.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "A single boot.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Eight or nine people left the only shelter they had, at night, in temperatures around twenty-five below zero… and walked toward the forest.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "None of them came back.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "But the tent wasn't the strangest part.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That came three months later, with the last four bodies.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Six of the nine had died of the cold.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Three had fractures to the skull and chest that the pathologist compared to a car crash… with almost no external wounds.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The Soviet investigation closed with a sentence that explained nothing.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Sixty years later, Russian prosecutors and two Swiss scientists reopened the case.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "This is what we know.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "What we think we know… and what still has no answer.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "This is Obscurna.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 74000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d02_4",
+   "texto": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado, como un cajón en su mueble. El casco se hunde. Lo único que sigue fuera del agua son los mástiles.",
+   "voz": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado, como un cajón en su mueble. El casco se hunde. Lo único que sigue fuera del agua son los mástiles.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D02e",
+     "texto": "Intentan girar. No hay espacio. El mar mete el barco de popa en una grieta del acantilado, como un cajón en su mueble."
+    },
+    {
+     "id": "D02f",
+     "texto": "El casco se hunde. Lo único que sigue fuera del agua son los mástiles."
+    }
+   ]
+  },
+  {
+   "id": "d06_1",
+   "texto": "La tienen delante cada mañana. Y las aves de las que viven empiezan a marcharse. En la isla solo crece un arbusto de ramas torcidas. No hay medio metro recto del que sacar una tabla. Pero juntas, esas curvas pueden formar unas costillas.",
+   "voz": "La tienen delante cada mañana. Y las aves de las que viven empiezan a marcharse. En la isla solo crece un arbusto de ramas torcidas. No hay medio metro recto del que sacar una tabla. Pero juntas, esas curvas pueden formar unas costillas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D06a",
+     "texto": "La tienen delante cada mañana. Y las aves de las que viven empiezan a marcharse."
+    },
+    {
+     "id": "D06b",
+     "texto": "En la isla solo crece un arbusto de ramas torcidas. No hay medio metro recto del que sacar una tabla. Pero juntas, esas curvas pueden formar unas costillas."
+    }
+   ]
+  },
+  {
+   "id": "d09_4",
+   "texto": "Y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos metros de la orilla. Eyre se lanza a por el fuego. Lo tiene casi en las manos cuando se vuelca. Un siseo. Y se apaga.",
+   "voz": "Y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos metros de la orilla. Er se lanza a por el fuego. Lo tiene casi en las manos cuando se vuelca. Un siseo. Y se apaga.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D09f",
+     "texto": "Y llegan. La costa está llena de rocas. Una ola levanta el bote y lo rompe a unos metros de la orilla."
+    },
+    {
+     "id": "D09g",
+     "texto": "Eyre se lanza a por el fuego. Lo tiene casi en las manos cuando se vuelca."
+    },
+    {
+     "id": "D09h",
+     "texto": "Un siseo. Y se apaga."
+    }
+   ]
+  },
+  {
+   "id": "d13_4",
+   "texto": "Ellos cavaron con las manos para pasar un invierno. Medio siglo después, un ejército cavó una ciudad entera dentro del hielo.",
+   "voz": "Ellos cavaron con las manos para pasar un invierno. Medio siglo después, un ejército cavó una ciudad entera dentro del hielo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D13g",
+     "texto": "Ellos cavaron con las manos para pasar un invierno. Medio siglo después, un ejército cavó una ciudad entera dentro del hielo."
+    }
+   ]
+  }
+ ]
+}

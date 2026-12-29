@@ -1,0 +1,134 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6500,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "alt_b8",
+   "texto": "His name was Salomon August Ahn-dray. An engineer at the patent office, with a radical idea.",
+   "voz": "His name was Salomon August Ahn-dray. An engineer at the patent office, with a radical idea.",
+   "pausa": 0.75,
+   "lineas": [
+    "b8"
+   ]
+  },
+  {
+   "id": "alt_b11",
+   "texto": "He was no inexperienced adventurer. He had spent a whole Arctic winter on Spitsbergen, working under the meteorologist Nils Ek-holm.",
+   "voz": "He was no inexperienced adventurer. He had spent a whole Arctic winter on Spitsbergen, working under the meteorologist Nils Ek-holm.",
+   "pausa": 0.75,
+   "lineas": [
+    "b11"
+   ]
+  },
+  {
+   "id": "alt_d1",
+   "texto": "Varnished silk, three layers thick. Taller than a six-storey building, and filled with hydrogen.",
+   "voz": "Varnished silk, three layers thick. Taller than a six-storey building, and filled with hydrogen.",
+   "pausa": 0.75,
+   "lineas": [
+    "d1"
+   ]
+  },
+  {
+   "id": "alt_d5",
+   "texto": "The ropes would drag across the ice and hold the balloon back, just enough for a sail to push it a little to one side. That was the whole idea.",
+   "voz": "The ropes would drag across the ice and hold the balloon back, just enough for a sail to push it a little to one side. That was the whole idea.",
+   "pausa": 0.75,
+   "lineas": [
+    "d5"
+   ]
+  },
+  {
+   "id": "alt_e6",
+   "texto": "The Eagle was leaking: every day it lost enough gas to carry about sixty-eight kilos.",
+   "voz": "The Eagle was leaking: every day it lost enough gas to carry about sixty-eight kilos.",
+   "pausa": 0.75,
+   "lineas": [
+    "e6"
+   ]
+  },
+  {
+   "id": "alt_e8n",
+   "texto": "Ahn-dray kept the plan. The balloon would fly as it was.",
+   "voz": "Ahn-dray kept the plan. The balloon would fly as it was.",
+   "pausa": 0.75,
+   "lineas": [
+    "e8n"
+   ]
+  },
+  {
+   "id": "alt_f11",
+   "texto": "The balloon shoots far higher than planned. Without its ropes, Ahn-dray can no longer steer. From now on, the wind decides.",
+   "voz": "The balloon shoots far higher than planned. Without its ropes, Ahn-dray can no longer steer. From now on, the wind decides.",
+   "pausa": 0.75,
+   "lineas": [
+    "f11"
+   ]
+  },
+  {
+   "id": "alt_i7",
+   "texto": "More than a century later, the Swedish researcher Björn Lantz retraced their route, using the positions they had measured themselves.",
+   "voz": "More than a century later, the Swedish researcher Björn Lantz retraced their route, using the positions they had measured themselves.",
+   "pausa": 0.75,
+   "lineas": [
+    "i7"
+   ]
+  },
+  {
+   "id": "alt_i12",
+   "texto": "Lantz later suggested why. Sea ice doesn't drift straight with the wind. It veers off to the side, to the right in the Northern Hemisphere, like a raft caught in a turning current.",
+   "voz": "Lantz later suggested why. Sea ice doesn't drift straight with the wind. It veers off to the side, to the right in the Northern Hemisphere, like a raft caught in a turning current.",
+   "pausa": 0.75,
+   "lineas": [
+    "i12"
+   ]
+  },
+  {
+   "id": "alt_n9",
+   "texto": "Could it have been the stove? The explorer Vilhjalmur Stefansson suggested carbon monoxide, in a closed tent.",
+   "voz": "Could it have been the stove? The explorer Vilhjalmur Stefansson suggested carbon monoxide, in a closed tent.",
+   "pausa": 0.75,
+   "lineas": [
+    "n9"
+   ]
+  },
+  {
+   "id": "alt_n10",
+   "texto": "Or the food? In nineteen fifty-two, the Danish doctor Ernst Tryde proposed trichinosis, a parasite in undercooked polar bear meat. He reported finding traces of it in bear remains from the camp.",
+   "voz": "Or the food? In nineteen fifty-two, the Danish doctor Ernst Tryde proposed trichinosis, a parasite in undercooked polar bear meat. He reported finding traces of it in bear remains from the camp.",
+   "pausa": 0.75,
+   "lineas": [
+    "n10"
+   ]
+  },
+  {
+   "id": "alt_k0",
+   "texto": "Back in Sweden, nobody knew any of this. The summer of eighteen ninety-seven passed without news. Then the autumn. Then the winter.",
+   "voz": "Back in Sweden, nobody knew any of this. The summer of eighteen ninety-seven passed without news. Then the autumn. Then the winter.",
+   "pausa": 0.75,
+   "lineas": [
+    "k0"
+   ]
+  },
+  {
+   "id": "alt_l2n",
+   "texto": "This is where our story began: the boat, half buried in the snow.",
+   "voz": "This is where our story began: the boat, half buried in the snow.",
+   "pausa": 0.75,
+   "lineas": [
+    "l2n"
+   ]
+  }
+ ]
+}

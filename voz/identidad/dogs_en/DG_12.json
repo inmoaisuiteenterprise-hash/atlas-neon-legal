@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 23400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W08c_W08d",
+   "texto": "Musgrave turns straight back, in a little ship called the Flying Scud, for the two men he left behind. It's August 23rd. They're running down the east coast. And on the side of a mountain, something is rising.",
+   "voz": "Musgrave turns straight back, in a little ship called the Flying Scud, for the two men he left behind. It's August 23rd. They're running down the east coast. And on the side of a mountain, something is rising.",
+   "pausa": 0.75,
+   "lineas": [
+    "W08c",
+    "W08d"
+   ],
+   "frases": [
+    {
+     "id": "W08c",
+     "texto": "Musgrave turns straight back, in a little ship called the Flying Scud, for the two men he left behind."
+    },
+    {
+     "id": "W08d",
+     "texto": "It's August 23rd. They're running down the east coast. And on the side of a mountain, something is rising."
+    }
+   ]
+  },
+  {
+   "id": "W08e",
+   "texto": "We saw, he writes, or thought we saw, smoke. The others were positive. He was the only one who wasn't sure.",
+   "voz": "We saw, he writes, or thought we saw, smoke. The others were positive. He was the only one who wasn't sure.",
+   "pausa": 0.75,
+   "lineas": [
+    "W08e"
+   ],
+   "frases": [
+    {
+     "id": "W08e",
+     "texto": "We saw, he writes, or thought we saw, smoke. The others were positive. He was the only one who wasn't sure."
+    }
+   ]
+  }
+ ]
+}

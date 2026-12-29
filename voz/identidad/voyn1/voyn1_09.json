@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 87500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v03_2",
+   "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado. Imagina una carta que dijera: la puerta, la puerta, la puerte, la puerta.",
+   "voz": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado. Imagina una carta que dijera: la puerta, la puerta, la puerte, la puerta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V03c",
+     "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado."
+    },
+    {
+     "id": "V03d",
+     "texto": "Imagina una carta que dijera: la puerta, la puerta, la puerte, la puerta."
+    }
+   ]
+  },
+  {
+   "id": "v06_1",
+   "texto": "En 1912, un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los jesuitas. Promete no decir nunca dónde. Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon. Solo le falta alguien que lo lea.",
+   "voz": "En mil novecientos doce, un librero llamado Uílfrid Vóinich compra en Italia un lote de manuscritos a los jesuitas. Promete no decir nunca dónde. Está convencido de que tiene el libro secreto de un sabio medieval, Róyer Béicon. Solo le falta alguien que lo lea.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V06a",
+     "texto": "En 1912, un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los jesuitas. Promete no decir nunca dónde."
+    },
+    {
+     "id": "V06b",
+     "texto": "Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon. Solo le falta alguien que lo lea."
+    }
+   ]
+  },
+  {
+   "id": "v09_4",
+   "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno siente que está a punto de entender. Cada especialista lee algo distinto.",
+   "voz": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno siente que está a punto de entender. Cada especialista lee algo distinto.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V09g",
+     "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas."
+    },
+    {
+     "id": "V09h",
+     "texto": "Es el único lugar del libro donde uno siente que está a punto de entender. Cada especialista lee algo distinto."
+    }
+   ]
+  }
+ ]
+}

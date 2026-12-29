@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Siguiendo esa dirección, a un kilómetro y medio de la tienda, en el borde del bosque, hay un gran pino siberiano. En los informes rusos lo llaman «el cedro».",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Al pie del árbol, los restos de una pequeña hoguera. Y dos cuerpos: Iúri Doróshenko y Iúri Krivoníshenko. Llevan poca ropa, casi la ropa interior.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "En el pino hay ramas rotas hasta unos cinco metros de altura. Como si alguien hubiera trepado para conseguir leña… o para mirar hacia la tienda.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Entre el árbol y la tienda aparecen los siguientes. Ígor Diátlov, a unos trescientos metros. Zinaída Kolmogórova, a unos seiscientos treinta. Y el cinco de marzo, bajo la nieve, Rustem Slobodín, a unos cuatrocientos ochenta.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Los tres en la línea entre el bosque y la tienda. La posición de los cuerpos hizo pensar a los investigadores que intentaban volver.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Faltan cuatro. Durante semanas los buscan con sondas, en una nieve que en algunos puntos tiene varios metros de profundidad.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Y mientras tanto, la fiscalía empieza a hacer preguntas.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

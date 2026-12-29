@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Volvamos al baño. En nórdico antiguo, el sábado se llamaba «laugardagr»: el día del baño. En Escandinavia, el nombre del sábado aún viene de ahí.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Pero no todos los vieron tan limpios. Hacia el año novecientos veintidós, el viajero árabe Ibn Fadlán convivió con los rus, comerciantes escandinavos del río Volga.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Cuenta que cada mañana pasaba una sola palangana de hombre en hombre… y cada uno se lavaba la cara, se peinaba, se sonaba la nariz y escupía en ella.",
+   "pausa": 0.45
+  }
+ ]
+}

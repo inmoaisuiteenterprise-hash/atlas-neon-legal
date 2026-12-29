@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13100,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "D07_D07",
+   "texto": "And that became the rule. If it doesn't come back, it isn't a discovery. It's a ghost story.",
+   "voz": "And that became the rule. If it doesn't come back, it isn't a discovery. It's a ghost story.",
+   "pausa": 0.75,
+   "lineas": [
+    "D07"
+   ],
+   "frases": [
+    {
+     "id": "D07",
+     "texto": "And that became the rule. If it doesn't come back, it isn't a discovery. It's a ghost story."
+    }
+   ]
+  },
+  {
+   "id": "E01_E03",
+   "texto": "Which takes us back to Australia. Summer, 2020. Once again, it's a student. An intern named Shane Smith is going through the old recordings, and finds the tone. The team gives it a name. Breakthrough Listen Candidate One. B. L. C. One.",
+   "voz": "Which takes us back to Australia. Summer, 2020. Once again, it's a student. An intern named Shane Smith is going through the old recordings, and finds the tone. The team gives it a name. Breakthrough Listen Candidate One. B. L. C. One.",
+   "pausa": 0.75,
+   "lineas": [
+    "E01",
+    "E02",
+    "E03"
+   ],
+   "frases": [
+    {
+     "id": "E01",
+     "texto": "Which takes us back to Australia."
+    },
+    {
+     "id": "E02",
+     "texto": "Summer, 2020. Once again, it's a student. An intern named Shane Smith is going through the old recordings, and finds the tone."
+    },
+    {
+     "id": "E03",
+     "texto": "The team gives it a name. Breakthrough Listen Candidate One. B L C One."
+    }
+   ]
+  }
+ ]
+}

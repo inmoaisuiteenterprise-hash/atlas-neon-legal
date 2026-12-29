@@ -1,0 +1,28 @@
+{
+ "trabajo": "a536fondos2",
+ "trozos": 4,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture, book, books, bookshelf, chimney, glass window, skull, skeleton, corpse, minaret, mosque, tower spire, modern house, windows, person, people, tiny figures",
+ "imagenes": [
+  {
+   "id": "constantinopla",
+   "prompt": "ancient Roman city of the 6th century on a hill by the sea, low stone houses with red tile roofs, Roman city walls with square towers, a large church with one low wide dome, harbor with small wooden sailing ships, pale veiled sun in grey haze, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5300
+  },
+  {
+   "id": "china",
+   "prompt": "ancient Chinese village in summer during a snowfall, wooden houses with curved grey tiled roofs, green rice paddies and green trees covered with white snow, heavy snow falling, grey sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5301
+  },
+  {
+   "id": "campo",
+   "prompt": "ancient Roman countryside farm, small stone farmhouse with a red tile roof and no windows, field of dead grey wheat, frost, pale weak sun like the moon behind thick grey haze, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5302
+  },
+  {
+   "id": "mina",
+   "prompt": "dark entrance of a mine tunnel dug into a rocky hillside, wooden beams framing the tunnel, wooden cart with grey ore stones, torches, pine forest, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold desaturated palette, hazy dim light, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 5303
+  }
+ ]
+}

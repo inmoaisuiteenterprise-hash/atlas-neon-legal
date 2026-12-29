@@ -1,0 +1,73 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "In Strindberg's diary, the entries keep getting shorter. The last one, from October seventh, is a single word: “Moving.”",
+   "pausa": 0.5
+  },
+  {
+   "texto": "The next day, the eighth, Ahn-dray writes his last legible entry. He mentions gathering driftwood and whale bones to build something.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "They seemed to be preparing for winter.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "And then, silence.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Strindberg appears to have been the first to die. His companions laid him in a cleft between the rocks and covered him with stones.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Soon after, the other two died. When exactly, and why, no surviving document says.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "And this is what doesn't fit.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Researchers have long pointed out that the last camp still held food, fuel and ammunition. The diaries describe men who were exhausted, but not starving.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "The explorer Vilhjalmur Stefansson suggested carbon monoxide from the stove, inside a closed tent.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "In nineteen fifty-two, the Danish doctor Ernst Tryde proposed the best-known theory: trichinosis, a parasite infection from undercooked polar bear meat. He reported finding traces of the parasite in bear remains collected at the camp.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "But the diaries do not describe the fever that infection usually brings. And other Arctic travelers ate bear for months without falling ill.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "In two thousand, the toxicologist Mark Personne proposed botulism. Others have suggested lead poisoning, scurvy, or simply cold, exhaustion and dehydration after almost three months on the ice.",
+   "pausa": 0.5
+  }
+ ]
+}

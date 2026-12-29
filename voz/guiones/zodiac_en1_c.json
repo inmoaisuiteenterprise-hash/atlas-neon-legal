@@ -1,0 +1,99 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "December twentieth, nineteen sixty-eight.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Five days before Christmas.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Betty Lou Jensen is sixteen and goes to Hogan High School in Vallejo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "David Faraday, seventeen, goes to the city's public high school.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "It's their first date.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They've promised Betty Lou's parents they'll be home by eleven.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "After stopping by a friend's house, David drives his mother's Rambler out to Lake Herman Road: a hilly road with no lights, between Vallejo and Benicia.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Next to the gate of a pumping station there's a gravel turnout where couples park to talk in private.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Between ten fifteen and ten thirty, a driver sees the car parked there.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Around eleven, someone else sees it again.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Shortly after, a second car arrives.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Minutes later, a woman driving toward Benicia found the two teenagers on the ground next to the Rambler.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "She sped off for help and flagged down a patrol car.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Betty Lou died at the scene.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "David, on the way to the hospital.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Nothing had been taken.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "There were no witnesses.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "There was no motive.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Solano County investigators talked to families, classmates and ex-boyfriends.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Within a few weeks, the leads ran dry.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "For more than six months, nothing else happened.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Until, on the night of July fourth, someone decided the police needed to know it hadn't been an isolated crime.",
+   "pausa": 1.15
+  }
+ ]
+}

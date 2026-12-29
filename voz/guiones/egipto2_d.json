@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Volvamos al registro de faltas. Cubre doscientos ochenta días de un año de Ramsés segundo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según el Museo Británico, solo unos setenta fueron días de trabajo completos.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Las excusas: estar enfermo, embalsamar a un familiar, una picadura de escorpión… y la cerveza. Más de diez obreros faltaron para hacerla.",
+   "pausa": 0.45
+  }
+ ]
+}

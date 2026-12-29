@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 88000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v03_3",
+   "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas. En este libro no hay una sola palabra que puedas leer. Así que hemos dejado una.",
+   "voz": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas. En este libro no hay una sola palabra que puedas leer. Así que hemos dejado una.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V03e",
+     "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas."
+    },
+    {
+     "id": "V03f",
+     "texto": "En este libro no hay una sola palabra que puedas leer. Así que hemos dejado una."
+    }
+   ]
+  },
+  {
+   "id": "v06_2",
+   "texto": "Y aparece. William Newbold, profesor de la Universidad de Pensilvania. En 1921 anuncia que lo ha conseguido. Las letras, dice, son un engaño. El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos con lupa.",
+   "voz": "Y aparece. Uíliam Niúbold, profesor de la Universidad de Pensilvania. En mil novecientos veintiuno anuncia que lo ha conseguido. Las letras, dice, son un engaño. El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos con lupa.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V06c",
+     "texto": "Y aparece. William Newbold, profesor de la Universidad de Pensilvania. En 1921 anuncia que lo ha conseguido."
+    },
+    {
+     "id": "V06d",
+     "texto": "Las letras, dice, son un engaño. El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos con lupa."
+    }
+   ]
+  },
+  {
+   "id": "v09_5",
+   "texto": "Si no dice nada, ¿para qué? ¿Y para quién?",
+   "voz": "Si no dice nada, ¿para qué? ¿Y para quién?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V09i",
+     "texto": "Si no dice nada, ¿para qué? ¿Y para quién?"
+    }
+   ]
+  }
+ ]
+}

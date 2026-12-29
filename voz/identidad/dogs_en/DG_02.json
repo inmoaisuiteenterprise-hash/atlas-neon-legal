@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 21400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W02c_W02d",
+   "texto": "They have one piece of luck. The wreck stays wedged about fifty yards from the beach. They strip it for canvas, tools, and timber, and build a house. They call it Epigwaitt. A home by the wave.",
+   "voz": "They have one piece of luck. The wreck stays wedged about fifty yards from the beach. They strip it for canvas, tools, and timber, and build a house. They call it Epigwait. A home by the wave.",
+   "pausa": 0.75,
+   "lineas": [
+    "W02c",
+    "W02d"
+   ],
+   "frases": [
+    {
+     "id": "W02c",
+     "texto": "They have one piece of luck. The wreck stays wedged about fifty yards from the beach."
+    },
+    {
+     "id": "W02d",
+     "texto": "They strip it for canvas, tools, and timber, and build a house. They call it Epigwaitt. A home by the wave."
+    }
+   ]
+  },
+  {
+   "id": "W02e_W02f",
+   "texto": "Three weeks after the wreck, they hear something far away. It sounds like a dog, barking. Nobody sees a thing. And after a while, they almost forget about it.",
+   "voz": "Three weeks after the wreck, they hear something far away. It sounds like a dog, barking. Nobody sees a thing. And after a while, they almost forget about it.",
+   "pausa": 0.75,
+   "lineas": [
+    "W02e",
+    "W02f"
+   ],
+   "frases": [
+    {
+     "id": "W02e",
+     "texto": "Three weeks after the wreck, they hear something far away. It sounds like a dog, barking."
+    },
+    {
+     "id": "W02f",
+     "texto": "Nobody sees a thing. And after a while, they almost forget about it."
+    }
+   ]
+  }
+ ]
+}

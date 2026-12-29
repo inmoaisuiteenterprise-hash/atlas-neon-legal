@@ -1,0 +1,42 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Así que separemos lo que sabemos de lo que suponemos. Sabemos que el grupo montó la tienda cavando en la ladera. Que la abrió desde dentro. Que bajó hacia el bosque mal vestido, a una temperatura de unos veinticinco o treinta grados bajo cero. Que encendió un fuego. Que algunos intentaron volver. Y que seis murieron de hipotermia.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Sabemos que tres sufrieron lesiones graves, sin heridas externas importantes. Y sabemos que había radiación en algunas prendas, sin que nadie llegara a demostrar su origen.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Lo que no sabemos es el momento exacto en que se produjeron esas lesiones. Ni qué los hizo salir con tanta prisa. Ni por qué no volvieron a la tienda cuando todo pasó.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "La hipótesis de la placa de nieve explica más hechos que ninguna otra, y con menos supuestos. Es, probablemente, la mejor explicación que tenemos.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Pero «la mejor explicación» no es lo mismo que «lo que pasó». Y en este caso, nadie sobrevivió para contarlo.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Quizá eso es lo más inquietante de esta historia. No que haya algo imposible en ella. Sino que una sucesión de decisiones razonables, tomadas por personas preparadas, en la oscuridad y con muy poco tiempo, pudo bastar.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Iúri Iúdin, el que se volvió, pasó el resto de su vida haciéndose las mismas preguntas. Reconoció las pertenencias de sus amigos para la investigación, y murió en dos mil trece, a los setenta y cinco años, sin una respuesta definitiva.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Ígor, Zinaída, Liudmíla, Iúri, Alexander, Iúri, Rustem, Nikolái y Semión. La montaña donde murieron sigue sin cambiar. Y el paso que hay junto a ella lleva desde entonces el nombre del primero de ellos.",
+   "pausa": 1.15
+  }
+ ]
+}

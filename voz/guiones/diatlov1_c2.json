@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Zolotarióv se unió al grupo casi en el último momento. Era mucho mayor que los demás, había combatido en la guerra y llegaba de fuera de los Urales.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Su presencia ha alimentado décadas de especulación. Pero conviene separar los hechos de las sospechas: en las fotos del viaje aparece integrado, bromeando con Tibó-Briñól. Ningún documento del expediente le atribuye otra misión que la de hacer la ruta.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "El material que llevan es el habitual en estas travesías: esquís, una tienda de lona para todos, mantas, una sierra, hachas, una estufa plegable, comida para unas dos semanas.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Y algo que hoy nos resulta valiosísimo: varias cámaras de fotos. Gracias a ellas, y a los diarios, este es uno de los pocos misterios de su época que podemos seguir casi día a día.",
+   "pausa": 0.42
+  }
+ ]
+}

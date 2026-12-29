@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "In the summer of nineteen thirty, a small Norwegian sealing ship, the Brat-vog, was carrying a scientific expedition led by the geologist Gunnar Horn.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And the ship managed to get close to White Island, which is almost always surrounded by ice.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "While they were hunting, two of the sailors, Olav Salen and Karl Toos-vik, saw a piece of metal sticking out of the snow. It was the boat.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Next to it lay Ahn-dray's diary and his remains. And in the crevice in the rocks, Strindberg.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In a pile of stones, Horn left a note: “In this place, the Norwegian expedition to Franz Josef Land found the remains of the Swedish Ahn-dray expedition. White Island, August sixth, nineteen thirty.”",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The news went around the world. And a race to reach the island began.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The Swedish newspaper Dah-gens Nee-heter chartered another ship, the Ees-byurn, and sent the journalist Knut Stoobendorf.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On September fifth they landed. They found Frenkel's body. And the tin box with Strindberg's rolls of film, his notebook and his maps.",
+   "pausa": 0.6
+  }
+ ]
+}

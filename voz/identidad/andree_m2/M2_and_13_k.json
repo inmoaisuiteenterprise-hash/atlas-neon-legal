@@ -1,0 +1,28 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6130,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "k01",
+   "texto": "In Sweden, the summer of eighteen ninety-seven passed without news. Then the autumn. Then the winter. For thirty-three years, the fate of the Eagle remained one of the great unanswered questions of the Arctic. And the answer came by chance.",
+   "voz": "In Sweden, the summer of eighteen ninety-seven passed without news. Then the autumn. Then the winter. For thirty-three years, the fate of the Eagle remained one of the great unanswered questions of the Arctic. And the answer came by chance.",
+   "pausa": 0,
+   "lineas": [
+    "k0",
+    "k3",
+    "k4"
+   ]
+  }
+ ]
+}

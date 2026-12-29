@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 131000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w08_1",
+   "texto": "Volvamos al agua. Durante todo ese tiempo, casi todos intentaban leer las letras. En 2020, Lisa Fagin Davis publicó otra cosa: quién las había escrito.",
+   "voz": "Volvamos al agua. Durante todo ese tiempo, casi todos intentaban leer las letras. En dos mil veinte, Lisa Féiguin Déivis publicó otra cosa: quién las había escrito.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08a",
+     "texto": "Volvamos al agua. Durante todo ese tiempo, casi todos intentaban leer las letras. En 2020, Lisa Fagin Davis publicó otra cosa: quién las había escrito."
+    }
+   ]
+  }
+ ]
+}

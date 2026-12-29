@@ -1,0 +1,68 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The film had spent thirty-three years between ice and water.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A photography specialist at the Royal Institute of Technology in Stockholm, John Herts-berg, took on the job of developing it.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "There were two hundred forty exposed frames. He managed to save ninety-three.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The downed balloon on the ice. The tents. The overturned sledges. A dead bear.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And three men, tiny, in a white desert.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Messages from a photographer who was no longer there.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "On October fifth, nineteen thirty, the remains arrived in Stockholm. It was one of the most solemn national days of mourning Sweden can remember.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "There was a ceremony in Stockholm's cathedral, the Stor-sheer-kan.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Today, the three of them rest together in the Norra cemetery, north of the city.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And then a decision was made that still haunts researchers today.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The bodies were cremated. Without a thorough examination. Without keeping samples.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "With them went the evidence that could have told us what killed them.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

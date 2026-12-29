@@ -1,0 +1,68 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6150,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "m01",
+   "texto": "The film had spent thirty-three years between ice and water. A photography specialist at the Royal Institute of Technology in Stockholm, John Herts-berg, took on the job of developing it. There were about two hundred forty exposed frames. He managed to save ninety-three.",
+   "voz": "The film had spent thirty-three years between ice and water. A photography specialist at the Royal Institute of Technology in Stockholm, John Herts-berg, took on the job of developing it. There were about two hundred forty exposed frames. He managed to save ninety-three.",
+   "pausa": 0.75,
+   "lineas": [
+    "m0",
+    "m1",
+    "m2"
+   ]
+  },
+  {
+   "id": "m02",
+   "texto": "The grounded balloon on the ice. The tents. The sledges. A hunted bear. And three men, tiny, in a white desert. Messages from a photographer who was no longer there.",
+   "voz": "The grounded balloon on the ice. The tents. The sledges. A hunted bear. And three men, tiny, in a white desert. Messages from a photographer who was no longer there.",
+   "pausa": 0.75,
+   "lineas": [
+    "m3",
+    "m4",
+    "m6"
+   ]
+  },
+  {
+   "id": "m03",
+   "texto": "Together, the diaries, Frenkel's weather journal, the position fixes and those photographs made it possible to rebuild the expedition almost day by day.",
+   "voz": "Together, the diaries, Frenkel's weather journal, the position fixes and those photographs made it possible to rebuild the expedition almost day by day.",
+   "pausa": 0.75,
+   "lineas": [
+    "m7"
+   ]
+  },
+  {
+   "id": "m04",
+   "texto": "On October fifth, nineteen thirty, the three men were brought home to Stockholm. It was one of the largest days of national mourning Sweden had ever seen. But before that, a decision was made that researchers still regret.",
+   "voz": "On October fifth, nineteen thirty, the three men were brought home to Stockholm. It was one of the largest days of national mourning Sweden had ever seen. But before that, a decision was made that researchers still regret.",
+   "pausa": 0.75,
+   "lineas": [
+    "m9",
+    "m11"
+   ]
+  },
+  {
+   "id": "m05",
+   "texto": "The remains were cremated. Without a thorough examination. Without keeping samples. And with them went the evidence that might have answered the last question.",
+   "voz": "The remains were cremated. Without a thorough examination. Without keeping samples. And with them went the evidence that might have answered the last question.",
+   "pausa": 0,
+   "lineas": [
+    "m12",
+    "m13"
+   ]
+  }
+ ]
+}

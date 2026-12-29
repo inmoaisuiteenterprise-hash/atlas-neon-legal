@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.05,
+ "expr_tope": 4.0,
+ "sim_min": 0.97,
+ "semilla": 12700,
+ "bloques": [
+  {
+   "id": "OB",
+   "texto": "No existe ninguna prueba. Y sería un secreto muy difícil de guardar: cualquier país con una buena antena podría escuchar lo mismo.",
+   "voz": "No existe ninguna prueba. Y sería un secreto muy difícil de guardar: cualquier país con una buena antena podría escuchar lo mismo.",
+   "pausa": 0.8,
+   "lineas": [
+    "O2"
+   ]
+  }
+ ]
+}

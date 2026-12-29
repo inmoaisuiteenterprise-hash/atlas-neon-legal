@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 62500,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c04_3r",
+   "texto": "Décadas después recordaba el túnel principal: nueve metros hasta el techo, y él, calculaba, a unos veinte metros bajo la superficie. Fuera, la tormenta. Dentro, comedor, peluquería y duchas calientes. Eso es lo que sabemos hoy.",
+   "voz": "Décadas después recordaba el túnel principal: nueve metros hasta el techo, y él, calculaba, a unos veinte metros bajo la superficie. Fuera, la tormenta. Dentro, comedor, peluquería y duchas calientes. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c04_1r",
+   "texto": "Mientras tanto, la ciudad abre sus puertas a las cámaras. Y hace algo extraño para una base militar: invita a dos chicos. Son scouts. Uno viene de Kansas. El otro es danés, tiene 18 años y se llama Søren Gregersen. Eso es lo que sabemos hoy.",
+   "voz": "Mientras tanto, la ciudad abre sus puertas a las cámaras. Y hace algo extraño para una base militar: invita a dos chicos. Son escáuts. Uno viene de Kansas. El otro es danés, tiene dieciocho años y se llama Séren Grégersen. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

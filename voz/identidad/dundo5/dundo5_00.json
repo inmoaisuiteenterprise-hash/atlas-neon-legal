@@ -1,0 +1,95 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 82000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e01_1",
+   "texto": "Parecen tumbas. Pero dentro hay hombres vivos. Quince náufragos pasaron aquí el invierno de 1907, bajo tierra, en una isla que los mapas llamaban Decepción. De noche, algo los golpeaba en la oscuridad.",
+   "voz": "Parecen tumbas. Pero dentro hay hombres vivos. Quince náufragos pasaron aquí el invierno de mil novecientos siete, bajo tierra, en una isla que los mapas llamaban Decepción. De noche, algo los golpeaba en la oscuridad.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E01a",
+     "texto": "Parecen tumbas. Pero dentro hay hombres vivos."
+    },
+    {
+     "id": "E01b",
+     "texto": "Quince náufragos pasaron aquí el invierno de 1907, bajo tierra, en una isla que los mapas llamaban Decepción."
+    },
+    {
+     "id": "E01c",
+     "texto": "De noche, algo los golpeaba en la oscuridad."
+    }
+   ]
+  },
+  {
+   "id": "e06_1",
+   "texto": "Las primeras noches duermen bajo una vela rota. Y una de ellas los despierta un chillido. Luego otro. Luego cientos, dando vueltas alrededor. Salen, y no ven nada. De pronto, un hombre cae al suelo. ¿Quién me ha pegado?",
+   "voz": "Las primeras noches duermen bajo una vela rota. Y una de ellas los despierta un chillido. Luego otro. Luego cientos, dando vueltas alrededor. Salen, y no ven nada. De pronto, un hombre cae al suelo. ¿Quién me ha pegado?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E06a",
+     "texto": "Las primeras noches duermen bajo una vela rota. Y una de ellas los despierta un chillido."
+    },
+    {
+     "id": "E06b",
+     "texto": "Luego otro. Luego cientos, dando vueltas alrededor."
+    },
+    {
+     "id": "E06c",
+     "texto": "Salen, y no ven nada. De pronto, un hombre cae al suelo. ¿Quién me ha pegado?"
+    }
+   ]
+  },
+  {
+   "id": "e10_3",
+   "texto": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo. Cada vez está más cerca. Y entonces, despacio, gira.",
+   "voz": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo. Cada vez está más cerca. Y entonces, despacio, gira.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10g",
+     "texto": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo."
+    },
+    {
+     "id": "E10h",
+     "texto": "Cada vez está más cerca."
+    },
+    {
+     "id": "E10i",
+     "texto": "Y entonces, despacio, gira."
+    }
+   ]
+  },
+  {
+   "id": "e14_3",
+   "texto": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre. Lo enterró en 1865 la tripulación de un barco, el Flying Scud. La tumba siguiente pudo ser la de cualquiera de ellos.",
+   "voz": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre. Lo enterró en mil ochocientos sesenta y cinco la tripulación de un barco, el Fláin Scad. La tumba siguiente pudo ser la de cualquiera de ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E14e",
+     "texto": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre. Lo enterró en 1865 la tripulación de un barco, el Flying Scud."
+    },
+    {
+     "id": "E14f",
+     "texto": "La tumba siguiente pudo ser la de cualquiera de ellos."
+    }
+   ]
+  }
+ ]
+}

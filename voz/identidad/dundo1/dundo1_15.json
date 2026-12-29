@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 78500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d04_3",
+   "texto": "Están en un peñasco de menos de tres kilómetros cuadrados. Ellos no lo sabían aún, pero en los mapas ya tenía nombre: Disappointment. Isla Decepción. La caseta existe. Está a más de seis kilómetros de mar y, después, al otro lado de la isla grande.",
+   "voz": "Están en un peñasco de menos de tres kilómetros cuadrados. Ellos no lo sabían aún, pero en los mapas ya tenía nombre: Disapóintment. Isla Decepción. La caseta existe. Está a más de seis kilómetros de mar y, después, al otro lado de la isla grande.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D04f",
+     "texto": "Están en un peñasco de menos de tres kilómetros cuadrados. Ellos no lo sabían aún, pero en los mapas ya tenía nombre: Disappointment. Isla Decepción."
+    },
+    {
+     "id": "D04g",
+     "texto": "La caseta existe. Está a más de seis kilómetros de mar y, después, al otro lado de la isla grande."
+    }
+   ]
+  },
+  {
+   "id": "d08_2",
+   "texto": "Y entonces, gira. Mantienen el fuego vivo toda la noche. Por la mañana, el mar está vacío. El tercer oficial, Knudsen, no tuvo dudas. Tuvieron que ver el humo de día y las llamas de noche, dijo. Y no hicieron caso.",
+   "voz": "Y entonces, gira. Mantienen el fuego vivo toda la noche. Por la mañana, el mar está vacío. El tercer oficial, Nudsen, no tuvo dudas. Tuvieron que ver el humo de día y las llamas de noche, dijo. Y no hicieron caso.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D08e",
+     "texto": "Y entonces, gira."
+    },
+    {
+     "id": "D08f",
+     "texto": "Mantienen el fuego vivo toda la noche. Por la mañana, el mar está vacío."
+    },
+    {
+     "id": "D08g",
+     "texto": "El tercer oficial, Knudsen, no tuvo dudas. Tuvieron que ver el humo de día y las llamas de noche, dijo. Y no hicieron caso."
+    }
+   ]
+  },
+  {
+   "id": "d11_4",
+   "texto": "Creen que son cazadores de focas. Uno les grita, como a unos desconocidos, que hay mejor sitio para desembarcar al otro lado. Hasta que el bote llega a la orilla, y ven las caras. Nadie había venido a rescatarlos. Se habían rescatado ellos.",
+   "voz": "Creen que son cazadores de focas. Uno les grita, como a unos desconocidos, que hay mejor sitio para desembarcar al otro lado. Hasta que el bote llega a la orilla, y ven las caras. Nadie había venido a rescatarlos. Se habían rescatado ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D11g",
+     "texto": "Creen que son cazadores de focas. Uno les grita, como a unos desconocidos, que hay mejor sitio para desembarcar al otro lado."
+    },
+    {
+     "id": "D11h",
+     "texto": "Hasta que el bote llega a la orilla, y ven las caras."
+    },
+    {
+     "id": "D11i",
+     "texto": "Nadie había venido a rescatarlos. Se habían rescatado ellos."
+    }
+   ]
+  }
+ ]
+}

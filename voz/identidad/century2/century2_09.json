@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 65500,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c09_5r",
+   "texto": "En 2019, en un laboratorio de Vermont, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena. Había ramitas. Hojas. Musgo. Eso es lo que sabemos hoy.",
+   "voz": "En dos mil diecinueve, en un laboratorio de Vermónt, pusieron un poco de esa tierra bajo el microscopio. Esperaban arena. Había ramitas. Hojas. Musgo. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c07_7r",
+   "texto": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del sí de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia 1966, la ciudad se quedó sola. Eso es lo que sabemos hoy.",
+   "voz": "El plan de los misiles también se había descartado. Por el hielo, por las disputas entre los propios militares y porque se dudaba del sí de Dinamarca. Los submarinos hacían mejor lo mismo. Hacia mil novecientos sesenta y seis, la ciudad se quedó sola. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

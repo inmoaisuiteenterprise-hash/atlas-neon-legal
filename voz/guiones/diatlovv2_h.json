@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Siguiendo esa dirección, a un kilómetro y medio de la tienda, en el borde del bosque, hay un gran pino siberiano. En los informes rusos lo llaman «el cedro».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Al pie del árbol, los restos de una pequeña hoguera. Y dos de ellos: Iúri Doróshenko y Iúri Krivoníshenko. Van muy poco abrigados para esa temperatura.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En el pino hay ramas rotas hasta unos cinco metros de altura. Como si alguien hubiera trepado para conseguir leña… o para mirar hacia la tienda.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Entre el árbol y la tienda aparecen los siguientes. Ígor Diátlov, a unos trescientos metros. Zinaída Kolmogórova, a unos seiscientos treinta. Y el cinco de marzo, bajo la nieve, Rustem Slobodín, a unos cuatrocientos ochenta.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Los tres en la línea entre el bosque y la tienda. La posición de los cuerpos hizo pensar a los investigadores que intentaban volver.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Faltan cuatro. Durante semanas los buscan con sondas, en una nieve que en algunos puntos tiene varios metros de profundidad.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y mientras tanto, la fiscalía empieza a hacer preguntas.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

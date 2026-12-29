@@ -1,0 +1,34 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "El problema de la avalancha parecía evidente. La pendiente sobre la tienda es suave. Los rescatadores no vieron restos de una avalancha. Y la tienda seguía en parte en pie.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "En dos mil diecinueve, la fiscalía rusa reabrió el caso. En julio de dos mil veinte, el fiscal Andréi Kuriákov presentó su conclusión: una avalancha obligó al grupo a salir de la tienda, y una visibilidad casi nula les impidió volver a encontrarla.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Según su reconstrucción, esa noche se veía a unos dieciséis metros.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Unos meses después, en enero de dos mil veintiuno, dos investigadores suizos publicaron en una revista científica revisada por expertos un estudio sobre el mecanismo: Johan Gom, de la Escuela Politécnica Federal de Lausana, y Alexander Púzrin, del Politécnico de Zúrich.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Su planteamiento parte de aquella foto: el grupo cortó la ladera para hacer la plataforma de la tienda. Ese corte debilitó la nieve que había por encima. Después, durante horas, el viento que bajaba por la ladera fue depositando más nieve arriba. Hasta que una placa relativamente pequeña se soltó… y cayó sobre la tienda.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "No una gran avalancha visible desde lejos. Una placa de nieve compacta, que pudo deslizarse unos metros y aplastar parte de la tienda.",
+   "pausa": 0.54
+  }
+ ]
+}

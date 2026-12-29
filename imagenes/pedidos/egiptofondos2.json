@@ -1,0 +1,73 @@
+{
+ "trabajo": "egiptofondos2",
+ "trozos": 13,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture",
+ "imagenes": [
+  {
+   "id": "nilo",
+   "prompt": "banks of the Nile river at sunrise, papyrus reeds, palm trees, mud brick houses, a small wooden boat, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1300
+  },
+  {
+   "id": "aldea",
+   "prompt": "street of an ancient Egyptian workers village, white mud brick houses with flat roofs and wooden doors, desert cliffs behind, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1301
+  },
+  {
+   "id": "tumba_obra",
+   "prompt": "corridor of an ancient Egyptian royal tomb under construction, half painted hieroglyph walls, oil lamps, stone chips on the floor, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1302
+  },
+  {
+   "id": "guiza",
+   "prompt": "the pyramids of Giza under construction, mud brick ramps, limestone blocks, tents, golden afternoon sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1303
+  },
+  {
+   "id": "panaderia",
+   "prompt": "ancient Egyptian bakery and brewery, clay ovens with fire, tall beer jars, bread loaves, grinding stones, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1304
+  },
+  {
+   "id": "templo",
+   "prompt": "back wall of an ancient Egyptian temple, huge columns with hieroglyphs, sand, dusk sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1305
+  },
+  {
+   "id": "escriba",
+   "prompt": "ancient Egyptian scribe room, shelves with papyrus rolls, low table with ink palette and pottery shards, oil lamp, open doorway to the desert, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1306
+  },
+  {
+   "id": "medico",
+   "prompt": "ancient Egyptian healer room, jars of herbs, linen bandages, papyrus scrolls, amulets, oil lamps, open doorway, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1307
+  },
+  {
+   "id": "valle",
+   "prompt": "Valley of the Kings at night, rocky cliffs, a hidden tomb entrance, big moon, starry sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1308
+  },
+  {
+   "id": "tesoro",
+   "prompt": "pharaoh burial chamber full of gold treasure, golden chests, painted sarcophagus, torches, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1309
+  },
+  {
+   "id": "juicio",
+   "prompt": "ancient Egyptian court hall, painted columns, raised seat for the vizier, scribe desks, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1310
+  },
+  {
+   "id": "embalsamador",
+   "prompt": "ancient Egyptian embalming tent, stone table, bowls of white natron salt, canopic jars, linen rolls, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1311
+  },
+  {
+   "id": "palacio_eg",
+   "prompt": "pharaoh throne room, lotus columns, golden throne, blue and gold decorations, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, warm limited palette, crisp edges, children's animated series background art, empty scene, no people, no text",
+   "seed": 1312
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Veinte de julio de mil novecientos sesenta y nueve. Medio mundo mira la televisión: el ser humano pisa la Luna por primera vez.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Doce días después, el uno de agosto, tres redacciones de la bahía de San Francisco abren el correo de la mañana.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El Vallejo Times-Herald, el San Francisco Chronicle y el San Francisco Examiner reciben cartas casi idénticas, escritas a mano.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Todas empiezan igual: «Querido editor, soy el asesino de los dos adolescentes de la Navidad pasada en Lake Herman… y de la chica del cuatro de julio».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Para que nadie dude, el autor enumera detalles que solo conocía la policía: la marca de la munición, el número de disparos, cómo quedó cada escena.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Cada carta trae además un tercio de un mensaje cifrado. Filas de símbolos: círculos, triángulos, letras del revés.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y una exigencia: que lo publiquen en primera página. Si no, amenaza con volver a atacar durante todo el fin de semana.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Los tres periódicos acaban publicándolo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Para entender quién escribía esas cartas, y por qué la policía se las tomó tan en serio, hay que volver ocho meses atrás. A una carretera a las afueras de Benicia.",
+   "pausa": 1.0
+  }
+ ]
+}

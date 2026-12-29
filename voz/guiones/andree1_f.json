@@ -1,0 +1,57 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Estaban vivos. Tenían comida, armas, trineos y un pequeño bote.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pero estaban a cientos de kilómetros de cualquier lugar habitado.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cargaron los trineos con más de doscientos kilos cada uno. Y los trineos se rompían.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Una semana después tuvieron que dejar atrás comida y equipo, y quedarse con unos ciento treinta kilos por trineo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El plan era llegar a la Tierra de Francisco José, un archipiélago al sudeste.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y aquí empieza lo más cruel de esta historia.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Caminaban hacia el sudeste, día tras día, arrastrando los trineos entre bloques de hielo. Pero el hielo sobre el que caminaban también se movía.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y se movía en dirección contraria.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Andaban durante horas… y al calcular su posición, descubrían que estaban más lejos que al empezar.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "A principios de agosto lo asumieron y cambiaron de rumbo, hacia las islas del norte de Svalbard. Pero el viento y las corrientes volvieron a alejarlos.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Para comer, cazaban focas, morsas y osos polares.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y a pesar de todo, en el diario de Andrée hay momentos casi felices. El seis de agosto escribió una sola palabra: «¡Paraíso!».",
+   "pausa": 0.5
+  }
+ ]
+}

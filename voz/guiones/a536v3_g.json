@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Y cuando parecía que nada podía ir peor… llegó la peste.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "En el quinientos cuarenta y uno aparece en Pelusio, en Egipto, y viaja en los barcos del grano hasta Constantinopla.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Procopio escribió que, en los peores días, morían diez mil personas al día. Hoy se duda de esa cifra… pero hasta el emperador Justiniano enfermó. Y sobrevivió.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "En dos mil trece, el ADN confirmó al culpable: la misma bacteria que, ochocientos años después, causaría la peste negra.",
+   "pausa": 0.45
+  }
+ ]
+}

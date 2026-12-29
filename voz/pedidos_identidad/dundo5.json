@@ -1,0 +1,24 @@
+{
+ "trabajo": "dundo5",
+ "guiones": [
+  "dundo5_00",
+  "dundo5_01",
+  "dundo5_02",
+  "dundo5_03",
+  "dundo5_04",
+  "dundo5_05",
+  "dundo5_06",
+  "dundo5_07",
+  "dundo5_08",
+  "dundo5_09",
+  "dundo5_10",
+  "dundo5_11",
+  "dundo5_12",
+  "dundo5_13",
+  "dundo5_14",
+  "dundo5_15"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

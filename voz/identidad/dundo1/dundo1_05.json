@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 73500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d02_3",
+   "texto": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco. La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita: tierra.",
+   "voz": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco. La noche del seis al siete de marzo, media hora después de medianoche, el vigía grita: tierra.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D02c",
+     "texto": "El sol lleva dos días sin aparecer. Sin sol y sin brújula, nadie sabe con exactitud dónde está el barco."
+    },
+    {
+     "id": "D02d",
+     "texto": "La noche del 6 al 7 de marzo, media hora después de medianoche, el vigía grita: tierra."
+    }
+   ]
+  },
+  {
+   "id": "d05_5",
+   "texto": "Así se ve el campamento en una foto auténtica de aquel año. Parecen montones de hierba. Son sus casas. Y esa línea clara del fondo es la isla donde está la comida.",
+   "voz": "Así se ve el campamento en una foto auténtica de aquel año. Parecen montones de hierba. Son sus casas. Y esa línea clara del fondo es la isla donde está la comida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D05i",
+     "texto": "Así se ve el campamento en una foto auténtica de aquel año. Parecen montones de hierba. Son sus casas."
+    },
+    {
+     "id": "D05j",
+     "texto": "Y esa línea clara del fondo es la isla donde está la comida."
+    }
+   ]
+  },
+  {
+   "id": "d09_3",
+   "texto": "Es octubre. Cruzan más de seis kilómetros de océano en una cesta de lona. Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa.",
+   "voz": "Es octubre. Cruzan más de seis kilómetros de océano en una cesta de lona. Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D09e",
+     "texto": "Es octubre. Cruzan más de seis kilómetros de océano en una cesta de lona. Cuando se acaban las ramitas, le arrancan astillas al propio bote para alimentar la brasa."
+    }
+   ]
+  },
+  {
+   "id": "d13_3",
+   "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+   "voz": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D13f",
+     "texto": "Queda algo que ninguno pudo saber. Si aquel barco de agosto los vio. O si alguien, en su cubierta, miró una mancha gris en una ladera y pensó que era niebla."
+    }
+   ]
+  }
+ ]
+}

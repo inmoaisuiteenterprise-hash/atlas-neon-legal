@@ -1,0 +1,99 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 10300,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h14_1",
+   "texto": "Volvamos a la cruz. Los dos del Grafton dijeron que no. Los del Invercauld se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo.",
+   "voz": "Volvamos a la cruz. Los dos del Gráfton dijeron que no. Los del Ínvercold se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H14a",
+     "texto": "Volvamos a la cruz."
+    },
+    {
+     "id": "H14b",
+     "texto": "Los dos del Grafton dijeron que no. Los del Invercauld se fueron en mayo. Los de la tabla, si existieron, dejan de contar en marzo."
+    }
+   ]
+  },
+  {
+   "id": "h14_2",
+   "texto": "Queda la explicación más sencilla: que Musgrave hiciera bien en dudar. Que fuera un jirón de niebla agarrado a la montaña. Es la que mejor encaja. Pero nadie pudo demostrarla.",
+   "voz": "Queda la explicación más sencilla: que Másgreiv hiciera bien en dudar. Que fuera un jirón de niebla agarrado a la montaña. Es la que mejor encaja. Pero nadie pudo demostrarla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H14c",
+     "texto": "Queda la explicación más sencilla: que Musgrave hiciera bien en dudar. Que fuera un jirón de niebla agarrado a la montaña."
+    },
+    {
+     "id": "H14d",
+     "texto": "Es la que mejor encaja. Pero nadie pudo demostrarla."
+    }
+   ]
+  },
+  {
+   "id": "h14_3",
+   "texto": "Lo que sí sabemos es lo que vino después. Por aquel humo dudoso y por un nombre en una pizarra, alguien salió a buscar. Y dejó víveres en la isla para los siguientes.",
+   "voz": "Lo que sí sabemos es lo que vino después. Por aquel humo dudoso y por un nombre en una pizarra, alguien salió a buscar. Y dejó víveres en la isla para los siguientes.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H14e",
+     "texto": "Lo que sí sabemos es lo que vino después. Por aquel humo dudoso y por un nombre en una pizarra, alguien salió a buscar. Y dejó víveres en la isla para los siguientes."
+    }
+   ]
+  },
+  {
+   "id": "h14_4",
+   "texto": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino.",
+   "voz": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H14f",
+     "texto": "Hubo siguientes. Con los años se instalaron refugios con provisiones y postes que señalaban el camino."
+    }
+   ]
+  },
+  {
+   "id": "h14_5",
+   "texto": "En 1905 naufragó allí el Anjou. Sus veintidós hombres se refugiaron en la misma cala donde Musgrave echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos.",
+   "voz": "En mil novecientos cinco naufragó allí el Anyú. Sus veintidós hombres se refugiaron en la misma cala donde Másgreiv echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H14g",
+     "texto": "En 1905 naufragó allí el Anjou. Sus veintidós hombres se refugiaron en la misma cala donde Musgrave echó el ancla la noche del humo. A los nueve días encontraron un depósito con comida y mantas. Se salvaron todos."
+    }
+   ]
+  },
+  {
+   "id": "h14_6",
+   "texto": "Quizá nadie encendió nunca aquel fuego. Y aun así, fue la señal que hizo volver a alguien.",
+   "voz": "Quizá nadie encendió nunca aquel fuego. Y aun así, fue la señal que hizo volver a alguien.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H14h",
+     "texto": "Quizá nadie encendió nunca aquel fuego. Y aun así, fue la señal que hizo volver a alguien."
+    }
+   ]
+  }
+ ]
+}

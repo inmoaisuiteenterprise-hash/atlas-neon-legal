@@ -1,0 +1,127 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "July fourth, nineteen sixty-nine.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Independence Day.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Vallejo, a few miles from Lake Herman Road.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Darlene Ferrin is twenty-two and works as a waitress at a restaurant in town.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "That night she picks up Michael Mah-zho, nineteen, in her car.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "As they leave Michael's house, they notice a light-colored car following them.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Darlene drives out of town and, shortly before midnight, pulls into the empty parking lot at Blue Rock Springs, a park in the hills.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The other car pulls in behind them.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "It stops.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "It leaves… and a few minutes later, it comes back.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "A man gets out with a very bright flashlight, the way a patrol officer would.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He walks up on the passenger side.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The light blinds them.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And he opens fire.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Darlene did not survive.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Michael did, badly wounded.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He described a heavyset man with a broad face and short, curly hair.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "At twelve forty in the morning, the phone rings at the Vallejo police station.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A male voice, calm, with no accent.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "“I want to report a double murder.”",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He gives the exact location of the park.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And before hanging up, he adds:",
+   "pausa": 1.15
+  },
+  {
+   "texto": "“I also killed those kids last year.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "The call was made from a phone booth two blocks from the police station.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That's when the police understood two things.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "That Lake Herman and Blue Rock Springs were the work of the same person.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And that this person wanted them to know.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "What they didn't imagine was that next time, he wouldn't call.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He would write.",
+   "pausa": 1.15
+  }
+ ]
+}

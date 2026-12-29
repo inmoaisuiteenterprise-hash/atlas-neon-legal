@@ -1,0 +1,4 @@
+{"trabajo": "idv1",
+ "guiones": ["A_en_cast", "A_en_prueba", "A_es_cast", "A_es_prueba", "Ai_es_cast", "Ai_es_prueba", "B_es_cast", "B_es_prueba", "B_en_cast", "B_en_prueba", "C_diseno"],
+ "comparar": {"ref_en_b": "voz/refs/ref_obscurna_en_b.wav", "ref_es_l2": "voz/refs/ref_vox4_l2.wav", "ref_en_d": "voz/refs/ref_obscurna_en_d.wav",
+              "prod_en_andree": "salidas-andree_en5:a", "prod_es_exp04": "salidas-respuesta04:a1a"}}

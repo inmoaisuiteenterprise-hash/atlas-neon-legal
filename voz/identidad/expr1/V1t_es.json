@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "tomas": 4,
+ "semilla": 4100,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "p1",
+   "texto": "Pero hay otra forma de que nos vean. Sin escuchar nada. Cuando un planeta pasa por delante de su estrella, la luz de esa estrella baja un poco. Así hemos descubierto miles de mundos.",
+   "voz": "Pero hay otra forma de que nos vean. Sin escuchar nada. Cuando un planeta pasa por delante de su estrella, la luz de esa estrella baja un poco. Así hemos descubierto miles de mundos.",
+   "pausa": 0.75
+  },
+  {
+   "id": "p2",
+   "texto": "En dos mil veintiuno, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol? Encontraron mil setecientas quince estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años. Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "voz": "En dos mil veintiuno, las astrónomas Lisa Kaltenegger y Jackie Faherty hicieron la cuenta al revés: ¿desde qué estrellas se vería a la Tierra pasar por delante del Sol? Encontraron mil setecientas quince estrellas, a menos de trescientos veintiséis años luz, que han tenido esa vista en los últimos cinco mil años. Y setenta y cinco de ellas están tan cerca que nuestras ondas de radio ya las han alcanzado.",
+   "pausa": 0.95
+  },
+  {
+   "id": "p3",
+   "texto": "Desde allí, alguien con telescopios algo mejores que los nuestros podría analizar el aire de la Tierra a través de esa luz. No vería ciudades. Pero podría notar oxígeno, metano… y quizá gases que solo fabrica la industria. Es una hipótesis. Pero apunta a algo inquietante: quizá esconderse ya no sea una opción.",
+   "voz": "Desde allí, alguien con telescopios algo mejores que los nuestros podría analizar el aire de la Tierra a través de esa luz. No vería ciudades. Pero podría notar oxígeno, metano… y quizá gases que solo fabrica la industria. Es una hipótesis. Pero apunta a algo inquietante: quizá esconderse ya no sea una opción.",
+   "pausa": 0.0
+  }
+ ],
+ "ref": "refs/ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció."
+}

@@ -1,0 +1,43 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "And along one side of the canvas, long slashes.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "A forensic examiner in Sverdlovsk would later reach a conclusion about those cuts: they were made from the inside.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Downhill, in the snow, there are footprints.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Bare feet. Socks. A single boot.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Eight or nine people left the only shelter they had, at night, in temperatures around twenty-five below zero… and walked toward the forest.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "None of them came back.",
+   "pausa": 1.3
+  },
+  {
+   "texto": "But the tent wasn't the strangest part.",
+   "pausa": 0.75
+  },
+  {
+   "texto": "That came three months later, with the last four bodies.",
+   "pausa": 0.6
+  }
+ ]
+}

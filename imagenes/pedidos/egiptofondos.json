@@ -1,0 +1,73 @@
+{
+ "trabajo": "egiptofondos",
+ "trozos": 13,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light",
+ "imagenes": [
+  {
+   "id": "nilo",
+   "prompt": "banks of the Nile river in ancient Egypt at sunrise, papyrus reeds, mud brick houses, palm trees, small wooden boats, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 900
+  },
+  {
+   "id": "aldea",
+   "prompt": "ancient Egyptian workmen village of Deir el-Medina, narrow street between whitewashed mud brick houses, desert cliffs behind, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 901
+  },
+  {
+   "id": "tumba_obra",
+   "prompt": "inside an unfinished ancient Egyptian royal tomb corridor under construction, oil lamps, half painted hieroglyph walls, scaffolding, stone chips, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 902
+  },
+  {
+   "id": "guiza",
+   "prompt": "Giza pyramids under construction in ancient Egypt, ramps of mud brick, limestone blocks, workers camp tents in the foreground, dusty golden light, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 903
+  },
+  {
+   "id": "panaderia",
+   "prompt": "ancient Egyptian bakery and brewery, clay bread moulds, large beer jars, grinding stones, ovens with fire, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 904
+  },
+  {
+   "id": "templo",
+   "prompt": "rear wall of a great ancient Egyptian temple at dusk, huge sandstone columns with carved hieroglyphs, sand, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 905
+  },
+  {
+   "id": "escriba",
+   "prompt": "ancient Egyptian scribe office, shelves with papyrus rolls, ink palettes, limestone ostraca shards on a low table, oil lamp, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 906
+  },
+  {
+   "id": "medico",
+   "prompt": "ancient Egyptian house of healing, jars of herbs and ointments, papyrus scrolls, linen bandages, amulets, oil lamps, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 907
+  },
+  {
+   "id": "valle",
+   "prompt": "Valley of the Kings at night in ancient Egypt, rocky desert cliffs, hidden tomb entrance, moonlight, torches, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 908
+  },
+  {
+   "id": "tesoro",
+   "prompt": "inside a pharaoh pyramid burial chamber full of gold treasure, golden statues, painted sarcophagus, torchlight, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 909
+  },
+  {
+   "id": "juicio",
+   "prompt": "ancient Egyptian court of justice hall, painted columns, vizier seat on a dais, scribes desks, papyrus rolls, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 910
+  },
+  {
+   "id": "embalsamador",
+   "prompt": "ancient Egyptian embalming workshop tent, stone table, bowls of natron salt, canopic jars, linen bandages, jackal mask on a shelf, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 911
+  },
+  {
+   "id": "palacio_eg",
+   "prompt": "throne room of an Egyptian pharaoh palace, painted lotus columns, golden throne, blue and gold decorations, empty, dark storybook illustration, hand painted gouache, muted earthy palette, dramatic moody lighting, highly detailed, cinematic composition, wide shot",
+   "seed": 912
+  }
+ ]
+}

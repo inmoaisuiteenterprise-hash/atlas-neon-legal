@@ -1,0 +1,57 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Veinte de diciembre de mil novecientos sesenta y ocho. Faltan cinco días para Navidad.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Betty Lou Jensen tiene dieciséis años y estudia en el instituto Hogan, en Vallejo. David Faraday tiene diecisiete y va al instituto de Vallejo. Es su primera cita.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Han prometido a los padres de Betty Lou que volverán a las once.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Después de pasar por casa de una amiga, David conduce el Rambler de su madre hasta Lake Herman Road: una carretera de colinas, sin farolas, entre Vallejo y Benicia.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Junto a la verja de una estación de bombeo hay un ensanche de grava donde las parejas aparcan para hablar a solas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Entre las diez y cuarto y las diez y media, un conductor ve el coche aparcado. Hacia las once, alguien más lo vuelve a ver.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Poco después, llega un segundo coche.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Minutos más tarde, una mujer que conducía hacia Benicia encontró a los dos jóvenes en el suelo, junto al Rambler. Aceleró hasta el pueblo y paró a una patrulla.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Betty Lou murió allí mismo. David, de camino al hospital.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "No se habían llevado nada. No había testigos. No había un motivo.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Los investigadores del condado de Solano hablaron con familias, compañeros y antiguos novios. Las pistas se agotaron en pocas semanas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Durante más de seis meses no ocurrió nada más. Hasta que, la noche del cuatro de julio, alguien decidió que la policía tenía que saber que aquello no había sido un hecho aislado.",
+   "pausa": 1.0
+  }
+ ]
+}

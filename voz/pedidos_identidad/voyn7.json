@@ -1,0 +1,18 @@
+{
+ "trabajo": "voyn7",
+ "guiones": [
+  "voyn7_00",
+  "voyn7_01",
+  "voyn7_02",
+  "voyn7_03",
+  "voyn7_04",
+  "voyn7_05",
+  "voyn7_06",
+  "voyn7_07",
+  "voyn7_08",
+  "voyn7_09"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

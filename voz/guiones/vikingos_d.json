@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Volvamos al baño. En nórdico antiguo, el sábado se llamaba «laugardagr»: el día del baño. En Escandinavia, el nombre del sábado aún viene de ahí.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Pero no todos los vieron tan limpios. Hacia el año novecientos veintidós, el viajero árabe Ibn Fadlán convivió con los rus, comerciantes escandinavos del río Volga.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Cuenta que cada mañana pasaba una sola palangana de hombre en hombre… y cada uno se lavaba la cara, se peinaba, se sonaba la nariz y escupía en ella.",
+   "pausa": 0.45
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 23600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W08f",
+   "texto": "He assumes it's his two men, burning grass. The next day, he finds them alive. And they tell him they haven't been on the mountains since he left.",
+   "voz": "He assumes it's his two men, burning grass. The next day, he finds them alive. And they tell him they haven't been on the mountains since he left.",
+   "pausa": 0.75,
+   "lineas": [
+    "W08f"
+   ],
+   "frases": [
+    {
+     "id": "W08f",
+     "texto": "He assumes it's his two men, burning grass. The next day, he finds them alive. And they tell him they haven't been on the mountains since he left."
+    }
+   ]
+  },
+  {
+   "id": "W08g",
+   "texto": "Musgrave writes the only conclusion he can. If that was smoke, there must have been some other unfortunates on the island.",
+   "voz": "Musgrave writes the only conclusion he can. If that was smoke, there must have been some other unfortunates on the island.",
+   "pausa": 0.75,
+   "lineas": [
+    "W08g"
+   ],
+   "frases": [
+    {
+     "id": "W08g",
+     "texto": "Musgrave writes the only conclusion he can. If that was smoke, there must have been some other unfortunates on the island."
+    }
+   ]
+  }
+ ]
+}

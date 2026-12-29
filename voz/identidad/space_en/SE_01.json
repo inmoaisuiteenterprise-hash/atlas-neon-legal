@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12100,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "A06_A07",
+   "texto": "This is the story of that signal. And of the question it left behind. If one of these ever turns out to be real… who answers?",
+   "voz": "This is the story of that signal. And of the question it left behind. If one of these ever turns out to be real… who answers?",
+   "pausa": 0.75,
+   "lineas": [
+    "A06",
+    "A07"
+   ],
+   "frases": [
+    {
+     "id": "A06",
+     "texto": "This is the story of that signal. And of the question it left behind."
+    },
+    {
+     "id": "A07",
+     "texto": "If one of these ever turns out to be real… who answers?"
+    }
+   ]
+  },
+  {
+   "id": "B01_B02",
+   "texto": "It wouldn't have been the first time somebody had to ask. Cambridge, England. November 1967. A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines. Acres of posts and wire, and she helped to build it.",
+   "voz": "It wouldn't have been the first time somebody had to ask. Cambridge, England. November 1967. A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines. Acres of posts and wire, and she helped to build it.",
+   "pausa": 0.75,
+   "lineas": [
+    "B01",
+    "B02"
+   ],
+   "frases": [
+    {
+     "id": "B01",
+     "texto": "It wouldn't have been the first time somebody had to ask."
+    },
+    {
+     "id": "B02",
+     "texto": "Cambridge, England. November 1967. A student named Jocelyn Bell is working on a radio telescope that looks like a field of washing lines. Acres of posts and wire, and she helped to build it."
+    }
+   ]
+  }
+ ]
+}

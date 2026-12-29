@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina grave y pausada de narrador de documental de casos reales y misterio, español de España, hombre de unos cuarenta años, tono serio, íntimo y contenido, con ligera tensión en las frases clave, sin dramatismo exagerado, dicción muy clara, ritmo medio.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "La investigación soviética se cierra hablando de una «fuerza natural irresistible».",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y en ese vacío nacen las teorías: un ataque, pruebas militares, el KGB… e incluso extraterrestres.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Durante sesenta años, el caso se convierte en el gran misterio de Rusia.",
+   "pausa": 0.55
+  }
+ ]
+}

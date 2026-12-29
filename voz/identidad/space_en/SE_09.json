@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12900,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "C13_C13",
+   "texto": "You weren't asked about that one either.",
+   "voz": "You weren't asked about that one either.",
+   "pausa": 0.75,
+   "lineas": [
+    "C13"
+   ],
+   "frases": [
+    {
+     "id": "C13",
+     "texto": "You weren't asked about that one either."
+    }
+   ]
+  },
+  {
+   "id": "D01_D02",
+   "texto": "By then, everyone who listens to the sky knew one story by heart. Ohio, August 1977. A telescope called Big Ear picks up a signal that rises, peaks, and fades, over seventy-two seconds.",
+   "voz": "By then, everyone who listens to the sky knew one story by heart. Ohio, August 1977. A telescope called Big Ear picks up a signal that rises, peaks, and fades, over seventy-two seconds.",
+   "pausa": 0.75,
+   "lineas": [
+    "D01",
+    "D02"
+   ],
+   "frases": [
+    {
+     "id": "D01",
+     "texto": "By then, everyone who listens to the sky knew one story by heart."
+    },
+    {
+     "id": "D02",
+     "texto": "Ohio, August 1977. A telescope called Big Ear picks up a signal that rises, peaks, and fades, over seventy-two seconds."
+    }
+   ]
+  }
+ ]
+}

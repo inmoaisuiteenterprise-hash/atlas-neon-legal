@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "¿Y si te casabas mal? En la Islandia de las sagas, divorciarse era sorprendentemente sencillo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según la saga de Njál, bastaba con nombrar testigos junto a la cama… y otra vez en la puerta de casa, y declararte divorciada.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "En la saga de Laxdal, Gudrún le cose a su marido una camisa con un escote enorme… y se divorcia de él por vestir como una mujer. Se quedó con la mitad de los bienes.",
+   "pausa": 0.45
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": true,
+ "tomas": 4,
+ "gen": {},
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "Así se lee el mensaje de Arecibo: de arriba abajo, en siete bloques.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Primero, los números del uno al diez, escritos en binario.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Después, cinco números atómicos: hidrógeno, carbono, nitrógeno, oxígeno y fósforo. Son los elementos del ADN.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Con ellos se describen las piezas del ADN, y su doble hélice.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "En el centro, una figura humana. A un lado, su altura. Al otro, la población de la Tierra en mil novecientos setenta y cuatro.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Debajo, el sistema solar, con la Tierra adelantada hacia la figura.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Y al final, el telescopio que envió el mensaje, con su tamaño.",
+   "pausa": 1.0
+  }
+ ]
+}

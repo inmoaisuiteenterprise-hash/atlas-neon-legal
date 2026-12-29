@@ -1,0 +1,42 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Once de julio de mil ochocientos noventa y siete. Isla de los Daneses. Esta vez, el viento sopla hacia el norte.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Esa mañana, Andrée dicta dos telegramas: uno para el rey Óscar y otro para el periódico Aftonbladet. A los que se quedan les pide calma: si no reciben noticias suyas en un año, o incluso hasta el año siguiente, que no se preocupen.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Desmontan la pared del hangar. Andrée, Strindberg y Frénkel suben a la barquilla.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "A la una y cuarenta y seis de la tarde, Andrée da la orden: «¡Cortad por todas partes!». Se sueltan las amarras. Y el Águila se eleva sobre el agua de la bahía.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Pero apenas unos minutos después, algo sale mal. El globo pierde altura y la barquilla roza el mar. Las cuerdas de arrastre, las que debían dirigirlo, se retuercen… y se sueltan.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Para no hundirse, tiran lastre por la borda. En pocos minutos se quedan sin unos quinientos treinta kilos de cuerda y doscientos diez de arena.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Casi tres cuartos de tonelada. El globo sube mucho más de lo previsto. Ya no tienen cómo controlarlo.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Desde tierra, los que se quedaron lo vieron alejarse hacia el noreste, cada vez más pequeño… hasta que desapareció en el horizonte. Fue la última vez que alguien los vio con vida.",
+   "pausa": 0.48
+  }
+ ]
+}

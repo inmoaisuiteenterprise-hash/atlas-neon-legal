@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 23200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W07d",
+   "texto": "In May of 1865, a Portuguese ship springs a leak off the north coast, sends a boat ashore, and finds them. It takes the three men away. In the south, nobody ever knows.",
+   "voz": "In May of 1865, a Portuguese ship springs a leak off the north coast, sends a boat ashore, and finds them. It takes the three men away. In the south, nobody ever knows.",
+   "pausa": 0.75,
+   "lineas": [
+    "W07d"
+   ],
+   "frases": [
+    {
+     "id": "W07d",
+     "texto": "In May of 1865, a Portuguese ship springs a leak off the north coast, sends a boat ashore, and finds them. It takes the three men away. In the south, nobody ever knows."
+    }
+   ]
+  },
+  {
+   "id": "W08a_W08b",
+   "texto": "Two months later, the others stop waiting too. They've rebuilt their small boat, and on July 19th, three of the five sail for New Zealand. Five days of open water. More than two hundred and fifty miles. They make it.",
+   "voz": "Two months later, the others stop waiting too. They've rebuilt their small boat, and on July 19th, three of the five sail for New Zealand. Five days of open water. More than two hundred and fifty miles. They make it.",
+   "pausa": 0.75,
+   "lineas": [
+    "W08a",
+    "W08b"
+   ],
+   "frases": [
+    {
+     "id": "W08a",
+     "texto": "Two months later, the others stop waiting too. They've rebuilt their small boat, and on July 19th, three of the five sail for New Zealand."
+    },
+    {
+     "id": "W08b",
+     "texto": "Five days of open water. More than two hundred and fifty miles. They make it."
+    }
+   ]
+  }
+ ]
+}

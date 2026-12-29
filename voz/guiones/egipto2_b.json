@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Esta noche te duermes en tu cama… y despiertas a orillas del Nilo, hace más de tres mil años.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Olvida al faraón y los tesoros. Lo más probable es que trabajaras: en el campo, o en las obras del rey.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Y aquí no hay monedas. El sueldo se paga en comida: pan… y cerveza.",
+   "pausa": 0.45
+  }
+ ]
+}

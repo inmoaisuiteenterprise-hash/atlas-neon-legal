@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "That night they wrote something else. Not a diary, but a joke newspaper, by hand. They called it The Evening Otorten, issue number one.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Among other things, it announces a new world record: assembling the stove in one hour, two minutes and twenty-seven seconds.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "It's the last known document written by the group. And to be completely honest about it: the original has never been published. Only a typed copy survives, in the case file.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "There's no hint of fear in it. Quite the opposite. And yet, a few hours later, nine people who knew exactly what it meant to go outside without proper clothes at that temperature… cut open the tent and went out.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Why?",
+   "pausa": 0.85
+  },
+  {
+   "texto": "To get closer to an answer, theories aren't enough. We have to look at exactly what the searchers found. And in what order.",
+   "pausa": 0.54
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

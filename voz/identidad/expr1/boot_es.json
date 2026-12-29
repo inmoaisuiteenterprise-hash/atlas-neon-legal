@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "tomas": 8,
+ "semilla": 4200,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.25,
+ "expr_tope": 6,
+ "bloques": [
+  {
+   "id": "ref",
+   "texto": "¿Sabes qué es lo más curioso de todo esto? Que la respuesta estaba ahí desde el principio. Nadie la había buscado en el sitio correcto. Y cuando por fin alguien lo hizo… todo empezó a encajar.",
+   "pausa": 0
+  }
+ ],
+ "ref": "refs/ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció."
+}

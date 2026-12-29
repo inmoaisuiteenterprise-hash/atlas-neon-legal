@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "On top of the tent's canvas, Slobtsov finds a flashlight. He switches it on. It works. Underneath it there's a few centimetres of snow. On top of it, none.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Inside, the inventory is almost normal. The backpacks, nine pairs of boots, padded jackets, blankets, food. The stove is near the entrance, with an axe and a saw. In front of the entrance, a pair of skis tied together.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "The search report adds a technical detail: the tent had been pitched on a slope of about eighteen to twenty degrees, with the entrance facing the pass.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In other words: no sign of a fight, no sign of theft. A tent pitched with care, and abandoned all at once. Later, the tent was taken to Ivdel and set up again to be examined. The film from the cameras was developed.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "And there's nothing unusual in those photos. Tired faces, forest, snow. A group of friends doing exactly what they'd set out to do.",
+   "pausa": 0.48
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

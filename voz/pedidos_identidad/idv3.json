@@ -1,0 +1,16 @@
+{
+ "trabajo": "idv3",
+ "guiones": [
+  "A2_es_cast",
+  "A2_es_prueba",
+  "A3_es_cast",
+  "A3_es_prueba"
+ ],
+ "comparar": {
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav",
+  "ref_a_es": "voz/refs/ref_identidad_a_es.wav",
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav",
+  "prod_en_andree": "salidas-andree_en5:a",
+  "prod_es_exp04": "salidas-respuesta04:a1a"
+ }
+}

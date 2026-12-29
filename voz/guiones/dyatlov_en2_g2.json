@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "On top of the tent's canvas, Slobtsov finds a flashlight.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He switches it on.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "It works.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Underneath it there's a few centimetres of snow.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On top of it, none.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Inside, the inventory is almost normal.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The backpacks, nine pairs of boots, padded jackets, blankets, food.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The stove is near the entrance, with an axe and a saw.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In front of the entrance, a pair of skis tied together.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The search report adds a technical detail: the tent had been pitched on a slope of about eighteen to twenty degrees, with the entrance facing the pass.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In other words: no sign of a fight, no sign of theft.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A tent pitched with care, and abandoned all at once.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Later, the tent was taken to Ivdel and set up again to be examined.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The film from the cameras was developed.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "And there's nothing unusual in those photos.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Tired faces, forest, snow.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "A group of friends doing exactly what they'd set out to do.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

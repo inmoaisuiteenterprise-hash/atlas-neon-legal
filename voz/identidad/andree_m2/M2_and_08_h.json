@@ -1,0 +1,59 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6080,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "h01",
+   "texto": "What happened next, we only know from the diaries found in nineteen thirty. They give us times, positions, and short observations. The path drawn between those points is a reconstruction. For the first ten and a half hours, the balloon flew free.",
+   "voz": "What happened next, we only know from the diaries found in nineteen thirty. They give us times, positions, and short observations. The path drawn between those points is a reconstruction. For the first ten and a half hours, the balloon flew free.",
+   "pausa": 0.75,
+   "lineas": [
+    "h0",
+    "h1",
+    "h2"
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "Then fog and drizzle began to settle on the envelope and freeze. The balloon grew heavier. It flew lower and lower. To stay up, they threw out sand, and then some of the equipment they had brought for the journey.",
+   "voz": "Then fog and drizzle began to settle on the envelope and freeze. The balloon grew heavier. It flew lower and lower. To stay up, they threw out sand, and then some of the equipment they had brought for the journey.",
+   "pausa": 0.75,
+   "lineas": [
+    "h3",
+    "h4"
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "For about forty more hours, the basket kept striking the pack ice, again and again. Until, on July fourteenth, after a little over two days in the air, the Eagle came down on the ice for good.",
+   "voz": "For about forty more hours, the basket kept striking the pack ice, again and again. Until, on July fourteenth, after a little over two days in the air, the Eagle came down on the ice for good.",
+   "pausa": 0.75,
+   "lineas": [
+    "h5",
+    "h6"
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "Eighty-two degrees, fifty-six minutes north. Hundreds of kilometers from any inhabited land. Strindberg took out his camera and photographed the grounded balloon. That picture would take thirty-three years to see the light.",
+   "voz": "Eighty-two degrees, fifty-six minutes north. Hundreds of kilometers from any inhabited land. Strindberg took out his camera and photographed the grounded balloon. That picture would take thirty-three years to see the light.",
+   "pausa": 0,
+   "lineas": [
+    "h7",
+    "h8",
+    "h9"
+   ]
+  }
+ ]
+}

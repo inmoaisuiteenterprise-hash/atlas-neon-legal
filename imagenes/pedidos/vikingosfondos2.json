@@ -1,0 +1,28 @@
+{
+ "trabajo": "vikingosfondos2",
+ "trozos": 4,
+ "estilo": "",
+ "negativo": "people, person, man, woman, child, text, letters, watermark, signature, blurry, deformed, photo, gore, blood, corpse, modern, car, electric light, people, person, man, woman, figure, crowd, statue face, photo, photorealistic, realistic, 3d render, glass window, window panes, modern, text, watermark, signature, blurry, noisy, grainy, detailed texture, book, books, bookshelf, horns, helmet with horns, chimney, glass window, windows, fireplace, mantel, chimney, tudor, half-timbered, frigate, three masts, galleon, black and white, monochrome",
+ "imagenes": [
+  {
+   "id": "aldea_ingl",
+   "prompt": "early medieval Anglo-Saxon village around year 1000, small wattle and daub huts with thatched roofs and no chimneys, smoke rising through the thatch, muddy path, wicker fences, grey overcast sky, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4200
+  },
+  {
+   "id": "bano",
+   "prompt": "dark wooden sauna hut interior with no windows, log walls, a pile of hot stones on a rough stone hearth, clouds of steam, wooden buckets and ladle, wooden bench, warm dim firelight, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4201
+  },
+  {
+   "id": "casa_int",
+   "prompt": "dark interior of a Viking longhouse with no windows, long rectangular stone hearth on the floor in the middle with fire, smoke rising to a hole in the thatched roof, rows of wooden posts, raised wooden platforms along the walls, cows in wooden stalls at the far end, dim firelight, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4202
+  },
+  {
+   "id": "mar",
+   "prompt": "a single Viking longship with a dragon head prow and one square red and white striped sail on a stormy grey sea, row of round shields along the side, big waves, dark clouds, colored, flat 2D cartoon background illustration, clean vector shapes, bold simple forms, soft gradient shading, muted cold limited palette, crisp edges, animated history series background art, empty scene, no people, no text",
+   "seed": 4203
+  }
+ ]
+}

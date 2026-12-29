@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 515000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n10_6",
+   "texto": "No es una traducción. Para conseguirla, la máquina tuvo que dejar que varios signos valieran la misma letra. Y con esa trampa, siempre aparece algo. De cada cuatro palabras, tres no existían.",
+   "voz": "No es una traducción. Para conseguirla, la máquina tuvo que dejar que varios signos valieran la misma letra. Y con esa trampa, siempre aparece algo. De cada cuatro palabras, tres no existían.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n10_6a",
+     "texto": "No es una traducción. Para conseguirla, la máquina tuvo que dejar que varios signos valieran la misma letra. Y con esa trampa, siempre aparece algo. De cada cuatro palabras, tres no existían."
+    }
+   ]
+  }
+ ]
+}

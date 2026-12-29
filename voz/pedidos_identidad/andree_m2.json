@@ -1,0 +1,28 @@
+{
+ "trabajo": "andree_m2",
+ "guiones": [
+  "M2_and_00_a",
+  "M2_and_01_b",
+  "M2_and_02_c",
+  "M2_and_03_d",
+  "M2_and_04_e",
+  "M2_and_05_f",
+  "M2_and_06_g",
+  "M2_and_07_sub",
+  "M2_and_08_h",
+  "M2_and_09_i",
+  "M2_and_10_j",
+  "M2_and_11_n",
+  "M2_and_12_o",
+  "M2_and_13_k",
+  "M2_and_14_l",
+  "M2_and_15_m",
+  "M2_and_16_p",
+  "M2_and_17_cierre",
+  "M2_and_alt"
+ ],
+ "comparar": {
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav",
+  "prod_en_a": "salidas-andree_en5:a"
+ }
+}

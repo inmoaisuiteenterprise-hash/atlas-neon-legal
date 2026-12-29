@@ -1,0 +1,24 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Egipto, hace tres mil doscientos años. Un obrero no va a trabajar… y el escriba apunta la excusa: «le picó un escorpión».",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Esa lista existe. Es un registro de faltas de los obreros que hacían las tumbas de los faraones, y hoy está en el Museo Británico.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Otra excusa que se repite: «estaba haciendo cerveza».",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Bienvenido al Antiguo Egipto. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+   "pausa": 0.45
+  }
+ ]
+}

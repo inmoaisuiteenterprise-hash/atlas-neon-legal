@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Durante más de cien años, una tumba de Birka, en Suecia, fue el ejemplo perfecto de guerrero vikingo: espada, lanza, flechas y dos caballos sacrificados.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "En dos mil diecisiete, un análisis de ADN dio la sorpresa: era una mujer.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A su lado había un juego de tablero, que los investigadores relacionan con la estrategia. Algunos expertos todavía discuten cómo interpretarlo.",
+   "pausa": 0.45
+  }
+ ]
+}

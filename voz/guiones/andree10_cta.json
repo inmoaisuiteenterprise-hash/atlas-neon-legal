@@ -1,0 +1,14 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Sesenta y dos años después, en otro rincón helado del mundo, nueve jóvenes salieron de su tienda en mitad de la noche. Nunca volvieron. Esa investigación está en este vídeo.",
+   "pausa": 0.42
+  }
+ ]
+}

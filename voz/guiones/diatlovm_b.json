@@ -1,0 +1,37 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Sverdlóvsk, invierno de mil novecientos cincuenta y nueve. Hoy esta ciudad se llama Ekaterimburgo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En el Instituto Politécnico de los Urales, el club de excursionismo es casi una segunda facultad. Sus miembros planean rutas durante meses, se examinan entre ellos y suman categorías, como en un escalafón deportivo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La más alta es la tercera. Y para conseguirla en invierno hay que recorrer cientos de kilómetros por zonas deshabitadas, con todo el equipo a la espalda.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Eso es lo que planea Ígor Diátlov.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Tiene veintitrés años, estudia ingeniería de radio y ha dirigido ya otras travesías. Sus compañeros lo describen como metódico, exigente, alguien que no improvisa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Su objetivo es el monte Otortén, en la frontera entre Sverdlóvsk y la república de Komi. Unos trescientos kilómetros en pleno invierno, casi todos por zonas sin un solo pueblo.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "El ocho de enero, la comisión de rutas de la ciudad aprueba el grupo. Son diez.",
+   "pausa": 0.5
+  }
+ ]
+}

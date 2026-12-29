@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 10000,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h11_1",
+   "texto": "En octubre llega por correo la noticia del Invercauld. Por fin, otro naufragio. Por fin, una explicación. Un periódico de Melbourne lo da por resuelto. El humo venía, sin duda, de su campamento. Hay un problema. Las fechas.",
+   "voz": "En octubre llega por correo la noticia del Ínvercold. Por fin, otro naufragio. Por fin, una explicación. Un periódico de Mélburn lo da por resuelto. El humo venía, sin duda, de su campamento. Hay un problema. Las fechas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H11a",
+     "texto": "En octubre llega por correo la noticia del Invercauld. Por fin, otro naufragio. Por fin, una explicación."
+    },
+    {
+     "id": "H11b",
+     "texto": "Un periódico de Melbourne lo da por resuelto. El humo venía, sin duda, de su campamento."
+    },
+    {
+     "id": "H11c",
+     "texto": "Hay un problema. Las fechas."
+    }
+   ]
+  },
+  {
+   "id": "h11_2",
+   "texto": "Los tres supervivientes se habían ido en un barco portugués, el Julian, hacia el 20 de mayo. El humo es del 23 de agosto. Tres meses después.",
+   "voz": "Los tres supervivientes se habían ido en un barco portugués, el Yúlian, hacia el veinte de mayo. El humo es del veintitrés de agosto. Tres meses después.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H11d",
+     "texto": "Los tres supervivientes se habían ido en un barco portugués, el Julian, hacia el 20 de mayo. El humo es del 23 de agosto."
+    },
+    {
+     "id": "H11e",
+     "texto": "Tres meses después."
+    }
+   ]
+  },
+  {
+   "id": "h11_3",
+   "texto": "¿Y James? Un médico que examinó sus restos calculó que llevaba muerto más de un año. Autores posteriores creen que era el segundo oficial del Invercauld. Si el médico acertó, él tampoco encendió aquel fuego.",
+   "voz": "¿Y Yéims? Un médico que examinó sus restos calculó que llevaba muerto más de un año. Autores posteriores creen que era el segundo oficial del Ínvercold. Si el médico acertó, él tampoco encendió aquel fuego.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H11f",
+     "texto": "¿Y James? Un médico que examinó sus restos calculó que llevaba muerto más de un año. Autores posteriores creen que era el segundo oficial del Invercauld."
+    },
+    {
+     "id": "H11g",
+     "texto": "Si el médico acertó, él tampoco encendió aquel fuego."
+    }
+   ]
+  }
+ ]
+}

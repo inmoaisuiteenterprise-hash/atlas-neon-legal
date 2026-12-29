@@ -1,0 +1,87 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 71500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d01_2",
+   "texto": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona. Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela. ¿De dónde han sacado todo eso, en medio del océano Austral?",
+   "voz": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona. Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela. ¿De dónde han sacado todo eso, en medio del océano Austral?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D01d",
+     "texto": "Habían salido de esta isla hacía solo unos días, en un bote hecho de ramas y lona."
+    },
+    {
+     "id": "D01e",
+     "texto": "Ahora vuelven con ropa nueva, el pelo cortado y un bote de verdad, con su vela."
+    },
+    {
+     "id": "D01f",
+     "texto": "¿De dónde han sacado todo eso, en medio del océano Austral?"
+    }
+   ]
+  },
+  {
+   "id": "d05_1",
+   "texto": "Lo primero es el fuego. Llevan unas pocas cerillas, y están empapadas. Las secan durante tres días. Prende una. Y desde esa mañana se turnan, de dos en dos, para que el fuego no se apague nunca.",
+   "voz": "Lo primero es el fuego. Llevan unas pocas cerillas, y están empapadas. Las secan durante tres días. Prende una. Y desde esa mañana se turnan, de dos en dos, para que el fuego no se apague nunca.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D05a",
+     "texto": "Lo primero es el fuego. Llevan unas pocas cerillas, y están empapadas."
+    },
+    {
+     "id": "D05b",
+     "texto": "Las secan durante tres días. Prende una. Y desde esa mañana se turnan, de dos en dos, para que el fuego no se apague nunca."
+    }
+   ]
+  },
+  {
+   "id": "d08_4",
+   "texto": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento: hace zigzag. Quizá nunca iba hacia ellos. Quizá solo le tocaba girar. Y desde cubierta, con esa luz, el humo pudo parecer niebla.",
+   "voz": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento: hace zigzag. Quizá nunca iba hacia ellos. Quizá solo le tocaba girar. Y desde cubierta, con esa luz, el humo pudo parecer niebla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D08i",
+     "texto": "Hay otra explicación. Un velero no puede avanzar de frente contra el viento: hace zigzag. Quizá nunca iba hacia ellos. Quizá solo le tocaba girar."
+    },
+    {
+     "id": "D08j",
+     "texto": "Y desde cubierta, con esa luz, el humo pudo parecer niebla."
+    }
+   ]
+  },
+  {
+   "id": "d12_2",
+   "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio. Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+   "voz": "Los quince corren al muelle que ellos mismos han construido. Han pasado doscientos cincuenta y cuatro días desde el naufragio. Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D12c",
+     "texto": "Los quince corren al muelle que ellos mismos han construido. Han pasado 254 días desde el naufragio."
+    },
+    {
+     "id": "D12d",
+     "texto": "Lo primero que piden es tabaco. El barco va lleno: les deja comida y, unos días después, vuelve a por ellos."
+    }
+   ]
+  }
+ ]
+}

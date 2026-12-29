@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 83000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e02_1",
+   "texto": "El Dundonald había salido de Sídney en febrero, con veintiocho personas y un cargamento de trigo. Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están.",
+   "voz": "El Dándonald había salido de Sídni en febrero, con veintiocho personas y un cargamento de trigo. Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E02a",
+     "texto": "El Dundonald había salido de Sídney en febrero, con veintiocho personas y un cargamento de trigo."
+    },
+    {
+     "id": "E02b",
+     "texto": "Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están."
+    }
+   ]
+  },
+  {
+   "id": "e06_3",
+   "texto": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros. Son aves. Viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre.",
+   "voz": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros. Son aves. Viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E06f",
+     "texto": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros."
+    },
+    {
+     "id": "E06g",
+     "texto": "Son aves. Viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre."
+    }
+   ]
+  },
+  {
+   "id": "e10_5",
+   "texto": "Quizá solo hacía zigzag contra el viento y nunca iba hacia ellos. Pero Eyre no encontró a nadie que hubiera informado de aquel fuego.",
+   "voz": "Quizá solo hacía zigzag contra el viento y nunca iba hacia ellos. Pero Er no encontró a nadie que hubiera informado de aquel fuego.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10k",
+     "texto": "Quizá solo hacía zigzag contra el viento y nunca iba hacia ellos. Pero Eyre no encontró a nadie que hubiera informado de aquel fuego."
+    }
+   ]
+  },
+  {
+   "id": "e14_5",
+   "texto": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar. Está en nuestro archivo, y se llama Humo visto.",
+   "voz": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar. Está en nuestro archivo, y se llama Humo visto.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E14i",
+     "texto": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar. Está en nuestro archivo, y se llama Humo visto."
+    }
+   ]
+  }
+ ]
+}

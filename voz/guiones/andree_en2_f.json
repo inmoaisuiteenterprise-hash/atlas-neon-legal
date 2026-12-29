@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "July eleventh, eighteen ninety-seven. Danes Island.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "This time, the wind is blowing north.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That morning, Ahn-dray dictates two telegrams: one to King Oscar and one to the newspaper Afton-blah-det.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He asks the people staying behind to stay calm: if they hear nothing from him for a year, or even until the year after, they shouldn't worry.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The wall of the hangar comes down. Ahn-dray, Strindberg and Frenkel climb into the basket.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "At one forty-six in the afternoon, Ahn-dray gives the order: “Cut away everywhere!”",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The ropes are released. And the Eagle rises over the water of the bay.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But just a few minutes later, something goes wrong.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The balloon loses height and the basket skims the sea. The drag ropes, the ones meant to steer it, twist… and come loose.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "To keep from going under, they throw ballast overboard. Within minutes they lose about five hundred thirty kilos of rope and two hundred ten of sand.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Nearly three quarters of a ton.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The balloon climbs far higher than planned. Now they have no way to control it.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "From the shore, the people left behind watched it drift away to the northeast, smaller and smaller…",
+   "pausa": 0.6
+  },
+  {
+   "texto": "until it disappeared over the horizon. It was the last time anyone saw them alive.",
+   "pausa": 0.6
+  }
+ ]
+}

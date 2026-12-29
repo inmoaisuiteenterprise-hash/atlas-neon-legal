@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 84000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v02_1",
+   "texto": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de veintidós centímetros de alto y se sostiene con una mano. La piel de sus páginas es de ternero. La prueba del carbono la sitúa entre 1404 y 1438.",
+   "voz": "Lo llaman manuscrito Vóinich. No es enorme ni lujoso. Mide poco más de veintidós centímetros de alto y se sostiene con una mano. La piel de sus páginas es de ternero. La prueba del carbono la sitúa entre mil cuatrocientos cuatro y mil cuatrocientos treinta y ocho.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02a",
+     "texto": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de veintidós centímetros de alto y se sostiene con una mano."
+    },
+    {
+     "id": "V02b",
+     "texto": "La piel de sus páginas es de ternero. La prueba del carbono la sitúa entre 1404 y 1438."
+    }
+   ]
+  },
+  {
+   "id": "v05_1",
+   "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta. En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+   "voz": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta. En agosto de mil seiscientos sesenta y cinco se lo envía entero a Kírjer. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05a",
+     "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta."
+    },
+    {
+     "id": "V05b",
+     "texto": "En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él."
+    }
+   ]
+  },
+  {
+   "id": "v07_2",
+   "texto": "Contenía el secreto que él había prometido guardar: el nombre del lugar donde lo compró. Tardó treinta años en abrirse. Hubo otro sobre. El de William Friedman.",
+   "voz": "Contenía el secreto que él había prometido guardar: el nombre del lugar donde lo compró. Tardó treinta años en abrirse. Hubo otro sobre. El de Uíliam Frídman.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V07b",
+     "texto": "Contenía el secreto que él había prometido guardar: el nombre del lugar donde lo compró. Tardó treinta años en abrirse."
+    },
+    {
+     "id": "V07c",
+     "texto": "Hubo otro sobre. El de William Friedman."
+    }
+   ]
+  }
+ ]
+}

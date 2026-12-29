@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 26000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c06_5",
+   "texto": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954, y el plan de los misiles tomó forma en 1960, con la ciudad en obras.",
+   "voz": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde mil novecientos cincuenta y cuatro, y el plan de los misiles tomó forma en mil novecientos sesenta, con la ciudad en obras.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C06h",
+     "texto": "Aquí conviene ir despacio. El ejército ya investigaba cómo vivir bajo el hielo desde 1954, y el plan de los misiles tomó forma en 1960, con la ciudad en obras."
+    }
+   ]
+  },
+  {
+   "id": "c06_6",
+   "texto": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir. ¿Lo sabía Dinamarca? Conocía el campamento y el reactor. Del plan de los seiscientos misiles, los historiadores no han encontrado que Washington llegara a hablarle.",
+   "voz": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir. ¿Lo sabía Dinamarca? Conocía el campamento y el reactor. Del plan de los seiscientos misiles, los historiadores no han encontrado que Washington llegara a hablarle.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C06i",
+     "texto": "Así que la ciudad no era un decorado. La ciencia era real. Lo que no se contaba era para qué más podía servir."
+    },
+    {
+     "id": "C06j",
+     "texto": "¿Lo sabía Dinamarca? Conocía el campamento y el reactor. Del plan de los seiscientos misiles, los historiadores no han encontrado que Washington llegara a hablarle."
+    }
+   ]
+  },
+  {
+   "id": "c06_7",
+   "texto": "En esos túneles nunca se instaló un solo misil. Y la razón no fue solo política. Una parte de la respuesta llevaba años acercándose desde las paredes.",
+   "voz": "En esos túneles nunca se instaló un solo misil. Y la razón no fue solo política. Una parte de la respuesta llevaba años acercándose desde las paredes.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C06k",
+     "texto": "En esos túneles nunca se instaló un solo misil. Y la razón no fue solo política."
+    },
+    {
+     "id": "C06l",
+     "texto": "Una parte de la respuesta llevaba años acercándose desde las paredes."
+    }
+   ]
+  }
+ ]
+}

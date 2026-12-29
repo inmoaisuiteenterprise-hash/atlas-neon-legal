@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13900,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "H04_H05",
+   "texto": "In the end, it was a father and daughter in the United States who cracked it. The signal was a picture. Five clusters of white dots. Five amino acids, the building blocks of life. So, solved? Not quite. They know what it shows. They're still arguing about what it means.",
+   "voz": "In the end, it was a father and daughter in the United States who cracked it. The signal was a picture. Five clusters of white dots. Five amino acids, the building blocks of life. So, solved? Not quite. They know what it shows. They're still arguing about what it means.",
+   "pausa": 0.75,
+   "lineas": [
+    "H04",
+    "H05"
+   ],
+   "frases": [
+    {
+     "id": "H04",
+     "texto": "In the end, it was a father and daughter in the United States who cracked it. The signal was a picture. Five clusters of white dots. Five amino acids, the building blocks of life."
+    },
+    {
+     "id": "H05",
+     "texto": "So, solved? Not quite. They know what it shows. They're still arguing about what it means."
+    }
+   ]
+  },
+  {
+   "id": "H06_H06",
+   "texto": "And that message was written by humans, for humans.",
+   "voz": "And that message was written by humans, for humans.",
+   "pausa": 0.75,
+   "lineas": [
+    "H06"
+   ],
+   "frases": [
+    {
+     "id": "H06",
+     "texto": "And that message was written by humans, for humans."
+    }
+   ]
+  }
+ ]
+}

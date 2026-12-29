@@ -1,0 +1,12 @@
+[
+ {
+  "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+  "nombre": "ne_paises.geojson",
+  "licencia": "Natural Earth · dominio público"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_coastline.geojson",
+  "nombre": "ne_costa.geojson",
+  "licencia": "Natural Earth · dominio público"
+ }
+]

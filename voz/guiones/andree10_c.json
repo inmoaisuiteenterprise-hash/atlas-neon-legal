@@ -1,0 +1,42 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "En mil ochocientos noventa y tres, Andrée se compró su propio globo. Lo llamó Svea. Con él hizo nueve vuelos, saliendo desde Gotemburgo o desde Estocolmo, y recorrió en total unos mil quinientos kilómetros.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "No todos salieron bien. Con los vientos del oeste, el Svea tendía a escaparse mar adentro, sobre el Báltico. En uno de esos vuelos cruzó el mar y Andrée tuvo que aterrizar, a la desesperada, entre las islas rocosas de la costa de Finlandia.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Pero en esos vuelos probó la idea que iba a definir su vida. Unas cuerdas larguísimas que colgaban del globo y se arrastraban por el suelo. Frenaban el globo, lo mantenían a una altura estable y, según él, permitían desviarlo del viento.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Andrée llegó a decir que, con sus cuerdas y una vela, el Svea era prácticamente un dirigible. Los aeronautas de hoy no lo creen.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "El trece de febrero de mil ochocientos noventa y cinco, presentó su plan ante la Real Academia Sueca de Ciencias. Si el hielo no deja pasar a los barcos, dijo… se pasa por encima.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "En globo, desde Svalbard. Con el viento a favor, cruzaría el Ártico hasta Rusia o hasta Canadá. Y si había suerte, pasaría justo por encima del Polo.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "La Academia aprobó el presupuesto: ciento treinta mil ochocientas coronas. Detrás llegó el dinero. El rey Óscar segundo puso treinta mil de su bolsillo. Alfred Nobel, el inventor de la dinamita, también apoyó el proyecto.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y la prensa de medio mundo empezó a seguir cada paso del ingeniero sueco.",
+   "pausa": 0.6
+  }
+ ]
+}

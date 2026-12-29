@@ -1,0 +1,11 @@
+{
+ "trabajo": "humo2",
+ "guiones": [
+  "humo2_a",
+  "humo2_b",
+  "humo2_c"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

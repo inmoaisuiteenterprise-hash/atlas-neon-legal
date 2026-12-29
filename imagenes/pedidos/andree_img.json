@@ -1,0 +1,226 @@
+{
+ "trabajo": "andree_img",
+ "trozos": 8,
+ "estilo": "",
+ "negativo": "",
+ "imagenes": [
+  {
+   "id": "isla_bote",
+   "prompt": "remote arctic island at night, glacier ice cliffs, a small old wooden rowing boat half buried in snow on a rocky beach, falling snow, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "isla_glaciar",
+   "prompt": "Kvitoya arctic island entirely covered by a white glacier dome, dark cold sea in front, overcast twilight, floating ice, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "banquisa_niebla",
+   "prompt": "endless frozen arctic pack ice field, pressure ridges, thick fog, dim polar twilight, desolate, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "banquisa_noche",
+   "prompt": "arctic pack ice at night under dark sky with stars, cracked ice floes, black water channels, moonlight, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "globo_hangar",
+   "prompt": "tall wooden balloon hangar shed on an arctic island beach 1897, mountains with snow behind, grey sky, old sailing steamship anchored in bay, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "globo_cielo",
+   "prompt": "large dark hydrogen gas balloon with net and wicker basket floating alone above a foggy arctic sea, seen from below, 19th century, ominous sky, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "globo_lejos",
+   "prompt": "tiny dark balloon silhouette disappearing on the horizon over grey arctic ocean, low clouds, melancholic, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "globo_caido",
+   "prompt": "deflated collapsed hydrogen balloon fabric lying on arctic pack ice, ropes tangled, wicker basket on its side, fog, 1897, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "globo_hielo",
+   "prompt": "huge hydrogen balloon covered with frost and ice crystals in freezing fog, close view of the varnished silk and rope netting, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "trineos",
+   "prompt": "three heavy wooden sledges loaded with crates and canvas bags standing on rough arctic ice, harsh wind, blowing snow, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "hielo_grieta",
+   "prompt": "dark open water crack splitting an arctic ice floe at night, ice edge, black water, mist, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "cabana_hielo",
+   "prompt": "small improvised snow and ice hut on a large ice floe, arctic night, faint lantern glow inside, storm clouds, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "tormenta",
+   "prompt": "violent arctic snowstorm blizzard over a frozen island coast, almost zero visibility, dark, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "grieta_rocas",
+   "prompt": "narrow cleft between dark rocks on a snowy arctic shore, stones piled in it, grey light, solemn, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "huellas_oso",
+   "prompt": "polar bear footprints in fresh snow leading into the fog, arctic night, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "oso_niebla",
+   "prompt": "silhouette of a polar bear standing in thick arctic fog at night, menacing, far away, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "campamento",
+   "prompt": "abandoned arctic camp on a rocky beach covered in snow, broken tent canvas, wooden crates, rifle leaning on rock, twilight, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "mar_svalbard",
+   "prompt": "dark arctic fjord with steep snowy mountains, calm black water, 19th century steamship at anchor, dawn, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "estocolmo",
+   "prompt": "old Stockholm city with church spires at dusk in winter, snow, gas lamps, river, 1930, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "cementerio",
+   "prompt": "old Scandinavian cemetery at dusk in winter, snow covered gravestones, bare trees, mist, solemn, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "oficina",
+   "prompt": "19th century engineer office at night, desk covered with arctic maps, brass instruments, oil lamp, papers, dark wood, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "taller_paris",
+   "prompt": "19th century Paris balloon workshop interior, huge rolls of varnished silk fabric hanging, sewing tables, dim gas light, empty, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "archivo",
+   "prompt": "dark archive room with old wooden drawers and boxes, single lamp, dust in the light beam, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "laboratorio_foto",
+   "prompt": "1930s photographic darkroom with red safelight, developing trays, film strips hanging to dry, empty room, cinematic photograph, dark and moody, cold desaturated blue tones, low key lighting, volumetric fog, 35mm film grain, realistic, highly detailed, deserted, empty, no people",
+   "profundidad": true
+  },
+  {
+   "id": "o_lata",
+   "prompt": "small old rusty tin box with lid slightly open, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_carretes",
+   "prompt": "three old 1890s photographic film rolls, frosted and damaged, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_hornillo",
+   "prompt": "antique brass primus kerosene stove, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_rifle",
+   "prompt": "antique 1890s hunting rifle lying horizontally, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_diario",
+   "prompt": "old leather bound diary notebook, water damaged pages, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_anillo",
+   "prompt": "simple old gold engagement ring, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_paloma",
+   "prompt": "white carrier pigeon standing, side view, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_boya",
+   "prompt": "antique cork and copper message buoy sphere with metal rings, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_brujula",
+   "prompt": "antique brass pocket compass, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_trineo",
+   "prompt": "antique wooden polar sledge, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_botiquin",
+   "prompt": "antique small glass medicine bottles and a leather medical kit, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_cerillas",
+   "prompt": "antique box of matches, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_caja_plata",
+   "prompt": "small antique silver box with engraved lid, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "id": "o_camara",
+   "prompt": "antique 1890s wooden box camera with brass lens, isolated single object centered on pure black background, dramatic studio rim light, product photograph, realistic, highly detailed, dark",
+   "recorte": true,
+   "w": 1024,
+   "h": 1024
+  }
+ ]
+}

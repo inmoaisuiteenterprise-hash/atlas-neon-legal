@@ -1,0 +1,127 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The letters kept coming.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In June nineteen seventy, a road map of the Bay Area, with his symbol drawn over Mount Diablo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "According to the letter, together with a new thirty-two-symbol cipher, it showed where he had hidden a bomb.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The bomb never turned up.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The cipher has never been solved either.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In July, a parody of a song from the comic opera The Mikado, with a “little list” of people he said no one would miss.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In October, a Halloween card for Paul Avery, the Chronicle reporter covering the case.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And in almost all of them, a score.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "His number against the San Francisco police.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In April he writes: “Zodiac, ten.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "S F P D, zero.”",
+   "pausa": 0.45
+  },
+  {
+   "texto": "By July it's thirteen.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "In a letter sent to Los Angeles in nineteen seventy-one, he talks about seventeen.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Authorities have only been able to confirm five deaths.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "But the number in his letters kept growing.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "By then, the case had gone beyond the newspapers.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "In nineteen seventy-one, Dirty Harry comes out, starring Clint Eastwood.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Its villain, Scorpio, who taunts the San Francisco police, is inspired by the Zodiac.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And in the Chronicle newsroom, a young cartoonist, Robert Gray-smith, becomes obsessed with the letters coming in.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Years later he would write the book behind David Fincher's film Zodiac.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On January twenty-ninth, nineteen seventy-four, the last letter the police consider authentic arrives.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "It praises the movie The Exorcist.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He calls it “the best satirical comedy” he has ever seen.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And it ends with the final score: “Me, thirty-seven.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "S F P D, zero.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Then, silence.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In nineteen seventy-eight, Inspector Toss-key was taken off the case.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The file kept growing without him: thousands of leads, thousands of names.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But out of all of them, only one was ever named in public.",
+   "pausa": 1.15
+  }
+ ]
+}

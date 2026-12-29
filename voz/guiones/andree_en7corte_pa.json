@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "Among what was recovered that year were diaries, and rolls of film from eighteen ninety-seven. When they were finally developed, the world saw the last weeks of three men who never came back.",
+   "pausa": 0.5
+  }
+ ]
+}

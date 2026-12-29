@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 21000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W01a",
+   "texto": "These are dog tracks. On an island where there were supposed to be no dogs. And no people.",
+   "voz": "These are dog tracks. On an island where there were supposed to be no dogs. And no people.",
+   "pausa": 0.75,
+   "lineas": [
+    "W01a"
+   ],
+   "frases": [
+    {
+     "id": "W01a",
+     "texto": "These are dog tracks. On an island where there were supposed to be no dogs. And no people."
+    }
+   ]
+  },
+  {
+   "id": "W01b_W01c",
+   "texto": "It's April, 1864. Five shipwrecked men have been stranded here for more than three months. They've built a house, learned to hunt, and never seen another human being. Then one morning, in the forest, two of them come face to face with two dogs.",
+   "voz": "It's April, 1864. Five shipwrecked men have been stranded here for more than three months. They've built a house, learned to hunt, and never seen another human being. Then one morning, in the forest, two of them come face to face with two dogs.",
+   "pausa": 0.75,
+   "lineas": [
+    "W01b",
+    "W01c"
+   ],
+   "frases": [
+    {
+     "id": "W01b",
+     "texto": "It's April, 1864. Five shipwrecked men have been stranded here for more than three months. They've built a house, learned to hunt, and never seen another human being."
+    },
+    {
+     "id": "W01c",
+     "texto": "Then one morning, in the forest, two of them come face to face with two dogs."
+    }
+   ]
+  }
+ ]
+}

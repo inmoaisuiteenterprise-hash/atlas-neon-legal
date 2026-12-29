@@ -1,0 +1,76 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Si comparten software, o el mismo satélite les interfiere a todos, la confirmación no vale.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "No existe un número mágico. Dos observatorios no demuestran nada si fallan de la misma manera.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso nueve: la comunidad científica examina los datos, los reproduce e intenta destruir la conclusión.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso diez: solo entonces, la comunicación.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Esto no es teoría. En dos mil diecinueve, el telescopio Parks registró una señal estrecha procedente de la dirección de Próxima Centauri.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Duró horas. Tenía algunas de las características que se esperarían de una transmisión artificial. La bautizaron be ele ce uno.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Antes de que terminara el análisis, la noticia se filtró a la prensa.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Meses después, los artículos científicos concluyeron que era una interferencia de tecnología humana.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "El sistema funcionó. Pero mostró lo frágil que es el silencio mientras se verifica.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Por eso conviene separar tres cosas que a menudo se confunden.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Una señal inexplicada. Una tecnofirma candidata. Y un origen extraterrestre demostrado.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Hasta hoy, ninguna señal ha pasado del segundo escalón.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Pero supongamos que esta sí. Supongamos que todo se confirma.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La pregunta deja de ser científica. ¿Quién decide qué hacemos ahora?",
+   "pausa": 1.0
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

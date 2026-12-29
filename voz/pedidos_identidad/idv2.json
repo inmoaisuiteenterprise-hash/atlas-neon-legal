@@ -1,0 +1,14 @@
+{
+ "trabajo": "idv2",
+ "guiones": [
+  "C_en_cast",
+  "C_en_prueba",
+  "C_es_cast",
+  "C_es_prueba"
+ ],
+ "comparar": {
+  "ref_c3": "voz/refs/ref_identidad_c3.wav",
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav",
+  "ref_es_l2": "voz/refs/ref_vox4_l2.wav"
+ }
+}

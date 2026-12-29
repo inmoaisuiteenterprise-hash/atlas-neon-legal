@@ -1,0 +1,19 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Sixty-two years later, in another frozen corner of the world, nine young hikers left their tent in the middle of the night.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They never came back. That investigation is in this video.",
+   "pausa": 0.6
+  }
+ ]
+}

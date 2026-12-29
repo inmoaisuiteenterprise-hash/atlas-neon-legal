@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Esta noche te duermes en tu cama… y despiertas en Constantinopla, la capital del Imperio romano de Oriente.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Es primavera, pero algo va mal. El sol está ahí… y casi no calienta.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Una niebla extraña cubre Europa, Oriente Medio y parte de Asia. Y no se va a ir en dieciocho meses.",
+   "pausa": 0.45
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 24600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "W11b_W11c",
+   "texto": "And one day, dogs come up to the door. One of them is a bulldog. Its ears had been cropped. So it had once belonged to somebody. The survivors decide the dogs haven't been on the island for long.",
+   "voz": "And one day, dogs come up to the door. One of them is a bulldog. Its ears had been cropped. So it had once belonged to somebody. The survivors decide the dogs haven't been on the island for long.",
+   "pausa": 0.75,
+   "lineas": [
+    "W11b",
+    "W11c"
+   ],
+   "frases": [
+    {
+     "id": "W11b",
+     "texto": "And one day, dogs come up to the door. One of them is a bulldog."
+    },
+    {
+     "id": "W11c",
+     "texto": "Its ears had been cropped. So it had once belonged to somebody. The survivors decide the dogs haven't been on the island for long."
+    }
+   ]
+  },
+  {
+   "id": "W11d",
+   "texto": "But a dog that was part bulldog had been seen there, three years earlier.",
+   "voz": "But a dog that was part bulldog had been seen there, three years earlier.",
+   "pausa": 0.75,
+   "lineas": [
+    "W11d"
+   ],
+   "frases": [
+    {
+     "id": "W11d",
+     "texto": "But a dog that was part bulldog had been seen there, three years earlier."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+# Escenas y planos del documental del manuscrito Voynich (páginas de dominio público, código propio). Se lanza con pedidos/<x>.json:
+# {"nombre":"x","trabajos":[{"id":"a","cmd":"...","saca":["/tmp/m/m3/a_*"]}]} → rama salidas-voy-<x>-<id>
+name: "Voynich · render"
+on:
+  push:
+    branches: [voynich-render]
+    paths: ["pedidos/*.json"]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { t: "${{ steps.p.outputs.t }}", n: "${{ steps.p.outputs.n }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- pedidos | tail -1); [ -n "$f" ] || f=$(ls pedidos/*.json | tail -1)
+          python3 -c "import json;p=json.load(open('$f'));print('t='+json.dumps(p['trabajos']));print('n='+p['nombre'])" >> $GITHUB_OUTPUT
+  r:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy: { fail-fast: false, matrix: { t: "${{ fromJSON(needs.plan.outputs.t) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Preparar
+        run: |
+          sudo cp -a arbol/. / && sudo chmod -R a+rwX /tmp/m /tmp/voy /tmp/out /mnt/project-files; mkdir -p /tmp/w /tmp/m/m3 /tmp/m/m3u /tmp/m/pz /tmp/m/usos
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 >/dev/null
+          pip install -q numpy==2.5.3 opencv-python-headless==5.1.0.95 scipy pillow soundfile
+          [ "${{ matrix.t.bpy }}" = "no" ] || pip install -q bpy==5.3.1 --extra-index-url https://download.blender.org/pypi/
+      - name: "${{ matrix.t.id }}"
+        run: ${{ matrix.t.cmd }}
+      - name: Guardar
+        if: always()
+        run: |
+          mkdir s && for g in $(echo '${{ toJSON(matrix.t.saca) }}' | python3 -c "import json,sys;print(' '.join(json.load(sys.stdin)))"); do cp $g s/ || true; done
+          cd s && ls -la && b="salidas-voy-${{ needs.plan.outputs.n }}-${{ matrix.t.id }}" && git init -q -b "$b" && git add -A && git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "$b" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" "$b"

@@ -1,0 +1,44 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "That night they wrote something else. Not a diary, but a joke newspaper, by hand. They called it The Evening Otorten, issue number one.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Among other things, it announces a new world record: assembling the stove in one hour, two minutes and twenty-seven seconds.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "It's the last known document written by the group. And to be completely honest about it: the original has never been published. Only a typed copy survives, in the case file.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "There's no hint of fear in it. Quite the opposite. And yet, a few hours later, nine people who knew exactly what it meant to go outside without proper clothes at that temperature… cut open the tent and went out.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Why?",
+   "pausa": 0.85
+  },
+  {
+   "texto": "To get closer to an answer, theories aren't enough. We have to look at exactly what the searchers found. And in what order.",
+   "pausa": 0.54
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

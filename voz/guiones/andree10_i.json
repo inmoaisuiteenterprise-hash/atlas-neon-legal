@@ -1,0 +1,46 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Estaban vivos. Tenían comida, armas, trineos y el bote. Pasaron varios días junto al globo, preparando la marcha. Cargaron los trineos con más de doscientos kilos cada uno.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Y los trineos se rompían. Tuvieron que dejar atrás comida y equipo, hasta quedarse en unos ciento treinta kilos por trineo.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "El veintidós de julio echaron a andar. Su objetivo era la Tierra de Francisco José, un archipiélago al sudeste. Y aquí empieza lo más cruel de esta historia.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Hoy sabemos que había otra opción. Las islas de Shúoiane, al norte de Svalbard, estaban bastante más cerca. Un estudio publicado en dos mil veinticuatro en la revista Polar Record analiza por qué Andrée eligió el camino largo: su idea de cómo se movía el hielo resultó ser equivocada.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Caminaban hacia el sudeste, día tras día, arrastrando los trineos entre bloques de hielo, canales de agua y crestas de presión.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Pero el hielo sobre el que caminaban también se movía. Y se movía en la dirección contraria. Andaban durante horas. Y al calcular su posición, descubrían que estaban más lejos que al empezar.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "El cuatro de agosto lo aceptaron y cambiaron de rumbo: hacia Shúoiane, unas islas al norte de Svalbard. Pero la deriva volvió a llevárselos.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Para comer, cazaban focas, morsas y osos polares. Y a pesar de todo, en el diario de Andrée hay momentos casi felices. Un día de agosto escribió una sola palabra: «¡Paraíso!».",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Strindberg, en cambio, escribía para otra persona. Muchas de sus notas son mensajes a Anna. Cartas que ella solo podría leer si él volvía.",
+   "pausa": 0.54
+  }
+ ]
+}

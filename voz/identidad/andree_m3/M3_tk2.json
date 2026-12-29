@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 8,
+ "semilla": 16700,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "tk2",
+   "texto": "The plan was to drift across the North Pole, and come down somewhere on the other side of the world.",
+   "voz": "The plan was to drift across the North Pole, and come down somewhere on the other side of the world.",
+   "pausa": 0.75,
+   "lineas": [
+    "tk2"
+   ]
+  }
+ ]
+}

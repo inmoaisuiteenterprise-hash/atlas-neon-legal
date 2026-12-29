@@ -1,0 +1,36 @@
+{
+ "trabajo": "space_en",
+ "guiones": [
+  "SE_00",
+  "SE_01",
+  "SE_02",
+  "SE_03",
+  "SE_04",
+  "SE_05",
+  "SE_06",
+  "SE_07",
+  "SE_08",
+  "SE_09",
+  "SE_10",
+  "SE_11",
+  "SE_12",
+  "SE_13",
+  "SE_14",
+  "SE_15",
+  "SE_16",
+  "SE_17",
+  "SE_18",
+  "SE_19",
+  "SE_20",
+  "SE_21",
+  "SE_22",
+  "SE_23",
+  "ST_0",
+  "ST_1",
+  "ST_2",
+  "ST_3"
+ ],
+ "comparar": {
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav"
+ }
+}

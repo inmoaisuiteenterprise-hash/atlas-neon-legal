@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 9040,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "tk5",
+   "texto": "What followed was not a crash. It was a walk. Almost three months across the frozen sea, hauling sledges and a canvas boat.",
+   "pausa": 0.9,
+   "lineas": [
+    5
+   ],
+   "frases": [
+    {
+     "id": "l05",
+     "texto": "What followed was not a crash. It was a walk. Almost three months across the frozen sea, hauling sledges and a canvas boat."
+    }
+   ]
+  },
+  {
+   "id": "tk6_7",
+   "texto": "And here is what they could not see. They were marching about three kilometres a day. But the ice beneath their feet was moving too. Faster than they could walk, and in a direction they had not chosen.",
+   "pausa": 1.1,
+   "lineas": [
+    6,
+    7
+   ],
+   "frases": [
+    {
+     "id": "l06",
+     "texto": "And here is what they could not see. They were marching about three kilometres a day."
+    },
+    {
+     "id": "l07",
+     "texto": "But the ice beneath their feet was moving too. Faster than they could walk, and in a direction they had not chosen."
+    }
+   ]
+  }
+ ]
+}

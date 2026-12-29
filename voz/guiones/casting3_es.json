@@ -1,0 +1,34 @@
+{
+ "modo": "diseno",
+ "idioma": "Spanish",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "instruct": "Narrador masculino de documentales de misterio, español de España, voz grave y cálida de barítono, unos treinta y cinco años, muy cerca del micrófono. Cuenta la historia como quien confía un secreto que ha investigado a fondo: ritmo pausado y deliberado, pausas frecuentes antes de los datos importantes, entonación muy viva y variada que crece con la intriga y baja en las revelaciones, énfasis claro en las palabras clave. Absorbente y serio, nunca teatral ni de tráiler, sin susurrar.",
+ "lineas": [
+  {
+   "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Dentro no hay nadie.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Están las mochilas. La comida. Las botas…",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlovsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+   "pausa": 0.6
+  }
+ ]
+}

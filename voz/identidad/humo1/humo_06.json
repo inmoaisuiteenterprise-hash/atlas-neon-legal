@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9500,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h06_1",
+   "texto": "Y aquí aparece el detalle más extraño del diario. Durante meses, Musgrave escribe el nombre del lugar donde cree estar: Sarah’s Bosom. Ese puerto existía. En su orilla había un poblado, abandonado hacía unos doce años. Pero estaba en el norte. Musgrave vivía en Carnley, en el sur.",
+   "voz": "Y aquí aparece el detalle más extraño del diario. Durante meses, Másgreiv escribe el nombre del lugar donde cree estar: Sáras Búsom. Ese puerto existía. En su orilla había un poblado, abandonado hacía unos doce años. Pero estaba en el norte. Másgreiv vivía en Cárnli, en el sur.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H06a",
+     "texto": "Y aquí aparece el detalle más extraño del diario."
+    },
+    {
+     "id": "H06b",
+     "texto": "Durante meses, Musgrave escribe el nombre del lugar donde cree estar: Sarah’s Bosom."
+    },
+    {
+     "id": "H06c",
+     "texto": "Ese puerto existía. En su orilla había un poblado, abandonado hacía unos doce años."
+    },
+    {
+     "id": "H06d",
+     "texto": "Pero estaba en el norte. Musgrave vivía en Carnley, en el sur."
+    }
+   ]
+  },
+  {
+   "id": "h06_2",
+   "texto": "Tenía el nombre de un sitio y los pies en otro. El 4 de septiembre de 1864 anota que lleva ocho meses allí, esperando un barco. En el verdadero Sarah’s Bosom, o muy cerca, quedaban tres hombres esperando lo mismo.",
+   "voz": "Tenía el nombre de un sitio y los pies en otro. El cuatro de septiembre de mil ochocientos sesenta y cuatro anota que lleva ocho meses allí, esperando un barco. En el verdadero Sáras Búsom, o muy cerca, quedaban tres hombres esperando lo mismo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H06e",
+     "texto": "Tenía el nombre de un sitio y los pies en otro."
+    },
+    {
+     "id": "H06f",
+     "texto": "El 4 de septiembre de 1864 anota que lleva ocho meses allí, esperando un barco."
+    },
+    {
+     "id": "H06g",
+     "texto": "En el verdadero Sarah’s Bosom, o muy cerca, quedaban tres hombres esperando lo mismo."
+    }
+   ]
+  }
+ ]
+}

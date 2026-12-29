@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Strindberg, en cambio, escribía para otra persona.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Su diario son, en realidad, mensajes a Anna. Escritos en taquigrafía, como si fueran cartas que algún día pudiera leer.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Antes de despegar, había preparado una lata con unas palabras de despedida para ella, para lanzarla desde el globo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En su diario dejó escrito que la lanzó sobre un islote de Svalbard llamado Fuglesongen.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Esa lata nunca se ha encontrado.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y en septiembre, con el invierno encima, tomaron una decisión desesperada.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Montaron un campamento sobre un gran témpano y se dejaron llevar por la deriva hacia el sur. Construyeron incluso una especie de cabaña de hielo para pasar el invierno.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pero el dos de octubre, de madrugada, el témpano se partió.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Andrée lo escribió así: oímos un crujido y un estruendo, y el agua entró a chorros en la cabaña.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Lo perdieron casi todo. Y la única tierra a la vista era una isla cubierta casi por completo por un glaciar.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Kvitøya. La Isla Blanca.",
+   "pausa": 0.5
+  }
+ ]
+}

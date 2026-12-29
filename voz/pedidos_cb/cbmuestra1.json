@@ -1,0 +1,58 @@
+{
+ "trabajo": "cbmuestra1",
+ "nota": "15-12 Ilias: voz plana/leída; misma voz elegida con más interpretación",
+ "variantes": [
+  {
+   "id": "es_viva",
+   "lang": "es",
+   "ref": "ref_vox4_l2.wav",
+   "exag": 0.65,
+   "cfg": 0.4,
+   "lineas": [
+    "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+    "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+    "Semanas después, los rescatadores la encuentran medio enterrada. Dentro siguen sus mochilas. Su comida. Sus botas.",
+    "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota."
+   ]
+  },
+  {
+   "id": "es_intensa",
+   "lang": "es",
+   "ref": "ref_vox4_l2.wav",
+   "exag": 0.85,
+   "cfg": 0.3,
+   "lineas": [
+    "Nueve montañeros expertos rajaron su propia tienda… desde dentro. Y salieron a la nieve casi sin ropa.",
+    "Febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de estudiantes dirigido por Ígor Diátlov monta su tienda en una ladera abierta, sin árboles.",
+    "Semanas después, los rescatadores la encuentran medio enterrada. Dentro siguen sus mochilas. Su comida. Sus botas.",
+    "Fuera, unas huellas bajan por la ladera. Calcetines. Pies descalzos. Una sola bota."
+   ]
+  },
+  {
+   "id": "en_viva",
+   "lang": "en",
+   "ref": "ref_obscurna_en_b.wav",
+   "exag": 0.65,
+   "cfg": 0.4,
+   "lineas": [
+    "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+    "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+    "Weeks later, searchers found it half-buried. Their backpacks were inside. Their food. Their boots.",
+    "Outside, footprints led downhill. Socks. Bare feet. A single boot."
+   ]
+  },
+  {
+   "id": "en_intensa",
+   "lang": "en",
+   "ref": "ref_obscurna_en_b.wav",
+   "exag": 0.85,
+   "cfg": 0.3,
+   "lineas": [
+    "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+    "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+    "Weeks later, searchers found it half-buried. Their backpacks were inside. Their food. Their boots.",
+    "Outside, footprints led downhill. Socks. Bare feet. A single boot."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 88500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v03_4",
+   "texto": "Si te quedas en OSCURNA, los siguientes expedientes te encontrarán. Ahora, el primer hombre del que sabemos que le dedicó la vida.",
+   "voz": "Si te quedas en Oscurna, los siguientes expedientes te encontrarán. Ahora, el primer hombre del que sabemos que le dedicó la vida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V03g",
+     "texto": "Si te quedas en OSCURNA, los siguientes expedientes te encontrarán. Ahora, el primer hombre del que sabemos que le dedicó la vida."
+    }
+   ]
+  },
+  {
+   "id": "v06_3",
+   "texto": "Lee durante años. Cree que Bacon tuvo un telescopio siglos antes de tiempo. En uno de los dibujos ve una nebulosa. Aunque admite algo extraño: a menudo no consigue leer lo mismo dos veces.",
+   "voz": "Lee durante años. Cree que Béicon tuvo un telescopio siglos antes de tiempo. En uno de los dibujos ve una nebulosa. Aunque admite algo extraño: a menudo no consigue leer lo mismo dos veces.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V06e",
+     "texto": "Lee durante años. Cree que Bacon tuvo un telescopio siglos antes de tiempo. En uno de los dibujos ve una nebulosa. Aunque admite algo extraño: a menudo no consigue leer lo mismo dos veces."
+    }
+   ]
+  },
+  {
+   "id": "v10_1",
+   "texto": "Hoy el libro está en una biblioteca de la Universidad de Yale. El último librero que lo tuvo pidió ciento sesenta mil dólares. No lo vendió, y acabó regalándolo.",
+   "voz": "Hoy el libro está en una biblioteca de la Universidad de Yéil. El último librero que lo tuvo pidió ciento sesenta mil dólares. No lo vendió, y acabó regalándolo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V10a",
+     "texto": "Hoy el libro está en una biblioteca de la Universidad de Yale. El último librero que lo tuvo pidió ciento sesenta mil dólares. No lo vendió, y acabó regalándolo."
+    }
+   ]
+  }
+ ]
+}

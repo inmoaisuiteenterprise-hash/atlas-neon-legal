@@ -1,0 +1,76 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Lo que sigue no ha ocurrido. Pero se basa en cómo trabajan hoy los equipos que buscan tecnofirmas.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso uno. Un algoritmo marca algo en los datos de un radiotelescopio: una línea estrecha que deriva lentamente en frecuencia.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Esa deriva importa: es lo que se esperaría de un transmisor que se mueve respecto a nosotros.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso dos. Se vuelve a los datos en bruto, no a los resúmenes. ¿Está en el archivo original, o la ha creado el procesado?",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso tres. Se revisa el instrumento: receptores, cables, relojes, todo lo que podría fabricar una señal falsa.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Ha pasado antes. En dos mil quince, unas señales misteriosas captadas en Parks, en Australia, resultaron venir de un microondas del propio observatorio, abierto antes de tiempo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso cuatro: interferencias terrestres. Paso cinco: satélites, aviones, cualquier tecnología humana.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "El método más simple es apartar la mirada.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Si la señal sigue ahí cuando el telescopio deja de apuntar a la estrella, viene de aquí.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Paso seis: descartar la naturaleza.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "En mil novecientos sesenta y siete, Yóselin Bel detectó pulsos tan regulares que su equipo los apodó, medio en broma, ele ge eme uno: hombrecitos verdes. Eran púlsares, estrellas de neutrones que giran.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Lo extraordinario no basta. Hay que demostrar que nada natural puede explicarlo.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Pasos siete y ocho: otros instrumentos. Y aquí está la palabra clave del protocolo: independencia.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "No basta con que otra antena vea lo mismo. Tiene que ser otra instalación, de otra organización, con otros instrumentos y otros métodos.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

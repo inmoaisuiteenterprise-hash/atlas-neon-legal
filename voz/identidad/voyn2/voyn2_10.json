@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 102000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w05_1",
+   "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta. En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+   "voz": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta. En agosto de mil seiscientos sesenta y cinco se lo envía entero a Kírjer. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05a",
+     "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta."
+    },
+    {
+     "id": "V05b",
+     "texto": "En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él."
+    }
+   ]
+  }
+ ]
+}

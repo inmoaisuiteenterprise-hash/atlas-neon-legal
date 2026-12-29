@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Si querías llamar la atención, había otra opción: limarte los dientes.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "La osteóloga sueca Caroline Arcini estudió quinientos cincuenta y siete esqueletos vikingos. Veinticuatro hombres tenían surcos tallados en los dientes de delante.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Hoy se conocen más de ciento treinta casos. Y nadie sabe con seguridad por qué lo hacían.",
+   "pausa": 0.45
+  }
+ ]
+}

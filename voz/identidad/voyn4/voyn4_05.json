@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 153500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "x02_1",
+   "texto": "Por fuera, el libro no impresiona. Se sostiene con una mano. Todo está escrito con unas letras que no se han encontrado en ningún otro sitio.",
+   "voz": "Por fuera, el libro no impresiona. Se sostiene con una mano. Todo está escrito con unas letras que no se han encontrado en ningún otro sitio.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02a",
+     "texto": "Por fuera, el libro no impresiona. Se sostiene con una mano. Todo está escrito con unas letras que no se han encontrado en ningún otro sitio."
+    }
+   ]
+  }
+ ]
+}

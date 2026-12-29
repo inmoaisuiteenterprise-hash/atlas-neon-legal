@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12300,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "B08_B09",
+   "texto": "Then, just before Christmas, Bell goes to see her supervisor. And walks in on a meeting about how to tell the world. Who does one tell first? That was the question, she said later. And they did not solve it that afternoon.",
+   "voz": "Then, just before Christmas, Bell goes to see her supervisor. And walks in on a meeting about how to tell the world. Who does one tell first? That was the question, she said later. And they did not solve it that afternoon.",
+   "pausa": 0.75,
+   "lineas": [
+    "B08",
+    "B09"
+   ],
+   "frases": [
+    {
+     "id": "B08",
+     "texto": "Then, just before Christmas, Bell goes to see her supervisor. And walks in on a meeting about how to tell the world."
+    },
+    {
+     "id": "B09",
+     "texto": "Who does one tell first? That was the question, she said later. And they did not solve it that afternoon."
+    }
+   ]
+  },
+  {
+   "id": "B10_B11",
+   "texto": "Her supervisor remembered something else. He said the head of the observatory, Martin Ryle, had told them, half joking, to burn the records and forget about it. Because if the news got out, somebody would want to reply.",
+   "voz": "Her supervisor remembered something else. He said the head of the observatory, Martin Ryle, had told them, half joking, to burn the records and forget about it. Because if the news got out, somebody would want to reply.",
+   "pausa": 0.75,
+   "lineas": [
+    "B10",
+    "B11"
+   ],
+   "frases": [
+    {
+     "id": "B10",
+     "texto": "Her supervisor remembered something else. He said the head of the observatory, Martin Ryle, had told them, half joking, to burn the records and forget about it."
+    },
+    {
+     "id": "B11",
+     "texto": "Because if the news got out, somebody would want to reply."
+    }
+   ]
+  }
+ ]
+}

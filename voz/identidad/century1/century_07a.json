@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 26500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c07_1",
+   "texto": "El hielo parece una roca. Pero se comporta más como una miel muy, muy lenta. Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían. Lo habían calculado. Lo que se quedó corto fue el cálculo del calor.",
+   "voz": "El hielo parece una roca. Pero se comporta más como una miel muy, muy lenta. Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían. Lo habían calculado. Lo que se quedó corto fue el cálculo del calor.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07a",
+     "texto": "El hielo parece una roca. Pero se comporta más como una miel muy, muy lenta."
+    },
+    {
+     "id": "C07b",
+     "texto": "Si se abre un hueco, empieza a cerrarlo. Los ingenieros lo sabían. Lo habían calculado."
+    },
+    {
+     "id": "C07c",
+     "texto": "Lo que se quedó corto fue el cálculo del calor."
+    }
+   ]
+  },
+  {
+   "id": "c07_2",
+   "texto": "El reactor, las tuberías, las habitaciones templadas, doscientas personas respirando. En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto. De media, el techo se acercaba unos setenta y cinco centímetros al año.",
+   "voz": "El reactor, las tuberías, las habitaciones templadas, doscientas personas respirando. En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto. De media, el techo se acercaba unos setenta y cinco centímetros al año.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07d",
+     "texto": "El reactor, las tuberías, las habitaciones templadas, doscientas personas respirando. En las zanjas donde se acumulaba ese calor, la nieve se ablandaba y cedía varias veces más rápido de lo previsto."
+    },
+    {
+     "id": "C07e",
+     "texto": "De media, el techo se acercaba unos setenta y cinco centímetros al año."
+    }
+   ]
+  },
+  {
+   "id": "c07_3",
+   "texto": "Los soldados cortaban nieve a mano, y la nieve volvía. Las zanjas frías aguantaban mejor. Las zanjas donde se vivía se cerraban antes.",
+   "voz": "Los soldados cortaban nieve a mano, y la nieve volvía. Las zanjas frías aguantaban mejor. Las zanjas donde se vivía se cerraban antes.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07f",
+     "texto": "Los soldados cortaban nieve a mano, y la nieve volvía."
+    },
+    {
+     "id": "C07g",
+     "texto": "Las zanjas frías aguantaban mejor. Las zanjas donde se vivía se cerraban antes."
+    }
+   ]
+  },
+  {
+   "id": "c07_4",
+   "texto": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando.",
+   "voz": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C07h",
+     "texto": "Lo que mantenía viva a la ciudad era lo que la estaba aplastando."
+    }
+   ]
+  }
+ ]
+}

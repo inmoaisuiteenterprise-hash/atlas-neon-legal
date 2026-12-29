@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Volvamos al registro de faltas. Cubre doscientos ochenta días de un año de Ramsés segundo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según el Museo Británico, solo unos setenta fueron días de trabajo completos.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Las excusas: estar enfermo, embalsamar a un familiar, una picadura de escorpión… y la cerveza. Más de diez obreros faltaron para hacerla.",
+   "pausa": 0.45
+  }
+ ]
+}

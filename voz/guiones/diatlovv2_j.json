@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Cuatro de mayo de mil novecientos cincuenta y nueve. La nieve empieza a fundirse. Setenta y cinco metros más allá del pino, en un barranco por donde corre un arroyo, aparecen primero ramas cortadas y prendas de ropa. Alguien había preparado allí una especie de suelo con ramas, para no estar sobre la nieve.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y muy cerca, bajo unos cuatro metros de nieve, los últimos cuatro: Liudmíla Dubínina, Semión Zolotarióv, Nikolái Tibó-Briñól y Alexander Kolevátov.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Van mejor abrigados que los demás. Y algunos llevan ropa que no es suya: prendas de Krivoníshenko y de Doróshenko, tomadas cuando los dos del cedro ya habían muerto.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Eso nos dice algo importante: quienes llegaron al barranco seguían vivos después de que murieran los dos del pino. Pensaban, decidían, intentaban sobrevivir.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Los informes forenses de estos cuatro son los que cambiaron el caso. Kolevátov murió de frío, como los cinco primeros. Pero en los otros tres, el forense describió lesiones internas graves.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Según el forense, Borís Vozrozhdióni, la fuerza necesaria era comparable a la de un accidente de tráfico. Y apenas había marcas externas.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Otros detalles de aquellos informes han alimentado décadas de especulación. El propio forense los atribuyó a las semanas bajo el agua del arroyo.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

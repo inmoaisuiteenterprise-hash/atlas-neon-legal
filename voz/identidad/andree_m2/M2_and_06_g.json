@@ -1,0 +1,38 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6060,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "g01",
+   "texto": "During the flight, Ahn-dray dropped buoys with messages. Only two have ever been recovered. They also released carrier pigeons. A Norwegian sealing ship shot one that had landed in its rigging. It carried a note dated July thirteenth, twelve thirty. Eighty-two degrees north. “All well on board.”",
+   "voz": "During the flight, Ahn-dray dropped buoys with messages. Only two have ever been recovered. They also released carrier pigeons. A Norwegian sealing ship shot one that had landed in its rigging. It carried a note dated July thirteenth, twelve thirty. Eighty-two degrees north. “All well on board.”",
+   "pausa": 0.75,
+   "lineas": [
+    "g6",
+    "g8",
+    "g9"
+   ]
+  },
+  {
+   "id": "g02",
+   "texto": "It said nothing about the lost ropes. It was the last message anyone received from them for thirty-three years.",
+   "voz": "It said nothing about the lost ropes. It was the last message anyone received from them for thirty-three years.",
+   "pausa": 0,
+   "lineas": [
+    "g10",
+    "g11"
+   ]
+  }
+ ]
+}

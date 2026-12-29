@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "¿Y cómo sabemos que el mundo se recuperó? Por el mismo hielo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Hacia el año seiscientos cuarenta, el glaciar vuelve a guardar plomo del aire: la señal de que las minas de plata… y el dinero… habían vuelto.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "¿Sobrevivirías al año quinientos treinta y seis? Te leo en los comentarios.",
+   "pausa": 0.45
+  }
+ ]
+}

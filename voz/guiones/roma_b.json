@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Esta noche te duermes en tu cama… y despiertas en Roma, hace dos mil años.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Olvida la villa con columnas. Lo más probable es que vivieras en una ínsula: un bloque de pisos barato y abarrotado.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "El poeta Juvenal se quejaba de que en Roma se vivía con miedo a los incendios… y a que se te cayera la casa encima.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Y decía que salir a cenar de noche sin haber hecho testamento era de descuidados: desde las ventanas caían vasijas rotas.",
+   "pausa": 0.45
+  }
+ ]
+}

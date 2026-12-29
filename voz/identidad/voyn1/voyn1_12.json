@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 89000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v04_1",
+   "texto": "Praga, hacia 1637. Georg Baresch es alquimista, y tiene en su biblioteca un libro que no entiende. Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta.",
+   "voz": "Praga, hacia mil seiscientos treinta y siete. Gueorg Báresh es alquimista, y tiene en su biblioteca un libro que no entiende. Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V04a",
+     "texto": "Praga, hacia 1637. Georg Baresch es alquimista, y tiene en su biblioteca un libro que no entiende."
+    },
+    {
+     "id": "V04b",
+     "texto": "Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta."
+    }
+   ]
+  },
+  {
+   "id": "v06_4",
+   "texto": "Newbold murió de repente en 1926, seguro de tener razón. Dos años después, sus notas se publicaron como un libro. Fue un amigo suyo, John Manly, quien volvió a mirar aquellos signos diminutos.",
+   "voz": "Niúbold murió de repente en mil novecientos veintiséis, seguro de tener razón. Dos años después, sus notas se publicaron como un libro. Fue un amigo suyo, Yon Mánli, quien volvió a mirar aquellos signos diminutos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V06f",
+     "texto": "Newbold murió de repente en 1926, seguro de tener razón. Dos años después, sus notas se publicaron como un libro."
+    },
+    {
+     "id": "V06g",
+     "texto": "Fue un amigo suyo, John Manly, quien volvió a mirar aquellos signos diminutos."
+    }
+   ]
+  },
+  {
+   "id": "v10_2",
+   "texto": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina. Luego por un vídeo viral. Nada de eso se ha podido comprobar.",
+   "voz": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina. Luego por un vídeo viral. Nada de eso se ha podido comprobar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V10b",
+     "texto": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina. Luego por un vídeo viral. Nada de eso se ha podido comprobar."
+    }
+   ]
+  }
+ ]
+}

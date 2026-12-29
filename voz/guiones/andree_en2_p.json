@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "There's one last part to this story.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Anna Shar-lee-ay waited. For years.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Eventually, she rebuilt her life. She married an Englishman, Gilbert Hawtrey, and moved to England.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "When the remains were found in nineteen thirty, she received the messages Nils had written to her on the ice. Thirty-three years later.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Anna died in nineteen forty-nine. And she left a very specific request.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That her heart be removed. That it be cremated separately. And that it be buried next to Nils Strindberg, in Stockholm.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And so it was.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Before he died, Ahn-dray wondered in his diary whether people would think they were mad.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Today, more than a century later, all we know is what they themselves chose to tell us. In waterlogged diaries. And in photographs that took thirty-three years to develop.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The rest was taken by the ice.",
+   "pausa": 0.6
+  }
+ ]
+}

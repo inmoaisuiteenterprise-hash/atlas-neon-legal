@@ -1,0 +1,36 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 3,
+ "semilla": 3000,
+ "bloques": [
+  {
+   "id": "c01",
+   "texto": "A veces, los acontecimientos más importantes no empiezan con una explosión, ni con una advertencia. Empiezan con algo mucho más pequeño.",
+   "pausa": 0.75
+  },
+  {
+   "id": "c02",
+   "texto": "Una fotografía. Una señal. Un documento que nadie volvió a mirar durante décadas.",
+   "pausa": 0.85
+  },
+  {
+   "id": "c03",
+   "texto": "Pero hay una pregunta que permanece. ¿Qué ocurrió realmente?",
+   "pausa": 0.9
+  },
+  {
+   "id": "c04",
+   "texto": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c05",
+   "texto": "Y quizá lo más inquietante no sea lo que sabemos. Sino aquello que todavía no hemos conseguido explicar.",
+   "pausa": 0.0
+  }
+ ]
+}

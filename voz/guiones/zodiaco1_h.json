@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Veintidós de marzo de mil novecientos setenta. Kathleen Johns conduce de noche cerca de Modesto, con su hija de diez meses y embarazada de siete.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un coche le hace señales con las luces. El conductor le dice que una de sus ruedas se tambalea y se ofrece a arreglarla.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Cuando ella reanuda la marcha, la rueda se sale.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "El mismo hombre se ofrece a llevarla a una gasolinera. Ella sube a su coche con su hija.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Pasan por delante de varias gasolineras. Él no se detiene.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Durante hora y media recorren carreteras secundarias cerca de Tracy.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En un cruce, Kathleen salta con su hija en brazos y corre a esconderse en un campo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Llega a la comisaría de Patterson. Y allí, en la pared, ve un cartel de búsqueda con el retrato robot del Zodiaco.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Dice que es el hombre que la ha llevado. Su coche apareció quemado.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un mes después, el Zodiaco envía una nueva carta, con un cifrado de solo trece símbolos. Delante escribe: «Mi nombre es…».",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Ese cifrado, a día de hoy, no se ha resuelto.",
+   "pausa": 0.5
+  }
+ ]
+}

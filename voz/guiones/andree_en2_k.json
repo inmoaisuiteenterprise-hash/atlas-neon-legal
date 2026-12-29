@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "In Sweden, the summer of eighteen ninety-seven passed without news. Then the fall. Then the winter.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Searches were organized. Rumors arrived from everywhere.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "A telegram from Krasno-yarsk, in Siberia, claimed a balloon had been seen in September over the Yenisei region.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Nothing was ever confirmed.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "An American explorer, Evelyn Baldwin, who had tried to reach the base to offer himself as a crew member, would later say that if he had arrived in time, he would have been in that basket with them.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "For thirty-three years, the fate of the Eagle was one of the great mysteries of the Arctic.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And the answer came by chance.",
+   "pausa": 0.6
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Esa noche escribieron algo más. No un diario: un periódico de broma, a mano. Lo titularon «Otortén Vespertino, número uno».",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Anuncia, por ejemplo, un nuevo récord mundial: montar la estufa en una hora, dos minutos y veintisiete segundos. Es el último documento escrito por el grupo que se conoce. Y conviene decirlo todo: el original nunca se ha publicado, solo una copia mecanografiada que quedó en el expediente.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "No hay en él ningún indicio de miedo. Al contrario. Y aun así, unas horas más tarde, nueve personas que sabían perfectamente lo que significa salir sin ropa a esa temperatura… cortaron la tienda y salieron.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La pregunta es por qué.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Para acercarnos a una respuesta no basta con las teorías. Hay que mirar exactamente qué encontraron los que fueron a buscarlos. Y en qué orden.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

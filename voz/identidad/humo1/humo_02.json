@@ -1,0 +1,87 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9100,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h02_1",
+   "texto": "23 de agosto de 1865. Un barco pequeño, el Flying Scud, bordea la costa este de la isla Auckland, al sur de Nueva Zelanda.",
+   "voz": "Veintitrés de agosto de mil ochocientos sesenta y cinco. Un barco pequeño, el Fláing Escád, bordea la costa este de la isla Ókland, al sur de Nueva Zelanda.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H02a",
+     "texto": "23 de agosto de 1865. Un barco pequeño, el Flying Scud, bordea la costa este de la isla Auckland, al sur de Nueva Zelanda."
+    }
+   ]
+  },
+  {
+   "id": "h02_2",
+   "texto": "A bordo va el capitán Thomas Musgrave. Un mes antes había escapado de esta isla. Ahora vuelve a por los dos hombres que dejó atrás. En la ladera de una montaña, algo sube. En su diario lo escribe así: vimos, o creímos ver, humo.",
+   "voz": "A bordo va el capitán Tómas Másgreiv. Un mes antes había escapado de esta isla. Ahora vuelve a por los dos hombres que dejó atrás. En la ladera de una montaña, algo sube. En su diario lo escribe así: vimos, o creímos ver, humo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H02b",
+     "texto": "A bordo va el capitán Thomas Musgrave. Un mes antes había escapado de esta isla. Ahora vuelve a por los dos hombres que dejó atrás."
+    },
+    {
+     "id": "H02c",
+     "texto": "En la ladera de una montaña, algo sube."
+    },
+    {
+     "id": "H02d",
+     "texto": "En su diario lo escribe así: vimos, o creímos ver, humo."
+    }
+   ]
+  },
+  {
+   "id": "h02_3",
+   "texto": "Los demás están seguros. El único que duda es él, el que mejor conoce la isla. Supone que son sus hombres, que han subido a quemar hierba. Al día siguiente los encuentra vivos. Le dicen que no han pisado las montañas desde que él se fue.",
+   "voz": "Los demás están seguros. El único que duda es él, el que mejor conoce la isla. Supone que son sus hombres, que han subido a quemar hierba. Al día siguiente los encuentra vivos. Le dicen que no han pisado las montañas desde que él se fue.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H02e",
+     "texto": "Los demás están seguros. El único que duda es él, el que mejor conoce la isla."
+    },
+    {
+     "id": "H02f",
+     "texto": "Supone que son sus hombres, que han subido a quemar hierba."
+    },
+    {
+     "id": "H02g",
+     "texto": "Al día siguiente los encuentra vivos. Le dicen que no han pisado las montañas desde que él se fue."
+    }
+   ]
+  },
+  {
+   "id": "h02_4",
+   "texto": "Y Musgrave anota una frase que lo cambia todo: si aquello era humo, tuvo que haber otros desdichados en la isla. Los hubo. Lo que no está claro es si seguían allí.",
+   "voz": "Y Másgreiv anota una frase que lo cambia todo: si aquello era humo, tuvo que haber otros desdichados en la isla. Los hubo. Lo que no está claro es si seguían allí.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H02h",
+     "texto": "Y Musgrave anota una frase que lo cambia todo: si aquello era humo, tuvo que haber otros desdichados en la isla."
+    },
+    {
+     "id": "H02i",
+     "texto": "Los hubo. Lo que no está claro es si seguían allí."
+    }
+   ]
+  }
+ ]
+}

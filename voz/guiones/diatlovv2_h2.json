@@ -1,0 +1,40 @@
+{
+ "modo": "clon",
+ "ref": "ref_vox4_l2.wav",
+ "ref_text": "París, mil novecientos veinticinco. Un hombre muy elegante acaba de vender la Torre Eiffel. Siete mil toneladas de hierro. Y no era suya. Lo más increíble no es que el comprador picara. Es que, además, le pagó un soborno. Hoy te explico por qué ese soborno fue justo lo que le convenció.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Los informes forenses de los cinco primeros se firman en marzo, por el forense Borís Vozrozhdióni. Los cinco concluyen lo mismo: hipotermia. Señalan congelaciones y lesiones leves, y que Krivoníshenko probablemente estuvo muy cerca del fuego.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En Slobodín, el forense anotó además una lesión en la cabeza que no consideró mortal.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ahora bien: ¿por qué dos de ellos iban tan poco abrigados, a esa temperatura?",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Hay dos explicaciones compatibles. La primera es médica: en la fase final de la hipotermia, algunas personas sienten un calor intenso y se quitan la ropa. Se llama desvestimiento paradójico, y está bien documentado.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La segunda es más sencilla, y la veremos enseguida: parte de su ropa la tenían otros. Ambas son deducciones razonables. Ninguna aparece demostrada en el expediente.",
+   "pausa": 0.5
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

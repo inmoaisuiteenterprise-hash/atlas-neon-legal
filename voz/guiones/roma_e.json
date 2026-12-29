@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "¿Y el baño? Letrinas públicas: una fila de agujeros, uno al lado del otro, sin paredes.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Para limpiarse se usaba una esponja atada a un palo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Séneca cuenta que un prisionero germano, antes de salir a luchar contra las fieras, se metió esa esponja en la garganta… y se ahogó.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "¿Y la medicina? Plinio el Viejo cuenta que los epilépticos bebían sangre caliente de gladiadores… directamente de la herida.",
+   "pausa": 0.45
+  }
+ ]
+}

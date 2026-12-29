@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "January the twenty-third. That night, the group boards a train in Sverdlovsk, with their route book and the approved itinerary.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "The diaries they kept along the way survive. And what you read in them is the opposite of a premonition: conversations with lumberjacks around a stove, jokes, arguments about their favourite films.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "On the twenty-fifth they reach Ivdel. The next day, a truck takes them to Vizhai. From there they continue to an abandoned logging settlement known as the Second Northern.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "On January the twenty-eighth, the first thing goes wrong. Yuri Yoodin can't go on. He has severe pain in his leg and back. He decides to turn back.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "There's a photograph of that goodbye: Lyudmila Dubinina hugs him while Dyatlov looks on. Kolmogorova writes in her diary: Yoora Yoodin is leaving us today. Such a pity. We shared out his load among our backpacks.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Yoodin would make it home. He was the only one of the ten who did.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

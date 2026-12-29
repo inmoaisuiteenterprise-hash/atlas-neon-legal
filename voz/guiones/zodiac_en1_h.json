@@ -1,0 +1,119 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "October twenty-second, nineteen sixty-nine.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "A man calls in live to a San Francisco morning TV show, Jim Dunbar's, and claims to be the Zodiac.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "He asks to speak to the most famous lawyer in the city, Melvin Belli.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He calls himself “Sam.”",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He says he gets headaches.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "That he doesn't want to go to the gas chamber.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They agree to meet in Daly City, south of the city.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Belli shows up.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Nobody comes.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "In time, it came out that this “Sam” was a patient at a psychiatric hospital.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He was not the Zodiac.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But the real Zodiac was watching.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And that wouldn't be known for another fifty-one years.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "On November eighth, the Chronicle receives a card.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Inside is a new cipher: three hundred forty symbols, in twenty rows of seventeen.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The next day comes that seven-page letter, with a drawing of a supposed bomb.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "This time, the Hardens couldn't crack the cipher.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Neither could the FBI, nor the Navy, nor the generations of amateurs who tried for decades.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Some became convinced it meant nothing at all.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "That it was a taunt.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "On December twentieth, the Zodiac writes to Melvin Belli himself.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He sends him another piece of Paul Stine's shirt.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And, for the first time, his tone changes.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "“Please help me,” he writes.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He says he can't control himself, that he's afraid he'll do it again.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "There was never a second letter to Belli.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Three months later, a woman traveling at night with her baby got into a stranger's car.",
+   "pausa": 1.15
+  }
+ ]
+}

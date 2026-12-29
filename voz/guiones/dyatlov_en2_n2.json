@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Not everyone who has studied the case accepts this idea.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Vladislav Karelin, that searcher from nineteen fifty-nine, never believed in the avalanche.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Other critics point out that the slope is gentle, and that across more than a hundred later expeditions, hardly anyone had described avalanches there.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "And in twenty nineteen, a Swedish-Russian expedition repeated the route in winter.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "One of its members, the archaeologist Richard Holmgren, argues for a different natural explanation: katabatic winds, freezing air rushing down the slope with enormous force, strong enough on their own to wreck the tent and drive the group out.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "In other words, today's debate is no longer between the natural and the mysterious.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "It's between different natural explanations.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "When prosecutors reopened the case, they counted seventy-five different versions.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And they narrowed the serious ones down to three: an avalanche, a snow slab, or a hurricane-force wind.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "At his press conference, Kuryakov said something else.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That it was a heroic struggle.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "That there was no panic.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "And that, in those conditions, they had no chance of saving themselves.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

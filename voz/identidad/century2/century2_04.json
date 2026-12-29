@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 63000,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c05_4r",
+   "texto": "Y encontraron un plan del ejército con nombre de gusano. Iceworm. Gusano de hielo. Eso es lo que sabemos hoy.",
+   "voz": "Y encontraron un plan del ejército con nombre de gusano. Áisuorm. Gusano de hielo. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c04_4r",
+   "texto": "El calor venía del fondo de una de las zanjas. Un reactor llegado en barco y arrastrado por el hielo en veintisiete bultos. Se puso en marcha el 2 de octubre de 1960. Daba luz a toda la ciudad. Eso es lo que sabemos hoy.",
+   "voz": "El calor venía del fondo de una de las zanjas. Un reactor llegado en barco y arrastrado por el hielo en veintisiete bultos. Se puso en marcha el dos de octubre de mil novecientos sesenta. Daba luz a toda la ciudad. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 75000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d02_6",
+   "texto": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla.",
+   "voz": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D02i",
+     "texto": "Pasan la noche allí arriba. Una hora antes del amanecer, desde la roca, alguien les habla."
+    }
+   ]
+  },
+  {
+   "id": "d06_3",
+   "texto": "Si el hueso está seco, la aguja dura menos de cinco minutos. Un hombre pasa el día fabricándolas para que otro pueda coser.",
+   "voz": "Si el hueso está seco, la aguja dura menos de cinco minutos. Un hombre pasa el día fabricándolas para que otro pueda coser.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D06e",
+     "texto": "Si el hueso está seco, la aguja dura menos de cinco minutos. Un hombre pasa el día fabricándolas para que otro pueda coser."
+    }
+   ]
+  },
+  {
+   "id": "d10_1",
+   "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca. Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+   "voz": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca. Unos veinticinco kilómetros de barro y matorral, según Er. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D10a",
+     "texto": "No pueden volver. Así que echan a andar, con zapatos hechos de piel de foca."
+    },
+    {
+     "id": "D10b",
+     "texto": "Unos veinticinco kilómetros de barro y matorral, según Eyre. Tan espeso que a ratos avanzan por encima de las copas, y se caen dentro."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+# Renderiza en paralelo una página HTML/canvas (motor propio) a vídeo, por trozos de fotogramas. Sin claves ni coste.
+# Se lanza al subir render/pedidos/<trabajo>.json: {"trabajo","rama","pagina","trozos","fps","w","h","total","solo"?: [índices de trozos a repetir]}
+# La rama "rama" contiene la página y sus recursos (imágenes de dominio público / CC y generadas). Resultado: trozos seg_NNN.mp4 (sin audio) en la rama salidas-<trabajo>.
+name: "Render · vídeo por trozos"
+on:
+  push:
+    branches: [main]
+    paths: ["render/pedidos/*.json"]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      trozos: ${{ steps.p.outputs.trozos }}
+      cfg: ${{ steps.p.outputs.cfg }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          f=$(git diff --name-only HEAD~1 HEAD -- render/pedidos | tail -1); [ -n "$f" ] || f=$(ls -t render/pedidos/*.json | head -1); cat $f
+          python3 -c "import json;p=json.load(open('$f'));print('trozos='+json.dumps(p.get('solo') or list(range(p['trozos']))));print('cfg='+json.dumps(p))" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        trozo: ${{ fromJSON(needs.plan.outputs.trozos) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ fromJSON(needs.plan.outputs.cfg).rama }}" }
+      - name: Fotogramas del trozo ${{ matrix.trozo }}
+        env: { CFG: "${{ toJSON(fromJSON(needs.plan.outputs.cfg)) }}" }
+        run: |
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+          npm i -s playwright-core@1.49.0 >/dev/null
+          python3 - <<'PY'
+          import json, os, subprocess
+          c = json.loads(os.environ["CFG"]); k = int("${{ matrix.trozo }}"); n = c["trozos"]
+          N = int(c["total"] * c["fps"]) + 1; a = N * k // n; b = N * (k + 1) // n; m = (a + b) // 2
+          os.makedirs("fr", exist_ok=True)
+          ps = [subprocess.Popen(["node", "render.js", c["pagina"], "fr", str(x), str(y), str(c["fps"]), str(c["w"]), str(c["h"])]) for x, y in ((a, m), (m, b))]
+          assert all(p.wait() == 0 for p in ps)
+          subprocess.run(f"ffmpeg -v error -y -framerate {c['fps']} -start_number {a} -i fr/f%06d.jpg -frames:v {b - a} -c:v libx264 -preset veryfast -crf 20 -maxrate 14M -bufsize 28M -pix_fmt yuv420p seg_{k:03d}.mp4", shell=True, check=True)
+          PY
+          ls -la seg_*.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "seg-${{ matrix.trozo }}", path: "seg_*.mp4", retention-days: 14 }
+  juntar:
+    needs: [plan, render]
+    if: ${{ always() && needs.plan.result == 'success' }}   # guarda los trozos terminados aunque alguno falle; «solo» repite los que faltan y se suman
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: "seg-*", path: s, merge-multiple: true }
+      - name: Guardar los trozos en salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}
+        run: |
+          B=salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}; U="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"; mkdir -p s
+          if git ls-remote --exit-code "$U" $B >/dev/null 2>&1; then git clone -q --depth 1 -b $B "$U" prev && cp -n prev/seg_* s/ 2>/dev/null || true; fi
+          cd s && for f in seg_*.mp4; do [ -f "$f" ] || continue; rm -f $f.parte_*; split -b 90M -d -a 2 $f $f.parte_ && rm $f; done && ls -la && git init -q -b $B && git add -A
+          N=$(ls seg_*.parte_00 | wc -l); echo "trozos guardados: $N de ${{ fromJSON(needs.plan.outputs.cfg).trozos }}"; ls seg_*.parte_00 | sed 's/seg_0*\([0-9]*\).*/\1/' | tr '\n' ' ' > ../hechos.txt; echo; cat ../hechos.txt
+          git -c user.name=atlas-bot -c user.email=atlas-bot@users.noreply.github.com commit -qm "Trozos de vídeo"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" salidas-${{ fromJSON(needs.plan.outputs.cfg).trabajo }}

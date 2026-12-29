@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": true,
+ "tomas": 4,
+ "gen": {},
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "Dieciséis de noviembre de mil novecientos setenta y cuatro.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "Frecuencia: dos mil trescientos ochenta megahercios.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Potencia: cuatrocientos cincuenta kilovatios.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Mil seiscientos setenta y nueve bits, a diez bits por segundo.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Menos de tres minutos.",
+   "pausa": 1.0
+  }
+ ]
+}

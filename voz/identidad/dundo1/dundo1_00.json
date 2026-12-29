@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 71000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d01_1",
+   "texto": "Once náufragos ven acercarse un bote. Llevan siete meses esperando este momento. Pero no reconocen a los hombres que vienen a bordo. Y los conocen a todos. Son cuatro de los suyos.",
+   "voz": "Once náufragos ven acercarse un bote. Llevan siete meses esperando este momento. Pero no reconocen a los hombres que vienen a bordo. Y los conocen a todos. Son cuatro de los suyos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D01a",
+     "texto": "Once náufragos ven acercarse un bote. Llevan siete meses esperando este momento."
+    },
+    {
+     "id": "D01b",
+     "texto": "Pero no reconocen a los hombres que vienen a bordo."
+    },
+    {
+     "id": "D01c",
+     "texto": "Y los conocen a todos. Son cuatro de los suyos."
+    }
+   ]
+  },
+  {
+   "id": "d04_4",
+   "texto": "El primer oficial, Jabez Peters, tenía unos sesenta años y había llegado muy débil. Murió antes de que acabara marzo. Quedan quince. No tienen barco, ni herramientas, ni un solo árbol para construir nada.",
+   "voz": "El primer oficial, Yéibes Píters, tenía unos sesenta años y había llegado muy débil. Murió antes de que acabara marzo. Quedan quince. No tienen barco, ni herramientas, ni un solo árbol para construir nada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D04h",
+     "texto": "El primer oficial, Jabez Peters, tenía unos sesenta años y había llegado muy débil. Murió antes de que acabara marzo."
+    },
+    {
+     "id": "D04i",
+     "texto": "Quedan quince. No tienen barco, ni herramientas, ni un solo árbol para construir nada."
+    }
+   ]
+  },
+  {
+   "id": "d08_3",
+   "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+   "voz": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D08h",
+     "texto": "¿Es verdad? No lo sabemos. No hemos encontrado el nombre de aquel barco, ni un cuaderno de a bordo que mencione el humo."
+    }
+   ]
+  },
+  {
+   "id": "d12_1",
+   "texto": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera con una sola palabra. Bienvenidos. El 16 de noviembre entra en la bahía un vapor, el Hinemoa. Lleva científicos que vienen a estudiar plantas, rocas y aves.",
+   "voz": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera con una sola palabra. Bienvenidos. El dieciséis de noviembre entra en la bahía un vapor, el Jinemóa. Lleva científicos que vienen a estudiar plantas, rocas y aves.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D12a",
+     "texto": "En pocos viajes están todos en la isla grande. Allí levantan un mástil y cosen una bandera con una sola palabra. Bienvenidos."
+    },
+    {
+     "id": "D12b",
+     "texto": "El 16 de noviembre entra en la bahía un vapor, el Hinemoa. Lleva científicos que vienen a estudiar plantas, rocas y aves."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "Egipto, hace tres mil doscientos años. Es lunes, y el escriba pasa lista a los obreros de las tumbas del faraón.",
+   "pausa": 0.35
+  },
+  {
+   "texto": "En el registro hay de todo.",
+   "pausa": 0.35
+  },
+  {
+   "texto": "Y esto está escrito de verdad, en una piedra que hoy está en el Museo Británico. De doscientos ochenta días, solo unos setenta fueron de trabajo completo.",
+   "pausa": 0.35
+  },
+  {
+   "texto": "Sígueme: la historia es mucho más rara de lo que te contaron.",
+   "pausa": 0.35
+  }
+ ]
+}

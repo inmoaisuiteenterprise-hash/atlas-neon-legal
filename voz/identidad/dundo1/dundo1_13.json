@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 77500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d04_1",
+   "texto": "Los dieciséis tienen una razón para la esperanza. Los oficiales han oído hablar de estas islas. En la principal, el Gobierno de Nueva Zelanda mantiene un depósito para náufragos: una caseta con comida, ropa y un bote.",
+   "voz": "Los dieciséis tienen una razón para la esperanza. Los oficiales han oído hablar de estas islas. En la principal, el Gobierno de Nueva Zelanda mantiene un depósito para náufragos: una caseta con comida, ropa y un bote.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D04a",
+     "texto": "Los dieciséis tienen una razón para la esperanza. Los oficiales han oído hablar de estas islas."
+    },
+    {
+     "id": "D04b",
+     "texto": "En la principal, el Gobierno de Nueva Zelanda mantiene un depósito para náufragos: una caseta con comida, ropa y un bote."
+    }
+   ]
+  },
+  {
+   "id": "d07_4",
+   "texto": "Parece imposible. Pero estaba en la costa contraria, y entre medias hay montes, ciénagas y un matorral que casi no deja pasar. Habían estado en la isla correcta. Les faltó llegar al otro lado.",
+   "voz": "Parece imposible. Pero estaba en la costa contraria, y entre medias hay montes, ciénagas y un matorral que casi no deja pasar. Habían estado en la isla correcta. Les faltó llegar al otro lado.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D07h",
+     "texto": "Parece imposible. Pero estaba en la costa contraria, y entre medias hay montes, ciénagas y un matorral que casi no deja pasar."
+    },
+    {
+     "id": "D07i",
+     "texto": "Habían estado en la isla correcta. Les faltó llegar al otro lado."
+    }
+   ]
+  },
+  {
+   "id": "d11_2",
+   "texto": "El primer día, el mar los devuelve. Al siguiente rodean la isla por el norte, unos cincuenta kilómetros. Y hacia las tres de la tarde ven el campamento. En tierra ya los habían dado por perdidos.",
+   "voz": "El primer día, el mar los devuelve. Al siguiente rodean la isla por el norte, unos cincuenta kilómetros. Y hacia las tres de la tarde ven el campamento. En tierra ya los habían dado por perdidos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D11c",
+     "texto": "El primer día, el mar los devuelve. Al siguiente rodean la isla por el norte, unos cincuenta kilómetros. Y hacia las tres de la tarde ven el campamento."
+    },
+    {
+     "id": "D11d",
+     "texto": "En tierra ya los habían dado por perdidos."
+    }
+   ]
+  }
+ ]
+}

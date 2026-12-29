@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "On May the twenty-eighth, nineteen fifty-nine, Ivanov closes the case.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "His ruling states that the cause of death was an elemental force which the hikers were unable to overcome.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "No one is to blame.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "The file is classified, and for a few years access to the area is restricted.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "It's a strange sentence, but it's worth reading carefully.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "It says nothing supernatural.",
+   "pausa": 0.9
+  },
+  {
+   "texto": "In the bureaucratic language of the time, it says that what happened was natural… and that they didn't know what it was.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "That gap is what was filled over the following decades.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "When the documents began to be published in the nineteen-nineties, the case became a legend.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Every idea imaginable appeared: secret weapons tests, explosions, animal attacks, infrasound, aliens.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Today there are dozens of hypotheses.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But they don't all carry the same weight.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "And the question isn't just whether something could have happened… but whether the evidence allows us to say that it did.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

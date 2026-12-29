@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 307000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "q03_2",
+   "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado. Imagina una carta que dijera: la puerta, la puerta, la huerta, la puerta.",
+   "voz": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado. Imagina una carta que dijera: la puerta, la puerta, la huerta, la puerta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V03c",
+     "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado."
+    },
+    {
+     "id": "V03d",
+     "texto": "Imagina una carta que dijera: la puerta, la puerta, la huerta, la puerta."
+    }
+   ]
+  }
+ ]
+}

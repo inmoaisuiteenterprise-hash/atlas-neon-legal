@@ -1,0 +1,111 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Four weeks later come the three letters from the beginning, and with them a cryptogram of four hundred eight symbols, split into three parts.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Vallejo's police chief, Jack Stilts, responds publicly: he isn't convinced the letter writer is the killer.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "He asks for more details.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Meanwhile, the cipher turns into a challenge.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The Navy studies it, the FBI studies it, and so do hundreds of amateurs.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The ones who crack it, in less than a week, are a couple from Salinas: Donald Harden, a high school teacher, and his wife, Betty.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Neither of them is a cryptographer.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Betty has a hunch.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Someone so desperate for attention would start by talking about himself, with the word “I.”",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And at some point he'd use the word “kill.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "They look for those words among the symbols.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "They fit.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "They also figure out the trick: the writer used several different symbols for each common letter, so nobody could break it by counting repetitions.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "The text, full of misspellings, said he did it because it was fun.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "That man is the most dangerous animal of all.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And that when he died, all his victims would become his slaves in the afterlife.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "But the name he had promised wasn't there.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "The last eighteen letters didn't spell anything.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "On August fourth, the Examiner receives another letter.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "It's his answer to Chief Stilts: three pages with more details only the writer could know.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "It begins: “Dear Editor, this is the Zodiac speaking.”",
+   "pausa": 1.15
+  },
+  {
+   "texto": "It's the first time he uses that name.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And he signs it, like all his letters, with the symbol that would become his mark: a circle crossed by a cross, like the crosshairs of a gun sight.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "From then on, the case had a name.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "And in September, the man behind it was going to do something nobody expected: let himself be seen.",
+   "pausa": 1.15
+  }
+ ]
+}

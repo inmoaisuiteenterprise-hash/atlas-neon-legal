@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "xvec": false,
+ "tomas": 3,
+ "semilla": 3000,
+ "bloques": [
+  {
+   "id": "p01",
+   "tipo": "hechos",
+   "texto": "On the 11th of July, 1897, three men lifted off from Danes Island, in the Svalbard archipelago, aboard a hydrogen balloon called the Örnen: the Eagle. Their goal was to cross the North Pole by air.",
+   "voz": "On the eleventh of July, eighteen ninety-seven, three men lifted off from Danes Island, in the Svalbard archipelago, aboard a hydrogen balloon called the Ernen: the Eagle. Their goal was to cross the North Pole by air.",
+   "pausa": 0.7
+  },
+  {
+   "id": "p02",
+   "tipo": "pregunta",
+   "texto": "No one saw them again. So how does an entire expedition vanish… and then reappear thirty-three years later?",
+   "pausa": 0.9
+  },
+  {
+   "id": "p03",
+   "tipo": "ciencia",
+   "texto": "A radio signal doesn't fade because it gets tired. It fades because it spreads out: every time the distance doubles, its energy is stretched across an area four times larger. That's why, from nearly twenty-six billion kilometres away, Voyager 1 reaches Earth with a tiny fraction of a trillionth of a watt.",
+   "voz": "A radio signal doesn't fade because it gets tired. It fades because it spreads out: every time the distance doubles, its energy is stretched across an area four times larger. That's why, from nearly twenty-six billion kilometres away, Voyager One reaches Earth with a tiny fraction of a trillionth of a watt.",
+   "pausa": 0.8
+  },
+  {
+   "id": "p04",
+   "tipo": "revelacion",
+   "texto": "In August 1930, the crew of a Norwegian ship went ashore on Kvitøya, an island almost always locked in by ice. Beside a rock, they found a boat. It was the boat of the Andrée expedition.",
+   "voz": "In August nineteen thirty, the crew of a Norwegian ship went ashore on Kveetoya, an island almost always locked in by ice. Beside a rock, they found a boat. It was the boat of the Andray expedition.",
+   "pausa": 0.9
+  },
+  {
+   "id": "p05",
+   "tipo": "emocion",
+   "texto": "Among the objects recovered were diaries. The last entries are short, almost fragments. They don't speak of great discoveries. They speak of the cold, of exhaustion… and of three people who, despite everything, kept writing down what they saw.",
+   "pausa": 0.85
+  },
+  {
+   "id": "p06",
+   "tipo": "frase_larga",
+   "texto": "For decades, researchers, journalists and relatives went back again and again to the same photographs, the same diaries and the same weather records, convinced that somewhere in an apparently insignificant detail, a date, a shadow, a note in the margin, the explanation no one had managed to see was still hiding.",
+   "pausa": 0.8
+  },
+  {
+   "id": "p07",
+   "tipo": "nombres",
+   "texto": "Salomon August Andrée, Nils Strindberg and Knut Frænkel set off from Spitsbergen. Sixty-two years later, in the Urals, Igor Dyatlov's group left Sverdlovsk. And in 1977, in Ohio, the astronomer Jerry Ehman circled six characters in red ink: 6EQUJ5.",
+   "voz": "Salomon August Andray, Nils Strindberg and Knut Frenkel set off from Spitsbergen. Sixty-two years later, in the Urals, Igor Dyatlov's group left Sverdlovsk. And in nineteen seventy-seven, in Ohio, the astronomer Jerry Eeman circled six characters in red ink: six, E, Q, U, J, five.",
+   "pausa": 0.9
+  },
+  {
+   "id": "p08",
+   "tipo": "conclusion",
+   "texto": "Perhaps we will never know for certain what happened in each of those places. But every document that survives is a question someone chose not to forget. And as long as that question exists, the case remains open.",
+   "pausa": 0.0
+  }
+ ],
+ "ref": "refs/ref_identidad_c3.wav",
+ "ref_text": "The first thing you notice is how ordinary it looks. A page of handwritten notes, a date in the corner, a few words crossed out. Nothing about it suggests that anyone would still be asking questions about it a century later."
+}

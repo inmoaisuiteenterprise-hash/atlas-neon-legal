@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna_es_d.wav",
+ "ref_text": "Y queda una que muchos rechazaron durante años: la de una avalancha. Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta. Ahora bien: ¿por qué dos de ellos estaban casi en ropa interior, a esa temperatura?",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "El doce de febrero no llega ningún telegrama. Al principio nadie se alarma. Iúdin contó después que, al despedirse, Diátlov le había dicho que probablemente volverían unos días más tarde de lo previsto. Pero pasan los días, y los familiares empiezan a presionar.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "El veinte de febrero, el instituto organiza una búsqueda: primero estudiantes y profesores voluntarios. Después se suman militares, la policía, aviones, helicópteros, y cazadores mánsi que conocen la zona.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "El veinticinco, el grupo del estudiante Borís Slobtsóv encuentra un rastro de esquís. Al día siguiente, el veintiséis, él y Mijaíl Sharávin encuentran la tienda.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Sharávin lo contó así: estaba medio derribada, cubierta de nieve y vacía. Dentro seguían todas sus cosas… y sus zapatos.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Cerca de la tienda, los rescatadores encuentran huellas de ocho o nueve personas. Se conservaron porque la nieve, apisonada por los pasos, se endureció y el viento barrió la de alrededor. Quedaron en relieve, como pequeños pedestales.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Bajan en dirección al bosque. Y según los testigos, no son huellas de una carrera: los pasos son normales, muy juntos, casi en fila.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Unos quinientos metros más abajo, desaparecen bajo la nieve.",
+   "pausa": 0.6
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

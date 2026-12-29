@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "D03_D04",
+   "texto": "Seventy-two seconds is exactly how long a point in the sky took to drift through its view. It fits perfectly. A few days later, an astronomer named Jerry Ehman sees it on the printout, circles it in red, and writes one word.",
+   "voz": "Seventy-two seconds is exactly how long a point in the sky took to drift through its view. It fits perfectly. A few days later, an astronomer named Jerry Ehman sees it on the printout, circles it in red, and writes one word.",
+   "pausa": 0.75,
+   "lineas": [
+    "D03",
+    "D04"
+   ],
+   "frases": [
+    {
+     "id": "D03",
+     "texto": "Seventy-two seconds is exactly how long a point in the sky took to drift through its view. It fits perfectly."
+    },
+    {
+     "id": "D04",
+     "texto": "A few days later, an astronomer named Jerry Ehman sees it on the printout, circles it in red, and writes one word."
+    }
+   ]
+  },
+  {
+   "id": "D05_D06",
+   "texto": "But Big Ear had two ears. Anything in the sky should have passed through both of them, a few minutes apart. This only passed through one. They looked again. And again. Other people looked, for years, with better telescopes. It never came back.",
+   "voz": "But Big Ear had two ears. Anything in the sky should have passed through both of them, a few minutes apart. This only passed through one. They looked again. And again. Other people looked, for years, with better telescopes. It never came back.",
+   "pausa": 0.75,
+   "lineas": [
+    "D05",
+    "D06"
+   ],
+   "frases": [
+    {
+     "id": "D05",
+     "texto": "But Big Ear had two ears. Anything in the sky should have passed through both of them, a few minutes apart. This only passed through one."
+    },
+    {
+     "id": "D06",
+     "texto": "They looked again. And again. Other people looked, for years, with better telescopes. It never came back."
+    }
+   ]
+  }
+ ]
+}

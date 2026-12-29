@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": true,
+ "tomas": 4,
+ "gen": {},
+ "sonoridad": 1,
+ "lineas": [
+  {
+   "texto": "Dieciséis de marzo de mil novecientos veintiséis. Robert Goddard lanza el primer cohete de combustible líquido.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "Su diseño parece al revés: el motor va arriba, y los depósitos, abajo.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Dos conductos largos bajan desde el motor. Uno lleva la gasolina; el otro, el oxígeno líquido.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Un escudo cónico protege los depósitos del chorro de fuego.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "El vuelo dura dos segundos y medio. Sube unos doce metros y cae en un campo de coles.",
+   "pausa": 1.0
+  }
+ ]
+}

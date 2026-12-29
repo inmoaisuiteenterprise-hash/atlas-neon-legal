@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 93000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d00a",
+   "texto": "Cuatro náufragos cruzaron seis kilómetros de océano en un bote hecho de ramas. Lo más extraño pasó al volver.",
+   "voz": "Cuatro náufragos cruzaron seis kilómetros de océano en un bote hecho de ramas. Lo más extraño pasó al volver.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D00a",
+     "texto": "Cuatro náufragos cruzaron seis kilómetros de océano en un bote hecho de ramas. Lo más extraño pasó al volver."
+    }
+   ]
+  }
+ ]
+}

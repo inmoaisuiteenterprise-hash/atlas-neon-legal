@@ -1,0 +1,55 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 24000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c04_5",
+   "texto": "El agua la sacaban de un pozo que fundían en el propio hielo. Ese pozo abastecía a todo el campamento. Era un mundo entero, limpio, cálido y perfectamente explicable. Una ciudad de la ciencia. Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas.",
+   "voz": "El agua la sacaban de un pozo que fundían en el propio hielo. Ese pozo abastecía a todo el campamento. Era un mundo entero, limpio, cálido y perfectamente explicable. Una ciudad de la ciencia. Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C04i",
+     "texto": "El agua la sacaban de un pozo que fundían en el propio hielo. Ese pozo abastecía a todo el campamento."
+    },
+    {
+     "id": "C04j",
+     "texto": "Era un mundo entero, limpio, cálido y perfectamente explicable. Una ciudad de la ciencia."
+    },
+    {
+     "id": "C04k",
+     "texto": "Pero una ciudad de la ciencia no necesita que nadie corrija a los periodistas."
+    }
+   ]
+  },
+  {
+   "id": "c04_6",
+   "texto": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres bajar con nosotros a la siguiente, suscríbete a OSCURNA. Y ahora, el periodista al que nadie pudo corregir.",
+   "voz": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres bajar con nosotros a la siguiente, suscríbete a Oscurna. Y ahora, el periodista al que nadie pudo corregir.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C04l",
+     "texto": "Hay historias que se tapan solas si nadie vuelve a buscarlas. Aquí las desenterramos. Si quieres bajar con nosotros a la siguiente, suscríbete a OSCURNA."
+    },
+    {
+     "id": "C04m",
+     "texto": "Y ahora, el periodista al que nadie pudo corregir."
+    }
+   ]
+  }
+ ]
+}

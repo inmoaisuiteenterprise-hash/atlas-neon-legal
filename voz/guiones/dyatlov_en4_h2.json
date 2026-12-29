@@ -1,0 +1,40 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 6,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "The autopsies of the first five are carried out in March, by the pathologist Boris Vozrozhdenny. All five say the same thing: death by hypothermia. There's severe frostbite on hands and feet, scrapes, small wounds, and burns on Krivonishchenko, who was probably very close to the fire.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Slobodin also has a small fracture in his skull. The pathologist didn't consider it fatal.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "So why were two of them almost in their underwear, in that cold?",
+   "pausa": 0.85
+  },
+  {
+   "texto": "There are two compatible explanations. The first is medical: in the final stage of hypothermia, some people feel an intense heat and take their clothes off. It's called paradoxical undressing, and it's well documented.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "The second is simpler, and we'll see it shortly: some of their clothes were being worn by others. Both are reasonable deductions. Neither is proven in the case file.",
+   "pausa": 1.15
+  }
+ ],
+ "ref": "ref_obscurna_en_d.wav",
+ "ref_text": "What those photos show, we know. What they don't show… is still a mystery. He doesn't match the description they've heard. According to Fowk, they never stopped him. They seemed to be getting ready for winter. And then, silence.",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88
+ },
+ "sonoridad": 1
+}

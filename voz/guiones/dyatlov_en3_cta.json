@@ -1,0 +1,19 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Here, nature left questions behind. In San Francisco, someone left letters. A man who signed with a circle and a cross, who sent ciphers to the newspapers… and whom no one has ever named.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "His story is in this video.",
+   "pausa": 0.6
+  }
+ ],
+ "ref": "ref_obscurna_en_c.wav",
+ "ref_text": "A search party is skiing across a bare, treeless slope, the snow up to their knees. For days now, they've been looking for nine students who never came home."
+}

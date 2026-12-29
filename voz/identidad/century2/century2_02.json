@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 62000,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c03_7r",
+   "texto": "No sabemos si Wager había oído algo o solo estaba imaginando. Pero alguien prefirió que el lector no imaginara. Eso es lo que sabemos hoy.",
+   "voz": "No sabemos si Uéiyer había oído algo o solo estaba imaginando. Pero alguien prefirió que el lector no imaginara. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c02_5r",
+   "texto": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a parecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos. Eso es lo que sabemos hoy.",
+   "voz": "Tampoco querían ponerle el nombre de una persona. Los daneses se quejaban de que sus mapas empezaban a parecer una página de esquelas. Los daneses. Porque este hielo no es de Estados Unidos. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "¿Y el casco con cuernos? Lo siento: no hay ni uno.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "El único casco vikingo casi completo que se conoce, el de Gjermundbu, en Noruega, es de hierro liso. Sin cuernos.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Los cuernos los dibujó en mil ochocientos setenta y seis un diseñador de vestuario, Carl Emil Doepler, para una ópera de Wagner.",
+   "pausa": 0.45
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 89000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e05_2",
+   "texto": "Cuando se levanta, ven el mar por todas partes. La caseta existe. Pero está en la otra isla, a más de seis kilómetros. La suya mide menos de tres kilómetros cuadrados. No tiene ni un árbol. Se llama Disappointment. Decepción.",
+   "voz": "Cuando se levanta, ven el mar por todas partes. La caseta existe. Pero está en la otra isla, a más de seis kilómetros. La suya mide menos de tres kilómetros cuadrados. No tiene ni un árbol. Se llama Disapóintment. Decepción.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05c",
+     "texto": "Cuando se levanta, ven el mar por todas partes."
+    },
+    {
+     "id": "E05d",
+     "texto": "La caseta existe. Pero está en la otra isla, a más de seis kilómetros."
+    },
+    {
+     "id": "E05e",
+     "texto": "La suya mide menos de tres kilómetros cuadrados. No tiene ni un árbol. Se llama Disappointment. Decepción."
+    }
+   ]
+  },
+  {
+   "id": "e10_1",
+   "texto": "El 23 de agosto, varios hombres ven algo que no debería estar ahí. Un tronco, solo, en una isla sin árboles. Es demasiado recto. Lo arrancan. La punta está cortada con un hacha. Alguien había estado allí antes que ellos.",
+   "voz": "El veintitrés de agosto, varios hombres ven algo que no debería estar ahí. Un tronco, solo, en una isla sin árboles. Es demasiado recto. Lo arrancan. La punta está cortada con un hacha. Alguien había estado allí antes que ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10a",
+     "texto": "El 23 de agosto, varios hombres ven algo que no debería estar ahí. Un tronco, solo, en una isla sin árboles."
+    },
+    {
+     "id": "E10b",
+     "texto": "Es demasiado recto. Lo arrancan. La punta está cortada con un hacha."
+    },
+    {
+     "id": "E10c",
+     "texto": "Alguien había estado allí antes que ellos."
+    }
+   ]
+  },
+  {
+   "id": "e14_1",
+   "texto": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor. Han pasado 254 días. En Londres, la familia de Eyre lo daba por perdido. Recibe un telegrama con dos palabras. Rescatado. Charlie.",
+   "voz": "En pocos viajes están todos en la isla grande. El dieciséis de noviembre llega un vapor. Han pasado doscientos cincuenta y cuatro días. En Londres, la familia de Er lo daba por perdido. Recibe un telegrama con dos palabras. Rescatado. Chárli.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E14a",
+     "texto": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor. Han pasado 254 días."
+    },
+    {
+     "id": "E14b",
+     "texto": "En Londres, la familia de Eyre lo daba por perdido. Recibe un telegrama con dos palabras. Rescatado. Charlie."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 28500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c09_1",
+   "texto": "En una de las zanjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo. En julio de 1966 lo tocaron. Casi mil cuatrocientos metros. Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta.",
+   "voz": "En una de las zanjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo. En julio de mil novecientos sesenta y seis lo tocaron. Casi mil cuatrocientos metros. Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09a",
+     "texto": "En una de las zanjas, durante años, unos ingenieros perforaron. Buscaban el fondo del hielo."
+    },
+    {
+     "id": "C09b",
+     "texto": "En julio de 1966 lo tocaron. Casi mil cuatrocientos metros. Era la primera vez que alguien atravesaba de arriba abajo una capa de hielo como esta."
+    }
+   ]
+  },
+  {
+   "id": "c09_2",
+   "texto": "Un investigador danés, Willi Dansgaard, consiguió muestras de aquel cilindro. En él leyó el clima de más de cien mil años, capa a capa, como los anillos de un árbol. La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima.",
+   "voz": "Un investigador danés, Víli Dánsgor, consiguió muestras de aquel cilindro. En él leyó el clima de más de cien mil años, capa a capa, como los anillos de un árbol. La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09c",
+     "texto": "Un investigador danés, Willi Dansgaard, consiguió muestras de aquel cilindro. En él leyó el clima de más de cien mil años, capa a capa, como los anillos de un árbol."
+    },
+    {
+     "id": "C09d",
+     "texto": "La ciencia que servía de buena imagen acabó cambiando lo que sabemos del clima."
+    }
+   ]
+  },
+  {
+   "id": "c09_3",
+   "texto": "Pero la perforadora no se paró en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa. Tierra congelada. A casi nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal.",
+   "voz": "Pero la perforadora no se paró en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa. Tierra congelada. A casi nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09e",
+     "texto": "Pero la perforadora no se paró en el hielo. Siguió bajando y trajo unos tres metros y medio de otra cosa. Tierra congelada."
+    },
+    {
+     "id": "C09f",
+     "texto": "A casi nadie le interesó. La cortaron en trozos y la guardaron en frascos de cristal."
+    }
+   ]
+  },
+  {
+   "id": "c09_4",
+   "texto": "Los frascos pasaron de un congelador a otro. De New Hampshire a Búfalo. De Búfalo a Copenhague. Y allí quedaron olvidados un cuarto de siglo. Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía: bajo el hielo.",
+   "voz": "Los frascos pasaron de un congelador a otro. De Niu Jámpshir a Búfalo. De Búfalo a Copenhague. Y allí quedaron olvidados un cuarto de siglo. Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía: bajo el hielo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C09g",
+     "texto": "Los frascos pasaron de un congelador a otro. De New Hampshire a Búfalo. De Búfalo a Copenhague. Y allí quedaron olvidados un cuarto de siglo."
+    },
+    {
+     "id": "C09h",
+     "texto": "Hasta que hubo que cambiar de sitio la colección, y alguien abrió unas cajas donde ponía: bajo el hielo."
+    }
+   ]
+  }
+ ]
+}

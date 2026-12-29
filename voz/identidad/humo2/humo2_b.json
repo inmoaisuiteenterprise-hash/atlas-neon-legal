@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 21500,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h05_2",
+   "texto": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas.",
+   "voz": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un kilo de cerdo. No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H05d",
+     "texto": "Diecinueve llegan a tierra. Entre todos reúnen un kilo escaso de galleta y poco más de un kilo de cerdo."
+    },
+    {
+     "id": "H05e",
+     "texto": "No tienen un barco al que volver. Tienen lo que llevan puesto y una caja de cerillas."
+    }
+   ]
+  },
+  {
+   "id": "h05_3",
+   "texto": "Y no saben que en el otro extremo de la isla hay una casa con chimenea. Los separan unos treinta kilómetros en línea recta.",
+   "voz": "Y no saben que en el otro extremo de la isla hay una casa con chimenea. Los separan unos treinta kilómetros en línea recta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H05f",
+     "texto": "Y no saben que en el otro extremo de la isla hay una casa con chimenea."
+    },
+    {
+     "id": "H05g",
+     "texto": "Los separan unos treinta kilómetros en línea recta."
+    }
+   ]
+  }
+ ]
+}

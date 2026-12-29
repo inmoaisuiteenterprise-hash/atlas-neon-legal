@@ -1,0 +1,36 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": true,
+ "tomas": 3,
+ "semilla": 3000,
+ "bloques": [
+  {
+   "id": "c01",
+   "texto": "A veces, los acontecimientos más importantes no empiezan con una explosión, ni con una advertencia. Empiezan con algo mucho más pequeño.",
+   "pausa": 0.75
+  },
+  {
+   "id": "c02",
+   "texto": "Una fotografía. Una señal. Un documento que nadie volvió a mirar durante décadas.",
+   "pausa": 0.85
+  },
+  {
+   "id": "c03",
+   "texto": "Pero hay una pregunta que permanece. ¿Qué ocurrió realmente?",
+   "pausa": 0.9
+  },
+  {
+   "id": "c04",
+   "texto": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c05",
+   "texto": "Y quizá lo más inquietante no sea lo que sabemos. Sino aquello que todavía no hemos conseguido explicar.",
+   "pausa": 0.0
+  }
+ ],
+ "ref": "refs/ref_identidad_c3.wav",
+ "ref_text": "The first thing you notice is how ordinary it looks. A page of handwritten notes, a date in the corner, a few words crossed out. Nothing about it suggests that anyone would still be asking questions about it a century later."
+}

@@ -1,0 +1,30 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 9,
+ "semilla": 61000,
+ "gen": {
+  "temperature": 0.85,
+  "subtalker_temperature": 0.85
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "c02_2r",
+   "texto": "Y aquí, ingenieros del ejército de Estados Unidos deciden construir una ciudad para unas doscientas personas. No encima del hielo. Dentro. Eso es lo que sabemos hoy.",
+   "voz": "Y aquí, ingenieros del ejército de Estados Unidos deciden construir una ciudad para unas doscientas personas. No encima del hielo. Dentro. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  },
+  {
+   "id": "c02_1r",
+   "texto": "Verano de 1959. Noroeste de Groenlandia. Aquí el invierno baja de 50 grados bajo cero y el viento puede llegar a 200 kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva de referencia. Solo blanco. Eso es lo que sabemos hoy.",
+   "voz": "Verano de mil novecientos cincuenta y nueve. Noroeste de Groenlandia. Aquí el invierno baja de cincuenta grados bajo cero y el viento puede llegar a doscientos kilómetros por hora. No hay una roca, ni un árbol, ni nada que sirva de referencia. Solo blanco. Eso es lo que sabemos hoy.",
+   "pausa": 0.8
+  }
+ ]
+}

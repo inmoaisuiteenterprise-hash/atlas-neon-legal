@@ -1,0 +1,52 @@
+{
+ "modo": "clon",
+ "ref": "ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "toma_unica": false,
+ "tomas": 3,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Un ordenador imprimía, columna a columna, la intensidad de cincuenta canales de radio estrechos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Del uno al nueve, números. A partir del diez, letras.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La noche del quince de agosto de mil novecientos setenta y siete, uno de esos canales imprimió seis caracteres seguidos.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Seis. E. Cu. U. Jota. Cinco.",
+   "pausa": 1.6
+  },
+  {
+   "texto": "No es un mensaje. Es una medida.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "La U significa unas treinta veces por encima de la fluctuación normal del fondo.",
+   "pausa": 0.55
+  },
+  {
+   "texto": "Y la subida y la bajada encajaban con lo que haría un objeto fijo en el cielo al cruzar el haz.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Días después, el astrónomo voluntario Yerri Íman revisaba las hojas impresas.",
+   "pausa": 0.55
+  }
+ ],
+ "expr_obj": 5.4,
+ "expr_base": 3.2,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

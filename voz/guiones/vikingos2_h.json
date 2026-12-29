@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Y si te ibas de saqueo… quizá no volvías.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "En dos mil nueve, al construir una carretera en Dorset, en Inglaterra, aparecieron cincuenta y cuatro hombres escandinavos decapitados. Las cabezas, apiladas a un lado.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Eran jóvenes en edad de luchar, ejecutados hace unos mil años, muy lejos de casa.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "¿Sobrevivirías como vikingo? Te leo en los comentarios.",
+   "pausa": 0.45
+  }
+ ]
+}

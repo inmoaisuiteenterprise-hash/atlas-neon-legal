@@ -1,0 +1,26 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 8,
+ "semilla": 13900,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "p9",
+   "texto": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months. Onto a floe. Across a channel. All the way to an island no one ever meant to reach.",
+   "voz": "In a place like the Arctic, a decision made in a warm room in Stockholm can follow you for months. Onto a floe. Across a channel. All the way to an island no one ever meant to reach.",
+   "pausa": 0.75,
+   "lineas": [
+    "p9"
+   ]
+  }
+ ]
+}

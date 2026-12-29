@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "E10_E11",
+   "texto": "In the same month the world heard that somebody might be calling, we lost the phone. So a researcher named Sofia Sheikh and her team went looking in the last place you'd expect to find an alien. The trash.",
+   "voz": "In the same month the world heard that somebody might be calling, we lost the phone. So a researcher named Sofia Shake and her team went looking in the last place you'd expect to find an alien. The trash.",
+   "pausa": 0.75,
+   "lineas": [
+    "E10",
+    "E11"
+   ],
+   "frases": [
+    {
+     "id": "E10",
+     "texto": "In the same month the world heard that somebody might be calling, we lost the phone."
+    },
+    {
+     "id": "E11",
+     "texto": "So a researcher named Sofia Sheikh and her team went looking in the last place you'd expect to find an alien. The trash."
+    }
+   ]
+  },
+  {
+   "id": "E12_E13",
+   "texto": "The computer had thrown out a mountain of signals, because they were obviously ours. And in that pile, there were dozens with the same shape, and the same slow drift, at other frequencies. Only these ones were there when the telescope was looking somewhere else.",
+   "voz": "The computer had thrown out a mountain of signals, because they were obviously ours. And in that pile, there were dozens with the same shape, and the same slow drift, at other frequencies. Only these ones were there when the telescope was looking somewhere else.",
+   "pausa": 0.75,
+   "lineas": [
+    "E12",
+    "E13"
+   ],
+   "frases": [
+    {
+     "id": "E12",
+     "texto": "The computer had thrown out a mountain of signals, because they were obviously ours. And in that pile, there were dozens with the same shape, and the same slow drift, at other frequencies."
+    },
+    {
+     "id": "E13",
+     "texto": "Only these ones were there when the telescope was looking somewhere else."
+    }
+   ]
+  }
+ ]
+}

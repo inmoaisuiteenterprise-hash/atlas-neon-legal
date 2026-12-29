@@ -1,0 +1,55 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 10100,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h12_1",
+   "texto": "Dos barcos salen a registrar la isla, el Victoria y el Southland. No encuentran a nadie. Pero sí cosas. Un bote sin nombre, boca abajo, lejos del agua. Una choza hecha sin hacha. Y un poste caído con hierba blanca atada en la punta. Una señal.",
+   "voz": "Dos barcos salen a registrar la isla, el Victoria y el Sáuzland. No encuentran a nadie. Pero sí cosas. Un bote sin nombre, boca abajo, lejos del agua. Una choza hecha sin hacha. Y un poste caído con hierba blanca atada en la punta. Una señal.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H12a",
+     "texto": "Dos barcos salen a registrar la isla, el Victoria y el Southland. No encuentran a nadie. Pero sí cosas."
+    },
+    {
+     "id": "H12b",
+     "texto": "Un bote sin nombre, boca abajo, lejos del agua. Una choza hecha sin hacha. Y un poste caído con hierba blanca atada en la punta. Una señal."
+    }
+   ]
+  },
+  {
+   "id": "h12_2",
+   "texto": "Los del Southland calculan que aquel extremo lleva al menos un año vacío. Y dejan un argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir ayuda, habría ido a buscar al barco. Parece el final. Hasta que la isla vuelve a hablar.",
+   "voz": "Los del Sáuzland calculan que aquel extremo lleva al menos un año vacío. Y dejan un argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir ayuda, habría ido a buscar al barco. Parece el final. Hasta que la isla vuelve a hablar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H12c",
+     "texto": "Los del Southland calculan que aquel extremo lleva al menos un año vacío."
+    },
+    {
+     "id": "H12d",
+     "texto": "Y dejan un argumento difícil de rebatir. Si alguien hubiera hecho humo para pedir ayuda, habría ido a buscar al barco."
+    },
+    {
+     "id": "H12e",
+     "texto": "Parece el final. Hasta que la isla vuelve a hablar."
+    }
+   ]
+  }
+ ]
+}

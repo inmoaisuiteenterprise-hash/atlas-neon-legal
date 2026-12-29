@@ -1,0 +1,73 @@
+{
+ "modo": "clon",
+ "ref": "ref_velado.wav",
+ "ref_text": "Uno de ellos contó que estaba medio derribada, cubierta de nieve y vacía. Que dentro seguían todas sus cosas… y sus zapatos.",
+ "toma_unica": false,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Para dos mil nueve, la policía de San Francisco había investigado a unos dos mil quinientos sospechosos. Solo uno fue señalado públicamente por las autoridades: Arthur Leigh Allen.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Allen vivía en Vallejo, cerca de donde empezó todo. Había servido en la Marina y había sido profesor de primaria.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La policía de Vallejo ya habló con él en octubre de mil novecientos sesenta y nueve. Pero el giro llegó en mil novecientos setenta y uno.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Un antiguo amigo suyo, Don Cheney, contó a la policía que Allen le había hablado de atacar a parejas al azar, de llamarse a sí mismo «Zodiaco» y de sujetar una linterna a una pistola para apuntar de noche.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Además, Allen tenía un reloj de la marca Zodiac. Su logotipo: un círculo atravesado por una cruz.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Y usaba la misma talla de calzado que las huellas encontradas en Lake Berryessa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En febrero de mil novecientos noventa y uno, la policía de Vallejo registró su casa.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "En agosto de ese año, un detective enseñó a Michael Mageau, el superviviente de Blue Rock Springs, una serie de fotos de carnés de conducir de mil novecientos sesenta y ocho. Mageau señaló una: «Es él». Era Allen.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Parecía el final. Pero nada encajaba del todo.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Su letra no coincidía con la de las cartas. Y el agente Fouke, el que se cruzó con el sospechoso la noche de Paul Stine, dijo que Allen pesaba mucho más que aquel hombre y que su cara era demasiado redonda.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Allen murió en agosto de mil novecientos noventa y dos, sin haber sido acusado de nada. Siempre negó ser el Zodiaco.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Y en dos mil dos, un perfil genético parcial, obtenido de los sellos y sobres de las cartas, no coincidió con el suyo.",
+   "pausa": 1.0
+  },
+  {
+   "texto": "Desde entonces han aparecido decenas de nombres, libros y documentales que aseguran haberlo resuelto.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "El más sonado llegó en dos mil veintiuno: un grupo de investigadores aficionados señaló a Gary Francis Poste, un hombre fallecido en dos mil dieciocho, y dio el caso por cerrado.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "La policía de Riverside dijo que sus pruebas eran, en gran parte, circunstanciales. Y el FBI respondió que el caso seguía abierto y que no tenía nada nuevo que comunicar.",
+   "pausa": 0.5
+  },
+  {
+   "texto": "Ningún sospechoso ha resistido a las pruebas. Pero mientras unos discutían nombres, otros trabajaban en algo distinto. No buscaban al hombre. Buscaban sus palabras.",
+   "pausa": 1.0
+  }
+ ]
+}

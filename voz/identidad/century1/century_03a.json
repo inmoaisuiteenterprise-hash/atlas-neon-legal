@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 22500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.1,
+ "expr_tope": 4.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "c03_1",
+   "texto": "18 de agosto de 1959. En una fiesta, el embajador estadounidense se acerca al ministro danés de Exteriores. Tiene algo incómodo que contarle. Estados Unidos había pedido permiso para levantar un campamento con un reactor nuclear bajo el hielo.",
+   "voz": "Dieciocho de agosto de mil novecientos cincuenta y nueve. En una fiesta, el embajador estadounidense se acerca al ministro danés de Exteriores. Tiene algo incómodo que contarle. Estados Unidos había pedido permiso para levantar un campamento con un reactor nuclear bajo el hielo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C03a",
+     "texto": "18 de agosto de 1959. En una fiesta, el embajador estadounidense se acerca al ministro danés de Exteriores."
+    },
+    {
+     "id": "C03b",
+     "texto": "Tiene algo incómodo que contarle. Estados Unidos había pedido permiso para levantar un campamento con un reactor nuclear bajo el hielo."
+    }
+   ]
+  },
+  {
+   "id": "c03_2",
+   "texto": "Dinamarca aún no había contestado. Y las obras ya habían empezado. El embajador lo llamó un error espantoso.",
+   "voz": "Dinamarca aún no había contestado. Y las obras ya habían empezado. El embajador lo llamó un error espantoso.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C03c",
+     "texto": "Dinamarca aún no había contestado. Y las obras ya habían empezado."
+    },
+    {
+     "id": "C03d",
+     "texto": "El embajador lo llamó un error espantoso."
+    }
+   ]
+  },
+  {
+   "id": "c03_3",
+   "texto": "El Gobierno danés tenía un problema. En público decía que, por el momento, no quería armas nucleares en su territorio. Si alguien unía las palabras Groenlandia, ejército y nuclear, habría preguntas.",
+   "voz": "El Gobierno danés tenía un problema. En público decía que, por el momento, no quería armas nucleares en su territorio. Si alguien unía las palabras Groenlandia, ejército y nuclear, habría preguntas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C03e",
+     "texto": "El Gobierno danés tenía un problema. En público decía que, por el momento, no quería armas nucleares en su territorio. Si alguien unía las palabras Groenlandia, ejército y nuclear, habría preguntas."
+    }
+   ]
+  },
+  {
+   "id": "c03_4",
+   "texto": "Así que aceptó el campamento. Y se ocupó de otra cosa: leer, antes de que se publicaran, los textos de los periodistas que lo visitaban. Aquí es donde entra nuestro párrafo.",
+   "voz": "Así que aceptó el campamento. Y se ocupó de otra cosa: leer, antes de que se publicaran, los textos de los periodistas que lo visitaban. Aquí es donde entra nuestro párrafo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "C03f",
+     "texto": "Así que aceptó el campamento. Y se ocupó de otra cosa: leer, antes de que se publicaran, los textos de los periodistas que lo visitaban."
+    },
+    {
+     "id": "C03g",
+     "texto": "Aquí es donde entra nuestro párrafo."
+    }
+   ]
+  }
+ ]
+}

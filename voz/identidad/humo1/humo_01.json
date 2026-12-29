@@ -1,0 +1,55 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 4,
+ "semilla": 9000,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "h01_1",
+   "texto": "En este mapa hay una cruz sin explicación. Se imprimió en Londres, en 1866. Y junto a la cruz hay dos palabras: humo visto. La isla llevaba años deshabitada. En ella solo quedaban dos náufragos. Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí.",
+   "voz": "En este mapa hay una cruz sin explicación. Se imprimió en Londres, en mil ochocientos sesenta y seis. Y junto a la cruz hay dos palabras: humo visto. La isla llevaba años deshabitada. En ella solo quedaban dos náufragos. Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H01a",
+     "texto": "En este mapa hay una cruz sin explicación."
+    },
+    {
+     "id": "H01b",
+     "texto": "Se imprimió en Londres, en 1866. Y junto a la cruz hay dos palabras: humo visto."
+    },
+    {
+     "id": "H01c",
+     "texto": "La isla llevaba años deshabitada. En ella solo quedaban dos náufragos."
+    },
+    {
+     "id": "H01d",
+     "texto": "Cuando les preguntaron por el humo, dijeron que ellos no habían subido allí."
+    }
+   ]
+  },
+  {
+   "id": "h01_2",
+   "texto": "Entonces, ¿de quién era?",
+   "voz": "Entonces, ¿de quién era?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "H01e",
+     "texto": "Entonces, ¿de quién era?"
+    }
+   ]
+  }
+ ]
+}

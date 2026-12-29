@@ -1,0 +1,77 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "bloques": [
+  {
+   "id": "n1",
+   "texto": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier. In Strindberg's diary, the entries keep getting shorter. The last one, from October seventh, is a single word: “Moving.”",
+   "voz": "They moved their equipment onto a narrow strip of rock and gravel at the edge of the glacier. In Strindberg's diary, the entries keep getting shorter. The last one, from October seventh, is a single word: “Moving.”",
+   "pausa": 0.6,
+   "lineas": [
+    0,
+    1
+   ]
+  },
+  {
+   "id": "n2",
+   "texto": "The next day, the eighth, Ahn-dray writes his last legible entry. He mentions gathering driftwood and whale bones to build something. They seemed to be preparing for winter. And then, silence.",
+   "voz": "The next day, the eighth, Ahn-dray writes his last legible entry. He mentions gathering driftwood and whale bones to build something. They seemed to be preparing for winter. And then, silence.",
+   "pausa": 1.1,
+   "lineas": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "n3",
+   "texto": "Strindberg appears to have been the first to die. His companions laid him in a cleft between the rocks and covered him with stones. Soon after, the other two died. When exactly, and why, no surviving document says.",
+   "voz": "Strindberg appears to have been the first to die. His companions laid him in a cleft between the rocks and covered him with stones. Soon after, the other two died. When exactly, and why, no surviving document says.",
+   "pausa": 0.9,
+   "lineas": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "n4",
+   "texto": "And this is what doesn't fit. Researchers have long pointed out that the last camp still held food, fuel and ammunition. The diaries describe men who were exhausted, but not starving.",
+   "voz": "And this is what doesn't fit. Researchers have long pointed out that the last camp still held food, fuel and ammunition. The diaries describe men who were exhausted, but not starving.",
+   "pausa": 0.45,
+   "lineas": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "n5",
+   "texto": "The explorer Vilhjalmur Stefansson suggested carbon monoxide from the stove, inside a closed tent.",
+   "voz": "The explorer Vilhjalmur Stefansson suggested carbon monoxide from the stove, inside a closed tent.",
+   "pausa": 0.4,
+   "lineas": [
+    9
+   ]
+  },
+  {
+   "id": "n6",
+   "texto": "In nineteen fifty-two, the Danish doctor Ernst Tryde proposed the best-known theory: trichinosis, a parasite infection from undercooked polar bear meat. He reported finding traces of the parasite in bear remains collected at the camp. But the diaries do not describe the fever that infection usually brings. And other Arctic travelers ate bear for months without falling ill.",
+   "voz": "In nineteen fifty-two, the Danish doctor Ernst Tryde proposed the best-known theory: trichinosis, a parasite infection from undercooked polar bear meat. He reported finding traces of the parasite in bear remains collected at the camp. But the diaries do not describe the fever that infection usually brings. And other Arctic travelers ate bear for months without falling ill.",
+   "pausa": 0.0,
+   "lineas": [
+    10,
+    11
+   ]
+  }
+ ],
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 5100,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97
+}

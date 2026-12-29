@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 103000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w05_3",
+   "texto": "El anciano era él. Marci había perdido casi toda la memoria, y seguía esperando. Murió tres meses después. No se ha encontrado ninguna respuesta. Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas.",
+   "voz": "El anciano era él. Marci había perdido casi toda la memoria, y seguía esperando. Murió tres meses después. No se ha encontrado ninguna respuesta. Kírjer tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05e",
+     "texto": "El anciano era él. Marci había perdido casi toda la memoria, y seguía esperando."
+    },
+    {
+     "id": "V05f",
+     "texto": "Murió tres meses después. No se ha encontrado ninguna respuesta."
+    },
+    {
+     "id": "V05g",
+     "texto": "Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas."
+    }
+   ]
+  }
+ ]
+}

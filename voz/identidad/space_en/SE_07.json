@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 12700,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "C07_C07",
+   "texto": "It sounds like a joke. But underneath it is a serious complaint. A handful of people had just spoken for the whole planet. And they hadn't asked it.",
+   "voz": "It sounds like a joke. But underneath it is a serious complaint. A handful of people had just spoken for the whole planet. And they hadn't asked it.",
+   "pausa": 0.75,
+   "lineas": [
+    "C07"
+   ],
+   "frases": [
+    {
+     "id": "C07",
+     "texto": "It sounds like a joke. But underneath it is a serious complaint. A handful of people had just spoken for the whole planet. And they hadn't asked it."
+    }
+   ]
+  },
+  {
+   "id": "C08_C09",
+   "texto": "Decades later, a Chinese novelist gave that fear its most famous shape. Liu Cixin imagined the universe as a dark forest, where every civilization is a hunter, holding its breath. In that forest, the first one to make a noise is the first one to be found.",
+   "voz": "Decades later, a Chinese novelist gave that fear its most famous shape. Lyoo Tsishin imagined the universe as a dark forest, where every civilization is a hunter, holding its breath. In that forest, the first one to make a noise is the first one to be found.",
+   "pausa": 0.75,
+   "lineas": [
+    "C08",
+    "C09"
+   ],
+   "frases": [
+    {
+     "id": "C08",
+     "texto": "Decades later, a Chinese novelist gave that fear its most famous shape. Liu Cixin imagined the universe as a dark forest, where every civilization is a hunter, holding its breath."
+    },
+    {
+     "id": "C09",
+     "texto": "In that forest, the first one to make a noise is the first one to be found."
+    }
+   ]
+  }
+ ]
+}

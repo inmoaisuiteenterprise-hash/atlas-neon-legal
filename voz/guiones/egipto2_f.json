@@ -1,0 +1,20 @@
+{
+ "modo": "diseno",
+ "instruct": "Voz masculina de narrador de vídeos cortos de curiosidades en redes sociales, español de España neutro, hombre de unos treinta años. Voz suave y amable, ritmo medio-rápido, tono de amigo que te cuenta un secreto curioso, muy natural y nada robótico.",
+ "toma_unica": true,
+ "tomas": 3,
+ "lineas": [
+  {
+   "texto": "¿Y la medicina? El papiro médico más antiguo que se conoce tiene unos tres mil ochocientos años.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Y trae una receta para no quedarse embarazada… con excremento de cocodrilo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "No se sabe bien si se aplicaba en el cuerpo o se quemaba. Pero es la receta anticonceptiva escrita más antigua que conocemos.",
+   "pausa": 0.45
+  }
+ ]
+}

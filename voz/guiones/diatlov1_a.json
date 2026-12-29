@@ -1,0 +1,54 @@
+{
+ "modo": "clon",
+ "ref": "ref_oscurna2.wav",
+ "ref_text": "Lo que no imaginaban era que la siguiente vez no llamaría por teléfono. Escribiría. Y de que, mientras la ciudad entera lo buscaba, él disfrutaba del juego. La llamada se hizo desde una cabina a dos manzanas de la comisaría.",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Veintiséis de febrero de mil novecientos cincuenta y nueve. Norte de los Urales. Un grupo de rescate avanza con esquís por una ladera sin árboles, con nieve hasta las rodillas. Llevan días buscando a nueve estudiantes que no han vuelto.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Entonces lo ven: una tienda de campaña medio hundida, cubierta de nieve. Dentro no hay nadie.",
+   "pausa": 0.48
+  },
+  {
+   "texto": "Están las mochilas. La comida. Las botas…",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Y en un lateral de la lona, cortes largos. Más tarde, una perito del laboratorio forense de Sverdlóvsk llegó a una conclusión: esos cortes se hicieron desde dentro.",
+   "pausa": 0.42
+  },
+  {
+   "texto": "Ladera abajo, en la nieve, empiezan unas huellas. Pies descalzos. Calcetines. Una sola bota.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Ocho o nueve personas salieron de la única protección que tenían, de noche, a unos veinticinco grados bajo cero… y caminaron hacia el bosque.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Ninguna volvió.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Pero lo más extraño no llegó con la tienda. Llegó tres meses después, con los últimos cuatro cuerpos. Seis de los nueve habían muerto de frío. Tres tenían fracturas en el cráneo y en el pecho que el forense comparó con las de un accidente de coche… sin apenas heridas por fuera.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "La investigación soviética se cerró con una frase que no explicaba nada. Sesenta años después, la fiscalía rusa y dos científicos suizos volvieron a abrir el caso.",
+   "pausa": 0.54
+  },
+  {
+   "texto": "Esto es lo que sabemos, lo que creemos saber… y lo que sigue sin respuesta.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "Esto es Oscurna.",
+   "pausa": 0.6
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 4,
+ "semilla": 6120,
+ "gen": {
+  "temperature": 1.0,
+  "subtalker_temperature": 1.0
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "o01",
+   "texto": "In twenty fourteen, the Swedish researcher Bea Oos-ma published a book after more than a decade studying the case. She examined what survives of Strindberg's clothing, and found tears that, in her view, are consistent with an encounter with a polar bear.",
+   "voz": "In twenty fourteen, the Swedish researcher Bea Oos-ma published a book after more than a decade studying the case. She examined what survives of Strindberg's clothing, and found tears that, in her view, are consistent with an encounter with a polar bear.",
+   "pausa": 0.75,
+   "lineas": [
+    "o0",
+    "o1"
+   ]
+  },
+  {
+   "id": "o02",
+   "texto": "In her hypothesis, that encounter came first. Frenkel died inside the tent. And Ahn-dray was the last one left, alone. No theory has ever been proven. Each one explains part of what was found. None of them explains everything.",
+   "voz": "In her hypothesis, that encounter came first. Frenkel died inside the tent. And Ahn-dray was the last one left, alone. No theory has ever been proven. Each one explains part of what was found. None of them explains everything.",
+   "pausa": 0.75,
+   "lineas": [
+    "o2",
+    "o3",
+    "o4"
+   ]
+  },
+  {
+   "id": "o03",
+   "texto": "And as we'll see, the best evidence was lost a long time ago.",
+   "voz": "And as we'll see, the best evidence was lost a long time ago.",
+   "pausa": 0,
+   "lineas": [
+    "o5"
+   ]
+  }
+ ]
+}

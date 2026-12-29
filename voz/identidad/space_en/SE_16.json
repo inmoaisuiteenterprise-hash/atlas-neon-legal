@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 13600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "E18_E18",
+   "texto": "So, no aliens. But look at what it uncovered. It took us a year to notice. The press had it before the scientists had an answer. And in all that time, it was nobody's job to decide what we'd say.",
+   "voz": "So, no aliens. But look at what it uncovered. It took us a year to notice. The press had it before the scientists had an answer. And in all that time, it was nobody's job to decide what we'd say.",
+   "pausa": 0.75,
+   "lineas": [
+    "E18"
+   ],
+   "frases": [
+    {
+     "id": "E18",
+     "texto": "So, no aliens. But look at what it uncovered. It took us a year to notice. The press had it before the scientists had an answer. And in all that time, it was nobody's job to decide what we'd say."
+    }
+   ]
+  },
+  {
+   "id": "F01_F02",
+   "texto": "There is a rulebook. The latest version is from June 2026, and it has eight principles. Check that it's real. Tell the public. Tell the Secretary-General of the United Nations. And don't send any reply until the world has been consulted.",
+   "voz": "There is a rulebook. The latest version is from June 2026, and it has eight principles. Check that it's real. Tell the public. Tell the Secretary-General of the United Nations. And don't send any reply until the world has been consulted.",
+   "pausa": 0.75,
+   "lineas": [
+    "F01",
+    "F02"
+   ],
+   "frases": [
+    {
+     "id": "F01",
+     "texto": "There is a rulebook. The latest version is from June 2026, and it has eight principles."
+    },
+    {
+     "id": "F02",
+     "texto": "Check that it's real. Tell the public. Tell the Secretary-General of the United Nations. And don't send any reply until the world has been consulted."
+    }
+   ]
+  }
+ ]
+}

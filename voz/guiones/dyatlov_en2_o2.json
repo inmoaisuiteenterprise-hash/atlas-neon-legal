@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Let's put the explanations to the test against five facts any answer has to cover.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "One: the tent was cut from the inside.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Two: the group walked away, they didn't run.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Three: three people had severe injuries with no external wounds.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Four: the rescuers saw no avalanche debris.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Five: they never went back to the tent.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "A military test might explain the flight.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But it doesn't explain injuries without wounds, and it leaves no paper trail.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "It fails almost everywhere.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "A katabatic wind explains the flight, and perhaps the missing debris.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "But it struggles to explain fractures that severe.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "The snow slab explains leaving through a cut, an orderly retreat with injured people, and the fractures.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "Its weak point is still number four: no visible debris three weeks later.",
+   "pausa": 0.8
+  },
+  {
+   "texto": "And number five, the most human one, almost all of them explain: at night, in wind and snow, with barely any light and visibility of a few metres, finding a dark tent on a white slope again is almost impossible.",
+   "pausa": 1.15
+  },
+  {
+   "texto": "No hypothesis covers all five points without leaving doubts.",
+   "pausa": 0.6
+  },
+  {
+   "texto": "One covers more than the others.",
+   "pausa": 0.8
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…"
+}

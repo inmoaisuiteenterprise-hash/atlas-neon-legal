@@ -1,0 +1,69 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "toma_unica": false,
+ "tomas": 5,
+ "expresiva": true,
+ "lineas": [
+  {
+   "texto": "Nine experienced hikers cut open their own tent… from the inside. And walked out into the snow, barely dressed.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "February, nineteen fifty-nine. The northern Ural Mountains. A group of students led by Igor Dyatlov pitched their tent on a bare, open slope.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Weeks later, searchers found it half-buried. Their backpacks were inside. Their food. Their boots.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Outside, footprints led downhill. Socks. Bare feet. A single boot.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Eight or nine people, walking, not running, toward the forest, a mile away.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Two were found beside a small fire under a cedar. Three more on the slope in between… as if they had tried to get back to the tent.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Then, in May, the snow melted. The last four were lying in a ravine.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Three of them had severe internal injuries… with almost no external marks. The examiner compared the force to a car crash.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "The Soviet investigation closed the case with a single phrase: an irresistible natural force.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "Sixty years later, two Swiss scientists proposed an answer. And even one of them admitted: no one really knows what happened that night.",
+   "pausa": 0.7
+  },
+  {
+   "texto": "So what made nine people leave the only shelter they had?",
+   "pausa": 0.7
+  },
+  {
+   "texto": "The full investigation is on OBSCURNA.",
+   "pausa": 0.7
+  }
+ ],
+ "ref": "ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "expr_obj": 5.6,
+ "expr_base": 3.4,
+ "expr_peso": 0.55,
+ "gen": {},
+ "anomalas": {
+  "st": 2.5,
+  "sim": 0.88,
+  "pen": 1.0
+ },
+ "sonoridad": 1
+}

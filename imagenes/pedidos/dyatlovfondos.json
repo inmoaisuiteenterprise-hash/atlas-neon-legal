@@ -1,0 +1,68 @@
+{
+ "trabajo": "dyatlovfondos",
+ "trozos": 12,
+ "estilo": "",
+ "negativo": "people, person, man, woman, figure, crowd, face, photo, photorealistic, 3d render, text, watermark, signature, logo, cute, cartoon for kids, bright saturated colors, blood, gore, corpse",
+ "imagenes": [
+  {
+   "id": "ladera",
+   "prompt": "snowy mountain slope at night in the northern Ural mountains, a lonely canvas tent pitched on the slope, strong wind blowing snow, dark sky, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4100
+  },
+  {
+   "id": "tienda_rota",
+   "prompt": "a collapsed and torn canvas tent half buried in snow on a mountain slope, daylight overcast, footprints in the snow leading downhill, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4101
+  },
+  {
+   "id": "huellas",
+   "prompt": "line of footprints in the snow going down a white mountain slope towards a dark forest edge, overcast winter light, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4102
+  },
+  {
+   "id": "bosque",
+   "prompt": "edge of a dark taiga forest of tall cedar trees in deep snow at night, cold moonlight, the remains of a small campfire, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4103
+  },
+  {
+   "id": "tren",
+   "prompt": "small snowy Soviet village railway station in 1959, wooden buildings, steam locomotive, winter morning, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4104
+  },
+  {
+   "id": "marcha",
+   "prompt": "wide winter landscape of the northern Urals, frozen river valley, ski tracks in the snow, low pale sun, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4105
+  },
+  {
+   "id": "archivo",
+   "prompt": "dim Soviet archive room, metal shelves with cardboard folders, a desk with a typewriter and a desk lamp, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4106
+  },
+  {
+   "id": "fiscalia",
+   "prompt": "modern press conference room with a long table, microphones and a blue backdrop, empty, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4107
+  },
+  {
+   "id": "laboratorio",
+   "prompt": "modern snow research laboratory, computer screens showing a snow slope simulation, empty, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4108
+  },
+  {
+   "id": "paso",
+   "prompt": "mountain pass in the northern Urals in winter, a large rock outcrop with a small memorial plaque, dusk sky, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4109
+  },
+  {
+   "id": "tormenta",
+   "prompt": "blizzard on a bare mountain slope at night, swirling snow, almost no visibility, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4110
+  },
+  {
+   "id": "rescate",
+   "prompt": "group of empty skis and backpacks of a 1959 search party standing in the snow near a mountain, overcast day, serious documentary illustration, flat graphic shapes with subtle grain, cold muted palette, deep navy blue and pale grey, cinematic low key lighting, matte painting for an investigative mystery documentary, sober mood, empty scene, no people, no text",
+   "seed": 4111
+  }
+ ]
+}

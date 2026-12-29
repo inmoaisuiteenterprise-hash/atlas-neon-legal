@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 87000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e04_2",
+   "texto": "El que abría camino se llamaba Walter Low. Estiró una pierna en la oscuridad y dijo: puedo poner el pie en el acantilado.",
+   "voz": "El que abría camino se llamaba Uólter Lóu. Estiró una pierna en la oscuridad y dijo: puedo poner el pie en el acantilado.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04b",
+     "texto": "El que abría camino se llamaba Walter Low. Estiró una pierna en la oscuridad y dijo: puedo poner el pie en el acantilado."
+    }
+   ]
+  },
+  {
+   "id": "e09_1",
+   "texto": "El 31 de julio se van tres. Llevan seis cerillas y una promesa: si llegan, harán humo. El primer día no hay humo.",
+   "voz": "El Treinta y uno de julio se van tres. Llevan seis cerillas y una promesa: si llegan, harán humo. El primer día no hay humo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09a",
+     "texto": "El 31 de julio se van tres. Llevan seis cerillas y una promesa: si llegan, harán humo."
+    },
+    {
+     "id": "E09b",
+     "texto": "El primer día no hay humo."
+    }
+   ]
+  },
+  {
+   "id": "e12_4",
+   "texto": "Es Grattan. Con una galleta en cada mano. Hay comida, mantas, ropa y un bote. Y un papel que dejó un barco del Gobierno unas semanas antes del naufragio. Todo en orden, dice. Ninguna señal de vida humana.",
+   "voz": "Es Grátan. Con una galleta en cada mano. Hay comida, mantas, ropa y un bote. Y un papel que dejó un barco del Gobierno unas semanas antes del naufragio. Todo en orden, dice. Ninguna señal de vida humana.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12h",
+     "texto": "Es Grattan. Con una galleta en cada mano."
+    },
+    {
+     "id": "E12i",
+     "texto": "Hay comida, mantas, ropa y un bote. Y un papel que dejó un barco del Gobierno unas semanas antes del naufragio."
+    },
+    {
+     "id": "E12j",
+     "texto": "Todo en orden, dice. Ninguna señal de vida humana."
+    }
+   ]
+  }
+ ]
+}

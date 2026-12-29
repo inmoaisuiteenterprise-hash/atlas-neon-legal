@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 85000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v02_3",
+   "texto": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella. Es un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre. Ahí se para. Enero y febrero no están.",
+   "voz": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella. Es un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre. Ahí se para. Enero y febrero no están.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02e",
+     "texto": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella."
+    },
+    {
+     "id": "V02f",
+     "texto": "Es un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre. Ahí se para. Enero y febrero no están."
+    }
+   ]
+  },
+  {
+   "id": "v05_3",
+   "texto": "Y que, aun así, sigue preguntando por el libro. Quiere saber si Kircher ha podido leerlo. Marci murió tres meses después. No se ha encontrado ninguna respuesta.",
+   "voz": "Y que, aun así, sigue preguntando por el libro. Quiere saber si Kírjer ha podido leerlo. Marci murió tres meses después. No se ha encontrado ninguna respuesta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05f",
+     "texto": "Y que, aun así, sigue preguntando por el libro. Quiere saber si Kircher ha podido leerlo."
+    },
+    {
+     "id": "V05g",
+     "texto": "Marci murió tres meses después. No se ha encontrado ninguna respuesta."
+    }
+   ]
+  },
+  {
+   "id": "v07_4",
+   "texto": "Años después escondió su conclusión en una nota a pie de página, con las letras cambiadas de orden. Y dejó la solución en un sobre. Se abrió cuando ya había muerto. Decía que el manuscrito era un intento temprano de construir una lengua artificial.",
+   "voz": "Años después escondió su conclusión en una nota a pie de página, con las letras cambiadas de orden. Y dejó la solución en un sobre. Se abrió cuando ya había muerto. Decía que el manuscrito era un intento temprano de construir una lengua artificial.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V07f",
+     "texto": "Años después escondió su conclusión en una nota a pie de página, con las letras cambiadas de orden. Y dejó la solución en un sobre."
+    },
+    {
+     "id": "V07g",
+     "texto": "Se abrió cuando ya había muerto. Decía que el manuscrito era un intento temprano de construir una lengua artificial."
+    }
+   ]
+  }
+ ]
+}

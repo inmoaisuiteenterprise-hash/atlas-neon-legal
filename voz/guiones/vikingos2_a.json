@@ -1,0 +1,25 @@
+{
+ "modo": "clon",
+ "ref": "ref_raiz_v5.wav",
+ "ref_text": "Imagina que esta noche te duermes… y te despiertas en el año mil trescientos. Sin móvil. Sin luz. Y con un gallo gritándote en la oreja antes de que salga el sol.",
+ "toma_unica": true,
+ "tomas": 4,
+ "lineas": [
+  {
+   "texto": "Inglaterra, hace unos mil años. Un cronista se queja de los vikingos… porque se lavan demasiado.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Según la crónica atribuida a Juan de Wallingford, se peinaban cada día, se bañaban cada sábado y se cambiaban de ropa a menudo.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Y así, dice, conquistaban a las mujeres inglesas.",
+   "pausa": 0.45
+  },
+  {
+   "texto": "Bienvenido a la Era Vikinga. Ahora imagina que vives allí. Esto es La Raíz de Todo.",
+   "pausa": 0.45
+  }
+ ]
+}

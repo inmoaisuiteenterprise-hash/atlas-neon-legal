@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 88500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e05_1",
+   "texto": "Los oficiales los tranquilizan. En estas islas, el Gobierno guarda una caseta para náufragos, con comida, ropa y un bote. Salen a buscarla mojados, muchos descalzos. La niebla cae de golpe y tienen que dormir en el barro.",
+   "voz": "Los oficiales los tranquilizan. En estas islas, el Gobierno guarda una caseta para náufragos, con comida, ropa y un bote. Salen a buscarla mojados, muchos descalzos. La niebla cae de golpe y tienen que dormir en el barro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05a",
+     "texto": "Los oficiales los tranquilizan. En estas islas, el Gobierno guarda una caseta para náufragos, con comida, ropa y un bote."
+    },
+    {
+     "id": "E05b",
+     "texto": "Salen a buscarla mojados, muchos descalzos. La niebla cae de golpe y tienen que dormir en el barro."
+    }
+   ]
+  },
+  {
+   "id": "e09_4",
+   "texto": "Parecen moribundos. Uno de ellos, Ellis, les dice que den gracias por haber naufragado aquí. Que allí no se puede vivir.",
+   "voz": "Parecen moribundos. Uno de ellos, Élis, les dice que den gracias por haber naufragado aquí. Que allí no se puede vivir.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09g",
+     "texto": "Parecen moribundos. Uno de ellos, Ellis, les dice que den gracias por haber naufragado aquí. Que allí no se puede vivir."
+    }
+   ]
+  },
+  {
+   "id": "e13_3",
+   "texto": "Hasta que la barca toca la orilla y, a unos pasos, alguien reconoce una cara. Los muertos habían vuelto. Y traían un barco de madera.",
+   "voz": "Hasta que la barca toca la orilla y, a unos pasos, alguien reconoce una cara. Los muertos habían vuelto. Y traían un barco de madera.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E13e",
+     "texto": "Hasta que la barca toca la orilla y, a unos pasos, alguien reconoce una cara."
+    },
+    {
+     "id": "E13f",
+     "texto": "Los muertos habían vuelto. Y traían un barco de madera."
+    }
+   ]
+  }
+ ]
+}

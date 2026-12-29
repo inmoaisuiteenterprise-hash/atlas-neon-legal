@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 133500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w08_6",
+   "texto": "Hicieron la misma prueba con dos libros medievales que sí se pueden leer. En ellos, las páginas que se miran se parecen más. En el Voynich pasa al revés: se parecen más las que comparten piel.",
+   "voz": "Hicieron la misma prueba con dos libros medievales que sí se pueden leer. En ellos, las páginas que se miran se parecen más. En el Vóinich pasa al revés: se parecen más las que comparten piel.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08i",
+     "texto": "Hicieron la misma prueba con dos libros medievales que sí se pueden leer. En ellos, las páginas que se miran se parecen más. En el Voynich pasa al revés: se parecen más las que comparten piel."
+    }
+   ]
+  }
+ ]
+}
