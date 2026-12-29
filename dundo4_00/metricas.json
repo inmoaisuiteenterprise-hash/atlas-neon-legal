@@ -1,0 +1,295 @@
+{
+ "guion": "dundo4_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d13z",
+   "texto": "En estas mismas islas, cuarenta y tres años antes, dos barcos habían naufragado sin saber el uno del otro. Esa historia también está en nuestro archivo.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.885,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 3.68,
+     "dur_s": 9.76,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno del otro.  Esa historia también está en nuestro archivo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.25,
+     "dur_s": 10.0,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno del otro.  Esa historia también está en nuestro archivo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.64,
+     "dur_s": 10.4,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.773,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno del otro.  Esa historia también está en nuestro archivo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 95,
+     "expr_st": 2.72,
+     "dur_s": 8.96,
+     "vocales_s": 5.47,
+     "atasco": false,
+     "total": 2.785,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno  del otro.  Esa historia también está en nuestro archivo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.885,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.53,
+     "dur_s": 9.52,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.754,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno del otro.  Esa historia también está en nuestro archivo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 2.55,
+     "dur_s": 9.6,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno del otro.  Esa historia también está en nuestro archivo."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.885,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.76,
+     "dur_s": 10.24,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno del otro.  Esa historia también está en nuestro archivo."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 96,
+     "expr_st": 2.83,
+     "dur_s": 9.2,
+     "vocales_s": 5.33,
+     "atasco": false,
+     "total": 2.8,
+     "transcripcion": "En estas mismas islas, 43 años antes, dos barcos habían naufragado sin saber el uno del otro.  Esa historia también está en nuestro archivo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.969
+    },
+    {
+     "w": "estas",
+     "ini": 0.66,
+     "fin": 0.88,
+     "p": 0.992
+    },
+    {
+     "w": "mismas",
+     "ini": 0.88,
+     "fin": 1.32,
+     "p": 0.999
+    },
+    {
+     "w": "islas,",
+     "ini": 1.32,
+     "fin": 1.64,
+     "p": 0.988
+    },
+    {
+     "w": "43",
+     "ini": 2.08,
+     "fin": 2.5,
+     "p": 0.879
+    },
+    {
+     "w": "años",
+     "ini": 2.5,
+     "fin": 2.96,
+     "p": 0.996
+    },
+    {
+     "w": "antes,",
+     "ini": 2.96,
+     "fin": 3.36,
+     "p": 0.989
+    },
+    {
+     "w": "dos",
+     "ini": 4.0,
+     "fin": 4.16,
+     "p": 0.915
+    },
+    {
+     "w": "barcos",
+     "ini": 4.16,
+     "fin": 4.52,
+     "p": 0.987
+    },
+    {
+     "w": "habían",
+     "ini": 4.52,
+     "fin": 4.84,
+     "p": 0.989
+    },
+    {
+     "w": "naufragado",
+     "ini": 4.84,
+     "fin": 5.52,
+     "p": 0.908
+    },
+    {
+     "w": "sin",
+     "ini": 5.52,
+     "fin": 5.74,
+     "p": 0.923
+    },
+    {
+     "w": "saber",
+     "ini": 5.74,
+     "fin": 6.0,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 6.0,
+     "fin": 6.16,
+     "p": 0.993
+    },
+    {
+     "w": "uno",
+     "ini": 6.16,
+     "fin": 6.32,
+     "p": 0.987
+    },
+    {
+     "w": "del",
+     "ini": 6.32,
+     "fin": 6.48,
+     "p": 0.988
+    },
+    {
+     "w": "otro.",
+     "ini": 6.48,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "Esa",
+     "ini": 7.58,
+     "fin": 7.88,
+     "p": 0.921
+    },
+    {
+     "w": "historia",
+     "ini": 7.88,
+     "fin": 8.16,
+     "p": 0.998
+    },
+    {
+     "w": "también",
+     "ini": 8.16,
+     "fin": 8.52,
+     "p": 0.989
+    },
+    {
+     "w": "está",
+     "ini": 8.52,
+     "fin": 8.86,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 8.86,
+     "fin": 8.98,
+     "p": 0.999
+    },
+    {
+     "w": "nuestro",
+     "ini": 8.98,
+     "fin": 9.14,
+     "p": 0.997
+    },
+    {
+     "w": "archivo.",
+     "ini": 9.14,
+     "fin": 9.62,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "D13g",
+     "texto": "En estas mismas islas, cuarenta y tres años antes, dos barcos habían naufragado sin saber el uno del otro. Esa historia también está en nuestro archivo.",
+     "ini": 0.0,
+     "fin": 9.62
+    }
+   ],
+   "final_db": -99.4,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 1.0,
+  "duracion_s": 9.92,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.885,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.68,
+ "media_f0_hz": 100.0
+}
