@@ -1,0 +1,26 @@
+{
+ "etiquetas": [
+  "voyn12_00",
+  "ref_a_es_eq"
+ ],
+ "coseno": {
+  "voyn12_00": {
+   "voyn12_00": 1.0,
+   "ref_a_es_eq": 0.993
+  },
+  "ref_a_es_eq": {
+   "voyn12_00": 0.993,
+   "ref_a_es_eq": 1.0
+  }
+ },
+ "coseno_resemblyzer": {
+  "voyn12_00": {
+   "voyn12_00": 1.0,
+   "ref_a_es_eq": 0.953
+  },
+  "ref_a_es_eq": {
+   "voyn12_00": 0.953,
+   "ref_a_es_eq": 1.0
+  }
+ }
+}

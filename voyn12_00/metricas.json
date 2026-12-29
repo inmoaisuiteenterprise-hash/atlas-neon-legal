@@ -1,0 +1,315 @@
+{
+ "guion": "voyn12_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s11_4",
+   "texto": "Quizá ese sea su único mensaje demostrado: que no soportamos una página que no nos contesta. Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 3.71,
+     "dur_s": 10.8,
+     "vocales_s": 5.74,
+     "atasco": false,
+     "total": 3.048,
+     "transcripcion": "Quizá ese sea su único mensaje demostrado. Que no soportamos una página que no nos contesta.  Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.68,
+     "dur_s": 11.52,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "Quizá ese sea su único mensaje demostrado. Que no soportamos una página que no nos  contesta. Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.03,
+     "dur_s": 11.6,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "Quizá ese sea su único mensaje demostrado. Que no soportamos una página que no nos contesta.  Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.23,
+     "dur_s": 11.44,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "Quizá ese sea su único mensaje demostrado, que no soportamos una página que no nos contesta.  Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 3.35,
+     "dur_s": 11.12,
+     "vocales_s": 5.58,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "Quizá ese sea su único mensaje demostrado, que no soportamos una página que no nos contesta.  Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.15,
+     "dur_s": 11.36,
+     "vocales_s": 5.46,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "Quizá ese sea su único mensaje demostrado, que no soportamos una página que no nos contesta.  Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Quizá",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.787
+    },
+    {
+     "w": "ese",
+     "ini": 0.8,
+     "fin": 0.98,
+     "p": 0.94
+    },
+    {
+     "w": "sea",
+     "ini": 0.98,
+     "fin": 1.22,
+     "p": 0.998
+    },
+    {
+     "w": "su",
+     "ini": 1.22,
+     "fin": 1.4,
+     "p": 0.996
+    },
+    {
+     "w": "único",
+     "ini": 1.4,
+     "fin": 1.62,
+     "p": 0.996
+    },
+    {
+     "w": "mensaje",
+     "ini": 1.62,
+     "fin": 2.12,
+     "p": 0.999
+    },
+    {
+     "w": "demostrado.",
+     "ini": 2.12,
+     "fin": 2.68,
+     "p": 0.992
+    },
+    {
+     "w": "Que",
+     "ini": 3.28,
+     "fin": 3.52,
+     "p": 0.908
+    },
+    {
+     "w": "no",
+     "ini": 3.52,
+     "fin": 3.68,
+     "p": 0.978
+    },
+    {
+     "w": "soportamos",
+     "ini": 3.68,
+     "fin": 4.22,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 4.22,
+     "fin": 4.44,
+     "p": 0.993
+    },
+    {
+     "w": "página",
+     "ini": 4.44,
+     "fin": 4.78,
+     "p": 0.987
+    },
+    {
+     "w": "que",
+     "ini": 4.78,
+     "fin": 5.02,
+     "p": 0.994
+    },
+    {
+     "w": "no",
+     "ini": 5.02,
+     "fin": 5.16,
+     "p": 0.997
+    },
+    {
+     "w": "nos",
+     "ini": 5.16,
+     "fin": 5.32,
+     "p": 0.998
+    },
+    {
+     "w": "contesta.",
+     "ini": 5.32,
+     "fin": 5.8,
+     "p": 0.976
+    },
+    {
+     "w": "Hay",
+     "ini": 6.3,
+     "fin": 6.54,
+     "p": 0.982
+    },
+    {
+     "w": "otra",
+     "ini": 6.54,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "historia",
+     "ini": 6.74,
+     "fin": 7.06,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 7.06,
+     "fin": 7.24,
+     "p": 0.996
+    },
+    {
+     "w": "alguien",
+     "ini": 7.24,
+     "fin": 7.42,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 7.42,
+     "fin": 7.62,
+     "p": 0.998
+    },
+    {
+     "w": "esperó",
+     "ini": 7.62,
+     "fin": 7.96,
+     "p": 0.888
+    },
+    {
+     "w": "una",
+     "ini": 7.96,
+     "fin": 8.08,
+     "p": 0.998
+    },
+    {
+     "w": "respuesta.",
+     "ini": 8.08,
+     "fin": 8.46,
+     "p": 0.998
+    },
+    {
+     "w": "Ya",
+     "ini": 9.04,
+     "fin": 9.24,
+     "p": 0.898
+    },
+    {
+     "w": "está",
+     "ini": 9.24,
+     "fin": 9.48,
+     "p": 0.963
+    },
+    {
+     "w": "abierta",
+     "ini": 9.48,
+     "fin": 9.88,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 9.88,
+     "fin": 9.98,
+     "p": 0.994
+    },
+    {
+     "w": "este",
+     "ini": 9.98,
+     "fin": 10.14,
+     "p": 0.988
+    },
+    {
+     "w": "canal.",
+     "ini": 10.14,
+     "fin": 10.38,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V11e",
+     "texto": "Quizá ese sea su único mensaje demostrado: que no soportamos una página que no nos contesta.",
+     "ini": 0.0,
+     "fin": 5.8
+    },
+    {
+     "id": "V11f",
+     "texto": "Hay otra historia de alguien que esperó una respuesta. Ya está abierta en este canal.",
+     "ini": 6.3,
+     "fin": 10.38
+    }
+   ],
+   "final_db": -71.3,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 11.31,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.987,
+ "media_expr_st": 3.71,
+ "media_f0_hz": 92.0
+}
