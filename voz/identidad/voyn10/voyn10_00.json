@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 377000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r03_3",
+   "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas. En los márgenes de este libro casi no hay palabras que puedas leer. Así que hemos dejado una más.",
+   "voz": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas. En los márgenes de este libro casi no hay palabras que puedas leer. Así que hemos dejado una más.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V03e",
+     "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas."
+    },
+    {
+     "id": "V03f",
+     "texto": "En los márgenes de este libro casi no hay palabras que puedas leer. Así que hemos dejado una más."
+    }
+   ]
+  }
+ ]
+}
