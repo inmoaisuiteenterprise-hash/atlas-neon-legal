@@ -1,0 +1,291 @@
+{
+ "guion": "voyn6_11.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "z02_7",
+   "texto": "La piel de las páginas es de principios del siglo quince. Y según el estudio más detallado de la letra, no la escribió una sola persona. Fueron cinco.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.964,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 104,
+     "expr_st": 3.18,
+     "dur_s": 10.16,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "La piel de las páginas es de principios del siglo XV y, según el estudio más  detallado de la letra, no la escribió una sola persona. Fueron cinco."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.964,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.03,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "La piel de las páginas es de principios del siglo XV, y según el estudio más detallado  de la letra, no la escribió una sola persona.  Fueron cinco."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.964,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.68,
+     "dur_s": 10.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "La piel de las páginas es de principios del siglo XV y, según el estudio más detallado de la letra, no la escribió una sola persona. Fueron cinco."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.964,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 2.95,
+     "dur_s": 10.0,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "La piel de las páginas es de principios del siglo XV, y según el estudio más detallado de la letra, no la escribió una sola persona.  Fueron cinco."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.964,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 3.18,
+     "dur_s": 9.52,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "La piel de las páginas es de principios del siglo XV y, según el estudio más detallado de la letra,  no la escribió una sola persona. Fueron cinco."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.964,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.37,
+     "dur_s": 10.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "La piel de las páginas es de principios del siglo XV, y según el estudio más detallado  de la letra, no la escribió una sola persona, fueron cinco."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.808
+    },
+    {
+     "w": "piel",
+     "ini": 0.52,
+     "fin": 0.7,
+     "p": 0.978
+    },
+    {
+     "w": "de",
+     "ini": 0.7,
+     "fin": 0.82,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 0.82,
+     "fin": 0.98,
+     "p": 0.99
+    },
+    {
+     "w": "páginas",
+     "ini": 0.98,
+     "fin": 1.48,
+     "p": 0.993
+    },
+    {
+     "w": "es",
+     "ini": 1.48,
+     "fin": 1.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.62,
+     "fin": 1.74,
+     "p": 0.995
+    },
+    {
+     "w": "principios",
+     "ini": 1.74,
+     "fin": 2.28,
+     "p": 0.995
+    },
+    {
+     "w": "del",
+     "ini": 2.28,
+     "fin": 2.4,
+     "p": 0.997
+    },
+    {
+     "w": "siglo",
+     "ini": 2.4,
+     "fin": 2.62,
+     "p": 0.992
+    },
+    {
+     "w": "XV",
+     "ini": 2.62,
+     "fin": 3.0,
+     "p": 0.825
+    },
+    {
+     "w": "y,",
+     "ini": 3.0,
+     "fin": 3.96,
+     "p": 0.55
+    },
+    {
+     "w": "según",
+     "ini": 4.08,
+     "fin": 4.18,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 4.18,
+     "fin": 4.34,
+     "p": 0.998
+    },
+    {
+     "w": "estudio",
+     "ini": 4.34,
+     "fin": 4.64,
+     "p": 0.995
+    },
+    {
+     "w": "más",
+     "ini": 4.64,
+     "fin": 4.92,
+     "p": 0.965
+    },
+    {
+     "w": "detallado",
+     "ini": 4.92,
+     "fin": 5.46,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 5.46,
+     "fin": 5.56,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 5.56,
+     "fin": 5.66,
+     "p": 0.993
+    },
+    {
+     "w": "letra,",
+     "ini": 5.66,
+     "fin": 6.06,
+     "p": 0.986
+    },
+    {
+     "w": "no",
+     "ini": 6.52,
+     "fin": 6.66,
+     "p": 0.987
+    },
+    {
+     "w": "la",
+     "ini": 6.66,
+     "fin": 6.76,
+     "p": 0.97
+    },
+    {
+     "w": "escribió",
+     "ini": 6.76,
+     "fin": 7.26,
+     "p": 0.993
+    },
+    {
+     "w": "una",
+     "ini": 7.26,
+     "fin": 7.52,
+     "p": 0.995
+    },
+    {
+     "w": "sola",
+     "ini": 7.52,
+     "fin": 7.76,
+     "p": 0.998
+    },
+    {
+     "w": "persona.",
+     "ini": 7.76,
+     "fin": 8.24,
+     "p": 0.999
+    },
+    {
+     "w": "Fueron",
+     "ini": 8.8,
+     "fin": 9.14,
+     "p": 0.893
+    },
+    {
+     "w": "cinco.",
+     "ini": 9.14,
+     "fin": 9.38,
+     "p": 0.908
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02i",
+     "texto": "La piel de las páginas es de principios del siglo quince. Y según el estudio más detallado de la letra, no la escribió una sola persona. Fueron cinco.",
+     "ini": 0.0,
+     "fin": 9.38
+    }
+   ],
+   "final_db": -28.6,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 10.01,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.964,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.18,
+ "media_f0_hz": 97.0
+}

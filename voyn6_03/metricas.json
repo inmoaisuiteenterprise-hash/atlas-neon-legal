@@ -1,0 +1,664 @@
+{
+ "guion": "voyn6_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "z01_4",
+   "texto": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta. Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.725,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 2.39,
+     "dur_s": 12.56,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 2.574,
+     "transcripcion": "Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta.  Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobrecerrado."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.75,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.19,
+     "dur_s": 12.48,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.717,
+     "transcripcion": "Lo intentó un profesor y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.  Lo intentó uno de los hombres que rompieron la clave secreta de Japón.  Su respuesta la dejó en un sobrecerrado."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.725,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 2.52,
+     "dur_s": 12.4,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.592,
+     "transcripcion": "Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta.  Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobrecerrado."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.75,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 102,
+     "expr_st": 2.39,
+     "dur_s": 12.72,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.598,
+     "transcripcion": "Lo intentó un profesor y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.  Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobrecerrado."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.725,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.61,
+     "dur_s": 12.8,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.608,
+     "transcripcion": "Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta.  Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobrecerrado."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.725,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 2.65,
+     "dur_s": 12.24,
+     "vocales_s": 5.64,
+     "atasco": false,
+     "total": 2.612,
+     "transcripcion": "Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta.  Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobrecerrado."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.14,
+     "p": 0.749
+    },
+    {
+     "w": "intentó",
+     "ini": 0.14,
+     "fin": 0.58,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 0.58,
+     "fin": 0.7,
+     "p": 0.996
+    },
+    {
+     "w": "profesor",
+     "ini": 0.7,
+     "fin": 1.32,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 1.32,
+     "fin": 1.8,
+     "p": 0.687
+    },
+    {
+     "w": "pasó",
+     "ini": 1.8,
+     "fin": 2.04,
+     "p": 0.953
+    },
+    {
+     "w": "años",
+     "ini": 2.04,
+     "fin": 2.32,
+     "p": 0.986
+    },
+    {
+     "w": "leyendo",
+     "ini": 2.32,
+     "fin": 2.78,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 2.78,
+     "fin": 2.92,
+     "p": 0.998
+    },
+    {
+     "w": "mensaje",
+     "ini": 2.92,
+     "fin": 3.38,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 3.38,
+     "fin": 3.48,
+     "p": 0.991
+    },
+    {
+     "w": "lo",
+     "ini": 3.48,
+     "fin": 3.56,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 3.56,
+     "fin": 3.68,
+     "p": 0.999
+    },
+    {
+     "w": "solo",
+     "ini": 3.68,
+     "fin": 3.92,
+     "p": 0.651
+    },
+    {
+     "w": "eran",
+     "ini": 3.92,
+     "fin": 4.16,
+     "p": 0.964
+    },
+    {
+     "w": "grietas",
+     "ini": 4.16,
+     "fin": 4.52,
+     "p": 0.949
+    },
+    {
+     "w": "de",
+     "ini": 4.52,
+     "fin": 4.66,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 4.66,
+     "fin": 4.78,
+     "p": 0.948
+    },
+    {
+     "w": "tinta.",
+     "ini": 4.78,
+     "fin": 5.12,
+     "p": 0.995
+    },
+    {
+     "w": "Lo",
+     "ini": 5.7,
+     "fin": 5.94,
+     "p": 0.986
+    },
+    {
+     "w": "intentó",
+     "ini": 5.94,
+     "fin": 6.38,
+     "p": 0.996
+    },
+    {
+     "w": "uno",
+     "ini": 6.38,
+     "fin": 6.56,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 6.56,
+     "fin": 6.68,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 6.68,
+     "fin": 6.8,
+     "p": 0.999
+    },
+    {
+     "w": "hombres",
+     "ini": 6.8,
+     "fin": 7.08,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 7.08,
+     "fin": 7.28,
+     "p": 0.995
+    },
+    {
+     "w": "rompieron",
+     "ini": 7.28,
+     "fin": 7.74,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 7.74,
+     "fin": 7.9,
+     "p": 0.994
+    },
+    {
+     "w": "clave",
+     "ini": 7.9,
+     "fin": 8.18,
+     "p": 0.975
+    },
+    {
+     "w": "secreta",
+     "ini": 8.18,
+     "fin": 8.7,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 8.7,
+     "fin": 8.78,
+     "p": 0.992
+    },
+    {
+     "w": "Japón.",
+     "ini": 8.78,
+     "fin": 9.26,
+     "p": 0.997
+    },
+    {
+     "w": "Su",
+     "ini": 10.1,
+     "fin": 10.22,
+     "p": 0.982
+    },
+    {
+     "w": "respuesta",
+     "ini": 10.22,
+     "fin": 10.66,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 10.66,
+     "fin": 10.88,
+     "p": 0.994
+    },
+    {
+     "w": "dejó",
+     "ini": 10.88,
+     "fin": 11.22,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 11.22,
+     "fin": 11.32,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 11.32,
+     "fin": 11.44,
+     "p": 0.997
+    },
+    {
+     "w": "sobrecerrado.",
+     "ini": 11.44,
+     "fin": 12.14,
+     "p": 0.886
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01i",
+     "texto": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.",
+     "ini": 0.0,
+     "fin": 5.12
+    },
+    {
+     "id": "V01j",
+     "texto": "Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado.",
+     "ini": 5.7,
+     "fin": 11.44
+    }
+   ],
+   "final_db": -82.3,
+   "pico_db": -12.0
+  },
+  {
+   "id": "z08_6",
+   "texto": "Un sabio inglés. Un manual de medicina. Hebreo. Unas monjas. El mismo libro les ha dicho a todos una cosa distinta. Como un espejo. Miras dentro, y ves lo que llevabas contigo.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.02,
+     "dur_s": 14.48,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "Un sabio inglés, un manual de medicina, hebreo, unas monjas, el mismo libro les ha dicho a  todos una cosa distinta, como un espejo, miras dentro y ves lo que llevabas contigo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 3.18,
+     "dur_s": 14.08,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.967,
+     "transcripcion": "Un sabio inglés, un manual de medicina, hebreo, unas monjas, el mismo libro les ha dicho a todos una cosa distinta, como un espejo, miras dentro y ves lo que llevabas contigo."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.83,
+     "dur_s": 14.8,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Un sabio inglés, un manual de medicina, hebreo, unas monjas, el mismo libro les ha dicho a  todos una cosa distinta, como un espejo, miras dentro y ves lo que llevabas contigo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 14.0,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Un sabio inglés, un manual de medicina, hebreo, unas monjas, el mismo libro les ha dicho a todos  una cosa distinta, como un espejo. Miras dentro y ves lo que llevabas contigo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 2.3,
+     "dur_s": 14.0,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.837,
+     "transcripcion": "Un sabio inglés, un manual de medicina, hebreo, unas monjas, el mismo libro les ha dicho a todos una cosa distinta, como un espejo, miras dentro y ves lo que llevabas contigo."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 96,
+     "expr_st": 2.7,
+     "dur_s": 14.32,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "Un sabio inglés, un manual de medicina, hebreo, unas monjas, el mismo libro les ha dicho a  todos una cosa distinta, como un espejo, miras dentro y ves lo que llevabas contigo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Un",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.762
+    },
+    {
+     "w": "sabio",
+     "ini": 0.6,
+     "fin": 1.02,
+     "p": 0.957
+    },
+    {
+     "w": "inglés,",
+     "ini": 1.02,
+     "fin": 1.34,
+     "p": 0.936
+    },
+    {
+     "w": "un",
+     "ini": 2.04,
+     "fin": 2.16,
+     "p": 0.982
+    },
+    {
+     "w": "manual",
+     "ini": 2.16,
+     "fin": 2.46,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 2.46,
+     "fin": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "medicina,",
+     "ini": 2.64,
+     "fin": 3.2,
+     "p": 0.99
+    },
+    {
+     "w": "hebreo,",
+     "ini": 3.76,
+     "fin": 4.24,
+     "p": 0.937
+    },
+    {
+     "w": "unas",
+     "ini": 4.76,
+     "fin": 4.96,
+     "p": 0.968
+    },
+    {
+     "w": "monjas,",
+     "ini": 4.96,
+     "fin": 5.42,
+     "p": 0.979
+    },
+    {
+     "w": "el",
+     "ini": 6.22,
+     "fin": 6.32,
+     "p": 0.918
+    },
+    {
+     "w": "mismo",
+     "ini": 6.32,
+     "fin": 6.58,
+     "p": 0.999
+    },
+    {
+     "w": "libro",
+     "ini": 6.58,
+     "fin": 6.9,
+     "p": 0.987
+    },
+    {
+     "w": "les",
+     "ini": 6.9,
+     "fin": 7.1,
+     "p": 0.975
+    },
+    {
+     "w": "ha",
+     "ini": 7.1,
+     "fin": 7.22,
+     "p": 0.997
+    },
+    {
+     "w": "dicho",
+     "ini": 7.22,
+     "fin": 7.44,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 7.44,
+     "fin": 7.6,
+     "p": 0.997
+    },
+    {
+     "w": "todos",
+     "ini": 7.6,
+     "fin": 7.82,
+     "p": 0.991
+    },
+    {
+     "w": "una",
+     "ini": 7.82,
+     "fin": 8.1,
+     "p": 0.986
+    },
+    {
+     "w": "cosa",
+     "ini": 8.1,
+     "fin": 8.36,
+     "p": 0.999
+    },
+    {
+     "w": "distinta,",
+     "ini": 8.36,
+     "fin": 8.92,
+     "p": 0.998
+    },
+    {
+     "w": "como",
+     "ini": 9.7,
+     "fin": 9.9,
+     "p": 0.968
+    },
+    {
+     "w": "un",
+     "ini": 9.9,
+     "fin": 10.06,
+     "p": 0.997
+    },
+    {
+     "w": "espejo,",
+     "ini": 10.06,
+     "fin": 10.54,
+     "p": 0.998
+    },
+    {
+     "w": "miras",
+     "ini": 11.04,
+     "fin": 11.5,
+     "p": 0.983
+    },
+    {
+     "w": "dentro",
+     "ini": 11.5,
+     "fin": 11.82,
+     "p": 0.971
+    },
+    {
+     "w": "y",
+     "ini": 11.82,
+     "fin": 12.36,
+     "p": 0.872
+    },
+    {
+     "w": "ves",
+     "ini": 12.36,
+     "fin": 12.5,
+     "p": 0.981
+    },
+    {
+     "w": "lo",
+     "ini": 12.5,
+     "fin": 12.66,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 12.66,
+     "fin": 12.78,
+     "p": 0.999
+    },
+    {
+     "w": "llevabas",
+     "ini": 12.78,
+     "fin": 13.2,
+     "p": 0.991
+    },
+    {
+     "w": "contigo.",
+     "ini": 13.2,
+     "fin": 13.66,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V08h",
+     "texto": "Un sabio inglés. Un manual de medicina. Hebreo. Unas monjas. El mismo libro les ha dicho a todos una cosa distinta.",
+     "ini": 0.0,
+     "fin": 8.92
+    },
+    {
+     "id": "V08i",
+     "texto": "Como un espejo. Miras dentro, y ves lo que llevabas contigo.",
+     "ini": 9.7,
+     "fin": 13.66
+    }
+   ],
+   "final_db": -97.8,
+   "pico_db": -10.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 27.28,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.875,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.185,
+ "media_f0_hz": 100.0
+}

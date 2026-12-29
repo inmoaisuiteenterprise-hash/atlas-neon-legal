@@ -1,0 +1,646 @@
+{
+ "guion": "voyn6_06.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "z02_2",
+   "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época. Solo que casi ninguna se deja reconocer.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.51,
+     "dur_s": 15.76,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el  dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en  los libros de remedios de la época. Solo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.935,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.7,
+     "dur_s": 15.92,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el dibujo sigue al lado como sinada.  Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época, solo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 2.84,
+     "dur_s": 14.88,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció, y el dibujo sigue al lado como si nada.  Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época.  Sólo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.935,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.47,
+     "dur_s": 14.8,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.794,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajo, alguien la coció y el  dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en  los libros de remedios de la época, sólo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 3.07,
+     "dur_s": 16.8,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el  dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en los  libros de remedios de la época, sólo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.913,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.99,
+     "dur_s": 16.24,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.851,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el  dibujo sigue al lado como sinada. Hay plantas con raíz, tallo y flor, como en  los libros de remedios de la época, sólo que casi ninguna se deja reconocer."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Dentro",
+     "ini": 0.0,
+     "fin": 0.98,
+     "p": 0.946
+    },
+    {
+     "w": "hay",
+     "ini": 0.98,
+     "fin": 1.12,
+     "p": 0.983
+    },
+    {
+     "w": "una",
+     "ini": 1.12,
+     "fin": 1.28,
+     "p": 0.998
+    },
+    {
+     "w": "página",
+     "ini": 1.28,
+     "fin": 1.64,
+     "p": 0.985
+    },
+    {
+     "w": "con",
+     "ini": 1.64,
+     "fin": 1.92,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 1.92,
+     "fin": 2.08,
+     "p": 0.933
+    },
+    {
+     "w": "cicatriz.",
+     "ini": 2.08,
+     "fin": 2.6,
+     "p": 0.992
+    },
+    {
+     "w": "La",
+     "ini": 3.22,
+     "fin": 3.34,
+     "p": 0.986
+    },
+    {
+     "w": "piel",
+     "ini": 3.34,
+     "fin": 3.54,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 3.54,
+     "fin": 3.72,
+     "p": 0.729
+    },
+    {
+     "w": "rajó,",
+     "ini": 3.72,
+     "fin": 4.12,
+     "p": 0.799
+    },
+    {
+     "w": "alguien",
+     "ini": 4.7,
+     "fin": 5.06,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 5.06,
+     "fin": 5.24,
+     "p": 0.992
+    },
+    {
+     "w": "coció",
+     "ini": 5.24,
+     "fin": 5.54,
+     "p": 0.913
+    },
+    {
+     "w": "y",
+     "ini": 5.54,
+     "fin": 6.2,
+     "p": 0.637
+    },
+    {
+     "w": "el",
+     "ini": 6.2,
+     "fin": 6.3,
+     "p": 0.997
+    },
+    {
+     "w": "dibujo",
+     "ini": 6.3,
+     "fin": 6.64,
+     "p": 0.999
+    },
+    {
+     "w": "sigue",
+     "ini": 6.64,
+     "fin": 6.9,
+     "p": 0.999
+    },
+    {
+     "w": "al",
+     "ini": 6.9,
+     "fin": 7.1,
+     "p": 0.988
+    },
+    {
+     "w": "lado",
+     "ini": 7.1,
+     "fin": 7.28,
+     "p": 0.992
+    },
+    {
+     "w": "como",
+     "ini": 7.28,
+     "fin": 7.54,
+     "p": 0.985
+    },
+    {
+     "w": "si",
+     "ini": 7.54,
+     "fin": 7.68,
+     "p": 0.512
+    },
+    {
+     "w": "nada.",
+     "ini": 7.68,
+     "fin": 7.92,
+     "p": 0.999
+    },
+    {
+     "w": "Hay",
+     "ini": 8.44,
+     "fin": 8.54,
+     "p": 0.988
+    },
+    {
+     "w": "plantas",
+     "ini": 8.54,
+     "fin": 8.94,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 8.94,
+     "fin": 9.08,
+     "p": 0.994
+    },
+    {
+     "w": "raíz,",
+     "ini": 9.08,
+     "fin": 9.48,
+     "p": 0.988
+    },
+    {
+     "w": "tallo",
+     "ini": 9.8,
+     "fin": 10.2,
+     "p": 0.952
+    },
+    {
+     "w": "y",
+     "ini": 10.2,
+     "fin": 10.28,
+     "p": 0.993
+    },
+    {
+     "w": "flor,",
+     "ini": 10.28,
+     "fin": 10.54,
+     "p": 0.996
+    },
+    {
+     "w": "como",
+     "ini": 10.94,
+     "fin": 11.18,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 11.18,
+     "fin": 11.3,
+     "p": 0.994
+    },
+    {
+     "w": "los",
+     "ini": 11.3,
+     "fin": 11.38,
+     "p": 0.996
+    },
+    {
+     "w": "libros",
+     "ini": 11.38,
+     "fin": 11.76,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 11.76,
+     "fin": 11.86,
+     "p": 0.995
+    },
+    {
+     "w": "remedios",
+     "ini": 11.86,
+     "fin": 12.3,
+     "p": 0.964
+    },
+    {
+     "w": "de",
+     "ini": 12.3,
+     "fin": 12.42,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 12.42,
+     "fin": 12.52,
+     "p": 0.998
+    },
+    {
+     "w": "época.",
+     "ini": 12.52,
+     "fin": 12.84,
+     "p": 0.989
+    },
+    {
+     "w": "Solo",
+     "ini": 13.44,
+     "fin": 13.8,
+     "p": 0.362
+    },
+    {
+     "w": "que",
+     "ini": 13.8,
+     "fin": 14.0,
+     "p": 0.997
+    },
+    {
+     "w": "casi",
+     "ini": 14.0,
+     "fin": 14.22,
+     "p": 0.997
+    },
+    {
+     "w": "ninguna",
+     "ini": 14.22,
+     "fin": 14.58,
+     "p": 0.966
+    },
+    {
+     "w": "se",
+     "ini": 14.58,
+     "fin": 14.84,
+     "p": 0.998
+    },
+    {
+     "w": "deja",
+     "ini": 14.84,
+     "fin": 15.06,
+     "p": 0.99
+    },
+    {
+     "w": "reconocer.",
+     "ini": 15.06,
+     "fin": 15.68,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02b",
+     "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada.",
+     "ini": 0.0,
+     "fin": 7.92
+    },
+    {
+     "id": "V02c",
+     "texto": "Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época. Solo que casi ninguna se deja reconocer.",
+     "ini": 8.44,
+     "fin": 15.68
+    }
+   ],
+   "final_db": -37.2,
+   "pico_db": -11.9
+  },
+  {
+   "id": "z09_3",
+   "texto": "Tampoco parece estar en orden. En una página, el agua de un dibujo llega al borde y se corta. Sigue cuatro páginas después.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 97,
+     "expr_st": 4.02,
+     "dur_s": 8.72,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 3.091,
+     "transcripcion": "Tampoco parece estar en orden.  En una página, el agua de un dibujo llega al borde y se corta.  Sigue cuatro páginas después."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 100,
+     "expr_st": 3.63,
+     "dur_s": 8.8,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 3.033,
+     "transcripcion": "Tampoco parece estar en orden. En una página, el agua de un dibujo llega al borde y se corta.  Sigue cuatro páginas después."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 3.29,
+     "dur_s": 9.12,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "Tampoco parece estar en orden. En una página, el agua de un dibujo llega al borde y se corta.  Sigue cuatro páginas después."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 92,
+     "expr_st": 3.35,
+     "dur_s": 8.96,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "Tampoco parece estar en orden. En una página, el agua de un dibujo llega al  borde y se corta. Sigue cuatro páginas después."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.01,
+     "dur_s": 8.96,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "Tampoco parece estar en orden. En una página, el agua de un dibujo llega al borde y se corta.  Sigue cuatro páginas después."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 106,
+     "expr_st": 3.69,
+     "dur_s": 8.64,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 3.041,
+     "transcripcion": "Tampoco parece estar en orden. En una página, el agua de un dibujo llega al borde y se corta.  Sigue cuatro páginas después."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Tampoco",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.87
+    },
+    {
+     "w": "parece",
+     "ini": 0.9,
+     "fin": 1.22,
+     "p": 0.99
+    },
+    {
+     "w": "estar",
+     "ini": 1.22,
+     "fin": 1.52,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 1.52,
+     "fin": 1.68,
+     "p": 0.998
+    },
+    {
+     "w": "orden.",
+     "ini": 1.68,
+     "fin": 1.9,
+     "p": 0.976
+    },
+    {
+     "w": "En",
+     "ini": 2.62,
+     "fin": 2.86,
+     "p": 0.982
+    },
+    {
+     "w": "una",
+     "ini": 2.86,
+     "fin": 3.02,
+     "p": 0.998
+    },
+    {
+     "w": "página,",
+     "ini": 3.02,
+     "fin": 3.42,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 3.94,
+     "fin": 4.02,
+     "p": 0.991
+    },
+    {
+     "w": "agua",
+     "ini": 4.02,
+     "fin": 4.22,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 4.22,
+     "fin": 4.38,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 4.38,
+     "fin": 4.46,
+     "p": 0.999
+    },
+    {
+     "w": "dibujo",
+     "ini": 4.46,
+     "fin": 4.94,
+     "p": 0.996
+    },
+    {
+     "w": "llega",
+     "ini": 4.94,
+     "fin": 5.14,
+     "p": 0.99
+    },
+    {
+     "w": "al",
+     "ini": 5.14,
+     "fin": 5.32,
+     "p": 0.999
+    },
+    {
+     "w": "borde",
+     "ini": 5.32,
+     "fin": 5.62,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 5.62,
+     "fin": 5.78,
+     "p": 0.993
+    },
+    {
+     "w": "se",
+     "ini": 5.78,
+     "fin": 5.88,
+     "p": 0.998
+    },
+    {
+     "w": "corta.",
+     "ini": 5.88,
+     "fin": 6.3,
+     "p": 0.997
+    },
+    {
+     "w": "Sigue",
+     "ini": 6.8,
+     "fin": 7.14,
+     "p": 0.975
+    },
+    {
+     "w": "cuatro",
+     "ini": 7.14,
+     "fin": 7.48,
+     "p": 0.835
+    },
+    {
+     "w": "páginas",
+     "ini": 7.48,
+     "fin": 8.0,
+     "p": 0.998
+    },
+    {
+     "w": "después.",
+     "ini": 8.0,
+     "fin": 8.24,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "V09d",
+     "texto": "Tampoco parece estar en orden. En una página, el agua de un dibujo llega al borde y se corta. Sigue cuatro páginas después.",
+     "ini": 0.0,
+     "fin": 8.24
+    }
+   ],
+   "final_db": -79.1,
+   "pico_db": -10.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": -1.1,
+  "duracion_s": 24.62,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.989,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.765,
+ "media_f0_hz": 99.0
+}

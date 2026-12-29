@@ -1,0 +1,640 @@
+{
+ "guion": "voyn6_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "z01_1",
+   "texto": "El manuscrito Voynich tiene unas treinta y cinco mil palabras. No se ha conseguido leer ni una. Pero en los bordes hay unas pocas escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.9,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.974,
+     "f0_hz": 98,
+     "expr_st": 3.18,
+     "dur_s": 14.4,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "El manuscrito Voynich tiene unas 35.000 palabras. No se ha conseguido leer ni una.  Pero en los bordes hay unas pocas escritas con letras como las nuestras. Esas sí se leen.  Y son las que más inquietan."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.925,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.72,
+     "dur_s": 12.8,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.823,
+     "transcripcion": "El manuscrito Voynich tiene unas 35 mil palabras, no se ha conseguido leer ni una, pero en los  bordes hay unas pocas escritas con letras como las nuestras, esas sí se leen, y son  las que más inquietan."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 3.21,
+     "dur_s": 13.92,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "El manuscrito Voynich tiene unas 35.000 palabras.  No se ha conseguido leer ni una,  pero en los bordes hay unas pocas escritas con letras como las nuestras.  Esas sí se leen, y son las que más inquietan."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.925,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 103,
+     "expr_st": 3.2,
+     "dur_s": 14.08,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "El manuscrito Voynich tiene unas 35 mil palabras, no se ha conseguido leer ni una, pero en los bordes hay unas pocas escritas con letras como las nuestras, esas sí se leen, y son las que más inquietan."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.9,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 3.18,
+     "dur_s": 13.36,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "El manuscrito Voynich tiene unas 35.000 palabras. No se ha conseguido leer ni una,  pero en los bordes hay unas pocas escritas con letras como las nuestras. Esas sí se leen y son las que más inquietan."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.925,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 102,
+     "expr_st": 3.07,
+     "dur_s": 13.36,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "El manuscrito Voynich tiene unas 35 mil palabras, no se ha conseguido leer ni una, pero en los  bordes hay unas pocas escritas con letras como las nuestras, esas sí se leen, y son  las que más inquietan."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.859
+    },
+    {
+     "w": "manuscrito",
+     "ini": 0.72,
+     "fin": 1.28,
+     "p": 0.98
+    },
+    {
+     "w": "Voynich",
+     "ini": 1.28,
+     "fin": 1.84,
+     "p": 0.913
+    },
+    {
+     "w": "tiene",
+     "ini": 1.84,
+     "fin": 2.28,
+     "p": 0.972
+    },
+    {
+     "w": "unas",
+     "ini": 2.28,
+     "fin": 2.5,
+     "p": 0.984
+    },
+    {
+     "w": "35",
+     "ini": 2.5,
+     "fin": 2.86,
+     "p": 0.97
+    },
+    {
+     "w": "mil",
+     "ini": 2.86,
+     "fin": 3.34,
+     "p": 0.462
+    },
+    {
+     "w": "palabras,",
+     "ini": 3.34,
+     "fin": 3.74,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 4.38,
+     "fin": 4.68,
+     "p": 0.975
+    },
+    {
+     "w": "se",
+     "ini": 4.68,
+     "fin": 4.84,
+     "p": 0.994
+    },
+    {
+     "w": "ha",
+     "ini": 4.84,
+     "fin": 4.92,
+     "p": 0.991
+    },
+    {
+     "w": "conseguido",
+     "ini": 4.92,
+     "fin": 5.44,
+     "p": 0.996
+    },
+    {
+     "w": "leer",
+     "ini": 5.44,
+     "fin": 5.66,
+     "p": 0.976
+    },
+    {
+     "w": "ni",
+     "ini": 5.66,
+     "fin": 5.92,
+     "p": 0.98
+    },
+    {
+     "w": "una,",
+     "ini": 5.92,
+     "fin": 6.14,
+     "p": 0.997
+    },
+    {
+     "w": "pero",
+     "ini": 6.84,
+     "fin": 7.12,
+     "p": 0.989
+    },
+    {
+     "w": "en",
+     "ini": 7.12,
+     "fin": 7.24,
+     "p": 0.994
+    },
+    {
+     "w": "los",
+     "ini": 7.24,
+     "fin": 7.36,
+     "p": 0.968
+    },
+    {
+     "w": "bordes",
+     "ini": 7.36,
+     "fin": 7.78,
+     "p": 0.996
+    },
+    {
+     "w": "hay",
+     "ini": 7.78,
+     "fin": 8.02,
+     "p": 0.985
+    },
+    {
+     "w": "unas",
+     "ini": 8.02,
+     "fin": 8.2,
+     "p": 0.992
+    },
+    {
+     "w": "pocas",
+     "ini": 8.2,
+     "fin": 8.6,
+     "p": 0.998
+    },
+    {
+     "w": "escritas",
+     "ini": 8.6,
+     "fin": 9.12,
+     "p": 0.994
+    },
+    {
+     "w": "con",
+     "ini": 9.12,
+     "fin": 9.28,
+     "p": 0.993
+    },
+    {
+     "w": "letras",
+     "ini": 9.28,
+     "fin": 9.62,
+     "p": 0.995
+    },
+    {
+     "w": "como",
+     "ini": 9.62,
+     "fin": 9.8,
+     "p": 0.995
+    },
+    {
+     "w": "las",
+     "ini": 9.8,
+     "fin": 9.98,
+     "p": 0.986
+    },
+    {
+     "w": "nuestras,",
+     "ini": 9.98,
+     "fin": 10.32,
+     "p": 0.984
+    },
+    {
+     "w": "esas",
+     "ini": 11.06,
+     "fin": 11.3,
+     "p": 0.977
+    },
+    {
+     "w": "sí",
+     "ini": 11.3,
+     "fin": 11.54,
+     "p": 0.75
+    },
+    {
+     "w": "se",
+     "ini": 11.54,
+     "fin": 11.7,
+     "p": 0.998
+    },
+    {
+     "w": "leen,",
+     "ini": 11.7,
+     "fin": 12.02,
+     "p": 0.985
+    },
+    {
+     "w": "y",
+     "ini": 12.56,
+     "fin": 12.78,
+     "p": 0.991
+    },
+    {
+     "w": "son",
+     "ini": 12.78,
+     "fin": 12.92,
+     "p": 0.992
+    },
+    {
+     "w": "las",
+     "ini": 12.92,
+     "fin": 13.08,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 13.08,
+     "fin": 13.22,
+     "p": 0.997
+    },
+    {
+     "w": "más",
+     "ini": 13.22,
+     "fin": 13.4,
+     "p": 0.989
+    },
+    {
+     "w": "inquietan.",
+     "ini": 13.4,
+     "fin": 13.94,
+     "p": 0.99
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01a",
+     "texto": "El manuscrito Voynich tiene unas treinta y cinco mil palabras. No se ha conseguido leer ni una.",
+     "ini": 0.0,
+     "fin": 6.14
+    },
+    {
+     "id": "V01b",
+     "texto": "Pero en los bordes hay unas pocas escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan.",
+     "ini": 6.84,
+     "fin": 13.94
+    }
+   ],
+   "final_db": -47.2,
+   "pico_db": -12.2
+  },
+  {
+   "id": "z08_3",
+   "texto": "En 2018, medio mundo publicó que una inteligencia artificial había encontrado hebreo, con las letras cambiadas de orden. En su estudio, los propios autores avisaban: ninguna de sus lecturas parecía correcta.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 96,
+     "expr_st": 2.7,
+     "dur_s": 13.92,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "En 2018, Medio Mundo publicó que una inteligencia artificial había encontrado  hebreo con las letras cambiadas de orden. En su estudio, los propios autores avisaban  ninguna de sus lecturas parecía correcta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.935,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 107,
+     "expr_st": 3.83,
+     "dur_s": 13.84,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.999,
+     "transcripcion": "En 2018, MedioMundo publicó que una inteligencia artificial había encontrado hebreo con las  letras cambiadas de orden. En su estudio, los propios autores avisaban. Ninguna de sus  lecturas parecía correcta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.935,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 2.69,
+     "dur_s": 13.92,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "En 2018, MedioMundo publicó que una inteligencia artificial había encontrado  hebreo, con las letras cambiadas de orden. En su estudio, los propios autores  avisaban, ninguna de sus lecturas parecía correcta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.935,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 101,
+     "expr_st": 2.77,
+     "dur_s": 13.36,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "En 2018, Mediomundo publicó que una inteligencia artificial había encontrado hebreo, con las  letras cambiadas de orden. En su estudio los propios autores avisaban, ninguna de sus lecturas  parecía correcta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.935,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 102,
+     "expr_st": 2.64,
+     "dur_s": 14.96,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "En 2018, MedioMundo publicó que una inteligencia artificial había encontrado  hebreo con las letras cambiadas de orden. En su estudio, los propios autores avisaban  ninguna de sus lecturas parecía correcta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.935,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 2.67,
+     "dur_s": 14.48,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.826,
+     "transcripcion": "En 2018, MedioMundo publicó que una inteligencia artificial había encontrado hebreo con las  letras cambiadas de orden. En su estudio, los propios autores avisaban. Ninguna de sus  lecturas parecía correcta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.5,
+     "p": 0.938
+    },
+    {
+     "w": "2018,",
+     "ini": 0.5,
+     "fin": 1.24,
+     "p": 0.993
+    },
+    {
+     "w": "MedioMundo",
+     "ini": 1.76,
+     "fin": 2.32,
+     "p": 0.766
+    },
+    {
+     "w": "publicó",
+     "ini": 2.32,
+     "fin": 2.8,
+     "p": 0.983
+    },
+    {
+     "w": "que",
+     "ini": 2.8,
+     "fin": 2.92,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 2.92,
+     "fin": 3.08,
+     "p": 0.976
+    },
+    {
+     "w": "inteligencia",
+     "ini": 3.08,
+     "fin": 3.72,
+     "p": 0.982
+    },
+    {
+     "w": "artificial",
+     "ini": 3.72,
+     "fin": 4.16,
+     "p": 0.995
+    },
+    {
+     "w": "había",
+     "ini": 4.16,
+     "fin": 4.48,
+     "p": 0.979
+    },
+    {
+     "w": "encontrado",
+     "ini": 4.48,
+     "fin": 4.96,
+     "p": 0.997
+    },
+    {
+     "w": "hebreo",
+     "ini": 4.96,
+     "fin": 5.42,
+     "p": 0.79
+    },
+    {
+     "w": "con",
+     "ini": 5.42,
+     "fin": 5.98,
+     "p": 0.68
+    },
+    {
+     "w": "las",
+     "ini": 5.98,
+     "fin": 6.16,
+     "p": 0.984
+    },
+    {
+     "w": "letras",
+     "ini": 6.16,
+     "fin": 6.48,
+     "p": 0.989
+    },
+    {
+     "w": "cambiadas",
+     "ini": 6.48,
+     "fin": 6.96,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 6.96,
+     "fin": 7.12,
+     "p": 0.999
+    },
+    {
+     "w": "orden.",
+     "ini": 7.12,
+     "fin": 7.38,
+     "p": 0.997
+    },
+    {
+     "w": "En",
+     "ini": 8.16,
+     "fin": 8.34,
+     "p": 0.994
+    },
+    {
+     "w": "su",
+     "ini": 8.34,
+     "fin": 8.48,
+     "p": 0.999
+    },
+    {
+     "w": "estudio,",
+     "ini": 8.48,
+     "fin": 8.84,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 9.34,
+     "fin": 9.44,
+     "p": 0.996
+    },
+    {
+     "w": "propios",
+     "ini": 9.44,
+     "fin": 9.82,
+     "p": 0.998
+    },
+    {
+     "w": "autores",
+     "ini": 9.82,
+     "fin": 10.2,
+     "p": 0.996
+    },
+    {
+     "w": "avisaban.",
+     "ini": 10.2,
+     "fin": 10.74,
+     "p": 0.959
+    },
+    {
+     "w": "Ninguna",
+     "ini": 11.36,
+     "fin": 11.8,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 11.8,
+     "fin": 11.92,
+     "p": 0.999
+    },
+    {
+     "w": "sus",
+     "ini": 11.92,
+     "fin": 12.06,
+     "p": 0.999
+    },
+    {
+     "w": "lecturas",
+     "ini": 12.06,
+     "fin": 12.5,
+     "p": 0.983
+    },
+    {
+     "w": "parecía",
+     "ini": 12.5,
+     "fin": 12.96,
+     "p": 0.998
+    },
+    {
+     "w": "correcta.",
+     "ini": 12.96,
+     "fin": 13.5,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V08e",
+     "texto": "En 2018, medio mundo publicó que una inteligencia artificial había encontrado hebreo, con las letras cambiadas de orden. En su estudio, los propios autores avisaban: ninguna de sus lecturas parecía correcta.",
+     "ini": 0.0,
+     "fin": 13.5
+    }
+   ],
+   "final_db": -63.6,
+   "pico_db": -11.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 28.32,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.93,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 3.515,
+ "media_f0_hz": 105.0
+}

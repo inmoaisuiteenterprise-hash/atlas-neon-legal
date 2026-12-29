@@ -1,0 +1,598 @@
+{
+ "guion": "voyn6_07.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "z02_3",
+   "texto": "Y de pronto, algo que sí reconoces. Un castillo. Un toro. Dos peces. Un cazador con una ballesta. El libro te deja creer que lo entiendes.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.83,
+     "dur_s": 11.44,
+     "vocales_s": 3.85,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 3.56,
+     "dur_s": 12.16,
+     "vocales_s": 3.62,
+     "atasco": false,
+     "total": 3.024,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta.  El libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 3.0,
+     "dur_s": 11.12,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.85,
+     "dur_s": 10.4,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 3.13,
+     "dur_s": 11.6,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Y de pronto, algo que si reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.47,
+     "dur_s": 9.92,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.38,
+     "p": 0.536
+    },
+    {
+     "w": "de",
+     "ini": 0.38,
+     "fin": 0.48,
+     "p": 0.909
+    },
+    {
+     "w": "pronto,",
+     "ini": 0.48,
+     "fin": 0.78,
+     "p": 0.996
+    },
+    {
+     "w": "algo",
+     "ini": 1.4,
+     "fin": 1.66,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 1.66,
+     "fin": 1.84,
+     "p": 0.998
+    },
+    {
+     "w": "sí",
+     "ini": 1.84,
+     "fin": 2.0,
+     "p": 0.692
+    },
+    {
+     "w": "reconoces,",
+     "ini": 2.0,
+     "fin": 2.68,
+     "p": 0.987
+    },
+    {
+     "w": "un",
+     "ini": 3.38,
+     "fin": 3.52,
+     "p": 0.874
+    },
+    {
+     "w": "castillo,",
+     "ini": 3.52,
+     "fin": 4.06,
+     "p": 0.964
+    },
+    {
+     "w": "un",
+     "ini": 4.76,
+     "fin": 4.94,
+     "p": 0.991
+    },
+    {
+     "w": "toro,",
+     "ini": 4.94,
+     "fin": 5.32,
+     "p": 0.982
+    },
+    {
+     "w": "dos",
+     "ini": 6.12,
+     "fin": 6.34,
+     "p": 0.942
+    },
+    {
+     "w": "peces,",
+     "ini": 6.34,
+     "fin": 6.78,
+     "p": 0.979
+    },
+    {
+     "w": "un",
+     "ini": 7.76,
+     "fin": 7.94,
+     "p": 0.991
+    },
+    {
+     "w": "cazador",
+     "ini": 7.94,
+     "fin": 8.38,
+     "p": 0.968
+    },
+    {
+     "w": "con",
+     "ini": 8.38,
+     "fin": 8.6,
+     "p": 0.993
+    },
+    {
+     "w": "una",
+     "ini": 8.6,
+     "fin": 8.76,
+     "p": 0.998
+    },
+    {
+     "w": "ballesta.",
+     "ini": 8.76,
+     "fin": 9.22,
+     "p": 0.805
+    },
+    {
+     "w": "El",
+     "ini": 10.16,
+     "fin": 10.26,
+     "p": 0.954
+    },
+    {
+     "w": "libro",
+     "ini": 10.26,
+     "fin": 10.44,
+     "p": 0.995
+    },
+    {
+     "w": "te",
+     "ini": 10.44,
+     "fin": 10.66,
+     "p": 0.998
+    },
+    {
+     "w": "deja",
+     "ini": 10.66,
+     "fin": 10.88,
+     "p": 0.99
+    },
+    {
+     "w": "creer",
+     "ini": 10.88,
+     "fin": 11.22,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 11.22,
+     "fin": 11.3,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 11.3,
+     "fin": 11.42,
+     "p": 0.998
+    },
+    {
+     "w": "entiendes.",
+     "ini": 11.42,
+     "fin": 11.94,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02d",
+     "texto": "Y de pronto, algo que sí reconoces. Un castillo. Un toro. Dos peces. Un cazador con una ballesta. El libro te deja creer que lo entiendes.",
+     "ini": 0.0,
+     "fin": 11.94
+    }
+   ],
+   "final_db": -75.2,
+   "pico_db": -11.1
+  },
+  {
+   "id": "z09_4",
+   "texto": "Davis y otro investigador creen que alguien lo cosió mal, quizá en el mismo siglo en que se escribió. No todos los especialistas lo aceptan. Pero si tienen razón, quien lo cosió ya no sabía leerlo.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.944,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.977,
+     "f0_hz": 101,
+     "expr_st": 3.01,
+     "dur_s": 11.84,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.885,
+     "transcripcion": "Davis y otro investigador creen que alguien lo coció mal, quizá en el mismo  siglo en que se escribió. No todos los especialistas lo aceptan, pero si tienen  razón, quien lo coció ya no sabía leerlo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.944,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.955,
+     "f0_hz": 100,
+     "expr_st": 2.8,
+     "dur_s": 12.16,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "Davis y otro investigador creen que alguien lo coció mal, quizá en el mismo  siglo en que se escribió, no todos los especialistas lo aceptan, pero si tienen  razón, quien lo coció ya no sabía leerlo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.944,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 95,
+     "expr_st": 2.76,
+     "dur_s": 12.88,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "Davis y otro investigador creen que alguien lo coció mal, quizá en el mismo  siglo en que se escribió. No todos los especialistas lo aceptan, pero si tienen  razón, quien lo coció ya no sabía leerlo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.944,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.95,
+     "dur_s": 12.16,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Davis y otro investigador creen que alguien lo coció mal, quizá en el mismo siglo en  que se escribió. No todos los especialistas lo aceptan, pero si tienen razón, quien lo  coció ya no sabía leerlo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.944,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.73,
+     "dur_s": 12.32,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "Davis y otro investigador creen que alguien lo coció mal, quizá en el mismo siglo en que se escribió.  No todos los especialistas lo aceptan, pero si tienen razón, quien lo coció ya no sabía leerlo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.944,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.977,
+     "f0_hz": 102,
+     "expr_st": 2.92,
+     "dur_s": 12.72,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Davis y otro investigador creen que alguien lo coció mal, quizá en el mismo  siglo en que se escribió. No todos los especialistas lo aceptan, pero si tienen  razón, quien lo coció ya no sabía leerlo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Davis",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.499
+    },
+    {
+     "w": "y",
+     "ini": 0.6,
+     "fin": 0.84,
+     "p": 0.988
+    },
+    {
+     "w": "otro",
+     "ini": 0.84,
+     "fin": 1.0,
+     "p": 0.996
+    },
+    {
+     "w": "investigador",
+     "ini": 1.0,
+     "fin": 1.64,
+     "p": 0.995
+    },
+    {
+     "w": "creen",
+     "ini": 1.64,
+     "fin": 2.0,
+     "p": 0.978
+    },
+    {
+     "w": "que",
+     "ini": 2.0,
+     "fin": 2.12,
+     "p": 0.996
+    },
+    {
+     "w": "alguien",
+     "ini": 2.12,
+     "fin": 2.4,
+     "p": 0.993
+    },
+    {
+     "w": "lo",
+     "ini": 2.4,
+     "fin": 2.58,
+     "p": 0.986
+    },
+    {
+     "w": "coció",
+     "ini": 2.58,
+     "fin": 2.8,
+     "p": 0.924
+    },
+    {
+     "w": "mal,",
+     "ini": 2.8,
+     "fin": 3.06,
+     "p": 0.997
+    },
+    {
+     "w": "quizá",
+     "ini": 3.7,
+     "fin": 4.06,
+     "p": 0.974
+    },
+    {
+     "w": "en",
+     "ini": 4.06,
+     "fin": 4.16,
+     "p": 0.986
+    },
+    {
+     "w": "el",
+     "ini": 4.16,
+     "fin": 4.28,
+     "p": 0.998
+    },
+    {
+     "w": "mismo",
+     "ini": 4.28,
+     "fin": 4.52,
+     "p": 0.997
+    },
+    {
+     "w": "siglo",
+     "ini": 4.52,
+     "fin": 4.88,
+     "p": 0.974
+    },
+    {
+     "w": "en",
+     "ini": 4.88,
+     "fin": 5.02,
+     "p": 0.981
+    },
+    {
+     "w": "que",
+     "ini": 5.02,
+     "fin": 5.1,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 5.1,
+     "fin": 5.2,
+     "p": 0.996
+    },
+    {
+     "w": "escribió.",
+     "ini": 5.2,
+     "fin": 5.72,
+     "p": 0.978
+    },
+    {
+     "w": "No",
+     "ini": 6.2,
+     "fin": 6.46,
+     "p": 0.956
+    },
+    {
+     "w": "todos",
+     "ini": 6.46,
+     "fin": 6.78,
+     "p": 0.996
+    },
+    {
+     "w": "los",
+     "ini": 6.78,
+     "fin": 6.96,
+     "p": 0.998
+    },
+    {
+     "w": "especialistas",
+     "ini": 6.96,
+     "fin": 7.62,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 7.62,
+     "fin": 7.78,
+     "p": 0.996
+    },
+    {
+     "w": "aceptan,",
+     "ini": 7.78,
+     "fin": 8.22,
+     "p": 0.998
+    },
+    {
+     "w": "pero",
+     "ini": 8.62,
+     "fin": 8.86,
+     "p": 0.995
+    },
+    {
+     "w": "si",
+     "ini": 8.86,
+     "fin": 9.02,
+     "p": 0.947
+    },
+    {
+     "w": "tienen",
+     "ini": 9.02,
+     "fin": 9.22,
+     "p": 0.996
+    },
+    {
+     "w": "razón,",
+     "ini": 9.22,
+     "fin": 9.58,
+     "p": 0.998
+    },
+    {
+     "w": "quien",
+     "ini": 10.04,
+     "fin": 10.22,
+     "p": 0.919
+    },
+    {
+     "w": "lo",
+     "ini": 10.22,
+     "fin": 10.38,
+     "p": 0.995
+    },
+    {
+     "w": "coció",
+     "ini": 10.38,
+     "fin": 10.7,
+     "p": 0.979
+    },
+    {
+     "w": "ya",
+     "ini": 10.7,
+     "fin": 10.92,
+     "p": 0.904
+    },
+    {
+     "w": "no",
+     "ini": 10.92,
+     "fin": 11.06,
+     "p": 0.982
+    },
+    {
+     "w": "sabía",
+     "ini": 11.06,
+     "fin": 11.38,
+     "p": 0.985
+    },
+    {
+     "w": "leerlo.",
+     "ini": 11.38,
+     "fin": 11.82,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "V09e",
+     "texto": "Davis y otro investigador creen que alguien lo cosió mal, quizá en el mismo siglo en que se escribió. No todos los especialistas lo aceptan. Pero si tienen razón, quien lo cosió ya no sabía leerlo.",
+     "ini": 0.0,
+     "fin": 11.82
+    }
+   ],
+   "final_db": -30.7,
+   "pico_db": -11.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.0,
+  "ganancia_global_db": 0.8,
+  "duracion_s": 25.02,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.972,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.285,
+ "media_f0_hz": 99.5
+}
