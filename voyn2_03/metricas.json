@@ -1,0 +1,291 @@
+{
+ "guion": "voyn2_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "w01_4",
+   "texto": "Y sigue aquí. Cuatro páginas después. Es como si alguien hubiera cosido el libro en mal orden. Como si, ya entonces, no quedara nadie capaz de leerlo.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 3.09,
+     "dur_s": 11.44,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "Y sigue aquí. Cuatro páginas después. Es como si alguien hubiera cosido el libro en  mal orden. Como si, ya entonces, no quedara nadie capaz de leerlo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.963,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.39,
+     "dur_s": 11.12,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "Y sigue aquí. Cuatro páginas después, es como si alguien hubiera cocido el libro en  mal orden. Como si, ya entonces, no quedara nadie capaz de leerlo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.963,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 104,
+     "expr_st": 2.31,
+     "dur_s": 10.16,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "Y sigue aquí. Cuatro páginas después. Es como si alguien hubiera cocido el libro en  mal orden. Como si ya entonces, no quedara nadie capaz de leerlo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.9,
+     "dur_s": 10.96,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Y sigue aquí, cuatro páginas después. Es como si alguien hubiera cosido el libro en  mal orden. Como si, ya entonces, no quedara nadie capaz de leerlo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 104,
+     "expr_st": 3.0,
+     "dur_s": 9.84,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "Y sigue aquí, cuatro páginas después, es como si alguien hubiera cosido el libro en  mal orden, como si ya entonces no quedara nadie capaz de leerlo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.0,
+     "dur_s": 10.64,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "Y sigue aquí. Cuatro páginas después. Es como si alguien hubiera cocido el libro en  mal orden. Como si ya entonces, no quedara nadie capaz de leerlo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.477
+    },
+    {
+     "w": "sigue",
+     "ini": 0.52,
+     "fin": 0.78,
+     "p": 0.995
+    },
+    {
+     "w": "aquí.",
+     "ini": 0.78,
+     "fin": 1.04,
+     "p": 0.996
+    },
+    {
+     "w": "Cuatro",
+     "ini": 2.26,
+     "fin": 2.62,
+     "p": 0.96
+    },
+    {
+     "w": "páginas",
+     "ini": 2.62,
+     "fin": 3.08,
+     "p": 0.998
+    },
+    {
+     "w": "después,",
+     "ini": 3.08,
+     "fin": 3.36,
+     "p": 0.999
+    },
+    {
+     "w": "es",
+     "ini": 4.04,
+     "fin": 4.28,
+     "p": 0.972
+    },
+    {
+     "w": "como",
+     "ini": 4.28,
+     "fin": 4.46,
+     "p": 0.996
+    },
+    {
+     "w": "si",
+     "ini": 4.46,
+     "fin": 4.64,
+     "p": 0.997
+    },
+    {
+     "w": "alguien",
+     "ini": 4.64,
+     "fin": 4.9,
+     "p": 0.998
+    },
+    {
+     "w": "hubiera",
+     "ini": 4.9,
+     "fin": 5.26,
+     "p": 0.993
+    },
+    {
+     "w": "cocido",
+     "ini": 5.26,
+     "fin": 5.64,
+     "p": 0.822
+    },
+    {
+     "w": "el",
+     "ini": 5.64,
+     "fin": 5.84,
+     "p": 0.996
+    },
+    {
+     "w": "libro",
+     "ini": 5.84,
+     "fin": 6.02,
+     "p": 0.994
+    },
+    {
+     "w": "en",
+     "ini": 6.02,
+     "fin": 6.16,
+     "p": 0.984
+    },
+    {
+     "w": "mal",
+     "ini": 6.16,
+     "fin": 6.36,
+     "p": 0.957
+    },
+    {
+     "w": "orden.",
+     "ini": 6.36,
+     "fin": 6.66,
+     "p": 0.987
+    },
+    {
+     "w": "Como",
+     "ini": 7.4,
+     "fin": 7.96,
+     "p": 0.972
+    },
+    {
+     "w": "si,",
+     "ini": 7.96,
+     "fin": 8.18,
+     "p": 0.995
+    },
+    {
+     "w": "ya",
+     "ini": 8.44,
+     "fin": 8.56,
+     "p": 0.997
+    },
+    {
+     "w": "entonces,",
+     "ini": 8.56,
+     "fin": 8.94,
+     "p": 0.992
+    },
+    {
+     "w": "no",
+     "ini": 9.46,
+     "fin": 9.6,
+     "p": 0.998
+    },
+    {
+     "w": "quedara",
+     "ini": 9.6,
+     "fin": 9.94,
+     "p": 0.913
+    },
+    {
+     "w": "nadie",
+     "ini": 9.94,
+     "fin": 10.22,
+     "p": 0.982
+    },
+    {
+     "w": "capaz",
+     "ini": 10.22,
+     "fin": 10.5,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 10.5,
+     "fin": 10.72,
+     "p": 0.999
+    },
+    {
+     "w": "leerlo.",
+     "ini": 10.72,
+     "fin": 11.1,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01h",
+     "texto": "Y sigue aquí. Cuatro páginas después.",
+     "ini": 0.0,
+     "fin": 3.36
+    },
+    {
+     "id": "V01i",
+     "texto": "Es como si alguien hubiera cosido el libro en mal orden. Como si, ya entonces, no quedara nadie capaz de leerlo.",
+     "ini": 4.04,
+     "fin": 11.1
+    }
+   ],
+   "final_db": -27.0,
+   "pico_db": -11.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 11.48,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.963,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 3.39,
+ "media_f0_hz": 99.0
+}

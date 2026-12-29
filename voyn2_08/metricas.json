@@ -1,0 +1,267 @@
+{
+ "guion": "voyn2_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "w02_5",
+   "texto": "Y alrededor de todo eso, unas treinta y cinco mil palabras. No parecen garabatos. El trazo corre seguido, como el de quien sabe lo que escribe.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 100,
+     "expr_st": 2.25,
+     "dur_s": 9.44,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.713,
+     "transcripcion": "Y alrededor de todo eso, unas 35 mil palabras, no parecen garabatos, el trazo corre seguido, como el de quien sabe lo que escribe."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.61,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.767,
+     "transcripcion": "Y alrededor de todo eso, unas 35 mil palabras, no parecen garabatos, el trazo corre seguido,  como el de quien sabe lo que escribe."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.885,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.81,
+     "dur_s": 10.24,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.795,
+     "transcripcion": "Y alrededor de todo eso, unas 35 mil palabras, no parecen garabatos, el trazo corre seguido,  como el de quien sabe lo que escribe."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.846,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.87,
+     "dur_s": 10.24,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.766,
+     "transcripcion": "Y alrededor de todo eso, unas 35.000 palabras, no parecen garabatos.  El trazo corre seguido, como el de quien sabe lo que escribe."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.846,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 2.33,
+     "dur_s": 9.28,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.685,
+     "transcripcion": "Y alrededor de todo eso, unas 35.000 palabras, no parecen garabatos, el trazo corre seguido,  como el de quien sabe lo que escribe."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.885,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.38,
+     "dur_s": 9.44,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.732,
+     "transcripcion": "Y alrededor de todo eso, unas 35 mil palabras, no parecen garabatos.  El trazo corre seguido, como el de quien sabe lo que escribe."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.711
+    },
+    {
+     "w": "alrededor",
+     "ini": 0.9,
+     "fin": 1.26,
+     "p": 0.973
+    },
+    {
+     "w": "de",
+     "ini": 1.26,
+     "fin": 1.58,
+     "p": 0.997
+    },
+    {
+     "w": "todo",
+     "ini": 1.58,
+     "fin": 1.78,
+     "p": 0.997
+    },
+    {
+     "w": "eso,",
+     "ini": 1.78,
+     "fin": 2.14,
+     "p": 0.992
+    },
+    {
+     "w": "unas",
+     "ini": 2.62,
+     "fin": 2.78,
+     "p": 0.962
+    },
+    {
+     "w": "35",
+     "ini": 2.78,
+     "fin": 3.16,
+     "p": 0.97
+    },
+    {
+     "w": "mil",
+     "ini": 3.16,
+     "fin": 3.7,
+     "p": 0.488
+    },
+    {
+     "w": "palabras,",
+     "ini": 3.7,
+     "fin": 4.12,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 4.76,
+     "fin": 5.0,
+     "p": 0.963
+    },
+    {
+     "w": "parecen",
+     "ini": 5.0,
+     "fin": 5.38,
+     "p": 0.969
+    },
+    {
+     "w": "garabatos,",
+     "ini": 5.38,
+     "fin": 5.94,
+     "p": 0.944
+    },
+    {
+     "w": "el",
+     "ini": 6.52,
+     "fin": 6.68,
+     "p": 0.965
+    },
+    {
+     "w": "trazo",
+     "ini": 6.68,
+     "fin": 7.02,
+     "p": 0.971
+    },
+    {
+     "w": "corre",
+     "ini": 7.02,
+     "fin": 7.34,
+     "p": 0.984
+    },
+    {
+     "w": "seguido,",
+     "ini": 7.34,
+     "fin": 7.9,
+     "p": 0.997
+    },
+    {
+     "w": "como",
+     "ini": 8.4,
+     "fin": 8.62,
+     "p": 0.99
+    },
+    {
+     "w": "el",
+     "ini": 8.62,
+     "fin": 8.74,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 8.74,
+     "fin": 8.84,
+     "p": 0.995
+    },
+    {
+     "w": "quien",
+     "ini": 8.84,
+     "fin": 9.0,
+     "p": 0.714
+    },
+    {
+     "w": "sabe",
+     "ini": 9.0,
+     "fin": 9.3,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 9.3,
+     "fin": 9.44,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 9.44,
+     "fin": 9.56,
+     "p": 0.996
+    },
+    {
+     "w": "escribe.",
+     "ini": 9.56,
+     "fin": 9.92,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02g",
+     "texto": "Y alrededor de todo eso, unas treinta y cinco mil palabras. No parecen garabatos. El trazo corre seguido, como el de quien sabe lo que escribe.",
+     "ini": 0.0,
+     "fin": 9.92
+    }
+   ],
+   "final_db": -69.9,
+   "pico_db": -11.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 10.02,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.885,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 2.81,
+ "media_f0_hz": 101.0
+}

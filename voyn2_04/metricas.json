@@ -1,0 +1,351 @@
+{
+ "guion": "voyn2_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "w02_1",
+   "texto": "Hoy lo llaman manuscrito Voynich. Por fuera no impresiona. Se sostiene con una mano. Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 100,
+     "expr_st": 3.4,
+     "dur_s": 14.08,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "Hoy lo llaman manuscrito Voynich, por fuera no impresiona, se sostiene con una mano.  Dentro hay una página con una cicatriz, la piel se rajó, alguien la coció y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 103,
+     "expr_st": 3.33,
+     "dur_s": 14.0,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.961,
+     "transcripcion": "Hoy lo llaman manuscrito Voynich, por fuera no impresiona, se sostiene con una mano, dentro  hay una página con una cicatriz, la piel se rajó, alguien la coció y el dibujo sigue  al lado como si nada."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 3.12,
+     "dur_s": 14.48,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "Hoy lo llaman manuscrito Voynich. Por fuera no impresiona. Se sostiene con una mano.  Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 3.15,
+     "dur_s": 15.04,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.935,
+     "transcripcion": "Hoy lo llaman manuscrito Voynich. Por fuera no impresiona. Se sostiene con una mano.  Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció, y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 3.05,
+     "dur_s": 13.92,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Hoy lo llaman manuscrito Voynich. Por fuera no impresiona. Se sostiene con una mano.  Dentro hay una página con una cicatriz, la piel se rajó, alguien la coció y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 3.8,
+     "dur_s": 14.24,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 3.032,
+     "transcripcion": "Hoy lo llaman manuscrito Voynich, por fuera no impresiona. Se sostiene con una mano, dentro  hay una página con una cicatriz. La piel se rajó, alguien la coció y el dibujo sigue  al lado como si nada."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hoy",
+     "ini": 0.0,
+     "fin": 0.98,
+     "p": 0.924
+    },
+    {
+     "w": "lo",
+     "ini": 0.98,
+     "fin": 1.14,
+     "p": 0.992
+    },
+    {
+     "w": "llaman",
+     "ini": 1.14,
+     "fin": 1.4,
+     "p": 0.995
+    },
+    {
+     "w": "manuscrito",
+     "ini": 1.4,
+     "fin": 2.0,
+     "p": 0.907
+    },
+    {
+     "w": "Voynich,",
+     "ini": 2.0,
+     "fin": 2.54,
+     "p": 0.878
+    },
+    {
+     "w": "por",
+     "ini": 2.9,
+     "fin": 3.18,
+     "p": 0.986
+    },
+    {
+     "w": "fuera",
+     "ini": 3.18,
+     "fin": 3.42,
+     "p": 0.989
+    },
+    {
+     "w": "no",
+     "ini": 3.42,
+     "fin": 3.56,
+     "p": 0.963
+    },
+    {
+     "w": "impresiona.",
+     "ini": 3.56,
+     "fin": 4.12,
+     "p": 0.991
+    },
+    {
+     "w": "Se",
+     "ini": 4.78,
+     "fin": 5.04,
+     "p": 0.979
+    },
+    {
+     "w": "sostiene",
+     "ini": 5.04,
+     "fin": 5.42,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 5.42,
+     "fin": 5.62,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 5.62,
+     "fin": 5.78,
+     "p": 0.998
+    },
+    {
+     "w": "mano,",
+     "ini": 5.78,
+     "fin": 6.06,
+     "p": 0.998
+    },
+    {
+     "w": "dentro",
+     "ini": 6.6,
+     "fin": 6.9,
+     "p": 0.985
+    },
+    {
+     "w": "hay",
+     "ini": 6.9,
+     "fin": 7.22,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 7.22,
+     "fin": 7.36,
+     "p": 0.998
+    },
+    {
+     "w": "página",
+     "ini": 7.36,
+     "fin": 7.68,
+     "p": 0.993
+    },
+    {
+     "w": "con",
+     "ini": 7.68,
+     "fin": 7.92,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 7.92,
+     "fin": 8.06,
+     "p": 0.861
+    },
+    {
+     "w": "cicatriz.",
+     "ini": 8.06,
+     "fin": 8.54,
+     "p": 0.987
+    },
+    {
+     "w": "La",
+     "ini": 9.34,
+     "fin": 9.54,
+     "p": 0.981
+    },
+    {
+     "w": "piel",
+     "ini": 9.54,
+     "fin": 9.74,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 9.74,
+     "fin": 9.92,
+     "p": 0.705
+    },
+    {
+     "w": "rajó,",
+     "ini": 9.92,
+     "fin": 10.28,
+     "p": 0.741
+    },
+    {
+     "w": "alguien",
+     "ini": 10.86,
+     "fin": 11.16,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 11.16,
+     "fin": 11.32,
+     "p": 0.995
+    },
+    {
+     "w": "coció",
+     "ini": 11.32,
+     "fin": 11.62,
+     "p": 0.906
+    },
+    {
+     "w": "y",
+     "ini": 11.62,
+     "fin": 12.26,
+     "p": 0.559
+    },
+    {
+     "w": "el",
+     "ini": 12.26,
+     "fin": 12.36,
+     "p": 0.998
+    },
+    {
+     "w": "dibujo",
+     "ini": 12.36,
+     "fin": 12.74,
+     "p": 0.998
+    },
+    {
+     "w": "sigue",
+     "ini": 12.74,
+     "fin": 12.96,
+     "p": 0.996
+    },
+    {
+     "w": "al",
+     "ini": 12.96,
+     "fin": 13.14,
+     "p": 0.988
+    },
+    {
+     "w": "lado",
+     "ini": 13.14,
+     "fin": 13.32,
+     "p": 0.992
+    },
+    {
+     "w": "como",
+     "ini": 13.32,
+     "fin": 13.56,
+     "p": 0.987
+    },
+    {
+     "w": "si",
+     "ini": 13.56,
+     "fin": 13.7,
+     "p": 0.832
+    },
+    {
+     "w": "nada.",
+     "ini": 13.7,
+     "fin": 13.92,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02a",
+     "texto": "Hoy lo llaman manuscrito Voynich. Por fuera no impresiona. Se sostiene con una mano.",
+     "ini": 0.0,
+     "fin": 6.06
+    },
+    {
+     "id": "V02b",
+     "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada.",
+     "ini": 6.6,
+     "fin": 13.92
+    }
+   ],
+   "final_db": -69.9,
+   "pico_db": -13.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.0,
+  "ganancia_global_db": 0.8,
+  "duracion_s": 14.03,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.973,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 3.8,
+ "media_f0_hz": 98.0
+}

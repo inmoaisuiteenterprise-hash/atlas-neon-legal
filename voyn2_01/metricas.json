@@ -1,0 +1,664 @@
+{
+ "guion": "voyn2_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "w01_2",
+   "texto": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio. Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.29,
+     "dur_s": 13.84,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.832,
+     "transcripcion": "El libro existe, está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.19,
+     "dur_s": 13.2,
+     "vocales_s": 5.45,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.976,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 3.2,
+     "dur_s": 14.16,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.948,
+     "transcripcion": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.94,
+     "dur_s": 13.92,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.63,
+     "dur_s": 14.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "El libro existe, está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 3.42,
+     "dur_s": 14.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 3.003,
+     "transcripcion": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.855
+    },
+    {
+     "w": "libro",
+     "ini": 0.94,
+     "fin": 1.12,
+     "p": 0.978
+    },
+    {
+     "w": "existe.",
+     "ini": 1.12,
+     "fin": 1.54,
+     "p": 0.996
+    },
+    {
+     "w": "Está",
+     "ini": 2.18,
+     "fin": 2.42,
+     "p": 0.977
+    },
+    {
+     "w": "escrito",
+     "ini": 2.42,
+     "fin": 2.74,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 2.74,
+     "fin": 2.92,
+     "p": 0.992
+    },
+    {
+     "w": "mano,",
+     "ini": 2.92,
+     "fin": 3.16,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 3.64,
+     "fin": 3.74,
+     "p": 0.98
+    },
+    {
+     "w": "principio",
+     "ini": 3.74,
+     "fin": 4.14,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 4.14,
+     "fin": 4.38,
+     "p": 0.989
+    },
+    {
+     "w": "fin,",
+     "ini": 4.38,
+     "fin": 4.6,
+     "p": 0.997
+    },
+    {
+     "w": "con",
+     "ini": 5.22,
+     "fin": 5.38,
+     "p": 0.991
+    },
+    {
+     "w": "unas",
+     "ini": 5.38,
+     "fin": 5.6,
+     "p": 0.994
+    },
+    {
+     "w": "letras",
+     "ini": 5.6,
+     "fin": 5.92,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 5.92,
+     "fin": 6.1,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 6.1,
+     "fin": 6.24,
+     "p": 0.998
+    },
+    {
+     "w": "se",
+     "ini": 6.24,
+     "fin": 6.38,
+     "p": 0.997
+    },
+    {
+     "w": "han",
+     "ini": 6.38,
+     "fin": 6.48,
+     "p": 0.998
+    },
+    {
+     "w": "encontrado",
+     "ini": 6.48,
+     "fin": 6.94,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 6.94,
+     "fin": 7.1,
+     "p": 0.999
+    },
+    {
+     "w": "ningún",
+     "ini": 7.1,
+     "fin": 7.36,
+     "p": 0.993
+    },
+    {
+     "w": "otro",
+     "ini": 7.36,
+     "fin": 7.6,
+     "p": 0.997
+    },
+    {
+     "w": "sitio.",
+     "ini": 7.6,
+     "fin": 7.94,
+     "p": 0.997
+    },
+    {
+     "w": "Lo",
+     "ini": 8.74,
+     "fin": 8.96,
+     "p": 0.99
+    },
+    {
+     "w": "intentó",
+     "ini": 8.96,
+     "fin": 9.36,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 9.36,
+     "fin": 9.46,
+     "p": 0.999
+    },
+    {
+     "w": "profesor",
+     "ini": 9.46,
+     "fin": 10.0,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 10.0,
+     "fin": 10.44,
+     "p": 0.812
+    },
+    {
+     "w": "pasó",
+     "ini": 10.44,
+     "fin": 10.7,
+     "p": 0.979
+    },
+    {
+     "w": "años",
+     "ini": 10.7,
+     "fin": 10.94,
+     "p": 0.988
+    },
+    {
+     "w": "leyendo",
+     "ini": 10.94,
+     "fin": 11.4,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 11.4,
+     "fin": 11.54,
+     "p": 0.999
+    },
+    {
+     "w": "mensaje",
+     "ini": 11.54,
+     "fin": 12.02,
+     "p": 1.0
+    },
+    {
+     "w": "en",
+     "ini": 12.02,
+     "fin": 12.38,
+     "p": 0.969
+    },
+    {
+     "w": "lo",
+     "ini": 12.38,
+     "fin": 12.48,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 12.48,
+     "fin": 12.58,
+     "p": 1.0
+    },
+    {
+     "w": "solo",
+     "ini": 12.58,
+     "fin": 12.78,
+     "p": 0.628
+    },
+    {
+     "w": "eran",
+     "ini": 12.78,
+     "fin": 13.02,
+     "p": 0.984
+    },
+    {
+     "w": "grietas",
+     "ini": 13.02,
+     "fin": 13.44,
+     "p": 0.925
+    },
+    {
+     "w": "de",
+     "ini": 13.44,
+     "fin": 13.56,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 13.56,
+     "fin": 13.66,
+     "p": 0.995
+    },
+    {
+     "w": "tinta.",
+     "ini": 13.66,
+     "fin": 13.98,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01d",
+     "texto": "El libro existe. Está escrito a mano, de principio a fin, con unas letras que no se han encontrado en ningún otro sitio.",
+     "ini": 0.0,
+     "fin": 7.94
+    },
+    {
+     "id": "V01e",
+     "texto": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.",
+     "ini": 8.74,
+     "fin": 13.98
+    }
+   ],
+   "final_db": -81.0,
+   "pico_db": -12.5
+  },
+  {
+   "id": "w05_6",
+   "texto": "Lo había intentado él también. Pero de eso, en su carta, no dice nada. Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.52,
+     "dur_s": 11.36,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Lo había intentado él también, pero de eso en su carta no dice nada y el libro desaparece.  Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 105,
+     "expr_st": 2.33,
+     "dur_s": 11.04,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Lo había intentado él también, pero de eso, en su carta no dice nada y el libro desaparece.  Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.23,
+     "dur_s": 10.4,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "Lo había intentado él también, pero de eso en su carta no dice nada y el libro  desaparece durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.59,
+     "dur_s": 12.32,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "Lo había intentado él también, pero de eso, en su carta no dice nada, y el libro desaparece.  Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.34,
+     "dur_s": 11.52,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "Lo había intentado él también, pero de eso, en su carta, no dice nada y el libro desaparece.  Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 103,
+     "expr_st": 2.78,
+     "dur_s": 10.32,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "lo había intentado él también, pero de eso en su carta no dice nada y el libro desaparece  durante más de dos siglos no conocemos ni una mención clara."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "lo",
+     "ini": 0.0,
+     "fin": 0.14,
+     "p": 0.542
+    },
+    {
+     "w": "había",
+     "ini": 0.14,
+     "fin": 0.32,
+     "p": 0.994
+    },
+    {
+     "w": "intentado",
+     "ini": 0.32,
+     "fin": 0.92,
+     "p": 0.998
+    },
+    {
+     "w": "él",
+     "ini": 0.92,
+     "fin": 1.04,
+     "p": 0.79
+    },
+    {
+     "w": "también,",
+     "ini": 1.04,
+     "fin": 1.34,
+     "p": 0.992
+    },
+    {
+     "w": "pero",
+     "ini": 2.14,
+     "fin": 2.52,
+     "p": 0.986
+    },
+    {
+     "w": "de",
+     "ini": 2.52,
+     "fin": 2.68,
+     "p": 0.979
+    },
+    {
+     "w": "eso",
+     "ini": 2.68,
+     "fin": 2.96,
+     "p": 0.993
+    },
+    {
+     "w": "en",
+     "ini": 2.96,
+     "fin": 3.34,
+     "p": 0.424
+    },
+    {
+     "w": "su",
+     "ini": 3.34,
+     "fin": 3.46,
+     "p": 0.997
+    },
+    {
+     "w": "carta",
+     "ini": 3.46,
+     "fin": 3.76,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 3.76,
+     "fin": 4.34,
+     "p": 0.955
+    },
+    {
+     "w": "dice",
+     "ini": 4.34,
+     "fin": 4.54,
+     "p": 0.99
+    },
+    {
+     "w": "nada",
+     "ini": 4.54,
+     "fin": 4.82,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 4.82,
+     "fin": 5.64,
+     "p": 0.508
+    },
+    {
+     "w": "el",
+     "ini": 5.64,
+     "fin": 5.78,
+     "p": 0.997
+    },
+    {
+     "w": "libro",
+     "ini": 5.78,
+     "fin": 5.96,
+     "p": 0.991
+    },
+    {
+     "w": "desaparece",
+     "ini": 5.96,
+     "fin": 6.74,
+     "p": 0.989
+    },
+    {
+     "w": "durante",
+     "ini": 7.2,
+     "fin": 7.48,
+     "p": 0.545
+    },
+    {
+     "w": "más",
+     "ini": 7.48,
+     "fin": 7.84,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 7.84,
+     "fin": 7.96,
+     "p": 0.999
+    },
+    {
+     "w": "dos",
+     "ini": 7.96,
+     "fin": 8.12,
+     "p": 0.975
+    },
+    {
+     "w": "siglos",
+     "ini": 8.12,
+     "fin": 8.46,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 8.46,
+     "fin": 8.64,
+     "p": 0.973
+    },
+    {
+     "w": "conocemos",
+     "ini": 8.64,
+     "fin": 9.1,
+     "p": 0.997
+    },
+    {
+     "w": "ni",
+     "ini": 9.1,
+     "fin": 9.38,
+     "p": 0.988
+    },
+    {
+     "w": "una",
+     "ini": 9.38,
+     "fin": 9.54,
+     "p": 0.998
+    },
+    {
+     "w": "mención",
+     "ini": 9.54,
+     "fin": 9.86,
+     "p": 0.989
+    },
+    {
+     "w": "clara.",
+     "ini": 9.86,
+     "fin": 10.18,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05l",
+     "texto": "Lo había intentado él también. Pero de eso, en su carta, no dice nada.",
+     "ini": 0.0,
+     "fin": 4.82
+    },
+    {
+     "id": "V05m",
+     "texto": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+     "ini": 4.82,
+     "fin": 10.18
+    }
+   ],
+   "final_db": -37.6,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.9,
+  "duracion_s": 25.3,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 3.1,
+ "media_f0_hz": 102.5
+}

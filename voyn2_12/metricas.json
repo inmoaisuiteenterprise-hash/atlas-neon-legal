@@ -1,0 +1,405 @@
+{
+ "guion": "voyn2_12.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "w05_3",
+   "texto": "El anciano era él. Marci había perdido casi toda la memoria, y seguía esperando. Murió tres meses después. No se ha encontrado ninguna respuesta. Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.978,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 97,
+     "expr_st": 2.98,
+     "dur_s": 18.8,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "El anciano era él. Marci había perdido casi toda la memoria y seguía esperando. Murió tres meses  después. No se ha encontrado ninguna respuesta. Kirchner tampoco lo confesó nunca en público.  Y hoy sabemos algo más. Sus famosas traducciones de los jeroglíficos también estaban equivocadas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.956,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.25,
+     "dur_s": 19.28,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "El anciano era él. Marcia había perdido casi toda la memoria y seguía esperando.  Murió tres meses después. No se ha encontrado ninguna respuesta. Kirchner tampoco lo confesó  nunca en público. Y hoy sabemos algo más. Sus famosas traducciones de los jeroglíficos también  estaban equivocadas."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.956,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.57,
+     "dur_s": 19.28,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.832,
+     "transcripcion": "El anciano era él. Marcia había perdido casi toda la memoria, y seguía esperando. Murió tres meses después. No se ha encontrado ninguna respuesta. Kirchner tampoco lo confesó nunca en público. Y hoy sabemos algo más. Sus famosas traducciones de los jeroglíficos también estaban equivocadas."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.956,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.63,
+     "dur_s": 19.04,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "El anciano era él. Marcia había perdido casi toda la memoria y seguía esperando.  Murió tres meses después. No se ha encontrado ninguna respuesta. Kirchner tampoco lo confesó  nunca en público. Y hoy sabemos algo más. Sus famosas traducciones de los jeroglíficos también  estaban equivocadas."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.978,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.72,
+     "dur_s": 18.48,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "El anciano era él. Marci había perdido casi toda la memoria y seguía esperando.  Murió tres meses después. No se ha encontrado ninguna respuesta.  Kirchner tampoco lo confesó nunca en público.  Y hoy sabemos algo más. Sus famosas traducciones de los jeroglíficos también estaban equivocadas."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 3.37,
+     "dur_s": 20.0,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "El anciano era él. Marci había perdido casi toda la memoria y seguía esperando.  Murió tres meses después. No se ha encontrado ninguna respuesta. Kirchner  tampoco lo confesó nunca en público. Y hoy sabemos algo más. Sus famosas  traducciones de los jeroglíficos también estaban equivocadas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.613
+    },
+    {
+     "w": "anciano",
+     "ini": 0.88,
+     "fin": 1.28,
+     "p": 0.997
+    },
+    {
+     "w": "era",
+     "ini": 1.28,
+     "fin": 1.48,
+     "p": 0.996
+    },
+    {
+     "w": "él.",
+     "ini": 1.48,
+     "fin": 1.72,
+     "p": 0.953
+    },
+    {
+     "w": "Marci",
+     "ini": 2.42,
+     "fin": 2.84,
+     "p": 0.703
+    },
+    {
+     "w": "había",
+     "ini": 2.84,
+     "fin": 3.02,
+     "p": 0.99
+    },
+    {
+     "w": "perdido",
+     "ini": 3.02,
+     "fin": 3.5,
+     "p": 0.999
+    },
+    {
+     "w": "casi",
+     "ini": 3.5,
+     "fin": 3.74,
+     "p": 0.993
+    },
+    {
+     "w": "toda",
+     "ini": 3.74,
+     "fin": 4.06,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 4.06,
+     "fin": 4.24,
+     "p": 0.999
+    },
+    {
+     "w": "memoria",
+     "ini": 4.24,
+     "fin": 4.66,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 4.66,
+     "fin": 5.1,
+     "p": 0.786
+    },
+    {
+     "w": "seguía",
+     "ini": 5.1,
+     "fin": 5.4,
+     "p": 0.995
+    },
+    {
+     "w": "esperando.",
+     "ini": 5.4,
+     "fin": 5.74,
+     "p": 0.991
+    },
+    {
+     "w": "Murió",
+     "ini": 6.82,
+     "fin": 7.18,
+     "p": 0.917
+    },
+    {
+     "w": "tres",
+     "ini": 7.18,
+     "fin": 7.44,
+     "p": 0.954
+    },
+    {
+     "w": "meses",
+     "ini": 7.44,
+     "fin": 7.7,
+     "p": 0.999
+    },
+    {
+     "w": "después.",
+     "ini": 7.7,
+     "fin": 8.06,
+     "p": 0.998
+    },
+    {
+     "w": "No",
+     "ini": 8.92,
+     "fin": 9.14,
+     "p": 0.973
+    },
+    {
+     "w": "se",
+     "ini": 9.14,
+     "fin": 9.3,
+     "p": 0.997
+    },
+    {
+     "w": "ha",
+     "ini": 9.3,
+     "fin": 9.4,
+     "p": 0.995
+    },
+    {
+     "w": "encontrado",
+     "ini": 9.4,
+     "fin": 9.9,
+     "p": 0.997
+    },
+    {
+     "w": "ninguna",
+     "ini": 9.9,
+     "fin": 10.22,
+     "p": 0.998
+    },
+    {
+     "w": "respuesta.",
+     "ini": 10.22,
+     "fin": 10.72,
+     "p": 0.998
+    },
+    {
+     "w": "Kirchner",
+     "ini": 11.7,
+     "fin": 12.14,
+     "p": 0.887
+    },
+    {
+     "w": "tampoco",
+     "ini": 12.14,
+     "fin": 12.44,
+     "p": 0.996
+    },
+    {
+     "w": "lo",
+     "ini": 12.44,
+     "fin": 12.68,
+     "p": 0.997
+    },
+    {
+     "w": "confesó",
+     "ini": 12.68,
+     "fin": 13.12,
+     "p": 0.982
+    },
+    {
+     "w": "nunca",
+     "ini": 13.12,
+     "fin": 13.36,
+     "p": 0.978
+    },
+    {
+     "w": "en",
+     "ini": 13.36,
+     "fin": 13.58,
+     "p": 0.997
+    },
+    {
+     "w": "público.",
+     "ini": 13.58,
+     "fin": 13.86,
+     "p": 0.99
+    },
+    {
+     "w": "Y",
+     "ini": 14.58,
+     "fin": 14.78,
+     "p": 0.974
+    },
+    {
+     "w": "hoy",
+     "ini": 14.78,
+     "fin": 14.88,
+     "p": 0.996
+    },
+    {
+     "w": "sabemos",
+     "ini": 14.88,
+     "fin": 15.22,
+     "p": 0.998
+    },
+    {
+     "w": "algo",
+     "ini": 15.22,
+     "fin": 15.5,
+     "p": 0.999
+    },
+    {
+     "w": "más.",
+     "ini": 15.5,
+     "fin": 15.72,
+     "p": 0.997
+    },
+    {
+     "w": "Sus",
+     "ini": 16.26,
+     "fin": 16.36,
+     "p": 0.967
+    },
+    {
+     "w": "famosas",
+     "ini": 16.36,
+     "fin": 16.76,
+     "p": 0.998
+    },
+    {
+     "w": "traducciones",
+     "ini": 16.76,
+     "fin": 17.28,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 17.28,
+     "fin": 17.46,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 17.46,
+     "fin": 17.56,
+     "p": 0.982
+    },
+    {
+     "w": "jeroglíficos",
+     "ini": 17.56,
+     "fin": 18.28,
+     "p": 0.901
+    },
+    {
+     "w": "también",
+     "ini": 18.28,
+     "fin": 18.7,
+     "p": 0.967
+    },
+    {
+     "w": "estaban",
+     "ini": 18.7,
+     "fin": 19.1,
+     "p": 0.996
+    },
+    {
+     "w": "equivocadas.",
+     "ini": 19.1,
+     "fin": 19.68,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05e",
+     "texto": "El anciano era él. Marci había perdido casi toda la memoria, y seguía esperando.",
+     "ini": 0.0,
+     "fin": 5.74
+    },
+    {
+     "id": "V05f",
+     "texto": "Murió tres meses después. No se ha encontrado ninguna respuesta.",
+     "ini": 6.82,
+     "fin": 10.72
+    },
+    {
+     "id": "V05g",
+     "texto": "Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas.",
+     "ini": 12.14,
+     "fin": 19.68
+    }
+   ],
+   "final_db": -72.0,
+   "pico_db": -11.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.8,
+  "ganancia_global_db": -1.5,
+  "duracion_s": 19.84,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.978,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.37,
+ "media_f0_hz": 101.0
+}
