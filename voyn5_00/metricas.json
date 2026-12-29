@@ -1,0 +1,351 @@
+{
+ "guion": "voyn5_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "y01_3",
+   "texto": "Esa frase también se ha cortado. Continúa, pero no en esta página. Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo. Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro?",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.875,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 2.77,
+     "dur_s": 16.24,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "Esa frase también se ha cortado, continúa, pero no en esta página.  Praga, 1667, un anciano está perdiendo la memoria.  Ya ha olvidado casi todo, pero sigue haciendo la misma pregunta.  ¿Han conseguido leer el libro?"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.875,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 3.07,
+     "dur_s": 16.24,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.823,
+     "transcripcion": "esa frase también se ha cortado, continúa, pero no en esta página, Praga 1667, un anciano  está perdiendo la memoria, ya ha olvidado casi todo, pero sigue haciendo la misma pregunta,  han conseguido leer el libro?"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.875,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 3.03,
+     "dur_s": 17.76,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "Esa frase también se ha cortado. Continúa, pero no en esta página.  Praga 1667. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo.  Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro?"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.875,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 104,
+     "expr_st": 3.37,
+     "dur_s": 16.16,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "Esa frase también se ha cortado, continúa, pero no en esta página.  Praga, 1667, un anciano está perdiendo la memoria, ya ha olvidado casi todo.  Pero sigue haciendo la misma pregunta, han conseguido leer el libro."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.875,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.89,
+     "dur_s": 17.76,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "Esa frase también se ha cortado, continúa, pero no en esta página, Praga 1667, un anciano  está perdiendo la memoria, ya ha olvidado casi todo, pero sigue haciendo la misma  pregunta.  ¿Han conseguido leer el libro?"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.875,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 102,
+     "expr_st": 3.27,
+     "dur_s": 16.4,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "Esa frase también se ha cortado. Continúa, pero no en esta página. Praga, 1667, un anciano  está perdiendo la memoria. Ya ha olvidado casi todo, pero sigue haciendo la misma pregunta.  ¿Han conseguido leer el libro?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Esa",
+     "ini": 0.0,
+     "fin": 0.24,
+     "p": 0.832
+    },
+    {
+     "w": "frase",
+     "ini": 0.24,
+     "fin": 0.44,
+     "p": 0.996
+    },
+    {
+     "w": "también",
+     "ini": 0.44,
+     "fin": 0.86,
+     "p": 0.991
+    },
+    {
+     "w": "se",
+     "ini": 0.86,
+     "fin": 1.04,
+     "p": 0.998
+    },
+    {
+     "w": "ha",
+     "ini": 1.04,
+     "fin": 1.12,
+     "p": 0.999
+    },
+    {
+     "w": "cortado,",
+     "ini": 1.12,
+     "fin": 1.6,
+     "p": 0.995
+    },
+    {
+     "w": "continúa,",
+     "ini": 2.04,
+     "fin": 2.64,
+     "p": 0.921
+    },
+    {
+     "w": "pero",
+     "ini": 3.04,
+     "fin": 3.18,
+     "p": 0.988
+    },
+    {
+     "w": "no",
+     "ini": 3.18,
+     "fin": 3.4,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 3.4,
+     "fin": 3.54,
+     "p": 0.996
+    },
+    {
+     "w": "esta",
+     "ini": 3.54,
+     "fin": 3.72,
+     "p": 0.978
+    },
+    {
+     "w": "página.",
+     "ini": 3.72,
+     "fin": 4.02,
+     "p": 0.987
+    },
+    {
+     "w": "Praga,",
+     "ini": 4.88,
+     "fin": 5.2,
+     "p": 0.787
+    },
+    {
+     "w": "1667,",
+     "ini": 5.62,
+     "fin": 6.94,
+     "p": 0.983
+    },
+    {
+     "w": "un",
+     "ini": 7.68,
+     "fin": 7.84,
+     "p": 0.957
+    },
+    {
+     "w": "anciano",
+     "ini": 7.84,
+     "fin": 8.18,
+     "p": 0.999
+    },
+    {
+     "w": "está",
+     "ini": 8.18,
+     "fin": 8.38,
+     "p": 0.987
+    },
+    {
+     "w": "perdiendo",
+     "ini": 8.38,
+     "fin": 8.78,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 8.78,
+     "fin": 8.9,
+     "p": 0.999
+    },
+    {
+     "w": "memoria,",
+     "ini": 8.9,
+     "fin": 9.32,
+     "p": 0.999
+    },
+    {
+     "w": "ya",
+     "ini": 10.04,
+     "fin": 10.18,
+     "p": 0.985
+    },
+    {
+     "w": "ha",
+     "ini": 10.18,
+     "fin": 10.26,
+     "p": 0.912
+    },
+    {
+     "w": "olvidado",
+     "ini": 10.26,
+     "fin": 10.66,
+     "p": 0.996
+    },
+    {
+     "w": "casi",
+     "ini": 10.66,
+     "fin": 10.84,
+     "p": 0.997
+    },
+    {
+     "w": "todo.",
+     "ini": 10.84,
+     "fin": 11.18,
+     "p": 0.997
+    },
+    {
+     "w": "Pero",
+     "ini": 12.34,
+     "fin": 12.58,
+     "p": 0.978
+    },
+    {
+     "w": "sigue",
+     "ini": 12.58,
+     "fin": 12.84,
+     "p": 0.994
+    },
+    {
+     "w": "haciendo",
+     "ini": 12.84,
+     "fin": 13.14,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 13.14,
+     "fin": 13.32,
+     "p": 0.998
+    },
+    {
+     "w": "misma",
+     "ini": 13.32,
+     "fin": 13.5,
+     "p": 0.997
+    },
+    {
+     "w": "pregunta,",
+     "ini": 13.5,
+     "fin": 13.96,
+     "p": 0.999
+    },
+    {
+     "w": "han",
+     "ini": 14.62,
+     "fin": 14.72,
+     "p": 0.969
+    },
+    {
+     "w": "conseguido",
+     "ini": 14.72,
+     "fin": 15.24,
+     "p": 0.998
+    },
+    {
+     "w": "leer",
+     "ini": 15.24,
+     "fin": 15.4,
+     "p": 0.986
+    },
+    {
+     "w": "el",
+     "ini": 15.4,
+     "fin": 15.62,
+     "p": 0.999
+    },
+    {
+     "w": "libro.",
+     "ini": 15.62,
+     "fin": 15.8,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01e",
+     "texto": "Esa frase también se ha cortado. Continúa, pero no en esta página.",
+     "ini": 0.0,
+     "fin": 4.02
+    },
+    {
+     "id": "V01f",
+     "texto": "Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo.",
+     "ini": 4.88,
+     "fin": 11.18
+    },
+    {
+     "id": "V01g",
+     "texto": "Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro?",
+     "ini": 12.34,
+     "fin": 15.8
+    }
+   ],
+   "final_db": -73.7,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 16.75,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.875,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.37,
+ "media_f0_hz": 104.0
+}
