@@ -1,0 +1,207 @@
+{
+ "guion": "voyn15_18.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n12_2",
+   "texto": "Es la que llevan siglos obedeciendo todos los que abren este libro. Espera.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 101,
+     "expr_st": 2.46,
+     "dur_s": 4.4,
+     "vocales_s": 5.68,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "Es la que llevan siglos obedeciendo todos los que abren este libro.  ¡Espera!"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.857,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 107,
+     "expr_st": 3.18,
+     "dur_s": 5.36,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.819,
+     "transcripcion": "Es la que lleva en siglos obedeciendo todos los que abren este libro. Espera."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 3.19,
+     "dur_s": 5.84,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "Es la que llevan siglos obedeciendo todos los que abren este libro.  ¡Espera!"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 101,
+     "expr_st": 3.42,
+     "dur_s": 4.64,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.997,
+     "transcripcion": "Es la que llevan siglos obedeciendo todos los que abren este libro.  ¡Espera!"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 97,
+     "expr_st": 2.36,
+     "dur_s": 4.8,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "Es la que llevan siglos obedeciendo todos los que abren este libro.  ¡Espera!"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 3.3,
+     "dur_s": 4.96,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "Es la que llevan siglos obedeciendo todos los que abren este libro. Espera."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.2,
+     "p": 0.709
+    },
+    {
+     "w": "la",
+     "ini": 0.2,
+     "fin": 0.32,
+     "p": 0.993
+    },
+    {
+     "w": "que",
+     "ini": 0.32,
+     "fin": 0.44,
+     "p": 0.998
+    },
+    {
+     "w": "llevan",
+     "ini": 0.44,
+     "fin": 0.76,
+     "p": 0.982
+    },
+    {
+     "w": "siglos",
+     "ini": 0.76,
+     "fin": 1.18,
+     "p": 0.994
+    },
+    {
+     "w": "obedeciendo",
+     "ini": 1.18,
+     "fin": 1.76,
+     "p": 0.895
+    },
+    {
+     "w": "todos",
+     "ini": 1.76,
+     "fin": 2.16,
+     "p": 0.93
+    },
+    {
+     "w": "los",
+     "ini": 2.16,
+     "fin": 2.48,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 2.48,
+     "fin": 2.66,
+     "p": 0.998
+    },
+    {
+     "w": "abren",
+     "ini": 2.66,
+     "fin": 2.94,
+     "p": 0.949
+    },
+    {
+     "w": "este",
+     "ini": 2.94,
+     "fin": 3.16,
+     "p": 0.982
+    },
+    {
+     "w": "libro.",
+     "ini": 3.16,
+     "fin": 3.44,
+     "p": 0.972
+    },
+    {
+     "w": "¡Espera!",
+     "ini": 4.04,
+     "fin": 4.62,
+     "p": 0.798
+    }
+   ],
+   "frases": [
+    {
+     "id": "n12_2a",
+     "texto": "Es la que llevan siglos obedeciendo todos los que abren este libro.",
+     "ini": 0.0,
+     "fin": 3.44
+    },
+    {
+     "id": "n12_2b",
+     "texto": "Espera.",
+     "ini": 4.04,
+     "fin": 4.62
+    }
+   ],
+   "final_db": -26.7,
+   "pico_db": -12.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.3,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 5.35,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.989,
+ "media_prob_idioma": 0.998,
+ "media_expr_st": 3.42,
+ "media_f0_hz": 101.0
+}
