@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 154500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "x08_7",
+   "texto": "Es una hipótesis, y no traduce nada. Otro investigador, Torsten Timm, revisó el estudio. Ese parecido le parece sólido, pero no cree que revele en qué orden se leía. Y los propios autores lo admiten: hasta que alguien pueda leerlo, no se sabrá.",
+   "voz": "Es una hipótesis, y no traduce nada. Otro investigador, Tórsten Tim, revisó el estudio. Ese parecido le parece sólido, pero no cree que revele en qué orden se leía. Y los propios autores lo admiten: hasta que alguien pueda leerlo, no se sabrá.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08j",
+     "texto": "Es una hipótesis, y no traduce nada. Otro investigador, Torsten Timm, revisó el estudio. Ese parecido le parece sólido, pero no cree que revele en qué orden se leía. Y los propios autores lo admiten: hasta que alguien pueda leerlo, no se sabrá."
+    }
+   ]
+  }
+ ]
+}

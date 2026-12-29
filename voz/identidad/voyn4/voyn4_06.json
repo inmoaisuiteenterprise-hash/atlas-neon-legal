@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 154000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "x02_2",
+   "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época. Solo que casi ninguna se deja reconocer.",
+   "voz": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época. Solo que casi ninguna se deja reconocer.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02b",
+     "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada."
+    },
+    {
+     "id": "V02c",
+     "texto": "Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época. Solo que casi ninguna se deja reconocer."
+    }
+   ]
+  }
+ ]
+}

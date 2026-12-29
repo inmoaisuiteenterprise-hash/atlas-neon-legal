@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 153000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "x01_5",
+   "texto": "Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado.",
+   "voz": "Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01j",
+     "texto": "Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 151000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "x01_1",
+   "texto": "Mira este dibujo. El agua baja por un tubo, llega al borde de la página, y se corta. Y sigue aquí. Cuatro páginas después.",
+   "voz": "Mira este dibujo. El agua baja por un tubo, llega al borde de la página, y se corta. Y sigue aquí. Cuatro páginas después.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01a",
+     "texto": "Mira este dibujo. El agua baja por un tubo, llega al borde de la página, y se corta."
+    },
+    {
+     "id": "V01b",
+     "texto": "Y sigue aquí. Cuatro páginas después."
+    }
+   ]
+  }
+ ]
+}
