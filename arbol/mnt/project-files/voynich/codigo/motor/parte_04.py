@@ -15,7 +15,7 @@ def _(t,D):
     return pagina(TX+'latin.png',t,D,[(0,.44,.32,.98,-.42,-.16,.03),(a/D,.43,.30,.86,-.38,.02,0),(c/D,.45,.34,.92,-.34,.10,-.01),(1,.47,.37,1.02,-.30,.02,0)],[(0,.30,.28,.24,1.),(a/D,.40,.25,.22,1.),(c/D,.45,.35,.24,.85),(min(.99,(c+1.)/D),.50,.38,.40,1.15),(1,.50,.38,.42,1.)],1.05,capas=cp,ap=.7)
 @plano('M04c')
 def _(t,D):
-    E=[tw('M04c',x) for x in('En latín','En italiano','en francés','en alemán','en hebreo','Palabras sueltas')]; W_=['nada','mater','casa','fiore','nuit','fleur','haus','stern','mare','tempus','sol','libro']; C=json.load(open(TX+'pal_194.json')); r=np.random.default_rng(5); ix=[c for c in C if .30<c[0]<.68 and .36<c[1]<.64 and c[2]-c[0]>.05]; ix=[ix[i] for i in r.permutation(len(ix))[:30]]
+    E=[tw('M04c',x) for x in('En latín','En italiano','en francés','en alemán','en hebreo','Palabras sueltas')]; W_=['nada','mater','casa','fiore','nuit','fleur','haus','stern','mare','tempus','sol','libro']; C=json.load(open(TX+'pal_194.json')); r=np.random.default_rng(5); ix=[c for c in C if .31<c[0]<.60 and .36<c[1]<.63 and c[2]-c[0]>.035]; ix=[ix[i] for i in r.permutation(len(ix))]; ix=(ix*(30//len(ix)+1))[:30]
     TT=[E[min(i//2,5)]+.45*(i%2) if i<10 else E[5]+.16*(i-10) for i in range(30)]; V=[S(z,z+.25,t)*(1-S(z+.9,z+1.7,t)) for z in TT]
     WW=['aqua','nox','acqua','luce','eau','nuit','haus','nacht','mayim','lev']+['mar','stern','casa','porta','fleur','sol','livre','erde','voce','ombra','terra','jour','vita','baum','clau','nit','voda','rosa','via','cor']
     def cp(o): return [(frase(o,WW[i],c[0],c[1]-.030,.052,'uncial-antiqua')*v,(.95,.10,.03)) for i,(c,v) in enumerate(zip(ix,V)) if v>.01]
@@ -38,7 +38,7 @@ def _(t,D):
 def _(t,D):
     a=tw('V03g','pulsa arriba'); b=tw('V03g','Ahora,'); k=S(-.1,1.5,t); g=S(a,a+.25,t)*(.6+.4*math.sin(t*5.5)**2)*(1-S(b-.6,b,t))
     def cp(o):
-        s=.23; X=(o.x-.63)/s; Y_=(o.y-.50)/s; m=lee('mando_i.png',X,Y_).astype(f32)/255; m=m*np.clip((k*1.15-Y_/2.14)*9,0,1); fl=np.exp(-((X-.5)**2+(Y_-.585)**2)/.0055)
+        s=.23; X=(o.x-.668)/s; Y_=(o.y-.50)/s; m=lee('mando_i.png',X,Y_).astype(f32)/255; m=m*np.clip((k*1.15-Y_/2.14)*9,0,1); fl=np.exp(-((X-.5)**2+(Y_-.585)**2)/.0055)
         return [(frase(o,'Suscríbete',.10,.62,.10,HA)*.95,(.62,.04,.015)),(m*.93,NEG),(m*fl*g*2,(1.,.12,.03)),(fl*.35*g,(1.,.20,.05))]
     A=lambda t:pagina(Y(205),t,b+.6,[(0,.40,.70,.80,-.38,.04,0),(.35,.48,.73,1.02,-.32,-.04,0),(1,.52,.70,.92,-.28,.06,0)],[(0,.45,.68,.26),(.4,.58,.70,.36),(1,.66,.64,.32)],1.0,capas=cp,ap=.5)
     return cortes(t,[(0,A),(b,lambda t:pagina(IA+'BO_120.jpg',t-b,D-b,[(0,.45,.36,.62,-.50,.20,.02),(1,.42,.33,.36,-.42,.02,0)],[(0,.42,.30,.40,.42),(1,.40,.32,.30,.42)],1.0,col=(.42,.56,.95),amb=(.012,.020,.042),ap=.9))],.7)

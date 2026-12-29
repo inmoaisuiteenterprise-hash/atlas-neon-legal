@@ -14,7 +14,7 @@ def letras(n,k,x0=.085,x1=.93):
 @plano('V03a')
 def _(t,D):
     a=tw('V03a','casi siempre'); b=tw('V03a','Pero solo'); 
-    def cp(o): i=lee('hueco_i.png',o.x,o.y).astype(f32)/255; e=frase(o,'e',.541,.116,.085,HA); r=frase(o,'r',.668,.301,.085,HA); q=S(a+.3,a+.9,t); z=S(a+1.1,a+1.7,t); return [(i*.93,NEG),(e*q,(.70,.05,.02)),(r*z,(.70,.05,.02))]
+    def cp(o): i=lee('hueco_i.png',o.x,o.y).astype(f32)/255; e=frase(o,'e',.565,.132,.085,HA); r=frase(o,'r',.666,.314,.085,HA); q=S(a+.3,a+.9,t); z=S(a+1.1,a+1.7,t); return [(i*.93,NEG),(e*q,(.70,.05,.02)),(r*z,(.70,.05,.02))]
     return pagina(TX+'hueco_l.png',t,D,[(0,.40,.25,.98,-.50,.16,.02),(a/D,.46,.27,.90,-.42,.04,0),(1,.49,.31,.80,-.36,-.08,-.01)],[(0,.20,.20,.22,1.),(a/D,.55,.25,.24,1.),(1,.62,.32,.20,.8)],1.05,capas=cp,som=lambda o:pluma_s(o,.60+.17*S(a+.6,a+1.5,t),.235+.17*S(a+.6,a+1.5,t),-.95,.5,.8*S(a-.4,a+.3,t)*(1-S(b,b+.8,t))),ap=.7)
 @plano('V03b')
 def _(t,D):
