@@ -1,0 +1,345 @@
+{
+ "guion": "voyn16_16.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_6",
+   "texto": "Entonces le pedí que siguiera escribiendo. Y siguió. Frases nuevas, para un libro que lleva seis siglos callado. Entrené a otro programa para distinguir las falsas de las verdaderas. Se equivocó en una de cada tres.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 3.15,
+     "dur_s": 14.48,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.961,
+     "transcripcion": "Entonces le pedí que siguiera escribiendo. Y siguió.  Frases nuevas, para un libro que lleva seis siglos callado.  Entrené a otro programa para distinguir las falsas de las verdaderas.  Se equivocó en una de cada tres."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.01,
+     "dur_s": 13.6,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "Entonces le pedí que siguiera escribiendo. Y siguió.  Frases nuevas para un libro que lleva seis siglos callado.  Entrené a otro programa para distinguir las falsas de las verdaderas.  Se equivocó en una de cada tres."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.64,
+     "dur_s": 14.8,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Entonces le pedí que siguiera escribiendo. Y siguió, frases nuevas, para un libro que lleva seis siglos callado.  Entrené a otro programa para distinguir las falsas de las verdaderas. Se equivocó en una de cada tres."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 102,
+     "expr_st": 3.86,
+     "dur_s": 14.72,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 3.066,
+     "transcripcion": "Entonces le pedí que siguiera escribiendo. Y siguió.  Frases nuevas, para un libro que lleva seis siglos callado,  entrené a otro programa para distinguir las falsas de las verdaderas.  Se equivocó en una de cada tres."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.68,
+     "dur_s": 15.28,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Entonces le pedí que siguiera escribiendo. Y siguió.  Frases nuevas para un libro que lleva seis siglos callado.  Entrené a otro programa para distinguir las falsas de las verdaderas.  Se equivocó en una de cada tres."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.944,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 2.8,
+     "dur_s": 14.48,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "Entonces le pedí que siguiera escribiendo. Y siguió.  Frases nuevas, para un libro que lleva seis siglos callado.  Entrené a otro programa para distinguir las falsas de las verdaderas.  Se equivocó en una década tres."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Entonces",
+     "ini": 0.0,
+     "fin": 0.92,
+     "p": 0.802
+    },
+    {
+     "w": "le",
+     "ini": 0.92,
+     "fin": 1.2,
+     "p": 0.976
+    },
+    {
+     "w": "pedí",
+     "ini": 1.2,
+     "fin": 1.54,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 1.54,
+     "fin": 1.62,
+     "p": 0.998
+    },
+    {
+     "w": "siguiera",
+     "ini": 1.62,
+     "fin": 2.0,
+     "p": 0.984
+    },
+    {
+     "w": "escribiendo.",
+     "ini": 2.0,
+     "fin": 2.54,
+     "p": 0.995
+    },
+    {
+     "w": "Y",
+     "ini": 3.46,
+     "fin": 3.64,
+     "p": 0.948
+    },
+    {
+     "w": "siguió.",
+     "ini": 3.64,
+     "fin": 4.06,
+     "p": 0.98
+    },
+    {
+     "w": "Frases",
+     "ini": 4.68,
+     "fin": 4.96,
+     "p": 0.698
+    },
+    {
+     "w": "nuevas,",
+     "ini": 4.96,
+     "fin": 5.26,
+     "p": 0.975
+    },
+    {
+     "w": "para",
+     "ini": 5.78,
+     "fin": 6.02,
+     "p": 0.97
+    },
+    {
+     "w": "un",
+     "ini": 6.02,
+     "fin": 6.18,
+     "p": 0.998
+    },
+    {
+     "w": "libro",
+     "ini": 6.18,
+     "fin": 6.4,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 6.4,
+     "fin": 6.6,
+     "p": 0.998
+    },
+    {
+     "w": "lleva",
+     "ini": 6.6,
+     "fin": 6.84,
+     "p": 0.998
+    },
+    {
+     "w": "seis",
+     "ini": 6.84,
+     "fin": 7.16,
+     "p": 0.924
+    },
+    {
+     "w": "siglos",
+     "ini": 7.16,
+     "fin": 7.54,
+     "p": 0.997
+    },
+    {
+     "w": "callado,",
+     "ini": 7.54,
+     "fin": 8.02,
+     "p": 0.935
+    },
+    {
+     "w": "entrené",
+     "ini": 8.5,
+     "fin": 8.94,
+     "p": 0.769
+    },
+    {
+     "w": "a",
+     "ini": 8.94,
+     "fin": 9.0,
+     "p": 0.997
+    },
+    {
+     "w": "otro",
+     "ini": 9.0,
+     "fin": 9.2,
+     "p": 0.999
+    },
+    {
+     "w": "programa",
+     "ini": 9.2,
+     "fin": 9.64,
+     "p": 0.998
+    },
+    {
+     "w": "para",
+     "ini": 9.64,
+     "fin": 9.88,
+     "p": 0.997
+    },
+    {
+     "w": "distinguir",
+     "ini": 9.88,
+     "fin": 10.42,
+     "p": 0.988
+    },
+    {
+     "w": "las",
+     "ini": 10.42,
+     "fin": 10.58,
+     "p": 0.993
+    },
+    {
+     "w": "falsas",
+     "ini": 10.58,
+     "fin": 10.96,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 10.96,
+     "fin": 11.08,
+     "p": 0.997
+    },
+    {
+     "w": "las",
+     "ini": 11.08,
+     "fin": 11.2,
+     "p": 0.994
+    },
+    {
+     "w": "verdaderas.",
+     "ini": 11.2,
+     "fin": 11.76,
+     "p": 0.889
+    },
+    {
+     "w": "Se",
+     "ini": 12.66,
+     "fin": 12.96,
+     "p": 0.982
+    },
+    {
+     "w": "equivocó",
+     "ini": 12.96,
+     "fin": 13.44,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 13.44,
+     "fin": 13.58,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 13.58,
+     "fin": 13.74,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 13.74,
+     "fin": 13.88,
+     "p": 0.982
+    },
+    {
+     "w": "cada",
+     "ini": 13.88,
+     "fin": 14.08,
+     "p": 0.998
+    },
+    {
+     "w": "tres.",
+     "ini": 14.08,
+     "fin": 14.42,
+     "p": 0.975
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_6a",
+     "texto": "Entonces le pedí que siguiera escribiendo. Y siguió. Frases nuevas, para un libro que lleva seis siglos callado.",
+     "ini": 0.0,
+     "fin": 8.02
+    },
+    {
+     "id": "n11_6b",
+     "texto": "Entrené a otro programa para distinguir las falsas de las verdaderas. Se equivocó en una de cada tres.",
+     "ini": 8.5,
+     "fin": 14.42
+    }
+   ],
+   "final_db": -76.8,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 14.78,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.86,
+ "media_f0_hz": 102.0
+}

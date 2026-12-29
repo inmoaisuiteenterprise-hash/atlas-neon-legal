@@ -1,0 +1,321 @@
+{
+ "guion": "voyn16_18.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_8",
+   "texto": "Está en dos páginas de las mujeres del agua. Y me acordé de algo. De todas las claves que había probado, la del español se pasaba el rato repitiendo dos palabras. Desea. Espera.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.05,
+     "dur_s": 12.48,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "Está en dos páginas de las mujeres del agua, y me acordé de algo.  De todas las claves que había probado, la del español se pasaba el rato repitiendo dos  palabras.  Desea, espera."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.21,
+     "dur_s": 12.56,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "Está en dos páginas de las mujeres del agua. Y me acordé de algo.  De todas las claves que había probado, la del español se pasaba el rato repitiendo dos palabras.  Desea. Espera."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.38,
+     "dur_s": 11.84,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "Está en dos páginas de las mujeres del agua. Y me acordé de algo. De todas las claves que había aprobado, la del español se pasaba el rato repitiendo dos palabras.  Desea. Espera."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 3.06,
+     "dur_s": 12.48,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "Está en dos páginas de las mujeres del agua y me acordé de algo.  De todas las claves que había probado, la del español se pasaba el rato repitiendo dos  palabras, desea, espera."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 95,
+     "expr_st": 3.6,
+     "dur_s": 12.8,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.028,
+     "transcripcion": "Está en dos páginas de las mujeres del agua. Y me acordé de algo. De todas las claves que  había probado, la del español se pasaba el rato repitiendo dos palabras. Desea. Espera."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 3.33,
+     "dur_s": 12.4,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.985,
+     "transcripcion": "Está en dos páginas de las mujeres del agua y me acordé de algo, de todas las claves que  había probado, la del español se pasaba el rato repitiendo dos palabras, desea, espera."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Está",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.745
+    },
+    {
+     "w": "en",
+     "ini": 0.72,
+     "fin": 0.9,
+     "p": 0.994
+    },
+    {
+     "w": "dos",
+     "ini": 0.9,
+     "fin": 1.04,
+     "p": 0.969
+    },
+    {
+     "w": "páginas",
+     "ini": 1.04,
+     "fin": 1.54,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 1.54,
+     "fin": 1.62,
+     "p": 0.996
+    },
+    {
+     "w": "las",
+     "ini": 1.62,
+     "fin": 1.74,
+     "p": 0.847
+    },
+    {
+     "w": "mujeres",
+     "ini": 1.74,
+     "fin": 2.06,
+     "p": 0.896
+    },
+    {
+     "w": "del",
+     "ini": 2.06,
+     "fin": 2.28,
+     "p": 0.981
+    },
+    {
+     "w": "agua.",
+     "ini": 2.28,
+     "fin": 2.54,
+     "p": 0.997
+    },
+    {
+     "w": "Y",
+     "ini": 3.28,
+     "fin": 3.5,
+     "p": 0.943
+    },
+    {
+     "w": "me",
+     "ini": 3.5,
+     "fin": 3.6,
+     "p": 0.993
+    },
+    {
+     "w": "acordé",
+     "ini": 3.6,
+     "fin": 3.96,
+     "p": 0.985
+    },
+    {
+     "w": "de",
+     "ini": 3.96,
+     "fin": 4.08,
+     "p": 0.999
+    },
+    {
+     "w": "algo.",
+     "ini": 4.08,
+     "fin": 4.34,
+     "p": 0.999
+    },
+    {
+     "w": "De",
+     "ini": 5.32,
+     "fin": 5.52,
+     "p": 0.983
+    },
+    {
+     "w": "todas",
+     "ini": 5.52,
+     "fin": 5.7,
+     "p": 0.997
+    },
+    {
+     "w": "las",
+     "ini": 5.7,
+     "fin": 5.94,
+     "p": 0.997
+    },
+    {
+     "w": "claves",
+     "ini": 5.94,
+     "fin": 6.26,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 6.26,
+     "fin": 6.44,
+     "p": 0.999
+    },
+    {
+     "w": "había",
+     "ini": 6.44,
+     "fin": 6.64,
+     "p": 0.997
+    },
+    {
+     "w": "probado,",
+     "ini": 6.64,
+     "fin": 7.12,
+     "p": 0.962
+    },
+    {
+     "w": "la",
+     "ini": 7.64,
+     "fin": 7.76,
+     "p": 0.964
+    },
+    {
+     "w": "del",
+     "ini": 7.76,
+     "fin": 7.9,
+     "p": 0.996
+    },
+    {
+     "w": "español",
+     "ini": 7.9,
+     "fin": 8.26,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 8.26,
+     "fin": 8.52,
+     "p": 0.99
+    },
+    {
+     "w": "pasaba",
+     "ini": 8.52,
+     "fin": 8.92,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 8.92,
+     "fin": 9.04,
+     "p": 0.993
+    },
+    {
+     "w": "rato",
+     "ini": 9.04,
+     "fin": 9.28,
+     "p": 0.994
+    },
+    {
+     "w": "repitiendo",
+     "ini": 9.28,
+     "fin": 9.82,
+     "p": 0.977
+    },
+    {
+     "w": "dos",
+     "ini": 9.82,
+     "fin": 10.0,
+     "p": 0.99
+    },
+    {
+     "w": "palabras.",
+     "ini": 10.0,
+     "fin": 10.32,
+     "p": 0.999
+    },
+    {
+     "w": "Desea.",
+     "ini": 11.32,
+     "fin": 11.84,
+     "p": 0.768
+    },
+    {
+     "w": "Espera.",
+     "ini": 12.3,
+     "fin": 12.78,
+     "p": 0.933
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_8a",
+     "texto": "Está en dos páginas de las mujeres del agua. Y me acordé de algo. De todas las claves que había probado, la del español se pasaba el rato repitiendo dos palabras. Desea. Espera.",
+     "ini": 0.0,
+     "fin": 12.78
+    }
+   ],
+   "final_db": -31.8,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.4,
+  "ganancia_global_db": 0.6,
+  "duracion_s": 13.21,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 3.6,
+ "media_f0_hz": 95.0
+}

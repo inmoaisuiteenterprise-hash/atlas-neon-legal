@@ -1,0 +1,267 @@
+{
+ "guion": "voyn16_17.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_7",
+   "texto": "Y busqué una última cosa. Frases que el libro dijera dos veces. De cuatro palabras, iguales, solo hay una. Una, en todo el libro.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 101,
+     "expr_st": 3.07,
+     "dur_s": 10.48,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "Y busqué una última cosa. Frases que el libro dijera dos veces. De cuatro palabras iguales.  Sólo hay una. Una. En todo el libro."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 107,
+     "expr_st": 2.9,
+     "dur_s": 10.72,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Y busqué una última cosa, frases que el libro dijera dos veces, de cuatro palabras iguales,  solo hay una, una, en todo el libro."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 3.17,
+     "dur_s": 10.16,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.965,
+     "transcripcion": "Y busqué una última cosa, frases que el libro dijera dos veces, de cuatro palabras, iguales,  solo hay una, una en todo el libro."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 99,
+     "expr_st": 2.66,
+     "dur_s": 10.64,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "Y busqué una última cosa, frases que el libro dijera dos veces, de cuatro palabras  iguales solo hay una, una en todo el libro."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 9.76,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "Y busqué una última cosa, frases que el libro dijera dos veces, de cuatro palabras iguales,  solo hay una, una en todo el libro."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.13,
+     "dur_s": 9.92,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.956,
+     "transcripcion": "Y busqué una última cosa, frases que el libro dijera dos veces, de cuatro palabras iguales,  solo hay una, una en todo el libro."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.729
+    },
+    {
+     "w": "busqué",
+     "ini": 0.76,
+     "fin": 1.08,
+     "p": 0.957
+    },
+    {
+     "w": "una",
+     "ini": 1.08,
+     "fin": 1.28,
+     "p": 0.992
+    },
+    {
+     "w": "última",
+     "ini": 1.28,
+     "fin": 1.58,
+     "p": 0.985
+    },
+    {
+     "w": "cosa,",
+     "ini": 1.58,
+     "fin": 1.96,
+     "p": 0.999
+    },
+    {
+     "w": "frases",
+     "ini": 2.56,
+     "fin": 2.92,
+     "p": 0.981
+    },
+    {
+     "w": "que",
+     "ini": 2.92,
+     "fin": 3.1,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 3.1,
+     "fin": 3.22,
+     "p": 0.983
+    },
+    {
+     "w": "libro",
+     "ini": 3.22,
+     "fin": 3.36,
+     "p": 0.991
+    },
+    {
+     "w": "dijera",
+     "ini": 3.36,
+     "fin": 3.76,
+     "p": 0.986
+    },
+    {
+     "w": "dos",
+     "ini": 3.76,
+     "fin": 3.9,
+     "p": 0.969
+    },
+    {
+     "w": "veces,",
+     "ini": 3.9,
+     "fin": 4.28,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 5.1,
+     "fin": 5.18,
+     "p": 0.977
+    },
+    {
+     "w": "cuatro",
+     "ini": 5.18,
+     "fin": 5.44,
+     "p": 0.982
+    },
+    {
+     "w": "palabras,",
+     "ini": 5.44,
+     "fin": 5.88,
+     "p": 0.999
+    },
+    {
+     "w": "iguales,",
+     "ini": 6.38,
+     "fin": 6.98,
+     "p": 0.983
+    },
+    {
+     "w": "solo",
+     "ini": 7.32,
+     "fin": 7.6,
+     "p": 0.555
+    },
+    {
+     "w": "hay",
+     "ini": 7.6,
+     "fin": 7.86,
+     "p": 0.997
+    },
+    {
+     "w": "una,",
+     "ini": 7.86,
+     "fin": 8.1,
+     "p": 0.994
+    },
+    {
+     "w": "una",
+     "ini": 8.68,
+     "fin": 8.94,
+     "p": 0.975
+    },
+    {
+     "w": "en",
+     "ini": 8.94,
+     "fin": 9.52,
+     "p": 0.509
+    },
+    {
+     "w": "todo",
+     "ini": 9.52,
+     "fin": 9.7,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 9.7,
+     "fin": 9.88,
+     "p": 0.998
+    },
+    {
+     "w": "libro.",
+     "ini": 9.88,
+     "fin": 10.04,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_7a",
+     "texto": "Y busqué una última cosa. Frases que el libro dijera dos veces. De cuatro palabras, iguales, solo hay una. Una, en todo el libro.",
+     "ini": 0.0,
+     "fin": 10.04
+    }
+   ],
+   "final_db": -27.2,
+   "pico_db": -13.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.3,
+  "ganancia_global_db": 0.6,
+  "duracion_s": 10.28,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.17,
+ "media_f0_hz": 103.0
+}

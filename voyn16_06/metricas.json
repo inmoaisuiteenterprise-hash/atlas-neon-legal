@@ -1,0 +1,351 @@
+{
+ "guion": "voyn16_06.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n04_2",
+   "texto": "Primero la puse a prueba. Cogí una página en latín, de un libro del siglo diecisiete, y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 3.15,
+     "dur_s": 13.36,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "Primero la puse a prueba. Cogí una página en latín de un libro del siglo XVII y le cambié cada letra por otra.  Le dije el idioma, pero no la clave. La leyó en menos de un segundo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 103,
+     "expr_st": 2.99,
+     "dur_s": 12.72,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "Primero la puse a prueba. Cogí una página en latín de un libro del siglo XVII y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 98,
+     "expr_st": 3.15,
+     "dur_s": 13.36,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.933,
+     "transcripcion": "Primero la puse a prueba. Cogí una página en latín de un libro del siglo XVII y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.38,
+     "dur_s": 12.48,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.819,
+     "transcripcion": "Primero la puse a prueba. Cogí una página en latín de un libro del siglo XVII y le cambié cada letra por otra.  Le dije el idioma, pero no la clave. La leyó en menos de un segundo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.63,
+     "dur_s": 13.6,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "Primero la puse a prueba. Cogí una página en latín de un libro del siglo XVII y le cambié cada letra por otra.  Le dije el idioma, pero no la clave. La leyó en menos de un segundo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.974,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 102,
+     "expr_st": 3.25,
+     "dur_s": 12.96,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.948,
+     "transcripcion": "Primero la puse a prueba. Cogí una página en latín, de un libro del siglo XVII, y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Primero",
+     "ini": 0.5,
+     "fin": 0.94,
+     "p": 0.893
+    },
+    {
+     "w": "la",
+     "ini": 0.94,
+     "fin": 1.06,
+     "p": 0.933
+    },
+    {
+     "w": "puse",
+     "ini": 1.06,
+     "fin": 1.36,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 1.36,
+     "fin": 1.44,
+     "p": 0.988
+    },
+    {
+     "w": "prueba.",
+     "ini": 1.44,
+     "fin": 1.7,
+     "p": 0.998
+    },
+    {
+     "w": "Cogí",
+     "ini": 2.36,
+     "fin": 2.76,
+     "p": 0.836
+    },
+    {
+     "w": "una",
+     "ini": 2.76,
+     "fin": 2.9,
+     "p": 0.996
+    },
+    {
+     "w": "página",
+     "ini": 2.9,
+     "fin": 3.24,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 3.24,
+     "fin": 3.42,
+     "p": 0.989
+    },
+    {
+     "w": "latín,",
+     "ini": 3.42,
+     "fin": 3.88,
+     "p": 0.935
+    },
+    {
+     "w": "de",
+     "ini": 4.26,
+     "fin": 4.42,
+     "p": 0.984
+    },
+    {
+     "w": "un",
+     "ini": 4.42,
+     "fin": 4.54,
+     "p": 0.993
+    },
+    {
+     "w": "libro",
+     "ini": 4.54,
+     "fin": 4.72,
+     "p": 0.995
+    },
+    {
+     "w": "del",
+     "ini": 4.72,
+     "fin": 4.94,
+     "p": 0.993
+    },
+    {
+     "w": "siglo",
+     "ini": 4.94,
+     "fin": 5.24,
+     "p": 0.993
+    },
+    {
+     "w": "XVII,",
+     "ini": 5.24,
+     "fin": 5.84,
+     "p": 0.919
+    },
+    {
+     "w": "y",
+     "ini": 6.28,
+     "fin": 6.48,
+     "p": 0.99
+    },
+    {
+     "w": "le",
+     "ini": 6.48,
+     "fin": 6.58,
+     "p": 0.997
+    },
+    {
+     "w": "cambié",
+     "ini": 6.58,
+     "fin": 6.96,
+     "p": 0.989
+    },
+    {
+     "w": "cada",
+     "ini": 6.96,
+     "fin": 7.14,
+     "p": 0.999
+    },
+    {
+     "w": "letra",
+     "ini": 7.14,
+     "fin": 7.56,
+     "p": 0.997
+    },
+    {
+     "w": "por",
+     "ini": 7.56,
+     "fin": 7.76,
+     "p": 0.995
+    },
+    {
+     "w": "otra.",
+     "ini": 7.76,
+     "fin": 8.0,
+     "p": 0.996
+    },
+    {
+     "w": "Le",
+     "ini": 8.7,
+     "fin": 8.82,
+     "p": 0.986
+    },
+    {
+     "w": "dije",
+     "ini": 8.82,
+     "fin": 9.04,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 9.04,
+     "fin": 9.16,
+     "p": 0.986
+    },
+    {
+     "w": "idioma,",
+     "ini": 9.16,
+     "fin": 9.5,
+     "p": 0.999
+    },
+    {
+     "w": "pero",
+     "ini": 9.94,
+     "fin": 10.1,
+     "p": 0.981
+    },
+    {
+     "w": "no",
+     "ini": 10.1,
+     "fin": 10.26,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 10.26,
+     "fin": 10.38,
+     "p": 0.998
+    },
+    {
+     "w": "clave.",
+     "ini": 10.38,
+     "fin": 10.68,
+     "p": 0.996
+    },
+    {
+     "w": "La",
+     "ini": 11.24,
+     "fin": 11.44,
+     "p": 0.968
+    },
+    {
+     "w": "leyó",
+     "ini": 11.44,
+     "fin": 11.74,
+     "p": 0.893
+    },
+    {
+     "w": "en",
+     "ini": 11.74,
+     "fin": 11.86,
+     "p": 0.997
+    },
+    {
+     "w": "menos",
+     "ini": 11.86,
+     "fin": 12.12,
+     "p": 0.961
+    },
+    {
+     "w": "de",
+     "ini": 12.12,
+     "fin": 12.34,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 12.34,
+     "fin": 12.44,
+     "p": 0.967
+    },
+    {
+     "w": "segundo.",
+     "ini": 12.44,
+     "fin": 12.76,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "n04_2a",
+     "texto": "Primero la puse a prueba. Cogí una página en latín, de un libro del siglo diecisiete, y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo.",
+     "ini": 0.5,
+     "fin": 12.76
+    }
+   ],
+   "final_db": -32.9,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 13.33,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.974,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 3.25,
+ "media_f0_hz": 102.0
+}

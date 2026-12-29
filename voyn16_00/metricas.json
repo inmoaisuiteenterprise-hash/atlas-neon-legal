@@ -1,0 +1,333 @@
+{
+ "guion": "voyn16_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n01_1",
+   "texto": "El manuscrito Voynich tiene unas treinta y cinco mil palabras. No se ha conseguido leer ni una. Le he dado el libro entero a una inteligencia artificial. Y hay una palabra que volvió veintisiete veces. Espera.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.889,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.5,
+     "dur_s": 14.16,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.752,
+     "transcripcion": "El manuscrito Voynich tiene unas 35 mil palabras. No se ha conseguido leer ni una. Le he dado  el libro entero a una inteligencia artificial. Y hay una palabra que volvió 27 veces. Espera."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.861,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 12.72,
+     "vocales_s": 5.66,
+     "atasco": false,
+     "total": 2.742,
+     "transcripcion": "El manuscrito Voynich tiene unas 35.000 palabras. No se ha conseguido leer ni una,  le he dado el libro entero a una inteligencia artificial. Y hay una palabra que volvió 27 veces. Espera."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.861,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 3.16,
+     "dur_s": 13.28,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.824,
+     "transcripcion": "El manuscrito Voynich tiene unas 35.000 palabras.  No se ha conseguido leer ni una.  Le he dado el libro entero a una inteligencia artificial.  Y hay una palabra que volvió 27 veces.  Espera."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.889,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.8,
+     "dur_s": 13.92,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "El manuscrito Voynich tiene unas 35 mil palabras. No se ha conseguido leer ni una. Le he dado  el libro entero a una inteligencia artificial. Y hay una palabra que volvió 27 veces. Espera."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.861,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.61,
+     "dur_s": 15.04,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.742,
+     "transcripcion": "El manuscrito Voynich tiene unas 35.000 palabras. No se ha conseguido leer ni una. Le he dado  el libro entero a una inteligencia artificial. Y hay una palabra que volvió 27 veces. Espera."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.889,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 2.8,
+     "dur_s": 13.04,
+     "vocales_s": 5.52,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "El manuscrito Voynich tiene unas 35 mil palabras.  No se ha conseguido leer ni una.  Le he dado el libro entero a una inteligencia artificial.  Y hay una palabra que volvió 27 veces.  ¡Espera!"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.16,
+     "p": 0.835
+    },
+    {
+     "w": "manuscrito",
+     "ini": 0.16,
+     "fin": 0.66,
+     "p": 0.981
+    },
+    {
+     "w": "Voynich",
+     "ini": 0.66,
+     "fin": 1.2,
+     "p": 0.917
+    },
+    {
+     "w": "tiene",
+     "ini": 1.2,
+     "fin": 1.68,
+     "p": 0.962
+    },
+    {
+     "w": "unas",
+     "ini": 1.68,
+     "fin": 1.9,
+     "p": 0.982
+    },
+    {
+     "w": "35",
+     "ini": 1.9,
+     "fin": 2.28,
+     "p": 0.954
+    },
+    {
+     "w": ".000",
+     "ini": 2.28,
+     "fin": 2.78,
+     "p": 0.669
+    },
+    {
+     "w": "palabras.",
+     "ini": 2.78,
+     "fin": 3.12,
+     "p": 0.997
+    },
+    {
+     "w": "No",
+     "ini": 3.78,
+     "fin": 4.02,
+     "p": 0.956
+    },
+    {
+     "w": "se",
+     "ini": 4.02,
+     "fin": 4.18,
+     "p": 0.987
+    },
+    {
+     "w": "ha",
+     "ini": 4.18,
+     "fin": 4.28,
+     "p": 0.995
+    },
+    {
+     "w": "conseguido",
+     "ini": 4.28,
+     "fin": 4.84,
+     "p": 0.996
+    },
+    {
+     "w": "leer",
+     "ini": 4.84,
+     "fin": 5.02,
+     "p": 0.974
+    },
+    {
+     "w": "ni",
+     "ini": 5.02,
+     "fin": 5.28,
+     "p": 0.992
+    },
+    {
+     "w": "una.",
+     "ini": 5.28,
+     "fin": 5.48,
+     "p": 0.998
+    },
+    {
+     "w": "Le",
+     "ini": 6.24,
+     "fin": 6.52,
+     "p": 0.975
+    },
+    {
+     "w": "he",
+     "ini": 6.52,
+     "fin": 6.6,
+     "p": 0.995
+    },
+    {
+     "w": "dado",
+     "ini": 6.6,
+     "fin": 6.8,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 6.8,
+     "fin": 6.98,
+     "p": 0.996
+    },
+    {
+     "w": "libro",
+     "ini": 6.98,
+     "fin": 7.14,
+     "p": 0.997
+    },
+    {
+     "w": "entero",
+     "ini": 7.14,
+     "fin": 7.62,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 7.62,
+     "fin": 7.82,
+     "p": 0.991
+    },
+    {
+     "w": "una",
+     "ini": 7.82,
+     "fin": 7.98,
+     "p": 0.999
+    },
+    {
+     "w": "inteligencia",
+     "ini": 7.98,
+     "fin": 8.58,
+     "p": 0.969
+    },
+    {
+     "w": "artificial.",
+     "ini": 8.58,
+     "fin": 9.02,
+     "p": 0.996
+    },
+    {
+     "w": "Y",
+     "ini": 9.6,
+     "fin": 9.88,
+     "p": 0.949
+    },
+    {
+     "w": "hay",
+     "ini": 9.88,
+     "fin": 9.98,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 9.98,
+     "fin": 10.14,
+     "p": 0.997
+    },
+    {
+     "w": "palabra",
+     "ini": 10.14,
+     "fin": 10.46,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 10.46,
+     "fin": 10.66,
+     "p": 0.996
+    },
+    {
+     "w": "volvió",
+     "ini": 10.66,
+     "fin": 11.04,
+     "p": 0.994
+    },
+    {
+     "w": "27",
+     "ini": 11.04,
+     "fin": 11.46,
+     "p": 0.954
+    },
+    {
+     "w": "veces.",
+     "ini": 11.46,
+     "fin": 11.9,
+     "p": 0.999
+    },
+    {
+     "w": "Espera.",
+     "ini": 12.58,
+     "fin": 13.0,
+     "p": 0.777
+    }
+   ],
+   "frases": [
+    {
+     "id": "n01_1a",
+     "texto": "El manuscrito Voynich tiene unas treinta y cinco mil palabras. No se ha conseguido leer ni una.",
+     "ini": 0.0,
+     "fin": 5.48
+    },
+    {
+     "id": "n01_1b",
+     "texto": "Le he dado el libro entero a una inteligencia artificial. Y hay una palabra que volvió veintisiete veces. Espera.",
+     "ini": 6.24,
+     "fin": 13.0
+    }
+   ],
+   "final_db": -68.1,
+   "pico_db": -11.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": 1.1,
+  "duracion_s": 13.76,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.861,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.997,
+ "media_expr_st": 3.16,
+ "media_f0_hz": 99.0
+}

@@ -1,0 +1,255 @@
+{
+ "guion": "voyn16_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n04_4",
+   "texto": "La máquina que acababa de leer un mensaje cifrado en un segundo, delante de este libro, no sabía ni por dónde empezar.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 90,
+     "expr_st": 3.35,
+     "dur_s": 7.36,
+     "vocales_s": 5.57,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "La máquina que acababa de leer un mensaje cifrado en un segundo, delante de este libro, no sabía ni por dónde empezar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 93,
+     "expr_st": 3.03,
+     "dur_s": 7.52,
+     "vocales_s": 5.45,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "La máquina que acababa de leer un mensaje cifrado en un segundo, delante de este libro, no sabía ni por dónde empezar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 90,
+     "expr_st": 3.03,
+     "dur_s": 7.36,
+     "vocales_s": 5.57,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "La máquina que acababa de leer un mensaje cifrado en un segundo, delante de este libro, no sabía ni por dónde empezar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.92,
+     "dur_s": 7.76,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "La máquina que acababa de leer un mensaje cifrado en un segundo, delante de este libro, no sabía ni por dónde empezar."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.955,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 96,
+     "expr_st": 2.87,
+     "dur_s": 7.76,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "La máquina que acababa de leer un mensaje cifrado en un segundo, delante de este libro, no sabían ni por dónde empezar."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 91,
+     "expr_st": 1.83,
+     "dur_s": 7.04,
+     "vocales_s": 5.82,
+     "atasco": false,
+     "total": 2.762,
+     "transcripcion": "La máquina que acababa de leer un mensaje cifrado en un segundo,  delante de este libro, no sabía ni por dónde empezar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.54,
+     "fin": 0.98,
+     "p": 0.869
+    },
+    {
+     "w": "máquina",
+     "ini": 0.98,
+     "fin": 1.28,
+     "p": 0.991
+    },
+    {
+     "w": "que",
+     "ini": 1.28,
+     "fin": 1.48,
+     "p": 0.994
+    },
+    {
+     "w": "acababa",
+     "ini": 1.48,
+     "fin": 1.88,
+     "p": 0.978
+    },
+    {
+     "w": "de",
+     "ini": 1.88,
+     "fin": 2.0,
+     "p": 0.998
+    },
+    {
+     "w": "leer",
+     "ini": 2.0,
+     "fin": 2.2,
+     "p": 0.993
+    },
+    {
+     "w": "un",
+     "ini": 2.2,
+     "fin": 2.36,
+     "p": 0.998
+    },
+    {
+     "w": "mensaje",
+     "ini": 2.36,
+     "fin": 2.76,
+     "p": 0.999
+    },
+    {
+     "w": "cifrado",
+     "ini": 2.76,
+     "fin": 3.22,
+     "p": 0.971
+    },
+    {
+     "w": "en",
+     "ini": 3.22,
+     "fin": 3.34,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 3.34,
+     "fin": 3.44,
+     "p": 0.981
+    },
+    {
+     "w": "segundo,",
+     "ini": 3.44,
+     "fin": 3.86,
+     "p": 0.999
+    },
+    {
+     "w": "delante",
+     "ini": 4.38,
+     "fin": 4.68,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 4.68,
+     "fin": 4.84,
+     "p": 0.998
+    },
+    {
+     "w": "este",
+     "ini": 4.84,
+     "fin": 5.02,
+     "p": 0.975
+    },
+    {
+     "w": "libro,",
+     "ini": 5.02,
+     "fin": 5.3,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 5.8,
+     "fin": 5.9,
+     "p": 0.994
+    },
+    {
+     "w": "sabía",
+     "ini": 5.9,
+     "fin": 6.28,
+     "p": 0.978
+    },
+    {
+     "w": "ni",
+     "ini": 6.28,
+     "fin": 6.42,
+     "p": 0.949
+    },
+    {
+     "w": "por",
+     "ini": 6.42,
+     "fin": 6.6,
+     "p": 1.0
+    },
+    {
+     "w": "dónde",
+     "ini": 6.6,
+     "fin": 6.82,
+     "p": 0.847
+    },
+    {
+     "w": "empezar.",
+     "ini": 6.82,
+     "fin": 7.18,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "n04_4a",
+     "texto": "La máquina que acababa de leer un mensaje cifrado en un segundo, delante de este libro, no sabía ni por dónde empezar.",
+     "ini": 0.54,
+     "fin": 7.18
+    }
+   ],
+   "final_db": -34.1,
+   "pico_db": -11.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 7.43,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.997,
+ "media_expr_st": 3.35,
+ "media_f0_hz": 90.0
+}

@@ -1,0 +1,315 @@
+{
+ "guion": "voyn16_22.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_12",
+   "texto": "O sea, que hay un orden. Alguien lo puso ahí. La máquina sabe qué hay dibujado al lado. Sabe imitar a quienes lo escribieron. Lo único que no sabe es qué dice.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.938,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.26,
+     "dur_s": 10.96,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "O sea, que hay un orden. Alguien lo puso ahí. La máquina sabe que hay dibujado al lado. Sabe imitar a quienes lo escribieron. Lo único que no sabe es que dice."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.938,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 102,
+     "expr_st": 2.47,
+     "dur_s": 11.2,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.794,
+     "transcripcion": "O sea, que hay un orden, alguien lo puso ahí, la máquina sabe que hay dibujado al lado,  sabe imitar a quienes lo escribieron, lo único que no sabe es que dice."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.938,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 3.34,
+     "dur_s": 11.6,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "O sea, que hay un orden.  Alguien lo puso ahí.  La máquina sabe que hay dibujado al lado.  Sabe imitar a quienes lo escribieron.  Lo único que no sabe es que dice."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.938,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 3.41,
+     "dur_s": 10.8,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.937,
+     "transcripcion": "O sea, que hay un orden. Alguien lo puso ahí. La máquina sabe que hay dibujado al lado.  Sabe imitar a quienes lo escribieron. Lo único que no sabe es que dice."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.969,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 3.05,
+     "dur_s": 11.04,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "O sea, que hay un orden.  Alguien lo puso ahí.  La máquina sabe que hay dibujado al lado.  Sabe imitar a quienes lo escribieron.  Lo único que no sabe es qué dice."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.938,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.76,
+     "dur_s": 12.08,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "O sea, que hay un orden, alguien lo puso ahí, la máquina sabe que hay dibujado al lado,  sabe imitar a quienes lo escribieron, lo único que no sabe es que dice."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.768
+    },
+    {
+     "w": "sea,",
+     "ini": 0.74,
+     "fin": 1.0,
+     "p": 0.857
+    },
+    {
+     "w": "que",
+     "ini": 1.42,
+     "fin": 1.64,
+     "p": 0.846
+    },
+    {
+     "w": "hay",
+     "ini": 1.64,
+     "fin": 1.8,
+     "p": 0.988
+    },
+    {
+     "w": "un",
+     "ini": 1.8,
+     "fin": 1.94,
+     "p": 0.997
+    },
+    {
+     "w": "orden.",
+     "ini": 1.94,
+     "fin": 2.14,
+     "p": 0.996
+    },
+    {
+     "w": "Alguien",
+     "ini": 2.86,
+     "fin": 3.14,
+     "p": 0.984
+    },
+    {
+     "w": "lo",
+     "ini": 3.14,
+     "fin": 3.26,
+     "p": 0.998
+    },
+    {
+     "w": "puso",
+     "ini": 3.26,
+     "fin": 3.52,
+     "p": 0.998
+    },
+    {
+     "w": "ahí.",
+     "ini": 3.52,
+     "fin": 3.74,
+     "p": 0.964
+    },
+    {
+     "w": "La",
+     "ini": 4.5,
+     "fin": 4.6,
+     "p": 0.987
+    },
+    {
+     "w": "máquina",
+     "ini": 4.6,
+     "fin": 4.88,
+     "p": 0.97
+    },
+    {
+     "w": "sabe",
+     "ini": 4.88,
+     "fin": 5.22,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 5.22,
+     "fin": 5.44,
+     "p": 0.772
+    },
+    {
+     "w": "hay",
+     "ini": 5.44,
+     "fin": 5.58,
+     "p": 0.979
+    },
+    {
+     "w": "dibujado",
+     "ini": 5.58,
+     "fin": 6.06,
+     "p": 0.997
+    },
+    {
+     "w": "al",
+     "ini": 6.06,
+     "fin": 6.18,
+     "p": 0.974
+    },
+    {
+     "w": "lado.",
+     "ini": 6.18,
+     "fin": 6.4,
+     "p": 0.995
+    },
+    {
+     "w": "Sabe",
+     "ini": 6.96,
+     "fin": 7.28,
+     "p": 0.935
+    },
+    {
+     "w": "imitar",
+     "ini": 7.28,
+     "fin": 7.64,
+     "p": 0.986
+    },
+    {
+     "w": "a",
+     "ini": 7.64,
+     "fin": 7.8,
+     "p": 0.997
+    },
+    {
+     "w": "quienes",
+     "ini": 7.8,
+     "fin": 7.92,
+     "p": 0.97
+    },
+    {
+     "w": "lo",
+     "ini": 7.92,
+     "fin": 8.14,
+     "p": 0.992
+    },
+    {
+     "w": "escribieron.",
+     "ini": 8.14,
+     "fin": 8.6,
+     "p": 0.979
+    },
+    {
+     "w": "Lo",
+     "ini": 9.26,
+     "fin": 9.38,
+     "p": 0.988
+    },
+    {
+     "w": "único",
+     "ini": 9.38,
+     "fin": 9.62,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 9.62,
+     "fin": 9.8,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 9.8,
+     "fin": 9.94,
+     "p": 0.993
+    },
+    {
+     "w": "sabe",
+     "ini": 9.94,
+     "fin": 10.18,
+     "p": 0.997
+    },
+    {
+     "w": "es",
+     "ini": 10.18,
+     "fin": 10.36,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 10.36,
+     "fin": 10.46,
+     "p": 0.919
+    },
+    {
+     "w": "dice.",
+     "ini": 10.46,
+     "fin": 10.66,
+     "p": 0.988
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_12a",
+     "texto": "O sea, que hay un orden. Alguien lo puso ahí. La máquina sabe qué hay dibujado al lado. Sabe imitar a quienes lo escribieron. Lo único que no sabe es qué dice.",
+     "ini": 0.0,
+     "fin": 10.66
+    }
+   ],
+   "final_db": -27.0,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 10.94,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.938,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.41,
+ "media_f0_hz": 98.0
+}

@@ -1,0 +1,333 @@
+{
+ "guion": "voyn16_20.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_10",
+   "texto": "No es una traducción. Esa clave hace trampa: deja que varios signos valgan la misma letra, y así siempre aparece algo. De cada cuatro palabras, tres no existen. Y una frase repetida puede ser casualidad.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 104,
+     "expr_st": 3.31,
+     "dur_s": 15.84,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "No es una traducción. Esa clave hace trampa. Deja que varios signos valgan la misma letra y así  siempre aparece algo. De cada cuatro palabras, tres no existen. Y una frase repetida puede ser casualidad."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 107,
+     "expr_st": 3.0,
+     "dur_s": 16.16,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "No es una traducción. Esa clave hace trampa. Deja que varios signos valgan la misma letra  y así siempre aparece algo. De cada cuatro palabras, tres no existen. Y una frase repetida  puede ser casualidad."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.55,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "No es una traducción. Esa clave hace trampa. Deja que varios signos valgan la misma letra,  y así siempre aparece algo. De cada cuatro palabras, tres no existen, y una frase repetida  puede ser casualidad."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 3.18,
+     "dur_s": 15.2,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "No es una traducción. Esa clave hace trampa. Deja que varios signos valgan la misma letra y así  siempre aparece algo. De cada cuatro palabras, tres no existen. Y una frase repetida puede ser casualidad."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 107,
+     "expr_st": 3.48,
+     "dur_s": 14.72,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.01,
+     "transcripcion": "No es una traducción. Esa clave hace trampa. Deja que varios signos valgan la misma letra,  y así siempre aparece algo. De cada cuatro palabras, tres no existen, y una frase repetida  puede ser casualidad."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 3.37,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "No es una traducción. Esa clave hace trampa. Deja que varios signos valgan la misma letra y así siempre aparece algo.  De cada cuatro palabras, tres no existen. Y una frase repetida puede ser casualidad."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.811
+    },
+    {
+     "w": "es",
+     "ini": 0.82,
+     "fin": 1.02,
+     "p": 0.994
+    },
+    {
+     "w": "una",
+     "ini": 1.02,
+     "fin": 1.18,
+     "p": 0.999
+    },
+    {
+     "w": "traducción.",
+     "ini": 1.18,
+     "fin": 1.76,
+     "p": 0.996
+    },
+    {
+     "w": "Esa",
+     "ini": 2.34,
+     "fin": 2.62,
+     "p": 0.987
+    },
+    {
+     "w": "clave",
+     "ini": 2.62,
+     "fin": 2.9,
+     "p": 0.997
+    },
+    {
+     "w": "hace",
+     "ini": 2.9,
+     "fin": 3.12,
+     "p": 0.991
+    },
+    {
+     "w": "trampa.",
+     "ini": 3.12,
+     "fin": 3.52,
+     "p": 0.978
+    },
+    {
+     "w": "Deja",
+     "ini": 4.14,
+     "fin": 4.38,
+     "p": 0.964
+    },
+    {
+     "w": "que",
+     "ini": 4.38,
+     "fin": 4.54,
+     "p": 0.998
+    },
+    {
+     "w": "varios",
+     "ini": 4.54,
+     "fin": 4.76,
+     "p": 0.999
+    },
+    {
+     "w": "signos",
+     "ini": 4.76,
+     "fin": 5.24,
+     "p": 0.973
+    },
+    {
+     "w": "valgan",
+     "ini": 5.24,
+     "fin": 5.58,
+     "p": 0.952
+    },
+    {
+     "w": "la",
+     "ini": 5.58,
+     "fin": 5.7,
+     "p": 0.999
+    },
+    {
+     "w": "misma",
+     "ini": 5.7,
+     "fin": 5.92,
+     "p": 0.999
+    },
+    {
+     "w": "letra,",
+     "ini": 5.92,
+     "fin": 6.36,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 6.8,
+     "fin": 6.96,
+     "p": 0.987
+    },
+    {
+     "w": "así",
+     "ini": 6.96,
+     "fin": 7.12,
+     "p": 0.998
+    },
+    {
+     "w": "siempre",
+     "ini": 7.12,
+     "fin": 7.56,
+     "p": 0.997
+    },
+    {
+     "w": "aparece",
+     "ini": 7.56,
+     "fin": 7.98,
+     "p": 0.997
+    },
+    {
+     "w": "algo.",
+     "ini": 7.98,
+     "fin": 8.3,
+     "p": 1.0
+    },
+    {
+     "w": "De",
+     "ini": 9.1,
+     "fin": 9.28,
+     "p": 0.991
+    },
+    {
+     "w": "cada",
+     "ini": 9.28,
+     "fin": 9.48,
+     "p": 0.998
+    },
+    {
+     "w": "cuatro",
+     "ini": 9.48,
+     "fin": 9.78,
+     "p": 0.91
+    },
+    {
+     "w": "palabras,",
+     "ini": 9.78,
+     "fin": 10.28,
+     "p": 0.998
+    },
+    {
+     "w": "tres",
+     "ini": 10.78,
+     "fin": 10.94,
+     "p": 0.961
+    },
+    {
+     "w": "no",
+     "ini": 10.94,
+     "fin": 11.18,
+     "p": 0.995
+    },
+    {
+     "w": "existen,",
+     "ini": 11.18,
+     "fin": 11.7,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 12.22,
+     "fin": 12.38,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 12.38,
+     "fin": 12.54,
+     "p": 0.999
+    },
+    {
+     "w": "frase",
+     "ini": 12.54,
+     "fin": 12.82,
+     "p": 0.997
+    },
+    {
+     "w": "repetida",
+     "ini": 12.82,
+     "fin": 13.4,
+     "p": 0.995
+    },
+    {
+     "w": "puede",
+     "ini": 13.4,
+     "fin": 13.66,
+     "p": 0.994
+    },
+    {
+     "w": "ser",
+     "ini": 13.66,
+     "fin": 13.92,
+     "p": 0.994
+    },
+    {
+     "w": "casualidad.",
+     "ini": 13.92,
+     "fin": 14.5,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_10a",
+     "texto": "No es una traducción. Esa clave hace trampa: deja que varios signos valgan la misma letra, y así siempre aparece algo. De cada cuatro palabras, tres no existen. Y una frase repetida puede ser casualidad.",
+     "ini": 0.0,
+     "fin": 14.5
+    }
+   ],
+   "final_db": -62.2,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": 0.3,
+  "duracion_s": 14.77,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 3.48,
+ "media_f0_hz": 107.0
+}

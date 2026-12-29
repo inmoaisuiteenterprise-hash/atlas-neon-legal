@@ -1,0 +1,321 @@
+{
+ "guion": "voyn16_15.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_5",
+   "texto": "Luego miró las plantas. En ochenta de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro. Nunca más. Puede ser un adorno. O puede ser su nombre.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.85,
+     "dur_s": 10.8,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "Luego miró las plantas. En 80 de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro.  Nunca más. Puede ser un adorno o puede ser su nombre."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.47,
+     "dur_s": 13.28,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.829,
+     "transcripcion": "Luego miró las plantas. En 80 de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro.  Nunca más. Puede ser un adorno. O puede ser su nombre."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 105,
+     "expr_st": 3.32,
+     "dur_s": 11.84,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Luego miró las plantas. En 80 de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro, nunca más. Puede ser un adorno o puede ser su nombre."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 2.72,
+     "dur_s": 11.84,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "Luego miró las plantas. En 80 de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro, nunca más. Puede ser un adorno, o puede ser su nombre."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 3.43,
+     "dur_s": 11.84,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "Luego miro las plantas. En 80 de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro, nunca más. Puede ser un adorno o puede ser su nombre."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 3.58,
+     "dur_s": 11.68,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Luego miró las plantas. En 80 de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro.  Nunca más. Puede ser un adorno. O puede ser su nombre."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Luego",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.89
+    },
+    {
+     "w": "miró",
+     "ini": 0.52,
+     "fin": 0.86,
+     "p": 0.834
+    },
+    {
+     "w": "las",
+     "ini": 0.86,
+     "fin": 1.02,
+     "p": 0.99
+    },
+    {
+     "w": "plantas.",
+     "ini": 1.02,
+     "fin": 1.54,
+     "p": 0.998
+    },
+    {
+     "w": "En",
+     "ini": 2.26,
+     "fin": 2.38,
+     "p": 0.991
+    },
+    {
+     "w": "80",
+     "ini": 2.38,
+     "fin": 2.7,
+     "p": 0.803
+    },
+    {
+     "w": "de",
+     "ini": 2.7,
+     "fin": 2.92,
+     "p": 0.974
+    },
+    {
+     "w": "ellas,",
+     "ini": 2.92,
+     "fin": 3.16,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 3.66,
+     "fin": 3.72,
+     "p": 0.989
+    },
+    {
+     "w": "primera",
+     "ini": 3.72,
+     "fin": 3.96,
+     "p": 0.996
+    },
+    {
+     "w": "palabra",
+     "ini": 3.96,
+     "fin": 4.34,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 4.34,
+     "fin": 4.5,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 4.5,
+     "fin": 4.6,
+     "p": 0.998
+    },
+    {
+     "w": "página",
+     "ini": 4.6,
+     "fin": 4.92,
+     "p": 0.988
+    },
+    {
+     "w": "no",
+     "ini": 4.92,
+     "fin": 5.24,
+     "p": 0.983
+    },
+    {
+     "w": "vuelve",
+     "ini": 5.24,
+     "fin": 5.56,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 5.56,
+     "fin": 5.64,
+     "p": 0.991
+    },
+    {
+     "w": "aparecer",
+     "ini": 5.64,
+     "fin": 5.94,
+     "p": 0.932
+    },
+    {
+     "w": "en",
+     "ini": 5.94,
+     "fin": 6.14,
+     "p": 0.998
+    },
+    {
+     "w": "todo",
+     "ini": 6.14,
+     "fin": 6.3,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 6.3,
+     "fin": 6.48,
+     "p": 0.997
+    },
+    {
+     "w": "libro.",
+     "ini": 6.48,
+     "fin": 6.68,
+     "p": 0.998
+    },
+    {
+     "w": "Nunca",
+     "ini": 7.44,
+     "fin": 7.78,
+     "p": 0.874
+    },
+    {
+     "w": "más.",
+     "ini": 7.78,
+     "fin": 8.02,
+     "p": 0.977
+    },
+    {
+     "w": "Puede",
+     "ini": 8.84,
+     "fin": 9.18,
+     "p": 0.974
+    },
+    {
+     "w": "ser",
+     "ini": 9.18,
+     "fin": 9.34,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 9.34,
+     "fin": 9.5,
+     "p": 0.946
+    },
+    {
+     "w": "adorno.",
+     "ini": 9.5,
+     "fin": 9.86,
+     "p": 0.975
+    },
+    {
+     "w": "O",
+     "ini": 10.44,
+     "fin": 10.74,
+     "p": 0.962
+    },
+    {
+     "w": "puede",
+     "ini": 10.74,
+     "fin": 10.96,
+     "p": 0.996
+    },
+    {
+     "w": "ser",
+     "ini": 10.96,
+     "fin": 11.16,
+     "p": 0.999
+    },
+    {
+     "w": "su",
+     "ini": 11.16,
+     "fin": 11.3,
+     "p": 0.996
+    },
+    {
+     "w": "nombre.",
+     "ini": 11.3,
+     "fin": 11.52,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_5a",
+     "texto": "Luego miró las plantas. En ochenta de ellas, la primera palabra de la página no vuelve a aparecer en todo el libro. Nunca más. Puede ser un adorno. O puede ser su nombre.",
+     "ini": 0.0,
+     "fin": 11.52
+    }
+   ],
+   "final_db": -31.9,
+   "pico_db": -11.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 12.15,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.97,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.58,
+ "media_f0_hz": 100.0
+}

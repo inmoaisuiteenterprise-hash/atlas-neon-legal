@@ -1,0 +1,429 @@
+{
+ "guion": "voyn16_11.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_1",
+   "texto": "Entonces volví a la máquina. Y esta vez no le pedí que lo leyera. Le pregunté qué veía. Le enseñé unas páginas con su dibujo. En las demás, se lo escondí. Solo le dejé las palabras. Y le pregunté qué había al lado: una planta, o mujeres en el agua.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.94,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.72,
+     "dur_s": 17.36,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.987,
+     "transcripcion": "Entonces volví a la máquina. Y esta vez no le pedí que lo leyera. Le pregunté que veía. Le enseñé unas páginas con su dibujo.  En las demás, se lo escondí. Sólo le dejé las palabras. Y le pregunté qué había lado. Una planta o mujeres en el agua."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.98,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 3.54,
+     "dur_s": 18.08,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "Entonces volví a la máquina. Y esta vez no le pedí que lo leyera. Le pregunté qué veía. Le enseñé unas páginas con su dibujo.  En las demás se lo escondí. Sólo le dejé las palabras. Y le pregunté qué había al lado. Una planta o mujeres en el agua."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.98,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 104,
+     "expr_st": 3.19,
+     "dur_s": 17.6,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "Entonces volví a la máquina y esta vez no le pedí que lo leyera. Le pregunté qué  veía. Le enseñé unas páginas con su dibujo. En las demás se lo escondí. Sólo  le dejé las palabras. Y le pregunté qué había al lado una planta o mujeres en  el agua."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.98,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 104,
+     "expr_st": 3.48,
+     "dur_s": 17.84,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "Entonces volví a la máquina y esta vez no le pedí que lo leyera. Le pregunté qué veía. Le enseñé unas páginas con su dibujo. En las demás se lo escondí.  Sólo le dejé las palabras y le pregunté qué había al lado, una planta o mujeres en el agua."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.98,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.46,
+     "dur_s": 16.4,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.837,
+     "transcripcion": "Entonces volví a la máquina, y esta vez no le pedí que lo leyera.  Le pregunté qué veía, le enseñé unas páginas con su dibujo.  En las demás, se lo escondí.  Sólo le dejé las palabras y le pregunté qué había al lado,  una planta o mujeres en el agua."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.96,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 3.33,
+     "dur_s": 18.56,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.948,
+     "transcripcion": "Entonces volví a la máquina y esta vez no le pedí que lo leyera. Le pregunté que veía. Le enseñé unas páginas con su dibujo.  En las demás, se lo escondí. Sólo le dejé las palabras. Y le pregunté qué había al lado, una planta o mujeres en el agua."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Entonces",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.806
+    },
+    {
+     "w": "volví",
+     "ini": 0.78,
+     "fin": 1.28,
+     "p": 0.839
+    },
+    {
+     "w": "a",
+     "ini": 1.28,
+     "fin": 1.32,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 1.32,
+     "fin": 1.44,
+     "p": 0.997
+    },
+    {
+     "w": "máquina.",
+     "ini": 1.44,
+     "fin": 1.74,
+     "p": 0.994
+    },
+    {
+     "w": "Y",
+     "ini": 2.54,
+     "fin": 2.6,
+     "p": 0.893
+    },
+    {
+     "w": "esta",
+     "ini": 2.6,
+     "fin": 2.78,
+     "p": 0.985
+    },
+    {
+     "w": "vez",
+     "ini": 2.78,
+     "fin": 2.94,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 2.94,
+     "fin": 3.14,
+     "p": 0.979
+    },
+    {
+     "w": "le",
+     "ini": 3.14,
+     "fin": 3.24,
+     "p": 0.994
+    },
+    {
+     "w": "pedí",
+     "ini": 3.24,
+     "fin": 3.54,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 3.54,
+     "fin": 3.62,
+     "p": 0.984
+    },
+    {
+     "w": "lo",
+     "ini": 3.62,
+     "fin": 3.74,
+     "p": 0.996
+    },
+    {
+     "w": "leyera.",
+     "ini": 3.74,
+     "fin": 4.12,
+     "p": 0.88
+    },
+    {
+     "w": "Le",
+     "ini": 4.76,
+     "fin": 4.94,
+     "p": 0.988
+    },
+    {
+     "w": "pregunté",
+     "ini": 4.94,
+     "fin": 5.42,
+     "p": 0.963
+    },
+    {
+     "w": "qué",
+     "ini": 5.42,
+     "fin": 5.54,
+     "p": 0.779
+    },
+    {
+     "w": "veía.",
+     "ini": 5.54,
+     "fin": 5.9,
+     "p": 0.981
+    },
+    {
+     "w": "Le",
+     "ini": 6.78,
+     "fin": 6.92,
+     "p": 0.992
+    },
+    {
+     "w": "enseñé",
+     "ini": 6.92,
+     "fin": 7.3,
+     "p": 0.983
+    },
+    {
+     "w": "unas",
+     "ini": 7.3,
+     "fin": 7.46,
+     "p": 0.979
+    },
+    {
+     "w": "páginas",
+     "ini": 7.46,
+     "fin": 7.98,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 7.98,
+     "fin": 8.1,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 8.1,
+     "fin": 8.24,
+     "p": 0.997
+    },
+    {
+     "w": "dibujo.",
+     "ini": 8.24,
+     "fin": 8.84,
+     "p": 0.996
+    },
+    {
+     "w": "En",
+     "ini": 9.46,
+     "fin": 9.6,
+     "p": 0.985
+    },
+    {
+     "w": "las",
+     "ini": 9.6,
+     "fin": 9.72,
+     "p": 0.994
+    },
+    {
+     "w": "demás",
+     "ini": 9.72,
+     "fin": 10.06,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 10.06,
+     "fin": 10.52,
+     "p": 0.526
+    },
+    {
+     "w": "lo",
+     "ini": 10.52,
+     "fin": 10.62,
+     "p": 0.983
+    },
+    {
+     "w": "escondí.",
+     "ini": 10.62,
+     "fin": 11.1,
+     "p": 0.998
+    },
+    {
+     "w": "Sólo",
+     "ini": 11.82,
+     "fin": 12.14,
+     "p": 0.82
+    },
+    {
+     "w": "le",
+     "ini": 12.14,
+     "fin": 12.26,
+     "p": 0.991
+    },
+    {
+     "w": "dejé",
+     "ini": 12.26,
+     "fin": 12.52,
+     "p": 0.955
+    },
+    {
+     "w": "las",
+     "ini": 12.52,
+     "fin": 12.64,
+     "p": 0.996
+    },
+    {
+     "w": "palabras.",
+     "ini": 12.64,
+     "fin": 13.0,
+     "p": 0.999
+    },
+    {
+     "w": "Y",
+     "ini": 13.82,
+     "fin": 13.92,
+     "p": 0.968
+    },
+    {
+     "w": "le",
+     "ini": 13.92,
+     "fin": 14.0,
+     "p": 0.993
+    },
+    {
+     "w": "pregunté",
+     "ini": 14.0,
+     "fin": 14.42,
+     "p": 0.993
+    },
+    {
+     "w": "qué",
+     "ini": 14.42,
+     "fin": 14.52,
+     "p": 0.917
+    },
+    {
+     "w": "había",
+     "ini": 14.52,
+     "fin": 14.7,
+     "p": 0.998
+    },
+    {
+     "w": "al",
+     "ini": 14.7,
+     "fin": 14.92,
+     "p": 0.887
+    },
+    {
+     "w": "lado.",
+     "ini": 14.92,
+     "fin": 15.12,
+     "p": 0.995
+    },
+    {
+     "w": "Una",
+     "ini": 15.7,
+     "fin": 15.92,
+     "p": 0.941
+    },
+    {
+     "w": "planta",
+     "ini": 15.92,
+     "fin": 16.52,
+     "p": 0.993
+    },
+    {
+     "w": "o",
+     "ini": 16.52,
+     "fin": 16.9,
+     "p": 0.555
+    },
+    {
+     "w": "mujeres",
+     "ini": 16.9,
+     "fin": 17.22,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 17.22,
+     "fin": 17.46,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 17.46,
+     "fin": 17.56,
+     "p": 1.0
+    },
+    {
+     "w": "agua.",
+     "ini": 17.56,
+     "fin": 17.74,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_1a",
+     "texto": "Entonces volví a la máquina. Y esta vez no le pedí que lo leyera. Le pregunté qué veía.",
+     "ini": 0.0,
+     "fin": 5.9
+    },
+    {
+     "id": "n11_1b",
+     "texto": "Le enseñé unas páginas con su dibujo. En las demás, se lo escondí. Solo le dejé las palabras. Y le pregunté qué había al lado: una planta, o mujeres en el agua.",
+     "ini": 6.78,
+     "fin": 17.74
+    }
+   ],
+   "final_db": -77.4,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 18.27,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.98,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.54,
+ "media_f0_hz": 102.0
+}

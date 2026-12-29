@@ -1,0 +1,417 @@
+{
+ "guion": "voyn16_21.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_11",
+   "texto": "Me había pasado lo mismo que a Newbold. Miré tanto dentro del libro, que el libro me habló. Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar. Y el libro mezclado casi se calló. Salían menos de la mitad de las palabras.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.979,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.64,
+     "dur_s": 16.4,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "Me había pasado lo mismo que a Newbold.  Miré tanto dentro del libro que el libro me habló.  Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar.  Y el libro mezclado casi se cayó.  Salían menos de la mitad de las palabras."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.917,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 1.71,
+     "dur_s": 16.64,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.661,
+     "transcripcion": "Me había pasado lo mismo que a Newbold. Miré tanto dentro del libro que el libro me habló. Para salir de dudas, mezclea las arlas letras del libro y volví a preguntar. Y el libro mezclado casi se cayó. Salían menos de la mitad de las palabras."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.0,
+     "dur_s": 17.04,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "Me había pasado lo mismo que a Newbold. Miré tanto dentro del libro que el libro me habló. Para salir de dudas, mezclea las arlas letras del libro y volví a preguntar.  Y el libro mezclado casi se cayó. Salían menos de la mitad de las palabras."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.917,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.57,
+     "dur_s": 16.08,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "Me había pasado lo mismo que a Newbold.  Miré tanto dentro del libro que el libro me habló.  Para salir de dudas, mezclea las arlas letras del libro y volví a preguntar.  Y el libro mezclado casi se cayó, salían menos de la mitad de las palabras."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.979,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.34,
+     "dur_s": 16.64,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "Me había pasado lo mismo que a Newbold, miré tanto dentro del libro, que el libro me habló.  Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar.  Y el libro mezclado casi se cayó, salían menos de la mitad de las palabras."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.979,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.81,
+     "dur_s": 16.08,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.889,
+     "transcripcion": "Me había pasado lo mismo que a Newbold.  Miré tanto dentro del libro que el libro me habló.  Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar, y el  libro mezclado casi se cayó.  Salían menos de la mitad de las palabras."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Me",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.715
+    },
+    {
+     "w": "había",
+     "ini": 0.86,
+     "fin": 1.08,
+     "p": 0.995
+    },
+    {
+     "w": "pasado",
+     "ini": 1.08,
+     "fin": 1.38,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 1.38,
+     "fin": 1.6,
+     "p": 0.999
+    },
+    {
+     "w": "mismo",
+     "ini": 1.6,
+     "fin": 1.86,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 1.86,
+     "fin": 2.1,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 2.1,
+     "fin": 2.16,
+     "p": 0.969
+    },
+    {
+     "w": "Newbold.",
+     "ini": 2.16,
+     "fin": 2.58,
+     "p": 0.739
+    },
+    {
+     "w": "Miré",
+     "ini": 3.24,
+     "fin": 3.66,
+     "p": 0.819
+    },
+    {
+     "w": "tanto",
+     "ini": 3.66,
+     "fin": 3.88,
+     "p": 0.997
+    },
+    {
+     "w": "dentro",
+     "ini": 3.88,
+     "fin": 4.22,
+     "p": 0.995
+    },
+    {
+     "w": "del",
+     "ini": 4.22,
+     "fin": 4.48,
+     "p": 0.987
+    },
+    {
+     "w": "libro",
+     "ini": 4.48,
+     "fin": 4.74,
+     "p": 0.987
+    },
+    {
+     "w": "que",
+     "ini": 4.74,
+     "fin": 5.28,
+     "p": 0.571
+    },
+    {
+     "w": "el",
+     "ini": 5.28,
+     "fin": 5.44,
+     "p": 0.992
+    },
+    {
+     "w": "libro",
+     "ini": 5.44,
+     "fin": 5.6,
+     "p": 0.994
+    },
+    {
+     "w": "me",
+     "ini": 5.6,
+     "fin": 5.78,
+     "p": 0.998
+    },
+    {
+     "w": "habló.",
+     "ini": 5.78,
+     "fin": 6.12,
+     "p": 0.941
+    },
+    {
+     "w": "Para",
+     "ini": 6.62,
+     "fin": 6.82,
+     "p": 0.992
+    },
+    {
+     "w": "salir",
+     "ini": 6.82,
+     "fin": 7.06,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 7.06,
+     "fin": 7.24,
+     "p": 0.998
+    },
+    {
+     "w": "dudas,",
+     "ini": 7.24,
+     "fin": 7.66,
+     "p": 0.995
+    },
+    {
+     "w": "mezclé",
+     "ini": 8.02,
+     "fin": 8.34,
+     "p": 0.64
+    },
+    {
+     "w": "al",
+     "ini": 8.34,
+     "fin": 8.48,
+     "p": 0.784
+    },
+    {
+     "w": "azar",
+     "ini": 8.48,
+     "fin": 8.78,
+     "p": 0.971
+    },
+    {
+     "w": "las",
+     "ini": 8.78,
+     "fin": 8.92,
+     "p": 0.992
+    },
+    {
+     "w": "letras",
+     "ini": 8.92,
+     "fin": 9.28,
+     "p": 0.994
+    },
+    {
+     "w": "del",
+     "ini": 9.28,
+     "fin": 9.4,
+     "p": 0.991
+    },
+    {
+     "w": "libro",
+     "ini": 9.4,
+     "fin": 9.68,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 9.68,
+     "fin": 9.88,
+     "p": 0.967
+    },
+    {
+     "w": "volví",
+     "ini": 9.88,
+     "fin": 10.2,
+     "p": 0.904
+    },
+    {
+     "w": "a",
+     "ini": 10.2,
+     "fin": 10.24,
+     "p": 0.998
+    },
+    {
+     "w": "preguntar,",
+     "ini": 10.24,
+     "fin": 10.86,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 11.18,
+     "fin": 11.34,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 11.34,
+     "fin": 11.46,
+     "p": 0.998
+    },
+    {
+     "w": "libro",
+     "ini": 11.46,
+     "fin": 11.64,
+     "p": 0.997
+    },
+    {
+     "w": "mezclado",
+     "ini": 11.64,
+     "fin": 12.18,
+     "p": 0.991
+    },
+    {
+     "w": "casi",
+     "ini": 12.18,
+     "fin": 12.46,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 12.46,
+     "fin": 12.68,
+     "p": 0.999
+    },
+    {
+     "w": "cayó.",
+     "ini": 12.68,
+     "fin": 13.02,
+     "p": 0.984
+    },
+    {
+     "w": "Salían",
+     "ini": 13.76,
+     "fin": 14.18,
+     "p": 0.94
+    },
+    {
+     "w": "menos",
+     "ini": 14.18,
+     "fin": 14.42,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 14.42,
+     "fin": 14.64,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 14.64,
+     "fin": 14.7,
+     "p": 0.999
+    },
+    {
+     "w": "mitad",
+     "ini": 14.7,
+     "fin": 14.94,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 14.94,
+     "fin": 15.12,
+     "p": 0.999
+    },
+    {
+     "w": "las",
+     "ini": 15.12,
+     "fin": 15.24,
+     "p": 0.995
+    },
+    {
+     "w": "palabras.",
+     "ini": 15.24,
+     "fin": 15.54,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_11a",
+     "texto": "Me había pasado lo mismo que a Newbold. Miré tanto dentro del libro, que el libro me habló.",
+     "ini": 0.0,
+     "fin": 6.12
+    },
+    {
+     "id": "n11_11b",
+     "texto": "Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar. Y el libro mezclado casi se calló. Salían menos de la mitad de las palabras.",
+     "ini": 6.62,
+     "fin": 15.54
+    }
+   ],
+   "final_db": -84.6,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 16.16,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.979,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 2.81,
+ "media_f0_hz": 94.0
+}

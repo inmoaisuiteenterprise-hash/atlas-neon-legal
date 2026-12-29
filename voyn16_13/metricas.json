@@ -1,0 +1,345 @@
+{
+ "guion": "voyn16_13.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_3",
+   "texto": "Le pregunté también quién había escrito cada página. Sin enseñarle la letra, solo con las palabras. Acertó casi nueve de cada diez. Cada una de aquellas personas tenía su manera de hablar. Y ninguna dijo su nombre.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.27,
+     "dur_s": 13.6,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.777,
+     "transcripcion": "Le pregunté también quién había escrito cada página, sin enseñarle la letra solo con las  palabras. Hacer tocó casi nueve de cada diez. Cada una de aquellas personas tenía su manera de  hablar. Y ninguna dijo su nombre."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 2.64,
+     "dur_s": 14.16,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "Le pregunté también quién había escrito cada página, sin enseñarle la letra, solo con las palabras,  hacer tocas y nueve de cada diez. Cada una de aquellas personas tenía su manera de hablar, y ninguna dijo su nombre."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.921,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.08,
+     "dur_s": 14.08,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Le pregunté también quién había escrito cada página, sin enseñarle la letra,  solo con las palabras, hacer tocas y nueve de cada diez. Cada una de aquellas personas tenía su  manera de hablar, y ninguna dijo su nombre."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.62,
+     "dur_s": 13.84,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Le pregunté también quién había escrito cada página, sin enseñarle la letra, solo con  las palabras.  Acertó casi nueve de cada diez.  Cada una de aquellas personas tenía su manera de hablar, y ninguna dijo su nombre."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 2.82,
+     "dur_s": 15.28,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "Le pregunté también quién había escrito cada página, sin enseñarle la letra, solo con  las palabras.  Hacer tocó casi nueve de cada diez.  Cada una de aquellas personas tenía su manera de hablar, y ninguna dijo su nombre."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 2.49,
+     "dur_s": 14.56,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "Le pregunté también quién había escrito cada página, sin enseñarle la letra, solo con las palabras.  Acertó casi nueve de cada diez. Cada una de aquellas personas tenía su manera de hablar, y ninguna dijo su nombre."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Le",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.794
+    },
+    {
+     "w": "pregunté",
+     "ini": 0.84,
+     "fin": 1.28,
+     "p": 0.902
+    },
+    {
+     "w": "también",
+     "ini": 1.28,
+     "fin": 1.46,
+     "p": 0.968
+    },
+    {
+     "w": "quién",
+     "ini": 1.46,
+     "fin": 1.74,
+     "p": 0.945
+    },
+    {
+     "w": "había",
+     "ini": 1.74,
+     "fin": 2.02,
+     "p": 0.99
+    },
+    {
+     "w": "escrito",
+     "ini": 2.02,
+     "fin": 2.32,
+     "p": 0.996
+    },
+    {
+     "w": "cada",
+     "ini": 2.32,
+     "fin": 2.62,
+     "p": 0.995
+    },
+    {
+     "w": "página,",
+     "ini": 2.62,
+     "fin": 3.04,
+     "p": 0.994
+    },
+    {
+     "w": "sin",
+     "ini": 3.46,
+     "fin": 3.66,
+     "p": 0.993
+    },
+    {
+     "w": "enseñarle",
+     "ini": 3.66,
+     "fin": 4.2,
+     "p": 0.987
+    },
+    {
+     "w": "la",
+     "ini": 4.2,
+     "fin": 4.34,
+     "p": 0.998
+    },
+    {
+     "w": "letra,",
+     "ini": 4.34,
+     "fin": 4.64,
+     "p": 0.996
+    },
+    {
+     "w": "solo",
+     "ini": 5.08,
+     "fin": 5.32,
+     "p": 0.542
+    },
+    {
+     "w": "con",
+     "ini": 5.32,
+     "fin": 5.5,
+     "p": 0.999
+    },
+    {
+     "w": "las",
+     "ini": 5.5,
+     "fin": 5.64,
+     "p": 0.992
+    },
+    {
+     "w": "palabras.",
+     "ini": 5.64,
+     "fin": 5.98,
+     "p": 0.999
+    },
+    {
+     "w": "Acertó",
+     "ini": 6.84,
+     "fin": 7.3,
+     "p": 0.753
+    },
+    {
+     "w": "casi",
+     "ini": 7.3,
+     "fin": 7.48,
+     "p": 0.999
+    },
+    {
+     "w": "nueve",
+     "ini": 7.48,
+     "fin": 7.9,
+     "p": 0.863
+    },
+    {
+     "w": "de",
+     "ini": 7.9,
+     "fin": 8.0,
+     "p": 0.997
+    },
+    {
+     "w": "cada",
+     "ini": 8.0,
+     "fin": 8.18,
+     "p": 0.999
+    },
+    {
+     "w": "diez.",
+     "ini": 8.18,
+     "fin": 8.44,
+     "p": 0.97
+    },
+    {
+     "w": "Cada",
+     "ini": 9.44,
+     "fin": 9.64,
+     "p": 0.981
+    },
+    {
+     "w": "una",
+     "ini": 9.64,
+     "fin": 9.92,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 9.92,
+     "fin": 10.04,
+     "p": 0.999
+    },
+    {
+     "w": "aquellas",
+     "ini": 10.04,
+     "fin": 10.38,
+     "p": 0.996
+    },
+    {
+     "w": "personas",
+     "ini": 10.38,
+     "fin": 10.78,
+     "p": 0.997
+    },
+    {
+     "w": "tenía",
+     "ini": 10.78,
+     "fin": 11.12,
+     "p": 0.938
+    },
+    {
+     "w": "su",
+     "ini": 11.12,
+     "fin": 11.28,
+     "p": 0.998
+    },
+    {
+     "w": "manera",
+     "ini": 11.28,
+     "fin": 11.5,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 11.5,
+     "fin": 11.7,
+     "p": 1.0
+    },
+    {
+     "w": "hablar,",
+     "ini": 11.7,
+     "fin": 11.92,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 12.5,
+     "fin": 12.7,
+     "p": 0.992
+    },
+    {
+     "w": "ninguna",
+     "ini": 12.7,
+     "fin": 13.0,
+     "p": 0.978
+    },
+    {
+     "w": "dijo",
+     "ini": 13.0,
+     "fin": 13.3,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 13.3,
+     "fin": 13.46,
+     "p": 0.999
+    },
+    {
+     "w": "nombre.",
+     "ini": 13.46,
+     "fin": 13.7,
+     "p": 1.0
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_3a",
+     "texto": "Le pregunté también quién había escrito cada página. Sin enseñarle la letra, solo con las palabras. Acertó casi nueve de cada diez. Cada una de aquellas personas tenía su manera de hablar. Y ninguna dijo su nombre.",
+     "ini": 0.0,
+     "fin": 13.7
+    }
+   ],
+   "final_db": -29.0,
+   "pico_db": -12.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 14.04,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 2.62,
+ "media_f0_hz": 98.0
+}

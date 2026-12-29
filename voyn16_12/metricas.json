@@ -1,0 +1,297 @@
+{
+ "guion": "voyn16_12.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n11_2",
+   "texto": "Ciento cuarenta y siete páginas. No falló ni una. No sabe leer el libro. Pero el libro cambia de palabras según lo que tiene dibujado al lado. Y ella lo nota.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.871,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.0,
+     "dur_s": 11.04,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.809,
+     "transcripcion": "147 páginas. No falló ni una. No sabe leer el libro. Pero el libro cambia de palabras, según lo que tiene dibujado al lado. Y ella lo nota."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.871,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 3.07,
+     "dur_s": 9.2,
+     "vocales_s": 5.87,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "147 páginas. No falló ni una. No sabe leer el libro. Pero el libro cambia de palabras según  lo que tiene dibujado al lado. Y ella lo nota."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.871,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.98,
+     "dur_s": 11.12,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "147 páginas. No falló ni una. No sabe leer el libro. Pero el libro cambia de  palabras según lo que tiene dibujado al lado. Y ella lo nota."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.871,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 3.46,
+     "dur_s": 11.12,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "147 páginas. No falló ni una. No sabe leer el libro, pero el libro cambia de palabras  según lo que tiene dibujado al lado, y ella lo nota."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.839,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 3.06,
+     "dur_s": 10.8,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.786,
+     "transcripcion": "147 páginas. No falló ni una. No sabe leer el libro, pero el libro cambia de  palabra según lo que tiene dibujado al lado. Y ella lo nota."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.871,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 97,
+     "expr_st": 3.2,
+     "dur_s": 10.4,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "147 páginas. No falló ni una. No sabe leer el libro, pero el libro cambia de palabras  según lo que tiene dibujado al lado, y ella lo nota."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "147",
+     "ini": 1.64,
+     "fin": 2.12,
+     "p": 0.827
+    },
+    {
+     "w": "páginas.",
+     "ini": 2.12,
+     "fin": 2.6,
+     "p": 0.96
+    },
+    {
+     "w": "No",
+     "ini": 3.18,
+     "fin": 3.48,
+     "p": 0.953
+    },
+    {
+     "w": "falló",
+     "ini": 3.48,
+     "fin": 3.82,
+     "p": 0.938
+    },
+    {
+     "w": "ni",
+     "ini": 3.82,
+     "fin": 4.0,
+     "p": 0.996
+    },
+    {
+     "w": "una.",
+     "ini": 4.0,
+     "fin": 4.22,
+     "p": 0.998
+    },
+    {
+     "w": "No",
+     "ini": 4.84,
+     "fin": 5.12,
+     "p": 0.983
+    },
+    {
+     "w": "sabe",
+     "ini": 5.12,
+     "fin": 5.38,
+     "p": 0.997
+    },
+    {
+     "w": "leer",
+     "ini": 5.38,
+     "fin": 5.62,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 5.62,
+     "fin": 5.82,
+     "p": 0.998
+    },
+    {
+     "w": "libro,",
+     "ini": 5.82,
+     "fin": 6.02,
+     "p": 0.997
+    },
+    {
+     "w": "pero",
+     "ini": 6.64,
+     "fin": 6.82,
+     "p": 0.988
+    },
+    {
+     "w": "el",
+     "ini": 6.82,
+     "fin": 6.96,
+     "p": 0.999
+    },
+    {
+     "w": "libro",
+     "ini": 6.96,
+     "fin": 7.14,
+     "p": 0.998
+    },
+    {
+     "w": "cambia",
+     "ini": 7.14,
+     "fin": 7.56,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 7.56,
+     "fin": 7.66,
+     "p": 0.999
+    },
+    {
+     "w": "palabras",
+     "ini": 7.66,
+     "fin": 8.06,
+     "p": 0.373
+    },
+    {
+     "w": "según",
+     "ini": 8.06,
+     "fin": 8.4,
+     "p": 0.963
+    },
+    {
+     "w": "lo",
+     "ini": 8.4,
+     "fin": 8.6,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 8.6,
+     "fin": 8.7,
+     "p": 0.999
+    },
+    {
+     "w": "tiene",
+     "ini": 8.7,
+     "fin": 8.94,
+     "p": 0.999
+    },
+    {
+     "w": "dibujado",
+     "ini": 8.94,
+     "fin": 9.44,
+     "p": 0.997
+    },
+    {
+     "w": "al",
+     "ini": 9.44,
+     "fin": 9.58,
+     "p": 0.992
+    },
+    {
+     "w": "lado,",
+     "ini": 9.58,
+     "fin": 9.84,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 10.16,
+     "fin": 10.42,
+     "p": 0.993
+    },
+    {
+     "w": "ella",
+     "ini": 10.42,
+     "fin": 10.58,
+     "p": 0.994
+    },
+    {
+     "w": "lo",
+     "ini": 10.58,
+     "fin": 10.74,
+     "p": 0.995
+    },
+    {
+     "w": "nota.",
+     "ini": 10.74,
+     "fin": 10.96,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "n11_2a",
+     "texto": "Ciento cuarenta y siete páginas. No falló ni una.",
+     "ini": 2.12,
+     "fin": 4.22
+    },
+    {
+     "id": "n11_2b",
+     "texto": "No sabe leer el libro. Pero el libro cambia de palabras según lo que tiene dibujado al lado. Y ella lo nota.",
+     "ini": 4.84,
+     "fin": 10.96
+    }
+   ],
+   "final_db": -29.1,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 11.19,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.871,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.46,
+ "media_f0_hz": 105.0
+}

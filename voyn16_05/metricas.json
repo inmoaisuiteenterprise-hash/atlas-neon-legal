@@ -1,0 +1,291 @@
+{
+ "guion": "voyn16_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n04_1",
+   "texto": "Hasta aquí, lo que se ve. Y esto es lo que hice yo. Le di el texto entero a una inteligencia artificial, y le pedí que lo descifrara.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.31,
+     "dur_s": 9.2,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Hasta aquí, lo que se ve, y esto es lo que hice yo. Le di el texto entero a una  inteligencia artificial y le pedí que lo descifrara."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.18,
+     "dur_s": 8.96,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.813,
+     "transcripcion": "Hasta aquí lo que se ve y esto es lo que hice yo le di el texto entero a una  inteligencia artificial y le pedí que lo descifrara"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 2.74,
+     "dur_s": 9.84,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.898,
+     "transcripcion": "Hasta aquí lo que se ve, y esto es lo que hice yo. Le di el texto entero a una  inteligencia artificial y le pedí que lo descifrara."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.58,
+     "dur_s": 9.36,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.872,
+     "transcripcion": "hasta aquí lo que se ve y esto es lo que hice yo le di el texto entero a una  inteligencia artificial y le pedí que lo descifrara"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 102,
+     "expr_st": 2.78,
+     "dur_s": 9.44,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Hasta aquí lo que se ve y esto es lo que hice yo. Le di el texto entero a una  inteligencia artificial y le pedí que lo descifrara."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 99,
+     "expr_st": 2.46,
+     "dur_s": 8.72,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "Hasta aquí lo que se ve y esto es lo que hice yo, le di el texto entero a una inteligencia artificial y le pedí que lo descifrara."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hasta",
+     "ini": 0.48,
+     "fin": 0.9,
+     "p": 0.622
+    },
+    {
+     "w": "aquí",
+     "ini": 0.9,
+     "fin": 1.2,
+     "p": 0.988
+    },
+    {
+     "w": "lo",
+     "ini": 1.2,
+     "fin": 1.7,
+     "p": 0.519
+    },
+    {
+     "w": "que",
+     "ini": 1.7,
+     "fin": 1.84,
+     "p": 0.993
+    },
+    {
+     "w": "se",
+     "ini": 1.84,
+     "fin": 1.98,
+     "p": 0.998
+    },
+    {
+     "w": "ve",
+     "ini": 1.98,
+     "fin": 2.16,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 2.16,
+     "fin": 3.0,
+     "p": 0.312
+    },
+    {
+     "w": "esto",
+     "ini": 3.0,
+     "fin": 3.24,
+     "p": 0.978
+    },
+    {
+     "w": "es",
+     "ini": 3.24,
+     "fin": 3.38,
+     "p": 0.997
+    },
+    {
+     "w": "lo",
+     "ini": 3.38,
+     "fin": 3.5,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 3.5,
+     "fin": 3.64,
+     "p": 0.997
+    },
+    {
+     "w": "hice",
+     "ini": 3.64,
+     "fin": 3.8,
+     "p": 0.999
+    },
+    {
+     "w": "yo.",
+     "ini": 3.8,
+     "fin": 4.06,
+     "p": 0.993
+    },
+    {
+     "w": "Le",
+     "ini": 4.88,
+     "fin": 5.12,
+     "p": 0.968
+    },
+    {
+     "w": "di",
+     "ini": 5.12,
+     "fin": 5.28,
+     "p": 0.816
+    },
+    {
+     "w": "el",
+     "ini": 5.28,
+     "fin": 5.4,
+     "p": 0.993
+    },
+    {
+     "w": "texto",
+     "ini": 5.4,
+     "fin": 5.66,
+     "p": 0.999
+    },
+    {
+     "w": "entero",
+     "ini": 5.66,
+     "fin": 6.12,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 6.12,
+     "fin": 6.3,
+     "p": 0.991
+    },
+    {
+     "w": "una",
+     "ini": 6.3,
+     "fin": 6.48,
+     "p": 0.998
+    },
+    {
+     "w": "inteligencia",
+     "ini": 6.48,
+     "fin": 7.06,
+     "p": 0.977
+    },
+    {
+     "w": "artificial",
+     "ini": 7.06,
+     "fin": 7.48,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 7.48,
+     "fin": 8.22,
+     "p": 0.947
+    },
+    {
+     "w": "le",
+     "ini": 8.22,
+     "fin": 8.34,
+     "p": 0.992
+    },
+    {
+     "w": "pedí",
+     "ini": 8.34,
+     "fin": 8.64,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 8.64,
+     "fin": 8.72,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 8.72,
+     "fin": 8.86,
+     "p": 0.996
+    },
+    {
+     "w": "descifrara.",
+     "ini": 8.86,
+     "fin": 9.36,
+     "p": 0.904
+    }
+   ],
+   "frases": [
+    {
+     "id": "n04_1a",
+     "texto": "Hasta aquí, lo que se ve. Y esto es lo que hice yo. Le di el texto entero a una inteligencia artificial, y le pedí que lo descifrara.",
+     "ini": 0.48,
+     "fin": 9.36
+    }
+   ],
+   "final_db": -27.4,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 1.1,
+  "duracion_s": 9.84,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.78,
+ "media_f0_hz": 102.0
+}

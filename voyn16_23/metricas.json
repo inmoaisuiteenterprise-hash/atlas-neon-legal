@@ -1,0 +1,381 @@
+{
+ "guion": "voyn16_23.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "n12_1",
+   "texto": "Si me obligan a apostar, y es solo una apuesta: alguien inventó una forma de escribir y se la enseñó a los demás. Y el secreto no está en las palabras. Está en las reglas que aquellas cinco personas no se saltaron nunca.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.84,
+     "dur_s": 13.84,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "Si me obligan a apostar y es solo una apuesta, alguien inventó una forma de escribir y se  le enseñó a los demás. Y el secreto no está en las palabras, está en las reglas  que aquellas cinco personas no se saltaron nunca."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.28,
+     "dur_s": 13.36,
+     "vocales_s": 5.69,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "Si me obligan a apostar y es solo una apuesta, alguien inventó una forma de escribir y se  la enseñó a los demás.  Y el secreto no está en las palabras, está en las reglas que aquellas cinco personas  no se saltaron nunca."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.977,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.97,
+     "dur_s": 13.92,
+     "vocales_s": 5.46,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "Si me obligan a apostar y es solo una apuesta, alguien inventó una forma de escribir y se  le enseñó a los demás. Y el secreto no está en las palabras, está en las reglas que aquellas  cinco personas no se saltaron nunca."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.19,
+     "dur_s": 14.96,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "Si me obligan a apostar y es sólo una apuesta, alguien inventó una forma de  escribir y se la enseñó a los demás. Y el secreto no está en las palabras, está  en las reglas que aquellas cinco personas no se saltaron nunca."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.977,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 2.66,
+     "dur_s": 13.68,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "Si me obligan a apostar y es sólo una apuesta, alguien inventó una forma de  escribir y se la enseñó a los demás. Y el secreto no está en las palabras, está  en las reglas que aquellas cinco personas no se saltaron nunca."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.68,
+     "dur_s": 14.48,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Si me obligan a apostar y es sólo una apuesta, alguien inventó una forma de escribir y se  la enseñó a los demás. Y el secreto no está en las palabras, está en las reglas  que aquellas cinco personas no se saltaron nunca."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.18,
+     "p": 0.83
+    },
+    {
+     "w": "me",
+     "ini": 0.18,
+     "fin": 0.32,
+     "p": 0.998
+    },
+    {
+     "w": "obligan",
+     "ini": 0.32,
+     "fin": 0.72,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 0.72,
+     "fin": 0.8,
+     "p": 0.995
+    },
+    {
+     "w": "apostar",
+     "ini": 0.8,
+     "fin": 1.36,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 1.36,
+     "fin": 1.86,
+     "p": 0.394
+    },
+    {
+     "w": "es",
+     "ini": 1.86,
+     "fin": 2.02,
+     "p": 0.996
+    },
+    {
+     "w": "solo",
+     "ini": 2.02,
+     "fin": 2.2,
+     "p": 0.602
+    },
+    {
+     "w": "una",
+     "ini": 2.2,
+     "fin": 2.42,
+     "p": 0.998
+    },
+    {
+     "w": "apuesta,",
+     "ini": 2.42,
+     "fin": 2.82,
+     "p": 0.994
+    },
+    {
+     "w": "alguien",
+     "ini": 3.56,
+     "fin": 3.78,
+     "p": 0.995
+    },
+    {
+     "w": "inventó",
+     "ini": 3.78,
+     "fin": 4.28,
+     "p": 0.969
+    },
+    {
+     "w": "una",
+     "ini": 4.28,
+     "fin": 4.42,
+     "p": 0.997
+    },
+    {
+     "w": "forma",
+     "ini": 4.42,
+     "fin": 4.66,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 4.66,
+     "fin": 4.88,
+     "p": 0.999
+    },
+    {
+     "w": "escribir",
+     "ini": 4.88,
+     "fin": 5.54,
+     "p": 0.989
+    },
+    {
+     "w": "y",
+     "ini": 5.54,
+     "fin": 5.66,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 5.66,
+     "fin": 5.76,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 5.76,
+     "fin": 5.88,
+     "p": 0.901
+    },
+    {
+     "w": "enseñó",
+     "ini": 5.88,
+     "fin": 6.26,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 6.26,
+     "fin": 6.32,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 6.32,
+     "fin": 6.44,
+     "p": 0.997
+    },
+    {
+     "w": "demás.",
+     "ini": 6.44,
+     "fin": 6.7,
+     "p": 0.984
+    },
+    {
+     "w": "Y",
+     "ini": 7.4,
+     "fin": 7.6,
+     "p": 0.947
+    },
+    {
+     "w": "el",
+     "ini": 7.6,
+     "fin": 7.72,
+     "p": 0.991
+    },
+    {
+     "w": "secreto",
+     "ini": 7.72,
+     "fin": 8.14,
+     "p": 0.992
+    },
+    {
+     "w": "no",
+     "ini": 8.14,
+     "fin": 8.32,
+     "p": 0.994
+    },
+    {
+     "w": "está",
+     "ini": 8.32,
+     "fin": 8.54,
+     "p": 0.989
+    },
+    {
+     "w": "en",
+     "ini": 8.54,
+     "fin": 8.64,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 8.64,
+     "fin": 8.76,
+     "p": 0.993
+    },
+    {
+     "w": "palabras,",
+     "ini": 8.76,
+     "fin": 9.08,
+     "p": 0.999
+    },
+    {
+     "w": "está",
+     "ini": 9.84,
+     "fin": 10.04,
+     "p": 0.987
+    },
+    {
+     "w": "en",
+     "ini": 10.04,
+     "fin": 10.14,
+     "p": 0.997
+    },
+    {
+     "w": "las",
+     "ini": 10.14,
+     "fin": 10.24,
+     "p": 0.997
+    },
+    {
+     "w": "reglas",
+     "ini": 10.24,
+     "fin": 10.6,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 10.6,
+     "fin": 10.74,
+     "p": 0.986
+    },
+    {
+     "w": "aquellas",
+     "ini": 10.74,
+     "fin": 11.1,
+     "p": 0.991
+    },
+    {
+     "w": "cinco",
+     "ini": 11.1,
+     "fin": 11.32,
+     "p": 0.725
+    },
+    {
+     "w": "personas",
+     "ini": 11.32,
+     "fin": 11.84,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 11.84,
+     "fin": 12.08,
+     "p": 0.992
+    },
+    {
+     "w": "se",
+     "ini": 12.08,
+     "fin": 12.24,
+     "p": 0.995
+    },
+    {
+     "w": "saltaron",
+     "ini": 12.24,
+     "fin": 12.66,
+     "p": 0.985
+    },
+    {
+     "w": "nunca.",
+     "ini": 12.66,
+     "fin": 12.94,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "n12_1a",
+     "texto": "Si me obligan a apostar, y es solo una apuesta: alguien inventó una forma de escribir y se la enseñó a los demás. Y el secreto no está en las palabras. Está en las reglas que aquellas cinco personas no se saltaron nunca.",
+     "ini": 0.0,
+     "fin": 12.94
+    }
+   ],
+   "final_db": -61.7,
+   "pico_db": -13.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 13.82,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.28,
+ "media_f0_hz": 103.0
+}
