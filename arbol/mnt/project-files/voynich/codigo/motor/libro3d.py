@@ -69,9 +69,11 @@ def uvpase(nom,w=2160,h=1215): # mapa pantalla→papel (u,v,nº de hoja) de cada
         o.data=o.data.copy() if o.data.users>1 else o.data; o.data.materials.clear(); o.data.materials.append(m)
     for o in bpy.data.objects:
         if o.type=='LIGHT': o.hide_render=True
-    bg=s.world.node_tree.nodes.get('Background'); bg.inputs[0].default_value=(0,0,0,1); c=s.camera.data; c.dof.use_dof=False; s.cycles.samples=4; s.cycles.use_denoising=False; s.cycles.use_adaptive_sampling=False; s.cycles.pixel_filter_type='BOX'; s.cycles.filter_width=.01
-    s.render.resolution_x=w; s.render.resolution_y=h; s.render.image_settings.color_depth='32'; f='/tmp/m/m3/%s_uv.exr'%nom; s.render.filepath=f; bpy.ops.render.render(write_still=True); q=bpy.data.images.load(f); q.colorspace_settings.name='Non-Color'; x=np.empty(w*h*4,np.float32); q.pixels.foreach_get(x); np.save('/tmp/m/m3u/%s.npy'%nom,x.reshape(h,w,4)[::-1,:,:3]); os.remove(f)
+    bpy.context.view_layer.material_override=None
+    if s.world: s.world.node_tree.nodes.get('Background').inputs[0].default_value=(0,0,0,1)
+    s.render.engine='CYCLES'; s.view_settings.view_transform='Raw'; c=s.camera.data; c.dof.use_dof=False; s.cycles.samples=4; s.cycles.use_denoising=False; s.cycles.use_adaptive_sampling=False; s.cycles.pixel_filter_type='BOX'; s.cycles.filter_width=.01
+    s.render.use_compositing=False; s.render.use_sequencer=False; s.render.image_settings.file_format='OPEN_EXR'; s.render.resolution_x=w; s.render.resolution_y=h; s.render.resolution_percentage=100; s.render.image_settings.color_depth='32'; f='/tmp/m/m3/%s_uv.exr'%nom; s.render.filepath=f; bpy.ops.render.render(write_still=True); q=bpy.data.images.load(f); q.colorspace_settings.name='Non-Color'; x=np.empty(w*h*4,np.float32); q.pixels.foreach_get(x); np.save('/tmp/m/m3u/%s.npy'%nom,x.reshape(h,w,4)[::-1,:,:3]); os.remove(f)
 def fuera(nom,luces,**k): # guarda además dónde cae cada mecha en la imagen
     from bpy_extras.object_utils import world_to_camera_view as wc; bpy.context.view_layer.update(); s=bpy.context.scene; c=s.camera; q=[]
     for m in MECHA: a=wc(s,c,Vector(m)); b=wc(s,c,Vector(m)+Vector((0,0,.17))); q.append((a.x,1-a.y,abs(b.y-a.y),a.z))
-    json.dump(q,open('/tmp/m/m3/%s_mecha.json'%nom,'w')); dispara(nom,luces,**k); os.makedirs('/tmp/m/m3u',exist_ok=True); PV or uvpase(nom)
+    json.dump(q,open('/tmp/m/m3/%s_mecha.json'%nom,'w')); os.environ.get('SOLOUV') or dispara(nom,luces,**k); os.makedirs('/tmp/m/m3u',exist_ok=True); PV or uvpase(nom)

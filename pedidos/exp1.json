@@ -1,0 +1,89 @@
+{
+"nombre": "exp1",
+"trabajos": [
+{
+"id": "ini0",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 0 8 16; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "ini1",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 1 9 17; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "ini2",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 2 10 18; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "ini3",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 3 11 19; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "ini4",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 4 12 20; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "ini5",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 5 13 21; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "ini6",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 6 14 22; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "ini7",
+"cmd": "cd /tmp/m/mo && export SPP=60 && for k in 7 15; do VAR=ini K=$k python3 e_expe7.py; done",
+"saca": [
+"/tmp/m/m3/exp*"
+]
+},
+{
+"id": "fin",
+"cmd": "cd /tmp/m/mo && export SPP=60 && VAR=fin python3 e_expe7.py",
+"saca": [
+"/tmp/m/m3/fin_*"
+]
+},
+{
+"id": "fins",
+"cmd": "cd /tmp/m/mo && export SPP=60 && VAR=fins python3 e_expe7.py",
+"saca": [
+"/tmp/m/m3/fins*"
+]
+},
+{
+"id": "cajon",
+"cmd": "cd /tmp/m/mo && export SPP=60 && VAR=cajon python3 e_expe7.py",
+"saca": [
+"/tmp/m/m3/caj*"
+]
+},
+{
+"id": "cajonz",
+"cmd": "cd /tmp/m/mo && export SPP=60 && DZ=.75 SUF=z VAR=cajon python3 e_expe7.py",
+"saca": [
+"/tmp/m/m3/cajz*"
+]
+}
+]
+}

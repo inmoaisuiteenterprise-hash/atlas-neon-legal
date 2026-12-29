@@ -29,3 +29,42 @@ def _(t,D):
 def _(t,D):
     M=[(.62,.13),(.89,.13),(.13,.39),(.36,.38),(.60,.38),(.86,.38),(.14,.63),(.39,.62),(.62,.62),(.87,.62)]; b=tw('V01c','Los dos'); T=[-.2+i*(b-.25)/10 for i in range(10)]
     return pagina(TX+'meses.png',t,D,[(0,.56,.38,1.14,-.26,-.10),(.5,.51,.38,1.08,-.26,.0),(1,.30,.17,.66,-.34,.12)],[(0,.70,.25,.50),(.5,.55,.36,.50),(1,.27,.15,.26)],1.35,som=lambda o:focos(o,[(x,y,.125,S(z,z+.2,t)*(1-.55*S(z+.35,z+1.,t))) for (x,y),z in zip(M,T)]+[(.25,.13,.22,.33*S(b-.1,b+.5,t)*(1-.8*S(b+1.2,D,t)))],.88),ap=.5)
+def carta_pinta(nom,T,t,v=.5,rojo=None,fr=0.): # T[i]=segundo en que se borra la palabra i (None: se queda)
+    n=len(cajas(nom)); k=np.ones(n+1,f32)
+    for i,q in enumerate(T): k[i+1]=1. if q is None else 1-S(q,q+v,t)
+    def f(U,V,m):
+        a=doc_uv(nom,U,V,lambda d,u,w:np.clip(k[np.clip(d,0,n)]*1.6-.6*lee_ruido(u,w,900.),0,1)*(m>=0)); o=1-a[...,None]*(1-np.array((.10,.055,.035),f32))
+        if rojo is not None and fr>0: b=doc_uv(nom,U,V,lambda d,u,w:(d==rojo+1)*(m>=0)); o=o*(1-b[...,None]*fr)+b[...,None]*fr*np.array((2.2,.22,.10),f32)
+        return o
+    return f
+@plano('V01d')
+def _(t,D):
+    k=S(.35,1.7,t); q=S(.25,1.3,t)
+    def cp(o): a=frase(o,'Jacobus de Tepenec',.325,1.045,.058,'meddon'); n=lee_ruido(o.x,o.y,700.); return [(a*np.clip(1.3-n*.8,.2,1)*(.04+.90*k),(.10,.02,.22))]
+    return pagina(Y(2),t,D,[(0,.50,1.00,.62,-.40,.14,.03),(1,.50,1.075,.46,-.34,-.03,0)],[(0,.36,1.06,.22,1.),(1,.52,1.09,.20,1.)],1.0-.25*q,col=tuple(mz(x,y,q) for x,y in zip((1.,.62,.31),(.30,.13,1.05))),amb=(.006,.004,.020),capas=cp,ap=.6)
+@plano('V01e')
+def _(t,D):
+    b=tw('V01e','Como si')
+    return pagina(Y(205),t,D,[(0,.52,.40,1.05,-.34,.12),(.45,.50,.22,.66,-.36,.02),(1,.40,.205,.34,-.40,-.10)],[(0,.50,.30,.34),(.5,.48,.20,.20),(1,.34,.20,.13)],1.0,som=lambda o:pluma_s(o,.30+.24*S(b-.2,D+.5,t),.225+.004*math.sin(t*7),-.95,.34,.85*S(b-.7,b+.3,t)),ap=.7)
+@plano('V01f')
+def _(t,D):
+    n=len(cajas('carta1665')); r=np.random.default_rng(4); b=tw('V01f','Un anciano'); lib=[c[0] for c in cajas('carta1665')].index('libro'); o=[i for i in range(n) if i!=lib]; T=[None]*n
+    for j,i in enumerate(r.permutation(o)): T[i]=b+.5+j*(D+.6-b)/len(o)
+    return escena('carta',t,D,[(0,.47,.50,1.16,-.012,0,0,-.004),(1,.505,.60,1.42,.016,.004,0,.004)],dict(vela=1.,frio=.8),1.45,pinta=carta_pinta('carta1665',T,t,.7))
+@plano('V01g')
+def _(t,D):
+    n=len(cajas('carta1665')); lib=[c[0] for c in cajas('carta1665')].index('libro'); b=tw('V01g','¿Han'); T=[-9 if i!=lib else None for i in range(n)]
+    return escena('carta',t,D,[(0,.505,.60,1.42,.016,.004,0,.004),(1,.60,.76,2.15,.030,.010,0,.008)],dict(vela=1-.35*S(b,D,t),frio=.8),1.45,pinta=carta_pinta('carta1665',T,t,.7,lib,S(b,b+.9,t)*.8))
+@plano('V01i')
+def _(t,D):
+    b=tw('V01i','en lo que'); k=S(b-.2,D-.2,t)
+    def qu(o): g=grietas(o.x,o.y,150.,3); g2=grietas(o.x+.37,o.y,420.,5); w=.030+.16*k; return 1-k*np.clip(np.maximum(1-sm(w*.5,w,g),.75*(1-sm(w*.4,w*.9,g2))),0,1)
+    return pagina('194',t,D,[(0,.36,.505,.30,-.50,.20,.03),(1,.302,.508,.075,-.30,-.06,-.02)],[(0,.28,.47,.14,1.),(1,.27,.49,.06,.55)],1.05,queda=qu,ap=.5,r=None)
+@plano('V01j')
+def _(t,D):
+    b=tw('V01j','Su respuesta')
+    return escena('sobre1',t,D,[(0,.50,.46,1.12,.014,0,0,.005),(1,.47,.585,1.95,-.018,.006,0,-.006)],dict(vela=1-.25*S(b,D,t),frio=.9),1.45)
+@plano('V01k')
+def _(t,D):
+    b=tw('V01k','Y entonces')
+    return escena('cerrado',t,D,[(0,.50,.47,1.06,.02,0,0,.004),(b/D,.52,.52,1.25,0,.004,0,0),(1,.54,.56,1.38,-.012,.006,0,-.003)],dict(vela=1-S(b+.3,b+.9,t),frio=1.+.9*S(b+.3,b+1.6,t)),1.5,vida=1-S(b+.2,b+.5,t),humo=(0,b+.45))
