@@ -1,0 +1,267 @@
+{
+ "guion": "voyn4_10.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "x08_11",
+   "texto": "Es la conclusión de los autores. La clave no se habría ido perdiendo con los siglos. Se habría perdido en menos de cien años.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 3.1,
+     "dur_s": 7.28,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Es la conclusión de los autores.  La clave no se habría ido perdiendo con los siglos.  Se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 95,
+     "expr_st": 3.33,
+     "dur_s": 8.4,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "Es la conclusión de los autores, la clave no se habría ido perdiendo con los siglos, se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.43,
+     "dur_s": 8.24,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.812,
+     "transcripcion": "Es la conclusión de los autores. La clave no se habría ido perdiendo con los siglos, se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 94,
+     "expr_st": 3.14,
+     "dur_s": 8.08,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Es la conclusión de los autores. La clave no se habría ido perdiendo con los  siglos. Se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 7.44,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Es la conclusión de los autores. La clave no se habría ido perdiendo con los siglos.  Se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 95,
+     "expr_st": 2.87,
+     "dur_s": 8.0,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "Es la conclusión de los autores, la clave no se habría ido perdiendo con los siglos, se habría perdido en menos de 100 años."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.92,
+     "p": 0.724
+    },
+    {
+     "w": "la",
+     "ini": 0.92,
+     "fin": 1.04,
+     "p": 0.998
+    },
+    {
+     "w": "conclusión",
+     "ini": 1.04,
+     "fin": 1.58,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.58,
+     "fin": 1.68,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 1.68,
+     "fin": 1.8,
+     "p": 0.999
+    },
+    {
+     "w": "autores,",
+     "ini": 1.8,
+     "fin": 2.26,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 3.02,
+     "fin": 3.2,
+     "p": 0.918
+    },
+    {
+     "w": "clave",
+     "ini": 3.2,
+     "fin": 3.52,
+     "p": 0.991
+    },
+    {
+     "w": "no",
+     "ini": 3.52,
+     "fin": 3.68,
+     "p": 0.993
+    },
+    {
+     "w": "se",
+     "ini": 3.68,
+     "fin": 3.8,
+     "p": 0.998
+    },
+    {
+     "w": "habría",
+     "ini": 3.8,
+     "fin": 4.08,
+     "p": 0.987
+    },
+    {
+     "w": "ido",
+     "ini": 4.08,
+     "fin": 4.3,
+     "p": 0.988
+    },
+    {
+     "w": "perdiendo",
+     "ini": 4.3,
+     "fin": 4.78,
+     "p": 0.987
+    },
+    {
+     "w": "con",
+     "ini": 4.78,
+     "fin": 4.94,
+     "p": 0.988
+    },
+    {
+     "w": "los",
+     "ini": 4.94,
+     "fin": 5.1,
+     "p": 0.996
+    },
+    {
+     "w": "siglos,",
+     "ini": 5.1,
+     "fin": 5.52,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 6.1,
+     "fin": 6.5,
+     "p": 0.966
+    },
+    {
+     "w": "habría",
+     "ini": 6.5,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "perdido",
+     "ini": 6.74,
+     "fin": 7.18,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 7.18,
+     "fin": 7.28,
+     "p": 0.998
+    },
+    {
+     "w": "menos",
+     "ini": 7.28,
+     "fin": 7.48,
+     "p": 0.965
+    },
+    {
+     "w": "de",
+     "ini": 7.48,
+     "fin": 7.72,
+     "p": 0.998
+    },
+    {
+     "w": "100",
+     "ini": 7.72,
+     "fin": 7.88,
+     "p": 0.789
+    },
+    {
+     "w": "años.",
+     "ini": 7.88,
+     "fin": 8.18,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V08n",
+     "texto": "Es la conclusión de los autores. La clave no se habría ido perdiendo con los siglos. Se habría perdido en menos de cien años.",
+     "ini": 0.0,
+     "fin": 8.18
+    }
+   ],
+   "final_db": -28.2,
+   "pico_db": -13.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.2,
+  "ganancia_global_db": 1.0,
+  "duracion_s": 8.32,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.958,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.982,
+ "media_expr_st": 3.33,
+ "media_f0_hz": 95.0
+}

@@ -1,0 +1,405 @@
+{
+ "guion": "voyn4_06.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "x02_2",
+   "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época. Solo que casi ninguna se deja reconocer.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.95,
+     "dur_s": 17.12,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció, y el dibujo sigue al lado como sin nada.  Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época, solo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.935,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.59,
+     "dur_s": 14.96,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.813,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el dibujo  sigue al lado como sinada. Hay plantas con raíz, tallo y flor, como en los libros de  remedios de la época, solo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.43,
+     "dur_s": 16.24,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el  dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en  los libros de remedios de la época, sólo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.59,
+     "dur_s": 17.44,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "Dentro hay una página con una cicatriz, la piel se rajó, alguien la coció y el dibujo sigue al lado como si nada.  Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época, sólo que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.978,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 3.11,
+     "dur_s": 16.4,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.935,
+     "transcripcion": "Dentro hay una página con una cicatriz, la piel se rajó, alguien la coció y el dibujo  sigue al lado como si nada.  Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época, solo  que casi ninguna se deja reconocer."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.9,
+     "dur_s": 14.96,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.881,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la coció y el  dibujo sigue al lado como si nada. Hay plantas con raíz, tallo y flor, como en  los libros de remedios de la época, sólo que casi ninguna se deja reconocer."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Dentro",
+     "ini": 0.0,
+     "fin": 1.02,
+     "p": 0.955
+    },
+    {
+     "w": "hay",
+     "ini": 1.02,
+     "fin": 1.2,
+     "p": 0.954
+    },
+    {
+     "w": "una",
+     "ini": 1.2,
+     "fin": 1.36,
+     "p": 0.998
+    },
+    {
+     "w": "página",
+     "ini": 1.36,
+     "fin": 1.64,
+     "p": 0.985
+    },
+    {
+     "w": "con",
+     "ini": 1.64,
+     "fin": 1.92,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 1.92,
+     "fin": 2.06,
+     "p": 0.969
+    },
+    {
+     "w": "cicatriz.",
+     "ini": 2.06,
+     "fin": 2.58,
+     "p": 0.992
+    },
+    {
+     "w": "La",
+     "ini": 3.2,
+     "fin": 3.3,
+     "p": 0.985
+    },
+    {
+     "w": "piel",
+     "ini": 3.3,
+     "fin": 3.52,
+     "p": 0.999
+    },
+    {
+     "w": "se",
+     "ini": 3.52,
+     "fin": 3.72,
+     "p": 0.715
+    },
+    {
+     "w": "rajó,",
+     "ini": 3.72,
+     "fin": 4.14,
+     "p": 0.786
+    },
+    {
+     "w": "alguien",
+     "ini": 4.6,
+     "fin": 4.92,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 4.92,
+     "fin": 5.08,
+     "p": 0.993
+    },
+    {
+     "w": "coció",
+     "ini": 5.08,
+     "fin": 5.44,
+     "p": 0.87
+    },
+    {
+     "w": "y",
+     "ini": 5.44,
+     "fin": 6.08,
+     "p": 0.4
+    },
+    {
+     "w": "el",
+     "ini": 6.08,
+     "fin": 6.18,
+     "p": 0.998
+    },
+    {
+     "w": "dibujo",
+     "ini": 6.18,
+     "fin": 6.58,
+     "p": 0.998
+    },
+    {
+     "w": "sigue",
+     "ini": 6.58,
+     "fin": 6.82,
+     "p": 0.998
+    },
+    {
+     "w": "al",
+     "ini": 6.82,
+     "fin": 6.98,
+     "p": 0.993
+    },
+    {
+     "w": "lado",
+     "ini": 6.98,
+     "fin": 7.16,
+     "p": 0.994
+    },
+    {
+     "w": "como",
+     "ini": 7.16,
+     "fin": 7.42,
+     "p": 0.985
+    },
+    {
+     "w": "si",
+     "ini": 7.42,
+     "fin": 7.56,
+     "p": 0.673
+    },
+    {
+     "w": "nada.",
+     "ini": 7.56,
+     "fin": 7.8,
+     "p": 1.0
+    },
+    {
+     "w": "Hay",
+     "ini": 8.5,
+     "fin": 8.7,
+     "p": 0.989
+    },
+    {
+     "w": "plantas",
+     "ini": 8.7,
+     "fin": 9.2,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 9.2,
+     "fin": 9.34,
+     "p": 0.994
+    },
+    {
+     "w": "raíz,",
+     "ini": 9.34,
+     "fin": 9.78,
+     "p": 0.984
+    },
+    {
+     "w": "tallo",
+     "ini": 10.18,
+     "fin": 10.52,
+     "p": 0.942
+    },
+    {
+     "w": "y",
+     "ini": 10.52,
+     "fin": 10.58,
+     "p": 0.992
+    },
+    {
+     "w": "flor,",
+     "ini": 10.58,
+     "fin": 10.86,
+     "p": 0.995
+    },
+    {
+     "w": "como",
+     "ini": 11.3,
+     "fin": 11.58,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 11.58,
+     "fin": 11.68,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 11.68,
+     "fin": 11.8,
+     "p": 0.993
+    },
+    {
+     "w": "libros",
+     "ini": 11.8,
+     "fin": 12.18,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 12.18,
+     "fin": 12.26,
+     "p": 0.994
+    },
+    {
+     "w": "remedios",
+     "ini": 12.26,
+     "fin": 12.7,
+     "p": 0.969
+    },
+    {
+     "w": "de",
+     "ini": 12.7,
+     "fin": 12.82,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 12.82,
+     "fin": 12.92,
+     "p": 0.998
+    },
+    {
+     "w": "época,",
+     "ini": 12.92,
+     "fin": 13.24,
+     "p": 0.993
+    },
+    {
+     "w": "sólo",
+     "ini": 13.84,
+     "fin": 14.1,
+     "p": 0.381
+    },
+    {
+     "w": "que",
+     "ini": 14.1,
+     "fin": 14.32,
+     "p": 0.999
+    },
+    {
+     "w": "casi",
+     "ini": 14.32,
+     "fin": 14.56,
+     "p": 0.997
+    },
+    {
+     "w": "ninguna",
+     "ini": 14.56,
+     "fin": 14.92,
+     "p": 0.944
+    },
+    {
+     "w": "se",
+     "ini": 14.92,
+     "fin": 15.18,
+     "p": 0.998
+    },
+    {
+     "w": "deja",
+     "ini": 15.18,
+     "fin": 15.4,
+     "p": 0.994
+    },
+    {
+     "w": "reconocer.",
+     "ini": 15.4,
+     "fin": 16.06,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02b",
+     "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la cosió, y el dibujo sigue al lado como si nada.",
+     "ini": 0.0,
+     "fin": 7.8
+    },
+    {
+     "id": "V02c",
+     "texto": "Hay plantas con raíz, tallo y flor, como en los libros de remedios de la época. Solo que casi ninguna se deja reconocer.",
+     "ini": 8.5,
+     "fin": 16.06
+    }
+   ],
+   "final_db": -76.2,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 16.25,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.957,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.43,
+ "media_f0_hz": 99.0
+}

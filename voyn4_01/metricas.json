@@ -1,0 +1,261 @@
+{
+ "guion": "voyn4_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "x01_2",
+   "texto": "Es el manuscrito Voynich. Tiene seis siglos, y nadie ha conseguido leerlo. Hay investigadores que creen que alguien lo cosió en mal orden.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 3.54,
+     "dur_s": 9.28,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.975,
+     "transcripcion": "Es el manuscrito Voynich. Tiene seis siglos y nadie ha conseguido leerlo. Hay investigadores  que creen que alguien lo coció en mal orden."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 3.24,
+     "dur_s": 9.04,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "Es el manuscrito Voynich, tiene seis siglos, y nadie ha conseguido leerlo.  Hay investigadores que creen que alguien lo coció en mal orden."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 3.36,
+     "dur_s": 9.52,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.949,
+     "transcripcion": "Es el manuscrito Voynich. Tiene seis siglos y nadie ha conseguido leerlo.  Hay investigadores que creen que alguien lo coció en mal orden."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.11,
+     "dur_s": 9.04,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "Es el manuscrito Voynich. Tiene seis siglos y nadie ha conseguido leerlo. Hay investigadores  que creen que alguien lo coció en mal orden."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 103,
+     "expr_st": 2.72,
+     "dur_s": 8.88,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.851,
+     "transcripcion": "Es el manuscrito Voynich. Tiene seis siglos y nadie ha conseguido leerlo.  Hay investigadores que creen que alguien lo coció en mal orden."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 105,
+     "expr_st": 3.68,
+     "dur_s": 9.04,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Es el manuscrito Voynich, tiene seis siglos y nadie ha conseguido leerlo.  Hay investigadores que creen que alguien lo coció en mal orden."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.724
+    },
+    {
+     "w": "el",
+     "ini": 0.76,
+     "fin": 0.88,
+     "p": 0.988
+    },
+    {
+     "w": "manuscrito",
+     "ini": 0.88,
+     "fin": 1.42,
+     "p": 0.977
+    },
+    {
+     "w": "Voynich,",
+     "ini": 1.42,
+     "fin": 1.98,
+     "p": 0.892
+    },
+    {
+     "w": "tiene",
+     "ini": 2.32,
+     "fin": 2.7,
+     "p": 0.972
+    },
+    {
+     "w": "seis",
+     "ini": 2.7,
+     "fin": 2.96,
+     "p": 0.83
+    },
+    {
+     "w": "siglos",
+     "ini": 2.96,
+     "fin": 3.4,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 3.4,
+     "fin": 3.92,
+     "p": 0.727
+    },
+    {
+     "w": "nadie",
+     "ini": 3.92,
+     "fin": 4.18,
+     "p": 0.998
+    },
+    {
+     "w": "ha",
+     "ini": 4.18,
+     "fin": 4.36,
+     "p": 0.996
+    },
+    {
+     "w": "conseguido",
+     "ini": 4.36,
+     "fin": 4.86,
+     "p": 0.995
+    },
+    {
+     "w": "leerlo.",
+     "ini": 4.86,
+     "fin": 5.3,
+     "p": 0.99
+    },
+    {
+     "w": "Hay",
+     "ini": 5.88,
+     "fin": 6.24,
+     "p": 0.985
+    },
+    {
+     "w": "investigadores",
+     "ini": 6.24,
+     "fin": 6.94,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 6.94,
+     "fin": 7.16,
+     "p": 0.994
+    },
+    {
+     "w": "creen",
+     "ini": 7.16,
+     "fin": 7.52,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 7.52,
+     "fin": 7.64,
+     "p": 0.996
+    },
+    {
+     "w": "alguien",
+     "ini": 7.64,
+     "fin": 7.86,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 7.86,
+     "fin": 8.04,
+     "p": 0.992
+    },
+    {
+     "w": "coció",
+     "ini": 8.04,
+     "fin": 8.38,
+     "p": 0.917
+    },
+    {
+     "w": "en",
+     "ini": 8.38,
+     "fin": 8.5,
+     "p": 0.989
+    },
+    {
+     "w": "mal",
+     "ini": 8.5,
+     "fin": 8.68,
+     "p": 0.97
+    },
+    {
+     "w": "orden.",
+     "ini": 8.68,
+     "fin": 8.92,
+     "p": 0.979
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01c",
+     "texto": "Es el manuscrito Voynich. Tiene seis siglos, y nadie ha conseguido leerlo. Hay investigadores que creen que alguien lo cosió en mal orden.",
+     "ini": 0.0,
+     "fin": 8.92
+    }
+   ],
+   "final_db": -33.7,
+   "pico_db": -13.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 1.6,
+  "duracion_s": 9.37,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.957,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.68,
+ "media_f0_hz": 105.0
+}

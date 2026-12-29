@@ -1,0 +1,321 @@
+{
+ "guion": "voyn4_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "x01_4",
+   "texto": "Han pasado más de tres siglos y medio. La respuesta sigue siendo no. Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.72,
+     "dur_s": 11.2,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.898,
+     "transcripcion": "Han pasado más de tres siglos y medio.  La respuesta sigue siendo no.  Lo intentó un profesor  y pasó años leyendo un mensaje  en lo que solo eran grietas de la tinta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.969,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.973,
+     "f0_hz": 95,
+     "expr_st": 2.58,
+     "dur_s": 10.72,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "han pasado más de tres siglos y medio la respuesta sigue siendo no lo intentó un  profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.88,
+     "dur_s": 10.88,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "han pasado más de tres siglos y medio. La respuesta sigue siendo no. Lo intentó un profesor y pasó  años leyendo un mensaje en lo que solo eran grietas de la tinta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.969,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.79,
+     "dur_s": 10.72,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "Han pasado más de tres siglos y medio. La respuesta sigue siendo no.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.37,
+     "dur_s": 11.36,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "Han pasado más de tres siglos y medio.  La respuesta sigue siendo no.  Lo intentó un profesor  y pasó años leyendo un mensaje  en lo que solo eran grietas de la tinta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.969,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 100,
+     "expr_st": 2.7,
+     "dur_s": 10.8,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "Han pasado más de tres siglos y medio. La respuesta sigue siendo no.  Lo intentó un profesor y pasó años leyendo un mensaje en lo que sólo eran grietas de la tinta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Han",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.552
+    },
+    {
+     "w": "pasado",
+     "ini": 0.84,
+     "fin": 1.16,
+     "p": 0.995
+    },
+    {
+     "w": "más",
+     "ini": 1.16,
+     "fin": 1.46,
+     "p": 0.974
+    },
+    {
+     "w": "de",
+     "ini": 1.46,
+     "fin": 1.64,
+     "p": 0.998
+    },
+    {
+     "w": "tres",
+     "ini": 1.64,
+     "fin": 1.86,
+     "p": 0.94
+    },
+    {
+     "w": "siglos",
+     "ini": 1.86,
+     "fin": 2.24,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 2.24,
+     "fin": 2.38,
+     "p": 0.998
+    },
+    {
+     "w": "medio.",
+     "ini": 2.38,
+     "fin": 2.64,
+     "p": 0.999
+    },
+    {
+     "w": "La",
+     "ini": 3.62,
+     "fin": 3.82,
+     "p": 0.974
+    },
+    {
+     "w": "respuesta",
+     "ini": 3.82,
+     "fin": 4.16,
+     "p": 0.998
+    },
+    {
+     "w": "sigue",
+     "ini": 4.16,
+     "fin": 4.54,
+     "p": 0.999
+    },
+    {
+     "w": "siendo",
+     "ini": 4.54,
+     "fin": 4.86,
+     "p": 0.996
+    },
+    {
+     "w": "no.",
+     "ini": 4.86,
+     "fin": 5.1,
+     "p": 0.884
+    },
+    {
+     "w": "Lo",
+     "ini": 5.86,
+     "fin": 6.2,
+     "p": 0.986
+    },
+    {
+     "w": "intentó",
+     "ini": 6.2,
+     "fin": 6.62,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 6.62,
+     "fin": 6.74,
+     "p": 0.997
+    },
+    {
+     "w": "profesor",
+     "ini": 6.74,
+     "fin": 7.36,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 7.36,
+     "fin": 7.66,
+     "p": 0.69
+    },
+    {
+     "w": "pasó",
+     "ini": 7.66,
+     "fin": 8.2,
+     "p": 0.973
+    },
+    {
+     "w": "años",
+     "ini": 8.2,
+     "fin": 8.48,
+     "p": 0.971
+    },
+    {
+     "w": "leyendo",
+     "ini": 8.48,
+     "fin": 8.94,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 8.94,
+     "fin": 9.06,
+     "p": 0.998
+    },
+    {
+     "w": "mensaje",
+     "ini": 9.06,
+     "fin": 9.54,
+     "p": 1.0
+    },
+    {
+     "w": "en",
+     "ini": 9.54,
+     "fin": 9.66,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 9.66,
+     "fin": 9.76,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 9.76,
+     "fin": 9.88,
+     "p": 0.999
+    },
+    {
+     "w": "solo",
+     "ini": 9.88,
+     "fin": 10.1,
+     "p": 0.583
+    },
+    {
+     "w": "eran",
+     "ini": 10.1,
+     "fin": 10.36,
+     "p": 0.986
+    },
+    {
+     "w": "grietas",
+     "ini": 10.36,
+     "fin": 10.72,
+     "p": 0.916
+    },
+    {
+     "w": "de",
+     "ini": 10.72,
+     "fin": 10.86,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 10.86,
+     "fin": 10.98,
+     "p": 0.993
+    },
+    {
+     "w": "tinta.",
+     "ini": 10.98,
+     "fin": 11.26,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01h",
+     "texto": "Han pasado más de tres siglos y medio. La respuesta sigue siendo no.",
+     "ini": 0.0,
+     "fin": 5.1
+    },
+    {
+     "id": "V01i",
+     "texto": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta.",
+     "ini": 5.86,
+     "fin": 11.26
+    }
+   ],
+   "final_db": -25.1,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.9,
+  "duracion_s": 11.43,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.37,
+ "media_f0_hz": 99.0
+}
