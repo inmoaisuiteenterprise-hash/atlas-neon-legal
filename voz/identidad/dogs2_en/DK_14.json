@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 43800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X07c_X07d",
+   "texto": "Those two are alone for five weeks. They fight. They decide to separate, and to live on opposite sides of the island. On August 23rd, the rescue ship is running down the coast. And from the side of a mountain, smoke is rising.",
+   "voz": "Those two are alone for five weeks. They fight. They decide to separate, and to live on opposite sides of the island. On August 23rd, the rescue ship is running down the coast. And from the side of a mountain, smoke is rising.",
+   "pausa": 0.75,
+   "lineas": [
+    "X07c",
+    "X07d"
+   ],
+   "frases": [
+    {
+     "id": "X07c",
+     "texto": "Those two are alone for five weeks. They fight. They decide to separate, and to live on opposite sides of the island."
+    },
+    {
+     "id": "X07d",
+     "texto": "On August 23rd, the rescue ship is running down the coast. And from the side of a mountain, smoke is rising."
+    }
+   ]
+  },
+  {
+   "id": "X07e_X07f",
+   "texto": "Musgrave isn't sure of what he's seeing. The others are. So he thinks it must be his men. The next day, he finds them, alive, in the old house. And he asks them about the fire on the mountain.",
+   "voz": "Musgrave isn't sure of what he's seeing. The others are. So he thinks it must be his men. The next day, he finds them, alive, in the old house. And he asks them about the fire on the mountain.",
+   "pausa": 0.75,
+   "lineas": [
+    "X07e",
+    "X07f"
+   ],
+   "frases": [
+    {
+     "id": "X07e",
+     "texto": "Musgrave isn't sure of what he's seeing. The others are. So he thinks it must be his men."
+    },
+    {
+     "id": "X07f",
+     "texto": "The next day, he finds them, alive, in the old house. And he asks them about the fire on the mountain."
+    }
+   ]
+  }
+ ]
+}

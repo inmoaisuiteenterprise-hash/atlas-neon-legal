@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 44600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X08e_X08f",
+   "texto": "And within reach of his hand, there's a slate. He had been writing on it, with a nail. But the rain got there first. Out of his whole message, they can only read one word. James.",
+   "voz": "And within reach of his hand, there's a slate. He had been writing on it, with a nail. But the rain got there first. Out of his whole message, they can only read one word. James.",
+   "pausa": 0.75,
+   "lineas": [
+    "X08e",
+    "X08f"
+   ],
+   "frases": [
+    {
+     "id": "X08e",
+     "texto": "And within reach of his hand, there's a slate. He had been writing on it, with a nail. But the rain got there first. Out of his whole message, they can only read one word."
+    },
+    {
+     "id": "X08f",
+     "texto": "James."
+    }
+   ]
+  },
+  {
+   "id": "X08g",
+   "texto": "The newspapers soon have an answer. There had been another wreck, the Invercauld. James must have been one of her men. And the smoke must have come from her camp. Case closed.",
+   "voz": "The newspapers soon have an answer. There had been another wreck, the Invercauld. James must have been one of her men. And the smoke must have come from her camp. Case closed.",
+   "pausa": 0.75,
+   "lineas": [
+    "X08g"
+   ],
+   "frases": [
+    {
+     "id": "X08g",
+     "texto": "The newspapers soon have an answer. There had been another wreck, the Invercauld. James must have been one of her men. And the smoke must have come from her camp. Case closed."
+    }
+   ]
+  }
+ ]
+}

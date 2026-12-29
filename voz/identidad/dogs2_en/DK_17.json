@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 44400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X08c",
+   "texto": "Then the others come back to the ship. They've gone a different way. And they've found a man.",
+   "voz": "Then the others come back to the ship. They've gone a different way. And they've found a man.",
+   "pausa": 0.75,
+   "lineas": [
+    "X08c"
+   ],
+   "frases": [
+    {
+     "id": "X08c",
+     "texto": "Then the others come back to the ship. They've gone a different way. And they've found a man."
+    }
+   ]
+  },
+  {
+   "id": "X08d",
+   "texto": "He's lying on a bed of grass, under his coat, as if he were asleep. He did not survive. Beside him are two bottles of water. One is almost empty. The other is still full.",
+   "voz": "He's lying on a bed of grass, under his coat, as if he were asleep. He did not survive. Beside him are two bottles of water. One is almost empty. The other is still full.",
+   "pausa": 0.75,
+   "lineas": [
+    "X08d"
+   ],
+   "frases": [
+    {
+     "id": "X08d",
+     "texto": "He's lying on a bed of grass, under his coat, as if he were asleep. He did not survive. Beside him are two bottles of water. One is almost empty. The other is still full."
+    }
+   ]
+  }
+ ]
+}

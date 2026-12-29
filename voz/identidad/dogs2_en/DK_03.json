@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 41600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X02d",
+   "texto": "Three weeks after the wreck, all of them hear it. Very far away. A dog.",
+   "voz": "Three weeks after the wreck, all of them hear it. Very far away. A dog.",
+   "pausa": 0.75,
+   "lineas": [
+    "X02d"
+   ],
+   "frases": [
+    {
+     "id": "X02d",
+     "texto": "Three weeks after the wreck, all of them hear it. Very far away. A dog."
+    }
+   ]
+  },
+  {
+   "id": "X02e",
+   "texto": "They never find it. And little by little, they almost forget.",
+   "voz": "They never find it. And little by little, they almost forget.",
+   "pausa": 0.75,
+   "lineas": [
+    "X02e"
+   ],
+   "frases": [
+    {
+     "id": "X02e",
+     "texto": "They never find it. And little by little, they almost forget."
+    }
+   ]
+  }
+ ]
+}

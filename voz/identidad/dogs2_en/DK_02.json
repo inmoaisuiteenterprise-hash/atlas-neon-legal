@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 41400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X02b",
+   "texto": "Five men make it to the shore. Their captain, Thomas Musgrave, will spend the next year and a half listening to that place. The sea booms, he writes, and the wind howls. Sometimes it makes my flesh creep.",
+   "voz": "Five men make it to the shore. Their captain, Thomas Musgrave, will spend the next year and a half listening to that place. The sea booms, he writes, and the wind howls. Sometimes it makes my flesh creep.",
+   "pausa": 0.75,
+   "lineas": [
+    "X02b"
+   ],
+   "frases": [
+    {
+     "id": "X02b",
+     "texto": "Five men make it to the shore. Their captain, Thomas Musgrave, will spend the next year and a half listening to that place. The sea booms, he writes, and the wind howls. Sometimes it makes my flesh creep."
+    }
+   ]
+  },
+  {
+   "id": "X02c",
+   "texto": "They tear planks and canvas from the wreck, and build a single room, with one fire. Outside the walls, there's only forest.",
+   "voz": "They tear planks and canvas from the wreck, and build a single room, with one fire. Outside the walls, there's only forest.",
+   "pausa": 0.75,
+   "lineas": [
+    "X02c"
+   ],
+   "frases": [
+    {
+     "id": "X02c",
+     "texto": "They tear planks and canvas from the wreck, and build a single room, with one fire. Outside the walls, there's only forest."
+    }
+   ]
+  }
+ ]
+}

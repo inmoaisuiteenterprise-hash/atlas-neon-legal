@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 43000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X05e_X05f",
+   "texto": "This time, it isn't far away. It's close to the house. Musgrave gives it one line in his diary. He doesn't say that anybody opened the door.",
+   "voz": "This time, it isn't far away. It's close to the house. Musgrave gives it one line in his diary. He doesn't say that anybody opened the door.",
+   "pausa": 0.75,
+   "lineas": [
+    "X05e",
+    "X05f"
+   ],
+   "frases": [
+    {
+     "id": "X05e",
+     "texto": "This time, it isn't far away. It's close to the house."
+    },
+    {
+     "id": "X05f",
+     "texto": "Musgrave gives it one line in his diary. He doesn't say that anybody opened the door."
+    }
+   ]
+  },
+  {
+   "id": "X05g",
+   "texto": "In July, they hear them again and again. But in all the months he has left on that island, he never writes that he has seen them himself.",
+   "voz": "In July, they hear them again and again. But in all the months he has left on that island, he never writes that he has seen them himself.",
+   "pausa": 0.75,
+   "lineas": [
+    "X05g"
+   ],
+   "frases": [
+    {
+     "id": "X05g",
+     "texto": "In July, they hear them again and again. But in all the months he has left on that island, he never writes that he has seen them himself."
+    }
+   ]
+  }
+ ]
+}

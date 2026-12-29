@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 43400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X06d",
+   "texto": "So it burned all night, on an island with other people on it, and as far as we know, nobody saw it.",
+   "voz": "So it burned all night, on an island with other people on it, and as far as we know, nobody saw it.",
+   "pausa": 0.75,
+   "lineas": [
+    "X06d"
+   ],
+   "frases": [
+    {
+     "id": "X06d",
+     "texto": "So it burned all night, on an island with other people on it, and as far as we know, nobody saw it."
+    }
+   ]
+  },
+  {
+   "id": "X06e",
+   "texto": "If you like your true stories dark, and carefully checked, subscribe to Obscurna. And stay close to the fire. It's about to get stranger.",
+   "voz": "If you like your true stories dark, and carefully checked, subscribe to Obscurna. And stay close to the fire. It's about to get stranger.",
+   "pausa": 0.75,
+   "lineas": [
+    "X06e"
+   ],
+   "frases": [
+    {
+     "id": "X06e",
+     "texto": "If you like your true stories dark, and carefully checked, subscribe to Obscurna. And stay close to the fire. It's about to get stranger."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 44800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X08h",
+   "texto": "Except it doesn't fit. A doctor believed that James had been dead for more than a year. And the last survivors of the Invercauld had left in May. The smoke was in August.",
+   "voz": "Except it doesn't fit. A doctor believed that James had been dead for more than a year. And the last survivors of the Invercauld had left in May. The smoke was in August.",
+   "pausa": 0.75,
+   "lineas": [
+    "X08h"
+   ],
+   "frases": [
+    {
+     "id": "X08h",
+     "texto": "Except it doesn't fit. A doctor believed that James had been dead for more than a year. And the last survivors of the Invercauld had left in May. The smoke was in August."
+    }
+   ]
+  },
+  {
+   "id": "X09a",
+   "texto": "Two ships go out to search the whole island. They find a boat with no name. A hut. And a fallen pole, with white grass tied to the end of it, like a signal. They don't find a single person.",
+   "voz": "Two ships go out to search the whole island. They find a boat with no name. A hut. And a fallen pole, with white grass tied to the end of it, like a signal. They don't find a single person.",
+   "pausa": 0.75,
+   "lineas": [
+    "X09a"
+   ],
+   "frases": [
+    {
+     "id": "X09a",
+     "texto": "Two ships go out to search the whole island. They find a boat with no name. A hut. And a fallen pole, with white grass tied to the end of it, like a signal. They don't find a single person."
+    }
+   ]
+  }
+ ]
+}

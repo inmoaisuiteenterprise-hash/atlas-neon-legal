@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 44200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X08a",
+   "texto": "On the way home, bad weather drives the ship into the northern harbor. There was a village here once. Settlers came, gave up after less than three years, and sailed away.",
+   "voz": "On the way home, bad weather drives the ship into the northern harbor. There was a village here once. Settlers came, gave up after less than three years, and sailed away.",
+   "pausa": 0.75,
+   "lineas": [
+    "X08a"
+   ],
+   "frases": [
+    {
+     "id": "X08a",
+     "texto": "On the way home, bad weather drives the ship into the northern harbor. There was a village here once. Settlers came, gave up after less than three years, and sailed away."
+    }
+   ]
+  },
+  {
+   "id": "X08b",
+   "texto": "Their huts are falling in. The stone paths are still there, but the grass has grown so thick, he can hardly follow them. He walks around that place alone for two hours. He sees nobody.",
+   "voz": "Their huts are falling in. The stone paths are still there, but the grass has grown so thick, he can hardly follow them. He walks around that place alone for two hours. He sees nobody.",
+   "pausa": 0.75,
+   "lineas": [
+    "X08b"
+   ],
+   "frases": [
+    {
+     "id": "X08b",
+     "texto": "Their huts are falling in. The stone paths are still there, but the grass has grown so thick, he can hardly follow them. He walks around that place alone for two hours. He sees nobody."
+    }
+   ]
+  }
+ ]
+}

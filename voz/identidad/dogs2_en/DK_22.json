@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 45400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X10a",
+   "texto": "And they find one more thing. On a point of land in the north, there's a wooden board, with writing in charcoal.",
+   "voz": "And they find one more thing. On a point of land in the north, there's a wooden board, with writing in charcoal.",
+   "pausa": 0.75,
+   "lineas": [
+    "X10a"
+   ],
+   "frases": [
+    {
+     "id": "X10a",
+     "texto": "And they find one more thing. On a point of land in the north, there's a wooden board, with writing in charcoal."
+    }
+   ]
+  },
+  {
+   "id": "X10b_X10c",
+   "texto": "Minerva. Four men, one officer. Leith. May 10th, 1864. March 25th, 1865. May 10th, 1864. The same night the Invercauld was lost.",
+   "voz": "Minerva. Four men, one officer. Leith. May 10th, 1864. March 25th, 1865. May 10th, 1864. The same night the Invercauld was lost.",
+   "pausa": 0.75,
+   "lineas": [
+    "X10b",
+    "X10c"
+   ],
+   "frases": [
+    {
+     "id": "X10b",
+     "texto": "Minerva. Four men, one officer. Leith. May 10th, 1864. March 25th, 1865."
+    },
+    {
+     "id": "X10c",
+     "texto": "May 10th, 1864. The same night the Invercauld was lost."
+    }
+   ]
+  }
+ ]
+}

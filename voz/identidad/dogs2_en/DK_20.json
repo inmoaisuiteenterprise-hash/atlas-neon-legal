@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 45000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X09b",
+   "texto": "The next year, another ship is lost there, the General Grant. Some of her survivors end up living in Musgrave's old house. The same walls. The same forest outside.",
+   "voz": "The next year, another ship is lost there, the General Grant. Some of her survivors end up living in Musgrave's old house. The same walls. The same forest outside.",
+   "pausa": 0.75,
+   "lineas": [
+    "X09b"
+   ],
+   "frases": [
+    {
+     "id": "X09b",
+     "texto": "The next year, another ship is lost there, the General Grant. Some of her survivors end up living in Musgrave's old house. The same walls. The same forest outside."
+    }
+   ]
+  },
+  {
+   "id": "X09c",
+   "texto": "And one day, something comes up to their hut.",
+   "voz": "And one day, something comes up to their hut.",
+   "pausa": 0.75,
+   "lineas": [
+    "X09c"
+   ],
+   "frases": [
+    {
+     "id": "X09c",
+     "texto": "And one day, something comes up to their hut."
+    }
+   ]
+  }
+ ]
+}

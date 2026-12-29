@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 45200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X09d_X09e",
+   "texto": "It's a bulldog. And its ears have been cut. No dog is born like that. Somebody had held that animal, and done it by hand. It had belonged to someone.",
+   "voz": "It's a bulldog. And its ears have been cut. No dog is born like that. Somebody had held that animal, and done it by hand. It had belonged to someone.",
+   "pausa": 0.75,
+   "lineas": [
+    "X09d",
+    "X09e"
+   ],
+   "frases": [
+    {
+     "id": "X09d",
+     "texto": "It's a bulldog. And its ears have been cut."
+    },
+    {
+     "id": "X09e",
+     "texto": "No dog is born like that. Somebody had held that animal, and done it by hand. It had belonged to someone."
+    }
+   ]
+  },
+  {
+   "id": "X09f",
+   "texto": "The survivors think it can't have been there for long. But a dog that was part bulldog had been seen on that island about three years earlier.",
+   "voz": "The survivors think it can't have been there for long. But a dog that was part bulldog had been seen on that island about three years earlier.",
+   "pausa": 0.75,
+   "lineas": [
+    "X09f"
+   ],
+   "frases": [
+    {
+     "id": "X09f",
+     "texto": "The survivors think it can't have been there for long. But a dog that was part bulldog had been seen on that island about three years earlier."
+    }
+   ]
+  }
+ ]
+}

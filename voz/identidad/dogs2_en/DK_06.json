@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 42200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X03g",
+   "texto": "And that changes everything. Because dogs don't swim to an island like this. Somebody brought them here. So where is he?",
+   "voz": "And that changes everything. Because dogs don't swim to an island like this. Somebody brought them here. So where is he?",
+   "pausa": 0.75,
+   "lineas": [
+    "X03g"
+   ],
+   "frases": [
+    {
+     "id": "X03g",
+     "texto": "And that changes everything. Because dogs don't swim to an island like this. Somebody brought them here. So where is he?"
+    }
+   ]
+  },
+  {
+   "id": "X04a",
+   "texto": "From then on, they find the tracks again and again. In the woods. Never near the house. Musgrave thinks that's very strange.",
+   "voz": "From then on, they find the tracks again and again. In the woods. Never near the house. Musgrave thinks that's very strange.",
+   "pausa": 0.75,
+   "lineas": [
+    "X04a"
+   ],
+   "frases": [
+    {
+     "id": "X04a",
+     "texto": "From then on, they find the tracks again and again. In the woods. Never near the house. Musgrave thinks that's very strange."
+    }
+   ]
+  }
+ ]
+}

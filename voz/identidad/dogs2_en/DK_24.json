@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 45800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X11b",
+   "texto": "But the dogs were real. Two men stood in front of them. Whalers may have left them there, or those settlers. Nobody ever found out.",
+   "voz": "But the dogs were real. Two men stood in front of them. Whalers may have left them there, or those settlers. Nobody ever found out.",
+   "pausa": 0.75,
+   "lineas": [
+    "X11b"
+   ],
+   "frases": [
+    {
+     "id": "X11b",
+     "texto": "But the dogs were real. Two men stood in front of them. Whalers may have left them there, or those settlers. Nobody ever found out."
+    }
+   ]
+  },
+  {
+   "id": "X11c",
+   "texto": "Some good did come of it. Because of these stories, ships began leaving food and clothes on the islands. In 1905, when the Anjou was wrecked there, her crew found one of those depots. All twenty-two of them lived.",
+   "voz": "Some good did come of it. Because of these stories, ships began leaving food and clothes on the islands. In 1905, when the Anjou was wrecked there, her crew found one of those depots. All twenty-two of them lived.",
+   "pausa": 0.75,
+   "lineas": [
+    "X11c"
+   ],
+   "frases": [
+    {
+     "id": "X11c",
+     "texto": "Some good did come of it. Because of these stories, ships began leaving food and clothes on the islands. In 1905, when the Anjou was wrecked there, her crew found one of those depots. All twenty-two of them lived."
+    }
+   ]
+  }
+ ]
+}

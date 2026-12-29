@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 41000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X01a_X01b",
+   "texto": "Last night, we heard one of the dogs, barking close to the house. A shipwrecked captain writes that line in his diary, in June of 1864.",
+   "voz": "Last night, we heard one of the dogs, barking close to the house. A shipwrecked captain writes that line in his diary, in June of 1864.",
+   "pausa": 0.75,
+   "lineas": [
+    "X01a",
+    "X01b"
+   ],
+   "frases": [
+    {
+     "id": "X01a",
+     "texto": "Last night, we heard one of the dogs, barking close to the house."
+    },
+    {
+     "id": "X01b",
+     "texto": "A shipwrecked captain writes that line in his diary, in June of 1864."
+    }
+   ]
+  },
+  {
+   "id": "X01c",
+   "texto": "He and four other men are stranded on an empty island, near the bottom of the world. They have no dog. And as far as they know, there isn't another living person on it.",
+   "voz": "He and four other men are stranded on an empty island, near the bottom of the world. They have no dog. And as far as they know, there isn't another living person on it.",
+   "pausa": 0.75,
+   "lineas": [
+    "X01c"
+   ],
+   "frases": [
+    {
+     "id": "X01c",
+     "texto": "He and four other men are stranded on an empty island, near the bottom of the world. They have no dog. And as far as they know, there isn't another living person on it."
+    }
+   ]
+  }
+ ]
+}

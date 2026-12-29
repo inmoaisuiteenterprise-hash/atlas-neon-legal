@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 42400,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X04b",
+   "texto": "He goes over it like a detective. If a male and a female had been left here, there would be puppies by now. There's no sign of any. So these two, he decides, were left here by someone.",
+   "voz": "He goes over it like a detective. If a male and a female had been left here, there would be puppies by now. There's no sign of any. So these two, he decides, were left here by someone.",
+   "pausa": 0.75,
+   "lineas": [
+    "X04b"
+   ],
+   "frases": [
+    {
+     "id": "X04b",
+     "texto": "He goes over it like a detective. If a male and a female had been left here, there would be puppies by now. There's no sign of any. So these two, he decides, were left here by someone."
+    }
+   ]
+  },
+  {
+   "id": "X04c_X04d",
+   "texto": "Four weeks later, on the night of May 10th, the island takes another ship. She's the Invercauld, with twenty-five men aboard. The cliffs break her up in about twenty minutes. Nineteen of them reach the shore, with almost no food, and one box of matches.",
+   "voz": "Four weeks later, on the night of May 10th, the island takes another ship. She's the Invercauld, with twenty-five men aboard. The cliffs break her up in about twenty minutes. Nineteen of them reach the shore, with almost no food, and one box of matches.",
+   "pausa": 0.75,
+   "lineas": [
+    "X04c",
+    "X04d"
+   ],
+   "frases": [
+    {
+     "id": "X04c",
+     "texto": "Four weeks later, on the night of May 10th, the island takes another ship."
+    },
+    {
+     "id": "X04d",
+     "texto": "She's the Invercauld, with twenty-five men aboard. The cliffs break her up in about twenty minutes. Nineteen of them reach the shore, with almost no food, and one box of matches."
+    }
+   ]
+  }
+ ]
+}

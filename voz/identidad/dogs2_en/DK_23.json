@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 45600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X10d",
+   "texto": "We've searched, and we haven't found any record that explains it. Five more people, on that island, all through that winter? Or a message we no longer know how to read?",
+   "voz": "We've searched, and we haven't found any record that explains it. Five more people, on that island, all through that winter? Or a message we no longer know how to read?",
+   "pausa": 0.75,
+   "lineas": [
+    "X10d"
+   ],
+   "frases": [
+    {
+     "id": "X10d",
+     "texto": "We've searched, and we haven't found any record that explains it. Five more people, on that island, all through that winter? Or a message we no longer know how to read?"
+    }
+   ]
+  },
+  {
+   "id": "X11a",
+   "texto": "So let's be honest about what we know. The slate was probably left by a man from the Invercauld. The smoke may have been nothing but mist. Musgrave himself had his doubts.",
+   "voz": "So let's be honest about what we know. The slate was probably left by a man from the Invercauld. The smoke may have been nothing but mist. Musgrave himself had his doubts.",
+   "pausa": 0.75,
+   "lineas": [
+    "X11a"
+   ],
+   "frases": [
+    {
+     "id": "X11a",
+     "texto": "So let's be honest about what we know. The slate was probably left by a man from the Invercauld. The smoke may have been nothing but mist. Musgrave himself had his doubts."
+    }
+   ]
+  }
+ ]
+}

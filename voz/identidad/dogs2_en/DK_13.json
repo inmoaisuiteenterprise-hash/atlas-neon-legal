@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 43600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X07a",
+   "texto": "In May of 1865, a passing ship finds the three men in the north, and takes them away. Now that end of the island is empty.",
+   "voz": "In May of 1865, a passing ship finds the three men in the north, and takes them away. Now that end of the island is empty.",
+   "pausa": 0.75,
+   "lineas": [
+    "X07a"
+   ],
+   "frases": [
+    {
+     "id": "X07a",
+     "texto": "In May of 1865, a passing ship finds the three men in the north, and takes them away. Now that end of the island is empty."
+    }
+   ]
+  },
+  {
+   "id": "X07b",
+   "texto": "In July, three of the men in the south escape as well, in a boat they've patched together. Five days on the open sea. And Musgrave turns straight back, for the two he had to leave behind.",
+   "voz": "In July, three of the men in the south escape as well, in a boat they've patched together. Five days on the open sea. And Musgrave turns straight back, for the two he had to leave behind.",
+   "pausa": 0.75,
+   "lineas": [
+    "X07b"
+   ],
+   "frases": [
+    {
+     "id": "X07b",
+     "texto": "In July, three of the men in the south escape as well, in a boat they've patched together. Five days on the open sea. And Musgrave turns straight back, for the two he had to leave behind."
+    }
+   ]
+  }
+ ]
+}

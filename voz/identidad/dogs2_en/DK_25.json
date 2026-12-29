@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 46000,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X11d",
+   "texto": "Today, nobody lives on Auckland Island. There's almost nothing left of the house. The forest has closed over it.",
+   "voz": "Today, nobody lives on Auckland Island. There's almost nothing left of the house. The forest has closed over it.",
+   "pausa": 0.75,
+   "lineas": [
+    "X11d"
+   ],
+   "frases": [
+    {
+     "id": "X11d",
+     "texto": "Today, nobody lives on Auckland Island. There's almost nothing left of the house. The forest has closed over it."
+    }
+   ]
+  },
+  {
+   "id": "X11e",
+   "texto": "And somewhere under those trees, there's a place where, one night, something stood in the dark, and barked at a lighted window.",
+   "voz": "And somewhere under those trees, there's a place where, one night, something stood in the dark, and barked at a lighted window.",
+   "pausa": 0.75,
+   "lineas": [
+    "X11e"
+   ],
+   "frases": [
+    {
+     "id": "X11e",
+     "texto": "And somewhere under those trees, there's a place where, one night, something stood in the dark, and barked at a lighted window."
+    }
+   ]
+  }
+ ]
+}

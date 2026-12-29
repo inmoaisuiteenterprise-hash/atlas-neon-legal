@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 42600,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X04e_X04f",
+   "texto": "The five men in the south never hear a thing. The nineteen in the north don't know there's a house. They're less than twenty miles apart. And both groups believe they're alone. But the dogs didn't come with that ship. They were already here.",
+   "voz": "The five men in the south never hear a thing. The nineteen in the north don't know there's a house. They're less than twenty miles apart. And both groups believe they're alone. But the dogs didn't come with that ship. They were already here.",
+   "pausa": 0.75,
+   "lineas": [
+    "X04e",
+    "X04f"
+   ],
+   "frases": [
+    {
+     "id": "X04e",
+     "texto": "The five men in the south never hear a thing. The nineteen in the north don't know there's a house. They're less than twenty miles apart. And both groups believe they're alone."
+    },
+    {
+     "id": "X04f",
+     "texto": "But the dogs didn't come with that ship. They were already here."
+    }
+   ]
+  },
+  {
+   "id": "X05a_X05b",
+   "texto": "Winter comes. The sun is up for only about eight hours. One night, the whole house begins to shake. It's an earthquake. François Raynal, one of the five, says it sounded like a thousand chariots rushing down a mountain. We were frozen with terror, he writes.",
+   "voz": "Winter comes. The sun is up for only about eight hours. One night, the whole house begins to shake. It's an earthquake. Francois Raynal, one of the five, says it sounded like a thousand chariots rushing down a mountain. We were frozen with terror, he writes.",
+   "pausa": 0.75,
+   "lineas": [
+    "X05a",
+    "X05b"
+   ],
+   "frases": [
+    {
+     "id": "X05a",
+     "texto": "Winter comes. The sun is up for only about eight hours. One night, the whole house begins to shake."
+    },
+    {
+     "id": "X05b",
+     "texto": "It's an earthquake. François Raynal, one of the five, says it sounded like a thousand chariots rushing down a mountain. We were frozen with terror, he writes."
+    }
+   ]
+  }
+ ]
+}

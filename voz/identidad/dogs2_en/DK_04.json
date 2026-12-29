@@ -1,0 +1,58 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 41800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X03a_X03b",
+   "texto": "Then, one morning in April, a man called Harry comes running back to the house. He can hardly breathe. He's just met two dogs, he says. They look fierce. And he's left another man alone out there, watching them.",
+   "voz": "Then, one morning in April, a man called Harry comes running back to the house. He can hardly breathe. He's just met two dogs, he says. They look fierce. And he's left another man alone out there, watching them.",
+   "pausa": 0.75,
+   "lineas": [
+    "X03a",
+    "X03b"
+   ],
+   "frases": [
+    {
+     "id": "X03a",
+     "texto": "Then, one morning in April, a man called Harry comes running back to the house. He can hardly breathe."
+    },
+    {
+     "id": "X03b",
+     "texto": "He's just met two dogs, he says. They look fierce. And he's left another man alone out there, watching them."
+    }
+   ]
+  },
+  {
+   "id": "X03c_X03d",
+   "texto": "They grab a rope and go back for him. On the way, they find him walking toward them. Alone. He had tried to get closer, speaking to them softly. And at the sound of a human voice, the dogs had bolted into the trees.",
+   "voz": "They grab a rope and go back for him. On the way, they find him walking toward them. Alone. He had tried to get closer, speaking to them softly. And at the sound of a human voice, the dogs had bolted into the trees.",
+   "pausa": 0.75,
+   "lineas": [
+    "X03c",
+    "X03d"
+   ],
+   "frases": [
+    {
+     "id": "X03c",
+     "texto": "They grab a rope and go back for him. On the way, they find him walking toward them. Alone."
+    },
+    {
+     "id": "X03d",
+     "texto": "He had tried to get closer, speaking to them softly. And at the sound of a human voice, the dogs had bolted into the trees."
+    }
+   ]
+  }
+ ]
+}

@@ -30,5 +30,6 @@
  ],
  "comparar": {
   "ref_en_b": "voz/refs/ref_obscurna_en_b.wav"
- }
+ },
+ "rev": 2
 }

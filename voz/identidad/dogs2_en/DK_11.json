@@ -1,0 +1,53 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 43200,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X06a",
+   "texto": "In October, he and Raynal climb the mountains. On the way back down, they set fire to the dry grass. It burns all night. A beacon, he writes, for anyone near the island.",
+   "voz": "In October, he and Raynal climb the mountains. On the way back down, they set fire to the dry grass. It burns all night. A beacon, he writes, for anyone near the island.",
+   "pausa": 0.75,
+   "lineas": [
+    "X06a"
+   ],
+   "frases": [
+    {
+     "id": "X06a",
+     "texto": "In October, he and Raynal climb the mountains. On the way back down, they set fire to the dry grass. It burns all night. A beacon, he writes, for anyone near the island."
+    }
+   ]
+  },
+  {
+   "id": "X06b_X06c",
+   "texto": "And there was someone. In the north, three men from the other ship were still alive. Could they have seen it? We checked, using satellite measurements of the real mountains. From their beach, the view south is blocked after little more than a mile.",
+   "voz": "And there was someone. In the north, three men from the other ship were still alive. Could they have seen it? We checked, using satellite measurements of the real mountains. From their beach, the view south is blocked after little more than a mile.",
+   "pausa": 0.75,
+   "lineas": [
+    "X06b",
+    "X06c"
+   ],
+   "frases": [
+    {
+     "id": "X06b",
+     "texto": "And there was someone. In the north, three men from the other ship were still alive."
+    },
+    {
+     "id": "X06c",
+     "texto": "Could they have seen it? We checked, using satellite measurements of the real mountains. From their beach, the view south is blocked after little more than a mile."
+    }
+   ]
+  }
+ ]
+}

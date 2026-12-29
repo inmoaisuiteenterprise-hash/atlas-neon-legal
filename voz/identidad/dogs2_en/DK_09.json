@@ -1,0 +1,48 @@
+{
+ "modo": "clon",
+ "idioma": "English",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "ref_text": "And then they see it. A tent. Half collapsed, half buried in snow. There's no one inside. The backpacks are still there. The food. Their boots…",
+ "tomas": 6,
+ "semilla": 42800,
+ "tiempos": true,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.2,
+ "expr_tope": 5.5,
+ "sim_min": 0.97,
+ "bloques": [
+  {
+   "id": "X05c",
+   "texto": "Nobody goes back to bed. They sit in a circle around the fire, and wait for the light.",
+   "voz": "Nobody goes back to bed. They sit in a circle around the fire, and wait for the light.",
+   "pausa": 0.75,
+   "lineas": [
+    "X05c"
+   ],
+   "frases": [
+    {
+     "id": "X05c",
+     "texto": "Nobody goes back to bed. They sit in a circle around the fire, and wait for the light."
+    }
+   ]
+  },
+  {
+   "id": "X05d",
+   "texto": "And then comes that night in June.",
+   "voz": "And then comes that night in June.",
+   "pausa": 0.75,
+   "lineas": [
+    "X05d"
+   ],
+   "frases": [
+    {
+     "id": "X05d",
+     "texto": "And then comes that night in June."
+    }
+   ]
+  }
+ ]
+}
