@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 531500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n10_7",
+   "texto": "Entonces le pedí que siguiera escribiendo. Y siguió. Frases nuevas, para un libro que lleva seis siglos callado. Entrené a otro programa para distinguir las falsas de las verdaderas. Se equivocó en una de cada tres.",
+   "voz": "Entonces le pedí que siguiera escribiendo. Y siguió. Frases nuevas, para un libro que lleva seis siglos callado. Entrené a otro programa para distinguir las falsas de las verdaderas. Se equivocó en una de cada tres.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n10_7a",
+     "texto": "Entonces le pedí que siguiera escribiendo. Y siguió. Frases nuevas, para un libro que lleva seis siglos callado."
+    },
+    {
+     "id": "n10_7b",
+     "texto": "Entrené a otro programa para distinguir las falsas de las verdaderas. Se equivocó en una de cada tres."
+    }
+   ]
+  }
+ ]
+}

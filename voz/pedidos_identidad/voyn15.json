@@ -1,0 +1,27 @@
+{
+ "trabajo": "voyn15",
+ "guiones": [
+  "voyn15_00",
+  "voyn15_01",
+  "voyn15_02",
+  "voyn15_03",
+  "voyn15_04",
+  "voyn15_05",
+  "voyn15_06",
+  "voyn15_07",
+  "voyn15_08",
+  "voyn15_09",
+  "voyn15_10",
+  "voyn15_11",
+  "voyn15_12",
+  "voyn15_13",
+  "voyn15_14",
+  "voyn15_15",
+  "voyn15_16",
+  "voyn15_17",
+  "voyn15_18"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

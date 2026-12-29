@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 536000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n12_2",
+   "texto": "Es la que llevan siglos obedeciendo todos los que abren este libro. Espera.",
+   "voz": "Es la que llevan siglos obedeciendo todos los que abren este libro. Espera.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n12_2a",
+     "texto": "Es la que llevan siglos obedeciendo todos los que abren este libro."
+    },
+    {
+     "id": "n12_2b",
+     "texto": "Espera."
+    }
+   ]
+  }
+ ]
+}

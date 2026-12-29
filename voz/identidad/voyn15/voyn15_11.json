@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 532500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n10_9",
+   "texto": "Está en dos páginas de las mujeres del agua. Y me acordé de algo. De todas las claves que había probado, la del español se pasaba el rato repitiendo dos palabras. Desea. Espera.",
+   "voz": "Está en dos páginas de las mujeres del agua. Y me acordé de algo. De todas las claves que había probado, la del español se pasaba el rato repitiendo dos palabras. Desea. Espera.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n10_9a",
+     "texto": "Está en dos páginas de las mujeres del agua. Y me acordé de algo. De todas las claves que había probado, la del español se pasaba el rato repitiendo dos palabras. Desea. Espera."
+    }
+   ]
+  }
+ ]
+}
