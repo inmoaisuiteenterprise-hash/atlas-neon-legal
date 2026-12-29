@@ -1,0 +1,34 @@
+{
+ "trabajo": "voyn16",
+ "guiones": [
+  "voyn16_00",
+  "voyn16_01",
+  "voyn16_02",
+  "voyn16_03",
+  "voyn16_04",
+  "voyn16_05",
+  "voyn16_06",
+  "voyn16_07",
+  "voyn16_08",
+  "voyn16_09",
+  "voyn16_10",
+  "voyn16_11",
+  "voyn16_12",
+  "voyn16_13",
+  "voyn16_14",
+  "voyn16_15",
+  "voyn16_16",
+  "voyn16_17",
+  "voyn16_18",
+  "voyn16_19",
+  "voyn16_20",
+  "voyn16_21",
+  "voyn16_22",
+  "voyn16_23",
+  "voyn16_24",
+  "voyn16_25"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

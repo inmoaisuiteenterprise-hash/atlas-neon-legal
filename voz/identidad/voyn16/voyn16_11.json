@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 546500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n11_1",
+   "texto": "Entonces volví a la máquina. Y esta vez no le pedí que lo leyera. Le pregunté qué veía. Le enseñé unas páginas con su dibujo. En las demás, se lo escondí. Solo le dejé las palabras. Y le pregunté qué había al lado: una planta, o mujeres en el agua.",
+   "voz": "Entonces volví a la máquina. Y esta vez no le pedí que lo leyera. Le pregunté qué veía. Le enseñé unas páginas con su dibujo. En las demás, se lo escondí. Solo le dejé las palabras. Y le pregunté qué había al lado: una planta, o mujeres en el agua.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n11_1a",
+     "texto": "Entonces volví a la máquina. Y esta vez no le pedí que lo leyera. Le pregunté qué veía."
+    },
+    {
+     "id": "n11_1b",
+     "texto": "Le enseñé unas páginas con su dibujo. En las demás, se lo escondí. Solo le dejé las palabras. Y le pregunté qué había al lado: una planta, o mujeres en el agua."
+    }
+   ]
+  }
+ ]
+}

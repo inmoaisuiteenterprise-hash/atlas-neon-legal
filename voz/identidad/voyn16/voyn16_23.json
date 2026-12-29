@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 552500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n12_1",
+   "texto": "Si me obligan a apostar, y es solo una apuesta: alguien inventó una forma de escribir y se la enseñó a los demás. Y el secreto no está en las palabras. Está en las reglas que aquellas cinco personas no se saltaron nunca.",
+   "voz": "Si me obligan a apostar, y es solo una apuesta: alguien inventó una forma de escribir y se la enseñó a los demás. Y el secreto no está en las palabras. Está en las reglas que aquellas cinco personas no se saltaron nunca.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n12_1a",
+     "texto": "Si me obligan a apostar, y es solo una apuesta: alguien inventó una forma de escribir y se la enseñó a los demás. Y el secreto no está en las palabras. Está en las reglas que aquellas cinco personas no se saltaron nunca."
+    }
+   ]
+  }
+ ]
+}

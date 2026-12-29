@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 541500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n01_2",
+   "texto": "Al final sabrás por qué no deberías creerla. Y por qué cuesta tanto olvidarla. En los bordes del libro hay unas pocas palabras escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan.",
+   "voz": "Al final sabrás por qué no deberías creerla. Y por qué cuesta tanto olvidarla. En los bordes del libro hay unas pocas palabras escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n01_2a",
+     "texto": "Al final sabrás por qué no deberías creerla. Y por qué cuesta tanto olvidarla."
+    },
+    {
+     "id": "n01_2b",
+     "texto": "En los bordes del libro hay unas pocas palabras escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan."
+    }
+   ]
+  }
+ ]
+}

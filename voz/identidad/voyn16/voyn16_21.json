@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 551500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n11_11",
+   "texto": "Me había pasado lo mismo que a Newbold. Miré tanto dentro del libro, que el libro me habló. Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar. Y el libro mezclado casi se calló. Salían menos de la mitad de las palabras.",
+   "voz": "Me había pasado lo mismo que a Niúbold. Miré tanto dentro del libro, que el libro me habló. Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar. Y el libro mezclado casi se calló. Salían menos de la mitad de las palabras.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n11_11a",
+     "texto": "Me había pasado lo mismo que a Newbold. Miré tanto dentro del libro, que el libro me habló."
+    },
+    {
+     "id": "n11_11b",
+     "texto": "Para salir de dudas, mezclé al azar las letras del libro y volví a preguntar. Y el libro mezclado casi se calló. Salían menos de la mitad de las palabras."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 546000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n08_1",
+   "texto": "En 1978, la agencia que descifra los secretos de otros países publicó un informe entero sobre el libro. Lo llamó un enigma elegante. Y tampoco pudo leerlo.",
+   "voz": "En mil novecientos setenta y ocho, la agencia que descifra los secretos de otros países publicó un informe entero sobre el libro. Lo llamó un enigma elegante. Y tampoco pudo leerlo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n08_1a",
+     "texto": "En 1978, la agencia que descifra los secretos de otros países publicó un informe entero sobre el libro. Lo llamó un enigma elegante. Y tampoco pudo leerlo."
+    }
+   ]
+  }
+ ]
+}

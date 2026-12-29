@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 550500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n11_9",
+   "texto": "Le pasé la frase por esa clave. Empezaba así. Es. Pera. Y hay un renglón donde el libro escribe la misma palabra cuatro veces seguidas. Cuatro. Con esa misma clave, termina igual. Espera.",
+   "voz": "Le pasé la frase por esa clave. Empezaba así. Es. Pera. Y hay un renglón donde el libro escribe la misma palabra cuatro veces seguidas. Cuatro. Con esa misma clave, termina igual. Espera.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n11_9a",
+     "texto": "Le pasé la frase por esa clave. Empezaba así. Es. Pera."
+    },
+    {
+     "id": "n11_9b",
+     "texto": "Y hay un renglón donde el libro escribe la misma palabra cuatro veces seguidas. Cuatro. Con esa misma clave, termina igual. Espera."
+    }
+   ]
+  }
+ ]
+}

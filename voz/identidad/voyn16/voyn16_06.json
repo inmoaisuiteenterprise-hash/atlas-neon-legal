@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 544000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n04_2",
+   "texto": "Primero la puse a prueba. Cogí una página en latín, de un libro del siglo diecisiete, y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo.",
+   "voz": "Primero la puse a prueba. Cogí una página en latín, de un libro del siglo diecisiete, y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n04_2a",
+     "texto": "Primero la puse a prueba. Cogí una página en latín, de un libro del siglo diecisiete, y le cambié cada letra por otra. Le dije el idioma, pero no la clave. La leyó en menos de un segundo."
+    }
+   ]
+  }
+ ]
+}
