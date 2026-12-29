@@ -1,0 +1,736 @@
+{
+ "guion": "DK_04.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X03a_X03b",
+   "texto": "Then, one morning in April, a man called Harry comes running back to the house. He can hardly breathe. He's just met two dogs, he says. They look fierce. And he's left another man alone out there, watching them.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 104,
+     "expr_st": 2.22,
+     "dur_s": 12.8,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Then one morning in April, a man called Harry comes running back to the house.  He can hardly breathe. He's just met two dogs, he says.  They look fierce. And he's left another man alone out there, watching them."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.973,
+     "f0_hz": 95,
+     "expr_st": 2.29,
+     "dur_s": 13.68,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "Then, one morning in April, a man called Harry comes running back to the house.  He can hardly breathe.  He's just met two dogs, he says.  They look fierce.  And he's left another man alone out there, watching them."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 93,
+     "expr_st": 2.0,
+     "dur_s": 13.6,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Then one morning in April a man called Harry comes running back to the house. He can hardly breathe  He's just met two dogs. He says they look fierce and he's left another man alone out there watching them"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 110,
+     "expr_st": 2.83,
+     "dur_s": 12.96,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 3.048,
+     "transcripcion": "Then, one morning in April, a man called Harry comes running back to the house.  He can hardly breathe.  He's just met two dogs, he says.  They look fierce, and he's left another man alone out there, watching them."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.26,
+     "dur_s": 13.12,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "Then, one morning in April, a man called Harry comes running back to the house.  He can hardly breathe. He's just met two dogs, he says.  They look fierce, and he's left another man alone out there, watching them."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 1.96,
+     "dur_s": 12.56,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Then one morning in April a man called Harry comes running back to the house.  He can hardly breathe.  He's just met two dogs, he says.  They look fierce, and he's left another man alone out there, watching them."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Then,",
+     "ini": 0.0,
+     "fin": 0.46,
+     "p": 0.907
+    },
+    {
+     "w": "one",
+     "ini": 0.96,
+     "fin": 1.22,
+     "p": 0.991
+    },
+    {
+     "w": "morning",
+     "ini": 1.22,
+     "fin": 1.5,
+     "p": 0.999
+    },
+    {
+     "w": "in",
+     "ini": 1.5,
+     "fin": 1.66,
+     "p": 0.979
+    },
+    {
+     "w": "April,",
+     "ini": 1.66,
+     "fin": 1.92,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 2.48,
+     "fin": 2.58,
+     "p": 0.993
+    },
+    {
+     "w": "man",
+     "ini": 2.58,
+     "fin": 2.76,
+     "p": 0.999
+    },
+    {
+     "w": "called",
+     "ini": 2.76,
+     "fin": 3.0,
+     "p": 0.993
+    },
+    {
+     "w": "Harry",
+     "ini": 3.0,
+     "fin": 3.34,
+     "p": 0.98
+    },
+    {
+     "w": "comes",
+     "ini": 3.34,
+     "fin": 3.62,
+     "p": 0.992
+    },
+    {
+     "w": "running",
+     "ini": 3.62,
+     "fin": 3.88,
+     "p": 0.994
+    },
+    {
+     "w": "back",
+     "ini": 3.88,
+     "fin": 4.12,
+     "p": 0.998
+    },
+    {
+     "w": "to",
+     "ini": 4.12,
+     "fin": 4.26,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 4.26,
+     "fin": 4.36,
+     "p": 0.996
+    },
+    {
+     "w": "house.",
+     "ini": 4.36,
+     "fin": 4.64,
+     "p": 0.993
+    },
+    {
+     "w": "He",
+     "ini": 5.24,
+     "fin": 5.32,
+     "p": 0.893
+    },
+    {
+     "w": "can",
+     "ini": 5.32,
+     "fin": 5.46,
+     "p": 0.997
+    },
+    {
+     "w": "hardly",
+     "ini": 5.46,
+     "fin": 5.74,
+     "p": 0.997
+    },
+    {
+     "w": "breathe.",
+     "ini": 5.74,
+     "fin": 6.16,
+     "p": 0.95
+    },
+    {
+     "w": "He's",
+     "ini": 6.66,
+     "fin": 6.84,
+     "p": 0.841
+    },
+    {
+     "w": "just",
+     "ini": 6.84,
+     "fin": 7.0,
+     "p": 0.999
+    },
+    {
+     "w": "met",
+     "ini": 7.0,
+     "fin": 7.2,
+     "p": 0.998
+    },
+    {
+     "w": "two",
+     "ini": 7.2,
+     "fin": 7.44,
+     "p": 0.983
+    },
+    {
+     "w": "dogs,",
+     "ini": 7.44,
+     "fin": 7.82,
+     "p": 0.997
+    },
+    {
+     "w": "he",
+     "ini": 7.98,
+     "fin": 8.06,
+     "p": 0.996
+    },
+    {
+     "w": "says.",
+     "ini": 8.06,
+     "fin": 8.26,
+     "p": 0.998
+    },
+    {
+     "w": "They",
+     "ini": 9.04,
+     "fin": 9.18,
+     "p": 0.993
+    },
+    {
+     "w": "look",
+     "ini": 9.18,
+     "fin": 9.36,
+     "p": 0.998
+    },
+    {
+     "w": "fierce,",
+     "ini": 9.36,
+     "fin": 9.7,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 10.36,
+     "fin": 10.5,
+     "p": 0.995
+    },
+    {
+     "w": "he's",
+     "ini": 10.5,
+     "fin": 10.64,
+     "p": 0.994
+    },
+    {
+     "w": "left",
+     "ini": 10.64,
+     "fin": 10.78,
+     "p": 0.997
+    },
+    {
+     "w": "another",
+     "ini": 10.78,
+     "fin": 11.06,
+     "p": 0.998
+    },
+    {
+     "w": "man",
+     "ini": 11.06,
+     "fin": 11.28,
+     "p": 0.994
+    },
+    {
+     "w": "alone",
+     "ini": 11.28,
+     "fin": 11.52,
+     "p": 0.991
+    },
+    {
+     "w": "out",
+     "ini": 11.52,
+     "fin": 11.72,
+     "p": 0.99
+    },
+    {
+     "w": "there,",
+     "ini": 11.72,
+     "fin": 12.0,
+     "p": 0.999
+    },
+    {
+     "w": "watching",
+     "ini": 12.14,
+     "fin": 12.38,
+     "p": 0.999
+    },
+    {
+     "w": "them.",
+     "ini": 12.38,
+     "fin": 12.62,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "X03a",
+     "texto": "Then, one morning in April, a man called Harry comes running back to the house. He can hardly breathe.",
+     "ini": 0.0,
+     "fin": 6.16
+    },
+    {
+     "id": "X03b",
+     "texto": "He's just met two dogs, he says. They look fierce. And he's left another man alone out there, watching them.",
+     "ini": 6.66,
+     "fin": 12.62
+    }
+   ],
+   "final_db": -73.5,
+   "pico_db": -10.8
+  },
+  {
+   "id": "X03c_X03d",
+   "texto": "They grab a rope and go back for him. On the way, they find him walking toward them. Alone. He had tried to get closer, speaking to them softly. And at the sound of a human voice, the dogs had bolted into the trees.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 1.94,
+     "dur_s": 13.52,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "They grab a rope and go back for him.  On the way, they find him walking toward them, alone.  He had tried to get closer, speaking to them softly.  And at the sound of a human voice, the dogs had bolted into the trees."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.08,
+     "dur_s": 12.8,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "They grab a rope and go back for him.  On the way, they find him walking toward them, alone.  He had tried to get closer, speaking to them softly.  And at the sound of a human voice, the dogs had bolted into the trees."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 1.69,
+     "dur_s": 13.28,
+     "vocales_s": 4.22,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "They grab a rope and go back for him.  On the way, they find him walking toward them alone.  He had tried to get closer, speaking to them softly.  And at the sound of a human voice, the dogs had bolted into the trees."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 104,
+     "expr_st": 2.46,
+     "dur_s": 12.72,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.974,
+     "transcripcion": "They grab a rope and go back for him.  On the way, they find him walking toward them, alone.  He had tried to get closer, speaking to them softly,  and at the sound of a human voice, the dogs had bolted into the trees."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 1.78,
+     "dur_s": 13.04,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.837,
+     "transcripcion": "They grab a rope and go back for him.  On the way, they find him walking toward them, alone.  He had tried to get closer, speaking to them softly.  And at the sound of a human voice, the dogs had bolted into the trees."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 1.65,
+     "dur_s": 12.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "They grab a rope and go back for him on the way they find him walking toward them alone  He had tried to get closer  Speaking to them softly and at the sound of a human voice the dogs had bolted into the trees"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "They",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.917
+    },
+    {
+     "w": "grab",
+     "ini": 0.42,
+     "fin": 0.6,
+     "p": 0.974
+    },
+    {
+     "w": "a",
+     "ini": 0.6,
+     "fin": 0.74,
+     "p": 0.997
+    },
+    {
+     "w": "rope",
+     "ini": 0.74,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "and",
+     "ini": 0.98,
+     "fin": 1.2,
+     "p": 0.97
+    },
+    {
+     "w": "go",
+     "ini": 1.2,
+     "fin": 1.34,
+     "p": 0.998
+    },
+    {
+     "w": "back",
+     "ini": 1.34,
+     "fin": 1.56,
+     "p": 0.999
+    },
+    {
+     "w": "for",
+     "ini": 1.56,
+     "fin": 1.78,
+     "p": 0.997
+    },
+    {
+     "w": "him.",
+     "ini": 1.78,
+     "fin": 1.96,
+     "p": 0.995
+    },
+    {
+     "w": "On",
+     "ini": 2.54,
+     "fin": 2.72,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 2.72,
+     "fin": 2.82,
+     "p": 0.992
+    },
+    {
+     "w": "way,",
+     "ini": 2.82,
+     "fin": 2.98,
+     "p": 1.0
+    },
+    {
+     "w": "they",
+     "ini": 3.08,
+     "fin": 3.16,
+     "p": 0.996
+    },
+    {
+     "w": "find",
+     "ini": 3.16,
+     "fin": 3.42,
+     "p": 0.998
+    },
+    {
+     "w": "him",
+     "ini": 3.42,
+     "fin": 3.56,
+     "p": 0.998
+    },
+    {
+     "w": "walking",
+     "ini": 3.56,
+     "fin": 3.84,
+     "p": 0.996
+    },
+    {
+     "w": "toward",
+     "ini": 3.84,
+     "fin": 4.14,
+     "p": 0.96
+    },
+    {
+     "w": "them,",
+     "ini": 4.14,
+     "fin": 4.4,
+     "p": 0.997
+    },
+    {
+     "w": "alone.",
+     "ini": 4.64,
+     "fin": 4.98,
+     "p": 0.99
+    },
+    {
+     "w": "He",
+     "ini": 5.84,
+     "fin": 6.0,
+     "p": 0.996
+    },
+    {
+     "w": "had",
+     "ini": 6.0,
+     "fin": 6.1,
+     "p": 0.965
+    },
+    {
+     "w": "tried",
+     "ini": 6.1,
+     "fin": 6.3,
+     "p": 0.997
+    },
+    {
+     "w": "to",
+     "ini": 6.3,
+     "fin": 6.44,
+     "p": 0.999
+    },
+    {
+     "w": "get",
+     "ini": 6.44,
+     "fin": 6.56,
+     "p": 0.999
+    },
+    {
+     "w": "closer,",
+     "ini": 6.56,
+     "fin": 7.02,
+     "p": 0.998
+    },
+    {
+     "w": "speaking",
+     "ini": 7.38,
+     "fin": 7.7,
+     "p": 0.997
+    },
+    {
+     "w": "to",
+     "ini": 7.7,
+     "fin": 7.9,
+     "p": 0.999
+    },
+    {
+     "w": "them",
+     "ini": 7.9,
+     "fin": 8.0,
+     "p": 0.999
+    },
+    {
+     "w": "softly,",
+     "ini": 8.0,
+     "fin": 8.42,
+     "p": 0.971
+    },
+    {
+     "w": "and",
+     "ini": 9.0,
+     "fin": 9.16,
+     "p": 0.993
+    },
+    {
+     "w": "at",
+     "ini": 9.16,
+     "fin": 9.24,
+     "p": 0.977
+    },
+    {
+     "w": "the",
+     "ini": 9.24,
+     "fin": 9.32,
+     "p": 0.998
+    },
+    {
+     "w": "sound",
+     "ini": 9.32,
+     "fin": 9.6,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 9.6,
+     "fin": 9.7,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 9.7,
+     "fin": 9.78,
+     "p": 0.984
+    },
+    {
+     "w": "human",
+     "ini": 9.78,
+     "fin": 10.02,
+     "p": 0.999
+    },
+    {
+     "w": "voice,",
+     "ini": 10.02,
+     "fin": 10.48,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 10.8,
+     "fin": 10.9,
+     "p": 0.997
+    },
+    {
+     "w": "dogs",
+     "ini": 10.9,
+     "fin": 11.2,
+     "p": 0.993
+    },
+    {
+     "w": "had",
+     "ini": 11.2,
+     "fin": 11.38,
+     "p": 0.997
+    },
+    {
+     "w": "bolted",
+     "ini": 11.38,
+     "fin": 11.84,
+     "p": 0.997
+    },
+    {
+     "w": "into",
+     "ini": 11.84,
+     "fin": 11.98,
+     "p": 0.987
+    },
+    {
+     "w": "the",
+     "ini": 11.98,
+     "fin": 12.14,
+     "p": 0.997
+    },
+    {
+     "w": "trees.",
+     "ini": 12.14,
+     "fin": 12.42,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "X03c",
+     "texto": "They grab a rope and go back for him. On the way, they find him walking toward them. Alone.",
+     "ini": 0.0,
+     "fin": 4.98
+    },
+    {
+     "id": "X03d",
+     "texto": "He had tried to get closer, speaking to them softly. And at the sound of a human voice, the dogs had bolted into the trees.",
+     "ini": 5.84,
+     "fin": 12.42
+    }
+   ],
+   "final_db": -98.8,
+   "pico_db": -10.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.0,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 26.26,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 2.645,
+ "media_f0_hz": 107.0
+}

@@ -1,0 +1,778 @@
+{
+ "guion": "DK_08.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X04e_X04f",
+   "texto": "The five men in the south never hear a thing. The nineteen in the north don't know there's a house. They're less than twenty miles apart. And both groups believe they're alone. But the dogs didn't come with that ship. They were already here.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.955,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.25,
+     "dur_s": 13.84,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "The five men in the south never hear a thing.  The 19 in the north don't know there's a house.  They're less than 20 miles apart, and both groups believe they're alone.  But the dogs didn't come with that ship. They were already here."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.955,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 12.56,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "The five men in the south never hear a thing. The 19 in the north don't know  there's a house. They're less than 20 miles apart, and both groups believe they're  alone. But the dogs didn't come with that ship. They were already here."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.955,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.08,
+     "dur_s": 14.0,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "The five men in the south never hear a thing.  The 19 in the north don't know there's a house.  They're less than 20 miles apart,  and both groups believe they're alone.  But the dogs didn't come with that ship.  They were already here."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.96,
+     "dur_s": 13.84,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 3.075,
+     "transcripcion": "The five men in the south never hear a thing, the nineteen in the north don't know there's a house,  they're less than twenty miles apart, and both groups believe they're alone.  But the dogs didn't come with that ship, they were already here."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.932,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.48,
+     "dur_s": 13.36,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "The 5 men in the south never hear a thing. The 19 in the north don't know there's a house.  They're less than 20 miles apart, and both groups believe they're alone.  But the dogs didn't come with that ship. They were already here."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 94,
+     "expr_st": 2.04,
+     "dur_s": 12.48,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.891,
+     "transcripcion": "The five men in the south never hear a thing.  The nineteen in the north don't know there's a house.  They're less than twenty miles apart, and both groups believe they're alone.  But the dogs didn't come with that ship.  They were already here."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.24,
+     "p": 0.92
+    },
+    {
+     "w": "five",
+     "ini": 0.24,
+     "fin": 0.5,
+     "p": 0.797
+    },
+    {
+     "w": "men",
+     "ini": 0.5,
+     "fin": 0.76,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 0.76,
+     "fin": 0.86,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 0.86,
+     "fin": 0.98,
+     "p": 0.997
+    },
+    {
+     "w": "south",
+     "ini": 0.98,
+     "fin": 1.2,
+     "p": 0.698
+    },
+    {
+     "w": "never",
+     "ini": 1.2,
+     "fin": 1.54,
+     "p": 0.997
+    },
+    {
+     "w": "hear",
+     "ini": 1.54,
+     "fin": 1.76,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 1.76,
+     "fin": 1.88,
+     "p": 0.998
+    },
+    {
+     "w": "thing,",
+     "ini": 1.88,
+     "fin": 2.12,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 2.8,
+     "fin": 3.0,
+     "p": 0.939
+    },
+    {
+     "w": "nineteen",
+     "ini": 3.0,
+     "fin": 3.34,
+     "p": 0.562
+    },
+    {
+     "w": "in",
+     "ini": 3.34,
+     "fin": 3.58,
+     "p": 0.976
+    },
+    {
+     "w": "the",
+     "ini": 3.58,
+     "fin": 3.66,
+     "p": 0.998
+    },
+    {
+     "w": "north",
+     "ini": 3.66,
+     "fin": 3.94,
+     "p": 0.905
+    },
+    {
+     "w": "don't",
+     "ini": 3.94,
+     "fin": 4.26,
+     "p": 0.994
+    },
+    {
+     "w": "know",
+     "ini": 4.26,
+     "fin": 4.4,
+     "p": 0.998
+    },
+    {
+     "w": "there's",
+     "ini": 4.4,
+     "fin": 4.62,
+     "p": 0.942
+    },
+    {
+     "w": "a",
+     "ini": 4.62,
+     "fin": 4.7,
+     "p": 0.998
+    },
+    {
+     "w": "house,",
+     "ini": 4.7,
+     "fin": 5.02,
+     "p": 0.998
+    },
+    {
+     "w": "they're",
+     "ini": 5.42,
+     "fin": 5.68,
+     "p": 0.965
+    },
+    {
+     "w": "less",
+     "ini": 5.68,
+     "fin": 5.84,
+     "p": 0.996
+    },
+    {
+     "w": "than",
+     "ini": 5.84,
+     "fin": 6.04,
+     "p": 0.989
+    },
+    {
+     "w": "twenty",
+     "ini": 6.04,
+     "fin": 6.28,
+     "p": 0.761
+    },
+    {
+     "w": "miles",
+     "ini": 6.28,
+     "fin": 6.58,
+     "p": 0.996
+    },
+    {
+     "w": "apart,",
+     "ini": 6.58,
+     "fin": 6.88,
+     "p": 0.994
+    },
+    {
+     "w": "and",
+     "ini": 7.48,
+     "fin": 7.76,
+     "p": 0.991
+    },
+    {
+     "w": "both",
+     "ini": 7.76,
+     "fin": 7.96,
+     "p": 0.998
+    },
+    {
+     "w": "groups",
+     "ini": 7.96,
+     "fin": 8.24,
+     "p": 0.997
+    },
+    {
+     "w": "believe",
+     "ini": 8.24,
+     "fin": 8.56,
+     "p": 0.993
+    },
+    {
+     "w": "they're",
+     "ini": 8.56,
+     "fin": 8.82,
+     "p": 0.974
+    },
+    {
+     "w": "alone.",
+     "ini": 8.82,
+     "fin": 9.1,
+     "p": 0.996
+    },
+    {
+     "w": "But",
+     "ini": 9.92,
+     "fin": 10.14,
+     "p": 0.988
+    },
+    {
+     "w": "the",
+     "ini": 10.14,
+     "fin": 10.24,
+     "p": 0.989
+    },
+    {
+     "w": "dogs",
+     "ini": 10.24,
+     "fin": 10.5,
+     "p": 0.984
+    },
+    {
+     "w": "didn't",
+     "ini": 10.5,
+     "fin": 10.92,
+     "p": 0.998
+    },
+    {
+     "w": "come",
+     "ini": 10.92,
+     "fin": 11.04,
+     "p": 0.998
+    },
+    {
+     "w": "with",
+     "ini": 11.04,
+     "fin": 11.2,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 11.2,
+     "fin": 11.34,
+     "p": 0.986
+    },
+    {
+     "w": "ship,",
+     "ini": 11.34,
+     "fin": 11.62,
+     "p": 0.988
+    },
+    {
+     "w": "they",
+     "ini": 12.46,
+     "fin": 12.62,
+     "p": 0.993
+    },
+    {
+     "w": "were",
+     "ini": 12.62,
+     "fin": 12.76,
+     "p": 0.995
+    },
+    {
+     "w": "already",
+     "ini": 12.76,
+     "fin": 13.16,
+     "p": 0.995
+    },
+    {
+     "w": "here.",
+     "ini": 13.16,
+     "fin": 13.48,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "X04e",
+     "texto": "The five men in the south never hear a thing. The nineteen in the north don't know there's a house. They're less than twenty miles apart. And both groups believe they're alone.",
+     "ini": 0.0,
+     "fin": 9.1
+    },
+    {
+     "id": "X04f",
+     "texto": "But the dogs didn't come with that ship. They were already here.",
+     "ini": 9.92,
+     "fin": 13.48
+    }
+   ],
+   "final_db": -71.0,
+   "pico_db": -11.8
+  },
+  {
+   "id": "X05a_X05b",
+   "texto": "Winter comes. The sun is up for only about eight hours. One night, the whole house begins to shake. It's an earthquake. François Raynal, one of the five, says it sounded like a thousand chariots rushing down a mountain. We were frozen with terror, he writes.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 101,
+     "expr_st": 2.46,
+     "dur_s": 16.56,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "Winter comes. The sun is up for only about eight hours.  One night the whole house begins to shake. It's an earthquake.  Francois Rénal, one of the five says it sounded like a thousand chariots rushing down a mountain.  We were frozen with terror, he writes."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.978,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.976,
+     "f0_hz": 98,
+     "expr_st": 2.44,
+     "dur_s": 14.88,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Winter comes. The sun is up for only about eight hours.  One night, the whole house begins to shake.  It's an earthquake. François Rainel, one of the five,  says it sounded like a thousand chariots rushing down a mountain.  We were frozen with terror, he writes."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.01,
+     "dur_s": 14.32,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "Winter comes the Sun is up for only about eight hours one night the whole house begins to shake. It's an earthquake  Francois reineau one of the five says it sounded like a thousand chariots rushing down a mountain  We were frozen with terror he writes"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.935,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.32,
+     "dur_s": 16.4,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "Winter comes, the sun is up for only about eight hours.  One night, the whole house begins to shake, it's an earthquake.  Francois Rénal, one of the fives, says it sounded like a thousand chariots rushing down a mountain.  We were frozen with terror, he writes."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 2.76,
+     "dur_s": 16.64,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Winter comes, the sun is up for only about eight hours.  One night the whole house begins to shake, it's an earthquake.  Francois Reynal, one of the five, says it sounded like a thousand chariots rushing down a mountain.  We were frozen with terror, he writes."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 104,
+     "expr_st": 2.08,
+     "dur_s": 14.0,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "Winter comes the sun is up for only about eight hours one night the whole house begins to shake  It's an earthquake Francois reynell one of the five says it sounded like a thousand chariots rushing down a mountain  We were frozen with terror he writes"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Winter",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.516
+    },
+    {
+     "w": "comes,",
+     "ini": 0.4,
+     "fin": 0.76,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 1.44,
+     "fin": 1.66,
+     "p": 0.982
+    },
+    {
+     "w": "sun",
+     "ini": 1.66,
+     "fin": 1.9,
+     "p": 0.952
+    },
+    {
+     "w": "is",
+     "ini": 1.9,
+     "fin": 2.04,
+     "p": 0.996
+    },
+    {
+     "w": "up",
+     "ini": 2.04,
+     "fin": 2.18,
+     "p": 0.997
+    },
+    {
+     "w": "for",
+     "ini": 2.18,
+     "fin": 2.34,
+     "p": 0.997
+    },
+    {
+     "w": "only",
+     "ini": 2.34,
+     "fin": 2.52,
+     "p": 0.993
+    },
+    {
+     "w": "about",
+     "ini": 2.52,
+     "fin": 2.74,
+     "p": 0.987
+    },
+    {
+     "w": "eight",
+     "ini": 2.74,
+     "fin": 3.02,
+     "p": 0.675
+    },
+    {
+     "w": "hours.",
+     "ini": 3.02,
+     "fin": 3.28,
+     "p": 0.997
+    },
+    {
+     "w": "One",
+     "ini": 4.3,
+     "fin": 4.52,
+     "p": 0.993
+    },
+    {
+     "w": "night",
+     "ini": 4.52,
+     "fin": 4.74,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 4.74,
+     "fin": 4.94,
+     "p": 0.703
+    },
+    {
+     "w": "whole",
+     "ini": 4.94,
+     "fin": 5.16,
+     "p": 0.998
+    },
+    {
+     "w": "house",
+     "ini": 5.16,
+     "fin": 5.42,
+     "p": 0.993
+    },
+    {
+     "w": "begins",
+     "ini": 5.42,
+     "fin": 5.72,
+     "p": 0.996
+    },
+    {
+     "w": "to",
+     "ini": 5.72,
+     "fin": 5.92,
+     "p": 0.999
+    },
+    {
+     "w": "shake,",
+     "ini": 5.92,
+     "fin": 6.2,
+     "p": 0.998
+    },
+    {
+     "w": "it's",
+     "ini": 6.8,
+     "fin": 7.04,
+     "p": 0.977
+    },
+    {
+     "w": "an",
+     "ini": 7.04,
+     "fin": 7.12,
+     "p": 0.996
+    },
+    {
+     "w": "earthquake.",
+     "ini": 7.12,
+     "fin": 7.44,
+     "p": 0.991
+    },
+    {
+     "w": "Francois",
+     "ini": 8.56,
+     "fin": 9.04,
+     "p": 0.886
+    },
+    {
+     "w": "Reynal,",
+     "ini": 9.04,
+     "fin": 9.44,
+     "p": 0.483
+    },
+    {
+     "w": "one",
+     "ini": 9.56,
+     "fin": 9.7,
+     "p": 0.992
+    },
+    {
+     "w": "of",
+     "ini": 9.7,
+     "fin": 9.8,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 9.8,
+     "fin": 9.9,
+     "p": 0.99
+    },
+    {
+     "w": "five,",
+     "ini": 9.9,
+     "fin": 10.2,
+     "p": 0.977
+    },
+    {
+     "w": "says",
+     "ini": 10.72,
+     "fin": 10.88,
+     "p": 0.996
+    },
+    {
+     "w": "it",
+     "ini": 10.88,
+     "fin": 11.06,
+     "p": 0.982
+    },
+    {
+     "w": "sounded",
+     "ini": 11.06,
+     "fin": 11.3,
+     "p": 0.995
+    },
+    {
+     "w": "like",
+     "ini": 11.3,
+     "fin": 11.5,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 11.5,
+     "fin": 11.64,
+     "p": 0.952
+    },
+    {
+     "w": "thousand",
+     "ini": 11.64,
+     "fin": 11.96,
+     "p": 0.981
+    },
+    {
+     "w": "chariots",
+     "ini": 11.96,
+     "fin": 12.48,
+     "p": 0.993
+    },
+    {
+     "w": "rushing",
+     "ini": 12.48,
+     "fin": 12.72,
+     "p": 0.985
+    },
+    {
+     "w": "down",
+     "ini": 12.72,
+     "fin": 13.02,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 13.02,
+     "fin": 13.14,
+     "p": 0.997
+    },
+    {
+     "w": "mountain.",
+     "ini": 13.14,
+     "fin": 13.4,
+     "p": 0.999
+    },
+    {
+     "w": "We",
+     "ini": 14.14,
+     "fin": 14.32,
+     "p": 0.544
+    },
+    {
+     "w": "were",
+     "ini": 14.32,
+     "fin": 14.48,
+     "p": 0.997
+    },
+    {
+     "w": "frozen",
+     "ini": 14.48,
+     "fin": 14.82,
+     "p": 0.993
+    },
+    {
+     "w": "with",
+     "ini": 14.82,
+     "fin": 15.06,
+     "p": 0.998
+    },
+    {
+     "w": "terror,",
+     "ini": 15.06,
+     "fin": 15.38,
+     "p": 0.998
+    },
+    {
+     "w": "he",
+     "ini": 16.0,
+     "fin": 16.08,
+     "p": 0.996
+    },
+    {
+     "w": "writes.",
+     "ini": 16.08,
+     "fin": 16.28,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "X05a",
+     "texto": "Winter comes. The sun is up for only about eight hours. One night, the whole house begins to shake.",
+     "ini": 0.0,
+     "fin": 6.2
+    },
+    {
+     "id": "X05b",
+     "texto": "It's an earthquake. François Raynal, one of the five, says it sounded like a thousand chariots rushing down a mountain. We were frozen with terror, he writes.",
+     "ini": 6.8,
+     "fin": 16.28
+    }
+   ],
+   "final_db": -46.4,
+   "pico_db": -11.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": -0.8,
+  "duracion_s": 31.32,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.978,
+ "media_parecido_ref": 0.99,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 2.86,
+ "media_f0_hz": 97.5
+}

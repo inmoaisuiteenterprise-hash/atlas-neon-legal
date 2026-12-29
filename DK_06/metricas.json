@@ -1,0 +1,484 @@
+{
+ "guion": "DK_06.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X03g",
+   "texto": "And that changes everything. Because dogs don't swim to an island like this. Somebody brought them here. So where is he?",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 2.35,
+     "dur_s": 7.2,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "And that changes everything because dogs don't swim to an island like this.  Somebody brought them here. So where is he?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 105,
+     "expr_st": 3.16,
+     "dur_s": 7.76,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 3.118,
+     "transcripcion": "And that changes everything, because dogs don't swim to an island like this.  Somebody brought them here.  So where is he?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.977,
+     "f0_hz": 96,
+     "expr_st": 1.73,
+     "dur_s": 8.08,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "And that changes everything, because dogs don't swim to an island like this.  Somebody brought them here. So where is he?"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 114,
+     "expr_st": 2.45,
+     "dur_s": 6.24,
+     "vocales_s": 5.45,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "And that changes everything because dogs don't swim to an island like this. Somebody brought them here. So where is he?"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.21,
+     "dur_s": 6.96,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "And that changes everything, because dogs don't swim to an island like this.  Somebody brought them here.  So where is he?"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 2.48,
+     "dur_s": 7.44,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "And that changes everything because dogs don't swim to an island like this.  Somebody brought them here.  So where is he?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.36,
+     "p": 0.799
+    },
+    {
+     "w": "that",
+     "ini": 0.36,
+     "fin": 0.5,
+     "p": 0.995
+    },
+    {
+     "w": "changes",
+     "ini": 0.5,
+     "fin": 0.82,
+     "p": 0.995
+    },
+    {
+     "w": "everything,",
+     "ini": 0.82,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "because",
+     "ini": 1.72,
+     "fin": 2.1,
+     "p": 0.993
+    },
+    {
+     "w": "dogs",
+     "ini": 2.1,
+     "fin": 2.44,
+     "p": 0.988
+    },
+    {
+     "w": "don't",
+     "ini": 2.44,
+     "fin": 2.86,
+     "p": 0.996
+    },
+    {
+     "w": "swim",
+     "ini": 2.86,
+     "fin": 3.1,
+     "p": 0.999
+    },
+    {
+     "w": "to",
+     "ini": 3.1,
+     "fin": 3.3,
+     "p": 0.998
+    },
+    {
+     "w": "an",
+     "ini": 3.3,
+     "fin": 3.42,
+     "p": 0.998
+    },
+    {
+     "w": "island",
+     "ini": 3.42,
+     "fin": 3.64,
+     "p": 0.973
+    },
+    {
+     "w": "like",
+     "ini": 3.64,
+     "fin": 3.86,
+     "p": 0.998
+    },
+    {
+     "w": "this.",
+     "ini": 3.86,
+     "fin": 4.16,
+     "p": 0.999
+    },
+    {
+     "w": "Somebody",
+     "ini": 4.76,
+     "fin": 5.18,
+     "p": 0.991
+    },
+    {
+     "w": "brought",
+     "ini": 5.18,
+     "fin": 5.44,
+     "p": 0.997
+    },
+    {
+     "w": "them",
+     "ini": 5.44,
+     "fin": 5.64,
+     "p": 0.999
+    },
+    {
+     "w": "here.",
+     "ini": 5.64,
+     "fin": 5.9,
+     "p": 0.999
+    },
+    {
+     "w": "So",
+     "ini": 6.74,
+     "fin": 6.98,
+     "p": 0.994
+    },
+    {
+     "w": "where",
+     "ini": 6.98,
+     "fin": 7.14,
+     "p": 0.808
+    },
+    {
+     "w": "is",
+     "ini": 7.14,
+     "fin": 7.34,
+     "p": 0.998
+    },
+    {
+     "w": "he?",
+     "ini": 7.34,
+     "fin": 7.44,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "X03g",
+     "texto": "And that changes everything. Because dogs don't swim to an island like this. Somebody brought them here. So where is he?",
+     "ini": 0.0,
+     "fin": 7.44
+    }
+   ],
+   "final_db": -79.7,
+   "pico_db": -11.2
+  },
+  {
+   "id": "X04a",
+   "texto": "From then on, they find the tracks again and again. In the woods. Never near the house. Musgrave thinks that's very strange.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.3,
+     "dur_s": 7.6,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "From then on, they find the tracks again and again, in the woods.  Never near the house, Musgrave thinks that's very strange."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.18,
+     "dur_s": 7.92,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "From then on, they find the tracks again and again. In the woods, never near the house.  Musgrave thinks that's very strange."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 2.47,
+     "dur_s": 7.76,
+     "vocales_s": 3.87,
+     "atasco": false,
+     "total": 2.978,
+     "transcripcion": "From then on they find the tracks again and again in the woods never near the house  Musgrave thinks that's very strange"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 90,
+     "expr_st": 4.0,
+     "dur_s": 7.2,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 3.277,
+     "transcripcion": "From then on, they find the tracks again and again in the woods, never near the house.  Musgrave thinks that's very strange."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 1.69,
+     "dur_s": 6.96,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "From then on they find the tracks again and again in the woods, never near the house.  Musgrave thinks that's very strange."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 92,
+     "expr_st": 1.23,
+     "dur_s": 7.2,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.73,
+     "transcripcion": "From then on, they find the tracks again and again, in the woods, never near the house.  Musgrave thinks that's very strange."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "From",
+     "ini": 0.0,
+     "fin": 0.7,
+     "p": 0.87
+    },
+    {
+     "w": "then",
+     "ini": 0.7,
+     "fin": 0.88,
+     "p": 0.992
+    },
+    {
+     "w": "on,",
+     "ini": 0.88,
+     "fin": 1.08,
+     "p": 0.982
+    },
+    {
+     "w": "they",
+     "ini": 1.2,
+     "fin": 1.24,
+     "p": 0.987
+    },
+    {
+     "w": "find",
+     "ini": 1.24,
+     "fin": 1.44,
+     "p": 0.973
+    },
+    {
+     "w": "the",
+     "ini": 1.44,
+     "fin": 1.58,
+     "p": 0.971
+    },
+    {
+     "w": "tracks",
+     "ini": 1.58,
+     "fin": 1.82,
+     "p": 0.988
+    },
+    {
+     "w": "again",
+     "ini": 1.82,
+     "fin": 2.18,
+     "p": 0.988
+    },
+    {
+     "w": "and",
+     "ini": 2.18,
+     "fin": 2.32,
+     "p": 0.981
+    },
+    {
+     "w": "again",
+     "ini": 2.32,
+     "fin": 2.6,
+     "p": 1.0
+    },
+    {
+     "w": "in",
+     "ini": 2.6,
+     "fin": 2.74,
+     "p": 0.963
+    },
+    {
+     "w": "the",
+     "ini": 2.74,
+     "fin": 2.84,
+     "p": 0.998
+    },
+    {
+     "w": "woods,",
+     "ini": 2.84,
+     "fin": 3.1,
+     "p": 0.998
+    },
+    {
+     "w": "never",
+     "ini": 3.48,
+     "fin": 4.14,
+     "p": 0.983
+    },
+    {
+     "w": "near",
+     "ini": 4.14,
+     "fin": 4.32,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 4.32,
+     "fin": 4.46,
+     "p": 0.995
+    },
+    {
+     "w": "house.",
+     "ini": 4.46,
+     "fin": 4.7,
+     "p": 0.996
+    },
+    {
+     "w": "Musgrave",
+     "ini": 5.14,
+     "fin": 5.58,
+     "p": 0.978
+    },
+    {
+     "w": "thinks",
+     "ini": 5.58,
+     "fin": 5.76,
+     "p": 0.996
+    },
+    {
+     "w": "that's",
+     "ini": 5.76,
+     "fin": 6.08,
+     "p": 0.978
+    },
+    {
+     "w": "very",
+     "ini": 6.08,
+     "fin": 6.28,
+     "p": 0.996
+    },
+    {
+     "w": "strange.",
+     "ini": 6.28,
+     "fin": 6.64,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "X04a",
+     "texto": "From then on, they find the tracks again and again. In the woods. Never near the house. Musgrave thinks that's very strange.",
+     "ini": 0.0,
+     "fin": 6.64
+    }
+   ],
+   "final_db": -66.3,
+   "pico_db": -13.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.9,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 15.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.58,
+ "media_f0_hz": 97.5
+}

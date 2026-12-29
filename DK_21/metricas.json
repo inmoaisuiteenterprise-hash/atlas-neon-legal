@@ -1,0 +1,574 @@
+{
+ "guion": "DK_21.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X09d_X09e",
+   "texto": "It's a bulldog. And its ears have been cut. No dog is born like that. Somebody had held that animal, and done it by hand. It had belonged to someone.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 103,
+     "expr_st": 2.2,
+     "dur_s": 9.76,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "It's a bulldog, and its ears have been cut.  No dog is born like that.  Somebody had held that animal and done it by hand.  It had belonged to someone."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 97,
+     "expr_st": 2.3,
+     "dur_s": 9.84,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "It's a bulldog, and its ears have been cut.  No dog is born like that.  Somebody had held that animal and done it by hand.  It had belonged to someone."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 107,
+     "expr_st": 2.62,
+     "dur_s": 9.2,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 3.003,
+     "transcripcion": "It's a bulldog, and its ears have been cut. No dog is born like that.  Somebody had held that animal and done it by hand. It had belonged to someone."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 101,
+     "expr_st": 2.9,
+     "dur_s": 9.44,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 3.064,
+     "transcripcion": "It's a bulldog and its ears have been cut.  No dog is born like that.  Somebody had held that animal and done it by hand.  It had belonged to someone."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.964,
+     "f0_hz": 86,
+     "expr_st": 4.78,
+     "dur_s": 10.08,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 3.436,
+     "transcripcion": "It's a bulldog, and its ears have been cut.  No dog is born like that.  Somebody had held that animal and done it by hand.  It had belonged to someone."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.64,
+     "dur_s": 8.88,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 3.005,
+     "transcripcion": "It's a bulldog and its ears have been cut.  No dog is born like that.  Somebody had held that animal and done it by hand.  It had belonged to someone."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "It's",
+     "ini": 0.0,
+     "fin": 0.42,
+     "p": 0.9
+    },
+    {
+     "w": "a",
+     "ini": 0.42,
+     "fin": 0.46,
+     "p": 0.996
+    },
+    {
+     "w": "bulldog,",
+     "ini": 0.46,
+     "fin": 0.9,
+     "p": 0.945
+    },
+    {
+     "w": "and",
+     "ini": 1.28,
+     "fin": 1.4,
+     "p": 0.997
+    },
+    {
+     "w": "its",
+     "ini": 1.4,
+     "fin": 1.52,
+     "p": 0.949
+    },
+    {
+     "w": "ears",
+     "ini": 1.52,
+     "fin": 1.76,
+     "p": 0.997
+    },
+    {
+     "w": "have",
+     "ini": 1.76,
+     "fin": 1.94,
+     "p": 0.998
+    },
+    {
+     "w": "been",
+     "ini": 1.94,
+     "fin": 2.08,
+     "p": 0.999
+    },
+    {
+     "w": "cut.",
+     "ini": 2.08,
+     "fin": 2.32,
+     "p": 0.999
+    },
+    {
+     "w": "No",
+     "ini": 2.98,
+     "fin": 3.14,
+     "p": 0.99
+    },
+    {
+     "w": "dog",
+     "ini": 3.14,
+     "fin": 3.4,
+     "p": 0.995
+    },
+    {
+     "w": "is",
+     "ini": 3.4,
+     "fin": 3.54,
+     "p": 0.982
+    },
+    {
+     "w": "born",
+     "ini": 3.54,
+     "fin": 3.76,
+     "p": 0.989
+    },
+    {
+     "w": "like",
+     "ini": 3.76,
+     "fin": 4.0,
+     "p": 0.999
+    },
+    {
+     "w": "that.",
+     "ini": 4.0,
+     "fin": 4.22,
+     "p": 1.0
+    },
+    {
+     "w": "Somebody",
+     "ini": 5.02,
+     "fin": 5.42,
+     "p": 0.996
+    },
+    {
+     "w": "had",
+     "ini": 5.42,
+     "fin": 5.66,
+     "p": 0.981
+    },
+    {
+     "w": "held",
+     "ini": 5.66,
+     "fin": 5.84,
+     "p": 0.996
+    },
+    {
+     "w": "that",
+     "ini": 5.84,
+     "fin": 6.02,
+     "p": 0.994
+    },
+    {
+     "w": "animal",
+     "ini": 6.02,
+     "fin": 6.34,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 6.34,
+     "fin": 6.94,
+     "p": 0.638
+    },
+    {
+     "w": "done",
+     "ini": 6.94,
+     "fin": 7.18,
+     "p": 0.994
+    },
+    {
+     "w": "it",
+     "ini": 7.18,
+     "fin": 7.3,
+     "p": 0.999
+    },
+    {
+     "w": "by",
+     "ini": 7.3,
+     "fin": 7.48,
+     "p": 0.999
+    },
+    {
+     "w": "hand.",
+     "ini": 7.48,
+     "fin": 7.86,
+     "p": 0.999
+    },
+    {
+     "w": "It",
+     "ini": 8.72,
+     "fin": 8.86,
+     "p": 0.996
+    },
+    {
+     "w": "had",
+     "ini": 8.86,
+     "fin": 8.96,
+     "p": 0.991
+    },
+    {
+     "w": "belonged",
+     "ini": 8.96,
+     "fin": 9.28,
+     "p": 0.975
+    },
+    {
+     "w": "to",
+     "ini": 9.28,
+     "fin": 9.52,
+     "p": 0.999
+    },
+    {
+     "w": "someone.",
+     "ini": 9.52,
+     "fin": 9.84,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "X09d",
+     "texto": "It's a bulldog. And its ears have been cut.",
+     "ini": 0.0,
+     "fin": 2.32
+    },
+    {
+     "id": "X09e",
+     "texto": "No dog is born like that. Somebody had held that animal, and done it by hand. It had belonged to someone.",
+     "ini": 2.98,
+     "fin": 9.84
+    }
+   ],
+   "final_db": -38.1,
+   "pico_db": -14.7
+  },
+  {
+   "id": "X09f",
+   "texto": "The survivors think it can't have been there for long. But a dog that was part bulldog had been seen on that island about three years earlier.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.69,
+     "dur_s": 8.08,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "The survivors think it can't have been there for long,  but a dog that was part bulldog had been seen on that island about three years earlier."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.91,
+     "dur_s": 6.8,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 3.059,
+     "transcripcion": "The survivors think it can't have been there for long,  but a dog that was part bulldog had been seen on that island about three years earlier."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.06,
+     "dur_s": 6.8,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "The survivors think it can't have been there for long,  but a dog that was part bulldog had been seen on that island about three years earlier."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 2.57,
+     "dur_s": 7.04,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "the survivors think it can't have been there for long.  But a dog that was part bulldog had been seen on that island about three years earlier."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 106,
+     "expr_st": 2.46,
+     "dur_s": 7.68,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "The survivors think it can't have been there for long.  But a dog that was part bulldog had been seen on that island about three years earlier."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 89,
+     "expr_st": 2.28,
+     "dur_s": 6.72,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "The survivors think it can't have been there for long,  but a dog that was part bulldog had been seen on that island about three years earlier."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.32,
+     "p": 0.868
+    },
+    {
+     "w": "survivors",
+     "ini": 0.32,
+     "fin": 0.64,
+     "p": 0.973
+    },
+    {
+     "w": "think",
+     "ini": 0.64,
+     "fin": 0.96,
+     "p": 0.992
+    },
+    {
+     "w": "it",
+     "ini": 0.96,
+     "fin": 1.1,
+     "p": 0.978
+    },
+    {
+     "w": "can't",
+     "ini": 1.1,
+     "fin": 1.32,
+     "p": 0.993
+    },
+    {
+     "w": "have",
+     "ini": 1.32,
+     "fin": 1.4,
+     "p": 0.989
+    },
+    {
+     "w": "been",
+     "ini": 1.4,
+     "fin": 1.6,
+     "p": 0.999
+    },
+    {
+     "w": "there",
+     "ini": 1.6,
+     "fin": 1.76,
+     "p": 0.994
+    },
+    {
+     "w": "for",
+     "ini": 1.76,
+     "fin": 1.9,
+     "p": 0.994
+    },
+    {
+     "w": "long,",
+     "ini": 1.9,
+     "fin": 2.2,
+     "p": 0.997
+    },
+    {
+     "w": "but",
+     "ini": 2.58,
+     "fin": 2.8,
+     "p": 0.989
+    },
+    {
+     "w": "a",
+     "ini": 2.8,
+     "fin": 2.9,
+     "p": 0.997
+    },
+    {
+     "w": "dog",
+     "ini": 2.9,
+     "fin": 3.18,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 3.18,
+     "fin": 3.36,
+     "p": 0.988
+    },
+    {
+     "w": "was",
+     "ini": 3.36,
+     "fin": 3.48,
+     "p": 0.998
+    },
+    {
+     "w": "part",
+     "ini": 3.48,
+     "fin": 3.7,
+     "p": 0.978
+    },
+    {
+     "w": "bulldog",
+     "ini": 3.7,
+     "fin": 4.2,
+     "p": 0.945
+    },
+    {
+     "w": "had",
+     "ini": 4.2,
+     "fin": 4.38,
+     "p": 0.992
+    },
+    {
+     "w": "been",
+     "ini": 4.38,
+     "fin": 4.54,
+     "p": 0.998
+    },
+    {
+     "w": "seen",
+     "ini": 4.54,
+     "fin": 4.78,
+     "p": 0.999
+    },
+    {
+     "w": "on",
+     "ini": 4.78,
+     "fin": 4.96,
+     "p": 0.997
+    },
+    {
+     "w": "that",
+     "ini": 4.96,
+     "fin": 5.12,
+     "p": 0.994
+    },
+    {
+     "w": "island",
+     "ini": 5.12,
+     "fin": 5.38,
+     "p": 0.988
+    },
+    {
+     "w": "about",
+     "ini": 5.38,
+     "fin": 5.6,
+     "p": 0.988
+    },
+    {
+     "w": "three",
+     "ini": 5.6,
+     "fin": 5.92,
+     "p": 0.893
+    },
+    {
+     "w": "years",
+     "ini": 5.92,
+     "fin": 6.12,
+     "p": 0.999
+    },
+    {
+     "w": "earlier.",
+     "ini": 6.12,
+     "fin": 6.48,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "X09f",
+     "texto": "The survivors think it can't have been there for long. But a dog that was part bulldog had been seen on that island about three years earlier.",
+     "ini": 0.0,
+     "fin": 6.48
+    }
+   ],
+   "final_db": -50.0,
+   "pico_db": -10.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 17.82,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.979,
+ "media_expr_st": 3.845,
+ "media_f0_hz": 94.5
+}

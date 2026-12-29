@@ -1,0 +1,454 @@
+{
+ "guion": "DK_20.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X09b",
+   "texto": "The next year, another ship is lost there, the General Grant. Some of her survivors end up living in Musgrave's old house. The same walls. The same forest outside.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.0,
+     "dur_s": 9.68,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.879,
+     "transcripcion": "The next year another ship is lost there the general grant  Some of her survivors end up living in Musgrave's old house the same walls the same forest outside"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.02,
+     "dur_s": 10.0,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.881,
+     "transcripcion": "The next year another ship is lost there, the General Grant.  Some of her survivors end up living in Musgrave's old house, the same walls, the same forest outside."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.83,
+     "dur_s": 10.96,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 3.049,
+     "transcripcion": "The next year, another ship is lost there, the General Grant.  Some of her survivors end up living in Musgrave's old house,  the same walls, the same forest outside."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.966,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 2.21,
+     "dur_s": 11.12,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "The next year another ship is lost there the general grant  Some of her survivors end up living in Musgraves old house the same walls the same forest outside"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 1.97,
+     "dur_s": 10.0,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "The next year another ship is lost there.  The general grant, some of her survivors end up living in Musgrave's old house.  The same walls, the same forest outside."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 89,
+     "expr_st": 2.3,
+     "dur_s": 9.84,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "The next year another ship is lost there, the General Grant.  Some of her survivors end up living in Musgrave's old house.  The same walls, the same forest outside."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.32,
+     "p": 0.901
+    },
+    {
+     "w": "next",
+     "ini": 0.32,
+     "fin": 0.54,
+     "p": 0.996
+    },
+    {
+     "w": "year,",
+     "ini": 0.54,
+     "fin": 0.92,
+     "p": 0.999
+    },
+    {
+     "w": "another",
+     "ini": 1.2,
+     "fin": 1.46,
+     "p": 0.994
+    },
+    {
+     "w": "ship",
+     "ini": 1.46,
+     "fin": 1.82,
+     "p": 0.999
+    },
+    {
+     "w": "is",
+     "ini": 1.82,
+     "fin": 1.98,
+     "p": 0.988
+    },
+    {
+     "w": "lost",
+     "ini": 1.98,
+     "fin": 2.24,
+     "p": 0.999
+    },
+    {
+     "w": "there,",
+     "ini": 2.24,
+     "fin": 2.58,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 3.04,
+     "fin": 3.18,
+     "p": 0.957
+    },
+    {
+     "w": "General",
+     "ini": 3.18,
+     "fin": 3.5,
+     "p": 0.684
+    },
+    {
+     "w": "Grant.",
+     "ini": 3.5,
+     "fin": 3.92,
+     "p": 0.99
+    },
+    {
+     "w": "Some",
+     "ini": 4.58,
+     "fin": 4.84,
+     "p": 0.994
+    },
+    {
+     "w": "of",
+     "ini": 4.84,
+     "fin": 4.92,
+     "p": 0.998
+    },
+    {
+     "w": "her",
+     "ini": 4.92,
+     "fin": 5.02,
+     "p": 0.96
+    },
+    {
+     "w": "survivors",
+     "ini": 5.02,
+     "fin": 5.42,
+     "p": 0.992
+    },
+    {
+     "w": "end",
+     "ini": 5.42,
+     "fin": 5.68,
+     "p": 0.994
+    },
+    {
+     "w": "up",
+     "ini": 5.68,
+     "fin": 5.82,
+     "p": 0.999
+    },
+    {
+     "w": "living",
+     "ini": 5.82,
+     "fin": 6.02,
+     "p": 0.998
+    },
+    {
+     "w": "in",
+     "ini": 6.02,
+     "fin": 6.2,
+     "p": 0.998
+    },
+    {
+     "w": "Musgrave's",
+     "ini": 6.2,
+     "fin": 6.72,
+     "p": 0.887
+    },
+    {
+     "w": "old",
+     "ini": 6.72,
+     "fin": 6.86,
+     "p": 0.912
+    },
+    {
+     "w": "house,",
+     "ini": 6.86,
+     "fin": 7.18,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 7.84,
+     "fin": 8.0,
+     "p": 0.989
+    },
+    {
+     "w": "same",
+     "ini": 8.0,
+     "fin": 8.24,
+     "p": 0.999
+    },
+    {
+     "w": "walls,",
+     "ini": 8.24,
+     "fin": 8.6,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 9.26,
+     "fin": 9.42,
+     "p": 0.996
+    },
+    {
+     "w": "same",
+     "ini": 9.42,
+     "fin": 9.62,
+     "p": 1.0
+    },
+    {
+     "w": "forest",
+     "ini": 9.62,
+     "fin": 9.98,
+     "p": 0.99
+    },
+    {
+     "w": "outside.",
+     "ini": 9.98,
+     "fin": 10.38,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "X09b",
+     "texto": "The next year, another ship is lost there, the General Grant. Some of her survivors end up living in Musgrave's old house. The same walls. The same forest outside.",
+     "ini": 0.0,
+     "fin": 10.38
+    }
+   ],
+   "final_db": -69.3,
+   "pico_db": -12.2
+  },
+  {
+   "id": "X09c",
+   "texto": "And one day, something comes up to their hut.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 1.92,
+     "dur_s": 2.24,
+     "vocales_s": 5.8,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "and one day something comes up to their hut."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 4.29,
+     "dur_s": 3.28,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 3.337,
+     "transcripcion": "And one day, something comes up to their hut."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.25,
+     "dur_s": 2.4,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "And one day, something comes up to their hut."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.36,
+     "dur_s": 2.16,
+     "vocales_s": 6.02,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "and one day something comes up to their hut."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.15,
+     "dur_s": 2.4,
+     "vocales_s": 5.42,
+     "atasco": false,
+     "total": 3.105,
+     "transcripcion": "And one day, something comes up to their hut."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.976,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 104,
+     "expr_st": 2.32,
+     "dur_s": 2.16,
+     "vocales_s": 6.02,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "and one day something comes up to their hut."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.44,
+     "fin": 0.84,
+     "p": 0.659
+    },
+    {
+     "w": "one",
+     "ini": 0.84,
+     "fin": 1.04,
+     "p": 0.965
+    },
+    {
+     "w": "day,",
+     "ini": 1.04,
+     "fin": 1.38,
+     "p": 0.999
+    },
+    {
+     "w": "something",
+     "ini": 1.8,
+     "fin": 2.1,
+     "p": 0.994
+    },
+    {
+     "w": "comes",
+     "ini": 2.1,
+     "fin": 2.38,
+     "p": 0.997
+    },
+    {
+     "w": "up",
+     "ini": 2.38,
+     "fin": 2.54,
+     "p": 0.995
+    },
+    {
+     "w": "to",
+     "ini": 2.54,
+     "fin": 2.66,
+     "p": 0.996
+    },
+    {
+     "w": "their",
+     "ini": 2.66,
+     "fin": 2.8,
+     "p": 0.994
+    },
+    {
+     "w": "hut.",
+     "ini": 2.8,
+     "fin": 3.0,
+     "p": 0.986
+    }
+   ],
+   "frases": [
+    {
+     "id": "X09c",
+     "texto": "And one day, something comes up to their hut.",
+     "ini": 0.44,
+     "fin": 3.0
+    }
+   ],
+   "final_db": -94.9,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 14.32,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.56,
+ "media_f0_hz": 99.0
+}

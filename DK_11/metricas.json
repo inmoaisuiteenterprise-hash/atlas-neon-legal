@@ -1,0 +1,694 @@
+{
+ "guion": "DK_11.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X06a",
+   "texto": "In October, he and Raynal climb the mountains. On the way back down, they set fire to the dry grass. It burns all night. A beacon, he writes, for anyone near the island.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 93,
+     "expr_st": 2.83,
+     "dur_s": 10.88,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 3.015,
+     "transcripcion": "In October, he and Reinal climb the mountains.  On the way back down, they set fire to the dry grass.  It burns all night.  A beacon, he writes, for anyone near the island."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.97,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.42,
+     "dur_s": 10.88,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "In October, he and Rainel climb the mountains. On the way back down they set fire to the dry  grass. It burns all night. A beacon, he writes, for anyone near the island."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 90,
+     "expr_st": 1.59,
+     "dur_s": 9.6,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.772,
+     "transcripcion": "In October, he and Reinal climb the mountains.  On the way back down, they set fire to the dry grass.  It burns all night.  A beacon, he writes, for anyone near the island."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.939,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 92,
+     "expr_st": 1.74,
+     "dur_s": 11.04,
+     "vocales_s": 3.89,
+     "atasco": false,
+     "total": 2.771,
+     "transcripcion": "In October, he and Rainel climbed the mountains.  On the way back down, they set fire to the dry grass.  It burns all night.  A beacon, he writes, for anyone near the island."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.939,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.1,
+     "dur_s": 10.88,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "In October, he and Rainel climbed the mountains.  On the way back down, they set fire to the dry grass.  It burns all night, a beacon, he writes, for anyone near the island."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.939,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.84,
+     "dur_s": 11.28,
+     "vocales_s": 3.81,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "In October, he and Rainel climbed the mountains.  On the way back down, they set fire to the dry grass.  It burns all night, a beacon, he writes, for anyone near the island."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.16,
+     "p": 0.731
+    },
+    {
+     "w": "October,",
+     "ini": 0.16,
+     "fin": 0.5,
+     "p": 0.987
+    },
+    {
+     "w": "he",
+     "ini": 0.88,
+     "fin": 1.02,
+     "p": 0.976
+    },
+    {
+     "w": "and",
+     "ini": 1.02,
+     "fin": 1.18,
+     "p": 0.996
+    },
+    {
+     "w": "Reinal",
+     "ini": 1.18,
+     "fin": 1.5,
+     "p": 0.425
+    },
+    {
+     "w": "climb",
+     "ini": 1.5,
+     "fin": 1.8,
+     "p": 0.562
+    },
+    {
+     "w": "the",
+     "ini": 1.8,
+     "fin": 1.98,
+     "p": 0.999
+    },
+    {
+     "w": "mountains.",
+     "ini": 1.98,
+     "fin": 2.28,
+     "p": 0.986
+    },
+    {
+     "w": "On",
+     "ini": 3.0,
+     "fin": 3.12,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 3.12,
+     "fin": 3.22,
+     "p": 0.994
+    },
+    {
+     "w": "way",
+     "ini": 3.22,
+     "fin": 3.34,
+     "p": 0.999
+    },
+    {
+     "w": "back",
+     "ini": 3.34,
+     "fin": 3.5,
+     "p": 0.996
+    },
+    {
+     "w": "down,",
+     "ini": 3.5,
+     "fin": 3.84,
+     "p": 0.996
+    },
+    {
+     "w": "they",
+     "ini": 4.12,
+     "fin": 4.22,
+     "p": 0.997
+    },
+    {
+     "w": "set",
+     "ini": 4.22,
+     "fin": 4.42,
+     "p": 1.0
+    },
+    {
+     "w": "fire",
+     "ini": 4.42,
+     "fin": 4.74,
+     "p": 0.998
+    },
+    {
+     "w": "to",
+     "ini": 4.74,
+     "fin": 4.94,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 4.94,
+     "fin": 5.04,
+     "p": 0.996
+    },
+    {
+     "w": "dry",
+     "ini": 5.04,
+     "fin": 5.32,
+     "p": 0.995
+    },
+    {
+     "w": "grass.",
+     "ini": 5.32,
+     "fin": 5.68,
+     "p": 0.997
+    },
+    {
+     "w": "It",
+     "ini": 6.4,
+     "fin": 6.56,
+     "p": 0.868
+    },
+    {
+     "w": "burns",
+     "ini": 6.56,
+     "fin": 6.82,
+     "p": 0.998
+    },
+    {
+     "w": "all",
+     "ini": 6.82,
+     "fin": 7.18,
+     "p": 0.996
+    },
+    {
+     "w": "night.",
+     "ini": 7.18,
+     "fin": 7.46,
+     "p": 0.998
+    },
+    {
+     "w": "A",
+     "ini": 8.06,
+     "fin": 8.22,
+     "p": 0.748
+    },
+    {
+     "w": "beacon,",
+     "ini": 8.22,
+     "fin": 8.5,
+     "p": 0.975
+    },
+    {
+     "w": "he",
+     "ini": 8.66,
+     "fin": 8.74,
+     "p": 0.995
+    },
+    {
+     "w": "writes,",
+     "ini": 8.74,
+     "fin": 9.0,
+     "p": 0.997
+    },
+    {
+     "w": "for",
+     "ini": 9.44,
+     "fin": 9.54,
+     "p": 0.987
+    },
+    {
+     "w": "anyone",
+     "ini": 9.54,
+     "fin": 9.8,
+     "p": 0.996
+    },
+    {
+     "w": "near",
+     "ini": 9.8,
+     "fin": 10.14,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 10.14,
+     "fin": 10.28,
+     "p": 0.999
+    },
+    {
+     "w": "island.",
+     "ini": 10.28,
+     "fin": 10.54,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "X06a",
+     "texto": "In October, he and Raynal climb the mountains. On the way back down, they set fire to the dry grass. It burns all night. A beacon, he writes, for anyone near the island.",
+     "ini": 0.0,
+     "fin": 10.54
+    }
+   ],
+   "final_db": -95.4,
+   "pico_db": -12.6
+  },
+  {
+   "id": "X06b_X06c",
+   "texto": "And there was someone. In the north, three men from the other ship were still alive. Could they have seen it? We checked, using satellite measurements of the real mountains. From their beach, the view south is blocked after little more than a mile.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.978,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 102,
+     "expr_st": 2.5,
+     "dur_s": 11.52,
+     "vocales_s": 5.73,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "and there was someone in the north.  Three men from the other ship were still alive.  Could they have seen it?  We checked, using satellite measurements of the real mountains.  From their beach, the view south is blocked after a little more than a mile."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.978,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 93,
+     "expr_st": 2.14,
+     "dur_s": 13.92,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "And there was someone in the north. Three men from the other ship were still alive. Could they have seen it?  We checked using satellite measurements of the real mountains. From their beach, the view south is blocked after a little more than a mile."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.56,
+     "dur_s": 15.04,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 3.0,
+     "transcripcion": "And there was someone in the north.  Three men from the other ship were still alive.  Could they have seen it?  We checked, using satellite measurements of the real mountains.  From their beach, the view south is blocked after little more than a mile."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.78,
+     "dur_s": 13.84,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 3.04,
+     "transcripcion": "And there was someone. In the north, three men from the other ship were still alive.  Could they have seen it? We checked using satellite measurements of the real mountains.  From their beach, the view south is blocked after little more than a mile."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.93,
+     "dur_s": 14.16,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 3.069,
+     "transcripcion": "And there was someone. In the north, three men from the other ship were still alive.  Could they have seen it?  We checked using satellite measurements of the real mountains.  From their beach, the view south is blocked after little more than a mile."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.978,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.33,
+     "dur_s": 14.08,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "And there was someone. In the north, three men from the other ship were still alive.  Could they have seen it?  We checked using satellite measurements of the real mountains.  From their beach, the view south is blocked after a little more than a mile."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.783
+    },
+    {
+     "w": "there",
+     "ini": 0.48,
+     "fin": 0.6,
+     "p": 0.993
+    },
+    {
+     "w": "was",
+     "ini": 0.6,
+     "fin": 0.72,
+     "p": 0.996
+    },
+    {
+     "w": "someone.",
+     "ini": 0.72,
+     "fin": 1.04,
+     "p": 0.994
+    },
+    {
+     "w": "In",
+     "ini": 1.72,
+     "fin": 1.96,
+     "p": 0.993
+    },
+    {
+     "w": "the",
+     "ini": 1.96,
+     "fin": 2.06,
+     "p": 0.999
+    },
+    {
+     "w": "north,",
+     "ini": 2.06,
+     "fin": 2.36,
+     "p": 0.659
+    },
+    {
+     "w": "three",
+     "ini": 2.7,
+     "fin": 2.9,
+     "p": 0.914
+    },
+    {
+     "w": "men",
+     "ini": 2.9,
+     "fin": 3.18,
+     "p": 0.994
+    },
+    {
+     "w": "from",
+     "ini": 3.18,
+     "fin": 3.38,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 3.38,
+     "fin": 3.52,
+     "p": 0.997
+    },
+    {
+     "w": "other",
+     "ini": 3.52,
+     "fin": 3.66,
+     "p": 0.99
+    },
+    {
+     "w": "ship",
+     "ini": 3.66,
+     "fin": 3.9,
+     "p": 0.972
+    },
+    {
+     "w": "were",
+     "ini": 3.9,
+     "fin": 4.06,
+     "p": 0.98
+    },
+    {
+     "w": "still",
+     "ini": 4.06,
+     "fin": 4.24,
+     "p": 0.998
+    },
+    {
+     "w": "alive.",
+     "ini": 4.24,
+     "fin": 4.62,
+     "p": 0.999
+    },
+    {
+     "w": "Could",
+     "ini": 5.32,
+     "fin": 5.44,
+     "p": 0.99
+    },
+    {
+     "w": "they",
+     "ini": 5.44,
+     "fin": 5.6,
+     "p": 0.999
+    },
+    {
+     "w": "have",
+     "ini": 5.6,
+     "fin": 5.68,
+     "p": 0.991
+    },
+    {
+     "w": "seen",
+     "ini": 5.68,
+     "fin": 5.94,
+     "p": 0.998
+    },
+    {
+     "w": "it?",
+     "ini": 5.94,
+     "fin": 6.1,
+     "p": 1.0
+    },
+    {
+     "w": "We",
+     "ini": 6.8,
+     "fin": 7.02,
+     "p": 0.994
+    },
+    {
+     "w": "checked",
+     "ini": 7.02,
+     "fin": 7.34,
+     "p": 0.998
+    },
+    {
+     "w": "using",
+     "ini": 7.34,
+     "fin": 7.92,
+     "p": 0.415
+    },
+    {
+     "w": "satellite",
+     "ini": 7.92,
+     "fin": 8.36,
+     "p": 0.994
+    },
+    {
+     "w": "measurements",
+     "ini": 8.36,
+     "fin": 8.82,
+     "p": 0.993
+    },
+    {
+     "w": "of",
+     "ini": 8.82,
+     "fin": 9.06,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 9.06,
+     "fin": 9.18,
+     "p": 0.997
+    },
+    {
+     "w": "real",
+     "ini": 9.18,
+     "fin": 9.42,
+     "p": 0.964
+    },
+    {
+     "w": "mountains.",
+     "ini": 9.42,
+     "fin": 9.78,
+     "p": 0.989
+    },
+    {
+     "w": "From",
+     "ini": 10.28,
+     "fin": 10.46,
+     "p": 0.991
+    },
+    {
+     "w": "their",
+     "ini": 10.46,
+     "fin": 10.62,
+     "p": 0.978
+    },
+    {
+     "w": "beach,",
+     "ini": 10.62,
+     "fin": 10.94,
+     "p": 0.984
+    },
+    {
+     "w": "the",
+     "ini": 11.48,
+     "fin": 11.54,
+     "p": 0.995
+    },
+    {
+     "w": "view",
+     "ini": 11.54,
+     "fin": 11.72,
+     "p": 0.995
+    },
+    {
+     "w": "south",
+     "ini": 11.72,
+     "fin": 12.0,
+     "p": 0.916
+    },
+    {
+     "w": "is",
+     "ini": 12.0,
+     "fin": 12.2,
+     "p": 0.986
+    },
+    {
+     "w": "blocked",
+     "ini": 12.2,
+     "fin": 12.54,
+     "p": 0.999
+    },
+    {
+     "w": "after",
+     "ini": 12.54,
+     "fin": 12.84,
+     "p": 0.981
+    },
+    {
+     "w": "little",
+     "ini": 12.84,
+     "fin": 13.04,
+     "p": 0.709
+    },
+    {
+     "w": "more",
+     "ini": 13.04,
+     "fin": 13.3,
+     "p": 0.999
+    },
+    {
+     "w": "than",
+     "ini": 13.3,
+     "fin": 13.44,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 13.44,
+     "fin": 13.52,
+     "p": 0.999
+    },
+    {
+     "w": "mile.",
+     "ini": 13.52,
+     "fin": 13.82,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "X06b",
+     "texto": "And there was someone. In the north, three men from the other ship were still alive.",
+     "ini": 0.0,
+     "fin": 4.62
+    },
+    {
+     "id": "X06c",
+     "texto": "Could they have seen it? We checked, using satellite measurements of the real mountains. From their beach, the view south is blocked after little more than a mile.",
+     "ini": 5.32,
+     "fin": 13.82
+    }
+   ],
+   "final_db": -48.2,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 25.9,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.985,
+ "media_parecido_ref": 0.987,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 2.88,
+ "media_f0_hz": 97.5
+}

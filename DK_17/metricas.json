@@ -1,0 +1,544 @@
+{
+ "guion": "DK_17.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X08c",
+   "texto": "Then the others come back to the ship. They've gone a different way. And they've found a man.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 92,
+     "expr_st": 1.95,
+     "dur_s": 4.64,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "Then the others come back to the ship, they've gone a different way.  And they've found a man."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 1.32,
+     "dur_s": 5.76,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "Then the others come back to the ship.  They've gone a different way, and they've found a man."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 87,
+     "expr_st": 1.22,
+     "dur_s": 5.76,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.732,
+     "transcripcion": "Then the others come back to the ship. They've gone a different way and they've found a man"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.944,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 115,
+     "expr_st": 2.39,
+     "dur_s": 4.56,
+     "vocales_s": 5.48,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "Then the others come back to the ship. They've gone a different way and they found a man"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 1.82,
+     "dur_s": 5.36,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "Then the others come back to the ship, they've gone a different way, and they've found a man."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.944,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 1.27,
+     "dur_s": 5.52,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.682,
+     "transcripcion": "Then the others come back to the ship they've gone a different way and they found a man"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Then",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.674
+    },
+    {
+     "w": "the",
+     "ini": 0.56,
+     "fin": 0.68,
+     "p": 0.947
+    },
+    {
+     "w": "others",
+     "ini": 0.68,
+     "fin": 0.86,
+     "p": 0.986
+    },
+    {
+     "w": "come",
+     "ini": 0.86,
+     "fin": 1.1,
+     "p": 0.982
+    },
+    {
+     "w": "back",
+     "ini": 1.1,
+     "fin": 1.26,
+     "p": 0.996
+    },
+    {
+     "w": "to",
+     "ini": 1.26,
+     "fin": 1.4,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 1.4,
+     "fin": 1.52,
+     "p": 0.939
+    },
+    {
+     "w": "ship.",
+     "ini": 1.52,
+     "fin": 1.78,
+     "p": 0.997
+    },
+    {
+     "w": "They've",
+     "ini": 2.14,
+     "fin": 2.36,
+     "p": 0.985
+    },
+    {
+     "w": "gone",
+     "ini": 2.36,
+     "fin": 2.48,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 2.48,
+     "fin": 2.58,
+     "p": 0.999
+    },
+    {
+     "w": "different",
+     "ini": 2.58,
+     "fin": 2.7,
+     "p": 0.999
+    },
+    {
+     "w": "way",
+     "ini": 2.7,
+     "fin": 3.02,
+     "p": 0.998
+    },
+    {
+     "w": "and",
+     "ini": 3.02,
+     "fin": 3.62,
+     "p": 0.415
+    },
+    {
+     "w": "they",
+     "ini": 3.62,
+     "fin": 3.72,
+     "p": 0.994
+    },
+    {
+     "w": "found",
+     "ini": 3.72,
+     "fin": 3.92,
+     "p": 0.597
+    },
+    {
+     "w": "a",
+     "ini": 3.92,
+     "fin": 4.04,
+     "p": 0.995
+    },
+    {
+     "w": "man",
+     "ini": 4.04,
+     "fin": 4.26,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "X08c",
+     "texto": "Then the others come back to the ship. They've gone a different way. And they've found a man.",
+     "ini": 0.0,
+     "fin": 4.26
+    }
+   ],
+   "final_db": -97.1,
+   "pico_db": -13.5
+  },
+  {
+   "id": "X08d",
+   "texto": "He's lying on a bed of grass, under his coat, as if he were asleep. He did not survive. Beside him are two bottles of water. One is almost empty. The other is still full.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.33,
+     "dur_s": 12.96,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.949,
+     "transcripcion": "He's lying on a bed of grass under his coat as if he were asleep  He did not survive  Beside him are two bottles of water  One is almost empty. The other is still full"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.16,
+     "dur_s": 11.84,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "He's lying on a bed of grass under his coat, as if he were asleep.  He did not survive.  Beside him are two bottles of water.  One is almost empty.  The other is still full."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 1.97,
+     "dur_s": 10.24,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "He's lying on a bed of grass under his coat, as if he were asleep.  He did not survive. Beside him are two bottles of water. One is almost empty. The other is still full."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.36,
+     "dur_s": 10.88,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "He's lying on a bed of grass under his coat as if he were asleep.  He did not survive.  Beside him are two bottles of water.  One is almost empty, the other is still full."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 2.42,
+     "dur_s": 10.72,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "He's lying on a bed of grass under his coat as if he were asleep.  He did not survive.  Beside him are two bottles of water.  One is almost empty.  The other is still full."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.43,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "He's lying on a bed of grass under his coat as if he were asleep.  He did not survive.  Beside him are two bottles of water.  One is almost empty.  The other is still full."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "He's",
+     "ini": 0.0,
+     "fin": 0.36,
+     "p": 0.876
+    },
+    {
+     "w": "lying",
+     "ini": 0.36,
+     "fin": 0.64,
+     "p": 0.994
+    },
+    {
+     "w": "on",
+     "ini": 0.64,
+     "fin": 0.82,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 0.82,
+     "fin": 0.92,
+     "p": 0.994
+    },
+    {
+     "w": "bed",
+     "ini": 0.92,
+     "fin": 1.04,
+     "p": 0.996
+    },
+    {
+     "w": "of",
+     "ini": 1.04,
+     "fin": 1.12,
+     "p": 0.999
+    },
+    {
+     "w": "grass",
+     "ini": 1.12,
+     "fin": 1.46,
+     "p": 0.997
+    },
+    {
+     "w": "under",
+     "ini": 1.46,
+     "fin": 1.72,
+     "p": 0.973
+    },
+    {
+     "w": "his",
+     "ini": 1.72,
+     "fin": 1.88,
+     "p": 0.995
+    },
+    {
+     "w": "coat",
+     "ini": 1.88,
+     "fin": 2.2,
+     "p": 0.998
+    },
+    {
+     "w": "as",
+     "ini": 2.2,
+     "fin": 2.58,
+     "p": 0.679
+    },
+    {
+     "w": "if",
+     "ini": 2.58,
+     "fin": 2.7,
+     "p": 0.999
+    },
+    {
+     "w": "he",
+     "ini": 2.7,
+     "fin": 2.8,
+     "p": 0.999
+    },
+    {
+     "w": "were",
+     "ini": 2.8,
+     "fin": 2.94,
+     "p": 0.99
+    },
+    {
+     "w": "asleep.",
+     "ini": 2.94,
+     "fin": 3.26,
+     "p": 0.997
+    },
+    {
+     "w": "He",
+     "ini": 4.24,
+     "fin": 4.36,
+     "p": 0.995
+    },
+    {
+     "w": "did",
+     "ini": 4.36,
+     "fin": 4.48,
+     "p": 0.996
+    },
+    {
+     "w": "not",
+     "ini": 4.48,
+     "fin": 4.64,
+     "p": 0.999
+    },
+    {
+     "w": "survive.",
+     "ini": 4.64,
+     "fin": 4.96,
+     "p": 0.999
+    },
+    {
+     "w": "Beside",
+     "ini": 5.82,
+     "fin": 6.2,
+     "p": 0.982
+    },
+    {
+     "w": "him",
+     "ini": 6.2,
+     "fin": 6.32,
+     "p": 0.996
+    },
+    {
+     "w": "are",
+     "ini": 6.32,
+     "fin": 6.44,
+     "p": 0.986
+    },
+    {
+     "w": "two",
+     "ini": 6.44,
+     "fin": 6.6,
+     "p": 0.974
+    },
+    {
+     "w": "bottles",
+     "ini": 6.6,
+     "fin": 6.86,
+     "p": 0.995
+    },
+    {
+     "w": "of",
+     "ini": 6.86,
+     "fin": 7.04,
+     "p": 1.0
+    },
+    {
+     "w": "water.",
+     "ini": 7.04,
+     "fin": 7.32,
+     "p": 0.999
+    },
+    {
+     "w": "One",
+     "ini": 7.98,
+     "fin": 8.18,
+     "p": 0.995
+    },
+    {
+     "w": "is",
+     "ini": 8.18,
+     "fin": 8.3,
+     "p": 0.999
+    },
+    {
+     "w": "almost",
+     "ini": 8.3,
+     "fin": 8.5,
+     "p": 0.999
+    },
+    {
+     "w": "empty.",
+     "ini": 8.5,
+     "fin": 8.82,
+     "p": 1.0
+    },
+    {
+     "w": "The",
+     "ini": 9.4,
+     "fin": 9.48,
+     "p": 0.994
+    },
+    {
+     "w": "other",
+     "ini": 9.48,
+     "fin": 9.64,
+     "p": 0.999
+    },
+    {
+     "w": "is",
+     "ini": 9.64,
+     "fin": 9.8,
+     "p": 0.997
+    },
+    {
+     "w": "still",
+     "ini": 9.8,
+     "fin": 9.98,
+     "p": 0.999
+    },
+    {
+     "w": "full.",
+     "ini": 9.98,
+     "fin": 10.22,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "X08d",
+     "texto": "He's lying on a bed of grass, under his coat, as if he were asleep. He did not survive. Beside him are two bottles of water. One is almost empty. The other is still full.",
+     "ini": 0.0,
+     "fin": 10.22
+    }
+   ],
+   "final_db": -62.5,
+   "pico_db": -11.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.0,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 16.12,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.972,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 2.41,
+ "media_f0_hz": 105.5
+}

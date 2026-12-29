@@ -1,0 +1,292 @@
+{
+ "guion": "DK_15.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X07g",
+   "texto": "They haven't been on the mountain.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.969,
+     "idioma_oido": "en",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 1.4,
+     "dur_s": 1.68,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 1.732,
+     "transcripcion": "They haven't been on the mountain"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.967,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 119,
+     "expr_st": 1.28,
+     "dur_s": 1.44,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 1.706,
+     "transcripcion": "They haven't been on the mountain."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.972,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.1,
+     "dur_s": 1.76,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "They haven't been on the mountain."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.967,
+     "idioma_oido": "en",
+     "prob_idioma": 0.987,
+     "f0_hz": 115,
+     "expr_st": 1.49,
+     "dur_s": 1.6,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 1.749,
+     "transcripcion": "They haven't been on the mountain."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.97,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 105,
+     "expr_st": 1.59,
+     "dur_s": 2.0,
+     "vocales_s": 4.0,
+     "atasco": false,
+     "total": 1.772,
+     "transcripcion": "They haven't been on the mountain."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.975,
+     "idioma_oido": "en",
+     "prob_idioma": 0.976,
+     "f0_hz": 96,
+     "expr_st": 2.47,
+     "dur_s": 1.36,
+     "vocales_s": 5.88,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "They haven't been on the mountain."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "They",
+     "ini": 0.0,
+     "fin": 0.2,
+     "p": 0.55
+    },
+    {
+     "w": "haven't",
+     "ini": 0.2,
+     "fin": 0.52,
+     "p": 0.994
+    },
+    {
+     "w": "been",
+     "ini": 0.52,
+     "fin": 0.6,
+     "p": 0.999
+    },
+    {
+     "w": "on",
+     "ini": 0.6,
+     "fin": 0.74,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 0.74,
+     "fin": 0.82,
+     "p": 0.998
+    },
+    {
+     "w": "mountain.",
+     "ini": 0.82,
+     "fin": 1.06,
+     "p": 0.975
+    }
+   ],
+   "frases": [
+    {
+     "id": "X07g",
+     "texto": "They haven't been on the mountain.",
+     "ini": 0.0,
+     "fin": 1.06
+    }
+   ],
+   "final_db": -45.7,
+   "pico_db": -15.2
+  },
+  {
+   "id": "X07h",
+   "texto": "Then who was up there?",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.979,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 125,
+     "expr_st": 2.33,
+     "dur_s": 1.28,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "then who was up there?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 3.05,
+     "dur_s": 1.36,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 3.083,
+     "transcripcion": "then who was up there?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.98,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 94,
+     "expr_st": 2.54,
+     "dur_s": 1.52,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.978,
+     "transcripcion": "Then who was up there?"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 122,
+     "expr_st": 3.18,
+     "dur_s": 2.0,
+     "vocales_s": 3.0,
+     "atasco": false,
+     "total": 3.107,
+     "transcripcion": "Then who was up there?"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 90,
+     "expr_st": 0.88,
+     "dur_s": 1.28,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.648,
+     "transcripcion": "Then who was up there?"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.986,
+     "f0_hz": 104,
+     "expr_st": 3.4,
+     "dur_s": 1.44,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 3.153,
+     "transcripcion": "Then who was up there?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Then",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.444
+    },
+    {
+     "w": "who",
+     "ini": 0.48,
+     "fin": 0.76,
+     "p": 0.699
+    },
+    {
+     "w": "was",
+     "ini": 0.76,
+     "fin": 0.92,
+     "p": 0.729
+    },
+    {
+     "w": "up",
+     "ini": 0.92,
+     "fin": 1.06,
+     "p": 0.978
+    },
+    {
+     "w": "there?",
+     "ini": 1.06,
+     "fin": 1.28,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "X07h",
+     "texto": "Then who was up there?",
+     "ini": 0.0,
+     "fin": 1.28
+    }
+   ],
+   "final_db": -26.2,
+   "pico_db": -13.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.3,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 4.04,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.978,
+ "media_prob_idioma": 0.981,
+ "media_expr_st": 2.935,
+ "media_f0_hz": 100.0
+}

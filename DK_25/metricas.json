@@ -1,0 +1,472 @@
+{
+ "guion": "DK_25.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X11d",
+   "texto": "Today, nobody lives on Auckland Island. There's almost nothing left of the house. The forest has closed over it.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.977,
+     "f0_hz": 106,
+     "expr_st": 2.85,
+     "dur_s": 7.76,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 3.052,
+     "transcripcion": "Today nobody lives on Auckland island. There's almost nothing left of the house. The forest has closed over it."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 92,
+     "expr_st": 2.34,
+     "dur_s": 6.8,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "Today, nobody lives on Auckland Island.  There's almost nothing left of the house.  The forest has closed over it."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.45,
+     "dur_s": 6.32,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "Today nobody lives on Auckland Island. There's almost nothing left of the house. The forest is closed over it"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.969,
+     "f0_hz": 94,
+     "expr_st": 2.17,
+     "dur_s": 8.16,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Today nobody lives on Auckland Island. There's almost nothing left of the house the forest has closed over it"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.979,
+     "f0_hz": 102,
+     "expr_st": 2.45,
+     "dur_s": 7.44,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "Today nobody lives on Auckland Island. There's almost nothing left of the house. The forest has closed over it"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 94,
+     "expr_st": 2.11,
+     "dur_s": 6.88,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Today, nobody lives on Auckland Island. There's almost nothing left of the house.  The forest has closed over it."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Today",
+     "ini": 0.0,
+     "fin": 0.46,
+     "p": 0.916
+    },
+    {
+     "w": "nobody",
+     "ini": 0.46,
+     "fin": 1.58,
+     "p": 0.18
+    },
+    {
+     "w": "lives",
+     "ini": 1.58,
+     "fin": 1.96,
+     "p": 0.996
+    },
+    {
+     "w": "on",
+     "ini": 1.96,
+     "fin": 2.16,
+     "p": 0.989
+    },
+    {
+     "w": "Auckland",
+     "ini": 2.16,
+     "fin": 2.4,
+     "p": 0.986
+    },
+    {
+     "w": "island.",
+     "ini": 2.4,
+     "fin": 2.78,
+     "p": 0.209
+    },
+    {
+     "w": "There's",
+     "ini": 3.52,
+     "fin": 3.78,
+     "p": 0.941
+    },
+    {
+     "w": "almost",
+     "ini": 3.78,
+     "fin": 3.96,
+     "p": 0.995
+    },
+    {
+     "w": "nothing",
+     "ini": 3.96,
+     "fin": 4.38,
+     "p": 0.999
+    },
+    {
+     "w": "left",
+     "ini": 4.38,
+     "fin": 4.62,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 4.62,
+     "fin": 4.8,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 4.8,
+     "fin": 4.9,
+     "p": 0.999
+    },
+    {
+     "w": "house.",
+     "ini": 4.9,
+     "fin": 5.14,
+     "p": 0.986
+    },
+    {
+     "w": "The",
+     "ini": 5.82,
+     "fin": 6.26,
+     "p": 0.992
+    },
+    {
+     "w": "forest",
+     "ini": 6.26,
+     "fin": 6.64,
+     "p": 0.988
+    },
+    {
+     "w": "has",
+     "ini": 6.64,
+     "fin": 6.84,
+     "p": 0.965
+    },
+    {
+     "w": "closed",
+     "ini": 6.84,
+     "fin": 7.12,
+     "p": 0.999
+    },
+    {
+     "w": "over",
+     "ini": 7.12,
+     "fin": 7.44,
+     "p": 0.999
+    },
+    {
+     "w": "it.",
+     "ini": 7.44,
+     "fin": 7.62,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "X11d",
+     "texto": "Today, nobody lives on Auckland Island. There's almost nothing left of the house. The forest has closed over it.",
+     "ini": 0.0,
+     "fin": 7.62
+    }
+   ],
+   "final_db": -78.2,
+   "pico_db": -9.7
+  },
+  {
+   "id": "X11e",
+   "texto": "And somewhere under those trees, there's a place where, one night, something stood in the dark, and barked at a lighted window.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.982,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 92,
+     "expr_st": 1.61,
+     "dur_s": 6.4,
+     "vocales_s": 5.62,
+     "atasco": false,
+     "total": 2.794,
+     "transcripcion": "And somewhere under those trees there's a place where one night something stood in the dark and barked at a lighted window."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.999,
+     "f0_hz": 94,
+     "expr_st": 2.36,
+     "dur_s": 6.4,
+     "vocales_s": 5.62,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "and somewhere under those trees there's a place where one night something stood in the dark  and barked at a lighted window."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.11,
+     "dur_s": 6.88,
+     "vocales_s": 5.23,
+     "atasco": false,
+     "total": 3.104,
+     "transcripcion": "And somewhere under those trees there's a place where one night something stood in the dark and barked at a lighted window."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 93,
+     "expr_st": 2.59,
+     "dur_s": 7.2,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 3.001,
+     "transcripcion": "and somewhere under those trees there's a place where one night something stood in the dark and barked at a lighted window."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.88,
+     "dur_s": 6.96,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 3.058,
+     "transcripcion": "And somewhere under those trees there's a place where one night something stood in the dark and barked at a lighted window."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.52,
+     "dur_s": 7.12,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.986,
+     "transcripcion": "And somewhere under those trees, there's a place where, one night, something stood in the dark and barked at a lighted window."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.5,
+     "p": 0.701
+    },
+    {
+     "w": "somewhere",
+     "ini": 0.5,
+     "fin": 0.88,
+     "p": 0.962
+    },
+    {
+     "w": "under",
+     "ini": 0.88,
+     "fin": 1.08,
+     "p": 0.893
+    },
+    {
+     "w": "those",
+     "ini": 1.08,
+     "fin": 1.28,
+     "p": 0.977
+    },
+    {
+     "w": "trees",
+     "ini": 1.28,
+     "fin": 1.56,
+     "p": 0.999
+    },
+    {
+     "w": "there's",
+     "ini": 1.56,
+     "fin": 1.9,
+     "p": 0.683
+    },
+    {
+     "w": "a",
+     "ini": 1.9,
+     "fin": 1.96,
+     "p": 0.998
+    },
+    {
+     "w": "place",
+     "ini": 1.96,
+     "fin": 2.18,
+     "p": 0.999
+    },
+    {
+     "w": "where",
+     "ini": 2.18,
+     "fin": 2.52,
+     "p": 0.992
+    },
+    {
+     "w": "one",
+     "ini": 2.52,
+     "fin": 3.28,
+     "p": 0.564
+    },
+    {
+     "w": "night",
+     "ini": 3.28,
+     "fin": 3.54,
+     "p": 0.998
+    },
+    {
+     "w": "something",
+     "ini": 3.54,
+     "fin": 3.84,
+     "p": 0.943
+    },
+    {
+     "w": "stood",
+     "ini": 3.84,
+     "fin": 4.18,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 4.18,
+     "fin": 4.34,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 4.34,
+     "fin": 4.44,
+     "p": 0.998
+    },
+    {
+     "w": "dark",
+     "ini": 4.44,
+     "fin": 4.76,
+     "p": 0.995
+    },
+    {
+     "w": "and",
+     "ini": 4.76,
+     "fin": 5.32,
+     "p": 0.938
+    },
+    {
+     "w": "barked",
+     "ini": 5.32,
+     "fin": 5.78,
+     "p": 0.979
+    },
+    {
+     "w": "at",
+     "ini": 5.78,
+     "fin": 5.84,
+     "p": 0.954
+    },
+    {
+     "w": "a",
+     "ini": 5.84,
+     "fin": 5.94,
+     "p": 0.998
+    },
+    {
+     "w": "lighted",
+     "ini": 5.94,
+     "fin": 6.28,
+     "p": 0.992
+    },
+    {
+     "w": "window.",
+     "ini": 6.28,
+     "fin": 6.56,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "X11e",
+     "texto": "And somewhere under those trees, there's a place where, one night, something stood in the dark, and barked at a lighted window.",
+     "ini": 0.0,
+     "fin": 6.56
+    }
+   ],
+   "final_db": -99.0,
+   "pico_db": -11.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.4,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 15.27,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.988,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 2.98,
+ "media_f0_hz": 101.0
+}

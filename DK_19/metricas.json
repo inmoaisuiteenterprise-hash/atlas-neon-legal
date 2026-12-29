@@ -1,0 +1,664 @@
+{
+ "guion": "DK_19.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X08h",
+   "texto": "Except it doesn't fit. A doctor believed that James had been dead for more than a year. And the last survivors of the Invercauld had left in May. The smoke was in August.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 93,
+     "expr_st": 2.17,
+     "dur_s": 9.52,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Except it doesn't fit a doctor believed that James had been dead for more than a year and the last survivors of the Invercalled had left in May  The smoke was in August"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.97,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 91,
+     "expr_st": 2.19,
+     "dur_s": 10.48,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.891,
+     "transcripcion": "Except it doesn't fit.  A doctor believed that James had been dead for more than a year,  and the last survivors of the Invercald had left in May.  The smoke was in August."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 94,
+     "expr_st": 2.43,
+     "dur_s": 9.2,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "Except, it doesn't fit.  A doctor believed that James had been dead for more than a year, and the last survivors  of the Invercalled had left in May.  The smoke was in August."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 2.34,
+     "dur_s": 9.44,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Except it doesn't fit a doctor believed that James had been dead for more than a year and the last survivors of the Invercalt had left in May  The smoke was in August"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 91,
+     "expr_st": 2.48,
+     "dur_s": 9.6,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.948,
+     "transcripcion": "Except it doesn't fit.  A doctor believed that James had been dead for more than a year,  and the last survivors of the Invercald had left in May.  The smoke was in August."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.16,
+     "dur_s": 9.92,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Except it doesn't fit.  A doctor believed that James had been dead for more than a year,  and the last survivors of the Invercald had left in May.  The smoke was in August."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Except",
+     "ini": 0.0,
+     "fin": 0.5,
+     "p": 0.498
+    },
+    {
+     "w": "it",
+     "ini": 0.5,
+     "fin": 0.7,
+     "p": 0.934
+    },
+    {
+     "w": "doesn't",
+     "ini": 0.7,
+     "fin": 1.02,
+     "p": 0.997
+    },
+    {
+     "w": "fit.",
+     "ini": 1.02,
+     "fin": 1.22,
+     "p": 0.998
+    },
+    {
+     "w": "A",
+     "ini": 1.92,
+     "fin": 2.04,
+     "p": 0.992
+    },
+    {
+     "w": "doctor",
+     "ini": 2.04,
+     "fin": 2.38,
+     "p": 0.975
+    },
+    {
+     "w": "believed",
+     "ini": 2.38,
+     "fin": 2.72,
+     "p": 0.992
+    },
+    {
+     "w": "that",
+     "ini": 2.72,
+     "fin": 2.9,
+     "p": 0.975
+    },
+    {
+     "w": "James",
+     "ini": 2.9,
+     "fin": 3.18,
+     "p": 0.997
+    },
+    {
+     "w": "had",
+     "ini": 3.18,
+     "fin": 3.4,
+     "p": 0.993
+    },
+    {
+     "w": "been",
+     "ini": 3.4,
+     "fin": 3.54,
+     "p": 0.998
+    },
+    {
+     "w": "dead",
+     "ini": 3.54,
+     "fin": 3.74,
+     "p": 0.999
+    },
+    {
+     "w": "for",
+     "ini": 3.74,
+     "fin": 3.9,
+     "p": 0.996
+    },
+    {
+     "w": "more",
+     "ini": 3.9,
+     "fin": 4.08,
+     "p": 0.999
+    },
+    {
+     "w": "than",
+     "ini": 4.08,
+     "fin": 4.2,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 4.2,
+     "fin": 4.32,
+     "p": 0.997
+    },
+    {
+     "w": "year,",
+     "ini": 4.32,
+     "fin": 4.56,
+     "p": 1.0
+    },
+    {
+     "w": "and",
+     "ini": 4.8,
+     "fin": 5.02,
+     "p": 0.991
+    },
+    {
+     "w": "the",
+     "ini": 5.02,
+     "fin": 5.16,
+     "p": 0.993
+    },
+    {
+     "w": "last",
+     "ini": 5.16,
+     "fin": 5.38,
+     "p": 0.998
+    },
+    {
+     "w": "survivors",
+     "ini": 5.38,
+     "fin": 5.8,
+     "p": 0.995
+    },
+    {
+     "w": "of",
+     "ini": 5.8,
+     "fin": 5.98,
+     "p": 0.998
+    },
+    {
+     "w": "the",
+     "ini": 5.98,
+     "fin": 6.08,
+     "p": 0.992
+    },
+    {
+     "w": "Invercald",
+     "ini": 6.08,
+     "fin": 6.56,
+     "p": 0.716
+    },
+    {
+     "w": "had",
+     "ini": 6.56,
+     "fin": 6.72,
+     "p": 0.996
+    },
+    {
+     "w": "left",
+     "ini": 6.72,
+     "fin": 6.96,
+     "p": 0.999
+    },
+    {
+     "w": "in",
+     "ini": 6.96,
+     "fin": 7.14,
+     "p": 0.997
+    },
+    {
+     "w": "May.",
+     "ini": 7.14,
+     "fin": 7.36,
+     "p": 0.995
+    },
+    {
+     "w": "The",
+     "ini": 8.28,
+     "fin": 8.38,
+     "p": 0.993
+    },
+    {
+     "w": "smoke",
+     "ini": 8.38,
+     "fin": 8.66,
+     "p": 0.989
+    },
+    {
+     "w": "was",
+     "ini": 8.66,
+     "fin": 8.86,
+     "p": 1.0
+    },
+    {
+     "w": "in",
+     "ini": 8.86,
+     "fin": 8.98,
+     "p": 0.977
+    },
+    {
+     "w": "August.",
+     "ini": 8.98,
+     "fin": 9.2,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "X08h",
+     "texto": "Except it doesn't fit. A doctor believed that James had been dead for more than a year. And the last survivors of the Invercauld had left in May. The smoke was in August.",
+     "ini": 0.0,
+     "fin": 9.2
+    }
+   ],
+   "final_db": -77.6,
+   "pico_db": -13.5
+  },
+  {
+   "id": "X09a",
+   "texto": "Two ships go out to search the whole island. They find a boat with no name. A hut. And a fallen pole, with white grass tied to the end of it, like a signal. They don't find a single person.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.978,
+     "f0_hz": 96,
+     "expr_st": 2.74,
+     "dur_s": 12.16,
+     "vocales_s": 4.11,
+     "atasco": false,
+     "total": 3.032,
+     "transcripcion": "Two ships go out to search the whole island.  They find a boat with no name, a hut, and a fallen pole with white grass tied to the  end of it, like a signal.  They don't find a single person."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 2.81,
+     "dur_s": 12.48,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 3.047,
+     "transcripcion": "Two ships go out to search the whole island. They find a boat with no name, a hut, and  a fallen pole with white grass tied to the end of it, like a signal. They don't find  a single person."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 100,
+     "expr_st": 3.55,
+     "dur_s": 12.64,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 3.197,
+     "transcripcion": "Two ships go out to search the whole island they find a boat with no name a hut and a fallen pole  With white grass tied to the end of it like a signal  They don't find a single person"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 97,
+     "expr_st": 2.82,
+     "dur_s": 12.24,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 3.047,
+     "transcripcion": "Two ships go out to search the whole island they find a boat with no name a hut and a fallen pole  With white grass tied to the end of it like a signal  They don't find a single person"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 3.61,
+     "dur_s": 12.24,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 3.207,
+     "transcripcion": "Two ships go out to search the whole island.  They find a boat with no name, a hut, and a fallen pole,  with white grass tied to the end of it, like a signal.  They don't find a single person."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 97,
+     "expr_st": 2.86,
+     "dur_s": 12.64,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 3.058,
+     "transcripcion": "Two ships go out to search the whole island, they find a boat with no name, a hut, and  a fallen pole with white grass tied to the end of it, like a signal they don't find  a single person."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Two",
+     "ini": 0.0,
+     "fin": 0.22,
+     "p": 0.763
+    },
+    {
+     "w": "ships",
+     "ini": 0.22,
+     "fin": 0.52,
+     "p": 0.997
+    },
+    {
+     "w": "go",
+     "ini": 0.52,
+     "fin": 0.76,
+     "p": 0.995
+    },
+    {
+     "w": "out",
+     "ini": 0.76,
+     "fin": 0.94,
+     "p": 0.996
+    },
+    {
+     "w": "to",
+     "ini": 0.94,
+     "fin": 1.1,
+     "p": 0.996
+    },
+    {
+     "w": "search",
+     "ini": 1.1,
+     "fin": 1.3,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 1.3,
+     "fin": 1.5,
+     "p": 0.996
+    },
+    {
+     "w": "whole",
+     "ini": 1.5,
+     "fin": 1.66,
+     "p": 0.991
+    },
+    {
+     "w": "island.",
+     "ini": 1.66,
+     "fin": 2.02,
+     "p": 0.982
+    },
+    {
+     "w": "They",
+     "ini": 2.72,
+     "fin": 2.8,
+     "p": 0.993
+    },
+    {
+     "w": "find",
+     "ini": 2.8,
+     "fin": 3.04,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 3.04,
+     "fin": 3.18,
+     "p": 0.998
+    },
+    {
+     "w": "boat",
+     "ini": 3.18,
+     "fin": 3.32,
+     "p": 0.999
+    },
+    {
+     "w": "with",
+     "ini": 3.32,
+     "fin": 3.52,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 3.52,
+     "fin": 3.7,
+     "p": 0.999
+    },
+    {
+     "w": "name,",
+     "ini": 3.7,
+     "fin": 4.02,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 4.66,
+     "fin": 4.8,
+     "p": 0.984
+    },
+    {
+     "w": "hut,",
+     "ini": 4.8,
+     "fin": 5.06,
+     "p": 0.992
+    },
+    {
+     "w": "and",
+     "ini": 5.64,
+     "fin": 5.8,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 5.8,
+     "fin": 5.92,
+     "p": 0.998
+    },
+    {
+     "w": "fallen",
+     "ini": 5.92,
+     "fin": 6.14,
+     "p": 0.998
+    },
+    {
+     "w": "pole,",
+     "ini": 6.14,
+     "fin": 6.56,
+     "p": 0.995
+    },
+    {
+     "w": "with",
+     "ini": 7.02,
+     "fin": 7.2,
+     "p": 0.997
+    },
+    {
+     "w": "white",
+     "ini": 7.2,
+     "fin": 7.42,
+     "p": 0.996
+    },
+    {
+     "w": "grass",
+     "ini": 7.42,
+     "fin": 7.8,
+     "p": 0.988
+    },
+    {
+     "w": "tied",
+     "ini": 7.8,
+     "fin": 8.08,
+     "p": 0.998
+    },
+    {
+     "w": "to",
+     "ini": 8.08,
+     "fin": 8.28,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 8.28,
+     "fin": 8.4,
+     "p": 0.994
+    },
+    {
+     "w": "end",
+     "ini": 8.4,
+     "fin": 8.56,
+     "p": 0.999
+    },
+    {
+     "w": "of",
+     "ini": 8.56,
+     "fin": 8.64,
+     "p": 0.999
+    },
+    {
+     "w": "it,",
+     "ini": 8.64,
+     "fin": 8.82,
+     "p": 1.0
+    },
+    {
+     "w": "like",
+     "ini": 9.1,
+     "fin": 9.32,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 9.32,
+     "fin": 9.42,
+     "p": 0.999
+    },
+    {
+     "w": "signal.",
+     "ini": 9.42,
+     "fin": 9.7,
+     "p": 0.998
+    },
+    {
+     "w": "They",
+     "ini": 10.72,
+     "fin": 10.84,
+     "p": 0.995
+    },
+    {
+     "w": "don't",
+     "ini": 10.84,
+     "fin": 11.02,
+     "p": 0.998
+    },
+    {
+     "w": "find",
+     "ini": 11.02,
+     "fin": 11.2,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 11.2,
+     "fin": 11.34,
+     "p": 0.999
+    },
+    {
+     "w": "single",
+     "ini": 11.34,
+     "fin": 11.56,
+     "p": 0.999
+    },
+    {
+     "w": "person.",
+     "ini": 11.56,
+     "fin": 11.94,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "X09a",
+     "texto": "Two ships go out to search the whole island. They find a boat with no name. A hut. And a fallen pole, with white grass tied to the end of it, like a signal. They don't find a single person.",
+     "ini": 0.0,
+     "fin": 11.94
+    }
+   ],
+   "final_db": -70.7,
+   "pico_db": -14.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.6,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 22.67,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.985,
+ "media_parecido_ref": 0.989,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.045,
+ "media_f0_hz": 93.0
+}

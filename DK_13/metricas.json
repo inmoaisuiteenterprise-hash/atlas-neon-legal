@@ -1,0 +1,604 @@
+{
+ "guion": "DK_13.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X07a",
+   "texto": "In May of 1865, a passing ship finds the three men in the north, and takes them away. Now that end of the island is empty.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 1.73,
+     "dur_s": 7.44,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "In May of 1865, a passing ship finds the three men in the north and takes them away.  Now that end of the island is empty."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 2.22,
+     "dur_s": 8.96,
+     "vocales_s": 3.35,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "In May of 1865, a passing ship finds the three men in the north and takes them away.  Now that end of the island is empty."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 93,
+     "expr_st": 1.11,
+     "dur_s": 7.92,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 2.706,
+     "transcripcion": "In May of 1865, a passing ship finds the three men in the north and takes them away.  Now that end of the island is empty."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 2.45,
+     "dur_s": 8.0,
+     "vocales_s": 3.75,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "In May of 1865, a passing ship finds the three men in the north and takes them away.  Now that end of the island is empty."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.981,
+     "idioma_oido": "en",
+     "prob_idioma": 0.998,
+     "f0_hz": 100,
+     "expr_st": 2.3,
+     "dur_s": 7.12,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "In May of 1865, a passing ship finds the three men in the north and takes them away.  Now that end of the island is empty."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 92,
+     "expr_st": 2.51,
+     "dur_s": 7.36,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.982,
+     "transcripcion": "In May of 1865, a passing ship finds the three men in the north and takes them away.  Now that end of the island is empty."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.34,
+     "p": 0.751
+    },
+    {
+     "w": "May",
+     "ini": 0.34,
+     "fin": 0.56,
+     "p": 0.95
+    },
+    {
+     "w": "of",
+     "ini": 0.56,
+     "fin": 0.7,
+     "p": 0.984
+    },
+    {
+     "w": "1865,",
+     "ini": 0.7,
+     "fin": 1.68,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 1.92,
+     "fin": 1.94,
+     "p": 0.991
+    },
+    {
+     "w": "passing",
+     "ini": 1.94,
+     "fin": 2.26,
+     "p": 0.99
+    },
+    {
+     "w": "ship",
+     "ini": 2.26,
+     "fin": 2.58,
+     "p": 0.998
+    },
+    {
+     "w": "finds",
+     "ini": 2.58,
+     "fin": 2.82,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 2.82,
+     "fin": 3.04,
+     "p": 0.995
+    },
+    {
+     "w": "three",
+     "ini": 3.04,
+     "fin": 3.24,
+     "p": 0.91
+    },
+    {
+     "w": "men",
+     "ini": 3.24,
+     "fin": 3.44,
+     "p": 0.996
+    },
+    {
+     "w": "in",
+     "ini": 3.44,
+     "fin": 3.58,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 3.58,
+     "fin": 3.66,
+     "p": 0.997
+    },
+    {
+     "w": "north",
+     "ini": 3.66,
+     "fin": 3.9,
+     "p": 0.675
+    },
+    {
+     "w": "and",
+     "ini": 3.9,
+     "fin": 4.36,
+     "p": 0.77
+    },
+    {
+     "w": "takes",
+     "ini": 4.36,
+     "fin": 4.6,
+     "p": 0.995
+    },
+    {
+     "w": "them",
+     "ini": 4.6,
+     "fin": 4.78,
+     "p": 0.999
+    },
+    {
+     "w": "away.",
+     "ini": 4.78,
+     "fin": 5.06,
+     "p": 0.999
+    },
+    {
+     "w": "Now",
+     "ini": 5.46,
+     "fin": 5.6,
+     "p": 0.988
+    },
+    {
+     "w": "that",
+     "ini": 5.6,
+     "fin": 5.76,
+     "p": 0.902
+    },
+    {
+     "w": "end",
+     "ini": 5.76,
+     "fin": 5.94,
+     "p": 0.993
+    },
+    {
+     "w": "of",
+     "ini": 5.94,
+     "fin": 6.04,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 6.04,
+     "fin": 6.12,
+     "p": 0.994
+    },
+    {
+     "w": "island",
+     "ini": 6.12,
+     "fin": 6.38,
+     "p": 0.968
+    },
+    {
+     "w": "is",
+     "ini": 6.38,
+     "fin": 6.56,
+     "p": 0.998
+    },
+    {
+     "w": "empty.",
+     "ini": 6.56,
+     "fin": 6.78,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "X07a",
+     "texto": "In May of 1865, a passing ship finds the three men in the north, and takes them away. Now that end of the island is empty.",
+     "ini": 0.0,
+     "fin": 6.78
+    }
+   ],
+   "final_db": -77.8,
+   "pico_db": -14.2
+  },
+  {
+   "id": "X07b",
+   "texto": "In July, three of the men in the south escape as well, in a boat they've patched together. Five days on the open sea. And Musgrave turns straight back, for the two he had to leave behind.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 1.88,
+     "dur_s": 10.4,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "in july three of the men in the south escape as well in a boat they've patched together  five days on the open sea and musgrave turned straight back for the two he had to leave behind"
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.29,
+     "dur_s": 11.68,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "In July, three of the men in the South escape as well, in a boat they've patched together.  Five days on the open sea, and Musgrave turned straight back for the two he had to leave behind."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 1.91,
+     "dur_s": 11.36,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.862,
+     "transcripcion": "In July, three of the men in the South escape as well, in a boat they've patched together.  Five days on the open sea.  And Musgrave turns straight back for the two he had to leave behind."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 1.81,
+     "dur_s": 10.96,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "in july three of the men in the south escape as well in a boat they've patched together  five days on the open sea and musgrave turned straight back for the two he had to leave behind"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.27,
+     "dur_s": 9.84,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "In July, three of the men in the South escape as well, in a boat they've patched together.  Five days on the open sea, and Musgrave turns straight back for the two he had to leave behind."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 1.91,
+     "dur_s": 10.72,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "In July, three of the men in the South escape as well in a boat they've patched together.  Five days on the open sea, and Musgrave turns straight back for the two he had to leave behind."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "In",
+     "ini": 0.0,
+     "fin": 0.26,
+     "p": 0.714
+    },
+    {
+     "w": "July,",
+     "ini": 0.26,
+     "fin": 0.52,
+     "p": 0.993
+    },
+    {
+     "w": "three",
+     "ini": 0.96,
+     "fin": 1.26,
+     "p": 0.927
+    },
+    {
+     "w": "of",
+     "ini": 1.26,
+     "fin": 1.4,
+     "p": 0.99
+    },
+    {
+     "w": "the",
+     "ini": 1.4,
+     "fin": 1.52,
+     "p": 0.996
+    },
+    {
+     "w": "men",
+     "ini": 1.52,
+     "fin": 1.7,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 1.7,
+     "fin": 1.82,
+     "p": 0.996
+    },
+    {
+     "w": "the",
+     "ini": 1.82,
+     "fin": 1.94,
+     "p": 0.992
+    },
+    {
+     "w": "South",
+     "ini": 1.94,
+     "fin": 2.14,
+     "p": 0.754
+    },
+    {
+     "w": "escape",
+     "ini": 2.14,
+     "fin": 2.56,
+     "p": 0.885
+    },
+    {
+     "w": "as",
+     "ini": 2.56,
+     "fin": 2.76,
+     "p": 0.864
+    },
+    {
+     "w": "well,",
+     "ini": 2.76,
+     "fin": 3.04,
+     "p": 0.998
+    },
+    {
+     "w": "in",
+     "ini": 3.26,
+     "fin": 3.36,
+     "p": 0.962
+    },
+    {
+     "w": "a",
+     "ini": 3.36,
+     "fin": 3.46,
+     "p": 0.998
+    },
+    {
+     "w": "boat",
+     "ini": 3.46,
+     "fin": 3.68,
+     "p": 0.999
+    },
+    {
+     "w": "they've",
+     "ini": 3.68,
+     "fin": 3.88,
+     "p": 0.961
+    },
+    {
+     "w": "patched",
+     "ini": 3.88,
+     "fin": 4.26,
+     "p": 0.993
+    },
+    {
+     "w": "together.",
+     "ini": 4.26,
+     "fin": 4.52,
+     "p": 0.998
+    },
+    {
+     "w": "Five",
+     "ini": 4.9,
+     "fin": 5.1,
+     "p": 0.964
+    },
+    {
+     "w": "days",
+     "ini": 5.1,
+     "fin": 5.38,
+     "p": 0.999
+    },
+    {
+     "w": "on",
+     "ini": 5.38,
+     "fin": 5.56,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 5.56,
+     "fin": 5.66,
+     "p": 0.995
+    },
+    {
+     "w": "open",
+     "ini": 5.66,
+     "fin": 5.84,
+     "p": 0.991
+    },
+    {
+     "w": "sea,",
+     "ini": 5.84,
+     "fin": 6.16,
+     "p": 0.994
+    },
+    {
+     "w": "and",
+     "ini": 6.56,
+     "fin": 6.66,
+     "p": 0.984
+    },
+    {
+     "w": "Musgrave",
+     "ini": 6.66,
+     "fin": 7.12,
+     "p": 0.974
+    },
+    {
+     "w": "turns",
+     "ini": 7.12,
+     "fin": 7.3,
+     "p": 0.553
+    },
+    {
+     "w": "straight",
+     "ini": 7.3,
+     "fin": 7.64,
+     "p": 0.993
+    },
+    {
+     "w": "back",
+     "ini": 7.64,
+     "fin": 7.96,
+     "p": 0.981
+    },
+    {
+     "w": "for",
+     "ini": 7.96,
+     "fin": 8.38,
+     "p": 0.797
+    },
+    {
+     "w": "the",
+     "ini": 8.38,
+     "fin": 8.5,
+     "p": 0.999
+    },
+    {
+     "w": "two",
+     "ini": 8.5,
+     "fin": 8.72,
+     "p": 0.996
+    },
+    {
+     "w": "he",
+     "ini": 8.72,
+     "fin": 8.86,
+     "p": 0.996
+    },
+    {
+     "w": "had",
+     "ini": 8.86,
+     "fin": 9.0,
+     "p": 0.997
+    },
+    {
+     "w": "to",
+     "ini": 9.0,
+     "fin": 9.12,
+     "p": 0.998
+    },
+    {
+     "w": "leave",
+     "ini": 9.12,
+     "fin": 9.24,
+     "p": 0.998
+    },
+    {
+     "w": "behind.",
+     "ini": 9.24,
+     "fin": 9.56,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "X07b",
+     "texto": "In July, three of the men in the south escape as well, in a boat they've patched together. Five days on the open sea. And Musgrave turns straight back, for the two he had to leave behind.",
+     "ini": 0.0,
+     "fin": 9.56
+    }
+   ],
+   "final_db": -45.8,
+   "pico_db": -13.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.0,
+  "ganancia_global_db": 1.1,
+  "duracion_s": 18.08,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.996,
+ "media_expr_st": 2.39,
+ "media_f0_hz": 95.0
+}

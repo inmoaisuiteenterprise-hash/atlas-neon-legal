@@ -1,0 +1,592 @@
+{
+ "guion": "DK_00.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X01a_X01b",
+   "texto": "Last night, we heard one of the dogs, barking close to the house. A shipwrecked captain writes that line in his diary, in June of 1864.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.984,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.95,
+     "dur_s": 7.6,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 3.066,
+     "transcripcion": "Last night, we heard one of the dogs barking close to the house.  A shipwrecked captain writes that line in his diary in June of 1864."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 93,
+     "expr_st": 2.27,
+     "dur_s": 8.72,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "Last night, we heard one of the dogs barking close to the house.  A shipwrecked captain writes that line in his diary in June of 1864."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.71,
+     "dur_s": 7.68,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.022,
+     "transcripcion": "Last night, we heard one of the dogs barking close to the house.  A shipwrecked captain writes that line in his diary in June of 1864."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.997,
+     "f0_hz": 84,
+     "expr_st": 2.34,
+     "dur_s": 8.72,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Last night, we heard one of the dogs barking close to the house.  A shipwrecked captain writes that line in his diary in June of 1864."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.18,
+     "dur_s": 8.4,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Last night, we heard one of the dogs barking close to the house.  A shipwrecked captain writes that line in his diary in June of 1864."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.996,
+     "f0_hz": 93,
+     "expr_st": 2.07,
+     "dur_s": 9.04,
+     "vocales_s": 3.98,
+     "atasco": false,
+     "total": 2.896,
+     "transcripcion": "Last night we heard one of the dogs barking close to the house.  A shipwrecked captain writes that line in his diary in June of 1864."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Last",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.857
+    },
+    {
+     "w": "night,",
+     "ini": 0.52,
+     "fin": 0.82,
+     "p": 0.998
+    },
+    {
+     "w": "we",
+     "ini": 0.88,
+     "fin": 0.98,
+     "p": 0.991
+    },
+    {
+     "w": "heard",
+     "ini": 0.98,
+     "fin": 1.16,
+     "p": 0.995
+    },
+    {
+     "w": "one",
+     "ini": 1.16,
+     "fin": 1.34,
+     "p": 0.994
+    },
+    {
+     "w": "of",
+     "ini": 1.34,
+     "fin": 1.42,
+     "p": 0.997
+    },
+    {
+     "w": "the",
+     "ini": 1.42,
+     "fin": 1.52,
+     "p": 0.992
+    },
+    {
+     "w": "dogs",
+     "ini": 1.52,
+     "fin": 1.78,
+     "p": 0.992
+    },
+    {
+     "w": "barking",
+     "ini": 1.78,
+     "fin": 2.1,
+     "p": 0.974
+    },
+    {
+     "w": "close",
+     "ini": 2.1,
+     "fin": 2.44,
+     "p": 0.993
+    },
+    {
+     "w": "to",
+     "ini": 2.44,
+     "fin": 2.64,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 2.64,
+     "fin": 2.76,
+     "p": 0.997
+    },
+    {
+     "w": "house.",
+     "ini": 2.76,
+     "fin": 3.02,
+     "p": 0.995
+    },
+    {
+     "w": "A",
+     "ini": 3.48,
+     "fin": 3.56,
+     "p": 0.988
+    },
+    {
+     "w": "shipwrecked",
+     "ini": 3.56,
+     "fin": 4.08,
+     "p": 0.983
+    },
+    {
+     "w": "captain",
+     "ini": 4.08,
+     "fin": 4.44,
+     "p": 0.862
+    },
+    {
+     "w": "writes",
+     "ini": 4.44,
+     "fin": 4.66,
+     "p": 0.974
+    },
+    {
+     "w": "that",
+     "ini": 4.66,
+     "fin": 4.92,
+     "p": 0.993
+    },
+    {
+     "w": "line",
+     "ini": 4.92,
+     "fin": 5.16,
+     "p": 0.995
+    },
+    {
+     "w": "in",
+     "ini": 5.16,
+     "fin": 5.3,
+     "p": 0.992
+    },
+    {
+     "w": "his",
+     "ini": 5.3,
+     "fin": 5.42,
+     "p": 0.995
+    },
+    {
+     "w": "diary",
+     "ini": 5.42,
+     "fin": 5.76,
+     "p": 0.997
+    },
+    {
+     "w": "in",
+     "ini": 5.76,
+     "fin": 6.26,
+     "p": 0.668
+    },
+    {
+     "w": "June",
+     "ini": 6.26,
+     "fin": 6.48,
+     "p": 0.992
+    },
+    {
+     "w": "of",
+     "ini": 6.48,
+     "fin": 6.62,
+     "p": 0.991
+    },
+    {
+     "w": "1864.",
+     "ini": 6.62,
+     "fin": 7.34,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "X01a",
+     "texto": "Last night, we heard one of the dogs, barking close to the house.",
+     "ini": 0.0,
+     "fin": 3.02
+    },
+    {
+     "id": "X01b",
+     "texto": "A shipwrecked captain writes that line in his diary, in June of 1864.",
+     "ini": 3.48,
+     "fin": 7.34
+    }
+   ],
+   "final_db": -27.0,
+   "pico_db": -12.8
+  },
+  {
+   "id": "X01c",
+   "texto": "He and four other men are stranded on an empty island, near the bottom of the world. They have no dog. And as far as they know, there isn't another living person on it.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.23,
+     "dur_s": 9.76,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "He and four other men are stranded on an empty island near the bottom of the world.  They have no dog, and as far as they know, there isn't another living person on it."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 91,
+     "expr_st": 2.35,
+     "dur_s": 9.36,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "He and four other men are stranded on an empty island near the bottom of the world.  They have no dog, and as far as they know, there isn't another living person on it."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.988,
+     "idioma_oido": "en",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 2.55,
+     "dur_s": 10.32,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "He and four other men are stranded on an empty island near the bottom of the world.  They have no dog, and as far as they know, there isn't another living person on it."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.21,
+     "dur_s": 9.12,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "He and four other men are stranded on an empty island near the bottom of the world.  They have no dog, and as far as they know, there isn't another living person on it."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 2.55,
+     "dur_s": 9.76,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "He and four other men are stranded on an empty island near the bottom of the world.  They have no dog, and as far as they know, there isn't another living person on it."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 94,
+     "expr_st": 2.15,
+     "dur_s": 9.68,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "He and four other men are stranded on an empty island near the bottom of the world.  They have no dog, and as far as they know, there isn't another living person on it."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "He",
+     "ini": 0.0,
+     "fin": 0.92,
+     "p": 0.854
+    },
+    {
+     "w": "and",
+     "ini": 0.92,
+     "fin": 1.14,
+     "p": 0.993
+    },
+    {
+     "w": "four",
+     "ini": 1.14,
+     "fin": 1.46,
+     "p": 0.962
+    },
+    {
+     "w": "other",
+     "ini": 1.46,
+     "fin": 1.7,
+     "p": 0.993
+    },
+    {
+     "w": "men",
+     "ini": 1.7,
+     "fin": 1.96,
+     "p": 0.996
+    },
+    {
+     "w": "are",
+     "ini": 1.96,
+     "fin": 2.1,
+     "p": 0.993
+    },
+    {
+     "w": "stranded",
+     "ini": 2.1,
+     "fin": 2.46,
+     "p": 1.0
+    },
+    {
+     "w": "on",
+     "ini": 2.46,
+     "fin": 2.68,
+     "p": 0.997
+    },
+    {
+     "w": "an",
+     "ini": 2.68,
+     "fin": 2.8,
+     "p": 0.997
+    },
+    {
+     "w": "empty",
+     "ini": 2.8,
+     "fin": 3.02,
+     "p": 0.998
+    },
+    {
+     "w": "island",
+     "ini": 3.02,
+     "fin": 3.42,
+     "p": 0.979
+    },
+    {
+     "w": "near",
+     "ini": 3.42,
+     "fin": 3.98,
+     "p": 0.702
+    },
+    {
+     "w": "the",
+     "ini": 3.98,
+     "fin": 4.12,
+     "p": 0.999
+    },
+    {
+     "w": "bottom",
+     "ini": 4.12,
+     "fin": 4.42,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 4.42,
+     "fin": 4.6,
+     "p": 0.999
+    },
+    {
+     "w": "the",
+     "ini": 4.6,
+     "fin": 4.68,
+     "p": 0.998
+    },
+    {
+     "w": "world.",
+     "ini": 4.68,
+     "fin": 5.02,
+     "p": 0.998
+    },
+    {
+     "w": "They",
+     "ini": 5.6,
+     "fin": 5.72,
+     "p": 0.993
+    },
+    {
+     "w": "have",
+     "ini": 5.72,
+     "fin": 5.92,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 5.92,
+     "fin": 6.14,
+     "p": 0.999
+    },
+    {
+     "w": "dog,",
+     "ini": 6.14,
+     "fin": 6.48,
+     "p": 0.993
+    },
+    {
+     "w": "and",
+     "ini": 7.1,
+     "fin": 7.26,
+     "p": 0.995
+    },
+    {
+     "w": "as",
+     "ini": 7.26,
+     "fin": 7.38,
+     "p": 0.961
+    },
+    {
+     "w": "far",
+     "ini": 7.38,
+     "fin": 7.62,
+     "p": 0.997
+    },
+    {
+     "w": "as",
+     "ini": 7.62,
+     "fin": 7.76,
+     "p": 0.998
+    },
+    {
+     "w": "they",
+     "ini": 7.76,
+     "fin": 7.88,
+     "p": 0.999
+    },
+    {
+     "w": "know,",
+     "ini": 7.88,
+     "fin": 8.2,
+     "p": 0.999
+    },
+    {
+     "w": "there",
+     "ini": 8.66,
+     "fin": 8.76,
+     "p": 0.996
+    },
+    {
+     "w": "isn't",
+     "ini": 8.76,
+     "fin": 9.0,
+     "p": 0.997
+    },
+    {
+     "w": "another",
+     "ini": 9.0,
+     "fin": 9.26,
+     "p": 0.996
+    },
+    {
+     "w": "living",
+     "ini": 9.26,
+     "fin": 9.54,
+     "p": 0.998
+    },
+    {
+     "w": "person",
+     "ini": 9.54,
+     "fin": 9.86,
+     "p": 0.998
+    },
+    {
+     "w": "on",
+     "ini": 9.86,
+     "fin": 10.06,
+     "p": 0.998
+    },
+    {
+     "w": "it.",
+     "ini": 10.06,
+     "fin": 10.2,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "X01c",
+     "texto": "He and four other men are stranded on an empty island, near the bottom of the world. They have no dog. And as far as they know, there isn't another living person on it.",
+     "ini": 0.0,
+     "fin": 10.2
+    }
+   ],
+   "final_db": -59.4,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 18.54,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.986,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.75,
+ "media_f0_hz": 97.5
+}

@@ -1,0 +1,640 @@
+{
+ "guion": "DK_18.json",
+ "idioma": "English",
+ "modo": "clon",
+ "ref": "refs/ref_obscurna_en_b.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "X08e_X08f",
+   "texto": "And within reach of his hand, there's a slate. He had been writing on it, with a nail. But the rain got there first. Out of his whole message, they can only read one word. James.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.99,
+     "f0_hz": 100,
+     "expr_st": 2.71,
+     "dur_s": 10.4,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "And within reach of his hand there's a slate.  He had been writing on it with a nail, but the rain got there first.  Out of his whole message, they can only read one word, James."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.72,
+     "dur_s": 11.76,
+     "vocales_s": 4.0,
+     "atasco": false,
+     "total": 3.031,
+     "transcripcion": "And within reach of his hand there's a slate.  He had been writing on it with a nail.  But the rain got there first. Out of his whole message, they can only read one word, James."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.86,
+     "dur_s": 12.0,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 3.059,
+     "transcripcion": "And within reach of his hand, there's a slate.  He had been writing on it with a nail.  But the rain got there first.  Out of his whole message, they can only read one word, James."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.48,
+     "dur_s": 11.28,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.98,
+     "transcripcion": "And within reach of his hand there's a slate, he had been writing on it, with a nail, but  the rain got there first, out of his whole message, they can only read one word, James."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.55,
+     "dur_s": 12.24,
+     "vocales_s": 3.84,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "and within reach of his hand there's a slate he had been writing on it with a  nail but the rain got there first out of his whole message they can only read  one word James"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 2.82,
+     "dur_s": 11.6,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 3.048,
+     "transcripcion": "And within reach of his hand, there's a slate.  He had been writing on it with a nail.  But the rain got there first out of his whole message.  They can only read one word, James."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "And",
+     "ini": 0.0,
+     "fin": 0.5,
+     "p": 0.67
+    },
+    {
+     "w": "within",
+     "ini": 0.5,
+     "fin": 0.72,
+     "p": 0.973
+    },
+    {
+     "w": "reach",
+     "ini": 0.72,
+     "fin": 1.0,
+     "p": 0.977
+    },
+    {
+     "w": "of",
+     "ini": 1.0,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "his",
+     "ini": 1.16,
+     "fin": 1.28,
+     "p": 0.899
+    },
+    {
+     "w": "hand,",
+     "ini": 1.28,
+     "fin": 1.64,
+     "p": 0.995
+    },
+    {
+     "w": "there's",
+     "ini": 2.14,
+     "fin": 2.46,
+     "p": 0.951
+    },
+    {
+     "w": "a",
+     "ini": 2.46,
+     "fin": 2.56,
+     "p": 0.996
+    },
+    {
+     "w": "slate.",
+     "ini": 2.56,
+     "fin": 2.84,
+     "p": 0.967
+    },
+    {
+     "w": "He",
+     "ini": 3.64,
+     "fin": 3.76,
+     "p": 0.991
+    },
+    {
+     "w": "had",
+     "ini": 3.76,
+     "fin": 3.88,
+     "p": 0.993
+    },
+    {
+     "w": "been",
+     "ini": 3.88,
+     "fin": 4.02,
+     "p": 0.999
+    },
+    {
+     "w": "writing",
+     "ini": 4.02,
+     "fin": 4.32,
+     "p": 0.933
+    },
+    {
+     "w": "on",
+     "ini": 4.32,
+     "fin": 4.56,
+     "p": 0.998
+    },
+    {
+     "w": "it",
+     "ini": 4.56,
+     "fin": 4.7,
+     "p": 0.999
+    },
+    {
+     "w": "with",
+     "ini": 4.7,
+     "fin": 5.34,
+     "p": 0.713
+    },
+    {
+     "w": "a",
+     "ini": 5.34,
+     "fin": 5.48,
+     "p": 0.995
+    },
+    {
+     "w": "nail.",
+     "ini": 5.48,
+     "fin": 5.78,
+     "p": 0.981
+    },
+    {
+     "w": "But",
+     "ini": 6.52,
+     "fin": 6.68,
+     "p": 0.994
+    },
+    {
+     "w": "the",
+     "ini": 6.68,
+     "fin": 6.8,
+     "p": 0.991
+    },
+    {
+     "w": "rain",
+     "ini": 6.8,
+     "fin": 7.02,
+     "p": 0.979
+    },
+    {
+     "w": "got",
+     "ini": 7.02,
+     "fin": 7.22,
+     "p": 0.998
+    },
+    {
+     "w": "there",
+     "ini": 7.22,
+     "fin": 7.42,
+     "p": 0.943
+    },
+    {
+     "w": "first.",
+     "ini": 7.42,
+     "fin": 7.74,
+     "p": 0.992
+    },
+    {
+     "w": "Out",
+     "ini": 8.32,
+     "fin": 8.48,
+     "p": 0.995
+    },
+    {
+     "w": "of",
+     "ini": 8.48,
+     "fin": 8.58,
+     "p": 0.999
+    },
+    {
+     "w": "his",
+     "ini": 8.58,
+     "fin": 8.7,
+     "p": 0.985
+    },
+    {
+     "w": "whole",
+     "ini": 8.7,
+     "fin": 8.94,
+     "p": 0.989
+    },
+    {
+     "w": "message,",
+     "ini": 8.94,
+     "fin": 9.36,
+     "p": 0.998
+    },
+    {
+     "w": "they",
+     "ini": 9.48,
+     "fin": 9.56,
+     "p": 0.996
+    },
+    {
+     "w": "can",
+     "ini": 9.56,
+     "fin": 9.68,
+     "p": 0.994
+    },
+    {
+     "w": "only",
+     "ini": 9.68,
+     "fin": 9.92,
+     "p": 0.999
+    },
+    {
+     "w": "read",
+     "ini": 9.92,
+     "fin": 10.12,
+     "p": 0.999
+    },
+    {
+     "w": "one",
+     "ini": 10.12,
+     "fin": 10.42,
+     "p": 0.997
+    },
+    {
+     "w": "word,",
+     "ini": 10.42,
+     "fin": 10.76,
+     "p": 0.996
+    },
+    {
+     "w": "James.",
+     "ini": 11.5,
+     "fin": 11.7,
+     "p": 0.789
+    }
+   ],
+   "frases": [
+    {
+     "id": "X08e",
+     "texto": "And within reach of his hand, there's a slate. He had been writing on it, with a nail. But the rain got there first. Out of his whole message, they can only read one word.",
+     "ini": 0.0,
+     "fin": 10.76
+    },
+    {
+     "id": "X08f",
+     "texto": "James.",
+     "ini": 11.5,
+     "fin": 11.7
+    }
+   ],
+   "final_db": -25.6,
+   "pico_db": -10.3
+  },
+  {
+   "id": "X08g",
+   "texto": "The newspapers soon have an answer. There had been another wreck, the Invercauld. James must have been one of her men. And the smoke must have come from her camp. Case closed.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.969,
+     "parecido_ref": 0.987,
+     "idioma_oido": "en",
+     "prob_idioma": 0.98,
+     "f0_hz": 95,
+     "expr_st": 2.24,
+     "dur_s": 11.12,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "The newspapers soon have an answer.  There had been another wreck, the Invercalled.  James must have been one of her men,  and the smoke must have come from her camp.  Case closed."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.939,
+     "parecido_ref": 0.985,
+     "idioma_oido": "en",
+     "prob_idioma": 0.974,
+     "f0_hz": 102,
+     "expr_st": 1.62,
+     "dur_s": 10.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.741,
+     "transcripcion": "The newspapers soon have an answer.  There had been another wreck.  The Inver called,  James must have been one of her men,  and the smoke must have come from her camp.  Case closed."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.939,
+     "parecido_ref": 0.991,
+     "idioma_oido": "en",
+     "prob_idioma": 0.975,
+     "f0_hz": 95,
+     "expr_st": 2.04,
+     "dur_s": 11.36,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "The newspapers soon have an answer. There had been another wreck, the Inver called.  James must have been one of her men, and the smoke must have come from her camp.  Case closed."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.969,
+     "parecido_ref": 0.992,
+     "idioma_oido": "en",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.51,
+     "dur_s": 10.72,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "The newspapers soon have an answer. There had been another wreck, the Invercald.  James must have been one of her men, and the smoke must have come from her camp. Case closed."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.969,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.982,
+     "f0_hz": 95,
+     "expr_st": 2.04,
+     "dur_s": 10.0,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "The newspapers soon have an answer.  There had been another wreck, the Invercalled.  James must have been one of her men,  and the smoke must have come from her camp.  Case closed."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.969,
+     "parecido_ref": 0.99,
+     "idioma_oido": "en",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 1.98,
+     "dur_s": 11.04,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.851,
+     "transcripcion": "The newspapers soon have an answer. There had been another wreck, the Invercalled.  James must have been one of her men, and the smoke must have come from her camp. Case closed."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "The",
+     "ini": 0.0,
+     "fin": 0.54,
+     "p": 0.887
+    },
+    {
+     "w": "newspapers",
+     "ini": 0.54,
+     "fin": 0.92,
+     "p": 0.717
+    },
+    {
+     "w": "soon",
+     "ini": 0.92,
+     "fin": 1.36,
+     "p": 0.999
+    },
+    {
+     "w": "have",
+     "ini": 1.36,
+     "fin": 1.58,
+     "p": 0.993
+    },
+    {
+     "w": "an",
+     "ini": 1.58,
+     "fin": 1.66,
+     "p": 0.998
+    },
+    {
+     "w": "answer.",
+     "ini": 1.66,
+     "fin": 1.98,
+     "p": 1.0
+    },
+    {
+     "w": "There",
+     "ini": 2.64,
+     "fin": 2.9,
+     "p": 0.944
+    },
+    {
+     "w": "had",
+     "ini": 2.9,
+     "fin": 3.02,
+     "p": 0.99
+    },
+    {
+     "w": "been",
+     "ini": 3.02,
+     "fin": 3.16,
+     "p": 0.999
+    },
+    {
+     "w": "another",
+     "ini": 3.16,
+     "fin": 3.48,
+     "p": 0.996
+    },
+    {
+     "w": "wreck,",
+     "ini": 3.48,
+     "fin": 3.84,
+     "p": 0.972
+    },
+    {
+     "w": "the",
+     "ini": 4.26,
+     "fin": 4.32,
+     "p": 0.964
+    },
+    {
+     "w": "Invercald.",
+     "ini": 4.32,
+     "fin": 4.88,
+     "p": 0.61
+    },
+    {
+     "w": "James",
+     "ini": 5.42,
+     "fin": 5.7,
+     "p": 0.995
+    },
+    {
+     "w": "must",
+     "ini": 5.7,
+     "fin": 6.0,
+     "p": 0.998
+    },
+    {
+     "w": "have",
+     "ini": 6.0,
+     "fin": 6.16,
+     "p": 0.95
+    },
+    {
+     "w": "been",
+     "ini": 6.16,
+     "fin": 6.34,
+     "p": 0.999
+    },
+    {
+     "w": "one",
+     "ini": 6.34,
+     "fin": 6.52,
+     "p": 0.998
+    },
+    {
+     "w": "of",
+     "ini": 6.52,
+     "fin": 6.62,
+     "p": 0.996
+    },
+    {
+     "w": "her",
+     "ini": 6.62,
+     "fin": 6.72,
+     "p": 0.996
+    },
+    {
+     "w": "men,",
+     "ini": 6.72,
+     "fin": 6.98,
+     "p": 0.999
+    },
+    {
+     "w": "and",
+     "ini": 7.46,
+     "fin": 7.66,
+     "p": 0.995
+    },
+    {
+     "w": "the",
+     "ini": 7.66,
+     "fin": 7.76,
+     "p": 0.996
+    },
+    {
+     "w": "smoke",
+     "ini": 7.76,
+     "fin": 8.06,
+     "p": 0.979
+    },
+    {
+     "w": "must",
+     "ini": 8.06,
+     "fin": 8.28,
+     "p": 0.998
+    },
+    {
+     "w": "have",
+     "ini": 8.28,
+     "fin": 8.42,
+     "p": 0.977
+    },
+    {
+     "w": "come",
+     "ini": 8.42,
+     "fin": 8.62,
+     "p": 0.997
+    },
+    {
+     "w": "from",
+     "ini": 8.62,
+     "fin": 8.78,
+     "p": 0.997
+    },
+    {
+     "w": "her",
+     "ini": 8.78,
+     "fin": 8.94,
+     "p": 0.998
+    },
+    {
+     "w": "camp.",
+     "ini": 8.94,
+     "fin": 9.2,
+     "p": 0.996
+    },
+    {
+     "w": "Case",
+     "ini": 9.84,
+     "fin": 10.1,
+     "p": 0.993
+    },
+    {
+     "w": "closed.",
+     "ini": 10.1,
+     "fin": 10.46,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "X08g",
+     "texto": "The newspapers soon have an answer. There had been another wreck, the Invercauld. James must have been one of her men. And the smoke must have come from her camp. Case closed.",
+     "ini": 0.0,
+     "fin": 10.46
+    }
+   ],
+   "final_db": -26.4,
+   "pico_db": -11.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.2,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 23.28,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.984,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 2.685,
+ "media_f0_hz": 98.5
+}
