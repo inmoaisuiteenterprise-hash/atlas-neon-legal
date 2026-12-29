@@ -1,0 +1,34 @@
+{
+ "trabajo": "dogs2_en",
+ "guiones": [
+  "DK_00",
+  "DK_01",
+  "DK_02",
+  "DK_03",
+  "DK_04",
+  "DK_05",
+  "DK_06",
+  "DK_07",
+  "DK_08",
+  "DK_09",
+  "DK_10",
+  "DK_11",
+  "DK_12",
+  "DK_13",
+  "DK_14",
+  "DK_15",
+  "DK_16",
+  "DK_17",
+  "DK_18",
+  "DK_19",
+  "DK_20",
+  "DK_21",
+  "DK_22",
+  "DK_23",
+  "DK_24",
+  "DK_25"
+ ],
+ "comparar": {
+  "ref_en_b": "voz/refs/ref_obscurna_en_b.wav"
+ }
+}
