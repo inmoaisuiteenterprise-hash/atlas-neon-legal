@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 87500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e04_3",
+   "texto": "Los demás lo siguieron a ciegas. El que iba detrás oyó caer unas piedras, y notó que algo grande pasaba a su lado. Creyó que era una roca. Arriba, Low no estaba.",
+   "voz": "Los demás lo siguieron a ciegas. El que iba detrás oyó caer unas piedras, y notó que algo grande pasaba a su lado. Creyó que era una roca. Arriba, Lóu no estaba.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04c",
+     "texto": "Los demás lo siguieron a ciegas. El que iba detrás oyó caer unas piedras, y notó que algo grande pasaba a su lado."
+    },
+    {
+     "id": "E04d",
+     "texto": "Creyó que era una roca. Arriba, Low no estaba."
+    }
+   ]
+  },
+  {
+   "id": "e09_2",
+   "texto": "Tampoco al día siguiente. Ni al otro. En los agujeros, alguien lo dice en voz baja: se han hundido. Pasa una semana. Y en la isla grande se levanta una columna gris.",
+   "voz": "Tampoco al día siguiente. Ni al otro. En los agujeros, alguien lo dice en voz baja: se han hundido. Pasa una semana. Y en la isla grande se levanta una columna gris.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09c",
+     "texto": "Tampoco al día siguiente. Ni al otro. En los agujeros, alguien lo dice en voz baja: se han hundido."
+    },
+    {
+     "id": "E09d",
+     "texto": "Pasa una semana. Y en la isla grande se levanta una columna gris."
+    }
+   ]
+  },
+  {
+   "id": "e13_1",
+   "texto": "Se cortan el pelo, se visten y le ponen una vela al bote. Vuelven a por los once que quedaron atrás. En la isla pequeña ya los han dado por muertos.",
+   "voz": "Se cortan el pelo, se visten y le ponen una vela al bote. Vuelven a por los once que quedaron atrás. En la isla pequeña ya los han dado por muertos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E13a",
+     "texto": "Se cortan el pelo, se visten y le ponen una vela al bote. Vuelven a por los once que quedaron atrás."
+    },
+    {
+     "id": "E13b",
+     "texto": "En la isla pequeña ya los han dado por muertos."
+    }
+   ]
+  }
+ ]
+}

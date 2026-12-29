@@ -1,0 +1,75 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 86000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e03_4",
+   "texto": "Varias veces oyen gritos entre las olas. No pueden hacer nada. Al amanecer, Eyre mira hacia el acantilado. Hay una cara blanca, observándolo. Pensó que era un fantasma. Era Michael Pul, uno de los suyos.",
+   "voz": "Varias veces oyen gritos entre las olas. No pueden hacer nada. Al amanecer, Er mira hacia el acantilado. Hay una cara blanca, observándolo. Pensó que era un fantasma. Era Máikel Pul, uno de los suyos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03f",
+     "texto": "Varias veces oyen gritos entre las olas. No pueden hacer nada."
+    },
+    {
+     "id": "E03g",
+     "texto": "Al amanecer, Eyre mira hacia el acantilado. Hay una cara blanca, observándolo."
+    },
+    {
+     "id": "E03h",
+     "texto": "Pensó que era un fantasma. Era Michael Pul, uno de los suyos."
+    }
+   ]
+  },
+  {
+   "id": "e08_2",
+   "texto": "Encima pondrán la lona de las velas. Y para unirla necesitan agujas. Las sacan de los huesos de las aves que los atacaban de noche.",
+   "voz": "Encima pondrán la lona de las velas. Y para unirla necesitan agujas. Las sacan de los huesos de las aves que los atacaban de noche.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08c",
+     "texto": "Encima pondrán la lona de las velas. Y para unirla necesitan agujas."
+    },
+    {
+     "id": "E08d",
+     "texto": "Las sacan de los huesos de las aves que los atacaban de noche."
+    }
+   ]
+  },
+  {
+   "id": "e12_2",
+   "texto": "Siguen de noche, separados, llamándose a gritos para no perderse. Y uno deja de contestar. Es Grattan. Lo llaman durante media hora. Solo responde el eco.",
+   "voz": "Siguen de noche, separados, llamándose a gritos para no perderse. Y uno deja de contestar. Es Grátan. Lo llaman durante media hora. Solo responde el eco.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12c",
+     "texto": "Siguen de noche, separados, llamándose a gritos para no perderse."
+    },
+    {
+     "id": "E12d",
+     "texto": "Y uno deja de contestar."
+    },
+    {
+     "id": "E12e",
+     "texto": "Es Grattan. Lo llaman durante media hora. Solo responde el eco."
+    }
+   ]
+  }
+ ]
+}

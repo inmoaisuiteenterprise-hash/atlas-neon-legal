@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 82500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e01_2",
+   "texto": "De día, veían al otro lado del mar la isla donde estaba la comida. Una tarde, un barco vino directo hacia ellos. Y dio media vuelta. Para escapar solo les quedaba esto: ramas, lona y agujas hechas de hueso.",
+   "voz": "De día, veían al otro lado del mar la isla donde estaba la comida. Una tarde, un barco vino directo hacia ellos. Y dio media vuelta. Para escapar solo les quedaba esto: ramas, lona y agujas hechas de hueso.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E01d",
+     "texto": "De día, veían al otro lado del mar la isla donde estaba la comida."
+    },
+    {
+     "id": "E01e",
+     "texto": "Una tarde, un barco vino directo hacia ellos. Y dio media vuelta."
+    },
+    {
+     "id": "E01f",
+     "texto": "Para escapar solo les quedaba esto: ramas, lona y agujas hechas de hueso."
+    }
+   ]
+  },
+  {
+   "id": "e06_2",
+   "texto": "Nadie lo ha tocado. Otro se lleva las manos a los ojos. Y un tercero cae también. La noche siguiente hay luna, y no ocurre nada. A la otra vuelve la oscuridad. Y vuelven ellos.",
+   "voz": "Nadie lo ha tocado. Otro se lleva las manos a los ojos. Y un tercero cae también. La noche siguiente hay luna, y no ocurre nada. A la otra vuelve la oscuridad. Y vuelven ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E06d",
+     "texto": "Nadie lo ha tocado. Otro se lleva las manos a los ojos. Y un tercero cae también."
+    },
+    {
+     "id": "E06e",
+     "texto": "La noche siguiente hay luna, y no ocurre nada. A la otra vuelve la oscuridad. Y vuelven ellos."
+    }
+   ]
+  },
+  {
+   "id": "e10_4",
+   "texto": "Avivan el fuego y le gritan hasta que solo es un punto. Por la mañana, el mar está vacío.",
+   "voz": "Avivan el fuego y le gritan hasta que solo es un punto. Por la mañana, el mar está vacío.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10j",
+     "texto": "Avivan el fuego y le gritan hasta que solo es un punto. Por la mañana, el mar está vacío."
+    }
+   ]
+  },
+  {
+   "id": "e14_4",
+   "texto": "El bote de ramas todavía existe. Se conserva en un museo de Nueva Zelanda. De aquel poste, en cambio, no hemos encontrado ninguna explicación. En la isla solo quedó el agujero.",
+   "voz": "El bote de ramas todavía existe. Se conserva en un museo de Nueva Zelanda. De aquel poste, en cambio, no hemos encontrado ninguna explicación. En la isla solo quedó el agujero.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E14g",
+     "texto": "El bote de ramas todavía existe. Se conserva en un museo de Nueva Zelanda."
+    },
+    {
+     "id": "E14h",
+     "texto": "De aquel poste, en cambio, no hemos encontrado ninguna explicación. En la isla solo quedó el agujero."
+    }
+   ]
+  }
+ ]
+}

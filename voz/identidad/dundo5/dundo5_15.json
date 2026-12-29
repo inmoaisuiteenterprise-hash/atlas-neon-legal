@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 89500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e05_3",
+   "texto": "El primer oficial, Jabez Peters, no resiste. Muere antes de que acabe marzo. Quedan quince.",
+   "voz": "El primer oficial, Yéibes Píters, no resiste. Muere antes de que acabe marzo. Quedan quince.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05f",
+     "texto": "El primer oficial, Jabez Peters, no resiste. Muere antes de que acabe marzo. Quedan quince."
+    }
+   ]
+  },
+  {
+   "id": "e10_2",
+   "texto": "Cavan debajo, esperando encontrar una tumba. No hay nada. Ni un nombre. Nunca supieron quién lo puso. Ni qué fue de él. Al día siguiente, al caer el sol, alguien grita: un barco.",
+   "voz": "Cavan debajo, esperando encontrar una tumba. No hay nada. Ni un nombre. Nunca supieron quién lo puso. Ni qué fue de él. Al día siguiente, al caer el sol, alguien grita: un barco.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10d",
+     "texto": "Cavan debajo, esperando encontrar una tumba. No hay nada. Ni un nombre."
+    },
+    {
+     "id": "E10e",
+     "texto": "Nunca supieron quién lo puso. Ni qué fue de él."
+    },
+    {
+     "id": "E10f",
+     "texto": "Al día siguiente, al caer el sol, alguien grita: un barco."
+    }
+   ]
+  },
+  {
+   "id": "e14_2",
+   "texto": "Pero antes de irse, los náufragos habían encontrado algo más en aquel bosque. Un cementerio pequeño. En una de las tumbas había un trozo de pizarra atado a un árbol, con una sola palabra. Desconocido.",
+   "voz": "Pero antes de irse, los náufragos habían encontrado algo más en aquel bosque. Un cementerio pequeño. En una de las tumbas había un trozo de pizarra atado a un árbol, con una sola palabra. Desconocido.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E14c",
+     "texto": "Pero antes de irse, los náufragos habían encontrado algo más en aquel bosque. Un cementerio pequeño."
+    },
+    {
+     "id": "E14d",
+     "texto": "En una de las tumbas había un trozo de pizarra atado a un árbol, con una sola palabra. Desconocido."
+    }
+   ]
+  }
+ ]
+}

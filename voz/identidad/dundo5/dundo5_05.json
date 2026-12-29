@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 84500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e03_1",
+   "texto": "Eyre despierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos. Sube. No ve a nadie. Cree que es el único que queda. Y entonces nota que alguien sube detrás de él.",
+   "voz": "Er despierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos. Sube. No ve a nadie. Cree que es el único que queda. Y entonces nota que alguien sube detrás de él.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03a",
+     "texto": "Eyre despierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos."
+    },
+    {
+     "id": "E03b",
+     "texto": "Sube. No ve a nadie. Cree que es el único que queda."
+    },
+    {
+     "id": "E03c",
+     "texto": "Y entonces nota que alguien sube detrás de él."
+    }
+   ]
+  },
+  {
+   "id": "e07_2",
+   "texto": "Así que hacen lo mismo que las aves. Cavan. Cada agujero mide unos dos metros de largo y uno de ancho. Al terminar el suyo, Eyre pensó que se parecía demasiado a una tumba.",
+   "voz": "Así que hacen lo mismo que las aves. Cavan. Cada agujero mide unos dos metros de largo y uno de ancho. Al terminar el suyo, Er pensó que se parecía demasiado a una tumba.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07c",
+     "texto": "Así que hacen lo mismo que las aves. Cavan."
+    },
+    {
+     "id": "E07d",
+     "texto": "Cada agujero mide unos dos metros de largo y uno de ancho. Al terminar el suyo, Eyre pensó que se parecía demasiado a una tumba."
+    }
+   ]
+  },
+  {
+   "id": "e11_3",
+   "texto": "Quedan dos cerillas, mojadas. Las secan al sol, cuando hay sol. La primera se deshace al rozar la madera. Con la segunda, ninguno quiere ser el que la encienda. Lo hace Knudsen. Salta una chispa. Hay llama.",
+   "voz": "Quedan dos cerillas, mojadas. Las secan al sol, cuando hay sol. La primera se deshace al rozar la madera. Con la segunda, ninguno quiere ser el que la encienda. Lo hace Nudsen. Salta una chispa. Hay llama.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E11e",
+     "texto": "Quedan dos cerillas, mojadas. Las secan al sol, cuando hay sol."
+    },
+    {
+     "id": "E11f",
+     "texto": "La primera se deshace al rozar la madera."
+    },
+    {
+     "id": "E11g",
+     "texto": "Con la segunda, ninguno quiere ser el que la encienda."
+    },
+    {
+     "id": "E11h",
+     "texto": "Lo hace Knudsen. Salta una chispa. Hay llama."
+    }
+   ]
+  }
+ ]
+}

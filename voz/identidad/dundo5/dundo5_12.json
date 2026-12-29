@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 88000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "e04_4",
+   "texto": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto. Se cuentan. Son dieciséis. Faltan doce.",
+   "voz": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto. Se cuentan. Son dieciséis. Faltan doce.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04e",
+     "texto": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto. Se cuentan. Son dieciséis. Faltan doce."
+    }
+   ]
+  },
+  {
+   "id": "e09_3",
+   "texto": "Tres días después vuelven. Reman con remos de madera de verdad, y los de tierra gritan de alegría. Creen que han encontrado la caseta. Pero no. La madera era de su propio barco, que el mar había arrastrado hasta allí.",
+   "voz": "Tres días después vuelven. Reman con remos de madera de verdad, y los de tierra gritan de alegría. Creen que han encontrado la caseta. Pero no. La madera era de su propio barco, que el mar había arrastrado hasta allí.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09e",
+     "texto": "Tres días después vuelven. Reman con remos de madera de verdad, y los de tierra gritan de alegría. Creen que han encontrado la caseta."
+    },
+    {
+     "id": "E09f",
+     "texto": "Pero no. La madera era de su propio barco, que el mar había arrastrado hasta allí."
+    }
+   ]
+  },
+  {
+   "id": "e13_2",
+   "texto": "Así que, cuando aparece una vela, los once ven a cuatro extraños. Les hacen señas. Les gritan por dónde desembarcar. Los cuatro no contestan. Siguen remando, en silencio.",
+   "voz": "Así que, cuando aparece una vela, los once ven a cuatro extraños. Les hacen señas. Les gritan por dónde desembarcar. Los cuatro no contestan. Siguen remando, en silencio.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E13c",
+     "texto": "Así que, cuando aparece una vela, los once ven a cuatro extraños. Les hacen señas. Les gritan por dónde desembarcar."
+    },
+    {
+     "id": "E13d",
+     "texto": "Los cuatro no contestan. Siguen remando, en silencio."
+    }
+   ]
+  }
+ ]
+}
