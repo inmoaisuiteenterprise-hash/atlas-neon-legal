@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 311000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "q11_3",
+   "texto": "No está maldito. Baresch, Marci, Newbold y Friedman murieron como muere todo el mundo. Lo único que comparten es lo que dejaron sin terminar. Marci olvidó casi todo, y no olvidó el libro. Newbold miró tanto que las grietas le hablaron.",
+   "voz": "No está maldito. Báresh, Marci, Niúbold y Frídman murieron como muere todo el mundo. Lo único que comparten es lo que dejaron sin terminar. Marci olvidó casi todo, y no olvidó el libro. Niúbold miró tanto que las grietas le hablaron.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V11c",
+     "texto": "No está maldito. Baresch, Marci, Newbold y Friedman murieron como muere todo el mundo. Lo único que comparten es lo que dejaron sin terminar."
+    },
+    {
+     "id": "V11d",
+     "texto": "Marci olvidó casi todo, y no olvidó el libro. Newbold miró tanto que las grietas le hablaron."
+    }
+   ]
+  }
+ ]
+}

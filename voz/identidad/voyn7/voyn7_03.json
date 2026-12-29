@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 308500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "q05_4",
+   "texto": "Marci había enviado su esfinge a un hombre que no sabía leer ninguna. Pero en 2024 se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo.",
+   "voz": "Marci había enviado su esfinge a un hombre que no sabía leer ninguna. Pero en dos mil veinticuatro se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05h",
+     "texto": "Marci había enviado su esfinge a un hombre que no sabía leer ninguna."
+    },
+    {
+     "id": "V05i",
+     "texto": "Pero en 2024 se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo."
+    }
+   ]
+  }
+ ]
+}

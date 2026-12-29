@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 310000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "q10_3",
+   "texto": "La tercera es la que más cuesta mirar. Que no diga nada. Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos.",
+   "voz": "La tercera es la que más cuesta mirar. Que no diga nada. Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V10e",
+     "texto": "La tercera es la que más cuesta mirar. Que no diga nada."
+    },
+    {
+     "id": "V10f",
+     "texto": "Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos."
+    }
+   ]
+  }
+ ]
+}
