@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 86000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v02_5",
+   "texto": "Una de sus páginas tiene una cicatriz. La piel se rajó y alguien la cosió. Al lado, el dibujo sigue como si nada.",
+   "voz": "Una de sus páginas tiene una cicatriz. La piel se rajó y alguien la cosió. Al lado, el dibujo sigue como si nada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02i",
+     "texto": "Una de sus páginas tiene una cicatriz. La piel se rajó y alguien la cosió. Al lado, el dibujo sigue como si nada."
+    }
+   ]
+  },
+  {
+   "id": "v05_5",
+   "texto": "Pero en 2024 se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo. Tres columnas de letras. Dos con nuestro alfabeto. En medio, los signos del libro.",
+   "voz": "Pero en dos mil veinticuatro se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo. Tres columnas de letras. Dos con nuestro alfabeto. En medio, los signos del libro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05j",
+     "texto": "Pero en 2024 se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo."
+    },
+    {
+     "id": "V05k",
+     "texto": "Tres columnas de letras. Dos con nuestro alfabeto. En medio, los signos del libro."
+    }
+   ]
+  },
+  {
+   "id": "v09_1",
+   "texto": "¿Qué queda, entonces? Quedan tres puertas. Y ninguna tranquiliza. La primera: es un mensaje cifrado. El periodista Michael Greshko ha demostrado que un sistema hecho a mano, con dados y naipes, puede producir un texto muy parecido.",
+   "voz": "¿Qué queda, entonces? Quedan tres puertas. Y ninguna tranquiliza. La primera: es un mensaje cifrado. El periodista Máikel Gréshko ha demostrado que un sistema hecho a mano, con dados y naipes, puede producir un texto muy parecido.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V09a",
+     "texto": "¿Qué queda, entonces? Quedan tres puertas. Y ninguna tranquiliza."
+    },
+    {
+     "id": "V09b",
+     "texto": "La primera: es un mensaje cifrado. El periodista Michael Greshko ha demostrado que un sistema hecho a mano, con dados y naipes, puede producir un texto muy parecido."
+    }
+   ]
+  }
+ ]
+}

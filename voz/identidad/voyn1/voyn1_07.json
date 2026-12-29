@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 86500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v02_6",
+   "texto": "En la primera página hubo también un nombre. Alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga. No parecen garabatos. El trazo corre seguido, sin las dudas de quien copia un código letra a letra.",
+   "voz": "En la primera página hubo también un nombre. Alguien lo borró. Bajo luz ultravioleta todavía se lee: Yacóbus de Tépenets, un hombre de la corte de Praga. No parecen garabatos. El trazo corre seguido, sin las dudas de quien copia un código letra a letra.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02j",
+     "texto": "En la primera página hubo también un nombre. Alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga."
+    },
+    {
+     "id": "V02k",
+     "texto": "No parecen garabatos. El trazo corre seguido, sin las dudas de quien copia un código letra a letra."
+    }
+   ]
+  },
+  {
+   "id": "v05_6",
+   "texto": "Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci. Lo había intentado él también. Pero de eso, en su carta, no dice nada.",
+   "voz": "Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci. Lo había intentado él también. Pero de eso, en su carta, no dice nada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05l",
+     "texto": "Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci."
+    },
+    {
+     "id": "V05m",
+     "texto": "Lo había intentado él también. Pero de eso, en su carta, no dice nada."
+    }
+   ]
+  },
+  {
+   "id": "v09_2",
+   "texto": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró. La segunda: es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen.",
+   "voz": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró. La segunda: es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V09c",
+     "texto": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró."
+    },
+    {
+     "id": "V09d",
+     "texto": "La segunda: es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    }
+   ]
+  }
+ ]
+}

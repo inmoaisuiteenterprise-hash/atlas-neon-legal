@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 85500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v02_4",
+   "texto": "La hoja que venía detrás ya no está. Alguien numeró las páginas cuando el libro estaba más completo, y hoy faltan catorce hojas. Y rodeando todos los dibujos, unas treinta y cinco mil palabras.",
+   "voz": "La hoja que venía detrás ya no está. Alguien numeró las páginas cuando el libro estaba más completo, y hoy faltan catorce hojas. Y rodeando todos los dibujos, unas treinta y cinco mil palabras.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02g",
+     "texto": "La hoja que venía detrás ya no está. Alguien numeró las páginas cuando el libro estaba más completo, y hoy faltan catorce hojas."
+    },
+    {
+     "id": "V02h",
+     "texto": "Y rodeando todos los dibujos, unas treinta y cinco mil palabras."
+    }
+   ]
+  },
+  {
+   "id": "v05_4",
+   "texto": "Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas. Marci había enviado su esfinge a un hombre que no sabía leer ninguna.",
+   "voz": "Kírjer tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas. Marci había enviado su esfinge a un hombre que no sabía leer ninguna.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05h",
+     "texto": "Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas."
+    },
+    {
+     "id": "V05i",
+     "texto": "Marci había enviado su esfinge a un hombre que no sabía leer ninguna."
+    }
+   ]
+  },
+  {
+   "id": "v07_5",
+   "texto": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición.",
+   "voz": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V07h",
+     "texto": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 89500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v04_2",
+   "texto": "En Roma vive un jesuita famoso, Athanasius Kircher. Dice que ha descifrado los jeroglíficos egipcios. Baresch le copia unas líneas y se las envía. Pasa año y medio. No recibe respuesta.",
+   "voz": "En Roma vive un jesuita famoso, Atanásius Kírjer. Dice que ha descifrado los jeroglíficos egipcios. Báresh le copia unas líneas y se las envía. Pasa año y medio. No recibe respuesta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V04c",
+     "texto": "En Roma vive un jesuita famoso, Athanasius Kircher. Dice que ha descifrado los jeroglíficos egipcios. Baresch le copia unas líneas y se las envía."
+    },
+    {
+     "id": "V04d",
+     "texto": "Pasa año y medio. No recibe respuesta."
+    }
+   ]
+  },
+  {
+   "id": "v06_5",
+   "texto": "No eran letras. Eran grietas. La tinta, al secarse durante siglos, se había partido. Su método tenía otra trampa. Había que reordenar las letras para formar palabras. Y con tantas letras, siempre se puede formar algo.",
+   "voz": "No eran letras. Eran grietas. La tinta, al secarse durante siglos, se había partido. Su método tenía otra trampa. Había que reordenar las letras para formar palabras. Y con tantas letras, siempre se puede formar algo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V06h",
+     "texto": "No eran letras. Eran grietas. La tinta, al secarse durante siglos, se había partido."
+    },
+    {
+     "id": "V06i",
+     "texto": "Su método tenía otra trampa. Había que reordenar las letras para formar palabras. Y con tantas letras, siempre se puede formar algo."
+    }
+   ]
+  },
+  {
+   "id": "v10_3",
+   "texto": "No está maldito. Baresch, Marci, Newbold y Friedman murieron como muere todo el mundo. Lo único que comparten es lo que dejaron sin terminar. Marci olvidó casi todo, y no olvidó el libro. Newbold miró tanto que las grietas le hablaron.",
+   "voz": "No está maldito. Báresh, Marci, Niúbold y Frídman murieron como muere todo el mundo. Lo único que comparten es lo que dejaron sin terminar. Marci olvidó casi todo, y no olvidó el libro. Niúbold miró tanto que las grietas le hablaron.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V10c",
+     "texto": "No está maldito. Baresch, Marci, Newbold y Friedman murieron como muere todo el mundo. Lo único que comparten es lo que dejaron sin terminar."
+    },
+    {
+     "id": "V10d",
+     "texto": "Marci olvidó casi todo, y no olvidó el libro. Newbold miró tanto que las grietas le hablaron."
+    }
+   ]
+  }
+ ]
+}

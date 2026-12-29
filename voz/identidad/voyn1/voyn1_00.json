@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 83000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v01_1",
+   "texto": "Cinco manos distintas escribieron este libro. Ninguna dejó dicho cómo se lee. Se callaron. Y desde entonces, nadie ha podido demostrar que entiende una sola palabra. Y hay algo peor. En esta página, el agua se sale del dibujo.",
+   "voz": "Cinco manos distintas escribieron este libro. Ninguna dejó dicho cómo se lee. Se callaron. Y desde entonces, nadie ha podido demostrar que entiende una sola palabra. Y hay algo peor. En esta página, el agua se sale del dibujo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01a",
+     "texto": "Cinco manos distintas escribieron este libro. Ninguna dejó dicho cómo se lee."
+    },
+    {
+     "id": "V01b",
+     "texto": "Se callaron. Y desde entonces, nadie ha podido demostrar que entiende una sola palabra."
+    },
+    {
+     "id": "V01c",
+     "texto": "Y hay algo peor. En esta página, el agua se sale del dibujo."
+    }
+   ]
+  },
+  {
+   "id": "v04_3",
+   "texto": "En abril de 1639 vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista. Lo que Baresch no sabe es que, unas semanas antes, Kircher ya lo había confesado en otra carta: no había podido.",
+   "voz": "En abril de mil seiscientos treinta y nueve vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista. Lo que Báresh no sabe es que, unas semanas antes, Kírjer ya lo había confesado en otra carta: no había podido.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V04e",
+     "texto": "En abril de 1639 vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista."
+    },
+    {
+     "id": "V04f",
+     "texto": "Lo que Baresch no sabe es que, unas semanas antes, Kircher ya lo había confesado en otra carta: no había podido."
+    }
+   ]
+  },
+  {
+   "id": "v06_6",
+   "texto": "Newbold había pasado años leyendo un mensaje que nadie había escrito.",
+   "voz": "Niúbold había pasado años leyendo un mensaje que nadie había escrito.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V06j",
+     "texto": "Newbold había pasado años leyendo un mensaje que nadie había escrito."
+    }
+   ]
+  },
+  {
+   "id": "v10_4",
+   "texto": "Quizá ese sea su único mensaje demostrado: que no soportamos una página que no nos contesta. El siguiente expediente también se quedó enterrado, pero no en un cajón. Bajo el hielo de Groenlandia.",
+   "voz": "Quizá ese sea su único mensaje demostrado: que no soportamos una página que no nos contesta. El siguiente expediente también se quedó enterrado, pero no en un cajón. Bajo el hielo de Groenlandia.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V10e",
+     "texto": "Quizá ese sea su único mensaje demostrado: que no soportamos una página que no nos contesta."
+    },
+    {
+     "id": "V10f",
+     "texto": "El siguiente expediente también se quedó enterrado, pero no en un cajón. Bajo el hielo de Groenlandia."
+    }
+   ]
+  }
+ ]
+}

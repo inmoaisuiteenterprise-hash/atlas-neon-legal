@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 87000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v03_1",
+   "texto": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la que falta. Pero solo casi. En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas con los que se ha comparado.",
+   "voz": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la que falta. Pero solo casi. En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas con los que se ha comparado.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V03a",
+     "texto": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la que falta. Pero solo casi."
+    },
+    {
+     "id": "V03b",
+     "texto": "En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas con los que se ha comparado."
+    }
+   ]
+  },
+  {
+   "id": "v05_7",
+   "texto": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+   "voz": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05n",
+     "texto": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara."
+    }
+   ]
+  },
+  {
+   "id": "v09_3",
+   "texto": "La tercera es la que más cuesta mirar. Que no diga nada. Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos.",
+   "voz": "La tercera es la que más cuesta mirar. Que no diga nada. Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V09e",
+     "texto": "La tercera es la que más cuesta mirar. Que no diga nada."
+    },
+    {
+     "id": "V09f",
+     "texto": "Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 83500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "v01_2",
+   "texto": "Llega al borde y se corta. Al otro lado no sigue. Reaparece aquí. Cuatro páginas más tarde. Alguien cosió este libro sin darse cuenta. Quizá porque tampoco sabía leerlo.",
+   "voz": "Llega al borde y se corta. Al otro lado no sigue. Reaparece aquí. Cuatro páginas más tarde. Alguien cosió este libro sin darse cuenta. Quizá porque tampoco sabía leerlo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01d",
+     "texto": "Llega al borde y se corta. Al otro lado no sigue."
+    },
+    {
+     "id": "V01e",
+     "texto": "Reaparece aquí. Cuatro páginas más tarde."
+    },
+    {
+     "id": "V01f",
+     "texto": "Alguien cosió este libro sin darse cuenta. Quizá porque tampoco sabía leerlo."
+    }
+   ]
+  },
+  {
+   "id": "v04_4",
+   "texto": "Baresch no se rindió. Su amigo Johannes Marcus Marci lo contó después con una frase: solo abandonó la esperanza cuando abandonó la vida.",
+   "voz": "Báresh no se rindió. Su amigo Yohánes Márcus Marci lo contó después con una frase: solo abandonó la esperanza cuando abandonó la vida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V04g",
+     "texto": "Baresch no se rindió. Su amigo Johannes Marcus Marci lo contó después con una frase: solo abandonó la esperanza cuando abandonó la vida."
+    }
+   ]
+  },
+  {
+   "id": "v07_1",
+   "texto": "Voynich murió en 1930 sin saber qué había comprado. Unos meses después, su viuda, Ethel, escribió una carta y cerró el sobre. Que se abriera cuando ella muriese.",
+   "voz": "Vóinich murió en mil novecientos treinta sin saber qué había comprado. Unos meses después, su viuda, Ézel, escribió una carta y cerró el sobre. Que se abriera cuando ella muriese.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V07a",
+     "texto": "Voynich murió en 1930 sin saber qué había comprado. Unos meses después, su viuda, Ethel, escribió una carta y cerró el sobre. Que se abriera cuando ella muriese."
+    }
+   ]
+  }
+ ]
+}
