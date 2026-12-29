@@ -1,0 +1,11 @@
+{
+ "trabajo": "voyn9",
+ "guiones": [
+  "voyn9_00",
+  "voyn9_01",
+  "voyn9_02"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

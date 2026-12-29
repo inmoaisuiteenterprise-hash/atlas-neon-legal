@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 353500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r10_4",
+   "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas. Es el lugar del libro donde uno se siente más cerca de entender. Cada especialista lee algo distinto.",
+   "voz": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas. Es el lugar del libro donde uno se siente más cerca de entender. Cada especialista lee algo distinto.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V10g",
+     "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas."
+    },
+    {
+     "id": "V10h",
+     "texto": "Es el lugar del libro donde uno se siente más cerca de entender. Cada especialista lee algo distinto."
+    }
+   ]
+  }
+ ]
+}
