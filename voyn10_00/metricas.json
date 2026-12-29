@@ -1,0 +1,375 @@
+{
+ "guion": "voyn10_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r03_3",
+   "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas. En los márgenes de este libro casi no hay palabras que puedas leer. Así que hemos dejado una más.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.48,
+     "dur_s": 15.68,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 3.011,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas. En los márgenes de este libro, casi no hay palabras que puedas  leer, así que hemos dejado una más."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 3.25,
+     "dur_s": 13.92,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "No sabemos si es un idioma, una clave, o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas. En los márgenes de este libro, casi no hay palabras que puedas  leer. Así que hemos dejado una más."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.16,
+     "dur_s": 14.96,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas. En los márgenes de este libro, casi no hay palabras que puedas  leer. Así que hemos dejado una más."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.16,
+     "dur_s": 15.04,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.965,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas.  En los márgenes de este libro casi no hay palabras que puedas leer, así que hemos  dejado una más."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 3.41,
+     "dur_s": 13.92,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 3.001,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas. En los márgenes de este libro casi no hay palabras que puedas leer,  así que hemos dejado una más."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 93,
+     "expr_st": 3.11,
+     "dur_s": 14.56,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.956,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas.  En los márgenes de este libro casi no hay palabras que puedas leer, así que hemos  dejado una más."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 1.0,
+     "p": 0.876
+    },
+    {
+     "w": "sabemos",
+     "ini": 1.0,
+     "fin": 1.36,
+     "p": 1.0
+    },
+    {
+     "w": "si",
+     "ini": 1.36,
+     "fin": 1.64,
+     "p": 0.996
+    },
+    {
+     "w": "es",
+     "ini": 1.64,
+     "fin": 1.76,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 1.76,
+     "fin": 1.88,
+     "p": 0.996
+    },
+    {
+     "w": "idioma,",
+     "ini": 1.88,
+     "fin": 2.26,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 2.68,
+     "fin": 2.8,
+     "p": 0.983
+    },
+    {
+     "w": "clave",
+     "ini": 2.8,
+     "fin": 3.22,
+     "p": 0.997
+    },
+    {
+     "w": "o",
+     "ini": 3.22,
+     "fin": 3.7,
+     "p": 0.715
+    },
+    {
+     "w": "alguien",
+     "ini": 3.7,
+     "fin": 3.98,
+     "p": 0.993
+    },
+    {
+     "w": "fingiendo",
+     "ini": 3.98,
+     "fin": 4.52,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 4.52,
+     "fin": 4.68,
+     "p": 0.964
+    },
+    {
+     "w": "escribe,",
+     "ini": 4.68,
+     "fin": 5.04,
+     "p": 0.996
+    },
+    {
+     "w": "pero",
+     "ini": 5.9,
+     "fin": 6.16,
+     "p": 0.988
+    },
+    {
+     "w": "las",
+     "ini": 6.16,
+     "fin": 6.36,
+     "p": 0.973
+    },
+    {
+     "w": "cinco",
+     "ini": 6.36,
+     "fin": 6.62,
+     "p": 0.969
+    },
+    {
+     "w": "manos",
+     "ini": 6.62,
+     "fin": 7.0,
+     "p": 0.994
+    },
+    {
+     "w": "obedecen",
+     "ini": 7.0,
+     "fin": 7.72,
+     "p": 0.895
+    },
+    {
+     "w": "a",
+     "ini": 7.72,
+     "fin": 7.88,
+     "p": 0.994
+    },
+    {
+     "w": "las",
+     "ini": 7.88,
+     "fin": 8.02,
+     "p": 0.999
+    },
+    {
+     "w": "mismas",
+     "ini": 8.02,
+     "fin": 8.4,
+     "p": 0.998
+    },
+    {
+     "w": "reglas.",
+     "ini": 8.4,
+     "fin": 8.74,
+     "p": 0.995
+    },
+    {
+     "w": "En",
+     "ini": 9.84,
+     "fin": 10.02,
+     "p": 0.99
+    },
+    {
+     "w": "los",
+     "ini": 10.02,
+     "fin": 10.14,
+     "p": 0.993
+    },
+    {
+     "w": "márgenes",
+     "ini": 10.14,
+     "fin": 10.54,
+     "p": 0.959
+    },
+    {
+     "w": "de",
+     "ini": 10.54,
+     "fin": 10.74,
+     "p": 0.998
+    },
+    {
+     "w": "este",
+     "ini": 10.74,
+     "fin": 10.92,
+     "p": 0.99
+    },
+    {
+     "w": "libro,",
+     "ini": 10.92,
+     "fin": 11.2,
+     "p": 0.997
+    },
+    {
+     "w": "casi",
+     "ini": 11.64,
+     "fin": 11.88,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 11.88,
+     "fin": 12.12,
+     "p": 0.999
+    },
+    {
+     "w": "hay",
+     "ini": 12.12,
+     "fin": 12.2,
+     "p": 0.999
+    },
+    {
+     "w": "palabras",
+     "ini": 12.2,
+     "fin": 12.54,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 12.54,
+     "fin": 12.78,
+     "p": 0.998
+    },
+    {
+     "w": "puedas",
+     "ini": 12.78,
+     "fin": 13.12,
+     "p": 0.994
+    },
+    {
+     "w": "leer,",
+     "ini": 13.12,
+     "fin": 13.3,
+     "p": 0.997
+    },
+    {
+     "w": "así",
+     "ini": 14.02,
+     "fin": 14.2,
+     "p": 0.986
+    },
+    {
+     "w": "que",
+     "ini": 14.2,
+     "fin": 14.4,
+     "p": 0.998
+    },
+    {
+     "w": "hemos",
+     "ini": 14.4,
+     "fin": 14.54,
+     "p": 0.998
+    },
+    {
+     "w": "dejado",
+     "ini": 14.54,
+     "fin": 14.96,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 14.96,
+     "fin": 15.14,
+     "p": 0.963
+    },
+    {
+     "w": "más.",
+     "ini": 15.14,
+     "fin": 15.36,
+     "p": 0.973
+    }
+   ],
+   "frases": [
+    {
+     "id": "V03e",
+     "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas.",
+     "ini": 0.0,
+     "fin": 8.74
+    },
+    {
+     "id": "V03f",
+     "texto": "En los márgenes de este libro casi no hay palabras que puedas leer. Así que hemos dejado una más.",
+     "ini": 9.84,
+     "fin": 15.36
+    }
+   ],
+   "final_db": -76.8,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 15.44,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.48,
+ "media_f0_hz": 99.0
+}
