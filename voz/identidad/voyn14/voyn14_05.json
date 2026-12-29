@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 513500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "n10_3",
+   "texto": "Luego le dimos el Voynich. El mismo método, en ocho idiomas. En latín, nada. En italiano, en francés, en alemán, en hebreo, tampoco. Palabras sueltas que juntas no dicen nada.",
+   "voz": "Luego le dimos el Vóinich. El mismo método, en ocho idiomas. En latín, nada. En italiano, en francés, en alemán, en hebreo, tampoco. Palabras sueltas que juntas no dicen nada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "n10_3a",
+     "texto": "Luego le dimos el Voynich. El mismo método, en ocho idiomas."
+    },
+    {
+     "id": "n10_3b",
+     "texto": "En latín, nada. En italiano, en francés, en alemán, en hebreo, tampoco. Palabras sueltas que juntas no dicen nada."
+    }
+   ]
+  }
+ ]
+}
