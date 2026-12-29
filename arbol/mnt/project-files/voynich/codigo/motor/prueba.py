@@ -12,4 +12,4 @@ if __name__=='__main__':
     with Pool(4) as p: R=p.map(uno,L,chunksize=1)
     c=min(n,4) if n>1 else 3
     while len(R)%c: R.append(R[0]*0)
-    m=np.vstack([np.hstack(R[k:k+c]) for k in range(0,len(R),c)]); s=min(1,2000/m.shape[1]); cv2.imwrite('/tmp/w/pr.jpg',cv2.resize(m,None,fx=s,fy=s,interpolation=3),[1,88])
+    m=np.vstack([np.hstack(R[k:k+c]) for k in range(0,len(R),c)]); s=min(1,2000/m.shape[1]); cv2.imwrite(__import__('os').environ.get('SAL','/tmp/w/pr.jpg'),cv2.resize(m,None,fx=s,fy=s,interpolation=3),[1,88])

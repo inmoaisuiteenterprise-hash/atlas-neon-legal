@@ -8,7 +8,7 @@ sm=lambda a,b,x:(lambda k:k*k*(3-2*k))(np.clip((x-a)/(b-a),0,1)); mz=lambda a,b,
 def ease(k): k=min(1,max(0,k)); return k*k*k*(k*(6*k-15)+10)
 def suave(k,e=.2): k=min(1,max(0,k)); return (1-e)*k+e*(k*k*(3-2*k))
 def ruta(K,k): # claves (k, valores...) con spline monótona suave
-    K=np.array(K,float); x=K[:,0]; o=[]
+    n=max(map(len,K)); K=np.array([tuple(r)+(0.,)*(n-len(r)) for r in K],float); x=K[:,0]; o=[]
     for c in range(1,K.shape[1]):
         y=K[:,c]
         if len(x)==2: o.append(y[0]+(y[1]-y[0])*(k-x[0])/(x[1]-x[0])); continue

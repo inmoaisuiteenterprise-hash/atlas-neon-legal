@@ -12,10 +12,10 @@ def _(t,D):
 def _(t,D):
     a=tw('M01a','una palabra'); b=tw('M01a','veintisiete'); e=tw('M01a','Espera'); T=[a,b,b+.45,b+.8,b+1.1]; k=S(a-.4,b+.4,t); c=S(e-.15,e+.35,t)
     def mu(o): # las letras tiemblan mientras la máquina busca; se paran al encontrarla
-        q=(1-S(a-.2,b+.4,t))*S(.2,1.4,t); n=ruido(1024,5,4); X=np.mod(o.x*900+t*60,1024).astype(int); Y_=np.mod(o.y*900-t*45,1024).astype(int); return (n[Y_,X]-.5)*.030*q,(n[X,Y_]-.5)*.024*q
+        q=(1-S(a-.2,b+.4,t))*S(.2,1.4,t); n=ruido(1024,5,4); X=np.floor(o.x*900+t*60).astype(int)&1023; Y_=np.floor(o.y*900-t*45).astype(int)&1023; return (n[Y_,X]-.5)*.030*q,(n[X,Y_]-.5)*.024*q
     f=[S(z,z+.35,t)*(1 if i==0 else 1-.85*S(e-.5,e+.3,t)) for i,z in enumerate(T)]
     x0,y0,x1,y1=ESP[0]; h=(x1-x0)/ancho('espera',1.)
-    def gl(o): return sum(brilla(o,cj(o,q)*(1-c if i==0 else 1),ROJO,.30*z) for i,(q,z) in enumerate(zip(ESP,f)))+(lambda A:A[...,None]*np.array(ROJO,f32)*.8+up3(B(cv2.resize(A,(W//4,H//4),interpolation=3),7))[...,None]*np.array(ROJO,f32)*.8)(frase(o,'espera',x0-.002,y0-.60*h+.012,h*1.06,fr=np.clip((t-e+.15)/.75,0,1)))
+    def gl(o): return sum(brilla(o,cj(o,q)*(1-c if i==0 else 1),ROJO,.30*z) for i,(q,z) in enumerate(zip(ESP,f)))+(lambda A:A[...,None]*np.array(ROJO,f32)*.8+up3(B(cv2.resize(A,(W//4,H//4),interpolation=3),7))[...,None]*np.array(ROJO,f32)*.8)(frase(o,'espera',x0-.002,y0+.0142-1.72*h,h*1.04,fr=np.clip((t-e+.15)/.75,0,1)))
     return pagina('134',t,D,[(0,.60,.62,1.02,-.30,.12),(b/D*.92,.74,.36,.62,-.34,.02),(min(.94,(e+.1)/D),.905,.395,.24,-.30,-.05),(1,.905,.395,.215,-.28,-.06)],[(0,.45,.55,.40),(.5,.72,.36,.32),(1,.93,.40,.17)],1.15,mueve=mu,queda=lambda o:1-c*cj(o,ESP[0]),tinte=lambda o:[(cj(o,q)*z,RO) for q,z in zip(ESP,f)],glow=gl,som=lambda o:focos(o,[((q[0]+q[2])/2,(q[1]+q[3])/2,.075,z*.95) for q,z in zip(ESP,f)],.80*k),ap=.7)
 @plano('M01b')
 def _(t,D):
@@ -40,8 +40,8 @@ def carta_pinta(nom,T,t,v=.5,rojo=None,fr=0.): # T[i]=segundo en que se borra la
 @plano('V01d')
 def _(t,D):
     k=S(.35,1.7,t); q=S(.25,1.3,t)
-    def cp(o): a=frase(o,'Jacobus de Tepenec',.325,1.045,.058,'meddon'); n=lee_ruido(o.x,o.y,700.); return [(a*np.clip(1.3-n*.8,.2,1)*(.04+.90*k),(.10,.02,.22))]
-    return pagina(Y(2),t,D,[(0,.50,1.00,.62,-.40,.14,.03),(1,.50,1.075,.46,-.34,-.03,0)],[(0,.36,1.06,.22,1.),(1,.52,1.09,.20,1.)],1.0-.25*q,col=tuple(mz(x,y,q) for x,y in zip((1.,.62,.31),(.30,.13,1.05))),amb=(.006,.004,.020),capas=cp,ap=.6)
+    def cp(o): a=frase(o,'Jacobus de Tepenec',.245,1.045,.043,'meddon'); n=lee_ruido(o.x,o.y,700.); return [(a*np.clip(1.3-n*.8,.2,1)*(.04+.90*k),(.10,.02,.22))]
+    return pagina(Y(2),t,D,[(0,.50,1.00,.72,-.38,.10,.03),(1,.50,1.08,.60,-.33,-.03,0)],[(0,.36,1.06,.22,1.),(1,.52,1.09,.20,1.)],1.0-.25*q,col=tuple(mz(x,y,q) for x,y in zip((1.,.62,.31),(.30,.13,1.05))),amb=(.006,.004,.020),capas=cp,ap=.6)
 @plano('V01e')
 def _(t,D):
     b=tw('V01e','Como si')

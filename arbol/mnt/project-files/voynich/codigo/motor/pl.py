@@ -85,7 +85,7 @@ def escrito(n,T,t,v=.42): # queda(o): cada palabra i aparece escribiéndose desd
             r[m]=g
         return r
     return f
-def lee_ruido(x,y,e=2600.,sem=7): n=ruido(1024,30,sem); return n[(np.mod(y*e,1024)).astype(int),(np.mod(x*e,1024)).astype(int)]
+def lee_ruido(x,y,e=2600.,sem=7): n=ruido(1024,30,sem); return n[np.floor(y*e).astype(int)&1023,np.floor(x*e).astype(int)&1023]
 def frase(o,txt,x,y,h,fuente='homemade-apple',lim=None,fr=None): # alfa de un texto escrito sobre la hoja; h=alto en anchos de página; fr=0..1 lo escrito
     T,w=_tx(txt,fuente); e=h/200.; X=(o.x-x)/e; Y_=(o.y-y)/e; a=cv2.remap(T,X.astype(f32),Y_.astype(f32),1,borderMode=cv2.BORDER_CONSTANT).astype(f32)/255
     if fr is not None: a=a*np.clip((fr*(w+60)-X)/26,0,1)
@@ -131,7 +131,7 @@ def doc_uv(n,U,V,q=None): # alfa de un papel escrito visto en una escena; q: má
     if q is not None: d=cv2.remap(tex(n+'_d.png'),x,y,0); r=r*q(d,U,V)
     return r
 def grietas(x,y,esc,sem=1,gr=.05): # red de grietas (Voronoi con bordes): 1 en la grieta
-    X=x*esc+.35*(ruido(1024,8,3)[np.mod(y*esc*40,1024).astype(int),np.mod(x*esc*40,1024).astype(int)]-.5); Y_=y*esc; ix=np.floor(X).astype(np.int64); iy=np.floor(Y_).astype(np.int64); a=np.full(X.shape,9.,f32); b=a.copy()
+    X=x*esc+.35*(ruido(1024,8,3)[np.floor(y*esc*40).astype(int)&1023,np.floor(x*esc*40).astype(int)&1023]-.5); Y_=y*esc; ix=np.floor(X).astype(np.int64); iy=np.floor(Y_).astype(np.int64); a=np.full(X.shape,9.,f32); b=a.copy()
     for i in (-1,0,1):
         for j in (-1,0,1):
             cx,cy=ix+i,iy+j; h=(cx*374761393+cy*668265263+sem*69069)&0x7fffffff; h=((h^(h>>13))*1274126177)&0x7fffffff; px=cx+((h&1023)/1023.); py=cy+(((h>>10)&1023)/1023.); d=np.hypot(X-px,Y_-py).astype(f32); m=d<a; b=np.where(m,a,np.minimum(b,d)); a=np.where(m,d,a)
@@ -142,3 +142,12 @@ def focos(o,L,osc=.86): # sombra general con claros: L=[(x,y,r,fuerza)]
     for X,Y0,r,f in L:
         if f>.003: q=q+(1-sm(.25,1.25,np.hypot((x-X)/r,(y-Y0)/(r*.72))))*f
     return up(1-np.clip(q,0,1))*osc
+R194=[.04,.065,.09,.115,.142,.166,.191,.219,.248,.273,.296,.322,.344,.368,.39,.419,.437,.459,.48,.503,.529,.553,.575,.602,.622,.646,.674,.698,.723,.753,.777,.81,.836,.86,.882,.912,.938,.963,.991,1.015,1.038,1.062,1.09,1.119]
+def fila(o,R=R194,dy=0.): m=(np.array(R[:-1])+np.array(R[1:]))/2+dy; return np.searchsorted(m,o.y) # nº de renglón
+def escribe(o,n,x0,x1,R=R194,b=.012,dy=0.): # n renglones escritos (con decimales): la tinta aparece de izquierda a derecha
+    f=fila(o,R,dy); k=(n-f)*(x1-x0+b*2)+x0-b; return np.clip((k-o.x)/b,0,1)
+def punta(n,x0,x1,R=R194): i=min(int(n),len(R)-1); return x0+(n-int(n))*(x1-x0),R[i]
+def baja(o,y,b=.12): return sm(y-b,y+b,o.y) # sombra que cubre por debajo de y
+
+def busto(o,x,y,s,b=.035,op=.95): # silueta sobria de alguien que mira: cabeza, cuello y hombros fundidos
+    X=(o.x[::4,::4]-x)/s; Y_=(o.y[::4,::4]-y)/s; sm_=lambda a,c,k:np.minimum(a,c)-np.maximum(k-np.abs(a-c),0)**2/(4*k); d=(np.hypot(X/.80,Y_)-.30); d=sm_(d,np.hypot(X/.66,(Y_-.16))-.25,.12); d=sm_(d,_cap(X,Y_,(0,.3),(0,.56),.150,.18),.10); d=sm_(d,np.maximum(np.hypot(X/1.40,Y_-1.06)-.56,-(Y_-.36)),.20); d=np.where(Y_>1.05,np.minimum(d,np.abs(X)-.784),d); return up((1-sm(-b,b,d)).astype(f32))*op
