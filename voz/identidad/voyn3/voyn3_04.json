@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 133000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w08_5",
+   "texto": "En el verano de 2026, Davis y el informático Colin Layfield publicaron su propuesta. Quizá nunca fue un libro como los demás, sino un montón de pliegos sueltos. Y alguien los cosió en un orden que no era el suyo.",
+   "voz": "En el verano de dos mil veintiséis, Déivis y el informático Cólin Léifild publicaron su propuesta. Quizá nunca fue un libro como los demás, sino un montón de pliegos sueltos. Y alguien los cosió en un orden que no era el suyo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08h",
+     "texto": "En el verano de 2026, Davis y el informático Colin Layfield publicaron su propuesta. Quizá nunca fue un libro como los demás, sino un montón de pliegos sueltos. Y alguien los cosió en un orden que no era el suyo."
+    }
+   ]
+  }
+ ]
+}

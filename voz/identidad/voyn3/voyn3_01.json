@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 131500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w08_2",
+   "texto": "Estudia manuscritos medievales. Comparó cómo cierra el trazo cada escriba, y distinguió cinco. Es su lectura, y ella misma la presentó como un primer resultado. Pero se turnaban de una manera absurda. Una hoja de uno, la siguiente de otro, y vuelta al primero.",
+   "voz": "Estudia manuscritos medievales. Comparó cómo cierra el trazo cada escriba, y distinguió cinco. Es su lectura, y ella misma la presentó como un primer resultado. Pero se turnaban de una manera absurda. Una hoja de uno, la siguiente de otro, y vuelta al primero.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08b",
+     "texto": "Estudia manuscritos medievales. Comparó cómo cierra el trazo cada escriba, y distinguió cinco. Es su lectura, y ella misma la presentó como un primer resultado."
+    },
+    {
+     "id": "V08c",
+     "texto": "Pero se turnaban de una manera absurda. Una hoja de uno, la siguiente de otro, y vuelta al primero."
+    }
+   ]
+  }
+ ]
+}

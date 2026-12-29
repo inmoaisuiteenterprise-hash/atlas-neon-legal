@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 132000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w08_3",
+   "texto": "Hasta que lo miró de otra manera. Como si estuviera descosido. Cada pliego, una piel doblada en dos, era casi siempre de una sola mano. Cincuenta de cincuenta y dos.",
+   "voz": "Hasta que lo miró de otra manera. Como si estuviera descosido. Cada pliego, una piel doblada en dos, era casi siempre de una sola mano. Cincuenta de cincuenta y dos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08d",
+     "texto": "Hasta que lo miró de otra manera. Como si estuviera descosido."
+    },
+    {
+     "id": "V08e",
+     "texto": "Cada pliego, una piel doblada en dos, era casi siempre de una sola mano. Cincuenta de cincuenta y dos."
+    }
+   ]
+  }
+ ]
+}
