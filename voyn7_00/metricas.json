@@ -1,0 +1,333 @@
+{
+ "guion": "voyn7_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "q03_2",
+   "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado. Imagina una carta que dijera: la puerta, la puerta, la huerta, la puerta.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.771,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.85,
+     "dur_s": 14.16,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.686,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces más, y al lado, otra casi igual,  con un solo trazo cambiado.  Imagina una carta que dijera, la puerta, la puerta, la huerta, la huerta."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.24,
+     "dur_s": 14.32,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces más, y al lado, otra casi igual, con  un solo trazo cambiado.  Imagina una carta que dijera, la puerta, la puerta, la huerta, la puerta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.944,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.36,
+     "dur_s": 13.2,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.784,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual,  con un solo trazo cambiado. Imagina una carta que dijera. La puerta a la puerta, la huerta  a la puerta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.771,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.64,
+     "dur_s": 14.8,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.654,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas. A veces más, y al lado otra casi igual, con  un solo trazo cambiado. Imagina una carta que dijera, la puerta, la puerta, la huerta,  la huerta."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.26,
+     "dur_s": 15.28,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces, más, y al lado, otra casi igual,  con un solo trazo cambiado. Imagina una carta que dijera, la puerta, la puerta, la huerta,  la puerta."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 106,
+     "expr_st": 2.75,
+     "dur_s": 15.6,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces más, y al lado otra casi igual, con  un solo trazo cambiado.  Imagina una carta que dijera, la puerta, la puerta, la huerta, la puerta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hay",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.906
+    },
+    {
+     "w": "palabras",
+     "ini": 0.78,
+     "fin": 1.08,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 1.08,
+     "fin": 1.36,
+     "p": 0.999
+    },
+    {
+     "w": "aparecen",
+     "ini": 1.36,
+     "fin": 1.82,
+     "p": 0.996
+    },
+    {
+     "w": "dos",
+     "ini": 1.82,
+     "fin": 2.06,
+     "p": 0.956
+    },
+    {
+     "w": "veces",
+     "ini": 2.06,
+     "fin": 2.38,
+     "p": 0.999
+    },
+    {
+     "w": "seguidas,",
+     "ini": 2.38,
+     "fin": 2.94,
+     "p": 0.984
+    },
+    {
+     "w": "a",
+     "ini": 3.28,
+     "fin": 3.34,
+     "p": 0.99
+    },
+    {
+     "w": "veces",
+     "ini": 3.34,
+     "fin": 3.56,
+     "p": 1.0
+    },
+    {
+     "w": "más,",
+     "ini": 3.56,
+     "fin": 4.08,
+     "p": 0.711
+    },
+    {
+     "w": "y",
+     "ini": 4.66,
+     "fin": 4.88,
+     "p": 0.993
+    },
+    {
+     "w": "al",
+     "ini": 4.88,
+     "fin": 5.02,
+     "p": 0.978
+    },
+    {
+     "w": "lado,",
+     "ini": 5.02,
+     "fin": 5.26,
+     "p": 0.998
+    },
+    {
+     "w": "otra",
+     "ini": 5.62,
+     "fin": 5.84,
+     "p": 0.994
+    },
+    {
+     "w": "casi",
+     "ini": 5.84,
+     "fin": 6.14,
+     "p": 0.998
+    },
+    {
+     "w": "igual,",
+     "ini": 6.14,
+     "fin": 6.46,
+     "p": 0.999
+    },
+    {
+     "w": "con",
+     "ini": 7.06,
+     "fin": 7.22,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 7.22,
+     "fin": 7.34,
+     "p": 0.996
+    },
+    {
+     "w": "solo",
+     "ini": 7.34,
+     "fin": 7.54,
+     "p": 0.96
+    },
+    {
+     "w": "trazo",
+     "ini": 7.54,
+     "fin": 7.9,
+     "p": 0.967
+    },
+    {
+     "w": "cambiado.",
+     "ini": 7.9,
+     "fin": 8.4,
+     "p": 0.999
+    },
+    {
+     "w": "Imagina",
+     "ini": 9.16,
+     "fin": 9.72,
+     "p": 0.978
+    },
+    {
+     "w": "una",
+     "ini": 9.72,
+     "fin": 9.88,
+     "p": 0.996
+    },
+    {
+     "w": "carta",
+     "ini": 9.88,
+     "fin": 10.2,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 10.2,
+     "fin": 10.38,
+     "p": 0.997
+    },
+    {
+     "w": "dijera,",
+     "ini": 10.38,
+     "fin": 10.74,
+     "p": 0.993
+    },
+    {
+     "w": "la",
+     "ini": 11.14,
+     "fin": 11.24,
+     "p": 0.49
+    },
+    {
+     "w": "puerta,",
+     "ini": 11.24,
+     "fin": 11.56,
+     "p": 0.979
+    },
+    {
+     "w": "la",
+     "ini": 12.02,
+     "fin": 12.1,
+     "p": 0.998
+    },
+    {
+     "w": "puerta,",
+     "ini": 12.1,
+     "fin": 12.42,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 12.92,
+     "fin": 12.98,
+     "p": 0.998
+    },
+    {
+     "w": "huerta,",
+     "ini": 12.98,
+     "fin": 13.26,
+     "p": 0.94
+    },
+    {
+     "w": "la",
+     "ini": 13.6,
+     "fin": 13.7,
+     "p": 0.997
+    },
+    {
+     "w": "puerta.",
+     "ini": 13.7,
+     "fin": 13.96,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V03c",
+     "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado.",
+     "ini": 0.0,
+     "fin": 8.4
+    },
+    {
+     "id": "V03d",
+     "texto": "Imagina una carta que dijera: la puerta, la puerta, la huerta, la puerta.",
+     "ini": 9.16,
+     "fin": 13.96
+    }
+   ],
+   "final_db": -73.8,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.7,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 14.49,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.24,
+ "media_f0_hz": 98.0
+}

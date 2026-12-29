@@ -1,0 +1,351 @@
+{
+ "guion": "voyn7_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "q10_2",
+   "texto": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró. La segunda: es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.946,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 102,
+     "expr_st": 2.99,
+     "dur_s": 15.28,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.885,
+     "transcripcion": "Si es así, alguien quiso esconder algo. Y lo escondió también que lo borró.  La segunda, es una lengua inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.21,
+     "dur_s": 14.08,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "Si es así, alguien quiso esconder algo, y lo escondió tan bien que lo borró.  La segunda, es una lengua, inventada o nunca escrita antes.  Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.78,
+     "dur_s": 15.28,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "Si es así, alguien quiso esconder algo, y lo escondió tan bien que lo borró.  La segunda, es una lengua inventada o nunca escrita antes.  Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 104,
+     "expr_st": 3.14,
+     "dur_s": 14.88,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Si es así, alguien quiso esconder algo. Y lo escondió también que lo borró.  La segunda es una lengua inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien y esas personas ya no existen."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.946,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.59,
+     "dur_s": 15.92,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.823,
+     "transcripcion": "Si es así, alguien quiso esconder algo, y lo escondió también que lo borró.  La segunda, es una lengua, inventada o nunca escrita antes.  Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 2.92,
+     "dur_s": 14.96,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "Si es así, alguien quiso esconder algo y lo escondió también que lo borró.  La segunda es una lengua inventada o nunca escrita antes.  Cada palabra tuvo sentido para alguien y esas personas ya no existen."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.18,
+     "p": 0.848
+    },
+    {
+     "w": "es",
+     "ini": 0.18,
+     "fin": 0.34,
+     "p": 0.997
+    },
+    {
+     "w": "así,",
+     "ini": 0.34,
+     "fin": 0.6,
+     "p": 0.992
+    },
+    {
+     "w": "alguien",
+     "ini": 0.88,
+     "fin": 1.08,
+     "p": 0.998
+    },
+    {
+     "w": "quiso",
+     "ini": 1.08,
+     "fin": 1.44,
+     "p": 0.997
+    },
+    {
+     "w": "esconder",
+     "ini": 1.44,
+     "fin": 1.8,
+     "p": 0.993
+    },
+    {
+     "w": "algo,",
+     "ini": 1.8,
+     "fin": 2.1,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 3.02,
+     "fin": 3.1,
+     "p": 0.96
+    },
+    {
+     "w": "lo",
+     "ini": 3.1,
+     "fin": 3.22,
+     "p": 0.993
+    },
+    {
+     "w": "escondió",
+     "ini": 3.22,
+     "fin": 3.6,
+     "p": 0.99
+    },
+    {
+     "w": "tan",
+     "ini": 3.6,
+     "fin": 3.76,
+     "p": 0.691
+    },
+    {
+     "w": "bien",
+     "ini": 3.76,
+     "fin": 3.98,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 3.98,
+     "fin": 4.18,
+     "p": 0.982
+    },
+    {
+     "w": "lo",
+     "ini": 4.18,
+     "fin": 4.3,
+     "p": 0.989
+    },
+    {
+     "w": "borró.",
+     "ini": 4.3,
+     "fin": 4.6,
+     "p": 0.98
+    },
+    {
+     "w": "La",
+     "ini": 5.2,
+     "fin": 5.32,
+     "p": 0.956
+    },
+    {
+     "w": "segunda,",
+     "ini": 5.32,
+     "fin": 5.66,
+     "p": 0.984
+    },
+    {
+     "w": "es",
+     "ini": 6.44,
+     "fin": 6.56,
+     "p": 0.968
+    },
+    {
+     "w": "una",
+     "ini": 6.56,
+     "fin": 6.74,
+     "p": 0.998
+    },
+    {
+     "w": "lengua,",
+     "ini": 6.74,
+     "fin": 7.14,
+     "p": 0.999
+    },
+    {
+     "w": "inventada",
+     "ini": 7.54,
+     "fin": 8.2,
+     "p": 0.996
+    },
+    {
+     "w": "o",
+     "ini": 8.2,
+     "fin": 8.4,
+     "p": 0.961
+    },
+    {
+     "w": "nunca",
+     "ini": 8.4,
+     "fin": 8.62,
+     "p": 0.997
+    },
+    {
+     "w": "escrita",
+     "ini": 8.62,
+     "fin": 9.08,
+     "p": 0.99
+    },
+    {
+     "w": "antes.",
+     "ini": 9.08,
+     "fin": 9.36,
+     "p": 0.998
+    },
+    {
+     "w": "Cada",
+     "ini": 10.28,
+     "fin": 10.44,
+     "p": 0.987
+    },
+    {
+     "w": "palabra",
+     "ini": 10.44,
+     "fin": 10.9,
+     "p": 0.998
+    },
+    {
+     "w": "tuvo",
+     "ini": 10.9,
+     "fin": 11.14,
+     "p": 0.997
+    },
+    {
+     "w": "sentido",
+     "ini": 11.14,
+     "fin": 11.48,
+     "p": 0.998
+    },
+    {
+     "w": "para",
+     "ini": 11.48,
+     "fin": 11.8,
+     "p": 0.996
+    },
+    {
+     "w": "alguien,",
+     "ini": 11.8,
+     "fin": 12.08,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 12.48,
+     "fin": 12.56,
+     "p": 0.996
+    },
+    {
+     "w": "esas",
+     "ini": 12.56,
+     "fin": 12.74,
+     "p": 0.992
+    },
+    {
+     "w": "personas",
+     "ini": 12.74,
+     "fin": 13.2,
+     "p": 0.999
+    },
+    {
+     "w": "ya",
+     "ini": 13.2,
+     "fin": 13.4,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 13.4,
+     "fin": 13.52,
+     "p": 0.999
+    },
+    {
+     "w": "existen.",
+     "ini": 13.52,
+     "fin": 14.0,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V10c",
+     "texto": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró.",
+     "ini": 0.0,
+     "fin": 4.6
+    },
+    {
+     "id": "V10d",
+     "texto": "La segunda: es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen.",
+     "ini": 5.2,
+     "fin": 14.0
+    }
+   ],
+   "final_db": -38.6,
+   "pico_db": -11.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 14.79,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.21,
+ "media_f0_hz": 101.0
+}

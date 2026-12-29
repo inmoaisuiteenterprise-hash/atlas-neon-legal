@@ -1,0 +1,375 @@
+{
+ "guion": "voyn7_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "q05_1",
+   "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta. En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.86,
+     "dur_s": 16.0,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "Marcia era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta,  en agosto de 1665, se lo envía entero a Kirchner. Le dice que esfingias como esta no obedecen a  nadie más que a él."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.86,
+     "dur_s": 15.84,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él la pregunta.  En agosto de 1665 se lo envía entero a Kirchner. Le dice que esfinges como ésta no obedecen a  nadie más que a él."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.84,
+     "dur_s": 16.88,
+     "vocales_s": 4.15,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta.  En agosto de 1665 se lo envía entero a Kirchner. Le dice que esfinges como ésta no obedecen  a nadie más que a él."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.905,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 2.93,
+     "dur_s": 16.88,
+     "vocales_s": 4.15,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "Marciera Médico, uno de los más respetados de Praga, hereda el libro. Y con él, la pregunta.  En agosto de 1665, se lo envía entero a Kirchner. Le dice que esfinges como ésta no obedecen a nadie más que a él."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.905,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.2,
+     "dur_s": 17.44,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Marcira Médico, uno de los más respetados de Praga, hereda el libro. Y con él, la pregunta.  En agosto de 1665, se lo envía entero a Kirchner. Le dice que esfinges como ésta no obedecen a nadie más que a él."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 2.81,
+     "dur_s": 16.4,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "Marci era médico, uno de los más respetados de Praga. Hereda el libro, y con él, la pregunta.  En agosto de 1665 se lo envía entero a Kirchner. Le dice que esfinges como ésta no obedecen a nadie más que a él."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Marcira",
+     "ini": 0.78,
+     "fin": 1.3,
+     "p": 0.376
+    },
+    {
+     "w": "Médico,",
+     "ini": 1.3,
+     "fin": 1.76,
+     "p": 0.909
+    },
+    {
+     "w": "uno",
+     "ini": 2.34,
+     "fin": 2.62,
+     "p": 0.986
+    },
+    {
+     "w": "de",
+     "ini": 2.62,
+     "fin": 2.76,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 2.76,
+     "fin": 2.88,
+     "p": 0.998
+    },
+    {
+     "w": "más",
+     "ini": 2.88,
+     "fin": 3.1,
+     "p": 0.988
+    },
+    {
+     "w": "respetados",
+     "ini": 3.1,
+     "fin": 3.74,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 3.74,
+     "fin": 3.88,
+     "p": 0.996
+    },
+    {
+     "w": "Praga,",
+     "ini": 3.88,
+     "fin": 4.22,
+     "p": 0.945
+    },
+    {
+     "w": "hereda",
+     "ini": 4.9,
+     "fin": 5.26,
+     "p": 0.909
+    },
+    {
+     "w": "el",
+     "ini": 5.26,
+     "fin": 5.4,
+     "p": 0.992
+    },
+    {
+     "w": "libro.",
+     "ini": 5.4,
+     "fin": 5.58,
+     "p": 0.993
+    },
+    {
+     "w": "Y",
+     "ini": 6.58,
+     "fin": 6.7,
+     "p": 0.978
+    },
+    {
+     "w": "con",
+     "ini": 6.7,
+     "fin": 6.86,
+     "p": 0.953
+    },
+    {
+     "w": "él,",
+     "ini": 6.86,
+     "fin": 7.04,
+     "p": 0.989
+    },
+    {
+     "w": "la",
+     "ini": 7.36,
+     "fin": 7.52,
+     "p": 0.979
+    },
+    {
+     "w": "pregunta.",
+     "ini": 7.52,
+     "fin": 7.82,
+     "p": 0.999
+    },
+    {
+     "w": "En",
+     "ini": 8.92,
+     "fin": 9.02,
+     "p": 0.925
+    },
+    {
+     "w": "agosto",
+     "ini": 9.02,
+     "fin": 9.4,
+     "p": 0.975
+    },
+    {
+     "w": "de",
+     "ini": 9.4,
+     "fin": 9.54,
+     "p": 0.998
+    },
+    {
+     "w": "1665,",
+     "ini": 9.54,
+     "fin": 10.98,
+     "p": 0.993
+    },
+    {
+     "w": "se",
+     "ini": 11.4,
+     "fin": 11.62,
+     "p": 0.994
+    },
+    {
+     "w": "lo",
+     "ini": 11.62,
+     "fin": 11.74,
+     "p": 0.991
+    },
+    {
+     "w": "envía",
+     "ini": 11.74,
+     "fin": 12.02,
+     "p": 0.977
+    },
+    {
+     "w": "entero",
+     "ini": 12.02,
+     "fin": 12.36,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 12.36,
+     "fin": 12.48,
+     "p": 0.997
+    },
+    {
+     "w": "Kirchner.",
+     "ini": 12.48,
+     "fin": 12.92,
+     "p": 0.863
+    },
+    {
+     "w": "Le",
+     "ini": 13.8,
+     "fin": 14.04,
+     "p": 0.984
+    },
+    {
+     "w": "dice",
+     "ini": 14.04,
+     "fin": 14.26,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 14.26,
+     "fin": 14.42,
+     "p": 0.998
+    },
+    {
+     "w": "esfinges",
+     "ini": 14.42,
+     "fin": 14.84,
+     "p": 0.778
+    },
+    {
+     "w": "como",
+     "ini": 14.84,
+     "fin": 15.1,
+     "p": 0.956
+    },
+    {
+     "w": "ésta",
+     "ini": 15.1,
+     "fin": 15.44,
+     "p": 0.794
+    },
+    {
+     "w": "no",
+     "ini": 15.44,
+     "fin": 15.96,
+     "p": 0.525
+    },
+    {
+     "w": "obedecen",
+     "ini": 15.96,
+     "fin": 16.38,
+     "p": 0.839
+    },
+    {
+     "w": "a",
+     "ini": 16.38,
+     "fin": 16.48,
+     "p": 0.998
+    },
+    {
+     "w": "nadie",
+     "ini": 16.48,
+     "fin": 16.7,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 16.7,
+     "fin": 16.96,
+     "p": 0.985
+    },
+    {
+     "w": "que",
+     "ini": 16.96,
+     "fin": 17.14,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 17.14,
+     "fin": 17.22,
+     "p": 0.993
+    },
+    {
+     "w": "él.",
+     "ini": 17.22,
+     "fin": 17.38,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05a",
+     "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta.",
+     "ini": 1.3,
+     "fin": 7.82
+    },
+    {
+     "id": "V05b",
+     "texto": "En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+     "ini": 8.92,
+     "fin": 17.38
+    }
+   ],
+   "final_db": -30.5,
+   "pico_db": -10.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.7,
+  "ganancia_global_db": -1.5,
+  "duracion_s": 17.65,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.905,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.2,
+ "media_f0_hz": 99.0
+}

@@ -1,0 +1,351 @@
+{
+ "guion": "voyn7_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "q05_4",
+   "texto": "Marci había enviado su esfinge a un hombre que no sabía leer ninguna. Pero en 2024 se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.84,
+     "dur_s": 12.56,
+     "vocales_s": 5.33,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "Marcia había enviado su esfinge a un hombre que no sabía leer ninguna, pero en 2024 se  publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen  apareció algo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 3.26,
+     "dur_s": 13.6,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "Marcia había enviado su esfinge a un hombre que no sabía leer ninguna, pero en 2024 se  publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve, en el margen apareció algo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 93,
+     "expr_st": 2.72,
+     "dur_s": 12.8,
+     "vocales_s": 5.23,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Marcia había enviado su esfinge a un hombre que no sabía leer ninguna, pero en 2024 se  publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen  apareció algo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 13.44,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.881,
+     "transcripcion": "Marcia había enviado su esfinge a un hombre que no sabía leer ninguna, pero en 2024 se  publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen  apareció algo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 3.06,
+     "dur_s": 13.92,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Marcia había enviado su esfinge a un hombre que no sabía leer ninguna, pero en 2024 se  publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen  apareció algo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 2.87,
+     "dur_s": 13.28,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Mars se había enviado su esfinge a un hombre que no sabía leer ninguna, pero en 2024 se  publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen  apareció algo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Marcia",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.39
+    },
+    {
+     "w": "había",
+     "ini": 0.94,
+     "fin": 1.14,
+     "p": 0.967
+    },
+    {
+     "w": "enviado",
+     "ini": 1.14,
+     "fin": 1.54,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 1.54,
+     "fin": 1.7,
+     "p": 0.99
+    },
+    {
+     "w": "esfinge",
+     "ini": 1.7,
+     "fin": 2.08,
+     "p": 0.815
+    },
+    {
+     "w": "a",
+     "ini": 2.08,
+     "fin": 2.24,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 2.24,
+     "fin": 2.38,
+     "p": 0.998
+    },
+    {
+     "w": "hombre",
+     "ini": 2.38,
+     "fin": 2.58,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 2.58,
+     "fin": 2.76,
+     "p": 0.994
+    },
+    {
+     "w": "no",
+     "ini": 2.76,
+     "fin": 2.92,
+     "p": 0.998
+    },
+    {
+     "w": "sabía",
+     "ini": 2.92,
+     "fin": 3.26,
+     "p": 0.977
+    },
+    {
+     "w": "leer",
+     "ini": 3.26,
+     "fin": 3.48,
+     "p": 0.985
+    },
+    {
+     "w": "ninguna,",
+     "ini": 3.48,
+     "fin": 3.92,
+     "p": 0.995
+    },
+    {
+     "w": "pero",
+     "ini": 4.78,
+     "fin": 5.04,
+     "p": 0.982
+    },
+    {
+     "w": "en",
+     "ini": 5.04,
+     "fin": 5.18,
+     "p": 0.974
+    },
+    {
+     "w": "2024",
+     "ini": 5.18,
+     "fin": 5.98,
+     "p": 0.962
+    },
+    {
+     "w": "se",
+     "ini": 5.98,
+     "fin": 6.8,
+     "p": 0.779
+    },
+    {
+     "w": "publicaron",
+     "ini": 6.8,
+     "fin": 7.36,
+     "p": 0.999
+    },
+    {
+     "w": "unas",
+     "ini": 7.36,
+     "fin": 7.6,
+     "p": 0.991
+    },
+    {
+     "w": "imágenes",
+     "ini": 7.6,
+     "fin": 8.04,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 8.04,
+     "fin": 8.22,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 8.22,
+     "fin": 8.32,
+     "p": 0.996
+    },
+    {
+     "w": "primera",
+     "ini": 8.32,
+     "fin": 8.58,
+     "p": 0.994
+    },
+    {
+     "w": "página,",
+     "ini": 8.58,
+     "fin": 9.06,
+     "p": 0.995
+    },
+    {
+     "w": "tomadas",
+     "ini": 9.68,
+     "fin": 10.06,
+     "p": 0.994
+    },
+    {
+     "w": "con",
+     "ini": 10.06,
+     "fin": 10.26,
+     "p": 0.997
+    },
+    {
+     "w": "luces",
+     "ini": 10.26,
+     "fin": 10.62,
+     "p": 0.956
+    },
+    {
+     "w": "que",
+     "ini": 10.62,
+     "fin": 10.82,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 10.82,
+     "fin": 10.94,
+     "p": 0.992
+    },
+    {
+     "w": "ojo",
+     "ini": 10.94,
+     "fin": 11.16,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 11.16,
+     "fin": 11.3,
+     "p": 0.999
+    },
+    {
+     "w": "ve,",
+     "ini": 11.3,
+     "fin": 11.44,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 12.12,
+     "fin": 12.24,
+     "p": 0.982
+    },
+    {
+     "w": "el",
+     "ini": 12.24,
+     "fin": 12.34,
+     "p": 0.998
+    },
+    {
+     "w": "margen",
+     "ini": 12.34,
+     "fin": 12.7,
+     "p": 0.977
+    },
+    {
+     "w": "apareció",
+     "ini": 12.7,
+     "fin": 13.16,
+     "p": 0.991
+    },
+    {
+     "w": "algo.",
+     "ini": 13.16,
+     "fin": 13.4,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05h",
+     "texto": "Marci había enviado su esfinge a un hombre que no sabía leer ninguna.",
+     "ini": 0.94,
+     "fin": 3.92
+    },
+    {
+     "id": "V05i",
+     "texto": "Pero en 2024 se publicaron unas imágenes de la primera página, tomadas con luces que el ojo no ve. En el margen apareció algo.",
+     "ini": 4.78,
+     "fin": 13.4
+    }
+   ],
+   "final_db": -39.6,
+   "pico_db": -11.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.2,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 13.95,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.973,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.26,
+ "media_f0_hz": 100.0
+}

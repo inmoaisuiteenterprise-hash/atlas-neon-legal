@@ -1,0 +1,375 @@
+{
+ "guion": "voyn7_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "q07_3",
+   "texto": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra. Si alguien podía con el libro, era él. En 1944 reunió a un grupo de descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 100,
+     "expr_st": 3.3,
+     "dur_s": 16.96,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.984,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la  guerra. Si alguien podía con el libro, era él. En 1944, reunió a un grupo de  descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 102,
+     "expr_st": 3.38,
+     "dur_s": 16.08,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra.  Si alguien podía con el libro, era él.  En 1944, reunió a un grupo de descifradores.  Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 3.25,
+     "dur_s": 16.56,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.976,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra.  Si alguien podía con el libro, era él.  En 1944 reunió a un grupo de descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 95,
+     "expr_st": 2.87,
+     "dur_s": 16.24,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra.  Si alguien podía con el libro, era él.  En 1944, reunió a un grupo de descifradores.  Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 94,
+     "expr_st": 2.59,
+     "dur_s": 15.92,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra.  Si alguien podía con el libro, era él.  En 1944 reunió a un grupo de descifradores.  Le dedicaron sus horas libres.  No tradujeron ni una frase."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 96,
+     "expr_st": 2.55,
+     "dur_s": 16.0,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra.  Si alguien podía con el libro, era él. En 1944 reunió a un grupo de descifradores.  Le dedicaron sus horas libres. No tradujeron ni una frase."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Friedman",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.734
+    },
+    {
+     "w": "dirigió",
+     "ini": 0.82,
+     "fin": 1.22,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 1.22,
+     "fin": 1.3,
+     "p": 0.995
+    },
+    {
+     "w": "equipo",
+     "ini": 1.3,
+     "fin": 1.58,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 1.58,
+     "fin": 1.78,
+     "p": 0.993
+    },
+    {
+     "w": "rompió",
+     "ini": 1.78,
+     "fin": 2.16,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 2.16,
+     "fin": 2.28,
+     "p": 0.995
+    },
+    {
+     "w": "clave",
+     "ini": 2.28,
+     "fin": 2.58,
+     "p": 0.996
+    },
+    {
+     "w": "diplomática",
+     "ini": 2.58,
+     "fin": 3.2,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 3.2,
+     "fin": 3.36,
+     "p": 0.984
+    },
+    {
+     "w": "Japón",
+     "ini": 3.36,
+     "fin": 3.78,
+     "p": 0.995
+    },
+    {
+     "w": "antes",
+     "ini": 3.78,
+     "fin": 4.12,
+     "p": 0.974
+    },
+    {
+     "w": "de",
+     "ini": 4.12,
+     "fin": 4.28,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 4.28,
+     "fin": 4.38,
+     "p": 0.998
+    },
+    {
+     "w": "guerra.",
+     "ini": 4.38,
+     "fin": 4.62,
+     "p": 0.974
+    },
+    {
+     "w": "Si",
+     "ini": 5.28,
+     "fin": 5.48,
+     "p": 0.967
+    },
+    {
+     "w": "alguien",
+     "ini": 5.48,
+     "fin": 5.72,
+     "p": 0.999
+    },
+    {
+     "w": "podía",
+     "ini": 5.72,
+     "fin": 6.06,
+     "p": 0.957
+    },
+    {
+     "w": "con",
+     "ini": 6.06,
+     "fin": 6.3,
+     "p": 0.979
+    },
+    {
+     "w": "el",
+     "ini": 6.3,
+     "fin": 6.44,
+     "p": 0.989
+    },
+    {
+     "w": "libro,",
+     "ini": 6.44,
+     "fin": 6.66,
+     "p": 0.997
+    },
+    {
+     "w": "era",
+     "ini": 7.1,
+     "fin": 7.32,
+     "p": 0.978
+    },
+    {
+     "w": "él.",
+     "ini": 7.32,
+     "fin": 7.56,
+     "p": 0.975
+    },
+    {
+     "w": "En",
+     "ini": 8.18,
+     "fin": 8.34,
+     "p": 0.994
+    },
+    {
+     "w": "1944,",
+     "ini": 8.34,
+     "fin": 9.3,
+     "p": 0.986
+    },
+    {
+     "w": "reunió",
+     "ini": 9.96,
+     "fin": 10.5,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 10.5,
+     "fin": 10.66,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 10.66,
+     "fin": 10.76,
+     "p": 0.999
+    },
+    {
+     "w": "grupo",
+     "ini": 10.76,
+     "fin": 10.96,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 10.96,
+     "fin": 11.18,
+     "p": 0.999
+    },
+    {
+     "w": "descifradores.",
+     "ini": 11.18,
+     "fin": 11.84,
+     "p": 0.869
+    },
+    {
+     "w": "Le",
+     "ini": 12.58,
+     "fin": 12.64,
+     "p": 0.969
+    },
+    {
+     "w": "dedicaron",
+     "ini": 12.64,
+     "fin": 13.16,
+     "p": 0.937
+    },
+    {
+     "w": "sus",
+     "ini": 13.16,
+     "fin": 13.34,
+     "p": 0.997
+    },
+    {
+     "w": "horas",
+     "ini": 13.34,
+     "fin": 13.58,
+     "p": 0.978
+    },
+    {
+     "w": "libres.",
+     "ini": 13.58,
+     "fin": 14.02,
+     "p": 0.991
+    },
+    {
+     "w": "No",
+     "ini": 14.64,
+     "fin": 14.86,
+     "p": 0.98
+    },
+    {
+     "w": "tradujeron",
+     "ini": 14.86,
+     "fin": 15.38,
+     "p": 0.952
+    },
+    {
+     "w": "ni",
+     "ini": 15.38,
+     "fin": 15.52,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 15.52,
+     "fin": 15.66,
+     "p": 0.999
+    },
+    {
+     "w": "frase.",
+     "ini": 15.66,
+     "fin": 15.88,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "V07d",
+     "texto": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra. Si alguien podía con el libro, era él.",
+     "ini": 0.0,
+     "fin": 7.56
+    },
+    {
+     "id": "V07e",
+     "texto": "En 1944 reunió a un grupo de descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase.",
+     "ini": 8.18,
+     "fin": 15.88
+    }
+   ],
+   "final_db": -25.2,
+   "pico_db": -11.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.1,
+  "ganancia_global_db": -0.8,
+  "duracion_s": 16.72,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.981,
+ "media_expr_st": 3.38,
+ "media_f0_hz": 102.0
+}

@@ -1,0 +1,357 @@
+{
+ "guion": "voyn7_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "q04_3",
+   "texto": "En abril de 1639 vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista. Lo que Baresch no sabe es que, unas semanas antes, Kircher ya lo había confesado en otra carta: no había podido.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 3.04,
+     "dur_s": 15.76,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "En abril de 1639, vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista.  Lo que Bares no sabe es que, unas semanas antes, Kirchner ya lo había confesado en otra carta. No había podido."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.63,
+     "dur_s": 16.48,
+     "vocales_s": 4.07,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "En abril de 1639, vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista.  Lo que Bares no sabe es que, unas semanas antes, Kirchner ya lo había confesado en otra carta. No había podido."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 3.51,
+     "dur_s": 15.04,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "En abril de 1639, vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista.  Lo que Bares no sabe es que, unas semanas antes, Kirchner ya lo había confesado en otra carta. No había podido."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.895,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 3.23,
+     "dur_s": 16.08,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "En abril de 1639, vuelve a escribir. Supone que trata de medicina. Pide por favor, una pista.  Lo que Bares no sabe es que, una semana antes, Kirchner ya lo había confesado en otra carta. No había podido."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.895,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.85,
+     "dur_s": 14.08,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.812,
+     "transcripcion": "En abril de 1639 vuelve a escribir.  Supone que trata de medicina.  Pide, por favor, una pista.  Lo que Bares no sabe es que, una semana antes, Kirchner ya lo había confesado en otra carta.  No había podido."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.69,
+     "dur_s": 15.52,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "En abril de 1639 vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista.  Lo que Bares no sabe es que, unas semanas antes, Kirchner ya lo había confesado en otra carta. No había podido."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.802
+    },
+    {
+     "w": "abril",
+     "ini": 0.72,
+     "fin": 1.0,
+     "p": 0.982
+    },
+    {
+     "w": "de",
+     "ini": 1.0,
+     "fin": 1.1,
+     "p": 0.995
+    },
+    {
+     "w": "1639,",
+     "ini": 1.1,
+     "fin": 2.48,
+     "p": 0.993
+    },
+    {
+     "w": "vuelve",
+     "ini": 3.16,
+     "fin": 3.64,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 3.64,
+     "fin": 3.72,
+     "p": 0.99
+    },
+    {
+     "w": "escribir.",
+     "ini": 3.72,
+     "fin": 4.12,
+     "p": 0.996
+    },
+    {
+     "w": "Supone",
+     "ini": 4.98,
+     "fin": 5.46,
+     "p": 0.848
+    },
+    {
+     "w": "que",
+     "ini": 5.46,
+     "fin": 5.6,
+     "p": 0.999
+    },
+    {
+     "w": "trata",
+     "ini": 5.6,
+     "fin": 5.84,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 5.84,
+     "fin": 6.02,
+     "p": 0.998
+    },
+    {
+     "w": "medicina.",
+     "ini": 6.02,
+     "fin": 6.52,
+     "p": 0.941
+    },
+    {
+     "w": "Pide,",
+     "ini": 7.2,
+     "fin": 7.48,
+     "p": 0.962
+    },
+    {
+     "w": "por",
+     "ini": 7.6,
+     "fin": 7.68,
+     "p": 0.995
+    },
+    {
+     "w": "favor,",
+     "ini": 7.68,
+     "fin": 7.98,
+     "p": 0.992
+    },
+    {
+     "w": "una",
+     "ini": 8.28,
+     "fin": 8.4,
+     "p": 0.99
+    },
+    {
+     "w": "pista.",
+     "ini": 8.4,
+     "fin": 8.7,
+     "p": 0.996
+    },
+    {
+     "w": "Lo",
+     "ini": 9.74,
+     "fin": 9.94,
+     "p": 0.985
+    },
+    {
+     "w": "que",
+     "ini": 9.94,
+     "fin": 10.06,
+     "p": 0.997
+    },
+    {
+     "w": "Bares",
+     "ini": 10.06,
+     "fin": 10.3,
+     "p": 0.791
+    },
+    {
+     "w": "no",
+     "ini": 10.3,
+     "fin": 10.48,
+     "p": 0.975
+    },
+    {
+     "w": "sabe",
+     "ini": 10.48,
+     "fin": 10.72,
+     "p": 0.999
+    },
+    {
+     "w": "es",
+     "ini": 10.72,
+     "fin": 10.96,
+     "p": 0.994
+    },
+    {
+     "w": "que,",
+     "ini": 10.96,
+     "fin": 11.12,
+     "p": 0.999
+    },
+    {
+     "w": "unas",
+     "ini": 11.32,
+     "fin": 11.46,
+     "p": 0.678
+    },
+    {
+     "w": "semanas",
+     "ini": 11.46,
+     "fin": 11.7,
+     "p": 0.999
+    },
+    {
+     "w": "antes,",
+     "ini": 11.7,
+     "fin": 12.12,
+     "p": 0.989
+    },
+    {
+     "w": "Kirchner",
+     "ini": 12.68,
+     "fin": 13.06,
+     "p": 0.863
+    },
+    {
+     "w": "ya",
+     "ini": 13.06,
+     "fin": 13.24,
+     "p": 0.996
+    },
+    {
+     "w": "lo",
+     "ini": 13.24,
+     "fin": 13.36,
+     "p": 0.995
+    },
+    {
+     "w": "había",
+     "ini": 13.36,
+     "fin": 13.54,
+     "p": 0.996
+    },
+    {
+     "w": "confesado",
+     "ini": 13.54,
+     "fin": 14.12,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 14.12,
+     "fin": 14.24,
+     "p": 0.998
+    },
+    {
+     "w": "otra",
+     "ini": 14.24,
+     "fin": 14.4,
+     "p": 0.996
+    },
+    {
+     "w": "carta.",
+     "ini": 14.4,
+     "fin": 14.74,
+     "p": 0.997
+    },
+    {
+     "w": "No",
+     "ini": 15.36,
+     "fin": 15.48,
+     "p": 0.958
+    },
+    {
+     "w": "había",
+     "ini": 15.48,
+     "fin": 15.7,
+     "p": 0.994
+    },
+    {
+     "w": "podido.",
+     "ini": 15.7,
+     "fin": 16.1,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V04e",
+     "texto": "En abril de 1639 vuelve a escribir. Supone que trata de medicina. Pide, por favor, una pista.",
+     "ini": 0.0,
+     "fin": 8.7
+    },
+    {
+     "id": "V04f",
+     "texto": "Lo que Baresch no sabe es que, unas semanas antes, Kircher ya lo había confesado en otra carta: no había podido.",
+     "ini": 9.74,
+     "fin": 16.1
+    }
+   ],
+   "final_db": -76.5,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 16.62,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.947,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.63,
+ "media_f0_hz": 99.0
+}

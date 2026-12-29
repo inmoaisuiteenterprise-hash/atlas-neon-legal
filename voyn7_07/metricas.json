@@ -1,0 +1,399 @@
+{
+ "guion": "voyn7_07.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "q10_4",
+   "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno siente que está a punto de entender. Cada especialista lee algo distinto.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 3.37,
+     "dur_s": 17.76,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde  uno siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 93,
+     "expr_st": 2.93,
+     "dur_s": 18.08,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.93,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde  uno siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.62,
+     "dur_s": 17.44,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno  siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.13,
+     "dur_s": 18.96,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno  siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.81,
+     "dur_s": 16.88,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde  uno siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.99,
+     "dur_s": 16.4,
+     "vocales_s": 5.24,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos,  quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno  siente que está a punto de entender. Cada especialista lee algo distinto."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.801
+    },
+    {
+     "w": "aún",
+     "ini": 0.82,
+     "fin": 1.02,
+     "p": 0.947
+    },
+    {
+     "w": "hay",
+     "ini": 1.02,
+     "fin": 1.24,
+     "p": 0.994
+    },
+    {
+     "w": "una",
+     "ini": 1.24,
+     "fin": 1.4,
+     "p": 0.998
+    },
+    {
+     "w": "página",
+     "ini": 1.4,
+     "fin": 1.7,
+     "p": 0.993
+    },
+    {
+     "w": "más.",
+     "ini": 1.7,
+     "fin": 2.04,
+     "p": 0.992
+    },
+    {
+     "w": "La",
+     "ini": 2.8,
+     "fin": 2.92,
+     "p": 0.979
+    },
+    {
+     "w": "última.",
+     "ini": 2.92,
+     "fin": 3.28,
+     "p": 0.966
+    },
+    {
+     "w": "Arriba",
+     "ini": 4.0,
+     "fin": 4.42,
+     "p": 0.983
+    },
+    {
+     "w": "tiene",
+     "ini": 4.42,
+     "fin": 4.62,
+     "p": 0.997
+    },
+    {
+     "w": "unas",
+     "ini": 4.62,
+     "fin": 4.86,
+     "p": 0.973
+    },
+    {
+     "w": "líneas",
+     "ini": 4.86,
+     "fin": 5.3,
+     "p": 0.993
+    },
+    {
+     "w": "en",
+     "ini": 5.3,
+     "fin": 5.42,
+     "p": 0.997
+    },
+    {
+     "w": "letras",
+     "ini": 5.42,
+     "fin": 5.76,
+     "p": 0.988
+    },
+    {
+     "w": "que",
+     "ini": 5.76,
+     "fin": 5.92,
+     "p": 0.998
+    },
+    {
+     "w": "casi",
+     "ini": 5.92,
+     "fin": 6.18,
+     "p": 0.999
+    },
+    {
+     "w": "conocemos.",
+     "ini": 6.18,
+     "fin": 6.7,
+     "p": 0.998
+    },
+    {
+     "w": "Quizá",
+     "ini": 7.42,
+     "fin": 7.8,
+     "p": 0.951
+    },
+    {
+     "w": "alemán,",
+     "ini": 7.8,
+     "fin": 8.2,
+     "p": 0.845
+    },
+    {
+     "w": "quizá",
+     "ini": 8.68,
+     "fin": 8.94,
+     "p": 0.996
+    },
+    {
+     "w": "latín,",
+     "ini": 8.94,
+     "fin": 9.36,
+     "p": 0.972
+    },
+    {
+     "w": "quizá",
+     "ini": 9.7,
+     "fin": 9.92,
+     "p": 0.995
+    },
+    {
+     "w": "las",
+     "ini": 9.92,
+     "fin": 10.06,
+     "p": 0.996
+    },
+    {
+     "w": "dos",
+     "ini": 10.06,
+     "fin": 10.2,
+     "p": 0.993
+    },
+    {
+     "w": "cosas.",
+     "ini": 10.2,
+     "fin": 10.54,
+     "p": 0.999
+    },
+    {
+     "w": "Es",
+     "ini": 11.44,
+     "fin": 11.7,
+     "p": 0.977
+    },
+    {
+     "w": "el",
+     "ini": 11.7,
+     "fin": 11.84,
+     "p": 0.999
+    },
+    {
+     "w": "único",
+     "ini": 11.84,
+     "fin": 12.04,
+     "p": 0.997
+    },
+    {
+     "w": "lugar",
+     "ini": 12.04,
+     "fin": 12.38,
+     "p": 0.999
+    },
+    {
+     "w": "del",
+     "ini": 12.38,
+     "fin": 12.54,
+     "p": 0.991
+    },
+    {
+     "w": "libro",
+     "ini": 12.54,
+     "fin": 12.82,
+     "p": 0.991
+    },
+    {
+     "w": "donde",
+     "ini": 12.82,
+     "fin": 13.04,
+     "p": 0.981
+    },
+    {
+     "w": "uno",
+     "ini": 13.04,
+     "fin": 13.3,
+     "p": 0.999
+    },
+    {
+     "w": "siente",
+     "ini": 13.3,
+     "fin": 13.62,
+     "p": 0.987
+    },
+    {
+     "w": "que",
+     "ini": 13.62,
+     "fin": 13.8,
+     "p": 0.998
+    },
+    {
+     "w": "está",
+     "ini": 13.8,
+     "fin": 14.0,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 14.0,
+     "fin": 14.08,
+     "p": 0.995
+    },
+    {
+     "w": "punto",
+     "ini": 14.08,
+     "fin": 14.28,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 14.28,
+     "fin": 14.52,
+     "p": 0.999
+    },
+    {
+     "w": "entender.",
+     "ini": 14.52,
+     "fin": 14.84,
+     "p": 0.999
+    },
+    {
+     "w": "Cada",
+     "ini": 15.74,
+     "fin": 15.96,
+     "p": 0.989
+    },
+    {
+     "w": "especialista",
+     "ini": 15.96,
+     "fin": 16.64,
+     "p": 0.995
+    },
+    {
+     "w": "lee",
+     "ini": 16.64,
+     "fin": 16.86,
+     "p": 0.892
+    },
+    {
+     "w": "algo",
+     "ini": 16.86,
+     "fin": 17.16,
+     "p": 0.998
+    },
+    {
+     "w": "distinto.",
+     "ini": 17.16,
+     "fin": 17.6,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V10g",
+     "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas.",
+     "ini": 0.0,
+     "fin": 10.54
+    },
+    {
+     "id": "V10h",
+     "texto": "Es el único lugar del libro donde uno siente que está a punto de entender. Cada especialista lee algo distinto.",
+     "ini": 11.44,
+     "fin": 17.6
+    }
+   ],
+   "final_db": -35.8,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.9,
+  "duracion_s": 17.8,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.997,
+ "media_expr_st": 3.37,
+ "media_f0_hz": 95.0
+}
