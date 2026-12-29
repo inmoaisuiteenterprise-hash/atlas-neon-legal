@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 459000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "t02_5",
+   "texto": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del año. Empiezan en marzo y llegan a diciembre. Enero y febrero no están. La hoja que venía detrás ha desaparecido. Y no es la única: faltan catorce.",
+   "voz": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del año. Empiezan en marzo y llegan a diciembre. Enero y febrero no están. La hoja que venía detrás ha desaparecido. Y no es la única: faltan catorce.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02f",
+     "texto": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del año. Empiezan en marzo y llegan a diciembre."
+    },
+    {
+     "id": "V02g",
+     "texto": "Enero y febrero no están. La hoja que venía detrás ha desaparecido. Y no es la única: faltan catorce."
+    }
+   ]
+  }
+ ]
+}
