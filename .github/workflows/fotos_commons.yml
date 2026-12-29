@@ -20,7 +20,14 @@ jobs:
           from PIL import Image, ImageDraw
           Q = json.load(open(os.environ["GITHUB_WORKSPACE"] + "/fotos/pedido.json")); UA = {"User-Agent": "AtlasNeonBot/1.0 (github.com/inmoaisuiteenterprise-hash)"}
           API = "https://commons.wikimedia.org/w/api.php?"
-          def js(p): return json.loads(urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(dict(p, format="json")), headers=UA), timeout=120).read())
+          def js(p): # de una en una y respetando la espera que pide el servidor (429)
+              for k in range(8):
+                  time.sleep(2)
+                  try: return json.loads(urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(dict(p, format="json")), headers=UA), timeout=120).read())
+                  except urllib.error.HTTPError as e:
+                      if e.code != 429: raise
+                      time.sleep(max(int(e.headers.get("Retry-After") or 0), 30 * (k + 1)))
+              raise RuntimeError("429 persistente en la API")
           OK = re.compile(r"^(public domain|pd[- ].*|cc0.*|cc-zero|no restrictions)$", re.I)
           vistos, cats, archivos = set(), [(c, 0) for c in Q["categorias"]], []
           while cats:
