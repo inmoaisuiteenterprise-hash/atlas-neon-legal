@@ -1,0 +1,273 @@
+{
+ "guion": "voyn11_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s02_2",
+   "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la remendó con hilo, y el dibujo sigue al lado como si nada.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 96,
+     "expr_st": 3.35,
+     "dur_s": 8.56,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la remendó con hilo,  y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.84,
+     "dur_s": 8.96,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la remendó con  hilo y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 3.18,
+     "dur_s": 8.0,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la remendó con hilo y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.18,
+     "dur_s": 8.16,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "Dentro hay una página con una cicatriz, la piel se rajó, alguien la remendó con hilo y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.01,
+     "dur_s": 9.28,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la remendó con  hilo y el dibujo sigue al lado como si nada."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.65,
+     "dur_s": 8.16,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la remendó con hilo y el dibujo sigue al lado como si nada."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Dentro",
+     "ini": 0.58,
+     "fin": 1.02,
+     "p": 0.93
+    },
+    {
+     "w": "hay",
+     "ini": 1.02,
+     "fin": 1.18,
+     "p": 0.964
+    },
+    {
+     "w": "una",
+     "ini": 1.18,
+     "fin": 1.32,
+     "p": 0.998
+    },
+    {
+     "w": "página",
+     "ini": 1.32,
+     "fin": 1.66,
+     "p": 0.989
+    },
+    {
+     "w": "con",
+     "ini": 1.66,
+     "fin": 1.94,
+     "p": 0.994
+    },
+    {
+     "w": "una",
+     "ini": 1.94,
+     "fin": 2.08,
+     "p": 0.908
+    },
+    {
+     "w": "cicatriz.",
+     "ini": 2.08,
+     "fin": 2.66,
+     "p": 0.991
+    },
+    {
+     "w": "La",
+     "ini": 3.24,
+     "fin": 3.38,
+     "p": 0.98
+    },
+    {
+     "w": "piel",
+     "ini": 3.38,
+     "fin": 3.62,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 3.62,
+     "fin": 3.82,
+     "p": 0.898
+    },
+    {
+     "w": "rajó,",
+     "ini": 3.82,
+     "fin": 4.22,
+     "p": 0.754
+    },
+    {
+     "w": "alguien",
+     "ini": 4.64,
+     "fin": 4.86,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 4.86,
+     "fin": 5.02,
+     "p": 0.963
+    },
+    {
+     "w": "remendó",
+     "ini": 5.02,
+     "fin": 5.44,
+     "p": 0.929
+    },
+    {
+     "w": "con",
+     "ini": 5.44,
+     "fin": 5.62,
+     "p": 0.997
+    },
+    {
+     "w": "hilo,",
+     "ini": 5.62,
+     "fin": 5.9,
+     "p": 0.99
+    },
+    {
+     "w": "y",
+     "ini": 6.22,
+     "fin": 6.46,
+     "p": 0.986
+    },
+    {
+     "w": "el",
+     "ini": 6.46,
+     "fin": 6.56,
+     "p": 0.999
+    },
+    {
+     "w": "dibujo",
+     "ini": 6.56,
+     "fin": 6.94,
+     "p": 0.998
+    },
+    {
+     "w": "sigue",
+     "ini": 6.94,
+     "fin": 7.16,
+     "p": 0.982
+    },
+    {
+     "w": "al",
+     "ini": 7.16,
+     "fin": 7.34,
+     "p": 0.993
+    },
+    {
+     "w": "lado",
+     "ini": 7.34,
+     "fin": 7.52,
+     "p": 0.993
+    },
+    {
+     "w": "como",
+     "ini": 7.52,
+     "fin": 7.74,
+     "p": 0.97
+    },
+    {
+     "w": "si",
+     "ini": 7.74,
+     "fin": 7.88,
+     "p": 0.838
+    },
+    {
+     "w": "nada.",
+     "ini": 7.88,
+     "fin": 8.1,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02b",
+     "texto": "Dentro hay una página con una cicatriz. La piel se rajó, alguien la remendó con hilo, y el dibujo sigue al lado como si nada.",
+     "ini": 0.58,
+     "fin": 8.1
+    }
+   ],
+   "final_db": -91.3,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 8.4,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 3.35,
+ "media_f0_hz": 96.0
+}

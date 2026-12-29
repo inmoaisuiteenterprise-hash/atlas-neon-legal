@@ -1,0 +1,285 @@
+{
+ "guion": "voyn11_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s02_6",
+   "texto": "En la primera página hubo un nombre, y alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.963,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.74,
+     "dur_s": 10.16,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "En la primera página hubo un nombre, y alguien lo borró.  Bajo luz ultravioleta todavía se lee.  Jacobus de Tepenetz, un hombre de la Corte de Praga."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.963,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.973,
+     "f0_hz": 102,
+     "expr_st": 3.4,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "En la primera página hubo un nombre y alguien lo borró.  Bajo luz ultravioleta todavía se lee  Jacobus de Tepenetz, un hombre de la Corte de Praga."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.963,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 3.06,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "En la primera página hubo un nombre y alguien lo borró.  Bajo luz ultravioleta todavía se lee,  Jacobus de Tepenets, un hombre de la Corte de Praga."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.963,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 93,
+     "expr_st": 2.36,
+     "dur_s": 10.64,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.804,
+     "transcripcion": "En la primera página hubo un nombre y alguien lo borró, bajo luz ultravioleta todavía  se lee, Jacobus de Tepenetz, un hombre de la Corte de Praga."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.963,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 3.07,
+     "dur_s": 10.64,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "En la primera página hubo un nombre y alguien lo borró.  Bajo luz ultravioleta todavía se lee.  Jacobus de Tepenetz, un hombre de la corte de Praga."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.926,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 10.24,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "En la primera página hubo un nombre y alguien lo borró.  Bajo luz ultravioleta todavía se lee  Jacobus de Tepenetz, un nombre de la Corte de Praga."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.872
+    },
+    {
+     "w": "la",
+     "ini": 0.72,
+     "fin": 0.8,
+     "p": 0.995
+    },
+    {
+     "w": "primera",
+     "ini": 0.8,
+     "fin": 1.04,
+     "p": 0.995
+    },
+    {
+     "w": "página",
+     "ini": 1.04,
+     "fin": 1.38,
+     "p": 0.984
+    },
+    {
+     "w": "hubo",
+     "ini": 1.38,
+     "fin": 1.84,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 1.84,
+     "fin": 1.96,
+     "p": 0.998
+    },
+    {
+     "w": "nombre",
+     "ini": 1.96,
+     "fin": 2.26,
+     "p": 0.887
+    },
+    {
+     "w": "y",
+     "ini": 2.26,
+     "fin": 3.02,
+     "p": 0.611
+    },
+    {
+     "w": "alguien",
+     "ini": 3.02,
+     "fin": 3.32,
+     "p": 0.996
+    },
+    {
+     "w": "lo",
+     "ini": 3.32,
+     "fin": 3.5,
+     "p": 0.989
+    },
+    {
+     "w": "borró.",
+     "ini": 3.5,
+     "fin": 3.84,
+     "p": 0.982
+    },
+    {
+     "w": "Bajo",
+     "ini": 4.56,
+     "fin": 4.88,
+     "p": 0.985
+    },
+    {
+     "w": "luz",
+     "ini": 4.88,
+     "fin": 5.08,
+     "p": 0.721
+    },
+    {
+     "w": "ultravioleta",
+     "ini": 5.08,
+     "fin": 5.8,
+     "p": 0.97
+    },
+    {
+     "w": "todavía",
+     "ini": 5.8,
+     "fin": 6.16,
+     "p": 0.942
+    },
+    {
+     "w": "se",
+     "ini": 6.16,
+     "fin": 6.44,
+     "p": 0.998
+    },
+    {
+     "w": "lee",
+     "ini": 6.44,
+     "fin": 6.58,
+     "p": 0.805
+    },
+    {
+     "w": "Jacobus",
+     "ini": 7.24,
+     "fin": 7.82,
+     "p": 0.587
+    },
+    {
+     "w": "de",
+     "ini": 7.82,
+     "fin": 7.92,
+     "p": 0.958
+    },
+    {
+     "w": "Tepenetz,",
+     "ini": 7.92,
+     "fin": 8.48,
+     "p": 0.726
+    },
+    {
+     "w": "un",
+     "ini": 9.02,
+     "fin": 9.12,
+     "p": 0.983
+    },
+    {
+     "w": "hombre",
+     "ini": 9.12,
+     "fin": 9.36,
+     "p": 0.596
+    },
+    {
+     "w": "de",
+     "ini": 9.36,
+     "fin": 9.5,
+     "p": 0.984
+    },
+    {
+     "w": "la",
+     "ini": 9.5,
+     "fin": 9.62,
+     "p": 0.988
+    },
+    {
+     "w": "Corte",
+     "ini": 9.62,
+     "fin": 9.88,
+     "p": 0.77
+    },
+    {
+     "w": "de",
+     "ini": 9.88,
+     "fin": 10.04,
+     "p": 0.997
+    },
+    {
+     "w": "Praga.",
+     "ini": 10.04,
+     "fin": 10.36,
+     "p": 0.961
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02g",
+     "texto": "En la primera página hubo un nombre, y alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga.",
+     "ini": 0.0,
+     "fin": 10.36
+    }
+   ],
+   "final_db": -28.6,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 10.85,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.963,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.973,
+ "media_expr_st": 3.4,
+ "media_f0_hz": 102.0
+}

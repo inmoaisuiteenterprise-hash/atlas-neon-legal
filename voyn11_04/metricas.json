@@ -1,0 +1,393 @@
+{
+ "guion": "voyn11_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s08_2",
+   "texto": "Pero la piel tiene unos seis siglos. Y Baresch ya hablaba del libro más de doscientos años antes de que Voynich naciera. En 2017 era un manual de salud para mujeres, en latín abreviado. Los especialistas probaron a leer ese latín. No tenía sentido.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.955,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.2,
+     "dur_s": 15.52,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.773,
+     "transcripcion": "Pero la piel tiene unos seis siglos y Várez ya hablaba del libro más de 200 años antes  de que Voynich naciera. En 2017 era un manual de salud para mujeres, en latín abreviado.  Los especialistas probaron a leer ese latín. No tenía sentido."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.909,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.43,
+     "dur_s": 17.44,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.762,
+     "transcripcion": "Pero la piel tiene unos seis siglos, y Bares ya hablaba del libro más de 200 años antes  de que Voynich naciera. En 2017 era un manual de salud para mujeres, en latín abreviado.  Los especialistas probaron a leeres el latín, no tenía sentido."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.955,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 16.0,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "Pero la piel tiene unos seis siglos y Bares ya hablaba del libro más de 200 años antes  de que Voynich naciera. En 2017 era un manual de salud para mujeres, en latín abreviado.  Los especialistas probaron a leer ese latín. No tenía sentido."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.955,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 2.68,
+     "dur_s": 17.76,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "Pero la piel tiene unos seis siglos, y Bares ya hablaba del libro más de 200 años antes  de que Voynich naciera. En 2017 era un manual de salud para mujeres, en latín abreviado.  Los especialistas probaron a leer ese latín. No tenía sentido."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.45,
+     "dur_s": 16.88,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.766,
+     "transcripcion": "Pero la piel tiene unos seis siglos, y Bares ya hablaba del libro más de 200 años antes  de que Voynich naciera. En 2017 era un manual de salud para mujeres, en latín abreviado.  Los especialistas probaron a leeres el latín. No tenía sentido."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.955,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 2.19,
+     "dur_s": 17.04,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.774,
+     "transcripcion": "Pero la piel tiene unos seis siglos, y Bares ya hablaba del libro más de 200 años antes  de que Voynich naciera.  En 2017 era un manual de salud para mujeres, en latín abreviado.  Los especialistas probaron a leer ese latín, no tenía sentido."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.81
+    },
+    {
+     "w": "la",
+     "ini": 0.52,
+     "fin": 0.68,
+     "p": 0.956
+    },
+    {
+     "w": "piel",
+     "ini": 0.68,
+     "fin": 0.88,
+     "p": 0.998
+    },
+    {
+     "w": "tiene",
+     "ini": 0.88,
+     "fin": 1.18,
+     "p": 0.997
+    },
+    {
+     "w": "unos",
+     "ini": 1.18,
+     "fin": 1.36,
+     "p": 0.998
+    },
+    {
+     "w": "seis",
+     "ini": 1.36,
+     "fin": 1.66,
+     "p": 0.844
+    },
+    {
+     "w": "siglos",
+     "ini": 1.66,
+     "fin": 2.16,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 2.16,
+     "fin": 2.74,
+     "p": 0.34
+    },
+    {
+     "w": "Bares",
+     "ini": 2.74,
+     "fin": 3.06,
+     "p": 0.817
+    },
+    {
+     "w": "ya",
+     "ini": 3.06,
+     "fin": 3.22,
+     "p": 0.981
+    },
+    {
+     "w": "hablaba",
+     "ini": 3.22,
+     "fin": 3.52,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 3.52,
+     "fin": 3.68,
+     "p": 0.884
+    },
+    {
+     "w": "libro",
+     "ini": 3.68,
+     "fin": 3.88,
+     "p": 0.982
+    },
+    {
+     "w": "más",
+     "ini": 3.88,
+     "fin": 4.16,
+     "p": 0.913
+    },
+    {
+     "w": "de",
+     "ini": 4.16,
+     "fin": 4.28,
+     "p": 0.997
+    },
+    {
+     "w": "200",
+     "ini": 4.28,
+     "fin": 4.48,
+     "p": 0.903
+    },
+    {
+     "w": "años",
+     "ini": 4.48,
+     "fin": 5.0,
+     "p": 0.998
+    },
+    {
+     "w": "antes",
+     "ini": 5.0,
+     "fin": 5.36,
+     "p": 0.956
+    },
+    {
+     "w": "de",
+     "ini": 5.36,
+     "fin": 5.56,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 5.56,
+     "fin": 5.66,
+     "p": 0.984
+    },
+    {
+     "w": "Voynich",
+     "ini": 5.66,
+     "fin": 6.08,
+     "p": 0.949
+    },
+    {
+     "w": "naciera.",
+     "ini": 6.08,
+     "fin": 6.54,
+     "p": 0.969
+    },
+    {
+     "w": "En",
+     "ini": 7.2,
+     "fin": 7.38,
+     "p": 0.983
+    },
+    {
+     "w": "2017",
+     "ini": 7.38,
+     "fin": 8.08,
+     "p": 0.995
+    },
+    {
+     "w": "era",
+     "ini": 8.08,
+     "fin": 8.54,
+     "p": 0.938
+    },
+    {
+     "w": "un",
+     "ini": 8.54,
+     "fin": 8.66,
+     "p": 0.997
+    },
+    {
+     "w": "manual",
+     "ini": 8.66,
+     "fin": 8.92,
+     "p": 0.977
+    },
+    {
+     "w": "de",
+     "ini": 8.92,
+     "fin": 9.1,
+     "p": 0.999
+    },
+    {
+     "w": "salud",
+     "ini": 9.1,
+     "fin": 9.34,
+     "p": 0.946
+    },
+    {
+     "w": "para",
+     "ini": 9.34,
+     "fin": 9.6,
+     "p": 0.998
+    },
+    {
+     "w": "mujeres,",
+     "ini": 9.6,
+     "fin": 9.96,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 10.52,
+     "fin": 10.62,
+     "p": 0.978
+    },
+    {
+     "w": "latín",
+     "ini": 10.62,
+     "fin": 10.94,
+     "p": 0.933
+    },
+    {
+     "w": "abreviado.",
+     "ini": 10.94,
+     "fin": 11.44,
+     "p": 0.991
+    },
+    {
+     "w": "Los",
+     "ini": 12.16,
+     "fin": 12.26,
+     "p": 0.993
+    },
+    {
+     "w": "especialistas",
+     "ini": 12.26,
+     "fin": 12.94,
+     "p": 0.999
+    },
+    {
+     "w": "probaron",
+     "ini": 12.94,
+     "fin": 13.44,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 13.44,
+     "fin": 13.56,
+     "p": 0.72
+    },
+    {
+     "w": "leer",
+     "ini": 13.56,
+     "fin": 13.76,
+     "p": 0.919
+    },
+    {
+     "w": "ese",
+     "ini": 13.76,
+     "fin": 13.96,
+     "p": 0.971
+    },
+    {
+     "w": "latín.",
+     "ini": 13.96,
+     "fin": 14.42,
+     "p": 0.998
+    },
+    {
+     "w": "No",
+     "ini": 14.92,
+     "fin": 15.18,
+     "p": 0.956
+    },
+    {
+     "w": "tenía",
+     "ini": 15.18,
+     "fin": 15.5,
+     "p": 0.97
+    },
+    {
+     "w": "sentido.",
+     "ini": 15.5,
+     "fin": 15.76,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V08c",
+     "texto": "Pero la piel tiene unos seis siglos. Y Baresch ya hablaba del libro más de doscientos años antes de que Voynich naciera.",
+     "ini": 0.0,
+     "fin": 6.54
+    },
+    {
+     "id": "V08d",
+     "texto": "En 2017 era un manual de salud para mujeres, en latín abreviado. Los especialistas probaron a leer ese latín. No tenía sentido.",
+     "ini": 7.2,
+     "fin": 15.76
+    }
+   ],
+   "final_db": -23.3,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.9,
+  "duracion_s": 16.36,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.955,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 2.82,
+ "media_f0_hz": 99.0
+}

@@ -1,0 +1,369 @@
+{
+ "guion": "voyn11_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s08_1",
+   "texto": "Después llegaron las soluciones. Muchas. Y todas empezaban igual: por fin se ha leído. La primera sospecha cayó sobre el propio Voynich. Vendía libros antiguos y no quería decir de dónde había salido este. ¿Y si lo había escrito él?",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.25,
+     "dur_s": 16.8,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "Después llegaron las soluciones, muchas, y todas empezaban igual. Por fin se ha leído.  La primera sospecha cayó sobre el propio Voynich.  Vendía libros antiguos y no quería decir de dónde había salido éste, y si lo había escrito él."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 3.63,
+     "dur_s": 15.92,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 3.007,
+     "transcripcion": "Después llegaron las soluciones, muchas, y todas empezaban igual. Por fin se ha leído.  La primera sospecha cayó sobre el propio Voynich, vendía libros antiguos y no quería decir de dónde había salido éste.  ¿Y si lo había escrito él?"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.51,
+     "dur_s": 15.84,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Después llegaron las soluciones. Muchas. Y todas empezaban igual. Por fin se ha leído.  La primera sospecha cayó sobre el propio Voynich. Vendía libros antiguos y no quería decir de  dónde había salido éste. Y si lo había escrito él..."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 3.06,
+     "dur_s": 16.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Después llegaron las soluciones, muchas, y todas empezaban igual. Por fin se ha leído.  La primera sospecha cayó sobre el propio Voynich.  Vendía libros antiguos y no quería decir de dónde había salido éste.  ¿Y si lo había escrito él?"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 3.12,
+     "dur_s": 15.76,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "Después llegaron las soluciones. Muchas. Y todas empezaban igual. Por fin se ha leído.  La primera sospecha cayó sobre el propio Voynich. Vendía libros antiguos y no quería decir de  dónde había salido éste. ¿Y si lo había escrito él?"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.51,
+     "dur_s": 16.4,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "Después llegaron las soluciones, muchas, y todas empezaban igual, por fin se ha leído.  La primera sospecha cayó sobre el propio Voynich, vendía libros antiguos y no quería decir de dónde había salido éste.  ¿Y si lo había escrito él?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Después",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.852
+    },
+    {
+     "w": "llegaron",
+     "ini": 0.94,
+     "fin": 1.36,
+     "p": 0.99
+    },
+    {
+     "w": "las",
+     "ini": 1.36,
+     "fin": 1.5,
+     "p": 0.993
+    },
+    {
+     "w": "soluciones,",
+     "ini": 1.5,
+     "fin": 2.04,
+     "p": 0.997
+    },
+    {
+     "w": "muchas,",
+     "ini": 2.6,
+     "fin": 2.96,
+     "p": 0.957
+    },
+    {
+     "w": "y",
+     "ini": 3.76,
+     "fin": 3.94,
+     "p": 0.978
+    },
+    {
+     "w": "todas",
+     "ini": 3.94,
+     "fin": 4.2,
+     "p": 0.995
+    },
+    {
+     "w": "empezaban",
+     "ini": 4.2,
+     "fin": 4.78,
+     "p": 0.99
+    },
+    {
+     "w": "igual.",
+     "ini": 4.78,
+     "fin": 4.98,
+     "p": 0.999
+    },
+    {
+     "w": "Por",
+     "ini": 5.68,
+     "fin": 5.88,
+     "p": 0.992
+    },
+    {
+     "w": "fin",
+     "ini": 5.88,
+     "fin": 6.1,
+     "p": 0.989
+    },
+    {
+     "w": "se",
+     "ini": 6.1,
+     "fin": 6.28,
+     "p": 0.957
+    },
+    {
+     "w": "ha",
+     "ini": 6.28,
+     "fin": 6.36,
+     "p": 0.953
+    },
+    {
+     "w": "leído.",
+     "ini": 6.36,
+     "fin": 6.66,
+     "p": 0.987
+    },
+    {
+     "w": "La",
+     "ini": 7.18,
+     "fin": 7.32,
+     "p": 0.979
+    },
+    {
+     "w": "primera",
+     "ini": 7.32,
+     "fin": 7.56,
+     "p": 0.994
+    },
+    {
+     "w": "sospecha",
+     "ini": 7.56,
+     "fin": 8.12,
+     "p": 0.995
+    },
+    {
+     "w": "cayó",
+     "ini": 8.12,
+     "fin": 8.44,
+     "p": 0.991
+    },
+    {
+     "w": "sobre",
+     "ini": 8.44,
+     "fin": 8.64,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 8.64,
+     "fin": 8.8,
+     "p": 0.993
+    },
+    {
+     "w": "propio",
+     "ini": 8.8,
+     "fin": 9.06,
+     "p": 0.998
+    },
+    {
+     "w": "Voynich,",
+     "ini": 9.06,
+     "fin": 9.64,
+     "p": 0.931
+    },
+    {
+     "w": "vendía",
+     "ini": 9.96,
+     "fin": 10.38,
+     "p": 0.983
+    },
+    {
+     "w": "libros",
+     "ini": 10.38,
+     "fin": 10.72,
+     "p": 0.999
+    },
+    {
+     "w": "antiguos",
+     "ini": 10.72,
+     "fin": 11.3,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 11.3,
+     "fin": 11.44,
+     "p": 0.872
+    },
+    {
+     "w": "no",
+     "ini": 11.44,
+     "fin": 11.56,
+     "p": 0.998
+    },
+    {
+     "w": "quería",
+     "ini": 11.56,
+     "fin": 11.78,
+     "p": 0.987
+    },
+    {
+     "w": "decir",
+     "ini": 11.78,
+     "fin": 12.12,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 12.12,
+     "fin": 12.28,
+     "p": 0.995
+    },
+    {
+     "w": "dónde",
+     "ini": 12.28,
+     "fin": 12.5,
+     "p": 0.86
+    },
+    {
+     "w": "había",
+     "ini": 12.5,
+     "fin": 12.82,
+     "p": 0.996
+    },
+    {
+     "w": "salido",
+     "ini": 12.82,
+     "fin": 13.18,
+     "p": 0.998
+    },
+    {
+     "w": "éste.",
+     "ini": 13.18,
+     "fin": 13.52,
+     "p": 0.769
+    },
+    {
+     "w": "¿Y",
+     "ini": 14.22,
+     "fin": 14.54,
+     "p": 0.798
+    },
+    {
+     "w": "si",
+     "ini": 14.54,
+     "fin": 14.58,
+     "p": 0.985
+    },
+    {
+     "w": "lo",
+     "ini": 14.58,
+     "fin": 14.74,
+     "p": 0.996
+    },
+    {
+     "w": "había",
+     "ini": 14.74,
+     "fin": 14.94,
+     "p": 0.997
+    },
+    {
+     "w": "escrito",
+     "ini": 14.94,
+     "fin": 15.2,
+     "p": 0.976
+    },
+    {
+     "w": "él?",
+     "ini": 15.2,
+     "fin": 15.54,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "V08a",
+     "texto": "Después llegaron las soluciones. Muchas. Y todas empezaban igual: por fin se ha leído.",
+     "ini": 0.0,
+     "fin": 6.66
+    },
+    {
+     "id": "V08b",
+     "texto": "La primera sospecha cayó sobre el propio Voynich. Vendía libros antiguos y no quería decir de dónde había salido este. ¿Y si lo había escrito él?",
+     "ini": 7.18,
+     "fin": 15.54
+    }
+   ],
+   "final_db": -66.9,
+   "pico_db": -11.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 15.9,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.975,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.63,
+ "media_f0_hz": 103.0
+}
