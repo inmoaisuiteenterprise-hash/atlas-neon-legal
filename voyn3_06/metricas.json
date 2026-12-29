@@ -1,0 +1,321 @@
+{
+ "guion": "voyn3_06.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "w08_7",
+   "texto": "Es una hipótesis, y no traduce nada. Otros especialistas creen que algunas hojas sí iban unas dentro de otras. Y los propios autores lo admiten: hasta que alguien pueda leerlo, no se sabrá.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 2.78,
+     "dur_s": 12.4,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "Es una hipótesis y no traduce nada.  Otros especialistas creen que algunas hojas sí iban unas dentro de otras  y los propios autores lo admiten.  Hasta que alguien pueda leerlo, no se sabrá."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.91,
+     "dur_s": 12.32,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "Es una hipótesis y no traduce nada. Otros especialistas creen que algunas hojas  sí iban unas dentro de otras. Y los propios autores lo admiten. Hasta que alguien pueda leerlo, no se sabrá."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 3.44,
+     "dur_s": 12.64,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 3.005,
+     "transcripcion": "Es una hipótesis y no traduce nada.  Otros especialistas creen que algunas hojas sí iban unas dentro de otras.  Y los propios autores lo admiten, hasta que alguien pueda leerlo, no se sabrá."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 2.83,
+     "dur_s": 13.36,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Es una hipótesis, y no traduce nada.  Otros especialistas creen que algunas hojas sí iban unas dentro de otras, y los propios  autores lo admiten.  Hasta que alguien pueda leerlo, no se sabrá."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 3.54,
+     "dur_s": 12.64,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 3.022,
+     "transcripcion": "Es una hipótesis y no traduce nada.  Otros especialistas creen que algunas hojas sí iban unas dentro de otras  y los propios autores lo admiten.  Hasta que alguien pueda leerlo, no se sabrá."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 102,
+     "expr_st": 2.91,
+     "dur_s": 13.52,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Es una hipótesis y no traduce nada.  Otros especialistas creen que algunas hojas sí iban unas dentro de otras  y los propios autores lo admiten.  Hasta que alguien pueda leerlo, no se sabrá."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.795
+    },
+    {
+     "w": "una",
+     "ini": 0.76,
+     "fin": 0.92,
+     "p": 0.997
+    },
+    {
+     "w": "hipótesis",
+     "ini": 0.92,
+     "fin": 1.62,
+     "p": 0.986
+    },
+    {
+     "w": "y",
+     "ini": 1.62,
+     "fin": 2.02,
+     "p": 0.874
+    },
+    {
+     "w": "no",
+     "ini": 2.02,
+     "fin": 2.14,
+     "p": 0.998
+    },
+    {
+     "w": "traduce",
+     "ini": 2.14,
+     "fin": 2.5,
+     "p": 0.987
+    },
+    {
+     "w": "nada.",
+     "ini": 2.5,
+     "fin": 2.78,
+     "p": 0.988
+    },
+    {
+     "w": "Otros",
+     "ini": 3.48,
+     "fin": 3.86,
+     "p": 0.986
+    },
+    {
+     "w": "especialistas",
+     "ini": 3.86,
+     "fin": 4.58,
+     "p": 0.999
+    },
+    {
+     "w": "creen",
+     "ini": 4.58,
+     "fin": 4.96,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 4.96,
+     "fin": 5.06,
+     "p": 0.997
+    },
+    {
+     "w": "algunas",
+     "ini": 5.06,
+     "fin": 5.34,
+     "p": 0.998
+    },
+    {
+     "w": "hojas",
+     "ini": 5.34,
+     "fin": 5.76,
+     "p": 0.99
+    },
+    {
+     "w": "sí",
+     "ini": 5.76,
+     "fin": 5.94,
+     "p": 0.714
+    },
+    {
+     "w": "iban",
+     "ini": 5.94,
+     "fin": 6.2,
+     "p": 0.954
+    },
+    {
+     "w": "unas",
+     "ini": 6.2,
+     "fin": 6.42,
+     "p": 0.982
+    },
+    {
+     "w": "dentro",
+     "ini": 6.42,
+     "fin": 6.7,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 6.7,
+     "fin": 6.88,
+     "p": 0.999
+    },
+    {
+     "w": "otras",
+     "ini": 6.88,
+     "fin": 7.1,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 7.1,
+     "fin": 7.7,
+     "p": 0.369
+    },
+    {
+     "w": "los",
+     "ini": 7.7,
+     "fin": 8.08,
+     "p": 0.997
+    },
+    {
+     "w": "propios",
+     "ini": 8.08,
+     "fin": 8.42,
+     "p": 0.995
+    },
+    {
+     "w": "autores",
+     "ini": 8.42,
+     "fin": 8.8,
+     "p": 0.994
+    },
+    {
+     "w": "lo",
+     "ini": 8.8,
+     "fin": 8.98,
+     "p": 0.991
+    },
+    {
+     "w": "admiten.",
+     "ini": 8.98,
+     "fin": 9.46,
+     "p": 0.907
+    },
+    {
+     "w": "Hasta",
+     "ini": 9.96,
+     "fin": 10.2,
+     "p": 0.965
+    },
+    {
+     "w": "que",
+     "ini": 10.2,
+     "fin": 10.38,
+     "p": 0.996
+    },
+    {
+     "w": "alguien",
+     "ini": 10.38,
+     "fin": 10.56,
+     "p": 0.999
+    },
+    {
+     "w": "pueda",
+     "ini": 10.56,
+     "fin": 10.82,
+     "p": 0.993
+    },
+    {
+     "w": "leerlo,",
+     "ini": 10.82,
+     "fin": 11.38,
+     "p": 0.992
+    },
+    {
+     "w": "no",
+     "ini": 11.74,
+     "fin": 11.84,
+     "p": 0.989
+    },
+    {
+     "w": "se",
+     "ini": 11.84,
+     "fin": 11.98,
+     "p": 0.993
+    },
+    {
+     "w": "sabrá.",
+     "ini": 11.98,
+     "fin": 12.3,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "V08j",
+     "texto": "Es una hipótesis, y no traduce nada. Otros especialistas creen que algunas hojas sí iban unas dentro de otras. Y los propios autores lo admiten: hasta que alguien pueda leerlo, no se sabrá.",
+     "ini": 0.0,
+     "fin": 12.3
+    }
+   ],
+   "final_db": -69.0,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 0.3,
+  "duracion_s": 12.52,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.54,
+ "media_f0_hz": 97.0
+}

@@ -1,0 +1,387 @@
+{
+ "guion": "voyn3_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "w08_9",
+   "texto": "Si todo eso es cierto, nunca estuvo bien cosido. Y los autores llegan a una conclusión inquietante: quien lo cosió ya no era capaz de leerlo. La clave no se habría ido perdiendo con los siglos. Se habría perdido en menos de cien años.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.932,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 100,
+     "expr_st": 3.31,
+     "dur_s": 13.84,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "Si todo eso es cierto, nunca estuvo bien cocido.  Y los autores llegan a una conclusión inquietante.  Quien lo coció, ya no era capaz de leerlo.  La clave no se habría ido perdiendo con los siglos.  Se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 2.83,
+     "dur_s": 15.36,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "Si todo eso es cierto, nunca estuvo bien cocido, y los autores llegan a una conclusión  inquietante. Quien lo coció ya no era capaz de leerlo. La clave no se habría ido perdiendo  con los siglos. Se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.932,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.39,
+     "dur_s": 14.32,
+     "vocales_s": 5.31,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "Si todo eso es cierto, nunca estuvo bien cocido, y los autores llegan a una conclusión  inquietante, quien lo coció ya no era capaz de leerlo.  La clave no se habría ido perdiendo con los siglos.  Se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 3.2,
+     "dur_s": 15.2,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "Si todo eso es cierto, nunca estuvo bien cocido.  Y los autores llegan a una conclusión inquietante,  quien lo coció ya no era capaz de leerlo.  La clave no se habría ido perdiendo con los siglos,  se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.43,
+     "dur_s": 14.96,
+     "vocales_s": 5.08,
+     "atasco": false,
+     "total": 2.785,
+     "transcripcion": "Si todo eso es cierto, nunca estuvo bien cocido.  Y los autores llegan a una conclusión inquietante, quien lo coció ya no era capaz de leerlo.  La clave no se habría ido perdiendo con los siglos, se habría perdido en menos de 100 años."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.932,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 15.28,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.814,
+     "transcripcion": "Si todo eso es cierto, nunca estuvo bien cocido.  Y los autores llegan a una conclusión inquietante,  quien lo coció ya no era capaz de leerlo.  La clave no se habría ido perdiendo con los siglos,  se habría perdido en menos de 100 años."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.839
+    },
+    {
+     "w": "todo",
+     "ini": 0.66,
+     "fin": 0.84,
+     "p": 0.997
+    },
+    {
+     "w": "eso",
+     "ini": 0.84,
+     "fin": 1.1,
+     "p": 0.988
+    },
+    {
+     "w": "es",
+     "ini": 1.1,
+     "fin": 1.28,
+     "p": 0.998
+    },
+    {
+     "w": "cierto,",
+     "ini": 1.28,
+     "fin": 1.54,
+     "p": 0.997
+    },
+    {
+     "w": "nunca",
+     "ini": 2.1,
+     "fin": 2.26,
+     "p": 0.995
+    },
+    {
+     "w": "estuvo",
+     "ini": 2.26,
+     "fin": 2.6,
+     "p": 0.998
+    },
+    {
+     "w": "bien",
+     "ini": 2.6,
+     "fin": 2.82,
+     "p": 0.999
+    },
+    {
+     "w": "cocido,",
+     "ini": 2.82,
+     "fin": 3.16,
+     "p": 0.764
+    },
+    {
+     "w": "y",
+     "ini": 3.84,
+     "fin": 4.02,
+     "p": 0.983
+    },
+    {
+     "w": "los",
+     "ini": 4.02,
+     "fin": 4.18,
+     "p": 0.999
+    },
+    {
+     "w": "autores",
+     "ini": 4.18,
+     "fin": 4.54,
+     "p": 0.996
+    },
+    {
+     "w": "llegan",
+     "ini": 4.54,
+     "fin": 4.92,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 4.92,
+     "fin": 5.0,
+     "p": 0.991
+    },
+    {
+     "w": "una",
+     "ini": 5.0,
+     "fin": 5.1,
+     "p": 0.999
+    },
+    {
+     "w": "conclusión",
+     "ini": 5.1,
+     "fin": 5.6,
+     "p": 0.996
+    },
+    {
+     "w": "inquietante,",
+     "ini": 5.6,
+     "fin": 6.12,
+     "p": 0.992
+    },
+    {
+     "w": "quien",
+     "ini": 6.7,
+     "fin": 6.86,
+     "p": 0.917
+    },
+    {
+     "w": "lo",
+     "ini": 6.86,
+     "fin": 7.0,
+     "p": 0.993
+    },
+    {
+     "w": "coció",
+     "ini": 7.0,
+     "fin": 7.32,
+     "p": 0.959
+    },
+    {
+     "w": "ya",
+     "ini": 7.32,
+     "fin": 7.52,
+     "p": 0.927
+    },
+    {
+     "w": "no",
+     "ini": 7.52,
+     "fin": 7.66,
+     "p": 0.998
+    },
+    {
+     "w": "era",
+     "ini": 7.66,
+     "fin": 7.78,
+     "p": 0.999
+    },
+    {
+     "w": "capaz",
+     "ini": 7.78,
+     "fin": 8.02,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 8.02,
+     "fin": 8.2,
+     "p": 0.998
+    },
+    {
+     "w": "leerlo.",
+     "ini": 8.2,
+     "fin": 8.58,
+     "p": 0.987
+    },
+    {
+     "w": "La",
+     "ini": 9.36,
+     "fin": 9.54,
+     "p": 0.968
+    },
+    {
+     "w": "clave",
+     "ini": 9.54,
+     "fin": 9.8,
+     "p": 0.991
+    },
+    {
+     "w": "no",
+     "ini": 9.8,
+     "fin": 9.94,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 9.94,
+     "fin": 10.06,
+     "p": 0.999
+    },
+    {
+     "w": "habría",
+     "ini": 10.06,
+     "fin": 10.32,
+     "p": 0.987
+    },
+    {
+     "w": "ido",
+     "ini": 10.32,
+     "fin": 10.5,
+     "p": 0.993
+    },
+    {
+     "w": "perdiendo",
+     "ini": 10.5,
+     "fin": 10.96,
+     "p": 0.995
+    },
+    {
+     "w": "con",
+     "ini": 10.96,
+     "fin": 11.12,
+     "p": 0.99
+    },
+    {
+     "w": "los",
+     "ini": 11.12,
+     "fin": 11.26,
+     "p": 0.996
+    },
+    {
+     "w": "siglos.",
+     "ini": 11.26,
+     "fin": 11.56,
+     "p": 0.997
+    },
+    {
+     "w": "Se",
+     "ini": 12.22,
+     "fin": 12.42,
+     "p": 0.972
+    },
+    {
+     "w": "habría",
+     "ini": 12.42,
+     "fin": 12.66,
+     "p": 0.998
+    },
+    {
+     "w": "perdido",
+     "ini": 12.66,
+     "fin": 13.04,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 13.04,
+     "fin": 13.14,
+     "p": 0.998
+    },
+    {
+     "w": "menos",
+     "ini": 13.14,
+     "fin": 13.34,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 13.34,
+     "fin": 13.54,
+     "p": 0.999
+    },
+    {
+     "w": "100",
+     "ini": 13.54,
+     "fin": 13.7,
+     "p": 0.816
+    },
+    {
+     "w": "años.",
+     "ini": 13.7,
+     "fin": 13.98,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V08l",
+     "texto": "Si todo eso es cierto, nunca estuvo bien cosido. Y los autores llegan a una conclusión inquietante: quien lo cosió ya no era capaz de leerlo. La clave no se habría ido perdiendo con los siglos. Se habría perdido en menos de cien años.",
+     "ini": 0.0,
+     "fin": 13.98
+    }
+   ],
+   "final_db": -82.7,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 14.72,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.932,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.39,
+ "media_f0_hz": 99.0
+}
