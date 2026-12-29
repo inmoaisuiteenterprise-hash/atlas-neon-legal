@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 94500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "d13z",
+   "texto": "En estas mismas islas, cuarenta y tres años antes, dos barcos habían naufragado sin saber el uno del otro. Esa historia también está en nuestro archivo.",
+   "voz": "En estas mismas islas, cuarenta y tres años antes, dos barcos habían naufragado sin saber el uno del otro. Esa historia también está en nuestro archivo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "D13g",
+     "texto": "En estas mismas islas, cuarenta y tres años antes, dos barcos habían naufragado sin saber el uno del otro. Esa historia también está en nuestro archivo."
+    }
+   ]
+  }
+ ]
+}
