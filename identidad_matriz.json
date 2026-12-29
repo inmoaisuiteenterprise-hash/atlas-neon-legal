@@ -1,0 +1,41 @@
+{
+ "etiquetas": [
+  "dundo3_00",
+  "dundo3_01",
+  "ref_a_es_eq"
+ ],
+ "coseno": {
+  "dundo3_00": {
+   "dundo3_00": 1.0,
+   "dundo3_01": 0.996,
+   "ref_a_es_eq": 0.99
+  },
+  "dundo3_01": {
+   "dundo3_00": 0.996,
+   "dundo3_01": 1.0,
+   "ref_a_es_eq": 0.991
+  },
+  "ref_a_es_eq": {
+   "dundo3_00": 0.99,
+   "dundo3_01": 0.991,
+   "ref_a_es_eq": 1.0
+  }
+ },
+ "coseno_resemblyzer": {
+  "dundo3_00": {
+   "dundo3_00": 1.0,
+   "dundo3_01": 0.974,
+   "ref_a_es_eq": 0.949
+  },
+  "dundo3_01": {
+   "dundo3_00": 0.974,
+   "dundo3_01": 1.0,
+   "ref_a_es_eq": 0.953
+  },
+  "ref_a_es_eq": {
+   "dundo3_00": 0.949,
+   "dundo3_01": 0.953,
+   "ref_a_es_eq": 1.0
+  }
+ }
+}

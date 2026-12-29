@@ -1,0 +1,265 @@
+{
+ "guion": "dundo3_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "d00b",
+   "texto": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de océano. Lo más extraño pasó al volver.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 101,
+     "expr_st": 3.2,
+     "dur_s": 7.44,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de océano.  Lo más extraño pasó al volver."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.78,
+     "dur_s": 8.32,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de  océano. Lo más extraño pasó al volver."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 3.02,
+     "dur_s": 8.08,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de  océano. Lo más extraño pasó al volver."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 105,
+     "expr_st": 3.09,
+     "dur_s": 7.84,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.952,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de  océano. Lo más extraño pasó al volver."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.14,
+     "dur_s": 8.0,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de océano.  Lo más extraño pasó al volver."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.38,
+     "dur_s": 8.48,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de  océano. Lo más extraño pasó al volver."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.05,
+     "dur_s": 8.24,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de  océano. Lo más extraño pasó al volver."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.74,
+     "dur_s": 7.84,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de  océano. Lo más extraño pasó al volver."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.16,
+     "p": 0.959
+    },
+    {
+     "w": "este",
+     "ini": 0.16,
+     "fin": 0.36,
+     "p": 0.991
+    },
+    {
+     "w": "bote,",
+     "ini": 0.36,
+     "fin": 0.74,
+     "p": 0.99
+    },
+    {
+     "w": "hecho",
+     "ini": 1.0,
+     "fin": 1.24,
+     "p": 0.974
+    },
+    {
+     "w": "de",
+     "ini": 1.24,
+     "fin": 1.38,
+     "p": 0.998
+    },
+    {
+     "w": "ramas,",
+     "ini": 1.38,
+     "fin": 1.84,
+     "p": 0.971
+    },
+    {
+     "w": "cuatro",
+     "ini": 2.4,
+     "fin": 2.58,
+     "p": 0.892
+    },
+    {
+     "w": "náufragos",
+     "ini": 2.58,
+     "fin": 3.32,
+     "p": 0.947
+    },
+    {
+     "w": "cruzaron",
+     "ini": 3.32,
+     "fin": 3.76,
+     "p": 0.993
+    },
+    {
+     "w": "seis",
+     "ini": 3.76,
+     "fin": 4.0,
+     "p": 0.792
+    },
+    {
+     "w": "kilómetros",
+     "ini": 4.0,
+     "fin": 4.58,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 4.58,
+     "fin": 4.74,
+     "p": 0.994
+    },
+    {
+     "w": "océano.",
+     "ini": 4.74,
+     "fin": 5.18,
+     "p": 0.96
+    },
+    {
+     "w": "Lo",
+     "ini": 5.78,
+     "fin": 5.96,
+     "p": 0.995
+    },
+    {
+     "w": "más",
+     "ini": 5.96,
+     "fin": 6.12,
+     "p": 0.994
+    },
+    {
+     "w": "extraño",
+     "ini": 6.12,
+     "fin": 6.62,
+     "p": 0.998
+    },
+    {
+     "w": "pasó",
+     "ini": 6.62,
+     "fin": 6.84,
+     "p": 0.968
+    },
+    {
+     "w": "al",
+     "ini": 6.84,
+     "fin": 7.06,
+     "p": 0.984
+    },
+    {
+     "w": "volver.",
+     "ini": 7.06,
+     "fin": 7.26,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "D00a",
+     "texto": "En este bote, hecho de ramas, cuatro náufragos cruzaron seis kilómetros de océano. Lo más extraño pasó al volver.",
+     "ini": 0.0,
+     "fin": 7.26
+    }
+   ],
+   "final_db": -37.0,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 8.13,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.998,
+ "media_expr_st": 3.2,
+ "media_f0_hz": 101.0
+}
