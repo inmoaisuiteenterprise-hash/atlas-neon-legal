@@ -1,0 +1,1158 @@
+{
+ "guion": "dundo5_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e02_1",
+   "texto": "El Dundonald había salido de Sídney en febrero, con veintiocho personas y un cargamento de trigo. Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.886,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 98,
+     "expr_st": 2.16,
+     "dur_s": 12.24,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.701,
+     "transcripcion": "El Dando Nalda había salido de Sydney en febrero, con 28 personas y un cargamento de trigo.  Llevan dos días sin ver el sol, la brújula gira sin sentido, nadie sabe con exactitud dónde están."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.886,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 3.0,
+     "dur_s": 12.88,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "El Dando Nalda había salido de Sydney en febrero, con 28 personas y un cargamento de trigo.  Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.886,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 104,
+     "expr_st": 2.84,
+     "dur_s": 13.36,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.801,
+     "transcripcion": "El Dan Donald había salido de Sydney en febrero, con 28 personas y un cargamento de trigo.  Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.857,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.06,
+     "dur_s": 13.04,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "El Dándonal David ha salido de Sydney en febrero, con 28 personas y un cargamento de trigo.  Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.912,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.7,
+     "dur_s": 13.84,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.807,
+     "transcripcion": "El Dandonalda había salido de Sydney en febrero, con 28 personas y un cargamento de trigo.  Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.912,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.62,
+     "dur_s": 13.28,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "El dándonal había salido de Sydney en febrero, con 28 personas y un cargamento de trigo.  Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.7,
+     "p": 0.886
+    },
+    {
+     "w": "Dando",
+     "ini": 0.7,
+     "fin": 0.96,
+     "p": 0.325
+    },
+    {
+     "w": "Nalda",
+     "ini": 0.96,
+     "fin": 1.28,
+     "p": 0.813
+    },
+    {
+     "w": "había",
+     "ini": 1.28,
+     "fin": 1.44,
+     "p": 0.981
+    },
+    {
+     "w": "salido",
+     "ini": 1.44,
+     "fin": 1.8,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 1.8,
+     "fin": 1.96,
+     "p": 0.993
+    },
+    {
+     "w": "Sydney",
+     "ini": 1.96,
+     "fin": 2.22,
+     "p": 0.807
+    },
+    {
+     "w": "en",
+     "ini": 2.22,
+     "fin": 2.4,
+     "p": 0.983
+    },
+    {
+     "w": "febrero,",
+     "ini": 2.4,
+     "fin": 2.88,
+     "p": 0.987
+    },
+    {
+     "w": "con",
+     "ini": 3.16,
+     "fin": 3.4,
+     "p": 0.995
+    },
+    {
+     "w": "28",
+     "ini": 3.4,
+     "fin": 3.76,
+     "p": 0.966
+    },
+    {
+     "w": "personas",
+     "ini": 3.76,
+     "fin": 4.26,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 4.26,
+     "fin": 4.62,
+     "p": 0.844
+    },
+    {
+     "w": "un",
+     "ini": 4.62,
+     "fin": 4.72,
+     "p": 0.994
+    },
+    {
+     "w": "cargamento",
+     "ini": 4.72,
+     "fin": 5.2,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 5.2,
+     "fin": 5.4,
+     "p": 0.999
+    },
+    {
+     "w": "trigo.",
+     "ini": 5.4,
+     "fin": 5.74,
+     "p": 0.99
+    },
+    {
+     "w": "Llevan",
+     "ini": 6.28,
+     "fin": 6.72,
+     "p": 0.883
+    },
+    {
+     "w": "dos",
+     "ini": 6.72,
+     "fin": 6.94,
+     "p": 0.886
+    },
+    {
+     "w": "días",
+     "ini": 6.94,
+     "fin": 7.22,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 7.22,
+     "fin": 7.46,
+     "p": 0.994
+    },
+    {
+     "w": "ver",
+     "ini": 7.46,
+     "fin": 7.6,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 7.6,
+     "fin": 7.72,
+     "p": 1.0
+    },
+    {
+     "w": "sol.",
+     "ini": 7.72,
+     "fin": 7.92,
+     "p": 0.872
+    },
+    {
+     "w": "La",
+     "ini": 8.58,
+     "fin": 8.76,
+     "p": 0.987
+    },
+    {
+     "w": "brújula",
+     "ini": 8.76,
+     "fin": 9.16,
+     "p": 0.971
+    },
+    {
+     "w": "gira",
+     "ini": 9.16,
+     "fin": 9.52,
+     "p": 0.985
+    },
+    {
+     "w": "sin",
+     "ini": 9.52,
+     "fin": 9.7,
+     "p": 0.998
+    },
+    {
+     "w": "sentido.",
+     "ini": 9.7,
+     "fin": 10.1,
+     "p": 0.999
+    },
+    {
+     "w": "Nadie",
+     "ini": 10.78,
+     "fin": 11.12,
+     "p": 0.993
+    },
+    {
+     "w": "sabe",
+     "ini": 11.12,
+     "fin": 11.34,
+     "p": 0.999
+    },
+    {
+     "w": "con",
+     "ini": 11.34,
+     "fin": 11.58,
+     "p": 0.987
+    },
+    {
+     "w": "exactitud",
+     "ini": 11.58,
+     "fin": 12.14,
+     "p": 0.992
+    },
+    {
+     "w": "dónde",
+     "ini": 12.14,
+     "fin": 12.4,
+     "p": 0.906
+    },
+    {
+     "w": "están.",
+     "ini": 12.4,
+     "fin": 12.72,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "E02a",
+     "texto": "El Dundonald había salido de Sídney en febrero, con veintiocho personas y un cargamento de trigo.",
+     "ini": 0.0,
+     "fin": 5.74
+    },
+    {
+     "id": "E02b",
+     "texto": "Llevan dos días sin ver el sol. La brújula gira sin sentido. Nadie sabe con exactitud dónde están.",
+     "ini": 6.28,
+     "fin": 12.72
+    }
+   ],
+   "final_db": -40.5,
+   "pico_db": -11.6
+  },
+  {
+   "id": "e06_3",
+   "texto": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros. Son aves. Viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 3.44,
+     "dur_s": 13.2,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 3.007,
+     "transcripcion": "Tardan unos días en entenderlo.  Bajo sus pies, la isla está llena de agujeros.  Son aves, viven bajo tierra y solo salen cuando no hay luz  a tanta velocidad que pueden derribar a un hombre."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.12,
+     "dur_s": 13.12,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros. Son aves.  Viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 3.14,
+     "dur_s": 11.76,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "Tardan unos días en entenderlo.  Bajo sus pies, la isla está llena de agujeros, son aves, viven bajo tierra y solo salen cuando  no hay luz a tanta velocidad que pueden derribar a un hombre."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.943,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 94,
+     "expr_st": 3.19,
+     "dur_s": 13.28,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros,  sonaves, viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.09,
+     "dur_s": 12.32,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros. Son aves.  Viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.914,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.79,
+     "dur_s": 13.36,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros,  sonaves, viven bajo tierra y sólo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Tardan",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.761
+    },
+    {
+     "w": "unos",
+     "ini": 0.4,
+     "fin": 0.52,
+     "p": 0.999
+    },
+    {
+     "w": "días",
+     "ini": 0.52,
+     "fin": 0.9,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 0.9,
+     "fin": 1.1,
+     "p": 0.986
+    },
+    {
+     "w": "entenderlo.",
+     "ini": 1.1,
+     "fin": 1.7,
+     "p": 0.998
+    },
+    {
+     "w": "Bajo",
+     "ini": 2.66,
+     "fin": 2.98,
+     "p": 0.983
+    },
+    {
+     "w": "sus",
+     "ini": 2.98,
+     "fin": 3.2,
+     "p": 0.987
+    },
+    {
+     "w": "pies,",
+     "ini": 3.2,
+     "fin": 3.42,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 3.98,
+     "fin": 4.06,
+     "p": 0.994
+    },
+    {
+     "w": "isla",
+     "ini": 4.06,
+     "fin": 4.34,
+     "p": 0.989
+    },
+    {
+     "w": "está",
+     "ini": 4.34,
+     "fin": 4.52,
+     "p": 0.974
+    },
+    {
+     "w": "llena",
+     "ini": 4.52,
+     "fin": 4.88,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 4.88,
+     "fin": 4.98,
+     "p": 1.0
+    },
+    {
+     "w": "agujeros.",
+     "ini": 4.98,
+     "fin": 5.5,
+     "p": 0.997
+    },
+    {
+     "w": "Son",
+     "ini": 6.16,
+     "fin": 6.48,
+     "p": 0.984
+    },
+    {
+     "w": "aves,",
+     "ini": 6.48,
+     "fin": 6.82,
+     "p": 0.913
+    },
+    {
+     "w": "viven",
+     "ini": 7.4,
+     "fin": 7.74,
+     "p": 0.979
+    },
+    {
+     "w": "bajo",
+     "ini": 7.74,
+     "fin": 7.92,
+     "p": 0.997
+    },
+    {
+     "w": "tierra",
+     "ini": 7.92,
+     "fin": 8.34,
+     "p": 0.986
+    },
+    {
+     "w": "y",
+     "ini": 8.34,
+     "fin": 8.78,
+     "p": 0.652
+    },
+    {
+     "w": "solo",
+     "ini": 8.78,
+     "fin": 8.98,
+     "p": 0.628
+    },
+    {
+     "w": "salen",
+     "ini": 8.98,
+     "fin": 9.4,
+     "p": 0.991
+    },
+    {
+     "w": "cuando",
+     "ini": 9.4,
+     "fin": 9.54,
+     "p": 0.993
+    },
+    {
+     "w": "no",
+     "ini": 9.54,
+     "fin": 9.8,
+     "p": 0.999
+    },
+    {
+     "w": "hay",
+     "ini": 9.8,
+     "fin": 9.9,
+     "p": 0.999
+    },
+    {
+     "w": "luz",
+     "ini": 9.9,
+     "fin": 10.18,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 10.18,
+     "fin": 10.6,
+     "p": 0.564
+    },
+    {
+     "w": "tanta",
+     "ini": 10.6,
+     "fin": 10.8,
+     "p": 0.997
+    },
+    {
+     "w": "velocidad",
+     "ini": 10.8,
+     "fin": 11.28,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 11.28,
+     "fin": 11.54,
+     "p": 0.998
+    },
+    {
+     "w": "pueden",
+     "ini": 11.54,
+     "fin": 11.82,
+     "p": 0.988
+    },
+    {
+     "w": "derribar",
+     "ini": 11.82,
+     "fin": 12.3,
+     "p": 0.965
+    },
+    {
+     "w": "a",
+     "ini": 12.3,
+     "fin": 12.38,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 12.38,
+     "fin": 12.52,
+     "p": 0.998
+    },
+    {
+     "w": "hombre.",
+     "ini": 12.52,
+     "fin": 12.76,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E06f",
+     "texto": "Tardan unos días en entenderlo. Bajo sus pies, la isla está llena de agujeros.",
+     "ini": 0.0,
+     "fin": 5.5
+    },
+    {
+     "id": "E06g",
+     "texto": "Son aves. Viven bajo tierra y solo salen cuando no hay luz, a tanta velocidad que pueden derribar a un hombre.",
+     "ini": 6.16,
+     "fin": 12.76
+    }
+   ],
+   "final_db": -92.6,
+   "pico_db": -12.9
+  },
+  {
+   "id": "e10_5",
+   "texto": "Quizá solo hacía zigzag contra el viento y nunca iba hacia ellos. Pero Eyre no encontró a nadie que hubiera informado de aquel fuego.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.917,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 93,
+     "expr_st": 3.23,
+     "dur_s": 7.76,
+     "vocales_s": 5.93,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Quizás solo hacía zigzag contra el viento y nunca iba hacia ellos, pero él no encontró a nadie que  hubiera informado de aquel fuego."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 95,
+     "expr_st": 2.75,
+     "dur_s": 8.0,
+     "vocales_s": 5.75,
+     "atasco": false,
+     "total": 2.818,
+     "transcripcion": "Quizás solo hacía zigzag contra el viento y nunca iba hacia ellos, pero él no encontró a nadie que hubiera informado de aquel fuego."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.875,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 3.61,
+     "dur_s": 7.92,
+     "vocales_s": 5.81,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Quizás solo hacía zigzag contra el viento y nunca iba hacia ellos.  Pero Erno encontró a nadie que hubiera informado de aquel fuego."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.875,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 96,
+     "expr_st": 3.54,
+     "dur_s": 8.0,
+     "vocales_s": 5.75,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Quizás solo hacía zigzag contra el viento, y nunca iba hacia ellos.  Pero Erno encontró a nadie que hubiera informado de aquel fuego."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.23,
+     "dur_s": 8.32,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Quizás solo hacía zigzag contra el viento y nunca iba hacia ellos, pero él no encontró  a nadie que hubiera informado de aquel fuego."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.875,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.47,
+     "dur_s": 8.24,
+     "vocales_s": 5.58,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Quizás solo hacía zigzag contra el viento y nunca iba hacia ellos, pero Erno encontró a nadie que hubiera informado de aquel fuego."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Quizás",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.711
+    },
+    {
+     "w": "solo",
+     "ini": 0.68,
+     "fin": 0.86,
+     "p": 0.599
+    },
+    {
+     "w": "hacía",
+     "ini": 0.86,
+     "fin": 1.16,
+     "p": 0.882
+    },
+    {
+     "w": "zigzag",
+     "ini": 1.16,
+     "fin": 1.6,
+     "p": 0.74
+    },
+    {
+     "w": "contra",
+     "ini": 1.6,
+     "fin": 1.9,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 1.9,
+     "fin": 2.06,
+     "p": 0.999
+    },
+    {
+     "w": "viento",
+     "ini": 2.06,
+     "fin": 2.4,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 2.4,
+     "fin": 2.8,
+     "p": 0.756
+    },
+    {
+     "w": "nunca",
+     "ini": 2.8,
+     "fin": 3.02,
+     "p": 0.999
+    },
+    {
+     "w": "iba",
+     "ini": 3.02,
+     "fin": 3.32,
+     "p": 0.974
+    },
+    {
+     "w": "hacia",
+     "ini": 3.32,
+     "fin": 3.52,
+     "p": 0.986
+    },
+    {
+     "w": "ellos.",
+     "ini": 3.52,
+     "fin": 3.8,
+     "p": 0.997
+    },
+    {
+     "w": "Pero",
+     "ini": 4.6,
+     "fin": 4.96,
+     "p": 0.952
+    },
+    {
+     "w": "Erno",
+     "ini": 4.96,
+     "fin": 5.3,
+     "p": 0.424
+    },
+    {
+     "w": "encontró",
+     "ini": 5.3,
+     "fin": 5.76,
+     "p": 0.987
+    },
+    {
+     "w": "a",
+     "ini": 5.76,
+     "fin": 5.84,
+     "p": 0.999
+    },
+    {
+     "w": "nadie",
+     "ini": 5.84,
+     "fin": 6.08,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 6.08,
+     "fin": 6.32,
+     "p": 0.991
+    },
+    {
+     "w": "hubiera",
+     "ini": 6.32,
+     "fin": 6.6,
+     "p": 0.995
+    },
+    {
+     "w": "informado",
+     "ini": 6.6,
+     "fin": 7.12,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 7.12,
+     "fin": 7.26,
+     "p": 0.996
+    },
+    {
+     "w": "aquel",
+     "ini": 7.26,
+     "fin": 7.5,
+     "p": 0.995
+    },
+    {
+     "w": "fuego.",
+     "ini": 7.5,
+     "fin": 7.68,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E10k",
+     "texto": "Quizá solo hacía zigzag contra el viento y nunca iba hacia ellos. Pero Eyre no encontró a nadie que hubiera informado de aquel fuego.",
+     "ini": 0.68,
+     "fin": 7.68
+    }
+   ],
+   "final_db": -35.6,
+   "pico_db": -12.4
+  },
+  {
+   "id": "e14_5",
+   "texto": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar. Está en nuestro archivo, y se llama Humo visto.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 2.47,
+     "dur_s": 8.72,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.859,
+     "transcripcion": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar.  Está en nuestro archivo y se llama Humo Visto."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 105,
+     "expr_st": 2.88,
+     "dur_s": 8.32,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar.  Está en nuestro archivo y se llama Humo Visto."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 104,
+     "expr_st": 3.19,
+     "dur_s": 7.6,
+     "vocales_s": 5.92,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar.  Está en nuestro archivo y se llama Humo Visto."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 3.4,
+     "dur_s": 9.52,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.997,
+     "transcripcion": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar.  Está en nuestro archivo y se llama humo visto."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 2.51,
+     "dur_s": 8.56,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar.  Está en nuestro archivo y se llama humo visto."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 107,
+     "expr_st": 2.68,
+     "dur_s": 8.96,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.889,
+     "transcripcion": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar.  Está en nuestro archivo y se llama humo visto."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.66,
+     "fin": 1.22,
+     "p": 0.893
+    },
+    {
+     "w": "cuanto",
+     "ini": 1.22,
+     "fin": 1.38,
+     "p": 0.997
+    },
+    {
+     "w": "al",
+     "ini": 1.38,
+     "fin": 1.58,
+     "p": 0.982
+    },
+    {
+     "w": "hombre",
+     "ini": 1.58,
+     "fin": 1.78,
+     "p": 0.979
+    },
+    {
+     "w": "de",
+     "ini": 1.78,
+     "fin": 1.92,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 1.92,
+     "fin": 2.04,
+     "p": 0.982
+    },
+    {
+     "w": "tabla,",
+     "ini": 2.04,
+     "fin": 2.42,
+     "p": 0.981
+    },
+    {
+     "w": "su",
+     "ini": 3.0,
+     "fin": 3.12,
+     "p": 0.986
+    },
+    {
+     "w": "historia",
+     "ini": 3.12,
+     "fin": 3.46,
+     "p": 0.998
+    },
+    {
+     "w": "empieza",
+     "ini": 3.46,
+     "fin": 3.82,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 3.82,
+     "fin": 4.1,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 4.1,
+     "fin": 4.28,
+     "p": 0.997
+    },
+    {
+     "w": "humo",
+     "ini": 4.28,
+     "fin": 4.56,
+     "p": 0.987
+    },
+    {
+     "w": "que",
+     "ini": 4.56,
+     "fin": 4.68,
+     "p": 0.998
+    },
+    {
+     "w": "nadie",
+     "ini": 4.68,
+     "fin": 4.92,
+     "p": 1.0
+    },
+    {
+     "w": "supo",
+     "ini": 4.92,
+     "fin": 5.3,
+     "p": 0.985
+    },
+    {
+     "w": "explicar.",
+     "ini": 5.3,
+     "fin": 5.76,
+     "p": 0.999
+    },
+    {
+     "w": "Está",
+     "ini": 6.54,
+     "fin": 6.9,
+     "p": 0.958
+    },
+    {
+     "w": "en",
+     "ini": 6.9,
+     "fin": 7.06,
+     "p": 0.998
+    },
+    {
+     "w": "nuestro",
+     "ini": 7.06,
+     "fin": 7.2,
+     "p": 0.997
+    },
+    {
+     "w": "archivo",
+     "ini": 7.2,
+     "fin": 7.76,
+     "p": 0.987
+    },
+    {
+     "w": "y",
+     "ini": 7.76,
+     "fin": 8.38,
+     "p": 0.666
+    },
+    {
+     "w": "se",
+     "ini": 8.38,
+     "fin": 8.5,
+     "p": 0.998
+    },
+    {
+     "w": "llama",
+     "ini": 8.5,
+     "fin": 8.78,
+     "p": 0.998
+    },
+    {
+     "w": "humo",
+     "ini": 8.78,
+     "fin": 9.16,
+     "p": 0.699
+    },
+    {
+     "w": "visto.",
+     "ini": 9.16,
+     "fin": 9.36,
+     "p": 0.619
+    }
+   ],
+   "frases": [
+    {
+     "id": "E14i",
+     "texto": "En cuanto al hombre de la tabla, su historia empieza con un humo que nadie supo explicar. Está en nuestro archivo, y se llama Humo visto.",
+     "ini": 0.66,
+     "fin": 9.36
+    }
+   ],
+   "final_db": -30.2,
+   "pico_db": -13.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 44.34,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.94,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.362,
+ "media_f0_hz": 100.75
+}

@@ -1,0 +1,905 @@
+{
+ "guion": "dundo5_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e02_2",
+   "texto": "Y pasada la medianoche, el vigía grita: tierra. Ya no hay espacio para girar. El mar los mete de espaldas en una grieta de la pared. En la roca hay una cueva que la atraviesa entera. Con cada ola, suena.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.88,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "Y pasada la medianoche, el vigía grita, tierra. Ya no hay espacio para girar. El mar los mete  de espaldas en una grieta de la pared. En la roca hay una cueva que la atraviesa entera.  Con cada ola, suena."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.63,
+     "dur_s": 15.12,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Y pasada la medianoche, el vigía grita, tierra. Ya no hay espacio para girar. El mar los mete de espaldas en una grieta de la pared.  En la roca hay una cueva que la atraviesa entera. Con cada ola, suena."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.927,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 2.73,
+     "dur_s": 13.84,
+     "vocales_s": 4.99,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "Y pasada la media noche, el vigia grita, tierra, ya no hay espacio para girar, el mar los mete  de espaldas en una grieta de la pared, en la roca hay una cueva que la atraviesa entera,  con cada ola suena."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.74,
+     "dur_s": 15.84,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "Y pasada la medianoche, el vigia grita, tierra. Ya no hay espacio para girar. El mar los mete  de espaldas en una grieta de la pared. En la roca hay una cueva que la atraviesa entera.  Con cada ola, suena."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 1.96,
+     "dur_s": 14.24,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.781,
+     "transcripcion": "Y pasada la medianoche, el vigía grita, tierra. Ya no hay espacio para girar.  El mar los mete de espaldas en una grieta de la pared.  En la roca hay una cueva que la atraviesa entera. Con cada ola, suena."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 102,
+     "expr_st": 2.42,
+     "dur_s": 15.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "Y pasada la medianoche, el vigía grita, tierra. Ya no hay espacio para girar. El mar los mete  de espaldas en una grieta de la pared. En la roca hay una cueva que la atraviesa  entera. Con cada ola, suena."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.603
+    },
+    {
+     "w": "pasada",
+     "ini": 0.6,
+     "fin": 1.0,
+     "p": 0.977
+    },
+    {
+     "w": "la",
+     "ini": 1.0,
+     "fin": 1.12,
+     "p": 0.945
+    },
+    {
+     "w": "medianoche,",
+     "ini": 1.12,
+     "fin": 1.78,
+     "p": 0.893
+    },
+    {
+     "w": "el",
+     "ini": 2.24,
+     "fin": 2.3,
+     "p": 0.845
+    },
+    {
+     "w": "vigía",
+     "ini": 2.3,
+     "fin": 2.66,
+     "p": 0.831
+    },
+    {
+     "w": "grita,",
+     "ini": 2.66,
+     "fin": 3.0,
+     "p": 0.996
+    },
+    {
+     "w": "tierra.",
+     "ini": 3.64,
+     "fin": 3.9,
+     "p": 0.697
+    },
+    {
+     "w": "Ya",
+     "ini": 4.68,
+     "fin": 4.96,
+     "p": 0.954
+    },
+    {
+     "w": "no",
+     "ini": 4.96,
+     "fin": 5.14,
+     "p": 0.999
+    },
+    {
+     "w": "hay",
+     "ini": 5.14,
+     "fin": 5.32,
+     "p": 0.998
+    },
+    {
+     "w": "espacio",
+     "ini": 5.32,
+     "fin": 5.66,
+     "p": 0.995
+    },
+    {
+     "w": "para",
+     "ini": 5.66,
+     "fin": 5.9,
+     "p": 0.999
+    },
+    {
+     "w": "girar.",
+     "ini": 5.9,
+     "fin": 6.3,
+     "p": 0.996
+    },
+    {
+     "w": "El",
+     "ini": 6.72,
+     "fin": 6.82,
+     "p": 0.983
+    },
+    {
+     "w": "mar",
+     "ini": 6.82,
+     "fin": 7.0,
+     "p": 0.984
+    },
+    {
+     "w": "los",
+     "ini": 7.0,
+     "fin": 7.22,
+     "p": 0.983
+    },
+    {
+     "w": "mete",
+     "ini": 7.22,
+     "fin": 7.48,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 7.48,
+     "fin": 7.64,
+     "p": 0.958
+    },
+    {
+     "w": "espaldas",
+     "ini": 7.64,
+     "fin": 8.12,
+     "p": 0.993
+    },
+    {
+     "w": "en",
+     "ini": 8.12,
+     "fin": 8.24,
+     "p": 0.992
+    },
+    {
+     "w": "una",
+     "ini": 8.24,
+     "fin": 8.38,
+     "p": 0.999
+    },
+    {
+     "w": "grieta",
+     "ini": 8.38,
+     "fin": 8.74,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 8.74,
+     "fin": 8.86,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 8.86,
+     "fin": 8.96,
+     "p": 0.999
+    },
+    {
+     "w": "pared.",
+     "ini": 8.96,
+     "fin": 9.28,
+     "p": 0.995
+    },
+    {
+     "w": "En",
+     "ini": 9.7,
+     "fin": 9.82,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 9.82,
+     "fin": 9.9,
+     "p": 0.997
+    },
+    {
+     "w": "roca",
+     "ini": 9.9,
+     "fin": 10.24,
+     "p": 0.991
+    },
+    {
+     "w": "hay",
+     "ini": 10.24,
+     "fin": 10.48,
+     "p": 0.968
+    },
+    {
+     "w": "una",
+     "ini": 10.48,
+     "fin": 10.64,
+     "p": 0.998
+    },
+    {
+     "w": "cueva",
+     "ini": 10.64,
+     "fin": 11.0,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 11.0,
+     "fin": 11.12,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 11.12,
+     "fin": 11.24,
+     "p": 0.988
+    },
+    {
+     "w": "atraviesa",
+     "ini": 11.24,
+     "fin": 11.7,
+     "p": 0.937
+    },
+    {
+     "w": "entera.",
+     "ini": 11.7,
+     "fin": 12.04,
+     "p": 0.986
+    },
+    {
+     "w": "Con",
+     "ini": 12.62,
+     "fin": 12.74,
+     "p": 0.979
+    },
+    {
+     "w": "cada",
+     "ini": 12.74,
+     "fin": 12.98,
+     "p": 0.992
+    },
+    {
+     "w": "ola,",
+     "ini": 12.98,
+     "fin": 13.34,
+     "p": 0.895
+    },
+    {
+     "w": "suena.",
+     "ini": 13.7,
+     "fin": 14.02,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "E02c",
+     "texto": "Y pasada la medianoche, el vigía grita: tierra.",
+     "ini": 0.0,
+     "fin": 3.9
+    },
+    {
+     "id": "E02d",
+     "texto": "Ya no hay espacio para girar. El mar los mete de espaldas en una grieta de la pared.",
+     "ini": 4.68,
+     "fin": 9.28
+    },
+    {
+     "id": "E02e",
+     "texto": "En la roca hay una cueva que la atraviesa entera. Con cada ola, suena.",
+     "ini": 9.7,
+     "fin": 14.02
+    }
+   ],
+   "final_db": -81.4,
+   "pico_db": -11.9
+  },
+  {
+   "id": "e06_4",
+   "texto": "El misterio se acaba. El miedo, no. Desde entonces, casi nadie sale después de anochecer.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.31,
+     "dur_s": 7.44,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "El misterio se acaba. El miedo, no. Desde entonces, casi nadie sale después de anochecer."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 1.87,
+     "dur_s": 6.88,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "El misterio se acaba. El miedo no. Desde entonces, casi nadie sale después de anochecer."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.69,
+     "dur_s": 7.36,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.892,
+     "transcripcion": "El misterio se acaba. El miedo, no. Desde entonces, casi nadie sale después de anochecer."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 2.17,
+     "dur_s": 7.04,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.814,
+     "transcripcion": "El misterio se acaba. El miedo, no. Desde entonces, casi nadie sale después de anochecer."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.18,
+     "dur_s": 7.28,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "El misterio se acaba. El miedo, no. Desde entonces, casi nadie sale después de anochecer."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.74,
+     "dur_s": 6.64,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.898,
+     "transcripcion": "El misterio se acaba. El miedo, no. Desde entonces casi nadie sale después de anochecer."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.6,
+     "p": 0.859
+    },
+    {
+     "w": "misterio",
+     "ini": 0.6,
+     "fin": 1.04,
+     "p": 0.987
+    },
+    {
+     "w": "se",
+     "ini": 1.04,
+     "fin": 1.14,
+     "p": 0.997
+    },
+    {
+     "w": "acaba.",
+     "ini": 1.14,
+     "fin": 1.46,
+     "p": 0.995
+    },
+    {
+     "w": "El",
+     "ini": 1.98,
+     "fin": 2.1,
+     "p": 0.942
+    },
+    {
+     "w": "miedo,",
+     "ini": 2.1,
+     "fin": 2.38,
+     "p": 0.991
+    },
+    {
+     "w": "no.",
+     "ini": 2.76,
+     "fin": 3.0,
+     "p": 0.959
+    },
+    {
+     "w": "Desde",
+     "ini": 3.54,
+     "fin": 3.82,
+     "p": 0.993
+    },
+    {
+     "w": "entonces",
+     "ini": 3.82,
+     "fin": 4.22,
+     "p": 0.995
+    },
+    {
+     "w": "casi",
+     "ini": 4.22,
+     "fin": 4.6,
+     "p": 0.664
+    },
+    {
+     "w": "nadie",
+     "ini": 4.6,
+     "fin": 4.98,
+     "p": 0.999
+    },
+    {
+     "w": "sale",
+     "ini": 4.98,
+     "fin": 5.3,
+     "p": 0.977
+    },
+    {
+     "w": "después",
+     "ini": 5.3,
+     "fin": 5.62,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 5.62,
+     "fin": 5.8,
+     "p": 0.999
+    },
+    {
+     "w": "anochecer.",
+     "ini": 5.8,
+     "fin": 6.28,
+     "p": 0.984
+    }
+   ],
+   "frases": [
+    {
+     "id": "E06h",
+     "texto": "El misterio se acaba. El miedo, no. Desde entonces, casi nadie sale después de anochecer.",
+     "ini": 0.0,
+     "fin": 6.28
+    }
+   ],
+   "final_db": -65.7,
+   "pico_db": -12.9
+  },
+  {
+   "id": "e11_1",
+   "texto": "En octubre lo intentan otros cuatro. Knudsen, Walters, Grattan y Eyre. Esta vez se llevan el fuego. Lo encierran en un bloque de tierra y lo alimentan con astillas durante todo el viaje, a unos centímetros del agua.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.921,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.36,
+     "dur_s": 14.32,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "En octubre lo intentan otros cuatro, Knudsen-Walters-Gratanier. Esta vez se  llevan el fuego, lo encierran en un bloque de tierra y lo alimentan con  astillas durante todo el viaje a unos centímetros del agua."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 102,
+     "expr_st": 2.75,
+     "dur_s": 14.24,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "En octubre lo intentan otros cuatro.  Knutzen, Wolters, Gratan y Er.  Esta vez se llevan el fuego.  Lo encierran en un bloque de tierra  y lo alimentan con astillas durante todo el viaje,  a unos centímetros del agua."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 103,
+     "expr_st": 3.57,
+     "dur_s": 14.56,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 3.001,
+     "transcripcion": "En octubre lo intentan otros cuatro, Knudsen, Walters, Grattan y Err. Esta vez se llevan el fuego,  lo encierran en un bloque de tierra y lo alimentan con astillas durante todo el viaje, a unos centímetros del agua."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 1.89,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.721,
+     "transcripcion": "En octubre lo intentan otros cuatro, Knudsen, Walters, Gratan y Er. Esta vez se llevan el  fuego, lo encierran en un bloque de tierra y lo alimentan con astillas durante todo el  viaje, a unos centímetros del agua."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.921,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 2.57,
+     "dur_s": 15.76,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "En octubre lo intentan otros cuatro, Knudsen, Wolters, Gratan y Er. Esta vez se llevan el fuego.  Lo encierran en un bloque de tierra y lo alimentan con astillas durante todo el viaje a unos centímetros del agua."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.895,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 2.77,
+     "dur_s": 14.56,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.801,
+     "transcripcion": "En octubre lo intentan otros cuatro, Knudsen, Wolters, Grattanier. Esta vez se llevan el  fuego, lo encierran en un bloque de tierra y lo alimentan con astillas durante todo el  viaje, a unos centímetros del agua."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.899
+    },
+    {
+     "w": "octubre",
+     "ini": 0.48,
+     "fin": 0.94,
+     "p": 0.991
+    },
+    {
+     "w": "lo",
+     "ini": 0.94,
+     "fin": 1.06,
+     "p": 0.974
+    },
+    {
+     "w": "intentan",
+     "ini": 1.06,
+     "fin": 1.5,
+     "p": 0.997
+    },
+    {
+     "w": "otros",
+     "ini": 1.5,
+     "fin": 1.68,
+     "p": 0.997
+    },
+    {
+     "w": "cuatro,",
+     "ini": 1.68,
+     "fin": 2.06,
+     "p": 0.871
+    },
+    {
+     "w": "Knudsen,",
+     "ini": 2.7,
+     "fin": 3.34,
+     "p": 0.784
+    },
+    {
+     "w": "Walters,",
+     "ini": 3.66,
+     "fin": 4.14,
+     "p": 0.892
+    },
+    {
+     "w": "Grattan",
+     "ini": 4.58,
+     "fin": 4.92,
+     "p": 0.624
+    },
+    {
+     "w": "y",
+     "ini": 4.92,
+     "fin": 5.22,
+     "p": 0.967
+    },
+    {
+     "w": "Err.",
+     "ini": 5.22,
+     "fin": 6.22,
+     "p": 0.452
+    },
+    {
+     "w": "Esta",
+     "ini": 6.22,
+     "fin": 6.44,
+     "p": 0.979
+    },
+    {
+     "w": "vez",
+     "ini": 6.44,
+     "fin": 6.64,
+     "p": 0.994
+    },
+    {
+     "w": "se",
+     "ini": 6.64,
+     "fin": 6.78,
+     "p": 0.994
+    },
+    {
+     "w": "llevan",
+     "ini": 6.78,
+     "fin": 7.08,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 7.08,
+     "fin": 7.18,
+     "p": 0.995
+    },
+    {
+     "w": "fuego,",
+     "ini": 7.18,
+     "fin": 7.44,
+     "p": 0.993
+    },
+    {
+     "w": "lo",
+     "ini": 8.22,
+     "fin": 8.32,
+     "p": 0.992
+    },
+    {
+     "w": "encierran",
+     "ini": 8.32,
+     "fin": 8.76,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 8.76,
+     "fin": 8.86,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 8.86,
+     "fin": 8.98,
+     "p": 0.998
+    },
+    {
+     "w": "bloque",
+     "ini": 8.98,
+     "fin": 9.22,
+     "p": 0.968
+    },
+    {
+     "w": "de",
+     "ini": 9.22,
+     "fin": 9.4,
+     "p": 0.999
+    },
+    {
+     "w": "tierra",
+     "ini": 9.4,
+     "fin": 9.74,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 9.74,
+     "fin": 10.24,
+     "p": 0.912
+    },
+    {
+     "w": "lo",
+     "ini": 10.24,
+     "fin": 10.36,
+     "p": 0.996
+    },
+    {
+     "w": "alimentan",
+     "ini": 10.36,
+     "fin": 10.8,
+     "p": 0.997
+    },
+    {
+     "w": "con",
+     "ini": 10.8,
+     "fin": 10.92,
+     "p": 0.996
+    },
+    {
+     "w": "astillas",
+     "ini": 10.92,
+     "fin": 11.34,
+     "p": 0.931
+    },
+    {
+     "w": "durante",
+     "ini": 11.34,
+     "fin": 11.58,
+     "p": 0.997
+    },
+    {
+     "w": "todo",
+     "ini": 11.58,
+     "fin": 11.94,
+     "p": 0.99
+    },
+    {
+     "w": "el",
+     "ini": 11.94,
+     "fin": 12.12,
+     "p": 1.0
+    },
+    {
+     "w": "viaje,",
+     "ini": 12.12,
+     "fin": 12.4,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 12.94,
+     "fin": 13.04,
+     "p": 0.996
+    },
+    {
+     "w": "unos",
+     "ini": 13.04,
+     "fin": 13.2,
+     "p": 0.993
+    },
+    {
+     "w": "centímetros",
+     "ini": 13.2,
+     "fin": 13.7,
+     "p": 0.988
+    },
+    {
+     "w": "del",
+     "ini": 13.7,
+     "fin": 13.94,
+     "p": 0.967
+    },
+    {
+     "w": "agua.",
+     "ini": 13.94,
+     "fin": 14.14,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E11a",
+     "texto": "En octubre lo intentan otros cuatro. Knudsen, Walters, Grattan y Eyre. Esta vez se llevan el fuego.",
+     "ini": 0.0,
+     "fin": 7.44
+    },
+    {
+     "id": "E11b",
+     "texto": "Lo encierran en un bloque de tierra y lo alimentan con astillas durante todo el viaje, a unos centímetros del agua.",
+     "ini": 8.22,
+     "fin": 14.14
+    }
+   ],
+   "final_db": -78.1,
+   "pico_db": -11.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 36.25,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.991,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.063,
+ "media_f0_hz": 98.667
+}

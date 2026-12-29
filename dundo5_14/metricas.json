@@ -1,0 +1,1067 @@
+{
+ "guion": "dundo5_14.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e05_2",
+   "texto": "Cuando se levanta, ven el mar por todas partes. La caseta existe. Pero está en la otra isla, a más de seis kilómetros. La suya mide menos de tres kilómetros cuadrados. No tiene ni un árbol. Se llama Disappointment. Decepción.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.61,
+     "dur_s": 15.6,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "Cuando se levanta, ven el mar por todas partes. La caseta existe, pero está en la otra isla, a más de seis kilómetros.  La suya mide menos de tres kilómetros cuadrados. No tiene ni un árbol. Se llama Disappointment. Decepción."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.32,
+     "dur_s": 17.2,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Cuando se levanta, ven el mar por todas partes. La caseta existe, pero está en la otra isla  a más de seis kilómetros. La suya mide menos de tres kilómetros cuadrados. No tiene ni  un árbol. Se llama Disappointment. Decepción."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.62,
+     "dur_s": 16.48,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Cuando se levanta, ven el mar por todas partes.  La caseta existe, pero está en la otra isla, a más de seis kilómetros.  La suya mide menos de tres kilómetros cuadrados.  No tiene ni un árbol, se llama Disappointment, decepción."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.96,
+     "dur_s": 17.12,
+     "vocales_s": 4.15,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "Cuando se levanta, ven el mar por todas partes. La caseta existe, pero está en la otra isla,  a más de seis kilómetros. La suya mide menos de tres kilómetros cuadrados. No tiene ni  un árbol. Se llama Disappointment, decepción."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.81,
+     "dur_s": 17.12,
+     "vocales_s": 4.15,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "Cuando se levanta ven el mar por todas partes, la caseta existe, pero está en la otra isla  a más de seis kilómetros, la suya mide menos de tres kilómetros cuadrados, no tiene ni  un árbol, se llama Disappointment, decepción."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.49,
+     "dur_s": 15.04,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Cuando se levanta ven el mar por todas partes. La caseta existe, pero está en la otra isla,  a más de seis kilómetros. La suya mide menos de tres kilómetros cuadrados. No tiene ni un árbol,  se llama Disappointment. Decepción."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Cuando",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.847
+    },
+    {
+     "w": "se",
+     "ini": 0.78,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "levanta,",
+     "ini": 0.98,
+     "fin": 1.58,
+     "p": 0.998
+    },
+    {
+     "w": "ven",
+     "ini": 1.86,
+     "fin": 2.0,
+     "p": 0.967
+    },
+    {
+     "w": "el",
+     "ini": 2.0,
+     "fin": 2.16,
+     "p": 0.999
+    },
+    {
+     "w": "mar",
+     "ini": 2.16,
+     "fin": 2.34,
+     "p": 0.984
+    },
+    {
+     "w": "por",
+     "ini": 2.34,
+     "fin": 2.58,
+     "p": 0.996
+    },
+    {
+     "w": "todas",
+     "ini": 2.58,
+     "fin": 2.8,
+     "p": 0.997
+    },
+    {
+     "w": "partes.",
+     "ini": 2.8,
+     "fin": 3.24,
+     "p": 1.0
+    },
+    {
+     "w": "La",
+     "ini": 4.22,
+     "fin": 4.42,
+     "p": 0.99
+    },
+    {
+     "w": "caseta",
+     "ini": 4.42,
+     "fin": 4.78,
+     "p": 0.913
+    },
+    {
+     "w": "existe,",
+     "ini": 4.78,
+     "fin": 5.14,
+     "p": 0.998
+    },
+    {
+     "w": "pero",
+     "ini": 6.0,
+     "fin": 6.3,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 6.3,
+     "fin": 6.54,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 6.54,
+     "fin": 6.66,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 6.66,
+     "fin": 6.74,
+     "p": 0.998
+    },
+    {
+     "w": "otra",
+     "ini": 6.74,
+     "fin": 6.94,
+     "p": 0.995
+    },
+    {
+     "w": "isla,",
+     "ini": 6.94,
+     "fin": 7.36,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 7.84,
+     "fin": 7.94,
+     "p": 0.997
+    },
+    {
+     "w": "más",
+     "ini": 7.94,
+     "fin": 8.08,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 8.08,
+     "fin": 8.24,
+     "p": 0.999
+    },
+    {
+     "w": "seis",
+     "ini": 8.24,
+     "fin": 8.46,
+     "p": 0.658
+    },
+    {
+     "w": "kilómetros.",
+     "ini": 8.46,
+     "fin": 9.04,
+     "p": 0.993
+    },
+    {
+     "w": "La",
+     "ini": 9.64,
+     "fin": 9.74,
+     "p": 0.984
+    },
+    {
+     "w": "suya",
+     "ini": 9.74,
+     "fin": 10.06,
+     "p": 0.98
+    },
+    {
+     "w": "mide",
+     "ini": 10.06,
+     "fin": 10.34,
+     "p": 0.991
+    },
+    {
+     "w": "menos",
+     "ini": 10.34,
+     "fin": 10.58,
+     "p": 0.898
+    },
+    {
+     "w": "de",
+     "ini": 10.58,
+     "fin": 10.8,
+     "p": 0.998
+    },
+    {
+     "w": "tres",
+     "ini": 10.8,
+     "fin": 11.0,
+     "p": 0.943
+    },
+    {
+     "w": "kilómetros",
+     "ini": 11.0,
+     "fin": 11.54,
+     "p": 0.996
+    },
+    {
+     "w": "cuadrados.",
+     "ini": 11.54,
+     "fin": 12.06,
+     "p": 0.997
+    },
+    {
+     "w": "No",
+     "ini": 12.86,
+     "fin": 13.14,
+     "p": 0.977
+    },
+    {
+     "w": "tiene",
+     "ini": 13.14,
+     "fin": 13.36,
+     "p": 0.962
+    },
+    {
+     "w": "ni",
+     "ini": 13.36,
+     "fin": 13.58,
+     "p": 0.985
+    },
+    {
+     "w": "un",
+     "ini": 13.58,
+     "fin": 13.68,
+     "p": 0.998
+    },
+    {
+     "w": "árbol.",
+     "ini": 13.68,
+     "fin": 14.02,
+     "p": 0.998
+    },
+    {
+     "w": "Se",
+     "ini": 14.64,
+     "fin": 14.8,
+     "p": 0.991
+    },
+    {
+     "w": "llama",
+     "ini": 14.8,
+     "fin": 15.02,
+     "p": 0.996
+    },
+    {
+     "w": "Disappointment,",
+     "ini": 15.02,
+     "fin": 15.84,
+     "p": 0.845
+    },
+    {
+     "w": "decepción.",
+     "ini": 16.36,
+     "fin": 17.02,
+     "p": 0.863
+    }
+   ],
+   "frases": [
+    {
+     "id": "E05c",
+     "texto": "Cuando se levanta, ven el mar por todas partes.",
+     "ini": 0.0,
+     "fin": 3.24
+    },
+    {
+     "id": "E05d",
+     "texto": "La caseta existe. Pero está en la otra isla, a más de seis kilómetros.",
+     "ini": 4.22,
+     "fin": 9.04
+    },
+    {
+     "id": "E05e",
+     "texto": "La suya mide menos de tres kilómetros cuadrados. No tiene ni un árbol. Se llama Disappointment. Decepción.",
+     "ini": 9.64,
+     "fin": 17.02
+    }
+   ],
+   "final_db": -47.1,
+   "pico_db": -11.8
+  },
+  {
+   "id": "e10_1",
+   "texto": "El 23 de agosto, varios hombres ven algo que no debería estar ahí. Un tronco, solo, en una isla sin árboles. Es demasiado recto. Lo arrancan. La punta está cortada con un hacha. Alguien había estado allí antes que ellos.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.977,
+     "f0_hz": 98,
+     "expr_st": 2.77,
+     "dur_s": 16.08,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "El 23 de agosto, varios hombres ven algo que no debería estar ahí.  Un tronco, solo, en una isla sin árboles, es demasiado recto.  Lo arrancan, la punta está cortada con un hacha, alguien había estado allí antes que ellos."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.91,
+     "dur_s": 15.12,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "El 23 de agosto, varios hombres ven algo que no debería estar ahí. Un tronco, solo, en una isla sin árboles.  Es demasiado recto. Lo arrancan. La punta está cortada con un hacha.  Alguien había estado allí antes que ellos."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 2.88,
+     "dur_s": 15.76,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "El 23 de agosto, varios hombres ven algo que no debería estar ahí. Un tronco, solo, en una isla sin árboles. Es demasiado recto. Lo arrancan. La punta está cortada con un hacha. Alguien había estado allí antes que ellos."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.53,
+     "dur_s": 16.16,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "El 23 de agosto, varios hombres ven algo que no debería estar ahí.  Un tronco, solo, en una isla sin árboles.  Es demasiado recto. Lo arrancan. La punta está cortada con un hacha.  Alguien había estado allí antes que ellos."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.49,
+     "dur_s": 16.24,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "El 23 de agosto, varios hombres ven algo que no debería estar ahí.  Un tronco, solo, en una isla sin árboles, es demasiado recto.  Lo arrancan. La punta está cortada con un hacha.  Alguien había estado allí antes que ellos."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.83,
+     "dur_s": 15.6,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "El 23 de agosto, varios hombres ven algo que no debería estar ahí.  Un tronco, solo, en una isla sin árboles, es demasiado recto.  Lo arrancan, la punta está cortada con un hacha.  Alguien había estado allí antes que ellos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.58,
+     "p": 0.914
+    },
+    {
+     "w": "23",
+     "ini": 0.58,
+     "fin": 1.04,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 1.04,
+     "fin": 1.24,
+     "p": 0.995
+    },
+    {
+     "w": "agosto,",
+     "ini": 1.24,
+     "fin": 1.62,
+     "p": 0.934
+    },
+    {
+     "w": "varios",
+     "ini": 1.94,
+     "fin": 2.26,
+     "p": 0.998
+    },
+    {
+     "w": "hombres",
+     "ini": 2.26,
+     "fin": 2.56,
+     "p": 0.997
+    },
+    {
+     "w": "ven",
+     "ini": 2.56,
+     "fin": 2.8,
+     "p": 0.995
+    },
+    {
+     "w": "algo",
+     "ini": 2.8,
+     "fin": 3.08,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 3.08,
+     "fin": 3.26,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 3.26,
+     "fin": 3.44,
+     "p": 0.995
+    },
+    {
+     "w": "debería",
+     "ini": 3.44,
+     "fin": 3.84,
+     "p": 0.992
+    },
+    {
+     "w": "estar",
+     "ini": 3.84,
+     "fin": 4.02,
+     "p": 0.995
+    },
+    {
+     "w": "ahí.",
+     "ini": 4.02,
+     "fin": 4.26,
+     "p": 0.978
+    },
+    {
+     "w": "Un",
+     "ini": 4.84,
+     "fin": 5.02,
+     "p": 0.967
+    },
+    {
+     "w": "tronco,",
+     "ini": 5.02,
+     "fin": 5.46,
+     "p": 0.99
+    },
+    {
+     "w": "solo,",
+     "ini": 5.78,
+     "fin": 6.16,
+     "p": 0.849
+    },
+    {
+     "w": "en",
+     "ini": 6.66,
+     "fin": 6.84,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 6.84,
+     "fin": 7.0,
+     "p": 0.99
+    },
+    {
+     "w": "isla",
+     "ini": 7.0,
+     "fin": 7.3,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 7.3,
+     "fin": 7.48,
+     "p": 0.994
+    },
+    {
+     "w": "árboles.",
+     "ini": 7.48,
+     "fin": 7.86,
+     "p": 0.996
+    },
+    {
+     "w": "Es",
+     "ini": 8.44,
+     "fin": 8.62,
+     "p": 0.968
+    },
+    {
+     "w": "demasiado",
+     "ini": 8.62,
+     "fin": 9.0,
+     "p": 0.999
+    },
+    {
+     "w": "recto.",
+     "ini": 9.0,
+     "fin": 9.52,
+     "p": 0.993
+    },
+    {
+     "w": "Lo",
+     "ini": 10.06,
+     "fin": 10.18,
+     "p": 0.967
+    },
+    {
+     "w": "arrancan.",
+     "ini": 10.18,
+     "fin": 10.62,
+     "p": 0.981
+    },
+    {
+     "w": "La",
+     "ini": 11.04,
+     "fin": 11.2,
+     "p": 0.988
+    },
+    {
+     "w": "punta",
+     "ini": 11.2,
+     "fin": 11.48,
+     "p": 0.998
+    },
+    {
+     "w": "está",
+     "ini": 11.48,
+     "fin": 11.64,
+     "p": 0.974
+    },
+    {
+     "w": "cortada",
+     "ini": 11.64,
+     "fin": 12.1,
+     "p": 0.997
+    },
+    {
+     "w": "con",
+     "ini": 12.1,
+     "fin": 12.26,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 12.26,
+     "fin": 12.4,
+     "p": 0.804
+    },
+    {
+     "w": "hacha.",
+     "ini": 12.4,
+     "fin": 12.64,
+     "p": 0.958
+    },
+    {
+     "w": "Alguien",
+     "ini": 13.16,
+     "fin": 13.46,
+     "p": 0.938
+    },
+    {
+     "w": "había",
+     "ini": 13.46,
+     "fin": 13.64,
+     "p": 0.991
+    },
+    {
+     "w": "estado",
+     "ini": 13.64,
+     "fin": 13.92,
+     "p": 0.998
+    },
+    {
+     "w": "allí",
+     "ini": 13.92,
+     "fin": 14.24,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 14.24,
+     "fin": 14.48,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 14.48,
+     "fin": 14.72,
+     "p": 0.99
+    },
+    {
+     "w": "ellos.",
+     "ini": 14.72,
+     "fin": 14.92,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E10a",
+     "texto": "El 23 de agosto, varios hombres ven algo que no debería estar ahí. Un tronco, solo, en una isla sin árboles.",
+     "ini": 0.0,
+     "fin": 7.86
+    },
+    {
+     "id": "E10b",
+     "texto": "Es demasiado recto. Lo arrancan. La punta está cortada con un hacha.",
+     "ini": 8.44,
+     "fin": 12.64
+    },
+    {
+     "id": "E10c",
+     "texto": "Alguien había estado allí antes que ellos.",
+     "ini": 13.16,
+     "fin": 14.92
+    }
+   ],
+   "final_db": -27.3,
+   "pico_db": -13.0
+  },
+  {
+   "id": "e14_1",
+   "texto": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor. Han pasado 254 días. En Londres, la familia de Eyre lo daba por perdido. Recibe un telegrama con dos palabras. Rescatado. Charlie.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.747,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 16.24,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.66,
+     "transcripcion": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor.  Han pasado 254 días. En Londres, la familia de ER lo daba por perdido.  Recibe un telegrama con dos palabras, rescatado. Charly."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.49,
+     "dur_s": 16.72,
+     "vocales_s": 3.95,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor.  Han pasado 254 días. En Londres, la familia de ER lo daba por perdido.  Recibe un telegrama con dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.98,
+     "dur_s": 16.88,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor.  Han pasado 254 días. En Londres, la familia de Air lo daba por perdido.  Recibe un telegrama con dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.921,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 94,
+     "expr_st": 2.77,
+     "dur_s": 15.44,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.828,
+     "transcripcion": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor.  Han pasado 254 días. En Londres, la familia de Erlodaba por perdido.  Recibe un telegrama con dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 3.35,
+     "dur_s": 17.84,
+     "vocales_s": 3.7,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor.  Han pasado 254 días. En Londres, la familia de air lo daba por perdido.  Recibe un telegrama con dos palabras. Rescatado. Charlie."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.05,
+     "dur_s": 16.64,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor.  Han pasado 254 días. En Londres, la familia de Air lo daba por perdido.  Recibe un telegrama con dos palabras. Rescatado. Charlie."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.96
+    },
+    {
+     "w": "pocos",
+     "ini": 0.88,
+     "fin": 1.18,
+     "p": 0.999
+    },
+    {
+     "w": "viajes",
+     "ini": 1.18,
+     "fin": 1.54,
+     "p": 0.998
+    },
+    {
+     "w": "están",
+     "ini": 1.54,
+     "fin": 1.84,
+     "p": 0.982
+    },
+    {
+     "w": "todos",
+     "ini": 1.84,
+     "fin": 2.1,
+     "p": 0.975
+    },
+    {
+     "w": "en",
+     "ini": 2.1,
+     "fin": 2.34,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 2.34,
+     "fin": 2.46,
+     "p": 0.992
+    },
+    {
+     "w": "isla",
+     "ini": 2.46,
+     "fin": 2.7,
+     "p": 0.708
+    },
+    {
+     "w": "grande.",
+     "ini": 2.7,
+     "fin": 3.0,
+     "p": 0.85
+    },
+    {
+     "w": "El",
+     "ini": 3.6,
+     "fin": 3.84,
+     "p": 0.988
+    },
+    {
+     "w": "16",
+     "ini": 3.84,
+     "fin": 4.26,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 4.26,
+     "fin": 4.46,
+     "p": 0.998
+    },
+    {
+     "w": "noviembre",
+     "ini": 4.46,
+     "fin": 4.86,
+     "p": 0.984
+    },
+    {
+     "w": "llega",
+     "ini": 4.86,
+     "fin": 5.1,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 5.1,
+     "fin": 5.28,
+     "p": 0.813
+    },
+    {
+     "w": "vapor.",
+     "ini": 5.28,
+     "fin": 5.48,
+     "p": 0.974
+    },
+    {
+     "w": "Han",
+     "ini": 6.24,
+     "fin": 6.36,
+     "p": 0.939
+    },
+    {
+     "w": "pasado",
+     "ini": 6.36,
+     "fin": 6.64,
+     "p": 0.998
+    },
+    {
+     "w": "254",
+     "ini": 6.64,
+     "fin": 7.96,
+     "p": 0.962
+    },
+    {
+     "w": "días.",
+     "ini": 7.96,
+     "fin": 8.3,
+     "p": 0.993
+    },
+    {
+     "w": "En",
+     "ini": 9.06,
+     "fin": 9.18,
+     "p": 0.99
+    },
+    {
+     "w": "Londres,",
+     "ini": 9.18,
+     "fin": 9.62,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 10.06,
+     "fin": 10.16,
+     "p": 0.986
+    },
+    {
+     "w": "familia",
+     "ini": 10.16,
+     "fin": 10.5,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 10.5,
+     "fin": 10.68,
+     "p": 0.908
+    },
+    {
+     "w": "air",
+     "ini": 10.68,
+     "fin": 10.9,
+     "p": 0.125
+    },
+    {
+     "w": "lo",
+     "ini": 10.9,
+     "fin": 11.36,
+     "p": 0.81
+    },
+    {
+     "w": "daba",
+     "ini": 11.36,
+     "fin": 11.56,
+     "p": 0.995
+    },
+    {
+     "w": "por",
+     "ini": 11.56,
+     "fin": 11.76,
+     "p": 0.997
+    },
+    {
+     "w": "perdido.",
+     "ini": 11.76,
+     "fin": 12.26,
+     "p": 0.992
+    },
+    {
+     "w": "Recibe",
+     "ini": 12.84,
+     "fin": 13.26,
+     "p": 0.884
+    },
+    {
+     "w": "un",
+     "ini": 13.26,
+     "fin": 13.36,
+     "p": 0.998
+    },
+    {
+     "w": "telegrama",
+     "ini": 13.36,
+     "fin": 13.88,
+     "p": 0.979
+    },
+    {
+     "w": "con",
+     "ini": 13.88,
+     "fin": 13.98,
+     "p": 0.997
+    },
+    {
+     "w": "dos",
+     "ini": 13.98,
+     "fin": 14.14,
+     "p": 0.947
+    },
+    {
+     "w": "palabras.",
+     "ini": 14.14,
+     "fin": 14.48,
+     "p": 0.999
+    },
+    {
+     "w": "Rescatado.",
+     "ini": 15.62,
+     "fin": 16.26,
+     "p": 0.906
+    },
+    {
+     "w": "Charlie.",
+     "ini": 16.98,
+     "fin": 17.36,
+     "p": 0.574
+    }
+   ],
+   "frases": [
+    {
+     "id": "E14a",
+     "texto": "En pocos viajes están todos en la isla grande. El 16 de noviembre llega un vapor. Han pasado 254 días.",
+     "ini": 0.0,
+     "fin": 8.3
+    },
+    {
+     "id": "E14b",
+     "texto": "En Londres, la familia de Eyre lo daba por perdido. Recibe un telegrama con dos palabras. Rescatado. Charlie.",
+     "ini": 9.06,
+     "fin": 17.36
+    }
+   ],
+   "final_db": -74.4,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 51.03,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.991,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.073,
+ "media_f0_hz": 101.0
+}

@@ -1,0 +1,875 @@
+{
+ "guion": "dundo5_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e03_4",
+   "texto": "Varias veces oyen gritos entre las olas. No pueden hacer nada. Al amanecer, Eyre mira hacia el acantilado. Hay una cara blanca, observándolo. Pensó que era un fantasma. Era Michael Pul, uno de los suyos.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.943,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.16,
+     "dur_s": 14.32,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.757,
+     "transcripcion": "Varias veces oyen gritos entre las olas. No pueden hacer nada. Al amanecer,  Er mira hacia el acantilado. Hay una cara blanca, observándolo. Pensó que era un fantasma.  Era Michael Poole, uno de los suyos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.943,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 100,
+     "expr_st": 2.66,
+     "dur_s": 15.04,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "Varias veces oyen gritos entre las olas. No pueden hacer nada. Al amanecer,  Err mira hacia el acantilado. Hay una cara blanca, observándolo. Pensó que era un fantasma. Era  Michael Poole, uno de los suyos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.22,
+     "dur_s": 14.32,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "Varias veces oyen gritos entre las olas. No pueden hacer nada. Al amanecer,  él mira hacia el acantilado. Hay una cara blanca, observándolo. Pensó que era un fantasma.  Era Michael Poole, uno de los suyos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.943,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 15.2,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "Varias veces oyen gritos entre las olas. No pueden hacer nada. Al amanecer,  Err mira hacia el acantilado. Hay una cara blanca, observándolo. Pensó que era un fantasma.  Era Michael Poole, uno de los suyos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.943,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.93,
+     "dur_s": 15.04,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Varias veces oyen gritos entre las olas, no pueden hacer nada.  Al amanecer, Er mira hacia el acantilado, hay una cara blanca, observándolo, pensó que era un fantasma.  Era Michael Poole, uno de los suyos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.914,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.81,
+     "dur_s": 15.52,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "varias veces oyen gritos entre las olas no pueden hacer nada al amanecer hermira  hacia el acantilado hay una cara blanca observándolo pensó que era un  fantasma era michael pull uno de los suyos"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Varias",
+     "ini": 0.0,
+     "fin": 1.04,
+     "p": 0.722
+    },
+    {
+     "w": "veces",
+     "ini": 1.04,
+     "fin": 1.24,
+     "p": 0.999
+    },
+    {
+     "w": "oyen",
+     "ini": 1.24,
+     "fin": 1.66,
+     "p": 0.688
+    },
+    {
+     "w": "gritos",
+     "ini": 1.66,
+     "fin": 2.04,
+     "p": 0.992
+    },
+    {
+     "w": "entre",
+     "ini": 2.04,
+     "fin": 2.26,
+     "p": 0.995
+    },
+    {
+     "w": "las",
+     "ini": 2.26,
+     "fin": 2.48,
+     "p": 0.997
+    },
+    {
+     "w": "olas,",
+     "ini": 2.48,
+     "fin": 2.86,
+     "p": 0.987
+    },
+    {
+     "w": "no",
+     "ini": 3.28,
+     "fin": 3.5,
+     "p": 0.907
+    },
+    {
+     "w": "pueden",
+     "ini": 3.5,
+     "fin": 3.82,
+     "p": 0.997
+    },
+    {
+     "w": "hacer",
+     "ini": 3.82,
+     "fin": 4.06,
+     "p": 0.999
+    },
+    {
+     "w": "nada.",
+     "ini": 4.06,
+     "fin": 4.36,
+     "p": 0.998
+    },
+    {
+     "w": "Al",
+     "ini": 5.08,
+     "fin": 5.3,
+     "p": 0.988
+    },
+    {
+     "w": "amanecer,",
+     "ini": 5.3,
+     "fin": 5.86,
+     "p": 0.995
+    },
+    {
+     "w": "Er",
+     "ini": 6.28,
+     "fin": 6.38,
+     "p": 0.41
+    },
+    {
+     "w": "mira",
+     "ini": 6.38,
+     "fin": 6.64,
+     "p": 0.265
+    },
+    {
+     "w": "hacia",
+     "ini": 6.64,
+     "fin": 6.88,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 6.88,
+     "fin": 7.02,
+     "p": 0.996
+    },
+    {
+     "w": "acantilado,",
+     "ini": 7.02,
+     "fin": 7.58,
+     "p": 0.992
+    },
+    {
+     "w": "hay",
+     "ini": 8.0,
+     "fin": 8.12,
+     "p": 0.946
+    },
+    {
+     "w": "una",
+     "ini": 8.12,
+     "fin": 8.28,
+     "p": 0.999
+    },
+    {
+     "w": "cara",
+     "ini": 8.28,
+     "fin": 8.5,
+     "p": 0.999
+    },
+    {
+     "w": "blanca,",
+     "ini": 8.5,
+     "fin": 8.92,
+     "p": 0.984
+    },
+    {
+     "w": "observándolo,",
+     "ini": 9.44,
+     "fin": 10.16,
+     "p": 0.972
+    },
+    {
+     "w": "pensó",
+     "ini": 10.6,
+     "fin": 10.94,
+     "p": 0.992
+    },
+    {
+     "w": "que",
+     "ini": 10.94,
+     "fin": 11.08,
+     "p": 0.998
+    },
+    {
+     "w": "era",
+     "ini": 11.08,
+     "fin": 11.24,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 11.24,
+     "fin": 11.36,
+     "p": 0.992
+    },
+    {
+     "w": "fantasma.",
+     "ini": 11.36,
+     "fin": 11.9,
+     "p": 0.984
+    },
+    {
+     "w": "Era",
+     "ini": 12.5,
+     "fin": 12.72,
+     "p": 0.89
+    },
+    {
+     "w": "Michael",
+     "ini": 12.72,
+     "fin": 13.04,
+     "p": 0.923
+    },
+    {
+     "w": "Poole,",
+     "ini": 13.04,
+     "fin": 13.5,
+     "p": 0.679
+    },
+    {
+     "w": "uno",
+     "ini": 13.82,
+     "fin": 14.04,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 14.04,
+     "fin": 14.18,
+     "p": 1.0
+    },
+    {
+     "w": "los",
+     "ini": 14.18,
+     "fin": 14.3,
+     "p": 0.993
+    },
+    {
+     "w": "suyos.",
+     "ini": 14.3,
+     "fin": 14.74,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "E03f",
+     "texto": "Varias veces oyen gritos entre las olas. No pueden hacer nada.",
+     "ini": 0.0,
+     "fin": 4.36
+    },
+    {
+     "id": "E03g",
+     "texto": "Al amanecer, Eyre mira hacia el acantilado. Hay una cara blanca, observándolo.",
+     "ini": 5.08,
+     "fin": 10.16
+    },
+    {
+     "id": "E03h",
+     "texto": "Pensó que era un fantasma. Era Michael Pul, uno de los suyos.",
+     "ini": 10.6,
+     "fin": 14.74
+    }
+   ],
+   "final_db": -72.3,
+   "pico_db": -11.7
+  },
+  {
+   "id": "e08_2",
+   "texto": "Encima pondrán la lona de las velas. Y para unirla necesitan agujas. Las sacan de los huesos de las aves que los atacaban de noche.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.96,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 97,
+     "expr_st": 3.08,
+     "dur_s": 8.4,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "Encima pondrán la lona de las velas, y para unirla necesitan agujas, la sacan de los huesos de las aves que los atacaban de noche."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.23,
+     "dur_s": 9.04,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.975,
+     "transcripcion": "Encima pondrán la lona de las velas, y para unirla necesitan agujas.  Las sacan de los huesos de las aves que los atacaban de noche."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 3.46,
+     "dur_s": 8.4,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 3.008,
+     "transcripcion": "Encima pondrán la lona de las velas, y para unirla necesitan agujas.  Las sacan de los huesos de las aves que los atacaban de noche."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 91,
+     "expr_st": 2.37,
+     "dur_s": 8.48,
+     "vocales_s": 5.31,
+     "atasco": false,
+     "total": 2.844,
+     "transcripcion": "Encima pondrán la lona de las velas y para unirla necesitan agujas, las sacan de los  huesos de las aves que los atacaban de noche."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.96,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.34,
+     "dur_s": 8.64,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Encima pondrán la lona de las velas, y para unirla necesitan agujas.  La sacan de los huesos de las aves que los atacaban de noche."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.71,
+     "dur_s": 8.4,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "Encima pondrán la lona de las velas y para unirla necesitan agujas.  Las sacan de los huesos de las aves que los atacaban de noche."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Encima",
+     "ini": 0.58,
+     "fin": 1.06,
+     "p": 0.777
+    },
+    {
+     "w": "pondrán",
+     "ini": 1.06,
+     "fin": 1.48,
+     "p": 0.986
+    },
+    {
+     "w": "la",
+     "ini": 1.48,
+     "fin": 1.6,
+     "p": 0.991
+    },
+    {
+     "w": "lona",
+     "ini": 1.6,
+     "fin": 1.82,
+     "p": 0.957
+    },
+    {
+     "w": "de",
+     "ini": 1.82,
+     "fin": 1.96,
+     "p": 0.996
+    },
+    {
+     "w": "las",
+     "ini": 1.96,
+     "fin": 2.1,
+     "p": 0.984
+    },
+    {
+     "w": "velas,",
+     "ini": 2.1,
+     "fin": 2.52,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 2.9,
+     "fin": 3.16,
+     "p": 0.979
+    },
+    {
+     "w": "para",
+     "ini": 3.16,
+     "fin": 3.38,
+     "p": 0.971
+    },
+    {
+     "w": "unirla",
+     "ini": 3.38,
+     "fin": 3.82,
+     "p": 0.991
+    },
+    {
+     "w": "necesitan",
+     "ini": 3.82,
+     "fin": 4.36,
+     "p": 0.972
+    },
+    {
+     "w": "agujas.",
+     "ini": 4.36,
+     "fin": 4.92,
+     "p": 0.948
+    },
+    {
+     "w": "Las",
+     "ini": 5.44,
+     "fin": 5.7,
+     "p": 0.686
+    },
+    {
+     "w": "sacan",
+     "ini": 5.7,
+     "fin": 6.08,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 6.08,
+     "fin": 6.16,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 6.16,
+     "fin": 6.28,
+     "p": 0.998
+    },
+    {
+     "w": "huesos",
+     "ini": 6.28,
+     "fin": 6.66,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 6.66,
+     "fin": 6.76,
+     "p": 0.988
+    },
+    {
+     "w": "las",
+     "ini": 6.76,
+     "fin": 6.9,
+     "p": 0.95
+    },
+    {
+     "w": "aves",
+     "ini": 6.9,
+     "fin": 7.18,
+     "p": 0.972
+    },
+    {
+     "w": "que",
+     "ini": 7.18,
+     "fin": 7.32,
+     "p": 0.968
+    },
+    {
+     "w": "los",
+     "ini": 7.32,
+     "fin": 7.44,
+     "p": 0.986
+    },
+    {
+     "w": "atacaban",
+     "ini": 7.44,
+     "fin": 7.96,
+     "p": 0.966
+    },
+    {
+     "w": "de",
+     "ini": 7.96,
+     "fin": 8.08,
+     "p": 0.998
+    },
+    {
+     "w": "noche.",
+     "ini": 8.08,
+     "fin": 8.26,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E08c",
+     "texto": "Encima pondrán la lona de las velas. Y para unirla necesitan agujas.",
+     "ini": 0.58,
+     "fin": 4.92
+    },
+    {
+     "id": "E08d",
+     "texto": "Las sacan de los huesos de las aves que los atacaban de noche.",
+     "ini": 5.44,
+     "fin": 8.26
+    }
+   ],
+   "final_db": -24.2,
+   "pico_db": -12.7
+  },
+  {
+   "id": "e12_2",
+   "texto": "Siguen de noche, separados, llamándose a gritos para no perderse. Y uno deja de contestar. Es Grattan. Lo llaman durante media hora. Solo responde el eco.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.885,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 97,
+     "expr_st": 2.34,
+     "dur_s": 12.16,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.727,
+     "transcripcion": "Sigan de noche, separados, llamándose a gritos para no perderse, y uno deja de contestar.  Esgratan, lo llaman durante media hora, solo responde el eco."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 2.77,
+     "dur_s": 11.52,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "Siguen de noche, separados, llamándose a gritos para no perderse, y uno deja de contestar.  Es gratan, lo llaman durante media hora, solo responde el eco."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.885,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 2.9,
+     "dur_s": 11.12,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.81,
+     "transcripcion": "Sigan de noche, separados, llamándose a gritos para no perderse, y uno deja de contestar.  Esgrátan, lo llaman durante media hora, solo responde el eco."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.962,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.95,
+     "dur_s": 13.04,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Siguen de noche, separados, llamándose a gritos para no perderse, y uno deja de contestar.  Es gratan, lo llaman durante media hora, solo responde el eco."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.846,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.6,
+     "dur_s": 11.44,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.727,
+     "transcripcion": "Sigan de noche, separados, llamándose a gritos para no perderse.  Y uno deja de contestar.  Esgratan, lo llaman durante media hora.  Sólo responde el eco."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.26,
+     "dur_s": 11.52,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.752,
+     "transcripcion": "Siguen de noche, separados, llamándose a gritos para no perderse, y uno deja de contestar.  Esgratan, lo llaman durante media hora, solo responde el eco."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Siguen",
+     "ini": 0.0,
+     "fin": 1.2,
+     "p": 0.681
+    },
+    {
+     "w": "de",
+     "ini": 1.2,
+     "fin": 1.3,
+     "p": 0.993
+    },
+    {
+     "w": "noche,",
+     "ini": 1.3,
+     "fin": 1.58,
+     "p": 0.997
+    },
+    {
+     "w": "separados,",
+     "ini": 2.12,
+     "fin": 2.78,
+     "p": 0.995
+    },
+    {
+     "w": "llamándose",
+     "ini": 3.36,
+     "fin": 3.92,
+     "p": 0.974
+    },
+    {
+     "w": "a",
+     "ini": 3.92,
+     "fin": 4.02,
+     "p": 0.947
+    },
+    {
+     "w": "gritos",
+     "ini": 4.02,
+     "fin": 4.32,
+     "p": 0.991
+    },
+    {
+     "w": "para",
+     "ini": 4.32,
+     "fin": 4.58,
+     "p": 0.988
+    },
+    {
+     "w": "no",
+     "ini": 4.58,
+     "fin": 4.74,
+     "p": 0.997
+    },
+    {
+     "w": "perderse,",
+     "ini": 4.74,
+     "fin": 5.26,
+     "p": 0.981
+    },
+    {
+     "w": "y",
+     "ini": 6.02,
+     "fin": 6.22,
+     "p": 0.976
+    },
+    {
+     "w": "uno",
+     "ini": 6.22,
+     "fin": 6.4,
+     "p": 0.996
+    },
+    {
+     "w": "deja",
+     "ini": 6.4,
+     "fin": 6.66,
+     "p": 0.987
+    },
+    {
+     "w": "de",
+     "ini": 6.66,
+     "fin": 6.8,
+     "p": 0.999
+    },
+    {
+     "w": "contestar.",
+     "ini": 6.8,
+     "fin": 7.38,
+     "p": 0.999
+    },
+    {
+     "w": "Es",
+     "ini": 8.28,
+     "fin": 8.44,
+     "p": 0.9
+    },
+    {
+     "w": "gratan,",
+     "ini": 8.44,
+     "fin": 8.92,
+     "p": 0.605
+    },
+    {
+     "w": "lo",
+     "ini": 9.44,
+     "fin": 9.66,
+     "p": 0.979
+    },
+    {
+     "w": "llaman",
+     "ini": 9.66,
+     "fin": 9.94,
+     "p": 0.955
+    },
+    {
+     "w": "durante",
+     "ini": 9.94,
+     "fin": 10.16,
+     "p": 0.998
+    },
+    {
+     "w": "media",
+     "ini": 10.16,
+     "fin": 10.56,
+     "p": 0.984
+    },
+    {
+     "w": "hora,",
+     "ini": 10.56,
+     "fin": 10.88,
+     "p": 0.997
+    },
+    {
+     "w": "solo",
+     "ini": 11.54,
+     "fin": 11.84,
+     "p": 0.666
+    },
+    {
+     "w": "responde",
+     "ini": 11.84,
+     "fin": 12.38,
+     "p": 0.992
+    },
+    {
+     "w": "el",
+     "ini": 12.38,
+     "fin": 12.48,
+     "p": 0.983
+    },
+    {
+     "w": "eco.",
+     "ini": 12.48,
+     "fin": 12.64,
+     "p": 0.894
+    }
+   ],
+   "frases": [
+    {
+     "id": "E12c",
+     "texto": "Siguen de noche, separados, llamándose a gritos para no perderse.",
+     "ini": 0.0,
+     "fin": 5.26
+    },
+    {
+     "id": "E12d",
+     "texto": "Y uno deja de contestar.",
+     "ini": 6.02,
+     "fin": 7.38
+    },
+    {
+     "id": "E12e",
+     "texto": "Es Grattan. Lo llaman durante media hora. Solo responde el eco.",
+     "ini": 8.28,
+     "fin": 12.64
+    }
+   ],
+   "final_db": -72.8,
+   "pico_db": -12.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 36.73,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.968,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.113,
+ "media_f0_hz": 98.667
+}

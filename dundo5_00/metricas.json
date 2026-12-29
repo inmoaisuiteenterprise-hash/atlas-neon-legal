@@ -1,0 +1,1272 @@
+{
+ "guion": "dundo5_00.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e01_1",
+   "texto": "Parecen tumbas. Pero dentro hay hombres vivos. Quince náufragos pasaron aquí el invierno de 1907, bajo tierra, en una isla que los mapas llamaban Decepción. De noche, algo los golpeaba en la oscuridad.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 3.06,
+     "dur_s": 15.28,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Parecen tumbas, pero dentro hay hombres vivos.  15 náufragos pasaron aquí el invierno de 1907,  bajo tierra, en una isla que los mapas llamaban decepción.  De noche algo los golpeaba en la oscuridad."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.92,
+     "dur_s": 14.48,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "parecen tumbas. Pero dentro hay hombres vivos. Quince náufragos pasaron aquí el invierno  de 1907, bajo tierra, en una isla que los mapas llamaban decepción. De noche, algo los golpeaba  en la oscuridad."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.94,
+     "dur_s": 14.16,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "Parecen tumbas, pero dentro hay hombres vivos. 15 náufragos pasaron aquí el invierno de 1907,  bajo tierra, en una isla que los mapas llamaban decepción. De noche, algo los golpeaba en la oscuridad."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.83,
+     "dur_s": 15.44,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Parecen tumbas, pero dentro hay hombres vivos. 15 náufragos pasaron aquí el invierno de 1907,  bajo tierra, en una isla que los mapas llamaban decepción. De noche, algo los golpeaba en la oscuridad."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.72,
+     "dur_s": 14.64,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "Parecen tumbas, pero dentro hay hombres vivos. 15 náufragos pasaron aquí el invierno de 1907,  bajo tierra, en una isla que los mapas llamaban decepción. De noche, algo los golpeaba en la oscuridad."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.89,
+     "dur_s": 14.88,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "Parecen tumbas, pero dentro hay hombres vivos.  15 náufragos pasaron aquí el invierno de 1907,  bajo tierra, en una isla que los mapas llamaban decepción.  De noche algo los golpeaba en la oscuridad."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "parecen",
+     "ini": 0.0,
+     "fin": 0.38,
+     "p": 0.628
+    },
+    {
+     "w": "tumbas.",
+     "ini": 0.38,
+     "fin": 0.88,
+     "p": 0.994
+    },
+    {
+     "w": "Pero",
+     "ini": 1.54,
+     "fin": 1.84,
+     "p": 0.966
+    },
+    {
+     "w": "dentro",
+     "ini": 1.84,
+     "fin": 2.14,
+     "p": 0.98
+    },
+    {
+     "w": "hay",
+     "ini": 2.14,
+     "fin": 2.46,
+     "p": 0.985
+    },
+    {
+     "w": "hombres",
+     "ini": 2.46,
+     "fin": 2.68,
+     "p": 0.995
+    },
+    {
+     "w": "vivos.",
+     "ini": 2.68,
+     "fin": 3.16,
+     "p": 0.99
+    },
+    {
+     "w": "Quince",
+     "ini": 3.78,
+     "fin": 4.16,
+     "p": 0.612
+    },
+    {
+     "w": "náufragos",
+     "ini": 4.16,
+     "fin": 4.76,
+     "p": 0.947
+    },
+    {
+     "w": "pasaron",
+     "ini": 4.76,
+     "fin": 5.22,
+     "p": 0.997
+    },
+    {
+     "w": "aquí",
+     "ini": 5.22,
+     "fin": 5.42,
+     "p": 0.981
+    },
+    {
+     "w": "el",
+     "ini": 5.42,
+     "fin": 5.58,
+     "p": 0.996
+    },
+    {
+     "w": "invierno",
+     "ini": 5.58,
+     "fin": 6.0,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 6.0,
+     "fin": 6.14,
+     "p": 0.993
+    },
+    {
+     "w": "1907,",
+     "ini": 6.14,
+     "fin": 7.12,
+     "p": 0.975
+    },
+    {
+     "w": "bajo",
+     "ini": 7.5,
+     "fin": 7.74,
+     "p": 0.979
+    },
+    {
+     "w": "tierra,",
+     "ini": 7.74,
+     "fin": 8.14,
+     "p": 0.969
+    },
+    {
+     "w": "en",
+     "ini": 8.58,
+     "fin": 8.7,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 8.7,
+     "fin": 8.88,
+     "p": 0.997
+    },
+    {
+     "w": "isla",
+     "ini": 8.88,
+     "fin": 9.18,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 9.18,
+     "fin": 9.28,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 9.28,
+     "fin": 9.4,
+     "p": 0.999
+    },
+    {
+     "w": "mapas",
+     "ini": 9.4,
+     "fin": 9.76,
+     "p": 0.993
+    },
+    {
+     "w": "llamaban",
+     "ini": 9.76,
+     "fin": 10.14,
+     "p": 0.997
+    },
+    {
+     "w": "decepción.",
+     "ini": 10.14,
+     "fin": 10.68,
+     "p": 0.681
+    },
+    {
+     "w": "De",
+     "ini": 11.4,
+     "fin": 11.48,
+     "p": 0.99
+    },
+    {
+     "w": "noche,",
+     "ini": 11.48,
+     "fin": 11.76,
+     "p": 0.998
+    },
+    {
+     "w": "algo",
+     "ini": 12.22,
+     "fin": 12.46,
+     "p": 0.99
+    },
+    {
+     "w": "los",
+     "ini": 12.46,
+     "fin": 12.62,
+     "p": 0.996
+    },
+    {
+     "w": "golpeaba",
+     "ini": 12.62,
+     "fin": 13.1,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 13.1,
+     "fin": 13.22,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 13.22,
+     "fin": 13.3,
+     "p": 0.999
+    },
+    {
+     "w": "oscuridad.",
+     "ini": 13.3,
+     "fin": 13.78,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "E01a",
+     "texto": "Parecen tumbas. Pero dentro hay hombres vivos.",
+     "ini": 0.0,
+     "fin": 3.16
+    },
+    {
+     "id": "E01b",
+     "texto": "Quince náufragos pasaron aquí el invierno de 1907, bajo tierra, en una isla que los mapas llamaban Decepción.",
+     "ini": 3.78,
+     "fin": 10.68
+    },
+    {
+     "id": "E01c",
+     "texto": "De noche, algo los golpeaba en la oscuridad.",
+     "ini": 11.4,
+     "fin": 13.78
+    }
+   ],
+   "final_db": -91.7,
+   "pico_db": -11.1
+  },
+  {
+   "id": "e06_1",
+   "texto": "Las primeras noches duermen bajo una vela rota. Y una de ellas los despierta un chillido. Luego otro. Luego cientos, dando vueltas alrededor. Salen, y no ven nada. De pronto, un hombre cae al suelo. ¿Quién me ha pegado?",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 102,
+     "expr_st": 2.62,
+     "dur_s": 16.56,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.881,
+     "transcripcion": "Las primeras noches duermen bajo una vela rota y una de ellas los despierta un chillido, luego otro,  luego cientos dando vueltas alrededor. Salen y no ven nada, de pronto un hombre cae al suelo.  ¿Quién me ha pegado?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 3.04,
+     "dur_s": 15.92,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "Las primeras noches duermen bajo una vela rota, y una de ellas los despierta un chillido, luego otro, luego cientos, dando vueltas alrededor. Salen y no ven nada.  De pronto, un hombre cae al suelo. ¿Quién me ha pegado?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 2.89,
+     "dur_s": 15.92,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Las primeras noches duermen bajo una vela rota y una de ellas los despierta un  chillido, luego otro, luego cientos, dando vueltas alrededor, salen y no ven nada.  De pronto un hombre cae al suelo. ¿Quién me ha pegado?"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.949,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 2.34,
+     "dur_s": 16.56,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "Las primeras noches duermen bajo una velarrota y una de ellas los despierta un chillido, luego otro, luego cientos, dando vueltas alrededor. Salen y no ven nada.  De pronto, un hombre cae al suelo. ¿Quién me ha pegado?"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 100,
+     "expr_st": 2.85,
+     "dur_s": 16.56,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Las primeras noches duermen bajo una vela rota, y una de ellas los despierta un chillido, luego otro, luego cientos, dando vueltas alrededor. Salen y no ven nada.  De pronto, un hombre cae al suelo. ¿Quién me ha pegado?"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.12,
+     "dur_s": 16.24,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "Las primeras noches duermen bajo una velarrota, y una de ellas los despierta un chillido, luego otro, luego cientos, dando vueltas alrededor, salen y no ven nada, de pronto un hombre cae al suelo.  ¿Quién me ha pegado?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Las",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.828
+    },
+    {
+     "w": "primeras",
+     "ini": 0.68,
+     "fin": 1.08,
+     "p": 0.997
+    },
+    {
+     "w": "noches",
+     "ini": 1.08,
+     "fin": 1.48,
+     "p": 0.987
+    },
+    {
+     "w": "duermen",
+     "ini": 1.48,
+     "fin": 1.86,
+     "p": 0.961
+    },
+    {
+     "w": "bajo",
+     "ini": 1.86,
+     "fin": 2.08,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 2.08,
+     "fin": 2.34,
+     "p": 0.996
+    },
+    {
+     "w": "vela",
+     "ini": 2.34,
+     "fin": 2.62,
+     "p": 0.969
+    },
+    {
+     "w": "rota,",
+     "ini": 2.62,
+     "fin": 3.08,
+     "p": 0.925
+    },
+    {
+     "w": "y",
+     "ini": 3.3,
+     "fin": 3.52,
+     "p": 0.986
+    },
+    {
+     "w": "una",
+     "ini": 3.52,
+     "fin": 3.7,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 3.7,
+     "fin": 3.86,
+     "p": 0.999
+    },
+    {
+     "w": "ellas",
+     "ini": 3.86,
+     "fin": 4.1,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 4.1,
+     "fin": 4.3,
+     "p": 0.987
+    },
+    {
+     "w": "despierta",
+     "ini": 4.3,
+     "fin": 4.82,
+     "p": 0.987
+    },
+    {
+     "w": "un",
+     "ini": 4.82,
+     "fin": 4.96,
+     "p": 0.95
+    },
+    {
+     "w": "chillido,",
+     "ini": 4.96,
+     "fin": 5.4,
+     "p": 0.8
+    },
+    {
+     "w": "luego",
+     "ini": 5.94,
+     "fin": 6.2,
+     "p": 0.989
+    },
+    {
+     "w": "otro,",
+     "ini": 6.2,
+     "fin": 6.54,
+     "p": 0.994
+    },
+    {
+     "w": "luego",
+     "ini": 7.1,
+     "fin": 7.36,
+     "p": 0.996
+    },
+    {
+     "w": "cientos,",
+     "ini": 7.36,
+     "fin": 7.84,
+     "p": 0.908
+    },
+    {
+     "w": "dando",
+     "ini": 8.3,
+     "fin": 8.5,
+     "p": 0.997
+    },
+    {
+     "w": "vueltas",
+     "ini": 8.5,
+     "fin": 8.92,
+     "p": 0.998
+    },
+    {
+     "w": "alrededor.",
+     "ini": 8.92,
+     "fin": 9.26,
+     "p": 0.985
+    },
+    {
+     "w": "Salen",
+     "ini": 10.04,
+     "fin": 10.52,
+     "p": 0.919
+    },
+    {
+     "w": "y",
+     "ini": 10.52,
+     "fin": 10.92,
+     "p": 0.738
+    },
+    {
+     "w": "no",
+     "ini": 10.92,
+     "fin": 11.08,
+     "p": 0.982
+    },
+    {
+     "w": "ven",
+     "ini": 11.08,
+     "fin": 11.18,
+     "p": 0.967
+    },
+    {
+     "w": "nada.",
+     "ini": 11.18,
+     "fin": 11.46,
+     "p": 0.998
+    },
+    {
+     "w": "De",
+     "ini": 12.28,
+     "fin": 12.38,
+     "p": 0.961
+    },
+    {
+     "w": "pronto,",
+     "ini": 12.38,
+     "fin": 12.68,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 13.18,
+     "fin": 13.28,
+     "p": 0.993
+    },
+    {
+     "w": "hombre",
+     "ini": 13.28,
+     "fin": 13.52,
+     "p": 0.981
+    },
+    {
+     "w": "cae",
+     "ini": 13.52,
+     "fin": 13.88,
+     "p": 0.987
+    },
+    {
+     "w": "al",
+     "ini": 13.88,
+     "fin": 14.0,
+     "p": 0.997
+    },
+    {
+     "w": "suelo.",
+     "ini": 14.0,
+     "fin": 14.3,
+     "p": 0.997
+    },
+    {
+     "w": "¿Quién",
+     "ini": 14.84,
+     "fin": 15.06,
+     "p": 0.942
+    },
+    {
+     "w": "me",
+     "ini": 15.06,
+     "fin": 15.16,
+     "p": 0.998
+    },
+    {
+     "w": "ha",
+     "ini": 15.16,
+     "fin": 15.22,
+     "p": 0.996
+    },
+    {
+     "w": "pegado?",
+     "ini": 15.22,
+     "fin": 15.6,
+     "p": 0.97
+    }
+   ],
+   "frases": [
+    {
+     "id": "E06a",
+     "texto": "Las primeras noches duermen bajo una vela rota. Y una de ellas los despierta un chillido.",
+     "ini": 0.0,
+     "fin": 5.4
+    },
+    {
+     "id": "E06b",
+     "texto": "Luego otro. Luego cientos, dando vueltas alrededor.",
+     "ini": 5.94,
+     "fin": 9.26
+    },
+    {
+     "id": "E06c",
+     "texto": "Salen, y no ven nada. De pronto, un hombre cae al suelo. ¿Quién me ha pegado?",
+     "ini": 10.04,
+     "fin": 15.6
+    }
+   ],
+   "final_db": -78.9,
+   "pico_db": -10.3
+  },
+  {
+   "id": "e10_3",
+   "texto": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo. Cada vez está más cerca. Y entonces, despacio, gira.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.46,
+     "dur_s": 10.16,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.858,
+     "transcripcion": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo, cada vez está más cerca, y entonces, despacio, gira."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 3.49,
+     "dur_s": 10.8,
+     "vocales_s": 3.7,
+     "atasco": false,
+     "total": 3.012,
+     "transcripcion": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo. Cada vez está más cerca y entonces despacio gira."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 106,
+     "expr_st": 3.42,
+     "dur_s": 10.24,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 3.002,
+     "transcripcion": "Viene de frente, echan al fuego todo lo que tienen. El mar se vuelve rojo, cada vez está más cerca y entonces despacio gira."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 107,
+     "expr_st": 3.34,
+     "dur_s": 10.24,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 2.99,
+     "transcripcion": "Viene de frente, echan al fuego todo lo que tienen, el mar se vuelve rojo, cada vez está más cerca y entonces despacio, gira."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 2.69,
+     "dur_s": 10.32,
+     "vocales_s": 3.88,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo. Cada vez está más cerca y entonces despacio gira."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 105,
+     "expr_st": 3.56,
+     "dur_s": 9.52,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 3.021,
+     "transcripcion": "Viene de frente, echan al fuego todo lo que tienen, el mar se vuelve rojo, cada vez está más cerca y entonces despacio gira."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Viene",
+     "ini": 0.0,
+     "fin": 0.46,
+     "p": 0.898
+    },
+    {
+     "w": "de",
+     "ini": 0.46,
+     "fin": 0.6,
+     "p": 0.998
+    },
+    {
+     "w": "frente,",
+     "ini": 0.6,
+     "fin": 0.82,
+     "p": 0.998
+    },
+    {
+     "w": "echan",
+     "ini": 1.34,
+     "fin": 1.6,
+     "p": 0.901
+    },
+    {
+     "w": "al",
+     "ini": 1.6,
+     "fin": 1.76,
+     "p": 0.995
+    },
+    {
+     "w": "fuego",
+     "ini": 1.76,
+     "fin": 1.96,
+     "p": 0.999
+    },
+    {
+     "w": "todo",
+     "ini": 1.96,
+     "fin": 2.34,
+     "p": 0.986
+    },
+    {
+     "w": "lo",
+     "ini": 2.34,
+     "fin": 2.54,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 2.54,
+     "fin": 2.66,
+     "p": 0.999
+    },
+    {
+     "w": "tienen,",
+     "ini": 2.66,
+     "fin": 2.98,
+     "p": 0.968
+    },
+    {
+     "w": "el",
+     "ini": 3.58,
+     "fin": 3.88,
+     "p": 0.958
+    },
+    {
+     "w": "mar",
+     "ini": 3.88,
+     "fin": 4.06,
+     "p": 0.979
+    },
+    {
+     "w": "se",
+     "ini": 4.06,
+     "fin": 4.22,
+     "p": 0.998
+    },
+    {
+     "w": "vuelve",
+     "ini": 4.22,
+     "fin": 4.54,
+     "p": 0.999
+    },
+    {
+     "w": "rojo,",
+     "ini": 4.54,
+     "fin": 5.0,
+     "p": 0.998
+    },
+    {
+     "w": "cada",
+     "ini": 5.4,
+     "fin": 5.62,
+     "p": 0.996
+    },
+    {
+     "w": "vez",
+     "ini": 5.62,
+     "fin": 5.84,
+     "p": 0.997
+    },
+    {
+     "w": "está",
+     "ini": 5.84,
+     "fin": 6.12,
+     "p": 0.881
+    },
+    {
+     "w": "más",
+     "ini": 6.12,
+     "fin": 6.3,
+     "p": 0.991
+    },
+    {
+     "w": "cerca",
+     "ini": 6.3,
+     "fin": 6.58,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 6.58,
+     "fin": 7.28,
+     "p": 0.506
+    },
+    {
+     "w": "entonces",
+     "ini": 7.28,
+     "fin": 7.66,
+     "p": 0.959
+    },
+    {
+     "w": "despacio",
+     "ini": 7.66,
+     "fin": 8.74,
+     "p": 0.834
+    },
+    {
+     "w": "gira.",
+     "ini": 8.74,
+     "fin": 9.46,
+     "p": 0.811
+    }
+   ],
+   "frases": [
+    {
+     "id": "E10g",
+     "texto": "Viene de frente. Echan al fuego todo lo que tienen. El mar se vuelve rojo.",
+     "ini": 0.0,
+     "fin": 5.0
+    },
+    {
+     "id": "E10h",
+     "texto": "Cada vez está más cerca.",
+     "ini": 5.4,
+     "fin": 6.58
+    },
+    {
+     "id": "E10i",
+     "texto": "Y entonces, despacio, gira.",
+     "ini": 6.58,
+     "fin": 9.46
+    }
+   ],
+   "final_db": -31.0,
+   "pico_db": -12.9
+  },
+  {
+   "id": "e14_3",
+   "texto": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre. Lo enterró en 1865 la tripulación de un barco, el Flying Scud. La tumba siguiente pudo ser la de cualquiera de ellos.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.85,
+     "dur_s": 14.24,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.889,
+     "transcripcion": "En otra, una tabla.  Recordaba a un hombre que, al parecer, había muerto de hambre.  Lo enterró en 1865 la tripulación de un barco, el Flying Scad.  La tumba siguiente pudo ser la de cualquiera de ellos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.946,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 102,
+     "expr_st": 2.87,
+     "dur_s": 15.12,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre.  Lo enterró en 1865 la tripulación de un barco, el Flains Cad. La tumba siguiente pudo ser la de cualquiera de ellos."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.39,
+     "dur_s": 15.04,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre.  Lo enterró en 1865 la tripulación de un barco, el Flying Scud. La tumba siguiente pudo ser la de cualquiera de ellos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 3.16,
+     "dur_s": 15.36,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre.  Lo enterró en 1865 la tripulación de un barco, el Flain Scat.  La tumba siguiente pudo ser la de cualquiera de ellos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 100,
+     "expr_st": 2.58,
+     "dur_s": 14.48,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre.  Lo enterró en 1865 la tripulación de un barco, el Flying Skad. La tumba siguiente pudo ser la de cualquiera de ellos."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 101,
+     "expr_st": 2.75,
+     "dur_s": 15.68,
+     "vocales_s": 3.89,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre.  Lo enterró en 1865 la tripulación de un barco, el Flying Scud. La tumba siguiente pudo ser la de cualquiera de ellos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.943
+    },
+    {
+     "w": "otra,",
+     "ini": 0.64,
+     "fin": 0.88,
+     "p": 0.991
+    },
+    {
+     "w": "una",
+     "ini": 1.32,
+     "fin": 1.48,
+     "p": 0.989
+    },
+    {
+     "w": "tabla.",
+     "ini": 1.48,
+     "fin": 1.9,
+     "p": 0.992
+    },
+    {
+     "w": "Recordaba",
+     "ini": 2.62,
+     "fin": 3.18,
+     "p": 0.957
+    },
+    {
+     "w": "a",
+     "ini": 3.18,
+     "fin": 3.38,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 3.38,
+     "fin": 3.52,
+     "p": 0.999
+    },
+    {
+     "w": "hombre",
+     "ini": 3.52,
+     "fin": 3.78,
+     "p": 0.969
+    },
+    {
+     "w": "que,",
+     "ini": 3.78,
+     "fin": 4.0,
+     "p": 0.991
+    },
+    {
+     "w": "al",
+     "ini": 4.18,
+     "fin": 4.28,
+     "p": 0.996
+    },
+    {
+     "w": "parecer,",
+     "ini": 4.28,
+     "fin": 4.68,
+     "p": 1.0
+    },
+    {
+     "w": "había",
+     "ini": 5.1,
+     "fin": 5.32,
+     "p": 0.984
+    },
+    {
+     "w": "muerto",
+     "ini": 5.32,
+     "fin": 5.74,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 5.74,
+     "fin": 5.9,
+     "p": 1.0
+    },
+    {
+     "w": "hambre.",
+     "ini": 5.9,
+     "fin": 6.18,
+     "p": 0.992
+    },
+    {
+     "w": "Lo",
+     "ini": 7.06,
+     "fin": 7.22,
+     "p": 0.99
+    },
+    {
+     "w": "enterró",
+     "ini": 7.22,
+     "fin": 7.58,
+     "p": 0.969
+    },
+    {
+     "w": "en",
+     "ini": 7.58,
+     "fin": 7.68,
+     "p": 0.992
+    },
+    {
+     "w": "1865",
+     "ini": 7.68,
+     "fin": 9.06,
+     "p": 0.978
+    },
+    {
+     "w": "la",
+     "ini": 9.06,
+     "fin": 9.34,
+     "p": 0.968
+    },
+    {
+     "w": "tripulación",
+     "ini": 9.34,
+     "fin": 9.86,
+     "p": 0.977
+    },
+    {
+     "w": "de",
+     "ini": 9.86,
+     "fin": 10.02,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 10.02,
+     "fin": 10.12,
+     "p": 0.998
+    },
+    {
+     "w": "barco,",
+     "ini": 10.12,
+     "fin": 10.5,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 10.94,
+     "fin": 11.04,
+     "p": 0.955
+    },
+    {
+     "w": "Flain",
+     "ini": 11.04,
+     "fin": 11.32,
+     "p": 0.416
+    },
+    {
+     "w": "Scat.",
+     "ini": 11.32,
+     "fin": 11.72,
+     "p": 0.328
+    },
+    {
+     "w": "La",
+     "ini": 12.52,
+     "fin": 12.8,
+     "p": 0.987
+    },
+    {
+     "w": "tumba",
+     "ini": 12.8,
+     "fin": 13.1,
+     "p": 0.996
+    },
+    {
+     "w": "siguiente",
+     "ini": 13.1,
+     "fin": 13.36,
+     "p": 0.994
+    },
+    {
+     "w": "pudo",
+     "ini": 13.36,
+     "fin": 13.84,
+     "p": 0.997
+    },
+    {
+     "w": "ser",
+     "ini": 13.84,
+     "fin": 14.04,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 14.04,
+     "fin": 14.18,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 14.18,
+     "fin": 14.3,
+     "p": 0.999
+    },
+    {
+     "w": "cualquiera",
+     "ini": 14.3,
+     "fin": 14.74,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 14.74,
+     "fin": 14.86,
+     "p": 0.999
+    },
+    {
+     "w": "ellos.",
+     "ini": 14.86,
+     "fin": 15.1,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E14e",
+     "texto": "En otra, una tabla. Recordaba a un hombre que, al parecer, había muerto de hambre. Lo enterró en 1865 la tripulación de un barco, el Flying Scud.",
+     "ini": 0.0,
+     "fin": 11.04
+    },
+    {
+     "id": "E14f",
+     "texto": "La tumba siguiente pudo ser la de cualquiera de ellos.",
+     "ini": 12.52,
+     "fin": 15.1
+    }
+   ],
+   "final_db": -72.7,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -1.3,
+  "duracion_s": 56.27,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.986,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.17,
+ "media_f0_hz": 100.75
+}

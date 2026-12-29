@@ -1,0 +1,965 @@
+{
+ "guion": "dundo5_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e02_3",
+   "texto": "Charles Eyre, un marinero inglés, no olvidará ese sonido. Era un aullido hueco, dirá, y no había manera de no escucharlo. Después llega la ola. El barco baja con ella, y el agua se cierra por encima.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.92,
+     "dur_s": 15.28,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.9,
+     "transcripcion": "Charles Air, un marinero inglés, no olvidará ese sonido. Era un aullido  hueco, dirá, y no había manera de no escucharlo. Después llega la ola. El barco  baja con ella y el agua se cierra por encima."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 3.35,
+     "dur_s": 15.04,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "Charles, air, un marinero inglés, no olvidará ese sonido. Era un aullido  hueco, dirá, y no había manera de no escucharlo. Después llega la ola, el  barco baja con ella y el agua se cierra por encima."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 2.84,
+     "dur_s": 14.72,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "Charles Air, un marinero inglés, no olvidará ese sonido.  Era un aullido hueco, dirá, y no había manera de no escucharlo.  Después llega la ola, el barco baja con ella, y el agua se cierra por encima."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.05,
+     "dur_s": 13.92,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Charles Air, un marinero inglés, no olvidará ese sonido. Era un aullido hueco, dirá, y no había manera de no escucharlo.  Después llega la ola, el barco baja con ella, y el agua se cierra por encima."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 107,
+     "expr_st": 3.45,
+     "dur_s": 15.52,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.977,
+     "transcripcion": "Charles Air, un marinero inglés, no olvidará ese sonido. Era un aullido hueco, dirá, y no había manera de no escucharlo. Después llega la ola.  El barco baja con ella, y el agua se cierra por encima."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 98,
+     "expr_st": 2.88,
+     "dur_s": 16.32,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "Charles Air, un marinero inglés, no olvidará ese sonido.  Era un aullido hueco, dirá, y no había manera de no escucharlo.  Después llega la ola.  El barco baja con ella y el agua se cierra por encima."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Charles",
+     "ini": 0.6,
+     "fin": 1.16,
+     "p": 0.891
+    },
+    {
+     "w": "Air,",
+     "ini": 1.16,
+     "fin": 1.54,
+     "p": 0.269
+    },
+    {
+     "w": "un",
+     "ini": 1.98,
+     "fin": 2.14,
+     "p": 0.994
+    },
+    {
+     "w": "marinero",
+     "ini": 2.14,
+     "fin": 2.58,
+     "p": 0.888
+    },
+    {
+     "w": "inglés,",
+     "ini": 2.58,
+     "fin": 2.88,
+     "p": 0.845
+    },
+    {
+     "w": "no",
+     "ini": 3.42,
+     "fin": 3.58,
+     "p": 0.988
+    },
+    {
+     "w": "olvidará",
+     "ini": 3.58,
+     "fin": 3.98,
+     "p": 0.99
+    },
+    {
+     "w": "ese",
+     "ini": 3.98,
+     "fin": 4.2,
+     "p": 0.978
+    },
+    {
+     "w": "sonido.",
+     "ini": 4.2,
+     "fin": 4.66,
+     "p": 0.998
+    },
+    {
+     "w": "Era",
+     "ini": 5.36,
+     "fin": 5.64,
+     "p": 0.928
+    },
+    {
+     "w": "un",
+     "ini": 5.64,
+     "fin": 5.82,
+     "p": 0.991
+    },
+    {
+     "w": "aullido",
+     "ini": 5.82,
+     "fin": 6.22,
+     "p": 0.726
+    },
+    {
+     "w": "hueco,",
+     "ini": 6.22,
+     "fin": 6.7,
+     "p": 0.962
+    },
+    {
+     "w": "dirá,",
+     "ini": 6.9,
+     "fin": 7.2,
+     "p": 0.882
+    },
+    {
+     "w": "y",
+     "ini": 7.6,
+     "fin": 7.66,
+     "p": 0.987
+    },
+    {
+     "w": "no",
+     "ini": 7.66,
+     "fin": 7.84,
+     "p": 0.999
+    },
+    {
+     "w": "había",
+     "ini": 7.84,
+     "fin": 8.06,
+     "p": 0.987
+    },
+    {
+     "w": "manera",
+     "ini": 8.06,
+     "fin": 8.4,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 8.4,
+     "fin": 8.6,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 8.6,
+     "fin": 8.76,
+     "p": 0.993
+    },
+    {
+     "w": "escucharlo.",
+     "ini": 8.76,
+     "fin": 9.34,
+     "p": 0.996
+    },
+    {
+     "w": "Después",
+     "ini": 10.06,
+     "fin": 10.38,
+     "p": 0.991
+    },
+    {
+     "w": "llega",
+     "ini": 10.38,
+     "fin": 10.7,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 10.7,
+     "fin": 10.88,
+     "p": 0.984
+    },
+    {
+     "w": "ola.",
+     "ini": 10.88,
+     "fin": 11.2,
+     "p": 0.97
+    },
+    {
+     "w": "El",
+     "ini": 12.32,
+     "fin": 12.46,
+     "p": 0.986
+    },
+    {
+     "w": "barco",
+     "ini": 12.46,
+     "fin": 12.74,
+     "p": 0.997
+    },
+    {
+     "w": "baja",
+     "ini": 12.74,
+     "fin": 12.96,
+     "p": 0.996
+    },
+    {
+     "w": "con",
+     "ini": 12.96,
+     "fin": 13.22,
+     "p": 0.997
+    },
+    {
+     "w": "ella,",
+     "ini": 13.22,
+     "fin": 13.42,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 13.78,
+     "fin": 13.98,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 13.98,
+     "fin": 14.08,
+     "p": 1.0
+    },
+    {
+     "w": "agua",
+     "ini": 14.08,
+     "fin": 14.26,
+     "p": 0.999
+    },
+    {
+     "w": "se",
+     "ini": 14.26,
+     "fin": 14.42,
+     "p": 0.999
+    },
+    {
+     "w": "cierra",
+     "ini": 14.42,
+     "fin": 14.7,
+     "p": 0.964
+    },
+    {
+     "w": "por",
+     "ini": 14.7,
+     "fin": 14.88,
+     "p": 0.999
+    },
+    {
+     "w": "encima.",
+     "ini": 14.88,
+     "fin": 15.14,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E02f",
+     "texto": "Charles Eyre, un marinero inglés, no olvidará ese sonido. Era un aullido hueco, dirá, y no había manera de no escucharlo.",
+     "ini": 0.6,
+     "fin": 9.34
+    },
+    {
+     "id": "E02g",
+     "texto": "Después llega la ola. El barco baja con ella, y el agua se cierra por encima.",
+     "ini": 10.06,
+     "fin": 15.14
+    }
+   ],
+   "final_db": -84.5,
+   "pico_db": -11.0
+  },
+  {
+   "id": "e07_1",
+   "texto": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas. Si se apaga, mueren. El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 99,
+     "expr_st": 3.14,
+     "dur_s": 15.04,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas.  Si se apaga, mueren. El segundo oficial lleva un diario. Escribe que, si el invierno es duro,  creen que van a morir."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.77,
+     "dur_s": 14.88,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas.  Si se apaga, mueren. El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.99,
+     "dur_s": 14.16,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.937,
+     "transcripcion": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas.  Si se apaga, mueren. El segundo oficial lleva un diario, escribe que si el invierno es duro,  creen que van a morir."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 103,
+     "expr_st": 2.85,
+     "dur_s": 14.96,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas.  Si se apaga, mueren. El segundo oficial lleva un diario. Escribe que, si el invierno es duro,  creen que van a morir."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.87,
+     "dur_s": 14.8,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas.  Si se apaga, mueren. El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 103,
+     "expr_st": 3.22,
+     "dur_s": 14.0,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas.  Si se apaga, mueren.  El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.48,
+     "p": 0.429
+    },
+    {
+     "w": "el",
+     "ini": 0.48,
+     "fin": 0.58,
+     "p": 0.994
+    },
+    {
+     "w": "invierno",
+     "ini": 0.58,
+     "fin": 0.96,
+     "p": 0.983
+    },
+    {
+     "w": "acaba",
+     "ini": 0.96,
+     "fin": 1.22,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 1.22,
+     "fin": 1.42,
+     "p": 0.999
+    },
+    {
+     "w": "empezar.",
+     "ini": 1.42,
+     "fin": 1.78,
+     "p": 0.996
+    },
+    {
+     "w": "Han",
+     "ini": 2.52,
+     "fin": 2.68,
+     "p": 0.953
+    },
+    {
+     "w": "conseguido",
+     "ini": 2.68,
+     "fin": 3.26,
+     "p": 0.998
+    },
+    {
+     "w": "hacer",
+     "ini": 3.26,
+     "fin": 3.42,
+     "p": 0.957
+    },
+    {
+     "w": "fuego,",
+     "ini": 3.42,
+     "fin": 3.78,
+     "p": 1.0
+    },
+    {
+     "w": "pero",
+     "ini": 4.26,
+     "fin": 4.46,
+     "p": 0.995
+    },
+    {
+     "w": "casi",
+     "ini": 4.46,
+     "fin": 4.76,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 4.76,
+     "fin": 4.98,
+     "p": 0.998
+    },
+    {
+     "w": "quedan",
+     "ini": 4.98,
+     "fin": 5.3,
+     "p": 0.981
+    },
+    {
+     "w": "cerillas.",
+     "ini": 5.3,
+     "fin": 5.7,
+     "p": 0.797
+    },
+    {
+     "w": "Si",
+     "ini": 6.42,
+     "fin": 6.5,
+     "p": 0.982
+    },
+    {
+     "w": "se",
+     "ini": 6.5,
+     "fin": 6.62,
+     "p": 0.998
+    },
+    {
+     "w": "apaga,",
+     "ini": 6.62,
+     "fin": 6.98,
+     "p": 0.995
+    },
+    {
+     "w": "mueren.",
+     "ini": 7.38,
+     "fin": 7.68,
+     "p": 0.986
+    },
+    {
+     "w": "El",
+     "ini": 8.4,
+     "fin": 8.62,
+     "p": 0.984
+    },
+    {
+     "w": "segundo",
+     "ini": 8.62,
+     "fin": 8.9,
+     "p": 0.983
+    },
+    {
+     "w": "oficial",
+     "ini": 8.9,
+     "fin": 9.3,
+     "p": 0.992
+    },
+    {
+     "w": "lleva",
+     "ini": 9.3,
+     "fin": 9.58,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 9.58,
+     "fin": 9.76,
+     "p": 0.947
+    },
+    {
+     "w": "diario.",
+     "ini": 9.76,
+     "fin": 10.12,
+     "p": 0.997
+    },
+    {
+     "w": "Escribe",
+     "ini": 10.66,
+     "fin": 11.02,
+     "p": 0.973
+    },
+    {
+     "w": "que,",
+     "ini": 11.02,
+     "fin": 11.26,
+     "p": 0.989
+    },
+    {
+     "w": "si",
+     "ini": 11.68,
+     "fin": 11.78,
+     "p": 0.927
+    },
+    {
+     "w": "el",
+     "ini": 11.78,
+     "fin": 11.88,
+     "p": 0.998
+    },
+    {
+     "w": "invierno",
+     "ini": 11.88,
+     "fin": 12.26,
+     "p": 0.999
+    },
+    {
+     "w": "es",
+     "ini": 12.26,
+     "fin": 12.38,
+     "p": 0.996
+    },
+    {
+     "w": "duro,",
+     "ini": 12.38,
+     "fin": 12.66,
+     "p": 0.999
+    },
+    {
+     "w": "creen",
+     "ini": 13.1,
+     "fin": 13.34,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 13.34,
+     "fin": 13.46,
+     "p": 0.999
+    },
+    {
+     "w": "van",
+     "ini": 13.46,
+     "fin": 13.6,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 13.6,
+     "fin": 13.68,
+     "p": 1.0
+    },
+    {
+     "w": "morir.",
+     "ini": 13.68,
+     "fin": 13.98,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "E07a",
+     "texto": "Y el invierno acaba de empezar. Han conseguido hacer fuego, pero casi no quedan cerillas. Si se apaga, mueren.",
+     "ini": 0.0,
+     "fin": 7.68
+    },
+    {
+     "id": "E07b",
+     "texto": "El segundo oficial lleva un diario. Escribe que, si el invierno es duro, creen que van a morir.",
+     "ini": 8.4,
+     "fin": 13.98
+    }
+   ],
+   "final_db": -30.1,
+   "pico_db": -12.0
+  },
+  {
+   "id": "e11_2",
+   "texto": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas. Eyre se lanza a por el fuego. Casi lo toca. Un siseo. Y se apaga.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.933,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 2.98,
+     "dur_s": 10.72,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas.  Er se lanza a por el fuego. Casi lo toca. Un ciseo. Y se apaga."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.867,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 3.01,
+     "dur_s": 11.44,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 2.807,
+     "transcripcion": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas.  Erse lanza por el fuego. Casi lo toca. Un ciseo y se apaga."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.92,
+     "dur_s": 10.56,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.827,
+     "transcripcion": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas.  Er se lanza por el fuego, casi lo toca, un ciseo y se apaga."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.9,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 100,
+     "expr_st": 3.75,
+     "dur_s": 10.4,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas.  Er se lanza por el fuego. Casi lo toca. Un ciseo y se apaga."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.9,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.15,
+     "dur_s": 10.64,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas.  Él se lanza por el fuego. Casi lo toca. Un ciseo. Y se apaga."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.867,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 1.9,
+     "dur_s": 9.28,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.64,
+     "transcripcion": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas.  Erse lanza por el fuego. Casi lo toca. Un ciseo y se apaga."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Ya",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.872
+    },
+    {
+     "w": "están",
+     "ini": 0.64,
+     "fin": 0.88,
+     "p": 0.992
+    },
+    {
+     "w": "llegando",
+     "ini": 0.88,
+     "fin": 1.3,
+     "p": 0.998
+    },
+    {
+     "w": "cuando",
+     "ini": 1.3,
+     "fin": 1.46,
+     "p": 0.98
+    },
+    {
+     "w": "una",
+     "ini": 1.46,
+     "fin": 1.78,
+     "p": 0.993
+    },
+    {
+     "w": "ola",
+     "ini": 1.78,
+     "fin": 2.04,
+     "p": 0.951
+    },
+    {
+     "w": "levanta",
+     "ini": 2.04,
+     "fin": 2.5,
+     "p": 0.993
+    },
+    {
+     "w": "el",
+     "ini": 2.5,
+     "fin": 2.58,
+     "p": 0.998
+    },
+    {
+     "w": "bote",
+     "ini": 2.58,
+     "fin": 2.9,
+     "p": 0.99
+    },
+    {
+     "w": "y",
+     "ini": 2.9,
+     "fin": 3.3,
+     "p": 0.956
+    },
+    {
+     "w": "lo",
+     "ini": 3.3,
+     "fin": 3.42,
+     "p": 0.988
+    },
+    {
+     "w": "rompe",
+     "ini": 3.42,
+     "fin": 3.74,
+     "p": 0.992
+    },
+    {
+     "w": "contra",
+     "ini": 3.74,
+     "fin": 4.0,
+     "p": 0.996
+    },
+    {
+     "w": "las",
+     "ini": 4.0,
+     "fin": 4.22,
+     "p": 0.997
+    },
+    {
+     "w": "rocas.",
+     "ini": 4.22,
+     "fin": 4.58,
+     "p": 0.993
+    },
+    {
+     "w": "Er",
+     "ini": 5.18,
+     "fin": 5.48,
+     "p": 0.569
+    },
+    {
+     "w": "se",
+     "ini": 5.48,
+     "fin": 5.64,
+     "p": 0.669
+    },
+    {
+     "w": "lanza",
+     "ini": 5.64,
+     "fin": 6.0,
+     "p": 0.992
+    },
+    {
+     "w": "por",
+     "ini": 6.0,
+     "fin": 6.16,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 6.16,
+     "fin": 6.28,
+     "p": 0.997
+    },
+    {
+     "w": "fuego.",
+     "ini": 6.28,
+     "fin": 6.52,
+     "p": 0.999
+    },
+    {
+     "w": "Casi",
+     "ini": 7.18,
+     "fin": 7.46,
+     "p": 0.954
+    },
+    {
+     "w": "lo",
+     "ini": 7.46,
+     "fin": 7.6,
+     "p": 0.995
+    },
+    {
+     "w": "toca.",
+     "ini": 7.6,
+     "fin": 7.88,
+     "p": 0.991
+    },
+    {
+     "w": "Un",
+     "ini": 8.46,
+     "fin": 8.62,
+     "p": 0.964
+    },
+    {
+     "w": "ciseo",
+     "ini": 8.62,
+     "fin": 9.14,
+     "p": 0.803
+    },
+    {
+     "w": "y",
+     "ini": 9.14,
+     "fin": 9.72,
+     "p": 0.423
+    },
+    {
+     "w": "se",
+     "ini": 9.72,
+     "fin": 9.86,
+     "p": 0.996
+    },
+    {
+     "w": "apaga.",
+     "ini": 9.86,
+     "fin": 10.16,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E11c",
+     "texto": "Ya están llegando cuando una ola levanta el bote y lo rompe contra las rocas.",
+     "ini": 0.0,
+     "fin": 4.58
+    },
+    {
+     "id": "E11d",
+     "texto": "Eyre se lanza a por el fuego. Casi lo toca. Un siseo. Y se apaga.",
+     "ini": 5.48,
+     "fin": 10.16
+    }
+   ],
+   "final_db": -78.5,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 40.73,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.958,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.473,
+ "media_f0_hz": 103.333
+}

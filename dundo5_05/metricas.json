@@ -1,0 +1,989 @@
+{
+ "guion": "dundo5_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e03_1",
+   "texto": "Eyre despierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos. Sube. No ve a nadie. Cree que es el único que queda. Y entonces nota que alguien sube detrás de él.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 2.75,
+     "dur_s": 12.64,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "Herde despierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos, sube, no ve a nadie, cree que es el único que queda, y entonces nota que alguien sube detrás de él."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.943,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 2.97,
+     "dur_s": 13.04,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "Erdespierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos.  Sube, no ve a nadie. Cree que es el único que queda, y entonces nota que alguien sube detrás de él."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.943,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 97,
+     "expr_st": 2.94,
+     "dur_s": 13.84,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "El despierta agarrado a un cabo. Del barco sólo asoman los mástiles como dedos, sube, no ve a nadie.  Cree que es el único que queda y entonces nota que alguien sube detrás de él."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.41,
+     "dur_s": 12.88,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.823,
+     "transcripcion": "El despierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos.  Sube. No ve a nadie. Cree que es el único que queda. Y entonces nota que alguien sube detrás de él."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.01,
+     "dur_s": 13.44,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.763,
+     "transcripcion": "Er despierta agarrado a un cabo. Del barco solo asoman los mástiles como dedos. Sube. No ve a  nadie. Cree que es el único que queda y entonces nota que alguien sube detrás de él."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.51,
+     "dur_s": 13.84,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "Er despierta agarrado a un cabo, del barco solo asoman los mástiles, como dedos, sube, no ve a nadie,  cree que es el único que queda, y entonces nota que alguien sube detrás de él."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Erdespierta",
+     "ini": 1.0,
+     "fin": 1.48,
+     "p": 0.62
+    },
+    {
+     "w": "agarrado",
+     "ini": 1.48,
+     "fin": 1.9,
+     "p": 0.982
+    },
+    {
+     "w": "a",
+     "ini": 1.9,
+     "fin": 2.0,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 2.0,
+     "fin": 2.1,
+     "p": 0.996
+    },
+    {
+     "w": "cabo.",
+     "ini": 2.1,
+     "fin": 2.34,
+     "p": 0.85
+    },
+    {
+     "w": "Del",
+     "ini": 2.94,
+     "fin": 3.02,
+     "p": 0.974
+    },
+    {
+     "w": "barco",
+     "ini": 3.02,
+     "fin": 3.34,
+     "p": 0.995
+    },
+    {
+     "w": "solo",
+     "ini": 3.34,
+     "fin": 3.64,
+     "p": 0.478
+    },
+    {
+     "w": "asoman",
+     "ini": 3.64,
+     "fin": 4.02,
+     "p": 0.949
+    },
+    {
+     "w": "los",
+     "ini": 4.02,
+     "fin": 4.22,
+     "p": 0.995
+    },
+    {
+     "w": "mástiles,",
+     "ini": 4.22,
+     "fin": 4.68,
+     "p": 0.82
+    },
+    {
+     "w": "como",
+     "ini": 5.02,
+     "fin": 5.16,
+     "p": 0.996
+    },
+    {
+     "w": "dedos.",
+     "ini": 5.16,
+     "fin": 5.6,
+     "p": 0.998
+    },
+    {
+     "w": "Sube,",
+     "ini": 6.26,
+     "fin": 6.74,
+     "p": 0.756
+    },
+    {
+     "w": "no",
+     "ini": 7.16,
+     "fin": 7.4,
+     "p": 0.995
+    },
+    {
+     "w": "ve",
+     "ini": 7.4,
+     "fin": 7.54,
+     "p": 0.976
+    },
+    {
+     "w": "a",
+     "ini": 7.54,
+     "fin": 7.64,
+     "p": 0.808
+    },
+    {
+     "w": "nadie.",
+     "ini": 7.64,
+     "fin": 7.88,
+     "p": 0.999
+    },
+    {
+     "w": "Cree",
+     "ini": 8.62,
+     "fin": 8.82,
+     "p": 0.647
+    },
+    {
+     "w": "que",
+     "ini": 8.82,
+     "fin": 8.98,
+     "p": 0.988
+    },
+    {
+     "w": "es",
+     "ini": 8.98,
+     "fin": 9.16,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 9.16,
+     "fin": 9.28,
+     "p": 0.99
+    },
+    {
+     "w": "único",
+     "ini": 9.28,
+     "fin": 9.48,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 9.48,
+     "fin": 9.68,
+     "p": 0.995
+    },
+    {
+     "w": "queda,",
+     "ini": 9.68,
+     "fin": 9.94,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 10.5,
+     "fin": 10.56,
+     "p": 0.991
+    },
+    {
+     "w": "entonces",
+     "ini": 10.56,
+     "fin": 10.86,
+     "p": 0.968
+    },
+    {
+     "w": "nota",
+     "ini": 10.86,
+     "fin": 11.3,
+     "p": 0.969
+    },
+    {
+     "w": "que",
+     "ini": 11.3,
+     "fin": 11.56,
+     "p": 0.997
+    },
+    {
+     "w": "alguien",
+     "ini": 11.56,
+     "fin": 11.78,
+     "p": 0.999
+    },
+    {
+     "w": "sube",
+     "ini": 11.78,
+     "fin": 12.12,
+     "p": 0.996
+    },
+    {
+     "w": "detrás",
+     "ini": 12.12,
+     "fin": 12.48,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 12.48,
+     "fin": 12.6,
+     "p": 0.991
+    },
+    {
+     "w": "él.",
+     "ini": 12.6,
+     "fin": 12.78,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "E03a",
+     "texto": "Eyre despierta agarrado a un cabo. Del barco solo asoman los mástiles, como dedos.",
+     "ini": 1.48,
+     "fin": 5.6
+    },
+    {
+     "id": "E03b",
+     "texto": "Sube. No ve a nadie. Cree que es el único que queda.",
+     "ini": 6.26,
+     "fin": 9.94
+    },
+    {
+     "id": "E03c",
+     "texto": "Y entonces nota que alguien sube detrás de él.",
+     "ini": 10.5,
+     "fin": 12.78
+    }
+   ],
+   "final_db": -79.0,
+   "pico_db": -12.2
+  },
+  {
+   "id": "e07_2",
+   "texto": "Así que hacen lo mismo que las aves. Cavan. Cada agujero mide unos dos metros de largo y uno de ancho. Al terminar el suyo, Eyre pensó que se parecía demasiado a una tumba.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.941,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.18,
+     "dur_s": 12.8,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Así que hacen lo mismo que las aves.  Caban. Cada agujero mide unos dos metros de largo y uno de ancho.  Al terminar el suyo, Err pensó que se parecía demasiado a una tumba."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.912,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 98,
+     "expr_st": 2.81,
+     "dur_s": 10.64,
+     "vocales_s": 5.64,
+     "atasco": false,
+     "total": 2.823,
+     "transcripcion": "Así que hacen lo mismo que las aves, caban, cada agujero mide unos dos metros de largo  y uno de ancho.  Al terminar el suyo, Erpenzó que se parecía demasiado a una tumba."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.912,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.64,
+     "dur_s": 12.08,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "Así que hacen lo mismo que las aves.  Caban. Cada agujero mide unos 2 metros de largo y uno de ancho.  Al terminar el suyo, Herr pensó que se parecía demasiado a una tumba."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.912,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.15,
+     "dur_s": 12.16,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "Así que hacen lo mismo que las aves. Caban. Cada agujero mide unos dos metros de largo y uno de ancho.  Al terminar el suyo, Erpenso que se parecía demasiado a una tumba."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.912,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.79,
+     "dur_s": 12.0,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "Así que hacen lo mismo que las aves. Caban. Cada agujero mide unos dos metros de largo y uno de  ancho. Al terminar el suyo, Erpenso que se parecía demasiado a una tumba."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.912,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 3.42,
+     "dur_s": 11.84,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Así que hacen lo mismo que las aves. Caban. Cada agujero mide unos dos metros de largo y uno de ancho.  Al terminar el suyo, Erpenzó que se parecía demasiado a una tumba."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Así",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.879
+    },
+    {
+     "w": "que",
+     "ini": 0.8,
+     "fin": 0.98,
+     "p": 0.992
+    },
+    {
+     "w": "hacen",
+     "ini": 0.98,
+     "fin": 1.18,
+     "p": 0.963
+    },
+    {
+     "w": "lo",
+     "ini": 1.18,
+     "fin": 1.34,
+     "p": 0.999
+    },
+    {
+     "w": "mismo",
+     "ini": 1.34,
+     "fin": 1.6,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 1.6,
+     "fin": 1.78,
+     "p": 0.995
+    },
+    {
+     "w": "las",
+     "ini": 1.78,
+     "fin": 1.92,
+     "p": 0.568
+    },
+    {
+     "w": "aves.",
+     "ini": 1.92,
+     "fin": 2.28,
+     "p": 0.964
+    },
+    {
+     "w": "Caban.",
+     "ini": 2.86,
+     "fin": 3.3,
+     "p": 0.88
+    },
+    {
+     "w": "Cada",
+     "ini": 4.12,
+     "fin": 4.44,
+     "p": 0.993
+    },
+    {
+     "w": "agujero",
+     "ini": 4.44,
+     "fin": 4.92,
+     "p": 0.997
+    },
+    {
+     "w": "mide",
+     "ini": 4.92,
+     "fin": 5.16,
+     "p": 0.997
+    },
+    {
+     "w": "unos",
+     "ini": 5.16,
+     "fin": 5.32,
+     "p": 0.997
+    },
+    {
+     "w": "dos",
+     "ini": 5.32,
+     "fin": 5.56,
+     "p": 0.677
+    },
+    {
+     "w": "metros",
+     "ini": 5.56,
+     "fin": 5.84,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 5.84,
+     "fin": 6.02,
+     "p": 0.994
+    },
+    {
+     "w": "largo",
+     "ini": 6.02,
+     "fin": 6.28,
+     "p": 1.0
+    },
+    {
+     "w": "y",
+     "ini": 6.28,
+     "fin": 6.56,
+     "p": 0.986
+    },
+    {
+     "w": "uno",
+     "ini": 6.56,
+     "fin": 6.74,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 6.74,
+     "fin": 6.9,
+     "p": 0.999
+    },
+    {
+     "w": "ancho.",
+     "ini": 6.9,
+     "fin": 7.22,
+     "p": 0.994
+    },
+    {
+     "w": "Al",
+     "ini": 8.0,
+     "fin": 8.28,
+     "p": 0.995
+    },
+    {
+     "w": "terminar",
+     "ini": 8.28,
+     "fin": 8.62,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 8.62,
+     "fin": 8.82,
+     "p": 0.998
+    },
+    {
+     "w": "suyo,",
+     "ini": 8.82,
+     "fin": 9.42,
+     "p": 0.982
+    },
+    {
+     "w": "Erpenzó",
+     "ini": 9.56,
+     "fin": 9.98,
+     "p": 0.538
+    },
+    {
+     "w": "que",
+     "ini": 9.98,
+     "fin": 10.08,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 10.08,
+     "fin": 10.2,
+     "p": 0.996
+    },
+    {
+     "w": "parecía",
+     "ini": 10.2,
+     "fin": 10.56,
+     "p": 0.997
+    },
+    {
+     "w": "demasiado",
+     "ini": 10.56,
+     "fin": 11.1,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 11.1,
+     "fin": 11.26,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 11.26,
+     "fin": 11.4,
+     "p": 0.997
+    },
+    {
+     "w": "tumba.",
+     "ini": 11.4,
+     "fin": 11.78,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "E07c",
+     "texto": "Así que hacen lo mismo que las aves. Cavan.",
+     "ini": 0.0,
+     "fin": 2.28
+    },
+    {
+     "id": "E07d",
+     "texto": "Cada agujero mide unos dos metros de largo y uno de ancho. Al terminar el suyo, Eyre pensó que se parecía demasiado a una tumba.",
+     "ini": 4.12,
+     "fin": 11.78
+    }
+   ],
+   "final_db": -28.9,
+   "pico_db": -12.7
+  },
+  {
+   "id": "e11_3",
+   "texto": "Quedan dos cerillas, mojadas. Las secan al sol, cuando hay sol. La primera se deshace al rozar la madera. Con la segunda, ninguno quiere ser el que la encienda. Lo hace Knudsen. Salta una chispa. Hay llama.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 95,
+     "expr_st": 2.98,
+     "dur_s": 15.12,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "Quedan dos cerillas, mojadas, las secan al sol, cuando hay sol, la primera se deshace al rosar la madera, con la segunda ninguno quiere ser el que la encienda, lo hace Knudsen, salta una chispa, hay llama."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.919,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.59,
+     "dur_s": 17.04,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "Quedan dos herillas, mojadas, la secan al sol, cuando hay sol, la primera se deshace al rosar la madera, con la segunda ninguno quiere ser el que la encienda, lo hace Knudsen, salta una chispa, hay llama."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.892,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.9,
+     "dur_s": 15.44,
+     "vocales_s": 4.15,
+     "atasco": false,
+     "total": 2.816,
+     "transcripcion": "Quedan dos herillas, mojadas. Las secan al sol, cuando hay sol. La primera se deshace al rosar la madera. Con la segunda, ninguno quiere ser el que la encienda. Lo hacen nutsen. Salta una chispa. Hay llama."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 3.41,
+     "dur_s": 15.68,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.975,
+     "transcripcion": "Quedan dos cerillas, mojadas. Las secan al sol, cuando hay sol. La primera se deshace al rosar la madera.  Con la segunda, ninguno quiere ser el que la encienda. Lo hace Knudsen. Salta una chispa, hay llama."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 103,
+     "expr_st": 3.18,
+     "dur_s": 14.72,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.94,
+     "transcripcion": "Quedan dos herillas, mojadas, las secan al sol, cuando hay sol.  La primera se deshace al rozar la madera.  Con la segunda, ninguno quiere ser el que la encienda.  Lo hace Knudsen, salta una chispa.  Hay llama."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.63,
+     "dur_s": 17.04,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "Quedan dos cerillas, mojadas, las secan al sol, cuando hay sol.  La primera se deshace al rosar la madera.  Con la segunda, ninguno quiere ser el que la encienda.  Lo hace Knudsen.  Salta una chispa.  Hay llama."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Quedan",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.826
+    },
+    {
+     "w": "dos",
+     "ini": 0.94,
+     "fin": 1.1,
+     "p": 0.882
+    },
+    {
+     "w": "cerillas,",
+     "ini": 1.1,
+     "fin": 1.58,
+     "p": 0.808
+    },
+    {
+     "w": "mojadas.",
+     "ini": 2.0,
+     "fin": 2.56,
+     "p": 0.996
+    },
+    {
+     "w": "Las",
+     "ini": 3.28,
+     "fin": 3.44,
+     "p": 0.815
+    },
+    {
+     "w": "secan",
+     "ini": 3.44,
+     "fin": 3.78,
+     "p": 0.972
+    },
+    {
+     "w": "al",
+     "ini": 3.78,
+     "fin": 3.9,
+     "p": 0.982
+    },
+    {
+     "w": "sol,",
+     "ini": 3.9,
+     "fin": 4.14,
+     "p": 0.931
+    },
+    {
+     "w": "cuando",
+     "ini": 4.54,
+     "fin": 4.78,
+     "p": 0.99
+    },
+    {
+     "w": "hay",
+     "ini": 4.78,
+     "fin": 4.98,
+     "p": 0.998
+    },
+    {
+     "w": "sol.",
+     "ini": 4.98,
+     "fin": 5.24,
+     "p": 0.995
+    },
+    {
+     "w": "La",
+     "ini": 5.94,
+     "fin": 6.16,
+     "p": 0.991
+    },
+    {
+     "w": "primera",
+     "ini": 6.16,
+     "fin": 6.44,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 6.44,
+     "fin": 6.68,
+     "p": 0.991
+    },
+    {
+     "w": "deshace",
+     "ini": 6.68,
+     "fin": 7.06,
+     "p": 0.988
+    },
+    {
+     "w": "al",
+     "ini": 7.06,
+     "fin": 7.16,
+     "p": 0.993
+    },
+    {
+     "w": "rosar",
+     "ini": 7.16,
+     "fin": 7.52,
+     "p": 0.704
+    },
+    {
+     "w": "la",
+     "ini": 7.52,
+     "fin": 7.64,
+     "p": 0.997
+    },
+    {
+     "w": "madera.",
+     "ini": 7.64,
+     "fin": 7.98,
+     "p": 0.998
+    },
+    {
+     "w": "Con",
+     "ini": 8.72,
+     "fin": 8.92,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 8.92,
+     "fin": 9.06,
+     "p": 0.998
+    },
+    {
+     "w": "segunda,",
+     "ini": 9.06,
+     "fin": 9.4,
+     "p": 0.998
+    },
+    {
+     "w": "ninguno",
+     "ini": 9.98,
+     "fin": 10.24,
+     "p": 0.991
+    },
+    {
+     "w": "quiere",
+     "ini": 10.24,
+     "fin": 10.44,
+     "p": 0.997
+    },
+    {
+     "w": "ser",
+     "ini": 10.44,
+     "fin": 10.7,
+     "p": 0.986
+    },
+    {
+     "w": "el",
+     "ini": 10.7,
+     "fin": 10.84,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 10.84,
+     "fin": 10.92,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 10.92,
+     "fin": 11.04,
+     "p": 0.869
+    },
+    {
+     "w": "encienda.",
+     "ini": 11.04,
+     "fin": 11.46,
+     "p": 0.948
+    },
+    {
+     "w": "Lo",
+     "ini": 12.06,
+     "fin": 12.18,
+     "p": 0.981
+    },
+    {
+     "w": "hace",
+     "ini": 12.18,
+     "fin": 12.4,
+     "p": 0.772
+    },
+    {
+     "w": "Knudsen.",
+     "ini": 12.4,
+     "fin": 12.84,
+     "p": 0.576
+    },
+    {
+     "w": "Salta",
+     "ini": 13.38,
+     "fin": 13.82,
+     "p": 0.98
+    },
+    {
+     "w": "una",
+     "ini": 13.82,
+     "fin": 13.98,
+     "p": 0.858
+    },
+    {
+     "w": "chispa,",
+     "ini": 13.98,
+     "fin": 14.44,
+     "p": 0.982
+    },
+    {
+     "w": "hay",
+     "ini": 14.92,
+     "fin": 15.06,
+     "p": 0.361
+    },
+    {
+     "w": "llama.",
+     "ini": 15.06,
+     "fin": 15.3,
+     "p": 0.958
+    }
+   ],
+   "frases": [
+    {
+     "id": "E11e",
+     "texto": "Quedan dos cerillas, mojadas. Las secan al sol, cuando hay sol.",
+     "ini": 0.0,
+     "fin": 5.24
+    },
+    {
+     "id": "E11f",
+     "texto": "La primera se deshace al rozar la madera.",
+     "ini": 5.94,
+     "fin": 7.98
+    },
+    {
+     "id": "E11g",
+     "texto": "Con la segunda, ninguno quiere ser el que la encienda.",
+     "ini": 8.72,
+     "fin": 11.46
+    },
+    {
+     "id": "E11h",
+     "texto": "Lo hace Knudsen. Salta una chispa. Hay llama.",
+     "ini": 12.06,
+     "fin": 15.3
+    }
+   ],
+   "final_db": -86.6,
+   "pico_db": -11.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -1.4,
+  "duracion_s": 40.57,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.943,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.267,
+ "media_f0_hz": 99.333
+}

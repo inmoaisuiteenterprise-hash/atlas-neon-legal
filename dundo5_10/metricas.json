@@ -1,0 +1,851 @@
+{
+ "guion": "dundo5_10.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e04_2",
+   "texto": "El que abría camino se llamaba Walter Low. Estiró una pierna en la oscuridad y dijo: puedo poner el pie en el acantilado.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.81,
+     "dur_s": 8.32,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "El que habría camino se llamaba Walter Low, estiró una pierna en la oscuridad y dijo,  puedo poner el pie en el acantilado."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 91,
+     "expr_st": 2.41,
+     "dur_s": 8.24,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "El que abría camino se llamaba Walter Lou, estiró una pierna en la oscuridad y dijo,  «Puedo poner el pie en el acantilado»."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.44,
+     "dur_s": 8.0,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "El que abría camino se llamaba Walter Lou, estiró una pierna en la oscuridad y dijo,  «Puedo poner el pie en el acantilado»."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.91,
+     "dur_s": 8.48,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "El que abría camino se llamaba Walter Low, estiró una pierna en la oscuridad y dijo,  ¿Puedo poner el pie en el acantilado?"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.51,
+     "dur_s": 8.96,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 3.014,
+     "transcripcion": "El que abría camino se llamaba Walter Low, estiró una pierna en la oscuridad y dijo,  «Puedo poner el pie en el acantilado»."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.97,
+     "dur_s": 7.84,
+     "vocales_s": 5.48,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "El que habría camino se llamaba Walter Low, estiró una pierna en la oscuridad y dijo,  «Puedo poner el pie en el acantilado»."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 1.0,
+     "p": 0.822
+    },
+    {
+     "w": "que",
+     "ini": 1.0,
+     "fin": 1.1,
+     "p": 0.986
+    },
+    {
+     "w": "abría",
+     "ini": 1.1,
+     "fin": 1.38,
+     "p": 0.814
+    },
+    {
+     "w": "camino",
+     "ini": 1.38,
+     "fin": 1.68,
+     "p": 0.992
+    },
+    {
+     "w": "se",
+     "ini": 1.68,
+     "fin": 1.92,
+     "p": 0.929
+    },
+    {
+     "w": "llamaba",
+     "ini": 1.92,
+     "fin": 2.38,
+     "p": 0.994
+    },
+    {
+     "w": "Walter",
+     "ini": 2.38,
+     "fin": 2.84,
+     "p": 0.475
+    },
+    {
+     "w": "Low,",
+     "ini": 2.84,
+     "fin": 3.24,
+     "p": 0.597
+    },
+    {
+     "w": "estiró",
+     "ini": 3.76,
+     "fin": 4.18,
+     "p": 0.988
+    },
+    {
+     "w": "una",
+     "ini": 4.18,
+     "fin": 4.32,
+     "p": 0.996
+    },
+    {
+     "w": "pierna",
+     "ini": 4.32,
+     "fin": 4.7,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 4.7,
+     "fin": 4.78,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 4.78,
+     "fin": 4.88,
+     "p": 0.999
+    },
+    {
+     "w": "oscuridad",
+     "ini": 4.88,
+     "fin": 5.4,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 5.4,
+     "fin": 5.54,
+     "p": 0.964
+    },
+    {
+     "w": "dijo,",
+     "ini": 5.54,
+     "fin": 5.78,
+     "p": 0.996
+    },
+    {
+     "w": "«Puedo",
+     "ini": 6.68,
+     "fin": 7.08,
+     "p": 0.671
+    },
+    {
+     "w": "poner",
+     "ini": 7.08,
+     "fin": 7.34,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 7.34,
+     "fin": 7.5,
+     "p": 0.997
+    },
+    {
+     "w": "pie",
+     "ini": 7.5,
+     "fin": 7.74,
+     "p": 0.988
+    },
+    {
+     "w": "en",
+     "ini": 7.74,
+     "fin": 7.9,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 7.9,
+     "fin": 8.0,
+     "p": 0.999
+    },
+    {
+     "w": "acantilado».",
+     "ini": 8.0,
+     "fin": 8.84,
+     "p": 0.939
+    }
+   ],
+   "frases": [
+    {
+     "id": "E04b",
+     "texto": "El que abría camino se llamaba Walter Low. Estiró una pierna en la oscuridad y dijo: puedo poner el pie en el acantilado.",
+     "ini": 0.0,
+     "fin": 8.84
+    }
+   ],
+   "final_db": -99.5,
+   "pico_db": -13.5
+  },
+  {
+   "id": "e09_1",
+   "texto": "El 31 de julio se van tres. Llevan seis cerillas y una promesa: si llegan, harán humo. El primer día no hay humo.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.75,
+     "dur_s": 10.08,
+     "vocales_s": 3.37,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "El 31 de julio se van tres.  Llevan seis herillas y una promesa.  Si llegan, harán humo.  El primer día no hay humo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.01,
+     "dur_s": 8.0,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.896,
+     "transcripcion": "El 31 de julio se van tres, llevan seis serillas y una promesa. Si llegan, harán humo. El primer día no hay humo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 104,
+     "expr_st": 2.73,
+     "dur_s": 9.12,
+     "vocales_s": 3.73,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "El 31 de julio se van tres. Llevan seis serillas y una promesa. Si llegan, harán humo. El primer día no hay humo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.65,
+     "dur_s": 9.6,
+     "vocales_s": 3.54,
+     "atasco": false,
+     "total": 2.842,
+     "transcripcion": "El 31 de Julio se van tres. Llevan seis serillas y una promesa. Si llegan, harán humo. El primer día no hay humo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.38,
+     "dur_s": 8.96,
+     "vocales_s": 3.79,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "El 31 de julio se van tres. Llevan seis serillas y una promesa. Si llegan, harán humo.  El primer día no hay humo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.53,
+     "dur_s": 9.52,
+     "vocales_s": 3.57,
+     "atasco": false,
+     "total": 2.824,
+     "transcripcion": "el 31 de julio se van tres llevan seis herillas y una promesa si llegan harán humo el primer día no hay humo"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.727
+    },
+    {
+     "w": "31",
+     "ini": 0.78,
+     "fin": 1.14,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.14,
+     "fin": 1.52,
+     "p": 0.992
+    },
+    {
+     "w": "julio",
+     "ini": 1.52,
+     "fin": 1.84,
+     "p": 0.826
+    },
+    {
+     "w": "se",
+     "ini": 1.84,
+     "fin": 1.96,
+     "p": 0.933
+    },
+    {
+     "w": "van",
+     "ini": 1.96,
+     "fin": 2.12,
+     "p": 0.78
+    },
+    {
+     "w": "tres.",
+     "ini": 2.12,
+     "fin": 2.46,
+     "p": 0.751
+    },
+    {
+     "w": "Llevan",
+     "ini": 3.14,
+     "fin": 3.4,
+     "p": 0.909
+    },
+    {
+     "w": "seis",
+     "ini": 3.4,
+     "fin": 3.64,
+     "p": 0.976
+    },
+    {
+     "w": "serillas",
+     "ini": 3.64,
+     "fin": 4.14,
+     "p": 0.747
+    },
+    {
+     "w": "y",
+     "ini": 4.14,
+     "fin": 4.28,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 4.28,
+     "fin": 4.44,
+     "p": 0.999
+    },
+    {
+     "w": "promesa.",
+     "ini": 4.44,
+     "fin": 4.92,
+     "p": 0.992
+    },
+    {
+     "w": "Si",
+     "ini": 5.4,
+     "fin": 5.56,
+     "p": 0.977
+    },
+    {
+     "w": "llegan,",
+     "ini": 5.56,
+     "fin": 5.96,
+     "p": 0.996
+    },
+    {
+     "w": "harán",
+     "ini": 6.3,
+     "fin": 6.64,
+     "p": 0.526
+    },
+    {
+     "w": "humo.",
+     "ini": 6.64,
+     "fin": 6.92,
+     "p": 0.984
+    },
+    {
+     "w": "El",
+     "ini": 7.48,
+     "fin": 7.62,
+     "p": 0.976
+    },
+    {
+     "w": "primer",
+     "ini": 7.62,
+     "fin": 7.84,
+     "p": 0.998
+    },
+    {
+     "w": "día",
+     "ini": 7.84,
+     "fin": 8.16,
+     "p": 0.994
+    },
+    {
+     "w": "no",
+     "ini": 8.16,
+     "fin": 8.5,
+     "p": 0.905
+    },
+    {
+     "w": "hay",
+     "ini": 8.5,
+     "fin": 8.66,
+     "p": 0.998
+    },
+    {
+     "w": "humo.",
+     "ini": 8.66,
+     "fin": 8.94,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "E09a",
+     "texto": "El 31 de julio se van tres. Llevan seis cerillas y una promesa: si llegan, harán humo.",
+     "ini": 0.0,
+     "fin": 6.92
+    },
+    {
+     "id": "E09b",
+     "texto": "El primer día no hay humo.",
+     "ini": 7.48,
+     "fin": 8.94
+    }
+   ],
+   "final_db": -36.2,
+   "pico_db": -12.9
+  },
+  {
+   "id": "e12_4",
+   "texto": "Es Grattan. Con una galleta en cada mano. Hay comida, mantas, ropa y un bote. Y un papel que dejó un barco del Gobierno unas semanas antes del naufragio. Todo en orden, dice. Ninguna señal de vida humana.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 97,
+     "expr_st": 3.95,
+     "dur_s": 15.52,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 3.056,
+     "transcripcion": "Es gratan, con una galleta en cada mano. Hay comida, mantas, ropa y un bote y un papel  que dejó un barco del gobierno unas semanas antes del naufragio. Todo en orden, dice, ninguna  señal de vida humana."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.54,
+     "dur_s": 15.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "Esgratan. Con una galleta en cada mano. Hay comida, mantas, ropa y un bote. Y un papel  que dejó un barco del gobierno unas semanas antes del naufragio. Todo en orden, dice.  Ninguna señal de vida humana."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 3.18,
+     "dur_s": 14.88,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "Es gratan. Con una galleta en cada mano. Hay comida, mantas, ropa y un bote.  Y un papel que dejó un barco del gobierno unas semanas antes del naufragio.  Todo en orden, dice. Ninguna señal de vida humana."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.947,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.99,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "Esgratan. Con una galleta en cada mano. Hay comida, mantas, ropa y un bote, y un papel  que dejó un barco del gobierno unas semanas antes del naufragio. Todo en orden, dice.  Ninguna señal de vida humana."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 94,
+     "expr_st": 2.87,
+     "dur_s": 15.04,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.896,
+     "transcripcion": "Es gratan, con una galleta en cada mano, hay comida, mantas, ropa y un bote, y un papel  que dejó un barco del gobierno unas semanas antes del naufragio.  Todo en orden, dice, ninguna señal de vida humana."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 3.06,
+     "dur_s": 16.64,
+     "vocales_s": 4.15,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Esgratan con una galleta en cada mano. Hay comida, mantas, ropa y un bote y un papel  que dejó un barco del gobierno unas semanas antes del naufragio. Todo en orden, dice, ninguna  señal de vida humana."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.785
+    },
+    {
+     "w": "gratan,",
+     "ini": 0.78,
+     "fin": 1.24,
+     "p": 0.665
+    },
+    {
+     "w": "con",
+     "ini": 1.76,
+     "fin": 1.96,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 1.96,
+     "fin": 2.14,
+     "p": 0.998
+    },
+    {
+     "w": "galleta",
+     "ini": 2.14,
+     "fin": 2.54,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 2.54,
+     "fin": 2.64,
+     "p": 0.994
+    },
+    {
+     "w": "cada",
+     "ini": 2.64,
+     "fin": 2.82,
+     "p": 0.994
+    },
+    {
+     "w": "mano.",
+     "ini": 2.82,
+     "fin": 3.16,
+     "p": 0.987
+    },
+    {
+     "w": "Hay",
+     "ini": 3.84,
+     "fin": 4.06,
+     "p": 0.975
+    },
+    {
+     "w": "comida,",
+     "ini": 4.06,
+     "fin": 4.38,
+     "p": 0.998
+    },
+    {
+     "w": "mantas,",
+     "ini": 4.98,
+     "fin": 5.44,
+     "p": 0.996
+    },
+    {
+     "w": "ropa",
+     "ini": 5.8,
+     "fin": 6.14,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 6.14,
+     "fin": 6.62,
+     "p": 0.769
+    },
+    {
+     "w": "un",
+     "ini": 6.62,
+     "fin": 6.76,
+     "p": 0.996
+    },
+    {
+     "w": "bote",
+     "ini": 6.76,
+     "fin": 7.06,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 7.06,
+     "fin": 7.86,
+     "p": 0.395
+    },
+    {
+     "w": "un",
+     "ini": 7.86,
+     "fin": 8.0,
+     "p": 0.997
+    },
+    {
+     "w": "papel",
+     "ini": 8.0,
+     "fin": 8.28,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 8.28,
+     "fin": 8.46,
+     "p": 0.993
+    },
+    {
+     "w": "dejó",
+     "ini": 8.46,
+     "fin": 8.78,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 8.78,
+     "fin": 8.88,
+     "p": 0.992
+    },
+    {
+     "w": "barco",
+     "ini": 8.88,
+     "fin": 9.2,
+     "p": 0.993
+    },
+    {
+     "w": "del",
+     "ini": 9.2,
+     "fin": 9.34,
+     "p": 0.986
+    },
+    {
+     "w": "gobierno",
+     "ini": 9.34,
+     "fin": 9.76,
+     "p": 0.892
+    },
+    {
+     "w": "unas",
+     "ini": 9.76,
+     "fin": 10.12,
+     "p": 0.88
+    },
+    {
+     "w": "semanas",
+     "ini": 10.12,
+     "fin": 10.4,
+     "p": 0.999
+    },
+    {
+     "w": "antes",
+     "ini": 10.4,
+     "fin": 10.8,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 10.8,
+     "fin": 11.02,
+     "p": 0.996
+    },
+    {
+     "w": "naufragio.",
+     "ini": 11.02,
+     "fin": 11.62,
+     "p": 0.836
+    },
+    {
+     "w": "Todo",
+     "ini": 12.28,
+     "fin": 12.52,
+     "p": 0.741
+    },
+    {
+     "w": "en",
+     "ini": 12.52,
+     "fin": 12.72,
+     "p": 0.998
+    },
+    {
+     "w": "orden,",
+     "ini": 12.72,
+     "fin": 12.96,
+     "p": 0.992
+    },
+    {
+     "w": "dice,",
+     "ini": 13.14,
+     "fin": 13.32,
+     "p": 0.99
+    },
+    {
+     "w": "ninguna",
+     "ini": 14.06,
+     "fin": 14.34,
+     "p": 0.915
+    },
+    {
+     "w": "señal",
+     "ini": 14.34,
+     "fin": 14.86,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 14.86,
+     "fin": 14.96,
+     "p": 0.999
+    },
+    {
+     "w": "vida",
+     "ini": 14.96,
+     "fin": 15.12,
+     "p": 0.999
+    },
+    {
+     "w": "humana.",
+     "ini": 15.12,
+     "fin": 15.5,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E12h",
+     "texto": "Es Grattan. Con una galleta en cada mano.",
+     "ini": 0.0,
+     "fin": 3.16
+    },
+    {
+     "id": "E12i",
+     "texto": "Hay comida, mantas, ropa y un bote. Y un papel que dejó un barco del Gobierno unas semanas antes del naufragio.",
+     "ini": 3.84,
+     "fin": 11.62
+    },
+    {
+     "id": "E12j",
+     "texto": "Todo en orden, dice. Ninguna señal de vida humana.",
+     "ini": 12.28,
+     "fin": 15.5
+    }
+   ],
+   "final_db": -27.2,
+   "pico_db": -10.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 33.41,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.977,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.613,
+ "media_f0_hz": 98.0
+}

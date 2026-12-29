@@ -1,0 +1,827 @@
+{
+ "guion": "dundo5_09.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e04_1",
+   "texto": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres. Arriba solo llegaron dos.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.18,
+     "dur_s": 7.44,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "Pul había saltado a la roca desde el último mástil, con él iban otros tres, arriba solo llegaron dos."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.29,
+     "dur_s": 7.44,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.982,
+     "transcripcion": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres.  Arriba solo llegaron dos."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.65,
+     "dur_s": 7.52,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres.  Arriba solo llegaron dos."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.66,
+     "dur_s": 7.44,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres, arriba solo llegaron dos."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 3.49,
+     "dur_s": 7.92,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 3.014,
+     "transcripcion": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres.  Arriba solo llegaron dos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.18,
+     "dur_s": 6.96,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Poole había saltado a la roca desde el último mástil. Con él iban otros tres.  Arriba solo llegaron dos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Pul",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.331
+    },
+    {
+     "w": "había",
+     "ini": 0.82,
+     "fin": 1.18,
+     "p": 0.99
+    },
+    {
+     "w": "saltado",
+     "ini": 1.18,
+     "fin": 1.74,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 1.74,
+     "fin": 1.82,
+     "p": 0.993
+    },
+    {
+     "w": "la",
+     "ini": 1.82,
+     "fin": 1.9,
+     "p": 0.975
+    },
+    {
+     "w": "roca",
+     "ini": 1.9,
+     "fin": 2.2,
+     "p": 0.98
+    },
+    {
+     "w": "desde",
+     "ini": 2.2,
+     "fin": 2.38,
+     "p": 0.983
+    },
+    {
+     "w": "el",
+     "ini": 2.38,
+     "fin": 2.62,
+     "p": 0.993
+    },
+    {
+     "w": "último",
+     "ini": 2.62,
+     "fin": 2.88,
+     "p": 0.992
+    },
+    {
+     "w": "mástil.",
+     "ini": 2.88,
+     "fin": 3.4,
+     "p": 0.922
+    },
+    {
+     "w": "Con",
+     "ini": 4.14,
+     "fin": 4.26,
+     "p": 0.992
+    },
+    {
+     "w": "él",
+     "ini": 4.26,
+     "fin": 4.52,
+     "p": 0.987
+    },
+    {
+     "w": "iban",
+     "ini": 4.52,
+     "fin": 4.98,
+     "p": 0.88
+    },
+    {
+     "w": "otros",
+     "ini": 4.98,
+     "fin": 5.2,
+     "p": 0.997
+    },
+    {
+     "w": "tres.",
+     "ini": 5.2,
+     "fin": 5.48,
+     "p": 0.896
+    },
+    {
+     "w": "Arriba",
+     "ini": 6.42,
+     "fin": 6.84,
+     "p": 0.965
+    },
+    {
+     "w": "solo",
+     "ini": 6.84,
+     "fin": 7.04,
+     "p": 0.514
+    },
+    {
+     "w": "llegaron",
+     "ini": 7.04,
+     "fin": 7.48,
+     "p": 0.992
+    },
+    {
+     "w": "dos.",
+     "ini": 7.48,
+     "fin": 7.7,
+     "p": 0.966
+    }
+   ],
+   "frases": [
+    {
+     "id": "E04a",
+     "texto": "Pul había saltado a la roca desde el último mástil. Con él iban otros tres. Arriba solo llegaron dos.",
+     "ini": 0.0,
+     "fin": 7.7
+    }
+   ],
+   "final_db": -35.2,
+   "pico_db": -12.8
+  },
+  {
+   "id": "e08_3",
+   "texto": "Puntada a puntada. Así se hacen también estas historias. Si quieres que te contemos la próxima, suscríbete a OSCURNA. Y ahora, alguien tiene que subirse a eso.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.926,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.18,
+     "dur_s": 11.12,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.891,
+     "transcripcion": "¡Puntada apuntada! Así se hacen también estas historias. Si quieres que te contemos la próxima,  suscríbete a Oscurna. Y ahora, alguien tiene que subirse a eso."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.926,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.25,
+     "dur_s": 11.44,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "puntada apuntada. Así se hacen también estas historias. Si quieres que te contemos la próxima,  suscríbete a Oscurna. Y ahora, alguien tiene que subirse a eso."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.926,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.53,
+     "dur_s": 10.56,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "¡Puntada apuntada! Así se hacen también estas historias. Si quieres que te contemos la próxima,  suscríbete a Oscurna. Y ahora, alguien tiene que subirse a eso."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.926,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.59,
+     "dur_s": 10.72,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "¡Puntada apuntada! Así se hacen también estas historias. Si quieres que te contemos la próxima,  suscríbete a Oscurna. Y ahora, alguien tiene que subirse a eso."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.926,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 2.64,
+     "dur_s": 10.8,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.812,
+     "transcripcion": "¡Puntada apuntada! Así se hacen también estas historias. Si quieres que te contemos la próxima,  suscríbete a Oscurna. Y ahora, alguien tiene que subirse a eso."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.926,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 3.43,
+     "dur_s": 10.8,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "¡Puntada apuntada! Así se hacen también estas historias. Si quieres que te contemos la próxima,  suscríbete a Oscurna. Y ahora, alguien tiene que subirse a eso."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "¡Puntada",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.755
+    },
+    {
+     "w": "apuntada!",
+     "ini": 0.78,
+     "fin": 1.32,
+     "p": 0.977
+    },
+    {
+     "w": "Así",
+     "ini": 2.0,
+     "fin": 2.26,
+     "p": 0.962
+    },
+    {
+     "w": "se",
+     "ini": 2.26,
+     "fin": 2.44,
+     "p": 0.996
+    },
+    {
+     "w": "hacen",
+     "ini": 2.44,
+     "fin": 2.66,
+     "p": 0.998
+    },
+    {
+     "w": "también",
+     "ini": 2.66,
+     "fin": 2.96,
+     "p": 0.973
+    },
+    {
+     "w": "estas",
+     "ini": 2.96,
+     "fin": 3.2,
+     "p": 0.981
+    },
+    {
+     "w": "historias.",
+     "ini": 3.2,
+     "fin": 3.78,
+     "p": 0.998
+    },
+    {
+     "w": "Si",
+     "ini": 4.44,
+     "fin": 4.66,
+     "p": 0.99
+    },
+    {
+     "w": "quieres",
+     "ini": 4.66,
+     "fin": 4.9,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 4.9,
+     "fin": 5.06,
+     "p": 0.998
+    },
+    {
+     "w": "te",
+     "ini": 5.06,
+     "fin": 5.18,
+     "p": 0.999
+    },
+    {
+     "w": "contemos",
+     "ini": 5.18,
+     "fin": 5.56,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 5.56,
+     "fin": 5.72,
+     "p": 0.996
+    },
+    {
+     "w": "próxima,",
+     "ini": 5.72,
+     "fin": 6.02,
+     "p": 0.995
+    },
+    {
+     "w": "suscríbete",
+     "ini": 6.6,
+     "fin": 7.14,
+     "p": 0.961
+    },
+    {
+     "w": "a",
+     "ini": 7.14,
+     "fin": 7.26,
+     "p": 0.996
+    },
+    {
+     "w": "Oscurna.",
+     "ini": 7.26,
+     "fin": 7.74,
+     "p": 0.919
+    },
+    {
+     "w": "Y",
+     "ini": 8.36,
+     "fin": 8.54,
+     "p": 0.875
+    },
+    {
+     "w": "ahora,",
+     "ini": 8.54,
+     "fin": 8.76,
+     "p": 0.987
+    },
+    {
+     "w": "alguien",
+     "ini": 9.16,
+     "fin": 9.46,
+     "p": 0.986
+    },
+    {
+     "w": "tiene",
+     "ini": 9.46,
+     "fin": 9.74,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 9.74,
+     "fin": 9.86,
+     "p": 0.999
+    },
+    {
+     "w": "subirse",
+     "ini": 9.86,
+     "fin": 10.3,
+     "p": 0.987
+    },
+    {
+     "w": "a",
+     "ini": 10.3,
+     "fin": 10.42,
+     "p": 0.996
+    },
+    {
+     "w": "eso.",
+     "ini": 10.42,
+     "fin": 10.58,
+     "p": 0.99
+    }
+   ],
+   "frases": [
+    {
+     "id": "E08e",
+     "texto": "Puntada a puntada. Así se hacen también estas historias. Si quieres que te contemos la próxima, suscríbete a OSCURNA.",
+     "ini": 0.0,
+     "fin": 7.74
+    },
+    {
+     "id": "E08f",
+     "texto": "Y ahora, alguien tiene que subirse a eso.",
+     "ini": 8.36,
+     "fin": 10.58
+    }
+   ],
+   "final_db": -37.3,
+   "pico_db": -13.0
+  },
+  {
+   "id": "e12_3",
+   "texto": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado. Han caminado en círculo. Al final ven dos tejados blancos. Se acercan sin hacer ruido. Dentro del matorral, algo se mueve.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.972,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.97,
+     "dur_s": 14.32,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Cuando echan andar otra vez, encuentran una señal por la que ya habían pasado.  Han caminado en círculo.  Al final ven dos tejados blancos.  Se acercan sin hacer ruido.  Dentro del matorral, algo se mueve."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 107,
+     "expr_st": 2.79,
+     "dur_s": 14.8,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado.  Han caminado en círculo.  Al final ven dos tejados blancos.  Se acercan sin hacer ruido.  Dentro del matorral, algo se mueve."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.972,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.75,
+     "dur_s": 13.68,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "Cuando echan andar otra vez, encuentran una señal por la que ya habían pasado.  Han caminado en círculo, al final ven dos tejados blancos.  Se acercan sin hacer ruido.  Dentro del matorral, algo se mueve."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.18,
+     "dur_s": 14.88,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado.  Han caminado en círculo. Al final ven dos tejados blancos.  Se acercan sin hacer ruido.  Dentro del matorral, algo se mueve."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.6,
+     "dur_s": 14.16,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado.  Han caminado en círculo.  Al final ven dos tejados blancos.  Se acercan sin hacer ruido.  Dentro del matorral, algo se mueve."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 95,
+     "expr_st": 2.77,
+     "dur_s": 14.24,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado.  Han caminado en círculo. Al final ven dos tejados blancos.  Se acercan sin hacer ruido. Dentro del matorral, algo se mueve."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Cuando",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.829
+    },
+    {
+     "w": "echan",
+     "ini": 0.8,
+     "fin": 1.1,
+     "p": 0.934
+    },
+    {
+     "w": "a",
+     "ini": 1.1,
+     "fin": 1.22,
+     "p": 0.997
+    },
+    {
+     "w": "andar",
+     "ini": 1.22,
+     "fin": 1.42,
+     "p": 0.993
+    },
+    {
+     "w": "otra",
+     "ini": 1.42,
+     "fin": 1.6,
+     "p": 0.998
+    },
+    {
+     "w": "vez,",
+     "ini": 1.6,
+     "fin": 1.94,
+     "p": 0.999
+    },
+    {
+     "w": "encuentran",
+     "ini": 2.16,
+     "fin": 2.66,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 2.66,
+     "fin": 2.82,
+     "p": 0.987
+    },
+    {
+     "w": "señal",
+     "ini": 2.82,
+     "fin": 3.2,
+     "p": 0.999
+    },
+    {
+     "w": "por",
+     "ini": 3.2,
+     "fin": 3.36,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 3.36,
+     "fin": 3.48,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 3.48,
+     "fin": 3.6,
+     "p": 0.998
+    },
+    {
+     "w": "ya",
+     "ini": 3.6,
+     "fin": 3.78,
+     "p": 0.995
+    },
+    {
+     "w": "habían",
+     "ini": 3.78,
+     "fin": 3.98,
+     "p": 0.992
+    },
+    {
+     "w": "pasado.",
+     "ini": 3.98,
+     "fin": 4.4,
+     "p": 0.998
+    },
+    {
+     "w": "Han",
+     "ini": 5.18,
+     "fin": 5.5,
+     "p": 0.971
+    },
+    {
+     "w": "caminado",
+     "ini": 5.5,
+     "fin": 6.0,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 6.0,
+     "fin": 6.16,
+     "p": 0.984
+    },
+    {
+     "w": "círculo.",
+     "ini": 6.16,
+     "fin": 6.58,
+     "p": 0.981
+    },
+    {
+     "w": "Al",
+     "ini": 7.22,
+     "fin": 7.34,
+     "p": 0.996
+    },
+    {
+     "w": "final",
+     "ini": 7.34,
+     "fin": 7.58,
+     "p": 0.996
+    },
+    {
+     "w": "ven",
+     "ini": 7.58,
+     "fin": 7.86,
+     "p": 0.939
+    },
+    {
+     "w": "dos",
+     "ini": 7.86,
+     "fin": 8.18,
+     "p": 0.958
+    },
+    {
+     "w": "tejados",
+     "ini": 8.18,
+     "fin": 8.58,
+     "p": 0.98
+    },
+    {
+     "w": "blancos.",
+     "ini": 8.58,
+     "fin": 9.08,
+     "p": 0.997
+    },
+    {
+     "w": "Se",
+     "ini": 9.78,
+     "fin": 9.94,
+     "p": 0.996
+    },
+    {
+     "w": "acercan",
+     "ini": 9.94,
+     "fin": 10.42,
+     "p": 0.965
+    },
+    {
+     "w": "sin",
+     "ini": 10.42,
+     "fin": 10.52,
+     "p": 0.984
+    },
+    {
+     "w": "hacer",
+     "ini": 10.52,
+     "fin": 10.74,
+     "p": 0.993
+    },
+    {
+     "w": "ruido.",
+     "ini": 10.74,
+     "fin": 11.14,
+     "p": 0.99
+    },
+    {
+     "w": "Dentro",
+     "ini": 12.08,
+     "fin": 12.44,
+     "p": 0.993
+    },
+    {
+     "w": "del",
+     "ini": 12.44,
+     "fin": 12.56,
+     "p": 0.997
+    },
+    {
+     "w": "matorral,",
+     "ini": 12.56,
+     "fin": 13.06,
+     "p": 0.927
+    },
+    {
+     "w": "algo",
+     "ini": 13.68,
+     "fin": 13.98,
+     "p": 0.993
+    },
+    {
+     "w": "se",
+     "ini": 13.98,
+     "fin": 14.16,
+     "p": 0.999
+    },
+    {
+     "w": "mueve.",
+     "ini": 14.16,
+     "fin": 14.5,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E12f",
+     "texto": "Cuando echan a andar otra vez, encuentran una señal por la que ya habían pasado. Han caminado en círculo.",
+     "ini": 0.0,
+     "fin": 6.58
+    },
+    {
+     "id": "E12g",
+     "texto": "Al final ven dos tejados blancos. Se acercan sin hacer ruido. Dentro del matorral, algo se mueve.",
+     "ini": 7.22,
+     "fin": 14.5
+    }
+   ],
+   "final_db": -64.8,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 34.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.975,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.42,
+ "media_f0_hz": 98.667
+}

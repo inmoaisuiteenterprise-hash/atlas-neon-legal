@@ -1,0 +1,881 @@
+{
+ "guion": "dundo5_12.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "e04_4",
+   "texto": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto. Se cuentan. Son dieciséis. Faltan doce.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.709,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 97,
+     "expr_st": 2.53,
+     "dur_s": 9.2,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.578,
+     "transcripcion": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto.  Se cuentan, son 16, faltan 12."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.709,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 97,
+     "expr_st": 3.07,
+     "dur_s": 8.4,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.66,
+     "transcripcion": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto.  Se cuentan, son 16, faltan 12."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.709,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 101,
+     "expr_st": 3.24,
+     "dur_s": 9.12,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.686,
+     "transcripcion": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto.  Se cuentan, son 16, faltan 12."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.709,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 96,
+     "expr_st": 3.0,
+     "dur_s": 8.96,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.647,
+     "transcripcion": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto.  Se cuentan, son 16, faltan 12."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.709,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 94,
+     "expr_st": 2.74,
+     "dur_s": 8.72,
+     "vocales_s": 4.24,
+     "atasco": false,
+     "total": 2.611,
+     "transcripcion": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto.  Se cuentan, son 16, faltan 12."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.664,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 3.45,
+     "dur_s": 8.88,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.672,
+     "transcripcion": "Gracias a él, con una cuerda atendida entre el mástil y la pared, pasa el resto.  Se cuentan, son 16. Faltan 12."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Gracias",
+     "ini": 0.0,
+     "fin": 1.06,
+     "p": 0.846
+    },
+    {
+     "w": "a",
+     "ini": 1.06,
+     "fin": 1.32,
+     "p": 0.994
+    },
+    {
+     "w": "él,",
+     "ini": 1.32,
+     "fin": 1.5,
+     "p": 0.928
+    },
+    {
+     "w": "con",
+     "ini": 2.0,
+     "fin": 2.06,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 2.06,
+     "fin": 2.22,
+     "p": 0.99
+    },
+    {
+     "w": "cuerda",
+     "ini": 2.22,
+     "fin": 2.6,
+     "p": 0.997
+    },
+    {
+     "w": "tendida",
+     "ini": 2.6,
+     "fin": 3.0,
+     "p": 0.854
+    },
+    {
+     "w": "entre",
+     "ini": 3.0,
+     "fin": 3.22,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 3.22,
+     "fin": 3.34,
+     "p": 0.994
+    },
+    {
+     "w": "mástil",
+     "ini": 3.34,
+     "fin": 3.7,
+     "p": 0.948
+    },
+    {
+     "w": "y",
+     "ini": 3.7,
+     "fin": 3.78,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 3.78,
+     "fin": 3.9,
+     "p": 0.997
+    },
+    {
+     "w": "pared,",
+     "ini": 3.9,
+     "fin": 4.22,
+     "p": 0.994
+    },
+    {
+     "w": "pasa",
+     "ini": 4.62,
+     "fin": 4.92,
+     "p": 0.984
+    },
+    {
+     "w": "el",
+     "ini": 4.92,
+     "fin": 5.1,
+     "p": 0.988
+    },
+    {
+     "w": "resto.",
+     "ini": 5.1,
+     "fin": 5.3,
+     "p": 0.998
+    },
+    {
+     "w": "Se",
+     "ini": 5.84,
+     "fin": 5.98,
+     "p": 0.942
+    },
+    {
+     "w": "cuentan,",
+     "ini": 5.98,
+     "fin": 6.38,
+     "p": 0.988
+    },
+    {
+     "w": "son",
+     "ini": 6.92,
+     "fin": 7.16,
+     "p": 0.961
+    },
+    {
+     "w": "16,",
+     "ini": 7.16,
+     "fin": 7.68,
+     "p": 0.843
+    },
+    {
+     "w": "faltan",
+     "ini": 8.22,
+     "fin": 8.72,
+     "p": 0.984
+    },
+    {
+     "w": "12.",
+     "ini": 8.72,
+     "fin": 8.92,
+     "p": 0.915
+    }
+   ],
+   "frases": [
+    {
+     "id": "E04e",
+     "texto": "Gracias a él, con una cuerda tendida entre el mástil y la pared, pasa el resto. Se cuentan. Son dieciséis. Faltan doce.",
+     "ini": 0.0,
+     "fin": 8.72
+    }
+   ],
+   "final_db": -60.8,
+   "pico_db": -12.8
+  },
+  {
+   "id": "e09_3",
+   "texto": "Tres días después vuelven. Reman con remos de madera de verdad, y los de tierra gritan de alegría. Creen que han encontrado la caseta. Pero no. La madera era de su propio barco, que el mar había arrastrado hasta allí.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 1.96,
+     "dur_s": 13.28,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.784,
+     "transcripcion": "Tres días después vuelven. Reman con remos de madera de verdad y los de tierra gritan de alegría.  Creen que han encontrado la caseta. Pero no. La madera era de su propio barco que el mar había arrastrado hasta allí."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.01,
+     "dur_s": 14.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "Tres días después vuelven, reman con remos de madera de verdad, y los de tierra gritan  de alegría, creen que han encontrado la caseta, pero no.  La madera era de su propio barco, que el mar había arrastrado hasta allí."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 99,
+     "expr_st": 3.16,
+     "dur_s": 14.8,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "Tres días después vuelven. Reman con remos de madera de verdad y los de tierra gritan  de alegría, creen que han encontrado la caseta. Pero no, la madera era de su propio barco  que el mar había arrastrado hasta allí."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.01,
+     "dur_s": 13.76,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Tres días después vuelven, reman con remos de madera de verdad, y los de tierra gritan  de alegría, creen que han encontrado la caseta, pero no, la madera era de su propio barco,  que el mar había arrastrado hasta allí."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.67,
+     "dur_s": 14.16,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.892,
+     "transcripcion": "Tres días después vuelven, reman con remos de madera de verdad y los de tierra gritan de alegría.  Creen que han encontrado la caseta, pero no, la madera era de su propio barco, que el mar había arrastrado hasta allí."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.5,
+     "dur_s": 14.56,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "Tres días después vuelven.  Reman con remos de madera de verdad y los de tierra gritan de alegría.  Creen que han encontrado la caseta, pero no.  La madera era de su propio barco, que el mar había arrastrado hasta allí."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Tres",
+     "ini": 0.6,
+     "fin": 1.14,
+     "p": 0.848
+    },
+    {
+     "w": "días",
+     "ini": 1.14,
+     "fin": 1.34,
+     "p": 0.996
+    },
+    {
+     "w": "después",
+     "ini": 1.34,
+     "fin": 1.7,
+     "p": 0.995
+    },
+    {
+     "w": "vuelven.",
+     "ini": 1.7,
+     "fin": 2.24,
+     "p": 0.989
+    },
+    {
+     "w": "Reman",
+     "ini": 3.02,
+     "fin": 3.52,
+     "p": 0.828
+    },
+    {
+     "w": "con",
+     "ini": 3.52,
+     "fin": 3.66,
+     "p": 1.0
+    },
+    {
+     "w": "remos",
+     "ini": 3.66,
+     "fin": 4.08,
+     "p": 0.702
+    },
+    {
+     "w": "de",
+     "ini": 4.08,
+     "fin": 4.18,
+     "p": 0.999
+    },
+    {
+     "w": "madera",
+     "ini": 4.18,
+     "fin": 4.52,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 4.52,
+     "fin": 4.66,
+     "p": 0.995
+    },
+    {
+     "w": "verdad",
+     "ini": 4.66,
+     "fin": 4.94,
+     "p": 0.992
+    },
+    {
+     "w": "y",
+     "ini": 4.94,
+     "fin": 5.64,
+     "p": 0.67
+    },
+    {
+     "w": "los",
+     "ini": 5.64,
+     "fin": 5.78,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 5.78,
+     "fin": 5.92,
+     "p": 0.997
+    },
+    {
+     "w": "tierra",
+     "ini": 5.92,
+     "fin": 6.18,
+     "p": 0.94
+    },
+    {
+     "w": "gritan",
+     "ini": 6.18,
+     "fin": 6.62,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 6.62,
+     "fin": 6.76,
+     "p": 0.998
+    },
+    {
+     "w": "alegría,",
+     "ini": 6.76,
+     "fin": 7.18,
+     "p": 0.993
+    },
+    {
+     "w": "creen",
+     "ini": 7.7,
+     "fin": 8.04,
+     "p": 0.988
+    },
+    {
+     "w": "que",
+     "ini": 8.04,
+     "fin": 8.18,
+     "p": 0.999
+    },
+    {
+     "w": "han",
+     "ini": 8.18,
+     "fin": 8.28,
+     "p": 0.989
+    },
+    {
+     "w": "encontrado",
+     "ini": 8.28,
+     "fin": 8.78,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 8.78,
+     "fin": 8.94,
+     "p": 0.996
+    },
+    {
+     "w": "caseta.",
+     "ini": 8.94,
+     "fin": 9.34,
+     "p": 0.964
+    },
+    {
+     "w": "Pero",
+     "ini": 10.12,
+     "fin": 10.34,
+     "p": 0.973
+    },
+    {
+     "w": "no,",
+     "ini": 10.34,
+     "fin": 10.54,
+     "p": 0.983
+    },
+    {
+     "w": "la",
+     "ini": 11.04,
+     "fin": 11.2,
+     "p": 0.992
+    },
+    {
+     "w": "madera",
+     "ini": 11.2,
+     "fin": 11.52,
+     "p": 0.999
+    },
+    {
+     "w": "era",
+     "ini": 11.52,
+     "fin": 11.72,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 11.72,
+     "fin": 11.88,
+     "p": 0.998
+    },
+    {
+     "w": "su",
+     "ini": 11.88,
+     "fin": 12.04,
+     "p": 0.998
+    },
+    {
+     "w": "propio",
+     "ini": 12.04,
+     "fin": 12.26,
+     "p": 0.999
+    },
+    {
+     "w": "barco",
+     "ini": 12.26,
+     "fin": 12.68,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 12.68,
+     "fin": 13.2,
+     "p": 0.563
+    },
+    {
+     "w": "el",
+     "ini": 13.2,
+     "fin": 13.34,
+     "p": 0.996
+    },
+    {
+     "w": "mar",
+     "ini": 13.34,
+     "fin": 13.46,
+     "p": 0.99
+    },
+    {
+     "w": "había",
+     "ini": 13.46,
+     "fin": 13.7,
+     "p": 0.994
+    },
+    {
+     "w": "arrastrado",
+     "ini": 13.7,
+     "fin": 14.28,
+     "p": 0.99
+    },
+    {
+     "w": "hasta",
+     "ini": 14.28,
+     "fin": 14.5,
+     "p": 0.996
+    },
+    {
+     "w": "allí.",
+     "ini": 14.5,
+     "fin": 14.78,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "E09e",
+     "texto": "Tres días después vuelven. Reman con remos de madera de verdad, y los de tierra gritan de alegría. Creen que han encontrado la caseta.",
+     "ini": 0.6,
+     "fin": 9.34
+    },
+    {
+     "id": "E09f",
+     "texto": "Pero no. La madera era de su propio barco, que el mar había arrastrado hasta allí.",
+     "ini": 10.12,
+     "fin": 14.78
+    }
+   ],
+   "final_db": -26.7,
+   "pico_db": -12.9
+  },
+  {
+   "id": "e13_2",
+   "texto": "Así que, cuando aparece una vela, los once ven a cuatro extraños. Les hacen señas. Les gritan por dónde desembarcar. Los cuatro no contestan. Siguen remando, en silencio.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 3.08,
+     "dur_s": 14.0,
+     "vocales_s": 3.86,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "Así que, cuando aparece una vela, los once ven a cuatro extraños. Les hacen señas, les  gritan por donde desembarcar. Los cuatro no contestan, siguen remando, en silencio."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.37,
+     "dur_s": 12.48,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.809,
+     "transcripcion": "Así que, cuando aparece una vela, los once ven a cuatro extraños, les hacen señas, les  gritan por donde desembarcar. Los cuatro no contestan, siguen remando en silencio."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 2.31,
+     "dur_s": 12.64,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.837,
+     "transcripcion": "Así que, cuando aparece una vela, los once ven a cuatro extraños, les hacen señas, les  gritan por dónde desembarcar, los cuatro no contestan, siguen remando, en silencio."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.55,
+     "dur_s": 12.56,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.801,
+     "transcripcion": "Así que, cuando aparece una vela, los once ven a cuatro extraños.  Les hacen señas. Les gritan por donde desembarcar.  Los cuatro no contestan. Sigan remando, en silencio."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.68,
+     "dur_s": 12.88,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "Así que, cuando aparece una vela, los once ven a cuatro extraños.  Les hacen señas, les gritan por donde desembarcar.  Los cuatro no contestan, siguen remando, en silencio."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.893,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 91,
+     "expr_st": 2.7,
+     "dur_s": 12.24,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "Así que, cuando aparece una vela, los 11 ven a 4 extraños, les hacen señas, les gritan por dónde desembarcar, los 4 no contestan, siguen remando en silencio."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Así",
+     "ini": 0.0,
+     "fin": 0.96,
+     "p": 0.713
+    },
+    {
+     "w": "que,",
+     "ini": 0.96,
+     "fin": 1.2,
+     "p": 0.994
+    },
+    {
+     "w": "cuando",
+     "ini": 1.62,
+     "fin": 1.88,
+     "p": 0.988
+    },
+    {
+     "w": "aparece",
+     "ini": 1.88,
+     "fin": 2.28,
+     "p": 0.979
+    },
+    {
+     "w": "una",
+     "ini": 2.28,
+     "fin": 2.46,
+     "p": 0.959
+    },
+    {
+     "w": "vela,",
+     "ini": 2.46,
+     "fin": 2.84,
+     "p": 0.976
+    },
+    {
+     "w": "los",
+     "ini": 3.34,
+     "fin": 3.44,
+     "p": 0.961
+    },
+    {
+     "w": "once",
+     "ini": 3.44,
+     "fin": 3.68,
+     "p": 0.686
+    },
+    {
+     "w": "ven",
+     "ini": 3.68,
+     "fin": 3.92,
+     "p": 0.985
+    },
+    {
+     "w": "a",
+     "ini": 3.92,
+     "fin": 4.04,
+     "p": 0.997
+    },
+    {
+     "w": "cuatro",
+     "ini": 4.04,
+     "fin": 4.36,
+     "p": 0.988
+    },
+    {
+     "w": "extraños.",
+     "ini": 4.36,
+     "fin": 4.94,
+     "p": 0.997
+    },
+    {
+     "w": "Les",
+     "ini": 5.76,
+     "fin": 5.92,
+     "p": 0.929
+    },
+    {
+     "w": "hacen",
+     "ini": 5.92,
+     "fin": 6.16,
+     "p": 0.981
+    },
+    {
+     "w": "señas,",
+     "ini": 6.16,
+     "fin": 6.7,
+     "p": 0.963
+    },
+    {
+     "w": "les",
+     "ini": 7.24,
+     "fin": 7.38,
+     "p": 0.959
+    },
+    {
+     "w": "gritan",
+     "ini": 7.38,
+     "fin": 7.8,
+     "p": 0.905
+    },
+    {
+     "w": "por",
+     "ini": 7.8,
+     "fin": 8.02,
+     "p": 0.991
+    },
+    {
+     "w": "donde",
+     "ini": 8.02,
+     "fin": 8.28,
+     "p": 0.554
+    },
+    {
+     "w": "desembarcar.",
+     "ini": 8.28,
+     "fin": 8.92,
+     "p": 0.982
+    },
+    {
+     "w": "Los",
+     "ini": 9.92,
+     "fin": 10.08,
+     "p": 0.976
+    },
+    {
+     "w": "cuatro",
+     "ini": 10.08,
+     "fin": 10.4,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 10.4,
+     "fin": 10.62,
+     "p": 0.996
+    },
+    {
+     "w": "contestan,",
+     "ini": 10.62,
+     "fin": 11.22,
+     "p": 0.995
+    },
+    {
+     "w": "siguen",
+     "ini": 11.88,
+     "fin": 12.22,
+     "p": 0.987
+    },
+    {
+     "w": "remando,",
+     "ini": 12.22,
+     "fin": 12.72,
+     "p": 0.964
+    },
+    {
+     "w": "en",
+     "ini": 13.12,
+     "fin": 13.22,
+     "p": 0.983
+    },
+    {
+     "w": "silencio.",
+     "ini": 13.22,
+     "fin": 13.72,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E13c",
+     "texto": "Así que, cuando aparece una vela, los once ven a cuatro extraños. Les hacen señas. Les gritan por dónde desembarcar.",
+     "ini": 0.0,
+     "fin": 8.92
+    },
+    {
+     "id": "E13d",
+     "texto": "Los cuatro no contestan. Siguen remando, en silencio.",
+     "ini": 9.92,
+     "fin": 13.72
+    }
+   ],
+   "final_db": -68.8,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.3,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 38.19,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.891,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.983,
+ "media_expr_st": 3.16,
+ "media_f0_hz": 100.333
+}
