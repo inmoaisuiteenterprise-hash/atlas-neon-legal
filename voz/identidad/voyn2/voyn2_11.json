@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 102500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w05_2",
+   "texto": "En esa carta cuenta un rumor: que un emperador, Rodolfo II, pagó por el libro seiscientos ducados. Una fortuna. Pasa más de un año sin respuesta. Entonces un conocido de ambos escribe a Roma. Es la carta del principio.",
+   "voz": "En esa carta cuenta un rumor: que un emperador, Rodolfo segundo, pagó por el libro seiscientos ducados. Una fortuna. Pasa más de un año sin respuesta. Entonces un conocido de ambos escribe a Roma. Es la carta del principio.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05c",
+     "texto": "En esa carta cuenta un rumor: que un emperador, Rodolfo II, pagó por el libro seiscientos ducados. Una fortuna."
+    },
+    {
+     "id": "V05d",
+     "texto": "Pasa más de un año sin respuesta. Entonces un conocido de ambos escribe a Roma. Es la carta del principio."
+    }
+   ]
+  }
+ ]
+}

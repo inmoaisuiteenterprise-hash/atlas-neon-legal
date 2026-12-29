@@ -1,0 +1,55 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 97000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "w01_1",
+   "texto": "Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo. Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro? Han pasado más de tres siglos y medio. La respuesta sigue siendo no.",
+   "voz": "Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo. Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro? Han pasado más de tres siglos y medio. La respuesta sigue siendo no.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01a",
+     "texto": "Praga, mil seiscientos sesenta y siete. Un anciano está perdiendo la memoria. Ya ha olvidado casi todo."
+    },
+    {
+     "id": "V01b",
+     "texto": "Pero sigue haciendo la misma pregunta. ¿Han conseguido leer el libro?"
+    },
+    {
+     "id": "V01c",
+     "texto": "Han pasado más de tres siglos y medio. La respuesta sigue siendo no."
+    }
+   ]
+  },
+  {
+   "id": "w05_5",
+   "texto": "Tres columnas de letras. Dos con nuestro alfabeto. En medio, los signos del libro. Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci.",
+   "voz": "Tres columnas de letras. Dos con nuestro alfabeto. En medio, los signos del libro. Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V05j",
+     "texto": "Tres columnas de letras. Dos con nuestro alfabeto. En medio, los signos del libro."
+    },
+    {
+     "id": "V05k",
+     "texto": "Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci."
+    }
+   ]
+  }
+ ]
+}
