@@ -1,0 +1,279 @@
+{
+ "guion": "voyn13_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "t02_4",
+   "texto": "Y de pronto, algo que sí reconoces. Un castillo. Un toro. Dos peces. Un cazador con una ballesta. El libro te deja creer que lo entiendes.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.59,
+     "dur_s": 11.52,
+     "vocales_s": 3.82,
+     "atasco": false,
+     "total": 3.029,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta.  El libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 97,
+     "expr_st": 2.76,
+     "dur_s": 10.72,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta.  El libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 3.45,
+     "dur_s": 11.28,
+     "vocales_s": 3.9,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "Y de pronto, algo que si reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 106,
+     "expr_st": 3.3,
+     "dur_s": 10.72,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.984,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 3.04,
+     "dur_s": 10.64,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta,  el libro te deja creer que lo entiendes."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 3.39,
+     "dur_s": 10.96,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.999,
+     "transcripcion": "Y de pronto, algo que sí reconoces, un castillo, un toro, dos peces, un cazador con una ballesta.  El libro te deja creer que lo entiendes."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.559
+    },
+    {
+     "w": "de",
+     "ini": 0.64,
+     "fin": 0.74,
+     "p": 0.925
+    },
+    {
+     "w": "pronto,",
+     "ini": 0.74,
+     "fin": 1.04,
+     "p": 0.996
+    },
+    {
+     "w": "algo",
+     "ini": 1.46,
+     "fin": 1.7,
+     "p": 0.988
+    },
+    {
+     "w": "que",
+     "ini": 1.7,
+     "fin": 1.88,
+     "p": 0.997
+    },
+    {
+     "w": "sí",
+     "ini": 1.88,
+     "fin": 2.02,
+     "p": 0.864
+    },
+    {
+     "w": "reconoces,",
+     "ini": 2.02,
+     "fin": 2.68,
+     "p": 0.987
+    },
+    {
+     "w": "un",
+     "ini": 3.24,
+     "fin": 3.36,
+     "p": 0.923
+    },
+    {
+     "w": "castillo,",
+     "ini": 3.36,
+     "fin": 3.84,
+     "p": 0.96
+    },
+    {
+     "w": "un",
+     "ini": 4.54,
+     "fin": 4.76,
+     "p": 0.983
+    },
+    {
+     "w": "toro,",
+     "ini": 4.76,
+     "fin": 5.1,
+     "p": 0.983
+    },
+    {
+     "w": "dos",
+     "ini": 5.82,
+     "fin": 6.02,
+     "p": 0.953
+    },
+    {
+     "w": "peces,",
+     "ini": 6.02,
+     "fin": 6.44,
+     "p": 0.98
+    },
+    {
+     "w": "un",
+     "ini": 7.1,
+     "fin": 7.24,
+     "p": 0.993
+    },
+    {
+     "w": "cazador",
+     "ini": 7.24,
+     "fin": 7.66,
+     "p": 0.976
+    },
+    {
+     "w": "con",
+     "ini": 7.66,
+     "fin": 7.88,
+     "p": 0.979
+    },
+    {
+     "w": "una",
+     "ini": 7.88,
+     "fin": 8.06,
+     "p": 0.997
+    },
+    {
+     "w": "ballesta.",
+     "ini": 8.06,
+     "fin": 8.52,
+     "p": 0.832
+    },
+    {
+     "w": "El",
+     "ini": 9.56,
+     "fin": 9.76,
+     "p": 0.953
+    },
+    {
+     "w": "libro",
+     "ini": 9.76,
+     "fin": 9.92,
+     "p": 0.995
+    },
+    {
+     "w": "te",
+     "ini": 9.92,
+     "fin": 10.14,
+     "p": 0.998
+    },
+    {
+     "w": "deja",
+     "ini": 10.14,
+     "fin": 10.36,
+     "p": 0.995
+    },
+    {
+     "w": "creer",
+     "ini": 10.36,
+     "fin": 10.7,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 10.7,
+     "fin": 10.8,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 10.8,
+     "fin": 10.92,
+     "p": 0.999
+    },
+    {
+     "w": "entiendes.",
+     "ini": 10.92,
+     "fin": 11.44,
+     "p": 0.99
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02e",
+     "texto": "Y de pronto, algo que sí reconoces. Un castillo. Un toro. Dos peces. Un cazador con una ballesta. El libro te deja creer que lo entiendes.",
+     "ini": 0.0,
+     "fin": 11.44
+    }
+   ],
+   "final_db": -30.5,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.0,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 11.72,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.59,
+ "media_f0_hz": 101.0
+}

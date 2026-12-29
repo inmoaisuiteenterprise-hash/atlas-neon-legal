@@ -1,0 +1,381 @@
+{
+ "guion": "voyn13_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "t02_5",
+   "texto": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del año. Empiezan en marzo y llegan a diciembre. Enero y febrero no están. La hoja que venía detrás ha desaparecido. Y no es la única: faltan catorce.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 101,
+     "expr_st": 3.46,
+     "dur_s": 16.8,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.985,
+     "transcripcion": "Hay ruedas llenas de mujeres diminutas, cada una sujeta una estrella.  Son los meses del año, empiezan en marzo y llegan a diciembre.  Enero y febrero no están, la hoja que venía detrás ha desaparecido.  Y no es la única, faltan catorce."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.777,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.54,
+     "dur_s": 18.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.648,
+     "transcripcion": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella.  Son los meses del año, empiezan en marzo y llegan a diciembre.  Enero y febrero no están.  La hoja que venía detrás ha desaparecido y no es la única, faltan 14."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 19.28,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella.  Son los meses del año. Empiezan en marzo y llegan a diciembre.  Enero y febrero no están. La hoja que venía detrás ha desaparecido.  Y no es la única. Faltan catorce."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.33,
+     "dur_s": 18.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del  año. Empiezan en marzo y llegan a diciembre. Enero y febrero no están. La hoja que venía  detrás ha desaparecido. Y no es la única. Faltan catorce."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.777,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.86,
+     "dur_s": 16.16,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.696,
+     "transcripcion": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del año.  Empiezan en marzo y llegan a diciembre. Enero y febrero no están. La hoja que venía detrás  ha desaparecido. Y no es la única, faltan 14."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 98,
+     "expr_st": 2.45,
+     "dur_s": 16.24,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del  año, empiezan en marzo y llegan a diciembre. Enero y febrero no están, la hoja que venía  detrás ha desaparecido, y no es la única, faltan catorce."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hay",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.927
+    },
+    {
+     "w": "ruedas",
+     "ini": 0.76,
+     "fin": 1.16,
+     "p": 0.99
+    },
+    {
+     "w": "llenas",
+     "ini": 1.16,
+     "fin": 1.5,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 1.5,
+     "fin": 1.64,
+     "p": 0.999
+    },
+    {
+     "w": "mujeres",
+     "ini": 1.64,
+     "fin": 1.96,
+     "p": 0.999
+    },
+    {
+     "w": "diminutas,",
+     "ini": 1.96,
+     "fin": 2.68,
+     "p": 0.976
+    },
+    {
+     "w": "cada",
+     "ini": 3.1,
+     "fin": 3.24,
+     "p": 0.987
+    },
+    {
+     "w": "una",
+     "ini": 3.24,
+     "fin": 3.52,
+     "p": 0.989
+    },
+    {
+     "w": "sujeta",
+     "ini": 3.52,
+     "fin": 4.0,
+     "p": 0.992
+    },
+    {
+     "w": "una",
+     "ini": 4.0,
+     "fin": 4.16,
+     "p": 0.53
+    },
+    {
+     "w": "estrella.",
+     "ini": 4.16,
+     "fin": 4.66,
+     "p": 0.999
+    },
+    {
+     "w": "Son",
+     "ini": 5.3,
+     "fin": 5.58,
+     "p": 0.98
+    },
+    {
+     "w": "los",
+     "ini": 5.58,
+     "fin": 5.76,
+     "p": 0.998
+    },
+    {
+     "w": "meses",
+     "ini": 5.76,
+     "fin": 6.02,
+     "p": 1.0
+    },
+    {
+     "w": "del",
+     "ini": 6.02,
+     "fin": 6.24,
+     "p": 0.997
+    },
+    {
+     "w": "año,",
+     "ini": 6.24,
+     "fin": 6.46,
+     "p": 0.997
+    },
+    {
+     "w": "empiezan",
+     "ini": 6.84,
+     "fin": 7.34,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 7.34,
+     "fin": 7.46,
+     "p": 0.988
+    },
+    {
+     "w": "marzo",
+     "ini": 7.46,
+     "fin": 7.86,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 7.86,
+     "fin": 8.02,
+     "p": 0.991
+    },
+    {
+     "w": "llegan",
+     "ini": 8.02,
+     "fin": 8.34,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 8.34,
+     "fin": 8.4,
+     "p": 0.99
+    },
+    {
+     "w": "diciembre.",
+     "ini": 8.4,
+     "fin": 8.84,
+     "p": 0.988
+    },
+    {
+     "w": "Enero",
+     "ini": 9.56,
+     "fin": 9.88,
+     "p": 0.892
+    },
+    {
+     "w": "y",
+     "ini": 9.88,
+     "fin": 10.0,
+     "p": 0.998
+    },
+    {
+     "w": "febrero",
+     "ini": 10.0,
+     "fin": 10.38,
+     "p": 0.965
+    },
+    {
+     "w": "no",
+     "ini": 10.38,
+     "fin": 10.56,
+     "p": 0.996
+    },
+    {
+     "w": "están,",
+     "ini": 10.56,
+     "fin": 10.78,
+     "p": 0.987
+    },
+    {
+     "w": "la",
+     "ini": 11.44,
+     "fin": 11.58,
+     "p": 0.986
+    },
+    {
+     "w": "hoja",
+     "ini": 11.58,
+     "fin": 11.8,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 11.8,
+     "fin": 11.94,
+     "p": 0.997
+    },
+    {
+     "w": "venía",
+     "ini": 11.94,
+     "fin": 12.24,
+     "p": 0.987
+    },
+    {
+     "w": "detrás",
+     "ini": 12.24,
+     "fin": 12.68,
+     "p": 0.996
+    },
+    {
+     "w": "ha",
+     "ini": 12.68,
+     "fin": 12.9,
+     "p": 0.978
+    },
+    {
+     "w": "desaparecido.",
+     "ini": 12.9,
+     "fin": 13.64,
+     "p": 0.998
+    },
+    {
+     "w": "Y",
+     "ini": 14.18,
+     "fin": 14.42,
+     "p": 0.835
+    },
+    {
+     "w": "no",
+     "ini": 14.42,
+     "fin": 14.54,
+     "p": 0.996
+    },
+    {
+     "w": "es",
+     "ini": 14.54,
+     "fin": 14.66,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 14.66,
+     "fin": 14.78,
+     "p": 0.996
+    },
+    {
+     "w": "única,",
+     "ini": 14.78,
+     "fin": 15.04,
+     "p": 0.997
+    },
+    {
+     "w": "faltan",
+     "ini": 15.58,
+     "fin": 16.04,
+     "p": 0.946
+    },
+    {
+     "w": "catorce.",
+     "ini": 16.04,
+     "fin": 16.54,
+     "p": 0.82
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02f",
+     "texto": "Hay ruedas llenas de mujeres diminutas, cada una sujeta a una estrella. Son los meses del año. Empiezan en marzo y llegan a diciembre.",
+     "ini": 0.0,
+     "fin": 8.84
+    },
+    {
+     "id": "V02g",
+     "texto": "Enero y febrero no están. La hoja que venía detrás ha desaparecido. Y no es la única: faltan catorce.",
+     "ini": 9.56,
+     "fin": 16.54
+    }
+   ],
+   "final_db": -73.5,
+   "pico_db": -12.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 16.99,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.977,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 3.46,
+ "media_f0_hz": 101.0
+}
