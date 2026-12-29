@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 212500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "z01_4",
+   "texto": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta. Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado.",
+   "voz": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta. Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01i",
+     "texto": "Lo intentó un profesor, y pasó años leyendo un mensaje en lo que solo eran grietas de la tinta."
+    },
+    {
+     "id": "V01j",
+     "texto": "Lo intentó uno de los hombres que rompieron la clave secreta de Japón. Su respuesta la dejó en un sobre cerrado."
+    }
+   ]
+  },
+  {
+   "id": "z08_6",
+   "texto": "Un sabio inglés. Un manual de medicina. Hebreo. Unas monjas. El mismo libro les ha dicho a todos una cosa distinta. Como un espejo. Miras dentro, y ves lo que llevabas contigo.",
+   "voz": "Un sabio inglés. Un manual de medicina. Hebreo. Unas monjas. El mismo libro les ha dicho a todos una cosa distinta. Como un espejo. Miras dentro, y ves lo que llevabas contigo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08h",
+     "texto": "Un sabio inglés. Un manual de medicina. Hebreo. Unas monjas. El mismo libro les ha dicho a todos una cosa distinta."
+    },
+    {
+     "id": "V08i",
+     "texto": "Como un espejo. Miras dentro, y ves lo que llevabas contigo."
+    }
+   ]
+  }
+ ]
+}

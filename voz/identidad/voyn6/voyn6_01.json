@@ -1,0 +1,51 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 211500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "z01_2",
+   "texto": "Diez meses del año. Los dos primeros no están. Un nombre que alguien intentó borrar. Y en la última página, unas líneas donde las dos escrituras se mezclan. Como si alguien hubiera sabido usar las dos.",
+   "voz": "Diez meses del año. Los dos primeros no están. Un nombre que alguien intentó borrar. Y en la última página, unas líneas donde las dos escrituras se mezclan. Como si alguien hubiera sabido usar las dos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01c",
+     "texto": "Diez meses del año. Los dos primeros no están."
+    },
+    {
+     "id": "V01d",
+     "texto": "Un nombre que alguien intentó borrar."
+    },
+    {
+     "id": "V01e",
+     "texto": "Y en la última página, unas líneas donde las dos escrituras se mezclan. Como si alguien hubiera sabido usar las dos."
+    }
+   ]
+  },
+  {
+   "id": "z08_4",
+   "texto": "En 2019 eran unas monjas, escribiendo en una lengua perdida. La universidad que lo había anunciado retiró la noticia.",
+   "voz": "En dos mil diecinueve eran unas monjas, escribiendo en una lengua perdida. La universidad que lo había anunciado retiró la noticia.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08f",
+     "texto": "En 2019 eran unas monjas, escribiendo en una lengua perdida. La universidad que lo había anunciado retiró la noticia."
+    }
+   ]
+  }
+ ]
+}

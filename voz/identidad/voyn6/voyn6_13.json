@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 217500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "z08_2",
+   "texto": "Pero la piel tiene unos seis siglos. Y Baresch ya hablaba del libro más de doscientos años antes de que Voynich naciera. En 2017 era un manual de salud para mujeres, en latín abreviado. Los especialistas probaron a leer ese latín. No tenía sentido.",
+   "voz": "Pero la piel tiene unos seis siglos. Y Báresh ya hablaba del libro más de doscientos años antes de que Vóinich naciera. En dos mil diecisiete era un manual de salud para mujeres, en latín abreviado. Los especialistas probaron a leer ese latín. No tenía sentido.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08c",
+     "texto": "Pero la piel tiene unos seis siglos. Y Baresch ya hablaba del libro más de doscientos años antes de que Voynich naciera."
+    },
+    {
+     "id": "V08d",
+     "texto": "En 2017 era un manual de salud para mujeres, en latín abreviado. Los especialistas probaron a leer ese latín. No tenía sentido."
+    }
+   ]
+  }
+ ]
+}

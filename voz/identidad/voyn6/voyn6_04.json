@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 213000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "z01_5",
+   "texto": "El libro te deja acercarte. Y entonces, deja de contestar.",
+   "voz": "El libro te deja acercarte. Y entonces, deja de contestar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01k",
+     "texto": "El libro te deja acercarte. Y entonces, deja de contestar."
+    }
+   ]
+  },
+  {
+   "id": "z09_1",
+   "texto": "Y cuanto más se mira de cerca, menos encaja. En los años setenta, el criptógrafo Prescott Currier vio que el libro cambia de voz. Hay palabras que llenan unas páginas y casi desaparecen en otras. Como si hablara de dos maneras.",
+   "voz": "Y cuanto más se mira de cerca, menos encaja. En los años setenta, el criptógrafo Préscot Cúrrier vio que el libro cambia de voz. Hay palabras que llenan unas páginas y casi desaparecen en otras. Como si hablara de dos maneras.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V09a",
+     "texto": "Y cuanto más se mira de cerca, menos encaja."
+    },
+    {
+     "id": "V09b",
+     "texto": "En los años setenta, el criptógrafo Prescott Currier vio que el libro cambia de voz. Hay palabras que llenan unas páginas y casi desaparecen en otras. Como si hablara de dos maneras."
+    }
+   ]
+  }
+ ]
+}

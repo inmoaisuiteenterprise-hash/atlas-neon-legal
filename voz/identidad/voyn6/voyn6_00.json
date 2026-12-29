@@ -1,0 +1,47 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 211000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "z01_1",
+   "texto": "El manuscrito Voynich tiene unas treinta y cinco mil palabras. No se ha conseguido leer ni una. Pero en los bordes hay unas pocas escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan.",
+   "voz": "El manuscrito Vóinich tiene unas treinta y cinco mil palabras. No se ha conseguido leer ni una. Pero en los bordes hay unas pocas escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V01a",
+     "texto": "El manuscrito Voynich tiene unas treinta y cinco mil palabras. No se ha conseguido leer ni una."
+    },
+    {
+     "id": "V01b",
+     "texto": "Pero en los bordes hay unas pocas escritas con letras como las nuestras. Esas sí se leen. Y son las que más inquietan."
+    }
+   ]
+  },
+  {
+   "id": "z08_3",
+   "texto": "En 2018, medio mundo publicó que una inteligencia artificial había encontrado hebreo, con las letras cambiadas de orden. En su estudio, los propios autores avisaban: ninguna de sus lecturas parecía correcta.",
+   "voz": "En dos mil dieciocho, medio mundo publicó que una inteligencia artificial había encontrado hebreo, con las letras cambiadas de orden. En su estudio, los propios autores avisaban: ninguna de sus lecturas parecía correcta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08e",
+     "texto": "En 2018, medio mundo publicó que una inteligencia artificial había encontrado hebreo, con las letras cambiadas de orden. En su estudio, los propios autores avisaban: ninguna de sus lecturas parecía correcta."
+    }
+   ]
+  }
+ ]
+}
