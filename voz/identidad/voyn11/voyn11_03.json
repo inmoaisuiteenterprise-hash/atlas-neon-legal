@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 402500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s08_1",
+   "texto": "Después llegaron las soluciones. Muchas. Y todas empezaban igual: por fin se ha leído. La primera sospecha cayó sobre el propio Voynich. Vendía libros antiguos y no quería decir de dónde había salido este. ¿Y si lo había escrito él?",
+   "voz": "Después llegaron las soluciones. Muchas. Y todas empezaban igual: por fin se ha leído. La primera sospecha cayó sobre el propio Vóinich. Vendía libros antiguos y no quería decir de dónde había salido este. ¿Y si lo había escrito él?",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V08a",
+     "texto": "Después llegaron las soluciones. Muchas. Y todas empezaban igual: por fin se ha leído."
+    },
+    {
+     "id": "V08b",
+     "texto": "La primera sospecha cayó sobre el propio Voynich. Vendía libros antiguos y no quería decir de dónde había salido este. ¿Y si lo había escrito él?"
+    }
+   ]
+  }
+ ]
+}

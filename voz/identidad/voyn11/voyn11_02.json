@@ -1,0 +1,31 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 402000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s02_6",
+   "texto": "En la primera página hubo un nombre, y alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga.",
+   "voz": "En la primera página hubo un nombre, y alguien lo borró. Bajo luz ultravioleta todavía se lee: Yacóbus de Tépenets, un hombre de la corte de Praga.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "V02g",
+     "texto": "En la primera página hubo un nombre, y alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga."
+    }
+   ]
+  }
+ ]
+}
