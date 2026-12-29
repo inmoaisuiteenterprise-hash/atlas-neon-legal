@@ -1,0 +1,833 @@
+{
+ "guion": "voyn1_11.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v03_4",
+   "texto": "Si te quedas en OSCURNA, los siguientes expedientes te encontrarán. Ahora, el primer hombre del que sabemos que le dedicó la vida.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.86,
+     "dur_s": 8.16,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.918,
+     "transcripcion": "Si te quedas en Oscurna, los siguientes expedientes te encontrarán.  Ahora, el primer hombre del que sabemos que le dedicó la vida."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.17,
+     "dur_s": 8.16,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.965,
+     "transcripcion": "Si te quedas en oscurna, los siguientes expedientes te encontrarán.  Ahora, el primer hombre del que sabemos que le dedicó la vida."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 3.07,
+     "dur_s": 8.88,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "Si te quedas en Oscurna, los siguientes expedientes te encontrarán.  Ahora, el primer hombre del que sabemos que le dedicó la vida."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.15,
+     "dur_s": 8.64,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "Si te quedas en oscurna, los siguientes expedientes te encontrarán.  Ahora, el primer hombre del que sabemos que le dedicó la vida."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.67,
+     "dur_s": 8.48,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 3.04,
+     "transcripcion": "Si te quedas en Oscurna, los siguientes expedientes te encontrarán.  Ahora, el primer hombre del que sabemos que le dedicó la vida."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 3.12,
+     "dur_s": 8.08,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Si te quedas en Oscurna, los siguientes expedientes te encontrarán.  Ahora, el primer hombre del que sabemos que le dedicó la vida."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.79
+    },
+    {
+     "w": "te",
+     "ini": 0.82,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "quedas",
+     "ini": 0.98,
+     "fin": 1.28,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 1.28,
+     "fin": 1.4,
+     "p": 0.997
+    },
+    {
+     "w": "Oscurna,",
+     "ini": 1.4,
+     "fin": 1.9,
+     "p": 0.775
+    },
+    {
+     "w": "los",
+     "ini": 2.3,
+     "fin": 2.38,
+     "p": 0.971
+    },
+    {
+     "w": "siguientes",
+     "ini": 2.38,
+     "fin": 2.8,
+     "p": 0.999
+    },
+    {
+     "w": "expedientes",
+     "ini": 2.8,
+     "fin": 3.38,
+     "p": 0.982
+    },
+    {
+     "w": "te",
+     "ini": 3.38,
+     "fin": 3.58,
+     "p": 0.996
+    },
+    {
+     "w": "encontrarán.",
+     "ini": 3.58,
+     "fin": 4.22,
+     "p": 0.977
+    },
+    {
+     "w": "Ahora,",
+     "ini": 5.14,
+     "fin": 5.44,
+     "p": 0.958
+    },
+    {
+     "w": "el",
+     "ini": 6.02,
+     "fin": 6.12,
+     "p": 0.978
+    },
+    {
+     "w": "primer",
+     "ini": 6.12,
+     "fin": 6.36,
+     "p": 0.789
+    },
+    {
+     "w": "hombre",
+     "ini": 6.36,
+     "fin": 6.66,
+     "p": 0.997
+    },
+    {
+     "w": "del",
+     "ini": 6.66,
+     "fin": 6.82,
+     "p": 0.869
+    },
+    {
+     "w": "que",
+     "ini": 6.82,
+     "fin": 6.98,
+     "p": 0.996
+    },
+    {
+     "w": "sabemos",
+     "ini": 6.98,
+     "fin": 7.34,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 7.34,
+     "fin": 7.54,
+     "p": 0.992
+    },
+    {
+     "w": "le",
+     "ini": 7.54,
+     "fin": 7.64,
+     "p": 0.98
+    },
+    {
+     "w": "dedicó",
+     "ini": 7.64,
+     "fin": 8.04,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 8.04,
+     "fin": 8.14,
+     "p": 0.996
+    },
+    {
+     "w": "vida.",
+     "ini": 8.14,
+     "fin": 8.36,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V03g",
+     "texto": "Si te quedas en OSCURNA, los siguientes expedientes te encontrarán. Ahora, el primer hombre del que sabemos que le dedicó la vida.",
+     "ini": 0.0,
+     "fin": 8.36
+    }
+   ],
+   "final_db": -26.4,
+   "pico_db": -12.7
+  },
+  {
+   "id": "v06_3",
+   "texto": "Lee durante años. Cree que Bacon tuvo un telescopio siglos antes de tiempo. En uno de los dibujos ve una nebulosa. Aunque admite algo extraño: a menudo no consigue leer lo mismo dos veces.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.941,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.46,
+     "dur_s": 13.12,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.801,
+     "transcripcion": "Leé durante años.  Creé que Bacon tuvo un telescopio siglos antes de tiempo.  En uno de los dibujos ve una nebulosa,  aunque admite algo extraño.  A menudo no consigue leer lo mismo dos veces."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 91,
+     "expr_st": 2.57,
+     "dur_s": 13.52,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "Lee durante años.  Creé que Bacon tuvo un telescopio siglos antes de tiempo.  En uno de los dibujos ve una nebulosa, aunque admite algo extraño.  A menudo no consigue leer lo mismo dos veces."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.941,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 3.5,
+     "dur_s": 13.44,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "Leé durante años. Creé que Bacon tuvo un telescopio siglos antes de tiempo.  En uno de los dibujos ve una nebulosa.  Aunque admite algo extraño, a menudo no consigue leer lo mismo dos veces."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.941,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.34,
+     "dur_s": 12.48,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.933,
+     "transcripcion": "Lee durante años.  Cree que Bay contuvo un telescopio siglos antes de tiempo.  En uno de los dibujos ve una nebulosa.  Aunque admite algo extraño, a menudo no consigue leer lo mismo dos veces."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.971,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 14.16,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "Lee durante años.  Creé que Bacon tuvo un telescopio siglos antes de tiempo.  En uno de los dibujos ve una nebulosa, aunque admite algo extraño.  A menudo no consigue leer lo mismo dos veces."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.941,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.81,
+     "dur_s": 12.72,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "Leé durante años.  Creé que Bacon tuvo un telescopio siglos antes de tiempo.  En uno de los dibujos ve una nebulosa, aunque admite algo extraño.  A menudo no consigue leer lo mismo dos veces."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Leé",
+     "ini": 0.0,
+     "fin": 1.0,
+     "p": 0.407
+    },
+    {
+     "w": "durante",
+     "ini": 1.0,
+     "fin": 1.2,
+     "p": 0.995
+    },
+    {
+     "w": "años.",
+     "ini": 1.2,
+     "fin": 1.66,
+     "p": 0.997
+    },
+    {
+     "w": "Creé",
+     "ini": 2.26,
+     "fin": 2.6,
+     "p": 0.76
+    },
+    {
+     "w": "que",
+     "ini": 2.6,
+     "fin": 2.7,
+     "p": 0.995
+    },
+    {
+     "w": "Bacon",
+     "ini": 2.7,
+     "fin": 2.98,
+     "p": 0.504
+    },
+    {
+     "w": "tuvo",
+     "ini": 2.98,
+     "fin": 3.38,
+     "p": 0.989
+    },
+    {
+     "w": "un",
+     "ini": 3.38,
+     "fin": 3.56,
+     "p": 0.999
+    },
+    {
+     "w": "telescopio",
+     "ini": 3.56,
+     "fin": 4.1,
+     "p": 0.987
+    },
+    {
+     "w": "siglos",
+     "ini": 4.1,
+     "fin": 4.46,
+     "p": 0.895
+    },
+    {
+     "w": "antes",
+     "ini": 4.46,
+     "fin": 4.74,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 4.74,
+     "fin": 4.9,
+     "p": 0.998
+    },
+    {
+     "w": "tiempo.",
+     "ini": 4.9,
+     "fin": 5.22,
+     "p": 0.996
+    },
+    {
+     "w": "En",
+     "ini": 5.9,
+     "fin": 6.08,
+     "p": 0.979
+    },
+    {
+     "w": "uno",
+     "ini": 6.08,
+     "fin": 6.22,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 6.22,
+     "fin": 6.34,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 6.34,
+     "fin": 6.48,
+     "p": 0.999
+    },
+    {
+     "w": "dibujos",
+     "ini": 6.48,
+     "fin": 7.0,
+     "p": 0.999
+    },
+    {
+     "w": "ve",
+     "ini": 7.0,
+     "fin": 7.18,
+     "p": 0.714
+    },
+    {
+     "w": "una",
+     "ini": 7.18,
+     "fin": 7.36,
+     "p": 0.996
+    },
+    {
+     "w": "nebulosa.",
+     "ini": 7.36,
+     "fin": 7.9,
+     "p": 0.973
+    },
+    {
+     "w": "Aunque",
+     "ini": 8.76,
+     "fin": 9.02,
+     "p": 0.99
+    },
+    {
+     "w": "admite",
+     "ini": 9.02,
+     "fin": 9.4,
+     "p": 0.976
+    },
+    {
+     "w": "algo",
+     "ini": 9.4,
+     "fin": 9.64,
+     "p": 0.995
+    },
+    {
+     "w": "extraño,",
+     "ini": 9.64,
+     "fin": 10.2,
+     "p": 0.999
+    },
+    {
+     "w": "a",
+     "ini": 10.8,
+     "fin": 10.9,
+     "p": 0.971
+    },
+    {
+     "w": "menudo",
+     "ini": 10.9,
+     "fin": 11.2,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 11.2,
+     "fin": 11.36,
+     "p": 0.995
+    },
+    {
+     "w": "consigue",
+     "ini": 11.36,
+     "fin": 11.78,
+     "p": 0.975
+    },
+    {
+     "w": "leer",
+     "ini": 11.78,
+     "fin": 12.04,
+     "p": 0.975
+    },
+    {
+     "w": "lo",
+     "ini": 12.04,
+     "fin": 12.22,
+     "p": 0.993
+    },
+    {
+     "w": "mismo",
+     "ini": 12.22,
+     "fin": 12.48,
+     "p": 0.999
+    },
+    {
+     "w": "dos",
+     "ini": 12.48,
+     "fin": 12.66,
+     "p": 0.986
+    },
+    {
+     "w": "veces.",
+     "ini": 12.66,
+     "fin": 12.98,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V06e",
+     "texto": "Lee durante años. Cree que Bacon tuvo un telescopio siglos antes de tiempo. En uno de los dibujos ve una nebulosa. Aunque admite algo extraño: a menudo no consigue leer lo mismo dos veces.",
+     "ini": 1.0,
+     "fin": 12.98
+    }
+   ],
+   "final_db": -61.7,
+   "pico_db": -11.3
+  },
+  {
+   "id": "v10_1",
+   "texto": "Hoy el libro está en una biblioteca de la Universidad de Yale. El último librero que lo tuvo pidió ciento sesenta mil dólares. No lo vendió, y acabó regalándolo.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.931,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.87,
+     "dur_s": 10.56,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "Hoy el libro está en una biblioteca de la Universidad de Yale, el último librero que  lo tuvo pidió 160 mil dólares, no lo vendió, y acabó regalándolo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.897,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 98,
+     "expr_st": 2.93,
+     "dur_s": 10.16,
+     "vocales_s": 5.71,
+     "atasco": false,
+     "total": 2.824,
+     "transcripcion": "Hoy el libro está en una biblioteca de la Universidad de Yale.  El último librero que lo tuvo pidió 160.000 dólares, no lo vendió y acabó regalándolo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.931,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.6,
+     "dur_s": 9.52,
+     "vocales_s": 6.09,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "Hoy el libro está en una biblioteca de la Universidad de Yale, el último librero que  lo tuvo pidió 160 mil dólares, no lo vendió y acabó regalándolo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.931,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 92,
+     "expr_st": 2.3,
+     "dur_s": 10.0,
+     "vocales_s": 5.8,
+     "atasco": false,
+     "total": 2.764,
+     "transcripcion": "Hoy el libro está en una biblioteca de la Universidad de Yale.  El último librero que lo tuvo pidió 160 mil dólares, no lo vendió y acabó regalándolo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.82,
+     "dur_s": 10.48,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.843,
+     "transcripcion": "Hoy el libro está en una biblioteca de la Universidad de Yale.  El último librero que lo tuvo pidió 160 mil dólares.  No lo vendió y acabó regalándolo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.931,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 3.06,
+     "dur_s": 10.4,
+     "vocales_s": 5.58,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "Hoy el libro está en una biblioteca de la Universidad de Yale. El último librero que  lo tuvo pidió 160 mil dólares, no lo vendió, y acabó regalándolo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hoy",
+     "ini": 0.54,
+     "fin": 1.04,
+     "p": 0.881
+    },
+    {
+     "w": "el",
+     "ini": 1.04,
+     "fin": 1.18,
+     "p": 0.98
+    },
+    {
+     "w": "libro",
+     "ini": 1.18,
+     "fin": 1.34,
+     "p": 0.997
+    },
+    {
+     "w": "está",
+     "ini": 1.34,
+     "fin": 1.62,
+     "p": 0.986
+    },
+    {
+     "w": "en",
+     "ini": 1.62,
+     "fin": 1.78,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 1.78,
+     "fin": 1.94,
+     "p": 0.996
+    },
+    {
+     "w": "biblioteca",
+     "ini": 1.94,
+     "fin": 2.52,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 2.52,
+     "fin": 2.64,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 2.64,
+     "fin": 2.74,
+     "p": 0.982
+    },
+    {
+     "w": "Universidad",
+     "ini": 2.74,
+     "fin": 3.34,
+     "p": 0.803
+    },
+    {
+     "w": "de",
+     "ini": 3.34,
+     "fin": 3.46,
+     "p": 0.995
+    },
+    {
+     "w": "Yale.",
+     "ini": 3.46,
+     "fin": 3.68,
+     "p": 0.974
+    },
+    {
+     "w": "El",
+     "ini": 4.66,
+     "fin": 4.84,
+     "p": 0.973
+    },
+    {
+     "w": "último",
+     "ini": 4.84,
+     "fin": 5.12,
+     "p": 0.993
+    },
+    {
+     "w": "librero",
+     "ini": 5.12,
+     "fin": 5.54,
+     "p": 0.813
+    },
+    {
+     "w": "que",
+     "ini": 5.54,
+     "fin": 5.68,
+     "p": 0.99
+    },
+    {
+     "w": "lo",
+     "ini": 5.68,
+     "fin": 5.8,
+     "p": 0.992
+    },
+    {
+     "w": "tuvo",
+     "ini": 5.8,
+     "fin": 6.0,
+     "p": 0.972
+    },
+    {
+     "w": "pidió",
+     "ini": 6.0,
+     "fin": 6.38,
+     "p": 0.986
+    },
+    {
+     "w": "160",
+     "ini": 6.38,
+     "fin": 6.92,
+     "p": 0.914
+    },
+    {
+     "w": "mil",
+     "ini": 6.92,
+     "fin": 7.4,
+     "p": 0.661
+    },
+    {
+     "w": "dólares,",
+     "ini": 7.4,
+     "fin": 7.74,
+     "p": 0.952
+    },
+    {
+     "w": "no",
+     "ini": 8.26,
+     "fin": 8.48,
+     "p": 0.988
+    },
+    {
+     "w": "lo",
+     "ini": 8.48,
+     "fin": 8.58,
+     "p": 0.997
+    },
+    {
+     "w": "vendió,",
+     "ini": 8.58,
+     "fin": 8.94,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 9.36,
+     "fin": 9.52,
+     "p": 0.989
+    },
+    {
+     "w": "acabó",
+     "ini": 9.52,
+     "fin": 9.84,
+     "p": 0.971
+    },
+    {
+     "w": "regalándolo.",
+     "ini": 9.84,
+     "fin": 10.32,
+     "p": 0.975
+    }
+   ],
+   "frases": [
+    {
+     "id": "V10a",
+     "texto": "Hoy el libro está en una biblioteca de la Universidad de Yale. El último librero que lo tuvo pidió ciento sesenta mil dólares. No lo vendió, y acabó regalándolo.",
+     "ini": 0.54,
+     "fin": 10.32
+    }
+   ],
+   "final_db": -99.3,
+   "pico_db": -13.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.7,
+  "duracion_s": 32.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.957,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.41,
+ "media_f0_hz": 97.0
+}

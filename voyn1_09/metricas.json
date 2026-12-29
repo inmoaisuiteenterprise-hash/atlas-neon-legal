@@ -1,0 +1,1079 @@
+{
+ "guion": "voyn1_09.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v03_2",
+   "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado. Imagina una carta que dijera: la puerta, la puerta, la puerte, la puerta.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.75,
+     "dur_s": 14.88,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces más, y al lado otra casi igual, con  un solo trazo cambiado. Imagina una carta que dijera, la puerta, la puerta, la puerta,  la puerta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.971,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 14.4,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces más, y al lado otra casi igual, con  un solo trazo cambiado. Imagina una carta que dijera, la puerta, la puerta, la puerta,  la puerta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.971,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.71,
+     "dur_s": 15.28,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas. A veces, más, y al lado, otra casi igual,  con un solo trazo cambiado. Imagina una carta que dijera. La puerta, la puerta, la puerta,  la puerta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.971,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 104,
+     "expr_st": 2.67,
+     "dur_s": 14.48,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces, más, y al lado, otra casi igual,  con un solo trazo cambiado.  Imagina una carta que dijera, la puerta, la puerta, la puerta, la puerta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.971,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.999,
+     "f0_hz": 101,
+     "expr_st": 3.15,
+     "dur_s": 14.0,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces más, y al lado, otra casi igual,  con un solo trazo cambiado.  Imagina una carta que dijera, la puerta, la puerta, la puerta, la puerta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.971,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.95,
+     "dur_s": 14.64,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.898,
+     "transcripcion": "Hay palabras que aparecen dos veces seguidas, a veces más, y al lado, otra casi igual, con  un solo trazo cambiado. Imagina una carta que dijera, la puerta, la puerta, la puerta,  la puerta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hay",
+     "ini": 0.0,
+     "fin": 0.16,
+     "p": 0.914
+    },
+    {
+     "w": "palabras",
+     "ini": 0.16,
+     "fin": 0.44,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 0.44,
+     "fin": 0.72,
+     "p": 0.999
+    },
+    {
+     "w": "aparecen",
+     "ini": 0.72,
+     "fin": 1.12,
+     "p": 0.996
+    },
+    {
+     "w": "dos",
+     "ini": 1.12,
+     "fin": 1.3,
+     "p": 0.954
+    },
+    {
+     "w": "veces",
+     "ini": 1.3,
+     "fin": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "seguidas,",
+     "ini": 1.54,
+     "fin": 2.12,
+     "p": 0.983
+    },
+    {
+     "w": "a",
+     "ini": 2.86,
+     "fin": 2.94,
+     "p": 0.988
+    },
+    {
+     "w": "veces",
+     "ini": 2.94,
+     "fin": 3.16,
+     "p": 1.0
+    },
+    {
+     "w": "más,",
+     "ini": 3.16,
+     "fin": 3.46,
+     "p": 0.975
+    },
+    {
+     "w": "y",
+     "ini": 4.16,
+     "fin": 4.38,
+     "p": 0.992
+    },
+    {
+     "w": "al",
+     "ini": 4.38,
+     "fin": 4.5,
+     "p": 0.984
+    },
+    {
+     "w": "lado,",
+     "ini": 4.5,
+     "fin": 4.72,
+     "p": 0.998
+    },
+    {
+     "w": "otra",
+     "ini": 5.2,
+     "fin": 5.46,
+     "p": 0.995
+    },
+    {
+     "w": "casi",
+     "ini": 5.46,
+     "fin": 5.74,
+     "p": 0.998
+    },
+    {
+     "w": "igual,",
+     "ini": 5.74,
+     "fin": 6.04,
+     "p": 0.999
+    },
+    {
+     "w": "con",
+     "ini": 6.78,
+     "fin": 6.92,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 6.92,
+     "fin": 7.04,
+     "p": 0.997
+    },
+    {
+     "w": "solo",
+     "ini": 7.04,
+     "fin": 7.24,
+     "p": 0.963
+    },
+    {
+     "w": "trazo",
+     "ini": 7.24,
+     "fin": 7.64,
+     "p": 0.933
+    },
+    {
+     "w": "cambiado.",
+     "ini": 7.64,
+     "fin": 8.18,
+     "p": 0.999
+    },
+    {
+     "w": "Imagina",
+     "ini": 8.94,
+     "fin": 9.4,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 9.4,
+     "fin": 9.54,
+     "p": 0.998
+    },
+    {
+     "w": "carta",
+     "ini": 9.54,
+     "fin": 9.82,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 9.82,
+     "fin": 9.98,
+     "p": 0.998
+    },
+    {
+     "w": "dijera,",
+     "ini": 9.98,
+     "fin": 10.36,
+     "p": 0.989
+    },
+    {
+     "w": "la",
+     "ini": 10.84,
+     "fin": 10.92,
+     "p": 0.652
+    },
+    {
+     "w": "puerta,",
+     "ini": 10.92,
+     "fin": 11.22,
+     "p": 0.988
+    },
+    {
+     "w": "la",
+     "ini": 11.7,
+     "fin": 11.8,
+     "p": 0.998
+    },
+    {
+     "w": "puerta,",
+     "ini": 11.8,
+     "fin": 12.06,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 12.54,
+     "fin": 12.64,
+     "p": 0.997
+    },
+    {
+     "w": "puerta,",
+     "ini": 12.64,
+     "fin": 12.9,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 13.34,
+     "fin": 13.46,
+     "p": 0.994
+    },
+    {
+     "w": "puerta.",
+     "ini": 13.46,
+     "fin": 13.7,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "V03c",
+     "texto": "Hay palabras que aparecen dos veces seguidas. A veces, más. Y al lado, otra casi igual, con un solo trazo cambiado.",
+     "ini": 0.0,
+     "fin": 8.18
+    },
+    {
+     "id": "V03d",
+     "texto": "Imagina una carta que dijera: la puerta, la puerta, la puerte, la puerta.",
+     "ini": 8.94,
+     "fin": 13.7
+    }
+   ],
+   "final_db": -63.6,
+   "pico_db": -12.1
+  },
+  {
+   "id": "v06_1",
+   "texto": "En 1912, un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los jesuitas. Promete no decir nunca dónde. Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon. Solo le falta alguien que lo lea.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 3.24,
+     "dur_s": 17.84,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "En 1912, un librero llamado Wilfrid Voynich compre en Italia un lote de manuscritos a los jesuitas.  Promete no decir nunca dónde.  Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon.  Sólo le falta a alguien que lo lea."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.955,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.7,
+     "dur_s": 17.68,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.85,
+     "transcripcion": "En 1912, un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los  jesuitas.  Promete no decir nunca dónde.  Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon.  Sólo le falta a alguien que lo lea."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 17.04,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.814,
+     "transcripcion": "En 1912 un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los jesuitas.  Prometen no decir nunca dónde.  Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon.  Sólo le falta a alguien que lo lea."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.932,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 3.5,
+     "dur_s": 17.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "En 1912, un librero llamado Wilfrid Voynich compre en Italia un lote de manuscritos a los jesuitas.  Promete no decir nunca dónde.  Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon.  Sólo le falta a alguien que lo lea."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.977,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 94,
+     "expr_st": 3.19,
+     "dur_s": 16.72,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.945,
+     "transcripcion": "En 1912, un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los  jesuitas.  Promete no decir nunca dónde.  Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon.  Sólo le falta alguien que lo lea."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.932,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 93,
+     "expr_st": 3.29,
+     "dur_s": 17.2,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "En 1912, un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los  jesuitas.  Prometen no decir nunca dónde.  Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon.  Sólo le falta a alguien que lo lea."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.91
+    },
+    {
+     "w": "1912,",
+     "ini": 0.74,
+     "fin": 1.72,
+     "p": 0.989
+    },
+    {
+     "w": "un",
+     "ini": 2.3,
+     "fin": 2.5,
+     "p": 0.996
+    },
+    {
+     "w": "librero",
+     "ini": 2.5,
+     "fin": 2.84,
+     "p": 0.868
+    },
+    {
+     "w": "llamado",
+     "ini": 2.84,
+     "fin": 3.1,
+     "p": 0.998
+    },
+    {
+     "w": "Wilfrid",
+     "ini": 3.1,
+     "fin": 3.86,
+     "p": 0.639
+    },
+    {
+     "w": "Voynich",
+     "ini": 3.86,
+     "fin": 4.36,
+     "p": 0.792
+    },
+    {
+     "w": "compra",
+     "ini": 4.36,
+     "fin": 4.86,
+     "p": 0.921
+    },
+    {
+     "w": "en",
+     "ini": 4.86,
+     "fin": 5.06,
+     "p": 0.988
+    },
+    {
+     "w": "Italia",
+     "ini": 5.06,
+     "fin": 5.36,
+     "p": 0.981
+    },
+    {
+     "w": "un",
+     "ini": 5.36,
+     "fin": 5.58,
+     "p": 0.991
+    },
+    {
+     "w": "lote",
+     "ini": 5.58,
+     "fin": 5.9,
+     "p": 0.976
+    },
+    {
+     "w": "de",
+     "ini": 5.9,
+     "fin": 5.96,
+     "p": 0.999
+    },
+    {
+     "w": "manuscritos",
+     "ini": 5.96,
+     "fin": 6.62,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 6.62,
+     "fin": 6.7,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 6.7,
+     "fin": 6.8,
+     "p": 0.998
+    },
+    {
+     "w": "jesuitas.",
+     "ini": 6.8,
+     "fin": 7.38,
+     "p": 0.899
+    },
+    {
+     "w": "Promete",
+     "ini": 7.82,
+     "fin": 8.3,
+     "p": 0.898
+    },
+    {
+     "w": "no",
+     "ini": 8.3,
+     "fin": 8.48,
+     "p": 0.971
+    },
+    {
+     "w": "decir",
+     "ini": 8.48,
+     "fin": 8.78,
+     "p": 0.998
+    },
+    {
+     "w": "nunca",
+     "ini": 8.78,
+     "fin": 9.1,
+     "p": 0.965
+    },
+    {
+     "w": "dónde.",
+     "ini": 9.1,
+     "fin": 9.46,
+     "p": 0.588
+    },
+    {
+     "w": "Está",
+     "ini": 10.02,
+     "fin": 10.2,
+     "p": 0.976
+    },
+    {
+     "w": "convencido",
+     "ini": 10.2,
+     "fin": 10.8,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 10.8,
+     "fin": 10.96,
+     "p": 0.974
+    },
+    {
+     "w": "que",
+     "ini": 10.96,
+     "fin": 11.06,
+     "p": 0.998
+    },
+    {
+     "w": "tiene",
+     "ini": 11.06,
+     "fin": 11.34,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 11.34,
+     "fin": 11.5,
+     "p": 0.956
+    },
+    {
+     "w": "libro",
+     "ini": 11.5,
+     "fin": 11.62,
+     "p": 0.965
+    },
+    {
+     "w": "secreto",
+     "ini": 11.62,
+     "fin": 12.16,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 12.16,
+     "fin": 12.24,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 12.24,
+     "fin": 12.36,
+     "p": 0.992
+    },
+    {
+     "w": "sabio",
+     "ini": 12.36,
+     "fin": 12.64,
+     "p": 0.984
+    },
+    {
+     "w": "medieval,",
+     "ini": 12.64,
+     "fin": 13.02,
+     "p": 0.982
+    },
+    {
+     "w": "Roger",
+     "ini": 13.42,
+     "fin": 13.78,
+     "p": 0.933
+    },
+    {
+     "w": "Bacon.",
+     "ini": 13.78,
+     "fin": 14.16,
+     "p": 0.981
+    },
+    {
+     "w": "Sólo",
+     "ini": 14.86,
+     "fin": 15.2,
+     "p": 0.774
+    },
+    {
+     "w": "le",
+     "ini": 15.2,
+     "fin": 15.32,
+     "p": 0.996
+    },
+    {
+     "w": "falta",
+     "ini": 15.32,
+     "fin": 15.52,
+     "p": 0.997
+    },
+    {
+     "w": "alguien",
+     "ini": 15.52,
+     "fin": 15.84,
+     "p": 0.687
+    },
+    {
+     "w": "que",
+     "ini": 15.84,
+     "fin": 16.04,
+     "p": 0.997
+    },
+    {
+     "w": "lo",
+     "ini": 16.04,
+     "fin": 16.18,
+     "p": 0.997
+    },
+    {
+     "w": "lea.",
+     "ini": 16.18,
+     "fin": 16.48,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "V06a",
+     "texto": "En 1912, un librero llamado Wilfrid Voynich compra en Italia un lote de manuscritos a los jesuitas. Promete no decir nunca dónde.",
+     "ini": 0.0,
+     "fin": 9.46
+    },
+    {
+     "id": "V06b",
+     "texto": "Está convencido de que tiene el libro secreto de un sabio medieval, Roger Bacon. Solo le falta alguien que lo lea.",
+     "ini": 10.02,
+     "fin": 16.48
+    }
+   ],
+   "final_db": -94.0,
+   "pico_db": -13.0
+  },
+  {
+   "id": "v09_4",
+   "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno siente que está a punto de entender. Cada especialista lee algo distinto.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 3.45,
+     "dur_s": 16.32,
+     "vocales_s": 5.27,
+     "atasco": false,
+     "total": 3.008,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde  uno siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.93,
+     "dur_s": 17.52,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 3.079,
+     "transcripcion": "Y aún hay una página más, la última.  Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas.  Es el único lugar del libro donde uno siente que está a punto de entender.  Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 16.88,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.934,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro donde uno  siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.26,
+     "dur_s": 16.08,
+     "vocales_s": 5.35,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "Y aún hay una página más. La última, arriba tiene unas líneas en letras que casi conocemos.  Quizá Alemán, quizá Latín, quizá las dos cosas. Es el único lugar del libro donde uno  siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.91,
+     "dur_s": 17.2,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos.  Quizá alemán, quizá latín. Quizá las dos cosas. Es el único lugar del libro donde  uno siente que está a punto de entender. Cada especialista lee algo distinto."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.37,
+     "dur_s": 17.12,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "Y aún hay una página más, la última. Arriba tiene unas líneas en letras que casi  conocemos. Quizá alemán, quizá latín, quizá las dos cosas. Es el único lugar del libro  donde uno siente que está a punto de entender. Cada especialista lee algo distinto."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.776
+    },
+    {
+     "w": "aún",
+     "ini": 0.76,
+     "fin": 0.92,
+     "p": 0.922
+    },
+    {
+     "w": "hay",
+     "ini": 0.92,
+     "fin": 1.18,
+     "p": 0.989
+    },
+    {
+     "w": "una",
+     "ini": 1.18,
+     "fin": 1.34,
+     "p": 0.997
+    },
+    {
+     "w": "página",
+     "ini": 1.34,
+     "fin": 1.6,
+     "p": 0.992
+    },
+    {
+     "w": "más,",
+     "ini": 1.6,
+     "fin": 1.98,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 2.68,
+     "fin": 2.9,
+     "p": 0.911
+    },
+    {
+     "w": "última.",
+     "ini": 2.9,
+     "fin": 3.24,
+     "p": 0.956
+    },
+    {
+     "w": "Arriba",
+     "ini": 4.36,
+     "fin": 4.82,
+     "p": 0.978
+    },
+    {
+     "w": "tiene",
+     "ini": 4.82,
+     "fin": 5.06,
+     "p": 0.992
+    },
+    {
+     "w": "unas",
+     "ini": 5.06,
+     "fin": 5.3,
+     "p": 0.981
+    },
+    {
+     "w": "líneas",
+     "ini": 5.3,
+     "fin": 5.7,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 5.7,
+     "fin": 5.82,
+     "p": 0.996
+    },
+    {
+     "w": "letras",
+     "ini": 5.82,
+     "fin": 6.14,
+     "p": 0.981
+    },
+    {
+     "w": "que",
+     "ini": 6.14,
+     "fin": 6.3,
+     "p": 0.993
+    },
+    {
+     "w": "casi",
+     "ini": 6.3,
+     "fin": 6.56,
+     "p": 0.998
+    },
+    {
+     "w": "conocemos.",
+     "ini": 6.56,
+     "fin": 7.08,
+     "p": 0.998
+    },
+    {
+     "w": "Quizá",
+     "ini": 7.76,
+     "fin": 8.1,
+     "p": 0.959
+    },
+    {
+     "w": "alemán,",
+     "ini": 8.1,
+     "fin": 8.5,
+     "p": 0.807
+    },
+    {
+     "w": "quizá",
+     "ini": 8.96,
+     "fin": 9.2,
+     "p": 0.997
+    },
+    {
+     "w": "latín,",
+     "ini": 9.2,
+     "fin": 9.6,
+     "p": 0.986
+    },
+    {
+     "w": "quizá",
+     "ini": 10.1,
+     "fin": 10.34,
+     "p": 0.991
+    },
+    {
+     "w": "las",
+     "ini": 10.34,
+     "fin": 10.5,
+     "p": 0.993
+    },
+    {
+     "w": "dos",
+     "ini": 10.5,
+     "fin": 10.64,
+     "p": 0.989
+    },
+    {
+     "w": "cosas.",
+     "ini": 10.64,
+     "fin": 10.98,
+     "p": 0.998
+    },
+    {
+     "w": "Es",
+     "ini": 11.76,
+     "fin": 11.94,
+     "p": 0.982
+    },
+    {
+     "w": "el",
+     "ini": 11.94,
+     "fin": 12.06,
+     "p": 0.999
+    },
+    {
+     "w": "único",
+     "ini": 12.06,
+     "fin": 12.28,
+     "p": 0.998
+    },
+    {
+     "w": "lugar",
+     "ini": 12.28,
+     "fin": 12.58,
+     "p": 0.999
+    },
+    {
+     "w": "del",
+     "ini": 12.58,
+     "fin": 12.74,
+     "p": 0.89
+    },
+    {
+     "w": "libro",
+     "ini": 12.74,
+     "fin": 13.02,
+     "p": 0.997
+    },
+    {
+     "w": "donde",
+     "ini": 13.02,
+     "fin": 13.3,
+     "p": 0.865
+    },
+    {
+     "w": "uno",
+     "ini": 13.3,
+     "fin": 13.52,
+     "p": 0.999
+    },
+    {
+     "w": "siente",
+     "ini": 13.52,
+     "fin": 13.84,
+     "p": 0.984
+    },
+    {
+     "w": "que",
+     "ini": 13.84,
+     "fin": 13.98,
+     "p": 0.998
+    },
+    {
+     "w": "está",
+     "ini": 13.98,
+     "fin": 14.18,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 14.18,
+     "fin": 14.26,
+     "p": 0.993
+    },
+    {
+     "w": "punto",
+     "ini": 14.26,
+     "fin": 14.42,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 14.42,
+     "fin": 14.64,
+     "p": 0.999
+    },
+    {
+     "w": "entender.",
+     "ini": 14.64,
+     "fin": 14.94,
+     "p": 0.999
+    },
+    {
+     "w": "Cada",
+     "ini": 15.6,
+     "fin": 15.8,
+     "p": 0.99
+    },
+    {
+     "w": "especialista",
+     "ini": 15.8,
+     "fin": 16.46,
+     "p": 0.993
+    },
+    {
+     "w": "lee",
+     "ini": 16.46,
+     "fin": 16.64,
+     "p": 0.91
+    },
+    {
+     "w": "algo",
+     "ini": 16.64,
+     "fin": 16.92,
+     "p": 0.998
+    },
+    {
+     "w": "distinto.",
+     "ini": 16.92,
+     "fin": 17.38,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V09g",
+     "texto": "Y aún hay una página más. La última. Arriba tiene unas líneas en letras que casi conocemos. Quizá alemán, quizá latín, quizá las dos cosas.",
+     "ini": 0.0,
+     "fin": 10.98
+    },
+    {
+     "id": "V09h",
+     "texto": "Es el único lugar del libro donde uno siente que está a punto de entender. Cada especialista lee algo distinto.",
+     "ini": 11.76,
+     "fin": 17.38
+    }
+   ],
+   "final_db": -32.4,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.1,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 49.15,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.983,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.423,
+ "media_f0_hz": 97.0
+}

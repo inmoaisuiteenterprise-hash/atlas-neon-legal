@@ -1,0 +1,1091 @@
+{
+ "guion": "voyn1_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v02_2",
+   "texto": "Primero vienen las plantas, con su raíz, su tallo y su flor. Como en cualquier libro de remedios de la época. Pero casi ninguna se deja reconocer. Una raíz parece un animal. Una flor parece mirar hacia fuera.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.774,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 110,
+     "expr_st": 3.63,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "Primero vienen las plantas, con su raíz, su tallo y su flor,  como en cualquier libro de remedios de la época,  pero casi ninguna se deja reconocer.  Una raíz parece un animal, una flor parece mirar hacia afuera."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 3.4,
+     "dur_s": 14.8,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.999,
+     "transcripcion": "Primero vienen las plantas, con su raíz, su tallo y su flor, como en cualquier libro de remedios de la época,  pero casi ninguna se deja reconocer. Una raíz parece un animal, una flor parece mirar hacia fuera."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.774,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 102,
+     "expr_st": 3.2,
+     "dur_s": 14.88,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.742,
+     "transcripcion": "Primero vienen las plantas, con su raíz, su tallo y su flor. Como en cualquier libro de remedios de la época, pero casi ninguna se deja reconocer.  Una raíz parece un animal, una flor parece mirar hacia afuera."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.774,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.62,
+     "dur_s": 14.08,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.655,
+     "transcripcion": "Primero vienen las plantas, con su raíz, su tallo y su flor, como en cualquier  libro de remedios de la época, pero casi ninguna se deja reconocer. Una raíz  parece un animal, una flor parece mirar hacia afuera."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.774,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 3.24,
+     "dur_s": 14.72,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.748,
+     "transcripcion": "Primero vienen las plantas, con su raíz, su tallo y su flor. Como en cualquier libro de remedios de la época, pero casi ninguna se deja reconocer.  Una raíz parece un animal, una flor parece mirar hacia afuera."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.49,
+     "dur_s": 14.64,
+     "vocales_s": 4.71,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Primero vienen las plantas, con su raíz, su tallo y su flor, como en cualquier libro de remedios de la época,  pero casi ninguna se deja reconocer. Una raíz parece un animal, una flor parece mirar hacia fuera."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Primero",
+     "ini": 0.56,
+     "fin": 1.08,
+     "p": 0.957
+    },
+    {
+     "w": "vienen",
+     "ini": 1.08,
+     "fin": 1.28,
+     "p": 0.957
+    },
+    {
+     "w": "las",
+     "ini": 1.28,
+     "fin": 1.48,
+     "p": 0.997
+    },
+    {
+     "w": "plantas,",
+     "ini": 1.48,
+     "fin": 2.02,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 2.28,
+     "fin": 2.52,
+     "p": 0.99
+    },
+    {
+     "w": "su",
+     "ini": 2.52,
+     "fin": 2.68,
+     "p": 0.989
+    },
+    {
+     "w": "raíz,",
+     "ini": 2.68,
+     "fin": 3.08,
+     "p": 0.989
+    },
+    {
+     "w": "su",
+     "ini": 3.46,
+     "fin": 3.68,
+     "p": 0.997
+    },
+    {
+     "w": "tallo",
+     "ini": 3.68,
+     "fin": 4.02,
+     "p": 0.95
+    },
+    {
+     "w": "y",
+     "ini": 4.02,
+     "fin": 4.12,
+     "p": 0.974
+    },
+    {
+     "w": "su",
+     "ini": 4.12,
+     "fin": 4.26,
+     "p": 0.996
+    },
+    {
+     "w": "flor,",
+     "ini": 4.26,
+     "fin": 4.48,
+     "p": 0.989
+    },
+    {
+     "w": "como",
+     "ini": 5.26,
+     "fin": 5.54,
+     "p": 0.978
+    },
+    {
+     "w": "en",
+     "ini": 5.54,
+     "fin": 5.66,
+     "p": 0.998
+    },
+    {
+     "w": "cualquier",
+     "ini": 5.66,
+     "fin": 5.86,
+     "p": 0.999
+    },
+    {
+     "w": "libro",
+     "ini": 5.86,
+     "fin": 6.22,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 6.22,
+     "fin": 6.4,
+     "p": 0.998
+    },
+    {
+     "w": "remedios",
+     "ini": 6.4,
+     "fin": 6.88,
+     "p": 0.973
+    },
+    {
+     "w": "de",
+     "ini": 6.88,
+     "fin": 6.96,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 6.96,
+     "fin": 7.06,
+     "p": 0.999
+    },
+    {
+     "w": "época,",
+     "ini": 7.06,
+     "fin": 7.36,
+     "p": 0.989
+    },
+    {
+     "w": "pero",
+     "ini": 8.16,
+     "fin": 8.4,
+     "p": 0.991
+    },
+    {
+     "w": "casi",
+     "ini": 8.4,
+     "fin": 8.64,
+     "p": 0.996
+    },
+    {
+     "w": "ninguna",
+     "ini": 8.64,
+     "fin": 8.98,
+     "p": 0.982
+    },
+    {
+     "w": "se",
+     "ini": 8.98,
+     "fin": 9.22,
+     "p": 0.998
+    },
+    {
+     "w": "deja",
+     "ini": 9.22,
+     "fin": 9.44,
+     "p": 0.995
+    },
+    {
+     "w": "reconocer.",
+     "ini": 9.44,
+     "fin": 10.06,
+     "p": 0.997
+    },
+    {
+     "w": "Una",
+     "ini": 10.64,
+     "fin": 10.84,
+     "p": 0.961
+    },
+    {
+     "w": "raíz",
+     "ini": 10.84,
+     "fin": 11.2,
+     "p": 0.998
+    },
+    {
+     "w": "parece",
+     "ini": 11.2,
+     "fin": 11.4,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 11.4,
+     "fin": 11.7,
+     "p": 0.998
+    },
+    {
+     "w": "animal,",
+     "ini": 11.7,
+     "fin": 11.96,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 12.82,
+     "fin": 12.98,
+     "p": 0.994
+    },
+    {
+     "w": "flor",
+     "ini": 12.98,
+     "fin": 13.26,
+     "p": 1.0
+    },
+    {
+     "w": "parece",
+     "ini": 13.26,
+     "fin": 13.54,
+     "p": 0.999
+    },
+    {
+     "w": "mirar",
+     "ini": 13.54,
+     "fin": 13.94,
+     "p": 0.997
+    },
+    {
+     "w": "hacia",
+     "ini": 13.94,
+     "fin": 14.1,
+     "p": 1.0
+    },
+    {
+     "w": "fuera.",
+     "ini": 14.1,
+     "fin": 14.32,
+     "p": 0.678
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02c",
+     "texto": "Primero vienen las plantas, con su raíz, su tallo y su flor. Como en cualquier libro de remedios de la época.",
+     "ini": 0.56,
+     "fin": 7.36
+    },
+    {
+     "id": "V02d",
+     "texto": "Pero casi ninguna se deja reconocer. Una raíz parece un animal. Una flor parece mirar hacia fuera.",
+     "ini": 8.16,
+     "fin": 14.32
+    }
+   ],
+   "final_db": -68.8,
+   "pico_db": -11.4
+  },
+  {
+   "id": "v05_2",
+   "texto": "En esa carta cuenta un rumor: que un emperador, Rodolfo II, pagó por el libro seiscientos ducados. Una fortuna. Pasa más de un año sin respuesta. Entonces un conocido de ambos escribe a Roma. Cuenta que Marci ha perdido casi por completo la memoria.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.955,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.02,
+     "dur_s": 16.4,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "En esa carta cuenta un rumor, que un emperador, Rodolfo II pagó por el libro 600 Ducados,  una fortuna, pasa más de un año sin respuesta.  Entonces un conocido de ambos escribe a Roma, cuenta que Marcy ha perdido casi por completo  la memoria."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.977,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.91,
+     "dur_s": 18.32,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "En esa carta cuenta un rumor, que un emperador, Rodolfo II, pagó por el libro 600 ducados.  Una fortuna, pasa más de un año sin respuesta, entonces un conocido de ambos escribe a Roma.  Cuenta que Marci ha perdido casi por completo la memoria."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.911,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.1,
+     "dur_s": 16.16,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "En esa carta cuenta un rumor, que un emperador, Rodolfo II, pagó por el libro 600 Ducados.  Una fortuna.  Pasan más de un año sin respuesta, entonces un conocido de ambos se escribe a Roma.  Cuenta que Marcia ha perdido casi por completo la memoria."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.955,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 3.42,
+     "dur_s": 18.16,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "En esa carta cuenta un rumor que un emperador, Rodolfo II, pagó por el libro 600 Ducados.  Una fortuna, pasa más de un año sin respuesta.  Entonces un conocido de ambos escribe a Roma, cuenta que Marcia ha perdido casi por completo  la memoria."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.955,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 3.29,
+     "dur_s": 16.96,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.937,
+     "transcripcion": "En esa carta cuenta un rumor, que un emperador, Rodolfo II, pagó por el libro 600 Ducados,  una fortuna.  Pasa más de un año sin respuesta.  Entonces un conocido de ambos escribe a Roma.  Cuenta que Marcia ha perdido casi por completo la memoria."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.955,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.74,
+     "dur_s": 17.44,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "En esa carta cuenta un rumor que un emperador Rodolfo II pagó por el libro 600 ducados.  Una fortuna, pasa más de un año sin respuesta.  Entonces un conocido de ambos escribe a Roma.  Cuenta que Marcia ha perdido casi por completo la memoria."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.923
+    },
+    {
+     "w": "esa",
+     "ini": 0.86,
+     "fin": 1.02,
+     "p": 0.987
+    },
+    {
+     "w": "carta",
+     "ini": 1.02,
+     "fin": 1.36,
+     "p": 0.996
+    },
+    {
+     "w": "cuenta",
+     "ini": 1.36,
+     "fin": 1.66,
+     "p": 0.993
+    },
+    {
+     "w": "un",
+     "ini": 1.66,
+     "fin": 1.88,
+     "p": 0.993
+    },
+    {
+     "w": "rumor",
+     "ini": 1.88,
+     "fin": 2.16,
+     "p": 0.967
+    },
+    {
+     "w": "que",
+     "ini": 2.16,
+     "fin": 2.92,
+     "p": 0.717
+    },
+    {
+     "w": "un",
+     "ini": 2.92,
+     "fin": 3.08,
+     "p": 0.99
+    },
+    {
+     "w": "emperador,",
+     "ini": 3.08,
+     "fin": 3.62,
+     "p": 0.984
+    },
+    {
+     "w": "Rodolfo",
+     "ini": 4.06,
+     "fin": 4.48,
+     "p": 0.961
+    },
+    {
+     "w": "II,",
+     "ini": 4.48,
+     "fin": 4.66,
+     "p": 0.975
+    },
+    {
+     "w": "pagó",
+     "ini": 5.4,
+     "fin": 5.68,
+     "p": 0.992
+    },
+    {
+     "w": "por",
+     "ini": 5.68,
+     "fin": 5.82,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 5.82,
+     "fin": 5.98,
+     "p": 0.992
+    },
+    {
+     "w": "libro",
+     "ini": 5.98,
+     "fin": 6.16,
+     "p": 0.944
+    },
+    {
+     "w": "600",
+     "ini": 6.16,
+     "fin": 6.58,
+     "p": 0.804
+    },
+    {
+     "w": "Ducados.",
+     "ini": 6.58,
+     "fin": 7.42,
+     "p": 0.83
+    },
+    {
+     "w": "Una",
+     "ini": 8.06,
+     "fin": 8.3,
+     "p": 0.612
+    },
+    {
+     "w": "fortuna,",
+     "ini": 8.3,
+     "fin": 8.84,
+     "p": 0.992
+    },
+    {
+     "w": "pasa",
+     "ini": 9.24,
+     "fin": 9.66,
+     "p": 0.97
+    },
+    {
+     "w": "más",
+     "ini": 9.66,
+     "fin": 9.9,
+     "p": 0.985
+    },
+    {
+     "w": "de",
+     "ini": 9.9,
+     "fin": 10.08,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 10.08,
+     "fin": 10.18,
+     "p": 0.979
+    },
+    {
+     "w": "año",
+     "ini": 10.18,
+     "fin": 10.42,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 10.42,
+     "fin": 10.62,
+     "p": 0.992
+    },
+    {
+     "w": "respuesta.",
+     "ini": 10.62,
+     "fin": 10.96,
+     "p": 0.983
+    },
+    {
+     "w": "Entonces",
+     "ini": 11.94,
+     "fin": 12.42,
+     "p": 0.969
+    },
+    {
+     "w": "un",
+     "ini": 12.42,
+     "fin": 12.68,
+     "p": 0.889
+    },
+    {
+     "w": "conocido",
+     "ini": 12.68,
+     "fin": 13.12,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 13.12,
+     "fin": 13.26,
+     "p": 0.999
+    },
+    {
+     "w": "ambos",
+     "ini": 13.26,
+     "fin": 13.54,
+     "p": 0.997
+    },
+    {
+     "w": "escribe",
+     "ini": 13.54,
+     "fin": 14.02,
+     "p": 0.815
+    },
+    {
+     "w": "a",
+     "ini": 14.02,
+     "fin": 14.14,
+     "p": 0.989
+    },
+    {
+     "w": "Roma,",
+     "ini": 14.14,
+     "fin": 14.34,
+     "p": 0.991
+    },
+    {
+     "w": "cuenta",
+     "ini": 14.94,
+     "fin": 15.24,
+     "p": 0.983
+    },
+    {
+     "w": "que",
+     "ini": 15.24,
+     "fin": 15.42,
+     "p": 0.997
+    },
+    {
+     "w": "Marcia",
+     "ini": 15.42,
+     "fin": 15.8,
+     "p": 0.868
+    },
+    {
+     "w": "ha",
+     "ini": 15.8,
+     "fin": 15.94,
+     "p": 0.994
+    },
+    {
+     "w": "perdido",
+     "ini": 15.94,
+     "fin": 16.32,
+     "p": 0.999
+    },
+    {
+     "w": "casi",
+     "ini": 16.32,
+     "fin": 16.58,
+     "p": 0.979
+    },
+    {
+     "w": "por",
+     "ini": 16.58,
+     "fin": 16.82,
+     "p": 0.999
+    },
+    {
+     "w": "completo",
+     "ini": 16.82,
+     "fin": 17.22,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 17.22,
+     "fin": 17.42,
+     "p": 0.997
+    },
+    {
+     "w": "memoria.",
+     "ini": 17.42,
+     "fin": 17.82,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05c",
+     "texto": "En esa carta cuenta un rumor: que un emperador, Rodolfo II, pagó por el libro seiscientos ducados. Una fortuna.",
+     "ini": 0.0,
+     "fin": 8.84
+    },
+    {
+     "id": "V05d",
+     "texto": "Pasa más de un año sin respuesta. Entonces un conocido de ambos escribe a Roma.",
+     "ini": 9.24,
+     "fin": 14.34
+    },
+    {
+     "id": "V05e",
+     "texto": "Cuenta que Marci ha perdido casi por completo la memoria.",
+     "ini": 14.94,
+     "fin": 17.82
+    }
+   ],
+   "final_db": -99.1,
+   "pico_db": -11.9
+  },
+  {
+   "id": "v07_3",
+   "texto": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra. Si alguien podía con el libro, era él. En 1944 reunió a un grupo de descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.84,
+     "dur_s": 16.72,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra.  Si alguien podía con el libro, era él.  En 1944, reunió a un grupo de descifradores.  Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 96,
+     "expr_st": 2.14,
+     "dur_s": 16.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.787,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de  la guerra. Si alguien podía con el libro, era él. En 1944 reunió a un grupo de  desifradores. Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.46,
+     "dur_s": 16.16,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la  guerra. Si alguien podía con el libro, era él. En 1944 reunió a un grupo de  desifradores. Le dedicaron sus horas libres, no tradujeron ni una frase."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 3.52,
+     "dur_s": 15.52,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 3.016,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la  guerra. Si alguien podía con el libro, era él. En 1944 reunió a un grupo de  descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 3.3,
+     "dur_s": 16.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.985,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la  guerra. Si alguien podía con el libro, era él. En 1944 reunió a un grupo de  descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.976,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.7,
+     "dur_s": 15.12,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra.  Si alguien podía con el libro, era él.  En 1944 reunió a un grupo de desifradores.  Le dedicaron sus horas libres.  No tradujeron ni una frase."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Friedman",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.698
+    },
+    {
+     "w": "dirigió",
+     "ini": 0.8,
+     "fin": 1.24,
+     "p": 0.992
+    },
+    {
+     "w": "el",
+     "ini": 1.24,
+     "fin": 1.32,
+     "p": 0.995
+    },
+    {
+     "w": "equipo",
+     "ini": 1.32,
+     "fin": 1.58,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 1.58,
+     "fin": 1.76,
+     "p": 0.994
+    },
+    {
+     "w": "rompió",
+     "ini": 1.76,
+     "fin": 2.12,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 2.12,
+     "fin": 2.24,
+     "p": 0.994
+    },
+    {
+     "w": "clave",
+     "ini": 2.24,
+     "fin": 2.54,
+     "p": 0.995
+    },
+    {
+     "w": "diplomática",
+     "ini": 2.54,
+     "fin": 3.2,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 3.2,
+     "fin": 3.34,
+     "p": 0.987
+    },
+    {
+     "w": "Japón",
+     "ini": 3.34,
+     "fin": 3.7,
+     "p": 0.979
+    },
+    {
+     "w": "antes",
+     "ini": 3.7,
+     "fin": 3.96,
+     "p": 0.972
+    },
+    {
+     "w": "de",
+     "ini": 3.96,
+     "fin": 4.08,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 4.08,
+     "fin": 4.18,
+     "p": 0.996
+    },
+    {
+     "w": "guerra.",
+     "ini": 4.18,
+     "fin": 4.44,
+     "p": 0.981
+    },
+    {
+     "w": "Si",
+     "ini": 4.98,
+     "fin": 5.16,
+     "p": 0.958
+    },
+    {
+     "w": "alguien",
+     "ini": 5.16,
+     "fin": 5.4,
+     "p": 0.999
+    },
+    {
+     "w": "podía",
+     "ini": 5.4,
+     "fin": 5.74,
+     "p": 0.94
+    },
+    {
+     "w": "con",
+     "ini": 5.74,
+     "fin": 5.98,
+     "p": 0.983
+    },
+    {
+     "w": "el",
+     "ini": 5.98,
+     "fin": 6.12,
+     "p": 0.986
+    },
+    {
+     "w": "libro,",
+     "ini": 6.12,
+     "fin": 6.34,
+     "p": 0.996
+    },
+    {
+     "w": "era",
+     "ini": 6.82,
+     "fin": 7.02,
+     "p": 0.981
+    },
+    {
+     "w": "él.",
+     "ini": 7.02,
+     "fin": 7.28,
+     "p": 0.977
+    },
+    {
+     "w": "En",
+     "ini": 7.86,
+     "fin": 8.0,
+     "p": 0.992
+    },
+    {
+     "w": "1944",
+     "ini": 8.0,
+     "fin": 8.9,
+     "p": 0.982
+    },
+    {
+     "w": "reunió",
+     "ini": 8.9,
+     "fin": 9.98,
+     "p": 0.923
+    },
+    {
+     "w": "a",
+     "ini": 9.98,
+     "fin": 10.08,
+     "p": 0.992
+    },
+    {
+     "w": "un",
+     "ini": 10.08,
+     "fin": 10.18,
+     "p": 0.999
+    },
+    {
+     "w": "grupo",
+     "ini": 10.18,
+     "fin": 10.4,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 10.4,
+     "fin": 10.6,
+     "p": 0.998
+    },
+    {
+     "w": "descifradores.",
+     "ini": 10.6,
+     "fin": 11.36,
+     "p": 0.873
+    },
+    {
+     "w": "Le",
+     "ini": 11.94,
+     "fin": 12.0,
+     "p": 0.961
+    },
+    {
+     "w": "dedicaron",
+     "ini": 12.0,
+     "fin": 12.52,
+     "p": 0.977
+    },
+    {
+     "w": "sus",
+     "ini": 12.52,
+     "fin": 12.7,
+     "p": 0.998
+    },
+    {
+     "w": "horas",
+     "ini": 12.7,
+     "fin": 12.96,
+     "p": 0.982
+    },
+    {
+     "w": "libres.",
+     "ini": 12.96,
+     "fin": 13.4,
+     "p": 0.993
+    },
+    {
+     "w": "No",
+     "ini": 13.7,
+     "fin": 13.82,
+     "p": 0.952
+    },
+    {
+     "w": "tradujeron",
+     "ini": 13.82,
+     "fin": 14.38,
+     "p": 0.943
+    },
+    {
+     "w": "ni",
+     "ini": 14.38,
+     "fin": 14.56,
+     "p": 0.987
+    },
+    {
+     "w": "una",
+     "ini": 14.56,
+     "fin": 14.72,
+     "p": 0.999
+    },
+    {
+     "w": "frase.",
+     "ini": 14.72,
+     "fin": 14.98,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "V07d",
+     "texto": "Friedman dirigió el equipo que rompió la clave diplomática de Japón antes de la guerra. Si alguien podía con el libro, era él.",
+     "ini": 0.0,
+     "fin": 7.28
+    },
+    {
+     "id": "V07e",
+     "texto": "En 1944 reunió a un grupo de descifradores. Le dedicaron sus horas libres. No tradujeron ni una frase.",
+     "ini": 7.86,
+     "fin": 14.98
+    }
+   ],
+   "final_db": -69.0,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": -1.0,
+  "duracion_s": 48.25,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.985,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 3.447,
+ "media_f0_hz": 99.0
+}

@@ -1,0 +1,995 @@
+{
+ "guion": "voyn1_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v02_3",
+   "texto": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella. Es un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre. Ahí se para. Enero y febrero no están.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 2.97,
+     "dur_s": 15.44,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella.  Es un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre.  Ahí separa, enero y febrero no están."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.18,
+     "dur_s": 14.96,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "Después el cielo, círculos llenos de figuras de mujer, cada una sujeta a una estrella.  Es un calendario, empieza en marzo, avanza mes a mes y llega a diciembre.  Ahí se para, enero y febrero no están."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.9,
+     "dur_s": 15.68,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella. Es  un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre. Ahí separa, enero  y febrero no están."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.99,
+     "dur_s": 16.48,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "Después, el cielo. Círculos llenos de figuras de mujer. Cada una sujeta a una estrella.  Es un calendario. Empieza en marzo, avanza mes a mes y llega diciembre.  Ahí se para. Enero y Febrero no están."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.919,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.69,
+     "dur_s": 16.16,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.813,
+     "transcripcion": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella. Es  un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre. Ahí separa, en ero y febrero no están."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.919,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.88,
+     "dur_s": 14.96,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "Después el cielo, círculos llenos de figuras de mujer, cada una sujeta una estrella.  Es un calendario, empieza en marzo, avanza a mes a mes y llega a diciembre.  Ahí separa, enero y febrero no están."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Después",
+     "ini": 0.0,
+     "fin": 1.02,
+     "p": 0.891
+    },
+    {
+     "w": "el",
+     "ini": 1.02,
+     "fin": 1.32,
+     "p": 0.813
+    },
+    {
+     "w": "cielo,",
+     "ini": 1.32,
+     "fin": 1.62,
+     "p": 0.944
+    },
+    {
+     "w": "círculos",
+     "ini": 2.22,
+     "fin": 2.68,
+     "p": 0.979
+    },
+    {
+     "w": "llenos",
+     "ini": 2.68,
+     "fin": 3.06,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 3.06,
+     "fin": 3.2,
+     "p": 0.999
+    },
+    {
+     "w": "figuras",
+     "ini": 3.2,
+     "fin": 3.56,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 3.56,
+     "fin": 3.72,
+     "p": 0.999
+    },
+    {
+     "w": "mujer,",
+     "ini": 3.72,
+     "fin": 3.98,
+     "p": 0.996
+    },
+    {
+     "w": "cada",
+     "ini": 4.62,
+     "fin": 4.78,
+     "p": 0.978
+    },
+    {
+     "w": "una",
+     "ini": 4.78,
+     "fin": 5.06,
+     "p": 0.995
+    },
+    {
+     "w": "sujeta",
+     "ini": 5.06,
+     "fin": 5.56,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 5.56,
+     "fin": 5.7,
+     "p": 0.882
+    },
+    {
+     "w": "una",
+     "ini": 5.7,
+     "fin": 5.8,
+     "p": 0.998
+    },
+    {
+     "w": "estrella.",
+     "ini": 5.8,
+     "fin": 6.3,
+     "p": 0.999
+    },
+    {
+     "w": "Es",
+     "ini": 6.94,
+     "fin": 7.2,
+     "p": 0.97
+    },
+    {
+     "w": "un",
+     "ini": 7.2,
+     "fin": 7.32,
+     "p": 0.999
+    },
+    {
+     "w": "calendario,",
+     "ini": 7.32,
+     "fin": 7.94,
+     "p": 0.99
+    },
+    {
+     "w": "empieza",
+     "ini": 8.42,
+     "fin": 8.72,
+     "p": 0.99
+    },
+    {
+     "w": "en",
+     "ini": 8.72,
+     "fin": 8.98,
+     "p": 0.998
+    },
+    {
+     "w": "marzo,",
+     "ini": 8.98,
+     "fin": 9.36,
+     "p": 0.985
+    },
+    {
+     "w": "avanza",
+     "ini": 9.7,
+     "fin": 9.98,
+     "p": 0.974
+    },
+    {
+     "w": "mes",
+     "ini": 9.98,
+     "fin": 10.24,
+     "p": 0.957
+    },
+    {
+     "w": "a",
+     "ini": 10.24,
+     "fin": 10.4,
+     "p": 0.995
+    },
+    {
+     "w": "mes",
+     "ini": 10.4,
+     "fin": 10.6,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 10.6,
+     "fin": 10.86,
+     "p": 0.963
+    },
+    {
+     "w": "llega",
+     "ini": 10.86,
+     "fin": 11.1,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 11.1,
+     "fin": 11.22,
+     "p": 0.923
+    },
+    {
+     "w": "diciembre.",
+     "ini": 11.22,
+     "fin": 11.64,
+     "p": 0.987
+    },
+    {
+     "w": "Ahí",
+     "ini": 12.52,
+     "fin": 12.7,
+     "p": 0.932
+    },
+    {
+     "w": "se",
+     "ini": 12.7,
+     "fin": 12.86,
+     "p": 0.722
+    },
+    {
+     "w": "para,",
+     "ini": 12.86,
+     "fin": 13.1,
+     "p": 0.964
+    },
+    {
+     "w": "enero",
+     "ini": 13.66,
+     "fin": 13.92,
+     "p": 0.969
+    },
+    {
+     "w": "y",
+     "ini": 13.92,
+     "fin": 14.04,
+     "p": 0.998
+    },
+    {
+     "w": "febrero",
+     "ini": 14.04,
+     "fin": 14.42,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 14.42,
+     "fin": 14.58,
+     "p": 0.99
+    },
+    {
+     "w": "están.",
+     "ini": 14.58,
+     "fin": 14.78,
+     "p": 0.979
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02e",
+     "texto": "Después, el cielo. Círculos llenos de figuras de mujer, cada una sujeta a una estrella.",
+     "ini": 0.0,
+     "fin": 6.3
+    },
+    {
+     "id": "V02f",
+     "texto": "Es un calendario. Empieza en marzo, avanza mes a mes y llega a diciembre. Ahí se para. Enero y febrero no están.",
+     "ini": 6.94,
+     "fin": 14.78
+    }
+   ],
+   "final_db": -36.0,
+   "pico_db": -11.8
+  },
+  {
+   "id": "v05_3",
+   "texto": "Y que, aun así, sigue preguntando por el libro. Quiere saber si Kircher ha podido leerlo. Marci murió tres meses después. No se ha encontrado ninguna respuesta.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.889,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 3.29,
+     "dur_s": 11.52,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "Y que, aún así, sigue preguntando por el libro.  ¿Quieres saber si Kirchner ha podido leerlo?  Marci murió tres meses después.  No se ha encontrado ninguna respuesta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.889,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.54,
+     "dur_s": 10.88,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.759,
+     "transcripcion": "Y que aún así, sigue preguntando por el libro.  ¿Quieres saber si Kirchner ha podido leerlo?  Marci murió tres meses después.  No se ha encontrado ninguna respuesta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.889,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.41,
+     "dur_s": 12.0,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.889,
+     "transcripcion": "Y que aún así, sigue preguntando por el libro, ¿Quieres saber si Kirchner ha podido  leerlo?  Marci murió tres meses después, no se ha encontrado ninguna respuesta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.852,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.94,
+     "dur_s": 11.36,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.783,
+     "transcripcion": "¿Y qué, aún así, sigue preguntando por el libro?  ¿Quieres saber si Kirchner ha podido leerlo?  Marci murió tres meses después, no se ha encontrado ninguna respuesta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.926,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 3.01,
+     "dur_s": 11.2,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "Y que, aun así, sigue preguntando por el libro, ¿Quieres saber si Kirchner ha podido  leerlo?  Marci murió tres meses después, no se ha encontrado ninguna respuesta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.926,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 11.68,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Y que, aun así, sigue preguntando por el libro.  ¿Quieres saber si Kirchner ha podido leerlo?  Marci murió tres meses después.  No se ha encontrado ninguna respuesta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.611
+    },
+    {
+     "w": "que",
+     "ini": 0.9,
+     "fin": 1.04,
+     "p": 0.986
+    },
+    {
+     "w": "aún",
+     "ini": 1.04,
+     "fin": 1.28,
+     "p": 0.608
+    },
+    {
+     "w": "así,",
+     "ini": 1.28,
+     "fin": 1.66,
+     "p": 0.998
+    },
+    {
+     "w": "sigue",
+     "ini": 2.04,
+     "fin": 2.34,
+     "p": 0.988
+    },
+    {
+     "w": "preguntando",
+     "ini": 2.34,
+     "fin": 2.94,
+     "p": 0.996
+    },
+    {
+     "w": "por",
+     "ini": 2.94,
+     "fin": 3.12,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 3.12,
+     "fin": 3.24,
+     "p": 0.998
+    },
+    {
+     "w": "libro,",
+     "ini": 3.24,
+     "fin": 3.42,
+     "p": 0.995
+    },
+    {
+     "w": "¿Quieres",
+     "ini": 4.38,
+     "fin": 4.66,
+     "p": 0.714
+    },
+    {
+     "w": "saber",
+     "ini": 4.66,
+     "fin": 4.88,
+     "p": 0.995
+    },
+    {
+     "w": "si",
+     "ini": 4.88,
+     "fin": 5.06,
+     "p": 0.996
+    },
+    {
+     "w": "Kirchner",
+     "ini": 5.06,
+     "fin": 5.5,
+     "p": 0.858
+    },
+    {
+     "w": "ha",
+     "ini": 5.5,
+     "fin": 5.68,
+     "p": 0.994
+    },
+    {
+     "w": "podido",
+     "ini": 5.68,
+     "fin": 6.06,
+     "p": 0.998
+    },
+    {
+     "w": "leerlo?",
+     "ini": 6.06,
+     "fin": 6.5,
+     "p": 0.988
+    },
+    {
+     "w": "Marci",
+     "ini": 7.14,
+     "fin": 7.58,
+     "p": 0.623
+    },
+    {
+     "w": "murió",
+     "ini": 7.58,
+     "fin": 7.9,
+     "p": 0.996
+    },
+    {
+     "w": "tres",
+     "ini": 7.9,
+     "fin": 8.14,
+     "p": 0.926
+    },
+    {
+     "w": "meses",
+     "ini": 8.14,
+     "fin": 8.46,
+     "p": 0.999
+    },
+    {
+     "w": "después,",
+     "ini": 8.46,
+     "fin": 8.84,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 9.72,
+     "fin": 10.0,
+     "p": 0.968
+    },
+    {
+     "w": "se",
+     "ini": 10.0,
+     "fin": 10.18,
+     "p": 0.999
+    },
+    {
+     "w": "ha",
+     "ini": 10.18,
+     "fin": 10.28,
+     "p": 0.993
+    },
+    {
+     "w": "encontrado",
+     "ini": 10.28,
+     "fin": 10.78,
+     "p": 0.997
+    },
+    {
+     "w": "ninguna",
+     "ini": 10.78,
+     "fin": 11.12,
+     "p": 0.997
+    },
+    {
+     "w": "respuesta.",
+     "ini": 11.12,
+     "fin": 11.52,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05f",
+     "texto": "Y que, aun así, sigue preguntando por el libro. Quiere saber si Kircher ha podido leerlo.",
+     "ini": 0.0,
+     "fin": 6.5
+    },
+    {
+     "id": "V05g",
+     "texto": "Marci murió tres meses después. No se ha encontrado ninguna respuesta.",
+     "ini": 7.14,
+     "fin": 11.52
+    }
+   ],
+   "final_db": -69.4,
+   "pico_db": -11.6
+  },
+  {
+   "id": "v07_4",
+   "texto": "Años después escondió su conclusión en una nota a pie de página, con las letras cambiadas de orden. Y dejó la solución en un sobre. Se abrió cuando ya había muerto. Decía que el manuscrito era un intento temprano de construir una lengua artificial.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.69,
+     "dur_s": 15.92,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Años después escondió su conclusión en una nota a pie de página, con las letras cambiadas de orden y dejó la solución en un sobre.  Se abrió cuando ya había muerto. Decía que el manuscrito era un intento temprano de construir una lengua artificial."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 3.03,
+     "dur_s": 14.64,
+     "vocales_s": 5.53,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "Años después, escondió su conclusión en una nota a pie de página, con las letras  cambiadas de orden, y dejó la solución en un sobre.  Se abrió cuando ya había muerto.  Decía que el manuscrito era un intento temprano de construir una lengua artificial."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 98,
+     "expr_st": 2.84,
+     "dur_s": 16.16,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Años después escondió su conclusión en una nota a pie de página, con las letras cambiadas  de orden. Y dejó la solución en un sobre. Se abrió cuando ya había muerto. Decía  que el manuscrito era un intento temprano de construir una lengua artificial."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 93,
+     "expr_st": 3.27,
+     "dur_s": 15.12,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "Años después escondió su conclusión en una nota a pie de página con las letras cambiadas de orden y dejó la solución en un sobre.  Se abrió cuando ya había muerto. Decía que el manuscrito era un intento temprano de construir una lengua artificial."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 97,
+     "expr_st": 2.53,
+     "dur_s": 14.56,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "Años después escondió su conclusión en una nota a pie de página con las letras cambiadas  de orden y dejó la solución en un sobre.  Se abrió cuando ya había muerto.  Decía que el manuscrito era un intento temprano de construir una lengua artificial."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 94,
+     "expr_st": 2.67,
+     "dur_s": 14.48,
+     "vocales_s": 5.59,
+     "atasco": false,
+     "total": 2.891,
+     "transcripcion": "Años después escondió su conclusión en una nota a pie de página con las letras cambiadas de orden  y dejó la solución en un sobre. Se abrió cuando ya había muerto.  Decía que el manuscrito era un intento temprano de construir una lengua artificial."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Años",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.922
+    },
+    {
+     "w": "después",
+     "ini": 0.88,
+     "fin": 1.2,
+     "p": 0.995
+    },
+    {
+     "w": "escondió",
+     "ini": 1.2,
+     "fin": 1.72,
+     "p": 0.98
+    },
+    {
+     "w": "su",
+     "ini": 1.72,
+     "fin": 1.86,
+     "p": 0.999
+    },
+    {
+     "w": "conclusión",
+     "ini": 1.86,
+     "fin": 2.42,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 2.42,
+     "fin": 2.54,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 2.54,
+     "fin": 2.7,
+     "p": 0.997
+    },
+    {
+     "w": "nota",
+     "ini": 2.7,
+     "fin": 2.96,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 2.96,
+     "fin": 3.1,
+     "p": 0.941
+    },
+    {
+     "w": "pie",
+     "ini": 3.1,
+     "fin": 3.2,
+     "p": 0.985
+    },
+    {
+     "w": "de",
+     "ini": 3.2,
+     "fin": 3.34,
+     "p": 0.999
+    },
+    {
+     "w": "página",
+     "ini": 3.34,
+     "fin": 3.74,
+     "p": 0.952
+    },
+    {
+     "w": "con",
+     "ini": 3.74,
+     "fin": 4.26,
+     "p": 0.479
+    },
+    {
+     "w": "las",
+     "ini": 4.26,
+     "fin": 4.44,
+     "p": 0.992
+    },
+    {
+     "w": "letras",
+     "ini": 4.44,
+     "fin": 4.76,
+     "p": 0.992
+    },
+    {
+     "w": "cambiadas",
+     "ini": 4.76,
+     "fin": 5.24,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 5.24,
+     "fin": 5.42,
+     "p": 0.999
+    },
+    {
+     "w": "orden",
+     "ini": 5.42,
+     "fin": 5.68,
+     "p": 0.992
+    },
+    {
+     "w": "y",
+     "ini": 5.68,
+     "fin": 6.34,
+     "p": 0.78
+    },
+    {
+     "w": "dejó",
+     "ini": 6.34,
+     "fin": 6.62,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 6.62,
+     "fin": 6.72,
+     "p": 0.998
+    },
+    {
+     "w": "solución",
+     "ini": 6.72,
+     "fin": 7.2,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 7.2,
+     "fin": 7.3,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 7.3,
+     "fin": 7.4,
+     "p": 0.997
+    },
+    {
+     "w": "sobre.",
+     "ini": 7.4,
+     "fin": 7.68,
+     "p": 0.963
+    },
+    {
+     "w": "Se",
+     "ini": 8.44,
+     "fin": 8.76,
+     "p": 0.985
+    },
+    {
+     "w": "abrió",
+     "ini": 8.76,
+     "fin": 9.02,
+     "p": 0.997
+    },
+    {
+     "w": "cuando",
+     "ini": 9.02,
+     "fin": 9.22,
+     "p": 0.992
+    },
+    {
+     "w": "ya",
+     "ini": 9.22,
+     "fin": 9.52,
+     "p": 0.991
+    },
+    {
+     "w": "había",
+     "ini": 9.52,
+     "fin": 9.72,
+     "p": 0.996
+    },
+    {
+     "w": "muerto.",
+     "ini": 9.72,
+     "fin": 10.12,
+     "p": 0.996
+    },
+    {
+     "w": "Decía",
+     "ini": 10.7,
+     "fin": 11.14,
+     "p": 0.989
+    },
+    {
+     "w": "que",
+     "ini": 11.14,
+     "fin": 11.3,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 11.3,
+     "fin": 11.4,
+     "p": 0.985
+    },
+    {
+     "w": "manuscrito",
+     "ini": 11.4,
+     "fin": 11.88,
+     "p": 0.969
+    },
+    {
+     "w": "era",
+     "ini": 11.88,
+     "fin": 12.08,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 12.08,
+     "fin": 12.2,
+     "p": 0.994
+    },
+    {
+     "w": "intento",
+     "ini": 12.2,
+     "fin": 12.64,
+     "p": 0.979
+    },
+    {
+     "w": "temprano",
+     "ini": 12.64,
+     "fin": 13.06,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 13.06,
+     "fin": 13.18,
+     "p": 0.996
+    },
+    {
+     "w": "construir",
+     "ini": 13.18,
+     "fin": 13.6,
+     "p": 0.991
+    },
+    {
+     "w": "una",
+     "ini": 13.6,
+     "fin": 13.82,
+     "p": 0.996
+    },
+    {
+     "w": "lengua",
+     "ini": 13.82,
+     "fin": 14.14,
+     "p": 0.981
+    },
+    {
+     "w": "artificial.",
+     "ini": 14.14,
+     "fin": 14.5,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "V07f",
+     "texto": "Años después escondió su conclusión en una nota a pie de página, con las letras cambiadas de orden. Y dejó la solución en un sobre.",
+     "ini": 0.0,
+     "fin": 7.68
+    },
+    {
+     "id": "V07g",
+     "texto": "Se abrió cuando ya había muerto. Decía que el manuscrito era un intento temprano de construir una lengua artificial.",
+     "ini": 8.44,
+     "fin": 14.5
+    }
+   ],
+   "final_db": -79.8,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 41.77,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.963,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.287,
+ "media_f0_hz": 98.333
+}

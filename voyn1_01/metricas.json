@@ -1,0 +1,827 @@
+{
+ "guion": "voyn1_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v01_2",
+   "texto": "Llega al borde y se corta. Al otro lado no sigue. Reaparece aquí. Cuatro páginas más tarde. Alguien cosió este libro sin darse cuenta. Quizá porque tampoco sabía leerlo.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.966,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.08,
+     "dur_s": 12.48,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Llega al borde y se corta. Al otro lado no sigue. Reaparece aquí. Cuatro páginas más tarde.  Alguien coció este libro sin darse cuenta. Quizá porque tampoco sabía leerlo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.966,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 3.75,
+     "dur_s": 12.16,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 3.016,
+     "transcripcion": "Llega al borde y se corta. Al otro lado no sigue. Reaparece aquí. Cuatro páginas más tarde.  Alguien coció este libro sin darse cuenta. Quizá porque tampoco sabía leerlo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.966,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.78,
+     "dur_s": 12.64,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "Llega al borde y se corta. Al otro lado no sigue, reaparece aquí. Cuatro páginas más  tarde. Alguien coció este libro sin darse cuenta. Quizá porque tampoco sabía leerlo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 3.01,
+     "dur_s": 12.88,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Llega al borde y se corta. Al otro lado nos sigue. Reaparece aquí. Cuatro páginas más tarde.  Alguien coció este libro sin darse cuenta. Quizá porque tampoco sabía leerlo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.931,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 3.73,
+     "dur_s": 12.24,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.98,
+     "transcripcion": "Llega al borde y se corta. Al otro lado nos sigue. Reaparece aquí. Cuatro páginas más tarde.  Alguien coció este libro sin darse cuenta. Quizá porque tampoco sabía leerlo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.966,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 102,
+     "expr_st": 2.75,
+     "dur_s": 12.96,
+     "vocales_s": 4.24,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "Llega al borde y se corta, al otro lado no sigue.  Reaparece aquí, cuatro páginas más tarde.  Alguien coció este libro sin darse cuenta, quizá porque tampoco sabía leerlo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Llega",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.901
+    },
+    {
+     "w": "al",
+     "ini": 0.84,
+     "fin": 0.98,
+     "p": 0.989
+    },
+    {
+     "w": "borde",
+     "ini": 0.98,
+     "fin": 1.28,
+     "p": 0.992
+    },
+    {
+     "w": "y",
+     "ini": 1.28,
+     "fin": 1.46,
+     "p": 0.984
+    },
+    {
+     "w": "se",
+     "ini": 1.46,
+     "fin": 1.56,
+     "p": 0.997
+    },
+    {
+     "w": "corta.",
+     "ini": 1.56,
+     "fin": 2.0,
+     "p": 0.995
+    },
+    {
+     "w": "Al",
+     "ini": 2.66,
+     "fin": 2.76,
+     "p": 0.965
+    },
+    {
+     "w": "otro",
+     "ini": 2.76,
+     "fin": 2.96,
+     "p": 0.999
+    },
+    {
+     "w": "lado",
+     "ini": 2.96,
+     "fin": 3.2,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 3.2,
+     "fin": 3.38,
+     "p": 0.824
+    },
+    {
+     "w": "sigue.",
+     "ini": 3.38,
+     "fin": 3.66,
+     "p": 0.997
+    },
+    {
+     "w": "Reaparece",
+     "ini": 4.3,
+     "fin": 4.88,
+     "p": 0.795
+    },
+    {
+     "w": "aquí.",
+     "ini": 4.88,
+     "fin": 5.1,
+     "p": 0.988
+    },
+    {
+     "w": "Cuatro",
+     "ini": 5.8,
+     "fin": 6.1,
+     "p": 0.91
+    },
+    {
+     "w": "páginas",
+     "ini": 6.1,
+     "fin": 6.62,
+     "p": 0.997
+    },
+    {
+     "w": "más",
+     "ini": 6.62,
+     "fin": 6.76,
+     "p": 0.986
+    },
+    {
+     "w": "tarde.",
+     "ini": 6.76,
+     "fin": 7.0,
+     "p": 0.998
+    },
+    {
+     "w": "Alguien",
+     "ini": 7.84,
+     "fin": 8.14,
+     "p": 0.984
+    },
+    {
+     "w": "coció",
+     "ini": 8.14,
+     "fin": 8.44,
+     "p": 0.893
+    },
+    {
+     "w": "este",
+     "ini": 8.44,
+     "fin": 8.64,
+     "p": 0.979
+    },
+    {
+     "w": "libro",
+     "ini": 8.64,
+     "fin": 8.9,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 8.9,
+     "fin": 9.1,
+     "p": 0.994
+    },
+    {
+     "w": "darse",
+     "ini": 9.1,
+     "fin": 9.4,
+     "p": 0.99
+    },
+    {
+     "w": "cuenta.",
+     "ini": 9.4,
+     "fin": 9.68,
+     "p": 1.0
+    },
+    {
+     "w": "Quizá",
+     "ini": 10.38,
+     "fin": 10.72,
+     "p": 0.963
+    },
+    {
+     "w": "porque",
+     "ini": 10.72,
+     "fin": 10.9,
+     "p": 0.972
+    },
+    {
+     "w": "tampoco",
+     "ini": 10.9,
+     "fin": 11.2,
+     "p": 0.984
+    },
+    {
+     "w": "sabía",
+     "ini": 11.2,
+     "fin": 11.66,
+     "p": 0.989
+    },
+    {
+     "w": "leerlo.",
+     "ini": 11.66,
+     "fin": 12.06,
+     "p": 0.992
+    }
+   ],
+   "frases": [
+    {
+     "id": "V01d",
+     "texto": "Llega al borde y se corta. Al otro lado no sigue.",
+     "ini": 0.0,
+     "fin": 3.66
+    },
+    {
+     "id": "V01e",
+     "texto": "Reaparece aquí. Cuatro páginas más tarde.",
+     "ini": 4.3,
+     "fin": 7.0
+    },
+    {
+     "id": "V01f",
+     "texto": "Alguien cosió este libro sin darse cuenta. Quizá porque tampoco sabía leerlo.",
+     "ini": 7.84,
+     "fin": 12.06
+    }
+   ],
+   "final_db": -50.9,
+   "pico_db": -12.6
+  },
+  {
+   "id": "v04_4",
+   "texto": "Baresch no se rindió. Su amigo Johannes Marcus Marci lo contó después con una frase: solo abandonó la esperanza cuando abandonó la vida.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.87,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.7,
+     "dur_s": 9.2,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "Várez no se rindió. Su amigo Ioanes Marcus Marci lo contó después con una frase.  Sólo abandonó la esperanza cuando abandonó la vida."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.833,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 2.46,
+     "dur_s": 8.88,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.691,
+     "transcripcion": "Várez no se rindió. Su amigo Joan es Marcus Marci lo contó después con una frase.  Sólo abandonó la esperanza cuando abandonó la vida."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.783,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 94,
+     "expr_st": 2.47,
+     "dur_s": 8.8,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.644,
+     "transcripcion": "Barisch no se rindió. Su amigo Johan es Marcus Marsiló contó después con una frase.  Sólo abandonó la esperanza cuando abandonó la vida."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.913,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 2.92,
+     "dur_s": 8.32,
+     "vocales_s": 5.65,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "Várez no se rindió. Su amigo Johannes Marcus-Marci lo contó después con una frase.  Sólo abandonó la esperanza cuando abandonó la vida."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.826,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 94,
+     "expr_st": 3.09,
+     "dur_s": 8.88,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.781,
+     "transcripcion": "Várez no se rindió. Su amigo Johannes Marcus Marsiló contó después con una frase.  Sólo abandonó la esperanza cuando abandonó la vida."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.913,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 96,
+     "expr_st": 2.63,
+     "dur_s": 8.88,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.797,
+     "transcripcion": "Várez no se rindió. Su amigo Johannes Marcus Marci lo contó después con una frase.  Sólo abandonó la esperanza cuando abandonó la vida."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Várez",
+     "ini": 0.0,
+     "fin": 0.4,
+     "p": 0.472
+    },
+    {
+     "w": "no",
+     "ini": 0.4,
+     "fin": 0.66,
+     "p": 0.921
+    },
+    {
+     "w": "se",
+     "ini": 0.66,
+     "fin": 0.8,
+     "p": 0.995
+    },
+    {
+     "w": "rindió.",
+     "ini": 0.8,
+     "fin": 1.22,
+     "p": 0.98
+    },
+    {
+     "w": "Su",
+     "ini": 1.84,
+     "fin": 1.98,
+     "p": 0.99
+    },
+    {
+     "w": "amigo",
+     "ini": 1.98,
+     "fin": 2.24,
+     "p": 0.995
+    },
+    {
+     "w": "Johannes",
+     "ini": 2.24,
+     "fin": 2.6,
+     "p": 0.354
+    },
+    {
+     "w": "Marcus",
+     "ini": 2.6,
+     "fin": 3.04,
+     "p": 0.648
+    },
+    {
+     "w": "-Marci",
+     "ini": 3.04,
+     "fin": 3.44,
+     "p": 0.536
+    },
+    {
+     "w": "lo",
+     "ini": 3.44,
+     "fin": 3.62,
+     "p": 0.942
+    },
+    {
+     "w": "contó",
+     "ini": 3.62,
+     "fin": 3.98,
+     "p": 0.997
+    },
+    {
+     "w": "después",
+     "ini": 3.98,
+     "fin": 4.22,
+     "p": 0.986
+    },
+    {
+     "w": "con",
+     "ini": 4.22,
+     "fin": 4.54,
+     "p": 0.939
+    },
+    {
+     "w": "una",
+     "ini": 4.54,
+     "fin": 4.7,
+     "p": 0.999
+    },
+    {
+     "w": "frase.",
+     "ini": 4.7,
+     "fin": 4.98,
+     "p": 0.999
+    },
+    {
+     "w": "Sólo",
+     "ini": 5.58,
+     "fin": 5.9,
+     "p": 0.683
+    },
+    {
+     "w": "abandonó",
+     "ini": 5.9,
+     "fin": 6.36,
+     "p": 0.979
+    },
+    {
+     "w": "la",
+     "ini": 6.36,
+     "fin": 6.46,
+     "p": 0.997
+    },
+    {
+     "w": "esperanza",
+     "ini": 6.46,
+     "fin": 6.94,
+     "p": 0.996
+    },
+    {
+     "w": "cuando",
+     "ini": 6.94,
+     "fin": 7.12,
+     "p": 0.988
+    },
+    {
+     "w": "abandonó",
+     "ini": 7.12,
+     "fin": 7.66,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 7.66,
+     "fin": 7.74,
+     "p": 0.996
+    },
+    {
+     "w": "vida.",
+     "ini": 7.74,
+     "fin": 7.94,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V04g",
+     "texto": "Baresch no se rindió. Su amigo Johannes Marcus Marci lo contó después con una frase: solo abandonó la esperanza cuando abandonó la vida.",
+     "ini": 0.4,
+     "fin": 7.94
+    }
+   ],
+   "final_db": -72.7,
+   "pico_db": -12.6
+  },
+  {
+   "id": "v07_1",
+   "texto": "Voynich murió en 1930 sin saber qué había comprado. Unos meses después, su viuda, Ethel, escribió una carta y cerró el sobre. Que se abriera cuando ella muriese.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 2.73,
+     "dur_s": 12.4,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Voynich murió en 1930 sin saber qué había comprado.  Unos meses después, su viuda, Essel, escribió una carta y cerró el sobre, que se abriera cuando ella muriese."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.931,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 103,
+     "expr_st": 3.73,
+     "dur_s": 10.96,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.979,
+     "transcripcion": "Voynich murió en 1930 sin saber qué había comprado unos meses después su  viuda es él escribió una carta y cerró el sobre que se abriera cuando ella muriese"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.964,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 95,
+     "expr_st": 2.5,
+     "dur_s": 12.0,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Voynich murió en 1930 sin saber qué había comprado.  Unos meses después, su viuda, Essel, escribió una carta y cerró el sobre.  Que se abriera cuando ella muriese."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.964,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 2.87,
+     "dur_s": 12.16,
+     "vocales_s": 4.11,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Voynich murió en 1930 sin saber qué había comprado. Unos meses después, su viuda,  Esel, escribió una carta y cerró el sobre, que se abriera cuando ella muriese."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 104,
+     "expr_st": 3.24,
+     "dur_s": 12.24,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "Voynich murió en 1930 sin saber qué había comprado.  Unos meses después, su viuda, Essel, escribió una carta y cerró el sobre.  ¿Qué se abriera cuando ella muriese?"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.964,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 2.98,
+     "dur_s": 12.64,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "Voynich murió en 1930 sin saber qué había comprado.  Unos meses después, su viuda, Essel, escribió una carta y cerró el sobre, que se abriera  cuando ella muriese."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Voynich",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.957
+    },
+    {
+     "w": "murió",
+     "ini": 0.82,
+     "fin": 1.14,
+     "p": 0.993
+    },
+    {
+     "w": "en",
+     "ini": 1.14,
+     "fin": 1.24,
+     "p": 0.997
+    },
+    {
+     "w": "1930",
+     "ini": 1.24,
+     "fin": 1.92,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 1.92,
+     "fin": 2.56,
+     "p": 0.755
+    },
+    {
+     "w": "saber",
+     "ini": 2.56,
+     "fin": 2.82,
+     "p": 0.999
+    },
+    {
+     "w": "qué",
+     "ini": 2.82,
+     "fin": 3.02,
+     "p": 0.661
+    },
+    {
+     "w": "había",
+     "ini": 3.02,
+     "fin": 3.26,
+     "p": 0.997
+    },
+    {
+     "w": "comprado",
+     "ini": 3.26,
+     "fin": 3.76,
+     "p": 0.964
+    },
+    {
+     "w": "unos",
+     "ini": 3.76,
+     "fin": 4.6,
+     "p": 0.081
+    },
+    {
+     "w": "meses",
+     "ini": 4.6,
+     "fin": 4.94,
+     "p": 0.999
+    },
+    {
+     "w": "después",
+     "ini": 4.94,
+     "fin": 5.38,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 5.38,
+     "fin": 5.92,
+     "p": 0.905
+    },
+    {
+     "w": "viuda",
+     "ini": 5.92,
+     "fin": 6.26,
+     "p": 0.952
+    },
+    {
+     "w": "es",
+     "ini": 6.26,
+     "fin": 6.78,
+     "p": 0.387
+    },
+    {
+     "w": "él",
+     "ini": 6.78,
+     "fin": 6.94,
+     "p": 0.442
+    },
+    {
+     "w": "escribió",
+     "ini": 6.94,
+     "fin": 7.46,
+     "p": 0.977
+    },
+    {
+     "w": "una",
+     "ini": 7.46,
+     "fin": 7.6,
+     "p": 0.997
+    },
+    {
+     "w": "carta",
+     "ini": 7.6,
+     "fin": 7.9,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 7.9,
+     "fin": 8.12,
+     "p": 0.995
+    },
+    {
+     "w": "cerró",
+     "ini": 8.12,
+     "fin": 8.42,
+     "p": 0.99
+    },
+    {
+     "w": "el",
+     "ini": 8.42,
+     "fin": 8.5,
+     "p": 0.997
+    },
+    {
+     "w": "sobre",
+     "ini": 8.5,
+     "fin": 8.76,
+     "p": 0.983
+    },
+    {
+     "w": "que",
+     "ini": 8.76,
+     "fin": 9.5,
+     "p": 0.929
+    },
+    {
+     "w": "se",
+     "ini": 9.5,
+     "fin": 9.62,
+     "p": 0.998
+    },
+    {
+     "w": "abriera",
+     "ini": 9.62,
+     "fin": 9.96,
+     "p": 0.935
+    },
+    {
+     "w": "cuando",
+     "ini": 9.96,
+     "fin": 10.16,
+     "p": 0.992
+    },
+    {
+     "w": "ella",
+     "ini": 10.16,
+     "fin": 10.46,
+     "p": 0.991
+    },
+    {
+     "w": "muriese",
+     "ini": 10.46,
+     "fin": 10.86,
+     "p": 0.971
+    }
+   ],
+   "frases": [
+    {
+     "id": "V07a",
+     "texto": "Voynich murió en 1930 sin saber qué había comprado. Unos meses después, su viuda, Ethel, escribió una carta y cerró el sobre. Que se abriera cuando ella muriese.",
+     "ini": 0.0,
+     "fin": 10.86
+    }
+   ],
+   "final_db": -37.2,
+   "pico_db": -10.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.7,
+  "duracion_s": 32.46,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.937,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.467,
+ "media_f0_hz": 98.667
+}

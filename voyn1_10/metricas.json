@@ -1,0 +1,863 @@
+{
+ "guion": "voyn1_10.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v03_3",
+   "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas. En este libro no hay una sola palabra que puedas leer. Así que hemos dejado una.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 102,
+     "expr_st": 2.62,
+     "dur_s": 14.24,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe.  Pero las cinco manos obedecen a las mismas reglas.  En este libro no hay una sola palabra que puedas leer.  Así que hemos dejado una."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 101,
+     "expr_st": 3.5,
+     "dur_s": 13.28,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo qué escribe, pero las cinco manos  obedecen a las mismas reglas.  En este libro no hay una sola palabra que puedas leer, así que hemos dejado una."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.37,
+     "dur_s": 14.4,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas.  En este libro no hay una sola palabra que puedas leer, así que hemos dejado una."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 14.48,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas.  En este libro no hay una sola palabra que puedas leer, así que hemos dejado una."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 3.29,
+     "dur_s": 13.44,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe,  pero las cinco manos obedecen a las mismas reglas.  En este libro no hay una sola palabra que puedas leer.  Así que hemos dejado una."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.14,
+     "dur_s": 12.96,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.961,
+     "transcripcion": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe, pero las cinco manos  obedecen a las mismas reglas.  En este libro no hay una sola palabra que puedas leer, así que hemos dejado una."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.832
+    },
+    {
+     "w": "sabemos",
+     "ini": 0.82,
+     "fin": 1.16,
+     "p": 0.999
+    },
+    {
+     "w": "si",
+     "ini": 1.16,
+     "fin": 1.4,
+     "p": 0.997
+    },
+    {
+     "w": "es",
+     "ini": 1.4,
+     "fin": 1.52,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 1.52,
+     "fin": 1.64,
+     "p": 0.992
+    },
+    {
+     "w": "idioma,",
+     "ini": 1.64,
+     "fin": 2.0,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 2.56,
+     "fin": 2.7,
+     "p": 0.988
+    },
+    {
+     "w": "clave",
+     "ini": 2.7,
+     "fin": 3.08,
+     "p": 0.996
+    },
+    {
+     "w": "o",
+     "ini": 3.08,
+     "fin": 3.52,
+     "p": 0.68
+    },
+    {
+     "w": "alguien",
+     "ini": 3.52,
+     "fin": 3.78,
+     "p": 0.994
+    },
+    {
+     "w": "fingiendo",
+     "ini": 3.78,
+     "fin": 4.32,
+     "p": 0.991
+    },
+    {
+     "w": "que",
+     "ini": 4.32,
+     "fin": 4.48,
+     "p": 0.899
+    },
+    {
+     "w": "escribe,",
+     "ini": 4.48,
+     "fin": 4.82,
+     "p": 0.996
+    },
+    {
+     "w": "pero",
+     "ini": 5.58,
+     "fin": 5.88,
+     "p": 0.989
+    },
+    {
+     "w": "las",
+     "ini": 5.88,
+     "fin": 6.04,
+     "p": 0.985
+    },
+    {
+     "w": "cinco",
+     "ini": 6.04,
+     "fin": 6.3,
+     "p": 0.955
+    },
+    {
+     "w": "manos",
+     "ini": 6.3,
+     "fin": 6.64,
+     "p": 0.991
+    },
+    {
+     "w": "obedecen",
+     "ini": 6.64,
+     "fin": 7.28,
+     "p": 0.886
+    },
+    {
+     "w": "a",
+     "ini": 7.28,
+     "fin": 7.36,
+     "p": 0.997
+    },
+    {
+     "w": "las",
+     "ini": 7.36,
+     "fin": 7.5,
+     "p": 0.999
+    },
+    {
+     "w": "mismas",
+     "ini": 7.5,
+     "fin": 7.92,
+     "p": 0.999
+    },
+    {
+     "w": "reglas.",
+     "ini": 7.92,
+     "fin": 8.3,
+     "p": 0.994
+    },
+    {
+     "w": "En",
+     "ini": 9.34,
+     "fin": 9.62,
+     "p": 0.994
+    },
+    {
+     "w": "este",
+     "ini": 9.62,
+     "fin": 9.82,
+     "p": 0.988
+    },
+    {
+     "w": "libro",
+     "ini": 9.82,
+     "fin": 10.06,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 10.06,
+     "fin": 10.28,
+     "p": 0.979
+    },
+    {
+     "w": "hay",
+     "ini": 10.28,
+     "fin": 10.4,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 10.4,
+     "fin": 10.56,
+     "p": 0.994
+    },
+    {
+     "w": "sola",
+     "ini": 10.56,
+     "fin": 10.78,
+     "p": 0.998
+    },
+    {
+     "w": "palabra",
+     "ini": 10.78,
+     "fin": 11.2,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 11.2,
+     "fin": 11.4,
+     "p": 0.996
+    },
+    {
+     "w": "puedas",
+     "ini": 11.4,
+     "fin": 11.74,
+     "p": 0.996
+    },
+    {
+     "w": "leer,",
+     "ini": 11.74,
+     "fin": 11.96,
+     "p": 0.988
+    },
+    {
+     "w": "así",
+     "ini": 12.76,
+     "fin": 12.98,
+     "p": 0.983
+    },
+    {
+     "w": "que",
+     "ini": 12.98,
+     "fin": 13.2,
+     "p": 0.999
+    },
+    {
+     "w": "hemos",
+     "ini": 13.2,
+     "fin": 13.36,
+     "p": 0.997
+    },
+    {
+     "w": "dejado",
+     "ini": 13.36,
+     "fin": 13.8,
+     "p": 0.997
+    },
+    {
+     "w": "una.",
+     "ini": 13.8,
+     "fin": 14.0,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "V03e",
+     "texto": "No sabemos si es un idioma, una clave o alguien fingiendo que escribe. Pero las cinco manos obedecen a las mismas reglas.",
+     "ini": 0.0,
+     "fin": 8.3
+    },
+    {
+     "id": "V03f",
+     "texto": "En este libro no hay una sola palabra que puedas leer. Así que hemos dejado una.",
+     "ini": 9.34,
+     "fin": 14.0
+    }
+   ],
+   "final_db": -67.4,
+   "pico_db": -11.5
+  },
+  {
+   "id": "v06_2",
+   "texto": "Y aparece. William Newbold, profesor de la Universidad de Pensilvania. En 1921 anuncia que lo ha conseguido. Las letras, dice, son un engaño. El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos con lupa.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.98,
+     "dur_s": 17.76,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "Y aparece William Newbold, profesor de la Universidad de Pennsylvania, en 1921 anuncia  que lo ha conseguido.  Las letras, dice, son un engaño.  El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos  con lupa."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.88,
+     "dur_s": 16.56,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "y aparece William Newbold, profesor de la Universidad de Pennsylvania. En 1921 anuncia  que lo ha conseguido. Las letras, dice, son un engaño. El mensaje está dentro de cada  trazo, en signos tan pequeños que hay que mirarlos con lupa."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 2.79,
+     "dur_s": 16.8,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Y aparece William Newbold, profesor de la Universidad de Pennsylvania, en 1921 anuncia  que lo ha conseguido. Las letras dice, son un engaño. El mensaje está dentro de cada  trazo, en signos tan pequeños que hay que mirarlos con lupa."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.12,
+     "dur_s": 17.36,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Y aparece William Newbold, profesor de la Universidad de Pensilvania, en 1921 anuncia  que lo ha conseguido.  Las letras, dice, son un engaño.  El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos  con lupa."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.38,
+     "dur_s": 17.04,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Y aparece William Newbold, profesor de la Universidad de Pensilvania. En 1921 anuncia  que lo ha conseguido. Las letras, dice, son un engaño. El mensaje está dentro de cada  trazo, en signos tan pequeños que hay que mirarlos con lupa."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.88,
+     "dur_s": 17.76,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.896,
+     "transcripcion": "Y aparece William Newbold, profesor de la Universidad de Pennsylvania.  En 1921, anuncia que lo ha conseguido.  Las letras, dice, son un engaño.  El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos con lupa."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.458
+    },
+    {
+     "w": "aparece",
+     "ini": 0.86,
+     "fin": 1.24,
+     "p": 0.995
+    },
+    {
+     "w": "William",
+     "ini": 1.24,
+     "fin": 2.38,
+     "p": 0.819
+    },
+    {
+     "w": "Newbold,",
+     "ini": 2.38,
+     "fin": 2.98,
+     "p": 0.796
+    },
+    {
+     "w": "profesor",
+     "ini": 3.4,
+     "fin": 3.96,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 3.96,
+     "fin": 4.04,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 4.04,
+     "fin": 4.16,
+     "p": 0.987
+    },
+    {
+     "w": "Universidad",
+     "ini": 4.16,
+     "fin": 4.78,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 4.78,
+     "fin": 4.9,
+     "p": 0.995
+    },
+    {
+     "w": "Pensilvania.",
+     "ini": 4.9,
+     "fin": 5.5,
+     "p": 0.758
+    },
+    {
+     "w": "En",
+     "ini": 6.14,
+     "fin": 6.32,
+     "p": 0.973
+    },
+    {
+     "w": "1921",
+     "ini": 6.32,
+     "fin": 7.3,
+     "p": 0.979
+    },
+    {
+     "w": "anuncia",
+     "ini": 7.3,
+     "fin": 7.96,
+     "p": 0.939
+    },
+    {
+     "w": "que",
+     "ini": 7.96,
+     "fin": 8.12,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 8.12,
+     "fin": 8.26,
+     "p": 0.987
+    },
+    {
+     "w": "ha",
+     "ini": 8.26,
+     "fin": 8.34,
+     "p": 0.998
+    },
+    {
+     "w": "conseguido.",
+     "ini": 8.34,
+     "fin": 8.9,
+     "p": 0.996
+    },
+    {
+     "w": "Las",
+     "ini": 9.3,
+     "fin": 9.44,
+     "p": 0.847
+    },
+    {
+     "w": "letras,",
+     "ini": 9.44,
+     "fin": 9.86,
+     "p": 0.994
+    },
+    {
+     "w": "dice,",
+     "ini": 10.22,
+     "fin": 10.54,
+     "p": 0.861
+    },
+    {
+     "w": "son",
+     "ini": 11.02,
+     "fin": 11.16,
+     "p": 0.907
+    },
+    {
+     "w": "un",
+     "ini": 11.16,
+     "fin": 11.3,
+     "p": 0.999
+    },
+    {
+     "w": "engaño.",
+     "ini": 11.3,
+     "fin": 11.74,
+     "p": 0.986
+    },
+    {
+     "w": "El",
+     "ini": 12.04,
+     "fin": 12.16,
+     "p": 0.985
+    },
+    {
+     "w": "mensaje",
+     "ini": 12.16,
+     "fin": 12.6,
+     "p": 0.999
+    },
+    {
+     "w": "está",
+     "ini": 12.6,
+     "fin": 12.8,
+     "p": 0.988
+    },
+    {
+     "w": "dentro",
+     "ini": 12.8,
+     "fin": 13.08,
+     "p": 0.978
+    },
+    {
+     "w": "de",
+     "ini": 13.08,
+     "fin": 13.26,
+     "p": 0.999
+    },
+    {
+     "w": "cada",
+     "ini": 13.26,
+     "fin": 13.44,
+     "p": 0.997
+    },
+    {
+     "w": "trazo,",
+     "ini": 13.44,
+     "fin": 13.92,
+     "p": 0.962
+    },
+    {
+     "w": "en",
+     "ini": 14.34,
+     "fin": 14.42,
+     "p": 0.965
+    },
+    {
+     "w": "signos",
+     "ini": 14.42,
+     "fin": 14.84,
+     "p": 0.967
+    },
+    {
+     "w": "tan",
+     "ini": 14.84,
+     "fin": 14.92,
+     "p": 0.994
+    },
+    {
+     "w": "pequeños",
+     "ini": 14.92,
+     "fin": 15.46,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 15.46,
+     "fin": 15.62,
+     "p": 0.98
+    },
+    {
+     "w": "hay",
+     "ini": 15.62,
+     "fin": 15.76,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 15.76,
+     "fin": 15.84,
+     "p": 0.999
+    },
+    {
+     "w": "mirarlos",
+     "ini": 15.84,
+     "fin": 16.24,
+     "p": 0.994
+    },
+    {
+     "w": "con",
+     "ini": 16.24,
+     "fin": 16.46,
+     "p": 0.998
+    },
+    {
+     "w": "lupa.",
+     "ini": 16.46,
+     "fin": 16.72,
+     "p": 0.983
+    }
+   ],
+   "frases": [
+    {
+     "id": "V06c",
+     "texto": "Y aparece. William Newbold, profesor de la Universidad de Pensilvania. En 1921 anuncia que lo ha conseguido.",
+     "ini": 0.0,
+     "fin": 8.9
+    },
+    {
+     "id": "V06d",
+     "texto": "Las letras, dice, son un engaño. El mensaje está dentro de cada trazo, en signos tan pequeños que hay que mirarlos con lupa.",
+     "ini": 9.3,
+     "fin": 16.72
+    }
+   ],
+   "final_db": -74.0,
+   "pico_db": -12.3
+  },
+  {
+   "id": "v09_5",
+   "texto": "Si no dice nada, ¿para qué? ¿Y para quién?",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 116,
+     "expr_st": 3.14,
+     "dur_s": 3.44,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Si no dice nada, ¿para qué? ¿Y para quién?"
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 4.47,
+     "dur_s": 3.44,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 3.15,
+     "transcripcion": "Si no dice nada, ¿para qué? ¿Y para quién?"
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.985,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 106,
+     "expr_st": 2.43,
+     "dur_s": 3.76,
+     "vocales_s": 3.46,
+     "atasco": false,
+     "total": 2.842,
+     "transcripcion": "Si no dice nada, ¿para qué? ¿Y para quién?"
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.971,
+     "f0_hz": 105,
+     "expr_st": 2.49,
+     "dur_s": 3.12,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.853,
+     "transcripcion": "Si no dice nada, ¿para qué? ¿Y para quién?"
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.983,
+     "idioma_oido": "es",
+     "prob_idioma": 0.974,
+     "f0_hz": 114,
+     "expr_st": 3.11,
+     "dur_s": 3.44,
+     "vocales_s": 3.78,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Si no dice nada, ¿para qué? ¿Y para quién?"
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 93,
+     "expr_st": 4.34,
+     "dur_s": 4.16,
+     "vocales_s": 3.12,
+     "atasco": false,
+     "total": 3.13,
+     "transcripcion": "Si no dice nada. ¿Para qué? ¿Y para quién?"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.54,
+     "p": 0.473
+    },
+    {
+     "w": "no",
+     "ini": 0.54,
+     "fin": 0.66,
+     "p": 0.995
+    },
+    {
+     "w": "dice",
+     "ini": 0.66,
+     "fin": 0.86,
+     "p": 0.916
+    },
+    {
+     "w": "nada,",
+     "ini": 0.86,
+     "fin": 1.18,
+     "p": 0.995
+    },
+    {
+     "w": "¿para",
+     "ini": 1.64,
+     "fin": 1.8,
+     "p": 0.866
+    },
+    {
+     "w": "qué?",
+     "ini": 1.8,
+     "fin": 2.02,
+     "p": 0.94
+    },
+    {
+     "w": "¿Y",
+     "ini": 2.6,
+     "fin": 2.86,
+     "p": 0.793
+    },
+    {
+     "w": "para",
+     "ini": 2.86,
+     "fin": 3.04,
+     "p": 0.984
+    },
+    {
+     "w": "quién?",
+     "ini": 3.04,
+     "fin": 3.26,
+     "p": 0.925
+    }
+   ],
+   "frases": [
+    {
+     "id": "V09i",
+     "texto": "Si no dice nada, ¿para qué? ¿Y para quién?",
+     "ini": 0.0,
+     "fin": 3.26
+    }
+   ],
+   "final_db": -22.0,
+   "pico_db": -15.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.4,
+  "duracion_s": 35.17,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.74,
+ "media_f0_hz": 97.0
+}

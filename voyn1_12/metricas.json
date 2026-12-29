@@ -1,0 +1,899 @@
+{
+ "guion": "voyn1_12.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v04_1",
+   "texto": "Praga, hacia 1637. Georg Baresch es alquimista, y tiene en su biblioteca un libro que no entiende. Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 96,
+     "expr_st": 2.32,
+     "dur_s": 15.28,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "Praga, hacia 1637. Georg Bares es alquimista y tiene en su biblioteca un libro que no entiende.  Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre  la misma pregunta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.08,
+     "dur_s": 14.48,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Praga, hacia 1637. Georg Várez es alquimista y tiene en su biblioteca un libro que no entiende.  Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre  la misma pregunta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.86,
+     "dur_s": 14.72,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "Praga, hacia 1637.  Georg Bárez es alquimista y tiene en su biblioteca un libro que no entiende.  Lo llama la esfinge.  Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.53,
+     "dur_s": 14.8,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.838,
+     "transcripcion": "Praga, hacia 1637.  Georg Bares es alquimista y tiene en su biblioteca un libro que no entiende.  Lo llama la esfinge.  Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.4,
+     "dur_s": 15.52,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "Praga, hacia 1637. Georg Bárez es alquimista y tiene en su biblioteca un libro que no entiende.  Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre  la misma pregunta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 101,
+     "expr_st": 3.1,
+     "dur_s": 15.52,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Praga, hacia 1637.  Georg Bares es alquimista y tiene en su biblioteca un libro que no entiende.  Lo llama la esfinge.  Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Praga,",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.645
+    },
+    {
+     "w": "hacia",
+     "ini": 1.16,
+     "fin": 1.38,
+     "p": 0.91
+    },
+    {
+     "w": "1637.",
+     "ini": 1.38,
+     "fin": 2.78,
+     "p": 0.981
+    },
+    {
+     "w": "Georg",
+     "ini": 3.82,
+     "fin": 4.12,
+     "p": 0.616
+    },
+    {
+     "w": "Bares",
+     "ini": 4.12,
+     "fin": 4.5,
+     "p": 0.698
+    },
+    {
+     "w": "es",
+     "ini": 4.5,
+     "fin": 4.66,
+     "p": 0.932
+    },
+    {
+     "w": "alquimista",
+     "ini": 4.66,
+     "fin": 5.26,
+     "p": 0.979
+    },
+    {
+     "w": "y",
+     "ini": 5.26,
+     "fin": 5.88,
+     "p": 0.706
+    },
+    {
+     "w": "tiene",
+     "ini": 5.88,
+     "fin": 6.1,
+     "p": 0.981
+    },
+    {
+     "w": "en",
+     "ini": 6.1,
+     "fin": 6.22,
+     "p": 0.989
+    },
+    {
+     "w": "su",
+     "ini": 6.22,
+     "fin": 6.34,
+     "p": 0.996
+    },
+    {
+     "w": "biblioteca",
+     "ini": 6.34,
+     "fin": 6.88,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 6.88,
+     "fin": 7.06,
+     "p": 0.988
+    },
+    {
+     "w": "libro",
+     "ini": 7.06,
+     "fin": 7.26,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 7.26,
+     "fin": 7.44,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 7.44,
+     "fin": 7.56,
+     "p": 0.997
+    },
+    {
+     "w": "entiende.",
+     "ini": 7.56,
+     "fin": 7.96,
+     "p": 0.996
+    },
+    {
+     "w": "Lo",
+     "ini": 8.8,
+     "fin": 9.08,
+     "p": 0.974
+    },
+    {
+     "w": "llama",
+     "ini": 9.08,
+     "fin": 9.3,
+     "p": 0.889
+    },
+    {
+     "w": "la",
+     "ini": 9.3,
+     "fin": 9.46,
+     "p": 0.72
+    },
+    {
+     "w": "esfinge.",
+     "ini": 9.46,
+     "fin": 9.9,
+     "p": 0.698
+    },
+    {
+     "w": "Lleva",
+     "ini": 11.0,
+     "fin": 11.38,
+     "p": 0.972
+    },
+    {
+     "w": "años",
+     "ini": 11.38,
+     "fin": 11.64,
+     "p": 0.913
+    },
+    {
+     "w": "ocupando",
+     "ini": 11.64,
+     "fin": 12.14,
+     "p": 0.996
+    },
+    {
+     "w": "sitio",
+     "ini": 12.14,
+     "fin": 12.42,
+     "p": 0.929
+    },
+    {
+     "w": "en",
+     "ini": 12.42,
+     "fin": 12.58,
+     "p": 0.998
+    },
+    {
+     "w": "su",
+     "ini": 12.58,
+     "fin": 12.68,
+     "p": 0.999
+    },
+    {
+     "w": "estantería,",
+     "ini": 12.68,
+     "fin": 13.24,
+     "p": 0.988
+    },
+    {
+     "w": "haciéndole",
+     "ini": 13.68,
+     "fin": 14.02,
+     "p": 0.986
+    },
+    {
+     "w": "siempre",
+     "ini": 14.02,
+     "fin": 14.28,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 14.28,
+     "fin": 14.48,
+     "p": 0.999
+    },
+    {
+     "w": "misma",
+     "ini": 14.48,
+     "fin": 14.7,
+     "p": 0.997
+    },
+    {
+     "w": "pregunta.",
+     "ini": 14.7,
+     "fin": 15.02,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V04a",
+     "texto": "Praga, hacia 1637. Georg Baresch es alquimista, y tiene en su biblioteca un libro que no entiende.",
+     "ini": 0.0,
+     "fin": 7.96
+    },
+    {
+     "id": "V04b",
+     "texto": "Lo llama la esfinge. Lleva años ocupando sitio en su estantería, haciéndole siempre la misma pregunta.",
+     "ini": 8.8,
+     "fin": 15.02
+    }
+   ],
+   "final_db": -68.2,
+   "pico_db": -12.4
+  },
+  {
+   "id": "v06_4",
+   "texto": "Newbold murió de repente en 1926, seguro de tener razón. Dos años después, sus notas se publicaron como un libro. Fue un amigo suyo, John Manly, quien volvió a mirar aquellos signos diminutos.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.939,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 101,
+     "expr_st": 2.79,
+     "dur_s": 15.12,
+     "vocales_s": 3.9,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "Newborn murió de repente en 1926, seguro de tener razón. Dos años después, sus notas se publicaron como un libro.  Fue un amigo suyo, John Manley, quien volvió a mirar aquellos signos diminutos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.47,
+     "dur_s": 14.88,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 2.8,
+     "transcripcion": "Neubolt murió de repente en 1926, seguro de tener razón. Dos años después, sus notas  se publicaron como un libro. Fue un amigo suyo, John Manley, quien volvió a mirar aquellos  signos diminutos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 104,
+     "expr_st": 3.09,
+     "dur_s": 15.52,
+     "vocales_s": 3.8,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Newbold murió de repente en 1926, seguro de tener razón. Dos años después, sus notas se publicaron como un libro.  Fue un amigo suyo, John Manley, quien volvió a mirar aquellos signos diminutos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.95,
+     "dur_s": 14.64,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "Newbold murió de repente en 1926, seguro de tener razón. Dos años después, sus notas  se publicaron como un libro. Fue un amigo suyo, John Manley, quien volvió a mirar aquellos  signos diminutos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.04,
+     "dur_s": 14.4,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Newbold murió de repente en 1926, seguro de tener razón. Dos años después, sus notas se publicaron como un libro.  Fue un amigo suyo, John Manley, quien volvió a mirar aquellos signos diminutos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.62,
+     "dur_s": 15.04,
+     "vocales_s": 3.92,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "Neuville murió de repente en 1926. Seguro de tener razón. Dos años después, sus notas se publicaron como un libro.  Fue un amigo suyo, John Manley, quien volvió a mirar aquellos signos diminutos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Newbold",
+     "ini": 0.0,
+     "fin": 1.22,
+     "p": 0.57
+    },
+    {
+     "w": "murió",
+     "ini": 1.22,
+     "fin": 1.54,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.54,
+     "fin": 1.64,
+     "p": 0.996
+    },
+    {
+     "w": "repente",
+     "ini": 1.64,
+     "fin": 2.0,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 2.0,
+     "fin": 2.22,
+     "p": 0.966
+    },
+    {
+     "w": "1926,",
+     "ini": 2.22,
+     "fin": 3.46,
+     "p": 0.992
+    },
+    {
+     "w": "seguro",
+     "ini": 4.0,
+     "fin": 4.38,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 4.38,
+     "fin": 4.6,
+     "p": 0.998
+    },
+    {
+     "w": "tener",
+     "ini": 4.6,
+     "fin": 4.82,
+     "p": 0.997
+    },
+    {
+     "w": "razón.",
+     "ini": 4.82,
+     "fin": 5.18,
+     "p": 0.996
+    },
+    {
+     "w": "Dos",
+     "ini": 6.18,
+     "fin": 6.5,
+     "p": 0.945
+    },
+    {
+     "w": "años",
+     "ini": 6.5,
+     "fin": 6.74,
+     "p": 1.0
+    },
+    {
+     "w": "después,",
+     "ini": 6.74,
+     "fin": 7.12,
+     "p": 0.998
+    },
+    {
+     "w": "sus",
+     "ini": 7.62,
+     "fin": 7.74,
+     "p": 0.996
+    },
+    {
+     "w": "notas",
+     "ini": 7.74,
+     "fin": 8.14,
+     "p": 0.985
+    },
+    {
+     "w": "se",
+     "ini": 8.14,
+     "fin": 8.24,
+     "p": 0.998
+    },
+    {
+     "w": "publicaron",
+     "ini": 8.24,
+     "fin": 8.78,
+     "p": 0.999
+    },
+    {
+     "w": "como",
+     "ini": 8.78,
+     "fin": 9.0,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 9.0,
+     "fin": 9.16,
+     "p": 0.998
+    },
+    {
+     "w": "libro.",
+     "ini": 9.16,
+     "fin": 9.42,
+     "p": 0.998
+    },
+    {
+     "w": "Fue",
+     "ini": 10.56,
+     "fin": 10.86,
+     "p": 0.971
+    },
+    {
+     "w": "un",
+     "ini": 10.86,
+     "fin": 11.02,
+     "p": 0.998
+    },
+    {
+     "w": "amigo",
+     "ini": 11.02,
+     "fin": 11.24,
+     "p": 0.994
+    },
+    {
+     "w": "suyo,",
+     "ini": 11.24,
+     "fin": 11.7,
+     "p": 0.992
+    },
+    {
+     "w": "John",
+     "ini": 12.12,
+     "fin": 12.3,
+     "p": 0.954
+    },
+    {
+     "w": "Manley,",
+     "ini": 12.3,
+     "fin": 12.66,
+     "p": 0.894
+    },
+    {
+     "w": "quien",
+     "ini": 13.06,
+     "fin": 13.16,
+     "p": 0.966
+    },
+    {
+     "w": "volvió",
+     "ini": 13.16,
+     "fin": 13.54,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 13.54,
+     "fin": 13.58,
+     "p": 0.999
+    },
+    {
+     "w": "mirar",
+     "ini": 13.58,
+     "fin": 13.86,
+     "p": 0.998
+    },
+    {
+     "w": "aquellos",
+     "ini": 13.86,
+     "fin": 14.12,
+     "p": 0.958
+    },
+    {
+     "w": "signos",
+     "ini": 14.12,
+     "fin": 14.62,
+     "p": 0.994
+    },
+    {
+     "w": "diminutos.",
+     "ini": 14.62,
+     "fin": 15.1,
+     "p": 0.883
+    }
+   ],
+   "frases": [
+    {
+     "id": "V06f",
+     "texto": "Newbold murió de repente en 1926, seguro de tener razón. Dos años después, sus notas se publicaron como un libro.",
+     "ini": 0.0,
+     "fin": 9.42
+    },
+    {
+     "id": "V06g",
+     "texto": "Fue un amigo suyo, John Manly, quien volvió a mirar aquellos signos diminutos.",
+     "ini": 10.56,
+     "fin": 15.1
+    }
+   ],
+   "final_db": -99.2,
+   "pico_db": -11.1
+  },
+  {
+   "id": "v10_2",
+   "texto": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina. Luego por un vídeo viral. Nada de eso se ha podido comprobar.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 94,
+     "expr_st": 2.22,
+     "dur_s": 9.92,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.822,
+     "transcripcion": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina, luego por un vídeo viral. Nada de eso se ha podido comprobar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 105,
+     "expr_st": 3.13,
+     "dur_s": 9.68,
+     "vocales_s": 5.48,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina, luego por un vídeo viral. Nada de eso se ha podido comprobar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.05,
+     "dur_s": 10.32,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina, luego por un vídeo viral. Nada de eso se ha podido comprobar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.44,
+     "dur_s": 10.4,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 3.006,
+     "transcripcion": "Este mismo año se ha anunciado muchas veces que estaba resuelto, primero por una máquina, luego por un vídeo viral, nada de eso se ha podido comprobar."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.72,
+     "dur_s": 11.04,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "Este mismo año se ha anunciado muchas veces que estaba resuelto, primero por una máquina, luego por un vídeo viral.  Nada de eso se ha podido comprobar."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 11.04,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina, luego por un vídeo viral.  Nada de eso se ha podido comprobar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Este",
+     "ini": 0.0,
+     "fin": 1.0,
+     "p": 0.868
+    },
+    {
+     "w": "mismo",
+     "ini": 1.0,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "año",
+     "ini": 1.26,
+     "fin": 1.56,
+     "p": 0.995
+    },
+    {
+     "w": "se",
+     "ini": 1.56,
+     "fin": 1.78,
+     "p": 0.946
+    },
+    {
+     "w": "ha",
+     "ini": 1.78,
+     "fin": 1.88,
+     "p": 0.985
+    },
+    {
+     "w": "anunciado",
+     "ini": 1.88,
+     "fin": 2.32,
+     "p": 0.998
+    },
+    {
+     "w": "muchas",
+     "ini": 2.32,
+     "fin": 2.52,
+     "p": 0.997
+    },
+    {
+     "w": "veces",
+     "ini": 2.52,
+     "fin": 2.84,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 2.84,
+     "fin": 3.08,
+     "p": 0.996
+    },
+    {
+     "w": "estaba",
+     "ini": 3.08,
+     "fin": 3.32,
+     "p": 0.995
+    },
+    {
+     "w": "resuelto,",
+     "ini": 3.32,
+     "fin": 3.92,
+     "p": 0.992
+    },
+    {
+     "w": "primero",
+     "ini": 4.66,
+     "fin": 5.06,
+     "p": 0.972
+    },
+    {
+     "w": "por",
+     "ini": 5.06,
+     "fin": 5.32,
+     "p": 0.991
+    },
+    {
+     "w": "una",
+     "ini": 5.32,
+     "fin": 5.46,
+     "p": 0.998
+    },
+    {
+     "w": "máquina,",
+     "ini": 5.46,
+     "fin": 5.82,
+     "p": 0.994
+    },
+    {
+     "w": "luego",
+     "ini": 6.64,
+     "fin": 6.88,
+     "p": 0.995
+    },
+    {
+     "w": "por",
+     "ini": 6.88,
+     "fin": 7.2,
+     "p": 0.992
+    },
+    {
+     "w": "un",
+     "ini": 7.2,
+     "fin": 7.3,
+     "p": 0.998
+    },
+    {
+     "w": "vídeo",
+     "ini": 7.3,
+     "fin": 7.5,
+     "p": 0.644
+    },
+    {
+     "w": "viral,",
+     "ini": 7.5,
+     "fin": 7.82,
+     "p": 0.994
+    },
+    {
+     "w": "nada",
+     "ini": 8.52,
+     "fin": 8.8,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 8.8,
+     "fin": 9.0,
+     "p": 0.999
+    },
+    {
+     "w": "eso",
+     "ini": 9.0,
+     "fin": 9.22,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 9.22,
+     "fin": 9.42,
+     "p": 0.974
+    },
+    {
+     "w": "ha",
+     "ini": 9.42,
+     "fin": 9.5,
+     "p": 0.998
+    },
+    {
+     "w": "podido",
+     "ini": 9.5,
+     "fin": 9.82,
+     "p": 0.997
+    },
+    {
+     "w": "comprobar.",
+     "ini": 9.82,
+     "fin": 10.32,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V10b",
+     "texto": "Este mismo año se ha anunciado muchas veces que estaba resuelto. Primero por una máquina. Luego por un vídeo viral. Nada de eso se ha podido comprobar.",
+     "ini": 0.0,
+     "fin": 10.32
+    }
+   ],
+   "final_db": -99.2,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.9,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 41.69,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.98,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.21,
+ "media_f0_hz": 101.333
+}

@@ -1,0 +1,1037 @@
+{
+ "guion": "voyn1_07.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v02_6",
+   "texto": "En la primera página hubo también un nombre. Alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga. No parecen garabatos. El trazo corre seguido, sin las dudas de quien copia un código letra a letra.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.978,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.77,
+     "dur_s": 17.12,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "En la primera página hubo también un nombre.  Alguien lo borró.  Bajo luz ultravioleta todavía se lee.  Jacobus de Tepenetz, un hombre de la Corte de Praga.  No parecen garabatos.  El trazo corre seguido, sin las dudas de quien copia un código letra a letra."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.978,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 101,
+     "expr_st": 3.0,
+     "dur_s": 17.76,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "En la primera página hubo también un nombre.  Alguien lo borró.  Bajo luz ultravioleta todavía se lee  Jacobus de Tepenetz, un hombre de la Corte de Praga.  No parecen garabatos.  El trazo corre seguido,  sin las dudas de quien copia un código letra a letra."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.978,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 3.24,
+     "dur_s": 17.92,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.949,
+     "transcripcion": "En la primera página hubo también un nombre.  Alguien lo borró. Bajo luz ultravioleta todavía se lee.  Jacobus de Tepenetz, un hombre de la Corte de Praga.  No parecen garabatos. El trazo corre seguido,  sin las dudas de quien copia un código letra a letra."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.978,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.91,
+     "dur_s": 18.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.903,
+     "transcripcion": "En la primera página hubo también un nombre.  Alguien lo borró.  Bajo luz ultravioleta todavía se lee.  Jacobus de Tepenetz, un hombre de la Corte de Praga.  No parecen garabatos.  El trazo corre seguido, sin las dudas de quien copia un código letra a letra."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.978,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 103,
+     "expr_st": 3.26,
+     "dur_s": 18.48,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "En la primera página hubo también un nombre.  Alguien lo borró.  Bajo luz ultravioleta todavía se lee,  Jacobus de Tepenetz, un hombre de la Corte de Praga.  No parecen garabatos.  El trazo corre seguido, sin las dudas de quien copia un código letra a letra."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.956,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 105,
+     "expr_st": 3.13,
+     "dur_s": 17.84,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "En la primera página hubo también un nombre.  Alguien lo borró.  Bajo luz ultravioleta todavía se lee.  Jacobus de Tepenetz, un nombre de la Corte de Praga.  No parecen garabatos.  El trazo corre seguido, sin las dudas de quien copia un código letra a letra."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.861
+    },
+    {
+     "w": "la",
+     "ini": 0.72,
+     "fin": 0.82,
+     "p": 0.997
+    },
+    {
+     "w": "primera",
+     "ini": 0.82,
+     "fin": 1.04,
+     "p": 0.996
+    },
+    {
+     "w": "página",
+     "ini": 1.04,
+     "fin": 1.48,
+     "p": 0.989
+    },
+    {
+     "w": "hubo",
+     "ini": 1.48,
+     "fin": 1.8,
+     "p": 0.996
+    },
+    {
+     "w": "también",
+     "ini": 1.8,
+     "fin": 2.02,
+     "p": 0.991
+    },
+    {
+     "w": "un",
+     "ini": 2.02,
+     "fin": 2.22,
+     "p": 0.996
+    },
+    {
+     "w": "nombre.",
+     "ini": 2.22,
+     "fin": 2.5,
+     "p": 0.993
+    },
+    {
+     "w": "Alguien",
+     "ini": 3.28,
+     "fin": 3.6,
+     "p": 0.96
+    },
+    {
+     "w": "lo",
+     "ini": 3.6,
+     "fin": 3.74,
+     "p": 0.994
+    },
+    {
+     "w": "borró.",
+     "ini": 3.74,
+     "fin": 4.06,
+     "p": 0.99
+    },
+    {
+     "w": "Bajo",
+     "ini": 5.02,
+     "fin": 5.34,
+     "p": 0.959
+    },
+    {
+     "w": "luz",
+     "ini": 5.34,
+     "fin": 5.52,
+     "p": 0.521
+    },
+    {
+     "w": "ultravioleta",
+     "ini": 5.52,
+     "fin": 6.28,
+     "p": 0.951
+    },
+    {
+     "w": "todavía",
+     "ini": 6.28,
+     "fin": 6.66,
+     "p": 0.949
+    },
+    {
+     "w": "se",
+     "ini": 6.66,
+     "fin": 6.94,
+     "p": 0.997
+    },
+    {
+     "w": "lee,",
+     "ini": 6.94,
+     "fin": 7.06,
+     "p": 0.892
+    },
+    {
+     "w": "Jacobus",
+     "ini": 7.6,
+     "fin": 8.18,
+     "p": 0.832
+    },
+    {
+     "w": "de",
+     "ini": 8.18,
+     "fin": 8.3,
+     "p": 0.952
+    },
+    {
+     "w": "Tepenetz,",
+     "ini": 8.3,
+     "fin": 8.82,
+     "p": 0.699
+    },
+    {
+     "w": "un",
+     "ini": 9.26,
+     "fin": 9.38,
+     "p": 0.985
+    },
+    {
+     "w": "hombre",
+     "ini": 9.38,
+     "fin": 9.6,
+     "p": 0.965
+    },
+    {
+     "w": "de",
+     "ini": 9.6,
+     "fin": 9.74,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 9.74,
+     "fin": 9.86,
+     "p": 0.985
+    },
+    {
+     "w": "Corte",
+     "ini": 9.86,
+     "fin": 10.14,
+     "p": 0.801
+    },
+    {
+     "w": "de",
+     "ini": 10.14,
+     "fin": 10.26,
+     "p": 0.998
+    },
+    {
+     "w": "Praga.",
+     "ini": 10.26,
+     "fin": 10.64,
+     "p": 0.956
+    },
+    {
+     "w": "No",
+     "ini": 11.38,
+     "fin": 11.72,
+     "p": 0.858
+    },
+    {
+     "w": "parecen",
+     "ini": 11.72,
+     "fin": 12.06,
+     "p": 0.948
+    },
+    {
+     "w": "garabatos.",
+     "ini": 12.06,
+     "fin": 12.56,
+     "p": 0.946
+    },
+    {
+     "w": "El",
+     "ini": 13.2,
+     "fin": 13.4,
+     "p": 0.981
+    },
+    {
+     "w": "trazo",
+     "ini": 13.4,
+     "fin": 13.72,
+     "p": 0.962
+    },
+    {
+     "w": "corre",
+     "ini": 13.72,
+     "fin": 14.02,
+     "p": 0.993
+    },
+    {
+     "w": "seguido,",
+     "ini": 14.02,
+     "fin": 14.5,
+     "p": 0.998
+    },
+    {
+     "w": "sin",
+     "ini": 14.9,
+     "fin": 15.06,
+     "p": 0.994
+    },
+    {
+     "w": "las",
+     "ini": 15.06,
+     "fin": 15.26,
+     "p": 0.995
+    },
+    {
+     "w": "dudas",
+     "ini": 15.26,
+     "fin": 15.6,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 15.6,
+     "fin": 15.7,
+     "p": 0.996
+    },
+    {
+     "w": "quien",
+     "ini": 15.7,
+     "fin": 15.84,
+     "p": 0.868
+    },
+    {
+     "w": "copia",
+     "ini": 15.84,
+     "fin": 16.26,
+     "p": 0.992
+    },
+    {
+     "w": "un",
+     "ini": 16.26,
+     "fin": 16.36,
+     "p": 0.995
+    },
+    {
+     "w": "código",
+     "ini": 16.36,
+     "fin": 16.64,
+     "p": 0.987
+    },
+    {
+     "w": "letra",
+     "ini": 16.64,
+     "fin": 17.12,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 17.12,
+     "fin": 17.2,
+     "p": 0.876
+    },
+    {
+     "w": "letra.",
+     "ini": 17.2,
+     "fin": 17.54,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02j",
+     "texto": "En la primera página hubo también un nombre. Alguien lo borró. Bajo luz ultravioleta todavía se lee: Jacobus de Tepenec, un hombre de la corte de Praga.",
+     "ini": 0.0,
+     "fin": 10.64
+    },
+    {
+     "id": "V02k",
+     "texto": "No parecen garabatos. El trazo corre seguido, sin las dudas de quien copia un código letra a letra.",
+     "ini": 11.38,
+     "fin": 17.54
+    }
+   ],
+   "final_db": -47.0,
+   "pico_db": -11.7
+  },
+  {
+   "id": "v05_6",
+   "texto": "Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci. Lo había intentado él también. Pero de eso, en su carta, no dice nada.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.57,
+     "dur_s": 12.72,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "Es alguien intentando descifrarlo, una letra cada vez, y la escritura que más se le parece es la de Marcy.  Lo había intentado él también, pero de eso, en su carta, no dice nada."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 111,
+     "expr_st": 3.8,
+     "dur_s": 12.8,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 3.058,
+     "transcripcion": "Es alguien intentando descifrarlo, una letra cada vez, y la escritura que más se le parece  es la de Marci. Lo había intentado él también. Pero de eso, en su carta, no dice nada."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.79,
+     "dur_s": 12.08,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Es alguien intentando descifrarlo, una letra cada vez, y la escritura que más se le parece  es la de Marci.  Lo había intentado él también, pero de eso en su carta no dice nada."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 3.11,
+     "dur_s": 12.48,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.956,
+     "transcripcion": "Es alguien intentando descifrarlo, una letra cada vez, y la escritura que más se le parece  es la de Marci, lo había intentado él también, pero de eso, en su carta, no dice nada."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.07,
+     "dur_s": 12.88,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Es alguien intentando descifrarlo, una letra cada vez, y la escritura que más se le parece es la de Marcy, lo había intentado él también, pero de eso, en su carta no dice nada."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.03,
+     "dur_s": 12.48,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "Es alguien intentando descifrarlo, una letra cada vez, y la escritura que más se le parece es la de Marci.  Lo había intentado él también, pero de eso, en su carta, no dice nada."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.677
+    },
+    {
+     "w": "alguien",
+     "ini": 0.8,
+     "fin": 1.04,
+     "p": 0.992
+    },
+    {
+     "w": "intentando",
+     "ini": 1.04,
+     "fin": 1.62,
+     "p": 0.997
+    },
+    {
+     "w": "descifrarlo,",
+     "ini": 1.62,
+     "fin": 2.3,
+     "p": 0.962
+    },
+    {
+     "w": "una",
+     "ini": 2.66,
+     "fin": 2.86,
+     "p": 0.992
+    },
+    {
+     "w": "letra",
+     "ini": 2.86,
+     "fin": 3.2,
+     "p": 0.993
+    },
+    {
+     "w": "cada",
+     "ini": 3.2,
+     "fin": 3.38,
+     "p": 0.985
+    },
+    {
+     "w": "vez,",
+     "ini": 3.38,
+     "fin": 3.68,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 4.32,
+     "fin": 4.56,
+     "p": 0.982
+    },
+    {
+     "w": "la",
+     "ini": 4.56,
+     "fin": 4.66,
+     "p": 0.997
+    },
+    {
+     "w": "escritura",
+     "ini": 4.66,
+     "fin": 5.08,
+     "p": 0.968
+    },
+    {
+     "w": "que",
+     "ini": 5.08,
+     "fin": 5.22,
+     "p": 0.992
+    },
+    {
+     "w": "más",
+     "ini": 5.22,
+     "fin": 5.46,
+     "p": 0.981
+    },
+    {
+     "w": "se",
+     "ini": 5.46,
+     "fin": 5.58,
+     "p": 0.985
+    },
+    {
+     "w": "le",
+     "ini": 5.58,
+     "fin": 5.64,
+     "p": 0.977
+    },
+    {
+     "w": "parece",
+     "ini": 5.64,
+     "fin": 5.94,
+     "p": 0.999
+    },
+    {
+     "w": "es",
+     "ini": 5.94,
+     "fin": 6.18,
+     "p": 0.993
+    },
+    {
+     "w": "la",
+     "ini": 6.18,
+     "fin": 6.3,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 6.3,
+     "fin": 6.42,
+     "p": 0.997
+    },
+    {
+     "w": "Marci.",
+     "ini": 6.42,
+     "fin": 6.78,
+     "p": 0.657
+    },
+    {
+     "w": "Lo",
+     "ini": 7.54,
+     "fin": 7.78,
+     "p": 0.952
+    },
+    {
+     "w": "había",
+     "ini": 7.78,
+     "fin": 7.98,
+     "p": 0.997
+    },
+    {
+     "w": "intentado",
+     "ini": 7.98,
+     "fin": 8.58,
+     "p": 0.997
+    },
+    {
+     "w": "él",
+     "ini": 8.58,
+     "fin": 8.72,
+     "p": 0.916
+    },
+    {
+     "w": "también.",
+     "ini": 8.72,
+     "fin": 9.02,
+     "p": 0.988
+    },
+    {
+     "w": "Pero",
+     "ini": 9.78,
+     "fin": 10.06,
+     "p": 0.973
+    },
+    {
+     "w": "de",
+     "ini": 10.06,
+     "fin": 10.22,
+     "p": 0.952
+    },
+    {
+     "w": "eso,",
+     "ini": 10.22,
+     "fin": 10.48,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 10.9,
+     "fin": 10.94,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 10.94,
+     "fin": 11.06,
+     "p": 0.999
+    },
+    {
+     "w": "carta,",
+     "ini": 11.06,
+     "fin": 11.36,
+     "p": 0.996
+    },
+    {
+     "w": "no",
+     "ini": 11.82,
+     "fin": 11.94,
+     "p": 0.993
+    },
+    {
+     "w": "dice",
+     "ini": 11.94,
+     "fin": 12.14,
+     "p": 0.997
+    },
+    {
+     "w": "nada.",
+     "ini": 12.14,
+     "fin": 12.4,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05l",
+     "texto": "Es alguien intentando descifrarlo, una letra cada vez. Y la escritura que más se le parece es la de Marci.",
+     "ini": 0.0,
+     "fin": 6.78
+    },
+    {
+     "id": "V05m",
+     "texto": "Lo había intentado él también. Pero de eso, en su carta, no dice nada.",
+     "ini": 7.54,
+     "fin": 12.4
+    }
+   ],
+   "final_db": -80.3,
+   "pico_db": -11.4
+  },
+  {
+   "id": "v09_2",
+   "texto": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró. La segunda: es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.946,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 95,
+     "expr_st": 2.74,
+     "dur_s": 14.8,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "Si es así, alguien quiso esconder algo, y lo escondió también que lo borró, la segunda,  es una lengua, inventada o nunca escrita antes, cada palabra tuvo sentido para alguien  y esas personas ya no existen."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 100,
+     "expr_st": 2.58,
+     "dur_s": 15.36,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró.  La segunda, es una lengua inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.946,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 102,
+     "expr_st": 2.96,
+     "dur_s": 13.84,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Si es así, alguien quiso esconder algo. Y lo escondió también que lo borró.  La segunda, es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 102,
+     "expr_st": 3.0,
+     "dur_s": 15.44,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "Si es así, alguien quiso esconder algo. Y lo escondió también que lo borró.  La segunda, es una lengua inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 97,
+     "expr_st": 2.38,
+     "dur_s": 13.76,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.793,
+     "transcripcion": "Si es así, alguien quiso esconder algo, y lo escondió también que lo borró.  La segunda, es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 102,
+     "expr_st": 2.66,
+     "dur_s": 14.8,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "Si es así, alguien quiso esconder algo, y lo escondió también que lo borró.  La segunda, es una lengua inventada o nunca escrita antes.  Cada palabra tuvo sentido para alguien, y esas personas ya no existen."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.827
+    },
+    {
+     "w": "es",
+     "ini": 0.8,
+     "fin": 0.96,
+     "p": 0.998
+    },
+    {
+     "w": "así,",
+     "ini": 0.96,
+     "fin": 1.22,
+     "p": 0.995
+    },
+    {
+     "w": "alguien",
+     "ini": 1.78,
+     "fin": 2.0,
+     "p": 0.995
+    },
+    {
+     "w": "quiso",
+     "ini": 2.0,
+     "fin": 2.32,
+     "p": 0.995
+    },
+    {
+     "w": "esconder",
+     "ini": 2.32,
+     "fin": 2.68,
+     "p": 0.991
+    },
+    {
+     "w": "algo.",
+     "ini": 2.68,
+     "fin": 2.94,
+     "p": 0.999
+    },
+    {
+     "w": "Y",
+     "ini": 3.9,
+     "fin": 4.06,
+     "p": 0.961
+    },
+    {
+     "w": "lo",
+     "ini": 4.06,
+     "fin": 4.16,
+     "p": 0.988
+    },
+    {
+     "w": "escondió",
+     "ini": 4.16,
+     "fin": 4.52,
+     "p": 0.99
+    },
+    {
+     "w": "también",
+     "ini": 4.52,
+     "fin": 4.74,
+     "p": 0.851
+    },
+    {
+     "w": "que",
+     "ini": 4.74,
+     "fin": 5.0,
+     "p": 0.943
+    },
+    {
+     "w": "lo",
+     "ini": 5.0,
+     "fin": 5.12,
+     "p": 0.993
+    },
+    {
+     "w": "borró.",
+     "ini": 5.12,
+     "fin": 5.42,
+     "p": 0.979
+    },
+    {
+     "w": "La",
+     "ini": 6.18,
+     "fin": 6.38,
+     "p": 0.978
+    },
+    {
+     "w": "segunda,",
+     "ini": 6.38,
+     "fin": 6.7,
+     "p": 0.992
+    },
+    {
+     "w": "es",
+     "ini": 7.42,
+     "fin": 7.62,
+     "p": 0.94
+    },
+    {
+     "w": "una",
+     "ini": 7.62,
+     "fin": 7.78,
+     "p": 0.998
+    },
+    {
+     "w": "lengua",
+     "ini": 7.78,
+     "fin": 8.22,
+     "p": 0.998
+    },
+    {
+     "w": "inventada",
+     "ini": 8.22,
+     "fin": 9.16,
+     "p": 0.83
+    },
+    {
+     "w": "o",
+     "ini": 9.16,
+     "fin": 9.5,
+     "p": 0.929
+    },
+    {
+     "w": "nunca",
+     "ini": 9.5,
+     "fin": 9.72,
+     "p": 0.997
+    },
+    {
+     "w": "escrita",
+     "ini": 9.72,
+     "fin": 10.14,
+     "p": 0.995
+    },
+    {
+     "w": "antes.",
+     "ini": 10.14,
+     "fin": 10.42,
+     "p": 0.998
+    },
+    {
+     "w": "Cada",
+     "ini": 11.24,
+     "fin": 11.4,
+     "p": 0.987
+    },
+    {
+     "w": "palabra",
+     "ini": 11.4,
+     "fin": 11.74,
+     "p": 0.998
+    },
+    {
+     "w": "tuvo",
+     "ini": 11.74,
+     "fin": 12.04,
+     "p": 0.996
+    },
+    {
+     "w": "sentido",
+     "ini": 12.04,
+     "fin": 12.38,
+     "p": 0.998
+    },
+    {
+     "w": "para",
+     "ini": 12.38,
+     "fin": 12.74,
+     "p": 0.998
+    },
+    {
+     "w": "alguien,",
+     "ini": 12.74,
+     "fin": 13.02,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 13.64,
+     "fin": 13.74,
+     "p": 0.991
+    },
+    {
+     "w": "esas",
+     "ini": 13.74,
+     "fin": 13.9,
+     "p": 0.99
+    },
+    {
+     "w": "personas",
+     "ini": 13.9,
+     "fin": 14.4,
+     "p": 0.998
+    },
+    {
+     "w": "ya",
+     "ini": 14.4,
+     "fin": 14.6,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 14.6,
+     "fin": 14.7,
+     "p": 0.999
+    },
+    {
+     "w": "existen.",
+     "ini": 14.7,
+     "fin": 15.18,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "V09c",
+     "texto": "Si es así, alguien quiso esconder algo. Y lo escondió tan bien que lo borró.",
+     "ini": 0.0,
+     "fin": 5.42
+    },
+    {
+     "id": "V09d",
+     "texto": "La segunda: es una lengua, inventada o nunca escrita antes. Cada palabra tuvo sentido para alguien, y esas personas ya no existen.",
+     "ini": 6.18,
+     "fin": 15.18
+    }
+   ],
+   "final_db": -71.5,
+   "pico_db": -12.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 47.1,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.975,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.987,
+ "media_expr_st": 3.353,
+ "media_f0_hz": 105.333
+}

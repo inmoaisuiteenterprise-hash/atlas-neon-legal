@@ -1,0 +1,941 @@
+{
+ "guion": "voyn1_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v03_1",
+   "texto": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la que falta. Pero solo casi. En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas con los que se ha comparado.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 3.24,
+     "dur_s": 13.76,
+     "vocales_s": 5.52,
+     "atasco": false,
+     "total": 2.975,
+     "transcripcion": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la  que falta.  Pero solo casi.  En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas  con los que se ha comparado."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.9,
+     "dur_s": 13.52,
+     "vocales_s": 5.62,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la  que falta. Pero solo casi. En este libro, la letra siguiente es mucho más fácil de adivinar  que en los idiomas con los que se ha comparado."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 96,
+     "expr_st": 2.72,
+     "dur_s": 12.48,
+     "vocales_s": 6.09,
+     "atasco": false,
+     "total": 2.896,
+     "transcripcion": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la  que falta, pero solo casi.  En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas  con los que se ha comparado."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.953,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 92,
+     "expr_st": 2.89,
+     "dur_s": 13.12,
+     "vocales_s": 5.79,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la que falta.  Pero solo casi. En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas con los que sea comparado."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 97,
+     "expr_st": 3.19,
+     "dur_s": 13.2,
+     "vocales_s": 5.76,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la  que falta, pero solo casi.  En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas  con los que se ha comparado."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 3.21,
+     "dur_s": 13.84,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la  que falta. Pero solo casi. En este libro, la letra siguiente es mucho más fácil de adivinar  que en los idiomas con los que se ha comparado."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 0.0,
+     "fin": 0.64,
+     "p": 0.924
+    },
+    {
+     "w": "coges",
+     "ini": 0.64,
+     "fin": 0.98,
+     "p": 0.889
+    },
+    {
+     "w": "un",
+     "ini": 0.98,
+     "fin": 1.1,
+     "p": 0.998
+    },
+    {
+     "w": "texto",
+     "ini": 1.1,
+     "fin": 1.4,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 1.4,
+     "fin": 1.56,
+     "p": 0.998
+    },
+    {
+     "w": "cualquier",
+     "ini": 1.56,
+     "fin": 1.78,
+     "p": 0.999
+    },
+    {
+     "w": "idioma",
+     "ini": 1.78,
+     "fin": 2.26,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 2.26,
+     "fin": 2.38,
+     "p": 0.989
+    },
+    {
+     "w": "borras",
+     "ini": 2.38,
+     "fin": 2.68,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 2.68,
+     "fin": 2.86,
+     "p": 0.998
+    },
+    {
+     "w": "letra,",
+     "ini": 2.86,
+     "fin": 3.28,
+     "p": 0.996
+    },
+    {
+     "w": "casi",
+     "ini": 3.7,
+     "fin": 3.86,
+     "p": 0.992
+    },
+    {
+     "w": "siempre",
+     "ini": 3.86,
+     "fin": 4.2,
+     "p": 0.999
+    },
+    {
+     "w": "puedes",
+     "ini": 4.2,
+     "fin": 4.56,
+     "p": 0.999
+    },
+    {
+     "w": "adivinar",
+     "ini": 4.56,
+     "fin": 5.04,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 5.04,
+     "fin": 5.2,
+     "p": 0.644
+    },
+    {
+     "w": "que",
+     "ini": 5.2,
+     "fin": 5.34,
+     "p": 0.996
+    },
+    {
+     "w": "falta.",
+     "ini": 5.34,
+     "fin": 5.56,
+     "p": 0.996
+    },
+    {
+     "w": "Pero",
+     "ini": 6.34,
+     "fin": 6.56,
+     "p": 0.971
+    },
+    {
+     "w": "solo",
+     "ini": 6.56,
+     "fin": 6.82,
+     "p": 0.624
+    },
+    {
+     "w": "casi.",
+     "ini": 6.82,
+     "fin": 7.16,
+     "p": 0.931
+    },
+    {
+     "w": "En",
+     "ini": 7.78,
+     "fin": 7.94,
+     "p": 0.995
+    },
+    {
+     "w": "este",
+     "ini": 7.94,
+     "fin": 8.16,
+     "p": 0.994
+    },
+    {
+     "w": "libro,",
+     "ini": 8.16,
+     "fin": 8.46,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 8.98,
+     "fin": 9.12,
+     "p": 0.994
+    },
+    {
+     "w": "letra",
+     "ini": 9.12,
+     "fin": 9.38,
+     "p": 0.997
+    },
+    {
+     "w": "siguiente",
+     "ini": 9.38,
+     "fin": 9.6,
+     "p": 0.996
+    },
+    {
+     "w": "es",
+     "ini": 9.6,
+     "fin": 9.94,
+     "p": 0.987
+    },
+    {
+     "w": "mucho",
+     "ini": 9.94,
+     "fin": 10.18,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 10.18,
+     "fin": 10.38,
+     "p": 0.99
+    },
+    {
+     "w": "fácil",
+     "ini": 10.38,
+     "fin": 10.68,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 10.68,
+     "fin": 10.82,
+     "p": 0.998
+    },
+    {
+     "w": "adivinar",
+     "ini": 10.82,
+     "fin": 11.22,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 11.22,
+     "fin": 11.4,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 11.4,
+     "fin": 11.48,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 11.48,
+     "fin": 11.58,
+     "p": 0.998
+    },
+    {
+     "w": "idiomas",
+     "ini": 11.58,
+     "fin": 12.02,
+     "p": 0.999
+    },
+    {
+     "w": "con",
+     "ini": 12.02,
+     "fin": 12.22,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 12.22,
+     "fin": 12.36,
+     "p": 0.993
+    },
+    {
+     "w": "que",
+     "ini": 12.36,
+     "fin": 12.48,
+     "p": 0.999
+    },
+    {
+     "w": "se",
+     "ini": 12.48,
+     "fin": 12.6,
+     "p": 0.782
+    },
+    {
+     "w": "ha",
+     "ini": 12.6,
+     "fin": 12.68,
+     "p": 0.995
+    },
+    {
+     "w": "comparado.",
+     "ini": 12.68,
+     "fin": 13.2,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V03a",
+     "texto": "Si coges un texto en cualquier idioma y borras una letra, casi siempre puedes adivinar la que falta. Pero solo casi.",
+     "ini": 0.0,
+     "fin": 7.16
+    },
+    {
+     "id": "V03b",
+     "texto": "En este libro, la letra siguiente es mucho más fácil de adivinar que en los idiomas con los que se ha comparado.",
+     "ini": 7.78,
+     "fin": 13.2
+    }
+   ],
+   "final_db": -83.4,
+   "pico_db": -13.0
+  },
+  {
+   "id": "v05_7",
+   "texto": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.02,
+     "dur_s": 5.36,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.58,
+     "dur_s": 5.28,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "y el libro desaparece.  Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.3,
+     "dur_s": 6.08,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 1.84,
+     "dur_s": 5.44,
+     "vocales_s": 5.33,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 105,
+     "expr_st": 2.44,
+     "dur_s": 6.08,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.12,
+     "dur_s": 5.12,
+     "vocales_s": 5.66,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "y",
+     "ini": 0.0,
+     "fin": 0.34,
+     "p": 0.657
+    },
+    {
+     "w": "el",
+     "ini": 0.34,
+     "fin": 0.46,
+     "p": 0.987
+    },
+    {
+     "w": "libro",
+     "ini": 0.46,
+     "fin": 0.68,
+     "p": 0.946
+    },
+    {
+     "w": "desaparece.",
+     "ini": 0.68,
+     "fin": 1.44,
+     "p": 0.99
+    },
+    {
+     "w": "Durante",
+     "ini": 2.08,
+     "fin": 2.6,
+     "p": 0.995
+    },
+    {
+     "w": "más",
+     "ini": 2.6,
+     "fin": 2.86,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 2.86,
+     "fin": 3.02,
+     "p": 0.999
+    },
+    {
+     "w": "dos",
+     "ini": 3.02,
+     "fin": 3.18,
+     "p": 0.973
+    },
+    {
+     "w": "siglos",
+     "ini": 3.18,
+     "fin": 3.5,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 3.5,
+     "fin": 3.66,
+     "p": 0.955
+    },
+    {
+     "w": "conocemos",
+     "ini": 3.66,
+     "fin": 4.16,
+     "p": 0.997
+    },
+    {
+     "w": "ni",
+     "ini": 4.16,
+     "fin": 4.38,
+     "p": 0.988
+    },
+    {
+     "w": "una",
+     "ini": 4.38,
+     "fin": 4.54,
+     "p": 0.998
+    },
+    {
+     "w": "mención",
+     "ini": 4.54,
+     "fin": 4.88,
+     "p": 0.987
+    },
+    {
+     "w": "clara.",
+     "ini": 4.88,
+     "fin": 5.2,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05n",
+     "texto": "Y el libro desaparece. Durante más de dos siglos no conocemos ni una mención clara.",
+     "ini": 0.0,
+     "fin": 5.2
+    }
+   ],
+   "final_db": -29.6,
+   "pico_db": -13.0
+  },
+  {
+   "id": "v09_3",
+   "texto": "La tercera es la que más cuesta mirar. Que no diga nada. Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 102,
+     "expr_st": 3.2,
+     "dur_s": 16.56,
+     "vocales_s": 4.47,
+     "atasco": false,
+     "total": 2.971,
+     "transcripcion": "La tercera es la que más cuesta mirar, que no diga nada, que cinco personas se sentaran, nadie sabe durante cuánto tiempo a llenar pieles muy caras con palabras vacías, todas con las mismas reglas, sin que ninguna lo contara, que sepamos."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.76,
+     "dur_s": 15.92,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "La tercera es la que más cuesta mirar. Que no diga nada. Que cinco personas se  sentaran. Nadie sabe durante cuánto tiempo a llenar pieles muy caras con palabras  vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 17.68,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "La tercera es la que más cuesta mirar, que no diga nada, que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías, todas con las mismas reglas, sin que ninguna lo contara, que sepamos."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.95,
+     "dur_s": 16.96,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.933,
+     "transcripcion": "La tercera es la que más cuesta mirar. Que no diga nada. Que cinco personas se sentaran, nadie sabe durante cuánto tiempo a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas, sin que ninguna lo contara, que sepamos."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 102,
+     "expr_st": 2.5,
+     "dur_s": 15.68,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.865,
+     "transcripcion": "La tercera es la que más cuesta mirar. Que no diga nada, que cinco personas se  sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con  palabras vacías, todas con las mismas reglas, sin que ninguna lo contara, que  sepamos."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 3.03,
+     "dur_s": 16.32,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "La tercera es la que más cuesta mirar, que no diga nada, que cinco personas se sentaran, nadie sabe durante cuánto tiempo a llenar pieles muy caras con palabras vacías, todas con las mismas reglas, sin que ninguna lo contara, que sepamos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.823
+    },
+    {
+     "w": "tercera",
+     "ini": 0.78,
+     "fin": 1.24,
+     "p": 0.975
+    },
+    {
+     "w": "es",
+     "ini": 1.24,
+     "fin": 1.4,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 1.4,
+     "fin": 1.52,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 1.52,
+     "fin": 1.66,
+     "p": 0.996
+    },
+    {
+     "w": "más",
+     "ini": 1.66,
+     "fin": 1.86,
+     "p": 0.992
+    },
+    {
+     "w": "cuesta",
+     "ini": 1.86,
+     "fin": 2.2,
+     "p": 0.994
+    },
+    {
+     "w": "mirar,",
+     "ini": 2.2,
+     "fin": 2.64,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 3.22,
+     "fin": 3.34,
+     "p": 0.967
+    },
+    {
+     "w": "no",
+     "ini": 3.34,
+     "fin": 3.48,
+     "p": 0.996
+    },
+    {
+     "w": "diga",
+     "ini": 3.48,
+     "fin": 3.74,
+     "p": 0.998
+    },
+    {
+     "w": "nada,",
+     "ini": 3.74,
+     "fin": 3.96,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 4.78,
+     "fin": 4.92,
+     "p": 0.988
+    },
+    {
+     "w": "cinco",
+     "ini": 4.92,
+     "fin": 5.18,
+     "p": 0.91
+    },
+    {
+     "w": "personas",
+     "ini": 5.18,
+     "fin": 5.7,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 5.7,
+     "fin": 5.84,
+     "p": 0.946
+    },
+    {
+     "w": "sentaran,",
+     "ini": 5.84,
+     "fin": 6.3,
+     "p": 0.949
+    },
+    {
+     "w": "nadie",
+     "ini": 6.68,
+     "fin": 6.96,
+     "p": 0.993
+    },
+    {
+     "w": "sabe",
+     "ini": 6.96,
+     "fin": 7.22,
+     "p": 0.999
+    },
+    {
+     "w": "durante",
+     "ini": 7.22,
+     "fin": 7.56,
+     "p": 0.998
+    },
+    {
+     "w": "cuánto",
+     "ini": 7.56,
+     "fin": 8.06,
+     "p": 0.969
+    },
+    {
+     "w": "tiempo",
+     "ini": 8.06,
+     "fin": 8.36,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 8.36,
+     "fin": 8.88,
+     "p": 0.394
+    },
+    {
+     "w": "llenar",
+     "ini": 8.88,
+     "fin": 9.2,
+     "p": 0.995
+    },
+    {
+     "w": "pieles",
+     "ini": 9.2,
+     "fin": 9.56,
+     "p": 0.981
+    },
+    {
+     "w": "muy",
+     "ini": 9.56,
+     "fin": 9.76,
+     "p": 0.998
+    },
+    {
+     "w": "caras",
+     "ini": 9.76,
+     "fin": 10.16,
+     "p": 0.993
+    },
+    {
+     "w": "con",
+     "ini": 10.16,
+     "fin": 10.28,
+     "p": 0.989
+    },
+    {
+     "w": "palabras",
+     "ini": 10.28,
+     "fin": 10.58,
+     "p": 0.999
+    },
+    {
+     "w": "vacías,",
+     "ini": 10.58,
+     "fin": 11.16,
+     "p": 0.986
+    },
+    {
+     "w": "todas",
+     "ini": 11.88,
+     "fin": 12.18,
+     "p": 0.984
+    },
+    {
+     "w": "con",
+     "ini": 12.18,
+     "fin": 12.42,
+     "p": 0.999
+    },
+    {
+     "w": "las",
+     "ini": 12.42,
+     "fin": 12.54,
+     "p": 0.998
+    },
+    {
+     "w": "mismas",
+     "ini": 12.54,
+     "fin": 12.88,
+     "p": 0.999
+    },
+    {
+     "w": "reglas,",
+     "ini": 12.88,
+     "fin": 13.24,
+     "p": 0.996
+    },
+    {
+     "w": "sin",
+     "ini": 13.76,
+     "fin": 14.04,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 14.04,
+     "fin": 14.18,
+     "p": 0.998
+    },
+    {
+     "w": "ninguna",
+     "ini": 14.18,
+     "fin": 14.5,
+     "p": 0.932
+    },
+    {
+     "w": "lo",
+     "ini": 14.5,
+     "fin": 14.68,
+     "p": 0.991
+    },
+    {
+     "w": "contara,",
+     "ini": 14.68,
+     "fin": 15.1,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 15.58,
+     "fin": 15.64,
+     "p": 0.966
+    },
+    {
+     "w": "sepamos.",
+     "ini": 15.64,
+     "fin": 16.08,
+     "p": 0.986
+    }
+   ],
+   "frases": [
+    {
+     "id": "V09e",
+     "texto": "La tercera es la que más cuesta mirar. Que no diga nada.",
+     "ini": 0.0,
+     "fin": 3.96
+    },
+    {
+     "id": "V09f",
+     "texto": "Que cinco personas se sentaran, nadie sabe durante cuánto tiempo, a llenar pieles muy caras con palabras vacías. Todas con las mismas reglas. Sin que ninguna lo contara, que sepamos.",
+     "ini": 4.78,
+     "fin": 16.08
+    }
+   ],
+   "final_db": -99.2,
+   "pico_db": -12.1
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.5,
+  "duracion_s": 36.2,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.007,
+ "media_f0_hz": 98.0
+}

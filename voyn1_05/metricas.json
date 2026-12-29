@@ -1,0 +1,851 @@
+{
+ "guion": "voyn1_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v02_4",
+   "texto": "La hoja que venía detrás ya no está. Alguien numeró las páginas cuando el libro estaba más completo, y hoy faltan catorce hojas. Y rodeando todos los dibujos, unas treinta y cinco mil palabras.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.853,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.77,
+     "dur_s": 13.68,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.758,
+     "transcripcion": "La hoja que venía detrás ya no está.  Alguien numeró las páginas cuando el libro estaba más completo  y hoy faltan 14 hojas  y rodeando todos los dibujos, unas 35.000 palabras."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.853,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.97,
+     "dur_s": 12.8,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.79,
+     "transcripcion": "La hoja que venía detrás ya no está.  Alguien numeró las páginas cuando el libro estaba más completo,  y hoy faltan 14 hojas,  y rodeando todos los dibujos unas 35.000 palabras."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.853,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.66,
+     "dur_s": 13.76,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.742,
+     "transcripcion": "La hoja que venía detrás ya no está.  Alguien numeró las páginas cuando el libro estaba más completo  y hoy faltan 14 hojas  y rodeando todos los dibujos, unas 35.000 palabras."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.853,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 3.06,
+     "dur_s": 12.24,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.803,
+     "transcripcion": "La hoja que venía detrás ya no está.  Alguien numeró las páginas cuando el libro estaba más completo  y hoy faltan 14 hojas  y rodeando todos los dibujos, unas 35.000 palabras."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.853,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 99,
+     "expr_st": 2.68,
+     "dur_s": 13.44,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "La hoja que venía detrás ya no está.  Alguien numeró las páginas cuando el libro estaba más completo  y hoy faltan 14 hojas  y rodeando todos los dibujos, unas 35.000 palabras."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.853,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 3.54,
+     "dur_s": 13.2,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "La hoja que venía detrás ya no está.  Alguien numeró las páginas cuando el libro estaba más completo.  Y hoy faltan 14 hojas.  Y rodeando todos los dibujos, unas 35.000 palabras."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.865
+    },
+    {
+     "w": "hoja",
+     "ini": 0.74,
+     "fin": 0.98,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 0.98,
+     "fin": 1.14,
+     "p": 0.996
+    },
+    {
+     "w": "venía",
+     "ini": 1.14,
+     "fin": 1.44,
+     "p": 0.994
+    },
+    {
+     "w": "detrás",
+     "ini": 1.44,
+     "fin": 1.92,
+     "p": 0.989
+    },
+    {
+     "w": "ya",
+     "ini": 1.92,
+     "fin": 2.1,
+     "p": 0.986
+    },
+    {
+     "w": "no",
+     "ini": 2.1,
+     "fin": 2.26,
+     "p": 0.998
+    },
+    {
+     "w": "está.",
+     "ini": 2.26,
+     "fin": 2.5,
+     "p": 0.991
+    },
+    {
+     "w": "Alguien",
+     "ini": 3.16,
+     "fin": 3.62,
+     "p": 0.976
+    },
+    {
+     "w": "numeró",
+     "ini": 3.62,
+     "fin": 4.0,
+     "p": 0.958
+    },
+    {
+     "w": "las",
+     "ini": 4.0,
+     "fin": 4.14,
+     "p": 0.995
+    },
+    {
+     "w": "páginas",
+     "ini": 4.14,
+     "fin": 4.64,
+     "p": 0.997
+    },
+    {
+     "w": "cuando",
+     "ini": 4.64,
+     "fin": 4.8,
+     "p": 0.987
+    },
+    {
+     "w": "el",
+     "ini": 4.8,
+     "fin": 5.0,
+     "p": 0.999
+    },
+    {
+     "w": "libro",
+     "ini": 5.0,
+     "fin": 5.14,
+     "p": 0.998
+    },
+    {
+     "w": "estaba",
+     "ini": 5.14,
+     "fin": 5.42,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 5.42,
+     "fin": 5.72,
+     "p": 0.995
+    },
+    {
+     "w": "completo.",
+     "ini": 5.72,
+     "fin": 6.16,
+     "p": 0.999
+    },
+    {
+     "w": "Y",
+     "ini": 6.8,
+     "fin": 7.06,
+     "p": 0.966
+    },
+    {
+     "w": "hoy",
+     "ini": 7.06,
+     "fin": 7.22,
+     "p": 0.997
+    },
+    {
+     "w": "faltan",
+     "ini": 7.22,
+     "fin": 7.64,
+     "p": 0.987
+    },
+    {
+     "w": "14",
+     "ini": 7.64,
+     "fin": 7.98,
+     "p": 0.765
+    },
+    {
+     "w": "hojas.",
+     "ini": 7.98,
+     "fin": 8.58,
+     "p": 0.995
+    },
+    {
+     "w": "Y",
+     "ini": 9.02,
+     "fin": 9.28,
+     "p": 0.935
+    },
+    {
+     "w": "rodeando",
+     "ini": 9.28,
+     "fin": 9.68,
+     "p": 0.989
+    },
+    {
+     "w": "todos",
+     "ini": 9.68,
+     "fin": 9.98,
+     "p": 0.996
+    },
+    {
+     "w": "los",
+     "ini": 9.98,
+     "fin": 10.24,
+     "p": 0.999
+    },
+    {
+     "w": "dibujos,",
+     "ini": 10.24,
+     "fin": 10.88,
+     "p": 0.999
+    },
+    {
+     "w": "unas",
+     "ini": 11.16,
+     "fin": 11.34,
+     "p": 0.973
+    },
+    {
+     "w": "35",
+     "ini": 11.34,
+     "fin": 11.74,
+     "p": 0.988
+    },
+    {
+     "w": ".000",
+     "ini": 11.74,
+     "fin": 12.28,
+     "p": 0.702
+    },
+    {
+     "w": "palabras.",
+     "ini": 12.28,
+     "fin": 12.54,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02g",
+     "texto": "La hoja que venía detrás ya no está. Alguien numeró las páginas cuando el libro estaba más completo, y hoy faltan catorce hojas.",
+     "ini": 0.0,
+     "fin": 8.58
+    },
+    {
+     "id": "V02h",
+     "texto": "Y rodeando todos los dibujos, unas treinta y cinco mil palabras.",
+     "ini": 9.02,
+     "fin": 12.54
+    }
+   ],
+   "final_db": -69.1,
+   "pico_db": -12.5
+  },
+  {
+   "id": "v05_4",
+   "texto": "Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas. Marci había enviado su esfinge a un hombre que no sabía leer ninguna.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 2.66,
+     "dur_s": 13.84,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "Kirchner tampoco lo confesó nunca en público. Y hoy sabemos algo más. Sus famosas traducciones  de los jeroglíficos también estaban equivocadas. Marci había enviado su esfinge a un hombre  que no sabía leer ninguna."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.941,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 13.84,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "Kirchner tampoco lo confesó nunca en público, y hoy sabemos algo más, sus famosas traducciones  de los jeroglíficos también estaban equivocadas. Marcia había enviado su esfinge a un hombre  que no sabía leer ninguna."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.75,
+     "dur_s": 13.68,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "Kirbjer tampoco lo confesó nunca en público. Y hoy sabemos algo más. Sus  famosas traducciones de los jeroglíficos también estaban equivocadas.  Marci había enviado su esfinge a un hombre que no sabía leer ninguna."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.92,
+     "dur_s": 14.16,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.9,
+     "transcripcion": "Kirchner tampoco lo confesó nunca en público, y hoy sabemos algo más, sus famosas traducciones  de los jeroglíficos también estaban equivocadas.  Marci había enviado su esfinge a un hombre que no sabía leer ninguna."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.941,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 100,
+     "expr_st": 3.01,
+     "dur_s": 13.76,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Kirger tampoco lo confesó nunca en público. Y hoy sabemos algo más. Sus  famosas traducciones de los jeroglíficos también estaban equivocadas.  Marcia había enviado su esfinge a un hombre que no sabía leer ninguna."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.971,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.68,
+     "dur_s": 14.08,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 2.863,
+     "transcripcion": "Kirchner tampoco lo confesó nunca en público. Y hoy sabemos algo más. Sus  famosas traducciones de los jeroglíficos también estaban equivocadas.  Marci había enviado su esfinge a un hombre que no sabía leer ninguna."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Kirchner",
+     "ini": 0.76,
+     "fin": 1.36,
+     "p": 0.718
+    },
+    {
+     "w": "tampoco",
+     "ini": 1.36,
+     "fin": 1.72,
+     "p": 0.978
+    },
+    {
+     "w": "lo",
+     "ini": 1.72,
+     "fin": 2.0,
+     "p": 0.996
+    },
+    {
+     "w": "confesó",
+     "ini": 2.0,
+     "fin": 2.42,
+     "p": 0.987
+    },
+    {
+     "w": "nunca",
+     "ini": 2.42,
+     "fin": 2.7,
+     "p": 0.985
+    },
+    {
+     "w": "en",
+     "ini": 2.7,
+     "fin": 2.88,
+     "p": 0.995
+    },
+    {
+     "w": "público,",
+     "ini": 2.88,
+     "fin": 3.16,
+     "p": 0.991
+    },
+    {
+     "w": "y",
+     "ini": 4.14,
+     "fin": 4.48,
+     "p": 0.947
+    },
+    {
+     "w": "hoy",
+     "ini": 4.48,
+     "fin": 4.62,
+     "p": 0.992
+    },
+    {
+     "w": "sabemos",
+     "ini": 4.62,
+     "fin": 5.0,
+     "p": 0.996
+    },
+    {
+     "w": "algo",
+     "ini": 5.0,
+     "fin": 5.28,
+     "p": 0.998
+    },
+    {
+     "w": "más,",
+     "ini": 5.28,
+     "fin": 5.52,
+     "p": 0.995
+    },
+    {
+     "w": "sus",
+     "ini": 6.14,
+     "fin": 6.26,
+     "p": 0.989
+    },
+    {
+     "w": "famosas",
+     "ini": 6.26,
+     "fin": 6.68,
+     "p": 0.998
+    },
+    {
+     "w": "traducciones",
+     "ini": 6.68,
+     "fin": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.3,
+     "fin": 7.48,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 7.48,
+     "fin": 7.6,
+     "p": 0.991
+    },
+    {
+     "w": "jeroglíficos",
+     "ini": 7.6,
+     "fin": 8.3,
+     "p": 0.947
+    },
+    {
+     "w": "también",
+     "ini": 8.3,
+     "fin": 8.54,
+     "p": 0.994
+    },
+    {
+     "w": "estaban",
+     "ini": 8.54,
+     "fin": 8.96,
+     "p": 0.996
+    },
+    {
+     "w": "equivocadas.",
+     "ini": 8.96,
+     "fin": 9.64,
+     "p": 0.998
+    },
+    {
+     "w": "Marci",
+     "ini": 10.4,
+     "fin": 10.86,
+     "p": 0.62
+    },
+    {
+     "w": "había",
+     "ini": 10.86,
+     "fin": 11.04,
+     "p": 0.993
+    },
+    {
+     "w": "enviado",
+     "ini": 11.04,
+     "fin": 11.46,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 11.46,
+     "fin": 11.62,
+     "p": 0.993
+    },
+    {
+     "w": "esfinge",
+     "ini": 11.62,
+     "fin": 11.98,
+     "p": 0.719
+    },
+    {
+     "w": "a",
+     "ini": 11.98,
+     "fin": 12.16,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 12.16,
+     "fin": 12.26,
+     "p": 0.999
+    },
+    {
+     "w": "hombre",
+     "ini": 12.26,
+     "fin": 12.48,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 12.48,
+     "fin": 12.66,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 12.66,
+     "fin": 12.8,
+     "p": 0.994
+    },
+    {
+     "w": "sabía",
+     "ini": 12.8,
+     "fin": 13.12,
+     "p": 0.986
+    },
+    {
+     "w": "leer",
+     "ini": 13.12,
+     "fin": 13.34,
+     "p": 0.993
+    },
+    {
+     "w": "ninguna.",
+     "ini": 13.34,
+     "fin": 13.78,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05h",
+     "texto": "Kircher tampoco lo confesó nunca en público. Y hoy sabemos algo más: sus famosas traducciones de los jeroglíficos también estaban equivocadas.",
+     "ini": 1.36,
+     "fin": 9.64
+    },
+    {
+     "id": "V05i",
+     "texto": "Marci había enviado su esfinge a un hombre que no sabía leer ninguna.",
+     "ini": 10.4,
+     "fin": 13.78
+    }
+   ],
+   "final_db": -67.0,
+   "pico_db": -12.9
+  },
+  {
+   "id": "v07_5",
+   "texto": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 105,
+     "expr_st": 3.85,
+     "dur_s": 7.68,
+     "vocales_s": 5.21,
+     "atasco": false,
+     "total": 3.065,
+     "transcripcion": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 105,
+     "expr_st": 3.73,
+     "dur_s": 7.28,
+     "vocales_s": 5.49,
+     "atasco": false,
+     "total": 3.048,
+     "transcripcion": "Era una idea, no una traducción.  Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 104,
+     "expr_st": 3.48,
+     "dur_s": 7.92,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 3.009,
+     "transcripcion": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 3.42,
+     "dur_s": 7.44,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 3.001,
+     "transcripcion": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.64,
+     "dur_s": 7.76,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Era una idea, no una traducción.  Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 104,
+     "expr_st": 3.38,
+     "dur_s": 8.0,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.994,
+     "transcripcion": "Era una idea, no una traducción.  Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Era",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.838
+    },
+    {
+     "w": "una",
+     "ini": 0.74,
+     "fin": 0.92,
+     "p": 0.999
+    },
+    {
+     "w": "idea,",
+     "ini": 0.92,
+     "fin": 1.26,
+     "p": 0.985
+    },
+    {
+     "w": "no",
+     "ini": 1.68,
+     "fin": 1.82,
+     "p": 0.993
+    },
+    {
+     "w": "una",
+     "ini": 1.82,
+     "fin": 2.0,
+     "p": 0.996
+    },
+    {
+     "w": "traducción.",
+     "ini": 2.0,
+     "fin": 2.56,
+     "p": 0.997
+    },
+    {
+     "w": "Uno",
+     "ini": 3.4,
+     "fin": 3.6,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 3.6,
+     "fin": 3.74,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 3.74,
+     "fin": 3.86,
+     "p": 0.998
+    },
+    {
+     "w": "mejores",
+     "ini": 3.86,
+     "fin": 4.16,
+     "p": 0.998
+    },
+    {
+     "w": "descifradores",
+     "ini": 4.16,
+     "fin": 4.9,
+     "p": 0.96
+    },
+    {
+     "w": "del",
+     "ini": 4.9,
+     "fin": 5.02,
+     "p": 0.997
+    },
+    {
+     "w": "siglo",
+     "ini": 5.02,
+     "fin": 5.38,
+     "p": 0.99
+    },
+    {
+     "w": "dejó",
+     "ini": 5.38,
+     "fin": 6.14,
+     "p": 0.952
+    },
+    {
+     "w": "en",
+     "ini": 6.14,
+     "fin": 6.24,
+     "p": 0.992
+    },
+    {
+     "w": "aquel",
+     "ini": 6.24,
+     "fin": 6.5,
+     "p": 0.949
+    },
+    {
+     "w": "sobre",
+     "ini": 6.5,
+     "fin": 6.74,
+     "p": 0.994
+    },
+    {
+     "w": "una",
+     "ini": 6.74,
+     "fin": 6.98,
+     "p": 0.959
+    },
+    {
+     "w": "suposición.",
+     "ini": 6.98,
+     "fin": 7.58,
+     "p": 0.969
+    }
+   ],
+   "frases": [
+    {
+     "id": "V07h",
+     "texto": "Era una idea, no una traducción. Uno de los mejores descifradores del siglo dejó en aquel sobre una suposición.",
+     "ini": 0.0,
+     "fin": 7.58
+    }
+   ],
+   "final_db": -29.7,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 34.91,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.941,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.437,
+ "media_f0_hz": 101.0
+}

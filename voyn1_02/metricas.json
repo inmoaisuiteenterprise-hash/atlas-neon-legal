@@ -1,0 +1,1019 @@
+{
+ "guion": "voyn1_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "v02_1",
+   "texto": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de veintidós centímetros de alto y se sostiene con una mano. La piel de sus páginas es de ternero. La prueba del carbono la sitúa entre 1404 y 1438.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.951,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.3,
+     "dur_s": 17.44,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de 22 cm de alto y se sostiene con una mano.  La piel de sus páginas es de ternero. La prueba del carbono la sitúa entre 1404 y 1438."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 3.38,
+     "dur_s": 17.28,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de 22 centímetros de alto y se sostiene con una mano.  La piel de sus páginas es de ternero. La prueba del carbono la sitúa entre 1404 y 1438."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 3.12,
+     "dur_s": 16.4,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de 22  centímetros de alto y se sostiene con una mano. La piel de sus páginas es de  ternero. La prueba del carbono la sitúa entre 1.404 y 1.438."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.976,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 3.07,
+     "dur_s": 16.08,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de 22  centímetros de alto y se sostiene con una mano. La piel de sus páginas es de  ternero. La prueba del carbono la sitúa entre 1.404 y 1.438."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.976,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 3.16,
+     "dur_s": 16.48,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.939,
+     "transcripcion": "lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de 22 centímetros  de alto y se sostiene con una mano. La piel de sus páginas es de ternero. La prueba  del carbono la sitúa entre 1404 y 1438."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.976,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 4.2,
+     "dur_s": 18.32,
+     "vocales_s": 3.77,
+     "atasco": false,
+     "total": 3.092,
+     "transcripcion": "Lo llaman manuscrito Voynich, no es enorme ni lujoso. Mide poco más de 22  centímetros de alto y se sostiene con una mano. La piel de sus páginas es de  ternero. La prueba del carbono la sitúa entre 1.404 y 1.438."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.734
+    },
+    {
+     "w": "llaman",
+     "ini": 0.56,
+     "fin": 0.82,
+     "p": 0.977
+    },
+    {
+     "w": "manuscrito",
+     "ini": 0.82,
+     "fin": 1.4,
+     "p": 0.92
+    },
+    {
+     "w": "Voynich,",
+     "ini": 1.4,
+     "fin": 1.94,
+     "p": 0.861
+    },
+    {
+     "w": "no",
+     "ini": 2.24,
+     "fin": 2.48,
+     "p": 0.984
+    },
+    {
+     "w": "es",
+     "ini": 2.48,
+     "fin": 2.66,
+     "p": 0.998
+    },
+    {
+     "w": "enorme",
+     "ini": 2.66,
+     "fin": 2.98,
+     "p": 0.996
+    },
+    {
+     "w": "ni",
+     "ini": 2.98,
+     "fin": 3.16,
+     "p": 0.955
+    },
+    {
+     "w": "lujoso.",
+     "ini": 3.16,
+     "fin": 3.58,
+     "p": 0.982
+    },
+    {
+     "w": "Mide",
+     "ini": 4.22,
+     "fin": 4.38,
+     "p": 0.987
+    },
+    {
+     "w": "poco",
+     "ini": 4.38,
+     "fin": 4.6,
+     "p": 0.979
+    },
+    {
+     "w": "más",
+     "ini": 4.6,
+     "fin": 4.9,
+     "p": 0.989
+    },
+    {
+     "w": "de",
+     "ini": 4.9,
+     "fin": 5.02,
+     "p": 0.995
+    },
+    {
+     "w": "22",
+     "ini": 5.02,
+     "fin": 5.44,
+     "p": 0.93
+    },
+    {
+     "w": "centímetros",
+     "ini": 5.44,
+     "fin": 6.04,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 6.04,
+     "fin": 6.24,
+     "p": 0.998
+    },
+    {
+     "w": "alto",
+     "ini": 6.24,
+     "fin": 6.48,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 6.48,
+     "fin": 6.96,
+     "p": 0.918
+    },
+    {
+     "w": "se",
+     "ini": 6.96,
+     "fin": 7.06,
+     "p": 0.998
+    },
+    {
+     "w": "sostiene",
+     "ini": 7.06,
+     "fin": 7.48,
+     "p": 0.999
+    },
+    {
+     "w": "con",
+     "ini": 7.48,
+     "fin": 7.66,
+     "p": 0.999
+    },
+    {
+     "w": "una",
+     "ini": 7.66,
+     "fin": 7.84,
+     "p": 0.998
+    },
+    {
+     "w": "mano.",
+     "ini": 7.84,
+     "fin": 8.12,
+     "p": 0.998
+    },
+    {
+     "w": "La",
+     "ini": 9.12,
+     "fin": 9.4,
+     "p": 0.984
+    },
+    {
+     "w": "piel",
+     "ini": 9.4,
+     "fin": 9.62,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 9.62,
+     "fin": 9.78,
+     "p": 0.999
+    },
+    {
+     "w": "sus",
+     "ini": 9.78,
+     "fin": 9.92,
+     "p": 0.997
+    },
+    {
+     "w": "páginas",
+     "ini": 9.92,
+     "fin": 10.5,
+     "p": 0.995
+    },
+    {
+     "w": "es",
+     "ini": 10.5,
+     "fin": 10.7,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 10.7,
+     "fin": 10.84,
+     "p": 0.992
+    },
+    {
+     "w": "ternero.",
+     "ini": 10.84,
+     "fin": 11.38,
+     "p": 0.862
+    },
+    {
+     "w": "La",
+     "ini": 12.4,
+     "fin": 12.6,
+     "p": 0.989
+    },
+    {
+     "w": "prueba",
+     "ini": 12.6,
+     "fin": 12.84,
+     "p": 0.993
+    },
+    {
+     "w": "del",
+     "ini": 12.84,
+     "fin": 13.04,
+     "p": 0.972
+    },
+    {
+     "w": "carbono",
+     "ini": 13.04,
+     "fin": 13.44,
+     "p": 0.989
+    },
+    {
+     "w": "la",
+     "ini": 13.44,
+     "fin": 13.96,
+     "p": 0.903
+    },
+    {
+     "w": "sitúa",
+     "ini": 13.96,
+     "fin": 14.36,
+     "p": 0.938
+    },
+    {
+     "w": "entre",
+     "ini": 14.36,
+     "fin": 14.6,
+     "p": 0.994
+    },
+    {
+     "w": "1",
+     "ini": 14.6,
+     "fin": 14.78,
+     "p": 0.449
+    },
+    {
+     "w": ".404",
+     "ini": 14.78,
+     "fin": 15.82,
+     "p": 0.935
+    },
+    {
+     "w": "y",
+     "ini": 15.82,
+     "fin": 16.42,
+     "p": 0.985
+    },
+    {
+     "w": "1",
+     "ini": 16.42,
+     "fin": 16.52,
+     "p": 0.978
+    },
+    {
+     "w": ".438.",
+     "ini": 16.52,
+     "fin": 17.62,
+     "p": 0.993
+    }
+   ],
+   "frases": [
+    {
+     "id": "V02a",
+     "texto": "Lo llaman manuscrito Voynich. No es enorme ni lujoso. Mide poco más de veintidós centímetros de alto y se sostiene con una mano.",
+     "ini": 0.0,
+     "fin": 8.12
+    },
+    {
+     "id": "V02b",
+     "texto": "La piel de sus páginas es de ternero. La prueba del carbono la sitúa entre 1404 y 1438.",
+     "ini": 9.12,
+     "fin": 16.42
+    }
+   ],
+   "final_db": -74.5,
+   "pico_db": -12.1
+  },
+  {
+   "id": "v05_1",
+   "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta. En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.952,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 3.03,
+     "dur_s": 17.28,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 2.896,
+     "transcripcion": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta,  en agosto de 1665, se lo envía entero a Kirchner. Le dice que esfinges como ésta, no obedecen  a nadie más que a él."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 3.51,
+     "dur_s": 15.84,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.943,
+     "transcripcion": "Marcia era médico, uno de los más respetados de Praga. Hereda el libro y con él, la pregunta.  En agosto de 1665 se lo envía entero a Kirger. Le dice que esfinges como ésta no obedecen a nadie más que a él."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.15,
+     "dur_s": 17.68,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Marciera Médico, uno de los más respetados de Praga, hereda el libro. Y con él, la pregunta,  en agosto de 1665, se lo envía entero a Kirchner. Le dice que esfinges como esta no obedecen  a nadie más que a él."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.952,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.6,
+     "dur_s": 15.04,
+     "vocales_s": 4.65,
+     "atasco": false,
+     "total": 2.83,
+     "transcripcion": "Marcia era médico, uno de los más respetados de Praga, hereda el libro. Y con él, la pregunta,  en agosto de 1665, se lo envía entero a Kirchner. Le dice que esfinges como esta, no obedecen  a nadie más que a él."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.952,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 16.4,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "Marci era médico, uno de los más respetados de Praga, hereda el libro.  Y con él, la pregunta. En agosto de 1665, se lo envía entero a Kirchner.  Le dice que esfinges como ésta no obedecen a nadie más que a él."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.857,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 95,
+     "expr_st": 2.34,
+     "dur_s": 15.6,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.7,
+     "transcripcion": "Marciera Médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta.  En agosto de 1665 se lo envía entero a Kirchner. Le dice que es Finges como esta novedés en a  nadie más que a él."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Marcia",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.482
+    },
+    {
+     "w": "era",
+     "ini": 0.76,
+     "fin": 0.9,
+     "p": 0.922
+    },
+    {
+     "w": "médico,",
+     "ini": 0.9,
+     "fin": 1.26,
+     "p": 0.981
+    },
+    {
+     "w": "uno",
+     "ini": 1.9,
+     "fin": 2.06,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 2.06,
+     "fin": 2.2,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 2.2,
+     "fin": 2.32,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 2.32,
+     "fin": 2.5,
+     "p": 0.992
+    },
+    {
+     "w": "respetados",
+     "ini": 2.5,
+     "fin": 3.1,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 3.1,
+     "fin": 3.24,
+     "p": 0.996
+    },
+    {
+     "w": "Praga.",
+     "ini": 3.24,
+     "fin": 3.6,
+     "p": 0.906
+    },
+    {
+     "w": "Hereda",
+     "ini": 4.24,
+     "fin": 4.54,
+     "p": 0.868
+    },
+    {
+     "w": "el",
+     "ini": 4.54,
+     "fin": 4.7,
+     "p": 0.919
+    },
+    {
+     "w": "libro",
+     "ini": 4.7,
+     "fin": 4.9,
+     "p": 0.978
+    },
+    {
+     "w": "y",
+     "ini": 4.9,
+     "fin": 5.64,
+     "p": 0.315
+    },
+    {
+     "w": "con",
+     "ini": 5.64,
+     "fin": 5.86,
+     "p": 0.66
+    },
+    {
+     "w": "él,",
+     "ini": 5.86,
+     "fin": 6.04,
+     "p": 0.98
+    },
+    {
+     "w": "la",
+     "ini": 6.32,
+     "fin": 6.5,
+     "p": 0.895
+    },
+    {
+     "w": "pregunta.",
+     "ini": 6.5,
+     "fin": 6.78,
+     "p": 0.998
+    },
+    {
+     "w": "En",
+     "ini": 7.64,
+     "fin": 7.74,
+     "p": 0.977
+    },
+    {
+     "w": "agosto",
+     "ini": 7.74,
+     "fin": 8.08,
+     "p": 0.973
+    },
+    {
+     "w": "de",
+     "ini": 8.08,
+     "fin": 8.22,
+     "p": 0.998
+    },
+    {
+     "w": "1665",
+     "ini": 8.22,
+     "fin": 9.74,
+     "p": 0.991
+    },
+    {
+     "w": "se",
+     "ini": 9.74,
+     "fin": 10.22,
+     "p": 0.73
+    },
+    {
+     "w": "lo",
+     "ini": 10.22,
+     "fin": 10.34,
+     "p": 0.989
+    },
+    {
+     "w": "envía",
+     "ini": 10.34,
+     "fin": 10.62,
+     "p": 0.98
+    },
+    {
+     "w": "entero",
+     "ini": 10.62,
+     "fin": 10.94,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 10.94,
+     "fin": 11.04,
+     "p": 0.997
+    },
+    {
+     "w": "Kirger.",
+     "ini": 11.04,
+     "fin": 11.38,
+     "p": 0.629
+    },
+    {
+     "w": "Le",
+     "ini": 12.16,
+     "fin": 12.28,
+     "p": 0.985
+    },
+    {
+     "w": "dice",
+     "ini": 12.28,
+     "fin": 12.52,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 12.52,
+     "fin": 12.7,
+     "p": 0.997
+    },
+    {
+     "w": "esfinges",
+     "ini": 12.7,
+     "fin": 13.14,
+     "p": 0.745
+    },
+    {
+     "w": "como",
+     "ini": 13.14,
+     "fin": 13.34,
+     "p": 0.989
+    },
+    {
+     "w": "ésta",
+     "ini": 13.34,
+     "fin": 13.7,
+     "p": 0.805
+    },
+    {
+     "w": "no",
+     "ini": 13.7,
+     "fin": 14.18,
+     "p": 0.78
+    },
+    {
+     "w": "obedecen",
+     "ini": 14.18,
+     "fin": 14.58,
+     "p": 0.901
+    },
+    {
+     "w": "a",
+     "ini": 14.58,
+     "fin": 14.7,
+     "p": 0.998
+    },
+    {
+     "w": "nadie",
+     "ini": 14.7,
+     "fin": 14.88,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 14.88,
+     "fin": 15.14,
+     "p": 0.977
+    },
+    {
+     "w": "que",
+     "ini": 15.14,
+     "fin": 15.3,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 15.3,
+     "fin": 15.4,
+     "p": 0.995
+    },
+    {
+     "w": "él.",
+     "ini": 15.4,
+     "fin": 15.6,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "V05a",
+     "texto": "Marci era médico, uno de los más respetados de Praga. Hereda el libro. Y con él, la pregunta.",
+     "ini": 0.76,
+     "fin": 6.78
+    },
+    {
+     "id": "V05b",
+     "texto": "En agosto de 1665 se lo envía entero a Kircher. Le dice que esfinges como esta no obedecen a nadie más que a él.",
+     "ini": 7.64,
+     "fin": 15.6
+    }
+   ],
+   "final_db": -70.7,
+   "pico_db": -11.3
+  },
+  {
+   "id": "v07_2",
+   "texto": "Contenía el secreto que él había prometido guardar: el nombre del lugar donde lo compró. Tardó treinta años en abrirse. Hubo otro sobre. El de William Friedman.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.963,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 97,
+     "expr_st": 3.04,
+     "dur_s": 11.52,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "Contenía el secreto que él había prometido guardar, el nombre del lugar donde lo compró.  Tardó 30 años en abrirse, hubo otro sobre, el de William Friedman."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.963,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.63,
+     "dur_s": 11.6,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "Contenía el secreto que él había prometido guardar, el nombre del lugar donde lo compró.  Tardó 30 años en abrirse. Hubo otro sobre, el de William Friedman."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.963,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 104,
+     "expr_st": 3.09,
+     "dur_s": 10.8,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Contenía el secreto que él había prometido guardar. El nombre del lugar donde lo compró. Tardó 30 años en abrirse.  Hubo otro sobre. El de William Friedman."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 3.63,
+     "dur_s": 10.56,
+     "vocales_s": 4.73,
+     "atasco": false,
+     "total": 2.996,
+     "transcripcion": "Contenía el secreto que él había prometido guardar el nombre del lugar donde lo compró tardó 30 años en abrirse hubo otro sobre el de William Friedman"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 94,
+     "expr_st": 3.07,
+     "dur_s": 10.88,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "contenía el secreto que él había prometido guardar el nombre del lugar donde lo compró  tardó 30 años en abrirse hubo otro sobre el de William Friedman"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.963,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 98,
+     "expr_st": 2.61,
+     "dur_s": 10.96,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.843,
+     "transcripcion": "Contenía el secreto que él había prometido guardar el nombre del lugar donde lo compró, tardó 30 años en abrirse, hubo otro sobre, el de William Friedman."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Contenía",
+     "ini": 0.0,
+     "fin": 0.98,
+     "p": 0.76
+    },
+    {
+     "w": "el",
+     "ini": 0.98,
+     "fin": 1.06,
+     "p": 0.996
+    },
+    {
+     "w": "secreto",
+     "ini": 1.06,
+     "fin": 1.52,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 1.52,
+     "fin": 1.64,
+     "p": 0.987
+    },
+    {
+     "w": "él",
+     "ini": 1.64,
+     "fin": 1.78,
+     "p": 0.964
+    },
+    {
+     "w": "había",
+     "ini": 1.78,
+     "fin": 2.0,
+     "p": 0.993
+    },
+    {
+     "w": "prometido",
+     "ini": 2.0,
+     "fin": 2.52,
+     "p": 0.997
+    },
+    {
+     "w": "guardar",
+     "ini": 2.52,
+     "fin": 3.04,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 3.04,
+     "fin": 3.66,
+     "p": 0.165
+    },
+    {
+     "w": "nombre",
+     "ini": 3.66,
+     "fin": 3.92,
+     "p": 0.997
+    },
+    {
+     "w": "del",
+     "ini": 3.92,
+     "fin": 4.12,
+     "p": 0.933
+    },
+    {
+     "w": "lugar",
+     "ini": 4.12,
+     "fin": 4.34,
+     "p": 1.0
+    },
+    {
+     "w": "donde",
+     "ini": 4.34,
+     "fin": 4.6,
+     "p": 0.981
+    },
+    {
+     "w": "lo",
+     "ini": 4.6,
+     "fin": 4.78,
+     "p": 0.995
+    },
+    {
+     "w": "compró",
+     "ini": 4.78,
+     "fin": 5.18,
+     "p": 0.984
+    },
+    {
+     "w": "tardó",
+     "ini": 5.18,
+     "fin": 6.04,
+     "p": 0.718
+    },
+    {
+     "w": "30",
+     "ini": 6.04,
+     "fin": 6.36,
+     "p": 0.97
+    },
+    {
+     "w": "años",
+     "ini": 6.36,
+     "fin": 6.7,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 6.7,
+     "fin": 6.86,
+     "p": 0.998
+    },
+    {
+     "w": "abrirse",
+     "ini": 6.86,
+     "fin": 7.34,
+     "p": 0.964
+    },
+    {
+     "w": "hubo",
+     "ini": 7.34,
+     "fin": 8.34,
+     "p": 0.876
+    },
+    {
+     "w": "otro",
+     "ini": 8.34,
+     "fin": 8.6,
+     "p": 0.98
+    },
+    {
+     "w": "sobre",
+     "ini": 8.6,
+     "fin": 8.94,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 8.94,
+     "fin": 9.6,
+     "p": 0.883
+    },
+    {
+     "w": "de",
+     "ini": 9.6,
+     "fin": 9.72,
+     "p": 0.99
+    },
+    {
+     "w": "William",
+     "ini": 9.72,
+     "fin": 9.94,
+     "p": 0.772
+    },
+    {
+     "w": "Friedman",
+     "ini": 9.94,
+     "fin": 10.44,
+     "p": 0.902
+    }
+   ],
+   "frases": [
+    {
+     "id": "V07b",
+     "texto": "Contenía el secreto que él había prometido guardar: el nombre del lugar donde lo compró. Tardó treinta años en abrirse.",
+     "ini": 0.0,
+     "fin": 7.34
+    },
+    {
+     "id": "V07c",
+     "texto": "Hubo otro sobre. El de William Friedman.",
+     "ini": 7.34,
+     "fin": 10.44
+    }
+   ],
+   "final_db": -30.3,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 45.67,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.956,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.78,
+ "media_f0_hz": 101.667
+}
