@@ -1,4 +1,37 @@
-{"rama":"salidas-ross-fotos1","ancho":900,"min":700,"max":40,"max_cat":130,
-"categorias":["Ross Sea party","Terra Nova Expedition","Herbert Ponting","Photographs by Herbert Ponting","Scott's Hut","Cape Evans","Discovery Hut","Hut Point Peninsula","SY Aurora","Aurora (ship, 1876)","Aeneas Mackintosh","Ernest Joyce","Ross Island","Erebus","Mount Erebus","Imperial Trans-Antarctic Expedition","Maps of Ross Island"],
-"busquedas":["Herbert Ponting Antarctic","Ponting Terra Nova expedition 1911","Cape Evans hut 1911","Ross Sea party Shackleton Aurora","Mackintosh Spencer-Smith sledge","South Shackleton 1919 plate","Scott's Last Expedition photograph sledging","Mount Erebus from sea ice","Discovery Hut Hut Point","sledge dogs Antarctica 1911","blizzard Antarctica tent 1911","Ross Island map 1911","Ernest Shackleton portrait","McMurdo Sound sea ice cracks","aurora australis Antarctica night","moon Antarctica night ice","Mount Hope Beardmore Glacier"],
-"peliculas":["title:(great white silence)","Ponting AND antarctic AND mediatype:movies","Shackleton AND (south OR endurance) AND mediatype:movies AND year:[1900 TO 1935]","antarctic AND mediatype:movies AND licenseurl:*publicdomain*"]}
+{
+ "rama": "salidas-ross-fotos1",
+ "ancho": 960,
+ "min": 700,
+ "max_cat": 130,
+ "max": 40,
+ "minutos": 25,
+ "archivos": [
+  "File:Antarctica 6400px from Blue Marble.jpg"
+ ],
+ "categorias": [
+  "Photographs of Antarctica by Herbert Ponting",
+  "Photographs by Herbert Ponting",
+  "Ross Sea party",
+  "Aeneas Mackintosh",
+  "Ernest Joyce",
+  "The south polar trail",
+  "Aurora (ship, 1876)",
+  "Scott's Hut",
+  "Cape Evans",
+  "Discovery Hut",
+  "Maps of Ross Island",
+  "Terra Nova Expedition",
+  "Erebus illustrations"
+ ],
+ "busquedas": [
+  "Ernest Shackleton 1914",
+  "Mount Erebus sea ice",
+  "Antarctica blizzard",
+  "Antarctica night moon"
+ ],
+ "peliculas": [
+  "title:(great white silence)",
+  "Ponting AND antarctic AND mediatype:movies",
+  "Shackleton AND mediatype:movies AND year:[1900 TO 1935]"
+ ]
+}
