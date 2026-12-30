@@ -1,0 +1,719 @@
+{
+ "guion": "munk1_06.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m03_1",
+   "texto": "Al poco de llegar, un oso blanco baja a la orilla. Munk lo mata, y la tripulación pide la carne.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.95,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.36,
+     "dur_s": 7.04,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "Al poco de llegar, un oso blanco baja a la orilla.  Munch lo mata y la tripulación pide la carne."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.9,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 97,
+     "expr_st": 2.86,
+     "dur_s": 6.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.815,
+     "transcripcion": "Al poco de llegar, un oso blanco baja a la orilla, munklo mata y la tripulación pide la carne."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.85,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 3.28,
+     "dur_s": 7.68,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.828,
+     "transcripcion": "Al poco de llegar, un oso blanco baja a la orilla.  Moon clomata y la tripulación pide la carne."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.95,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.7,
+     "dur_s": 7.28,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "Al poco de llegar, un oso blanco baja a la orilla, Munch lo mata y la tripulación pide la carne."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.95,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 99,
+     "expr_st": 2.91,
+     "dur_s": 6.16,
+     "vocales_s": 5.36,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Al poco de llegar, un oso blanco baja a la orilla, Munch lo mata y la tripulación pide la carne."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.95,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 3.81,
+     "dur_s": 7.36,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 3.006,
+     "transcripcion": "Al poco de llegar, un oso blanco baja a la orilla.  Munch lo mata y la tripulación pide la carne."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Al",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.961
+    },
+    {
+     "w": "poco",
+     "ini": 0.78,
+     "fin": 0.98,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 0.98,
+     "fin": 1.16,
+     "p": 0.997
+    },
+    {
+     "w": "llegar,",
+     "ini": 1.16,
+     "fin": 1.46,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 2.18,
+     "fin": 2.34,
+     "p": 0.97
+    },
+    {
+     "w": "oso",
+     "ini": 2.34,
+     "fin": 2.5,
+     "p": 0.968
+    },
+    {
+     "w": "blanco",
+     "ini": 2.5,
+     "fin": 2.9,
+     "p": 0.996
+    },
+    {
+     "w": "baja",
+     "ini": 2.9,
+     "fin": 3.18,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 3.18,
+     "fin": 3.36,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 3.36,
+     "fin": 3.42,
+     "p": 1.0
+    },
+    {
+     "w": "orilla.",
+     "ini": 3.42,
+     "fin": 3.8,
+     "p": 0.998
+    },
+    {
+     "w": "Munch",
+     "ini": 4.62,
+     "fin": 4.94,
+     "p": 0.417
+    },
+    {
+     "w": "lo",
+     "ini": 4.94,
+     "fin": 5.08,
+     "p": 0.656
+    },
+    {
+     "w": "mata",
+     "ini": 5.08,
+     "fin": 5.36,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 5.36,
+     "fin": 5.88,
+     "p": 0.849
+    },
+    {
+     "w": "la",
+     "ini": 5.88,
+     "fin": 6.0,
+     "p": 0.996
+    },
+    {
+     "w": "tripulación",
+     "ini": 6.0,
+     "fin": 6.56,
+     "p": 0.98
+    },
+    {
+     "w": "pide",
+     "ini": 6.56,
+     "fin": 6.88,
+     "p": 0.992
+    },
+    {
+     "w": "la",
+     "ini": 6.88,
+     "fin": 7.02,
+     "p": 0.996
+    },
+    {
+     "w": "carne.",
+     "ini": 7.02,
+     "fin": 7.24,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "M03a",
+     "texto": "Al poco de llegar, un oso blanco baja a la orilla. Munk lo mata, y la tripulación pide la carne.",
+     "ini": 0.0,
+     "fin": 7.24
+    }
+   ],
+   "final_db": -29.1,
+   "pico_db": -11.6
+  },
+  {
+   "id": "m06_3",
+   "texto": "Hoy sabemos que las bayas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese nombre. Unos días después vuelve la helada.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 95,
+     "expr_st": 2.87,
+     "dur_s": 9.84,
+     "vocales_s": 4.07,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "Hoy sabemos que las vallas y las plantas frescas tienen vitamina C. En 1620 nadie conocía ese  nombre. Unos días después vuelve la helada."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.57,
+     "dur_s": 10.4,
+     "vocales_s": 3.85,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "Hoy sabemos que las vallas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese  nombre. Unos días después, vuelve la helada."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.8,
+     "dur_s": 10.64,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Hoy sabemos que las vallas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese  nombre. Unos días después vuelve la helada."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.74,
+     "dur_s": 10.24,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 2.859,
+     "transcripcion": "Hoy sabemos que las vallas y las plantas frescas tienen vitamina C. En 1620 nadie conocía ese nombre.  Unos días después vuelve la helada."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.998,
+     "f0_hz": 98,
+     "expr_st": 3.18,
+     "dur_s": 10.4,
+     "vocales_s": 3.85,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Hoy sabemos que las vallas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese nombre.  Unos días después vuelve la helada."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 98,
+     "expr_st": 2.92,
+     "dur_s": 10.72,
+     "vocales_s": 3.73,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Hoy sabemos que las vallas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese nombre.  Unos días después vuelve la helada."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hoy",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.964
+    },
+    {
+     "w": "sabemos",
+     "ini": 0.9,
+     "fin": 1.22,
+     "p": 0.992
+    },
+    {
+     "w": "que",
+     "ini": 1.22,
+     "fin": 1.48,
+     "p": 0.997
+    },
+    {
+     "w": "las",
+     "ini": 1.48,
+     "fin": 1.64,
+     "p": 0.985
+    },
+    {
+     "w": "vallas",
+     "ini": 1.64,
+     "fin": 2.0,
+     "p": 0.906
+    },
+    {
+     "w": "y",
+     "ini": 2.0,
+     "fin": 2.14,
+     "p": 0.997
+    },
+    {
+     "w": "las",
+     "ini": 2.14,
+     "fin": 2.28,
+     "p": 0.969
+    },
+    {
+     "w": "plantas",
+     "ini": 2.28,
+     "fin": 2.68,
+     "p": 0.999
+    },
+    {
+     "w": "frescas",
+     "ini": 2.68,
+     "fin": 3.06,
+     "p": 0.998
+    },
+    {
+     "w": "tienen",
+     "ini": 3.06,
+     "fin": 3.4,
+     "p": 0.977
+    },
+    {
+     "w": "vitamina",
+     "ini": 3.4,
+     "fin": 3.92,
+     "p": 0.938
+    },
+    {
+     "w": "C.",
+     "ini": 3.92,
+     "fin": 4.16,
+     "p": 0.858
+    },
+    {
+     "w": "En",
+     "ini": 4.74,
+     "fin": 4.88,
+     "p": 0.982
+    },
+    {
+     "w": "1620,",
+     "ini": 4.88,
+     "fin": 5.88,
+     "p": 0.969
+    },
+    {
+     "w": "nadie",
+     "ini": 6.48,
+     "fin": 6.84,
+     "p": 0.996
+    },
+    {
+     "w": "conocía",
+     "ini": 6.84,
+     "fin": 7.4,
+     "p": 0.992
+    },
+    {
+     "w": "ese",
+     "ini": 7.4,
+     "fin": 7.6,
+     "p": 0.988
+    },
+    {
+     "w": "nombre.",
+     "ini": 7.6,
+     "fin": 7.88,
+     "p": 0.999
+    },
+    {
+     "w": "Unos",
+     "ini": 8.58,
+     "fin": 8.86,
+     "p": 0.954
+    },
+    {
+     "w": "días",
+     "ini": 8.86,
+     "fin": 9.02,
+     "p": 0.993
+    },
+    {
+     "w": "después",
+     "ini": 9.02,
+     "fin": 9.38,
+     "p": 0.997
+    },
+    {
+     "w": "vuelve",
+     "ini": 9.38,
+     "fin": 9.88,
+     "p": 0.909
+    },
+    {
+     "w": "la",
+     "ini": 9.88,
+     "fin": 10.0,
+     "p": 0.976
+    },
+    {
+     "w": "helada.",
+     "ini": 10.0,
+     "fin": 10.28,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "M06f",
+     "texto": "Hoy sabemos que las bayas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese nombre.",
+     "ini": 0.0,
+     "fin": 7.88
+    },
+    {
+     "id": "M06g",
+     "texto": "Unos días después vuelve la helada.",
+     "ini": 8.58,
+     "fin": 10.28
+    }
+   ],
+   "final_db": -41.3,
+   "pico_db": -12.0
+  },
+  {
+   "id": "m10_5",
+   "texto": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor. Pero ese invierno, dentro del barco, nadie supo pararlo.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 2.9,
+     "dur_s": 8.56,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Nadie ha demostrado lo del oso, el escorbuto lo explica mejor, pero ese invierno, dentro  del barco, nadie supo pararlo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.26,
+     "dur_s": 9.28,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.978,
+     "transcripcion": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor, pero ese invierno, dentro del barco, nadie supo pararlo."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 3.21,
+     "dur_s": 9.04,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor. Pero ese invierno, dentro del barco, nadie supo pararlo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.9,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 2.84,
+     "dur_s": 8.64,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.816,
+     "transcripcion": "Nadie ha demostrado lo deloso. El escorbuto lo explica mejor. Pero ese invierno, dentro del barco, nadie supo pararlo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.85,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.49,
+     "dur_s": 9.2,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.713,
+     "transcripcion": "Nadie ha demostrado lo deloso. El escorbuto lo explica mejor. Pero es invierno. Dentro del barco, nadie supo pararlo."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 102,
+     "expr_st": 3.29,
+     "dur_s": 9.2,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor. Pero ese  invierno, dentro del barco, nadie supo pararlo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Nadie",
+     "ini": 0.0,
+     "fin": 1.1,
+     "p": 0.968
+    },
+    {
+     "w": "ha",
+     "ini": 1.1,
+     "fin": 1.16,
+     "p": 0.993
+    },
+    {
+     "w": "demostrado",
+     "ini": 1.16,
+     "fin": 1.68,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 1.68,
+     "fin": 1.84,
+     "p": 0.992
+    },
+    {
+     "w": "del",
+     "ini": 1.84,
+     "fin": 2.0,
+     "p": 0.914
+    },
+    {
+     "w": "oso.",
+     "ini": 2.0,
+     "fin": 2.24,
+     "p": 0.807
+    },
+    {
+     "w": "El",
+     "ini": 2.92,
+     "fin": 3.02,
+     "p": 0.966
+    },
+    {
+     "w": "escorbuto",
+     "ini": 3.02,
+     "fin": 3.6,
+     "p": 0.869
+    },
+    {
+     "w": "lo",
+     "ini": 3.6,
+     "fin": 3.7,
+     "p": 0.998
+    },
+    {
+     "w": "explica",
+     "ini": 3.7,
+     "fin": 4.14,
+     "p": 0.998
+    },
+    {
+     "w": "mejor.",
+     "ini": 4.14,
+     "fin": 4.44,
+     "p": 0.999
+    },
+    {
+     "w": "Pero",
+     "ini": 5.32,
+     "fin": 5.58,
+     "p": 0.979
+    },
+    {
+     "w": "ese",
+     "ini": 5.58,
+     "fin": 5.8,
+     "p": 0.983
+    },
+    {
+     "w": "invierno,",
+     "ini": 5.8,
+     "fin": 6.3,
+     "p": 0.994
+    },
+    {
+     "w": "dentro",
+     "ini": 6.76,
+     "fin": 7.04,
+     "p": 0.996
+    },
+    {
+     "w": "del",
+     "ini": 7.04,
+     "fin": 7.32,
+     "p": 0.998
+    },
+    {
+     "w": "barco,",
+     "ini": 7.32,
+     "fin": 7.72,
+     "p": 0.996
+    },
+    {
+     "w": "nadie",
+     "ini": 8.16,
+     "fin": 8.36,
+     "p": 0.992
+    },
+    {
+     "w": "supo",
+     "ini": 8.36,
+     "fin": 8.74,
+     "p": 0.97
+    },
+    {
+     "w": "pararlo.",
+     "ini": 8.74,
+     "fin": 9.12,
+     "p": 0.969
+    }
+   ],
+   "frases": [
+    {
+     "id": "M10f",
+     "texto": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor. Pero ese invierno, dentro del barco, nadie supo pararlo.",
+     "ini": 0.0,
+     "fin": 9.12
+    }
+   ],
+   "final_db": -25.9,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.0,
+  "ganancia_global_db": 0.5,
+  "duracion_s": 27.57,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.969,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.427,
+ "media_f0_hz": 100.333
+}

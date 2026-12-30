@@ -1,0 +1,959 @@
+{
+ "guion": "munk1_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m02_3",
+   "texto": "Meten los barcos en la boca de un río, donde hoy está Churchill, en Canadá. Y dejan que el hielo se cierre. Munk se había preparado para un invierno como los de Noruega. Aquel no lo era.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 93,
+     "expr_st": 3.18,
+     "dur_s": 12.4,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.94,
+     "transcripcion": "Meten los barcos en la boca de un río, donde hoy está Churchill, en Canadá.  Y dejan que el hielo se cierre. Munch se había preparado para un invierno como los de Noruega. Aquel no lo era."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 97,
+     "expr_st": 3.17,
+     "dur_s": 12.24,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.937,
+     "transcripcion": "Meten los barcos en la boca de un río donde hoy está Churchill en Canadá y  dejan que el hielo se cierre. Munch se había preparado para un invierno como  los de Noruega. Aquel no lo era."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 93,
+     "expr_st": 2.35,
+     "dur_s": 12.48,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.813,
+     "transcripcion": "Meten los barcos en la boca de un río donde hoy está Churchill en Canadá y  dejan que el hielo se cierre. Munch se había preparado para un invierno como  los de Noruega. Aquel no lo era."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.84,
+     "dur_s": 11.68,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "Meten los barcos en la boca de un río, donde hoy está Churchill, en Canadá.  Y dejan que el hielo se cierre.  Munch se había preparado para un invierno como los de Noruega. Aquel no lo era."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 96,
+     "expr_st": 2.22,
+     "dur_s": 12.8,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.794,
+     "transcripcion": "Meten los barcos en la boca de un río donde hoy está Churchill en Canadá y  dejan que el hielo se cierre. Munch se había preparado para un invierno como  los de Noruega. Aquel no lo era."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.97,
+     "dur_s": 13.36,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "Meten los barcos en la boca de un río, donde hoy está Churchill, en Canadá, y dejan que el hielo se cierre.  Munch se había preparado para un invierno como los de Noruega. Aquel no lo era."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Meten",
+     "ini": 0.7,
+     "fin": 1.14,
+     "p": 0.866
+    },
+    {
+     "w": "los",
+     "ini": 1.14,
+     "fin": 1.26,
+     "p": 0.998
+    },
+    {
+     "w": "barcos",
+     "ini": 1.26,
+     "fin": 1.6,
+     "p": 0.983
+    },
+    {
+     "w": "en",
+     "ini": 1.6,
+     "fin": 1.74,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 1.74,
+     "fin": 1.82,
+     "p": 0.998
+    },
+    {
+     "w": "boca",
+     "ini": 1.82,
+     "fin": 2.0,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 2.0,
+     "fin": 2.18,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 2.18,
+     "fin": 2.3,
+     "p": 0.995
+    },
+    {
+     "w": "río,",
+     "ini": 2.3,
+     "fin": 2.58,
+     "p": 0.959
+    },
+    {
+     "w": "donde",
+     "ini": 2.96,
+     "fin": 3.2,
+     "p": 0.988
+    },
+    {
+     "w": "hoy",
+     "ini": 3.2,
+     "fin": 3.5,
+     "p": 0.995
+    },
+    {
+     "w": "está",
+     "ini": 3.5,
+     "fin": 3.72,
+     "p": 0.981
+    },
+    {
+     "w": "Churchill,",
+     "ini": 3.72,
+     "fin": 4.14,
+     "p": 0.987
+    },
+    {
+     "w": "en",
+     "ini": 4.72,
+     "fin": 4.82,
+     "p": 0.991
+    },
+    {
+     "w": "Canadá.",
+     "ini": 4.82,
+     "fin": 5.04,
+     "p": 0.995
+    },
+    {
+     "w": "Y",
+     "ini": 6.04,
+     "fin": 6.3,
+     "p": 0.904
+    },
+    {
+     "w": "dejan",
+     "ini": 6.3,
+     "fin": 6.56,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 6.56,
+     "fin": 6.72,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 6.72,
+     "fin": 6.82,
+     "p": 0.999
+    },
+    {
+     "w": "hielo",
+     "ini": 6.82,
+     "fin": 7.08,
+     "p": 0.991
+    },
+    {
+     "w": "se",
+     "ini": 7.08,
+     "fin": 7.18,
+     "p": 0.998
+    },
+    {
+     "w": "cierre.",
+     "ini": 7.18,
+     "fin": 7.56,
+     "p": 0.993
+    },
+    {
+     "w": "Munch",
+     "ini": 8.22,
+     "fin": 8.4,
+     "p": 0.609
+    },
+    {
+     "w": "se",
+     "ini": 8.4,
+     "fin": 8.54,
+     "p": 0.991
+    },
+    {
+     "w": "había",
+     "ini": 8.54,
+     "fin": 8.7,
+     "p": 0.994
+    },
+    {
+     "w": "preparado",
+     "ini": 8.7,
+     "fin": 9.2,
+     "p": 0.999
+    },
+    {
+     "w": "para",
+     "ini": 9.2,
+     "fin": 9.36,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 9.36,
+     "fin": 9.5,
+     "p": 0.999
+    },
+    {
+     "w": "invierno",
+     "ini": 9.5,
+     "fin": 9.92,
+     "p": 0.996
+    },
+    {
+     "w": "como",
+     "ini": 9.92,
+     "fin": 10.14,
+     "p": 0.973
+    },
+    {
+     "w": "los",
+     "ini": 10.14,
+     "fin": 10.28,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 10.28,
+     "fin": 10.4,
+     "p": 0.995
+    },
+    {
+     "w": "Noruega.",
+     "ini": 10.4,
+     "fin": 10.82,
+     "p": 0.984
+    },
+    {
+     "w": "Aquel",
+     "ini": 11.38,
+     "fin": 11.7,
+     "p": 0.876
+    },
+    {
+     "w": "no",
+     "ini": 11.7,
+     "fin": 11.84,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 11.84,
+     "fin": 11.96,
+     "p": 0.996
+    },
+    {
+     "w": "era.",
+     "ini": 11.96,
+     "fin": 12.16,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "M02e",
+     "texto": "Meten los barcos en la boca de un río, donde hoy está Churchill, en Canadá. Y dejan que el hielo se cierre.",
+     "ini": 0.7,
+     "fin": 7.56
+    },
+    {
+     "id": "M02f",
+     "texto": "Munk se había preparado para un invierno como los de Noruega. Aquel no lo era.",
+     "ini": 8.4,
+     "fin": 12.16
+    }
+   ],
+   "final_db": -67.4,
+   "pico_db": -11.5
+  },
+  {
+   "id": "m06_2",
+   "texto": "Y el cura llevaba un mes muerto. Pero en esos mismos días, Munk baja a tierra. Donde se ha ido la nieve, quedan bayas del otoño. Siguen frescas. Las recoge y las reparte. A los enfermos les sientan bien.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.897,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.72,
+     "dur_s": 15.68,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.795,
+     "transcripcion": "Y el cura llevaba un mes muerto. Pero en esos mismos días, Mung baja a tierra, donde se ha ido la nieve, quedan vallas del otoño. Sigan frescas. Las recoge y las reparte. A los enfermos le sientan bien."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.949,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 2.17,
+     "dur_s": 15.44,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "y el cura llevaba un mes muerto, pero en esos mismos días, Mung baja a tierra,  donde se ha ido la nieve, quedan vallas del otoño, siguen frescas, las recoge y las reparte,  a los enfermos les sientan bien."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.923,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.5,
+     "dur_s": 14.96,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "Y el cura llevaba un mes muerto. Pero en esos mismos días, Mung baja a tierra.  Donde se ha ido la nieve, quedan vallas del otoño. Sigan frescas, las recoge y las reparte.  A los enfermos les sientan bien."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.26,
+     "dur_s": 15.04,
+     "vocales_s": 4.19,
+     "atasco": false,
+     "total": 2.953,
+     "transcripcion": "y el cura llevaba un mes muerto, pero en esos mismos días, Munk baja a tierra,  donde se ha ido la nieve, quedan vallas del otoño, siguen frescas, las recoge y las reparte,  a los enfermos les sientan bien."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 3.29,
+     "dur_s": 16.32,
+     "vocales_s": 3.86,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "Y el cura llevaba un mes muerto. Pero en esos mismos días, Mung baja a tierra.  Donde se ha ido la nieve, quedan vallas del otoño. Sigan frescas.  Las recoge y las reparte. A los enfermos les sientan bien."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 2.86,
+     "dur_s": 15.84,
+     "vocales_s": 3.98,
+     "atasco": false,
+     "total": 2.842,
+     "transcripcion": "y el cura llevaba un mes muerto, pero en esos mismos días, Mung baja a tierra,  donde se ha ido la nieve, quedan vallas del otoño.  Sigan frescas, las recoge y las reparte, a los enfermos les sientan bien."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "y",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.469
+    },
+    {
+     "w": "el",
+     "ini": 0.8,
+     "fin": 0.9,
+     "p": 0.963
+    },
+    {
+     "w": "cura",
+     "ini": 0.9,
+     "fin": 1.2,
+     "p": 0.895
+    },
+    {
+     "w": "llevaba",
+     "ini": 1.2,
+     "fin": 1.52,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 1.52,
+     "fin": 1.68,
+     "p": 0.991
+    },
+    {
+     "w": "mes",
+     "ini": 1.68,
+     "fin": 1.86,
+     "p": 0.999
+    },
+    {
+     "w": "muerto,",
+     "ini": 1.86,
+     "fin": 2.24,
+     "p": 0.997
+    },
+    {
+     "w": "pero",
+     "ini": 3.0,
+     "fin": 3.28,
+     "p": 0.978
+    },
+    {
+     "w": "en",
+     "ini": 3.28,
+     "fin": 3.42,
+     "p": 0.98
+    },
+    {
+     "w": "esos",
+     "ini": 3.42,
+     "fin": 3.62,
+     "p": 0.994
+    },
+    {
+     "w": "mismos",
+     "ini": 3.62,
+     "fin": 3.94,
+     "p": 0.991
+    },
+    {
+     "w": "días,",
+     "ini": 3.94,
+     "fin": 4.3,
+     "p": 0.994
+    },
+    {
+     "w": "Munk",
+     "ini": 4.78,
+     "fin": 5.12,
+     "p": 0.516
+    },
+    {
+     "w": "baja",
+     "ini": 5.12,
+     "fin": 5.42,
+     "p": 0.973
+    },
+    {
+     "w": "a",
+     "ini": 5.42,
+     "fin": 5.6,
+     "p": 0.984
+    },
+    {
+     "w": "tierra,",
+     "ini": 5.6,
+     "fin": 5.82,
+     "p": 0.983
+    },
+    {
+     "w": "donde",
+     "ini": 6.52,
+     "fin": 6.76,
+     "p": 0.979
+    },
+    {
+     "w": "se",
+     "ini": 6.76,
+     "fin": 7.02,
+     "p": 0.972
+    },
+    {
+     "w": "ha",
+     "ini": 7.02,
+     "fin": 7.12,
+     "p": 0.988
+    },
+    {
+     "w": "ido",
+     "ini": 7.12,
+     "fin": 7.26,
+     "p": 0.989
+    },
+    {
+     "w": "la",
+     "ini": 7.26,
+     "fin": 7.44,
+     "p": 0.997
+    },
+    {
+     "w": "nieve,",
+     "ini": 7.44,
+     "fin": 7.72,
+     "p": 0.997
+    },
+    {
+     "w": "quedan",
+     "ini": 8.2,
+     "fin": 8.46,
+     "p": 0.945
+    },
+    {
+     "w": "vallas",
+     "ini": 8.46,
+     "fin": 8.76,
+     "p": 0.84
+    },
+    {
+     "w": "del",
+     "ini": 8.76,
+     "fin": 8.9,
+     "p": 0.958
+    },
+    {
+     "w": "otoño,",
+     "ini": 8.9,
+     "fin": 9.26,
+     "p": 0.994
+    },
+    {
+     "w": "siguen",
+     "ini": 10.06,
+     "fin": 10.34,
+     "p": 0.988
+    },
+    {
+     "w": "frescas,",
+     "ini": 10.34,
+     "fin": 10.78,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 11.48,
+     "fin": 11.58,
+     "p": 0.968
+    },
+    {
+     "w": "recoge",
+     "ini": 11.58,
+     "fin": 12.02,
+     "p": 0.952
+    },
+    {
+     "w": "y",
+     "ini": 12.02,
+     "fin": 12.12,
+     "p": 0.995
+    },
+    {
+     "w": "las",
+     "ini": 12.12,
+     "fin": 12.26,
+     "p": 0.918
+    },
+    {
+     "w": "reparte,",
+     "ini": 12.26,
+     "fin": 12.62,
+     "p": 0.968
+    },
+    {
+     "w": "a",
+     "ini": 13.32,
+     "fin": 13.44,
+     "p": 0.989
+    },
+    {
+     "w": "los",
+     "ini": 13.44,
+     "fin": 13.58,
+     "p": 1.0
+    },
+    {
+     "w": "enfermos",
+     "ini": 13.58,
+     "fin": 14.06,
+     "p": 0.998
+    },
+    {
+     "w": "les",
+     "ini": 14.06,
+     "fin": 14.2,
+     "p": 0.549
+    },
+    {
+     "w": "sientan",
+     "ini": 14.2,
+     "fin": 14.58,
+     "p": 0.957
+    },
+    {
+     "w": "bien.",
+     "ini": 14.58,
+     "fin": 14.74,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "M06c",
+     "texto": "Y el cura llevaba un mes muerto.",
+     "ini": 0.0,
+     "fin": 2.24
+    },
+    {
+     "id": "M06d",
+     "texto": "Pero en esos mismos días, Munk baja a tierra. Donde se ha ido la nieve, quedan bayas del otoño. Siguen frescas.",
+     "ini": 3.0,
+     "fin": 10.78
+    },
+    {
+     "id": "M06e",
+     "texto": "Las recoge y las reparte. A los enfermos les sientan bien.",
+     "ini": 11.48,
+     "fin": 14.74
+    }
+   ],
+   "final_db": -71.8,
+   "pico_db": -11.0
+  },
+  {
+   "id": "m10_4",
+   "texto": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas. Y la gran oleada de enfermos llegó casi cuatro meses después.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 3.05,
+     "dur_s": 9.04,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas.  Y la gran oleada de enfermos llegó casi cuatro meses después."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.923,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.56,
+     "dur_s": 8.64,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "Hay algo que no encaja, la triquina suele dar la cara en días o semanas, y la grano  leada de enfermos llegó casi cuatro meses después."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 94,
+     "expr_st": 2.61,
+     "dur_s": 8.88,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.881,
+     "transcripcion": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas, y la gran oleada  de enfermos llegó casi cuatro meses después."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.923,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 9.76,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas, y la grano  leada de enfermos llegó casi cuatro meses después."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.13,
+     "dur_s": 9.28,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Hay algo que no encaja, la triquina suele dar la cara en días o semanas y la gran oleada  de enfermos llegó casi cuatro meses después."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.04,
+     "dur_s": 8.96,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas, y la grano  leada de enfermos llegó casi cuatro meses después."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hay",
+     "ini": 0.0,
+     "fin": 0.52,
+     "p": 0.819
+    },
+    {
+     "w": "algo",
+     "ini": 0.52,
+     "fin": 0.76,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 0.76,
+     "fin": 0.94,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 0.94,
+     "fin": 1.08,
+     "p": 0.999
+    },
+    {
+     "w": "encaja,",
+     "ini": 1.08,
+     "fin": 1.52,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 2.14,
+     "fin": 2.38,
+     "p": 0.938
+    },
+    {
+     "w": "triquina",
+     "ini": 2.38,
+     "fin": 2.8,
+     "p": 0.762
+    },
+    {
+     "w": "suele",
+     "ini": 2.8,
+     "fin": 3.1,
+     "p": 0.997
+    },
+    {
+     "w": "dar",
+     "ini": 3.1,
+     "fin": 3.3,
+     "p": 0.951
+    },
+    {
+     "w": "la",
+     "ini": 3.3,
+     "fin": 3.46,
+     "p": 0.995
+    },
+    {
+     "w": "cara",
+     "ini": 3.46,
+     "fin": 3.7,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 3.7,
+     "fin": 3.86,
+     "p": 0.996
+    },
+    {
+     "w": "días",
+     "ini": 3.86,
+     "fin": 4.14,
+     "p": 0.932
+    },
+    {
+     "w": "o",
+     "ini": 4.14,
+     "fin": 4.34,
+     "p": 0.995
+    },
+    {
+     "w": "semanas",
+     "ini": 4.34,
+     "fin": 4.68,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 4.68,
+     "fin": 5.56,
+     "p": 0.74
+    },
+    {
+     "w": "la",
+     "ini": 5.56,
+     "fin": 5.7,
+     "p": 0.995
+    },
+    {
+     "w": "gran",
+     "ini": 5.7,
+     "fin": 5.9,
+     "p": 0.969
+    },
+    {
+     "w": "oleada",
+     "ini": 5.9,
+     "fin": 6.32,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 6.32,
+     "fin": 6.48,
+     "p": 0.999
+    },
+    {
+     "w": "enfermos",
+     "ini": 6.48,
+     "fin": 6.96,
+     "p": 0.994
+    },
+    {
+     "w": "llegó",
+     "ini": 6.96,
+     "fin": 7.18,
+     "p": 0.939
+    },
+    {
+     "w": "casi",
+     "ini": 7.18,
+     "fin": 7.56,
+     "p": 0.994
+    },
+    {
+     "w": "cuatro",
+     "ini": 7.56,
+     "fin": 7.88,
+     "p": 0.838
+    },
+    {
+     "w": "meses",
+     "ini": 7.88,
+     "fin": 8.24,
+     "p": 0.998
+    },
+    {
+     "w": "después.",
+     "ini": 8.24,
+     "fin": 8.62,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "M10e",
+     "texto": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas. Y la gran oleada de enfermos llegó casi cuatro meses después.",
+     "ini": 0.0,
+     "fin": 8.62
+    }
+   ],
+   "final_db": -50.3,
+   "pico_db": -13.0
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 37.28,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.982,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.19,
+ "media_f0_hz": 96.667
+}

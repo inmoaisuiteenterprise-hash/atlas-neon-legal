@@ -1,0 +1,773 @@
+{
+ "guion": "munk1_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m03_3",
+   "texto": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.67,
+     "dur_s": 5.68,
+     "vocales_s": 4.05,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.45,
+     "dur_s": 5.44,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 3.004,
+     "transcripcion": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.01,
+     "dur_s": 4.8,
+     "vocales_s": 4.79,
+     "atasco": false,
+     "total": 2.938,
+     "transcripcion": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 91,
+     "expr_st": 2.26,
+     "dur_s": 5.12,
+     "vocales_s": 4.49,
+     "atasco": false,
+     "total": 2.826,
+     "transcripcion": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 2.16,
+     "dur_s": 5.36,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.81,
+     "transcripcion": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.61,
+     "dur_s": 4.96,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Más",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.907
+    },
+    {
+     "w": "de",
+     "ini": 0.88,
+     "fin": 1.02,
+     "p": 0.998
+    },
+    {
+     "w": "tres",
+     "ini": 1.02,
+     "fin": 1.28,
+     "p": 0.946
+    },
+    {
+     "w": "siglos",
+     "ini": 1.28,
+     "fin": 1.62,
+     "p": 0.994
+    },
+    {
+     "w": "después,",
+     "ini": 1.62,
+     "fin": 2.04,
+     "p": 0.998
+    },
+    {
+     "w": "alguien",
+     "ini": 2.74,
+     "fin": 3.1,
+     "p": 0.987
+    },
+    {
+     "w": "volvería",
+     "ini": 3.1,
+     "fin": 3.66,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 3.66,
+     "fin": 3.74,
+     "p": 0.983
+    },
+    {
+     "w": "leer",
+     "ini": 3.74,
+     "fin": 3.86,
+     "p": 0.981
+    },
+    {
+     "w": "esa",
+     "ini": 3.86,
+     "fin": 4.16,
+     "p": 0.994
+    },
+    {
+     "w": "línea",
+     "ini": 4.16,
+     "fin": 4.4,
+     "p": 0.995
+    },
+    {
+     "w": "con",
+     "ini": 4.4,
+     "fin": 4.66,
+     "p": 0.998
+    },
+    {
+     "w": "otros",
+     "ini": 4.66,
+     "fin": 4.9,
+     "p": 0.997
+    },
+    {
+     "w": "ojos.",
+     "ini": 4.9,
+     "fin": 5.2,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "M03d",
+     "texto": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos.",
+     "ini": 0.0,
+     "fin": 5.2
+    }
+   ],
+   "final_db": -28.3,
+   "pico_db": -13.7
+  },
+  {
+   "id": "m07_2",
+   "texto": "El uno de abril muere su sobrino, Erik. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 98,
+     "expr_st": 3.66,
+     "dur_s": 8.88,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.959,
+     "transcripcion": "El 1 de abril muere su sobrino, Eric. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.92,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.3,
+     "dur_s": 8.96,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.753,
+     "transcripcion": "El 1 de abril muere su sobrino, Eric. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.92,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 92,
+     "expr_st": 2.71,
+     "dur_s": 8.88,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "El 1 de abril muere su sobrino, Eric. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.67,
+     "dur_s": 8.88,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.809,
+     "transcripcion": "El 1 de abril muere su sobrino, Eric. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 2.91,
+     "dur_s": 9.6,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "El 1 de abril muere su sobrino, Eric. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.846,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.63,
+     "dur_s": 8.16,
+     "vocales_s": 5.51,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "El 1 de abril muere su sobrino, Eric, en paz cuando necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.817
+    },
+    {
+     "w": "1",
+     "ini": 0.86,
+     "fin": 0.98,
+     "p": 0.875
+    },
+    {
+     "w": "de",
+     "ini": 0.98,
+     "fin": 1.16,
+     "p": 0.987
+    },
+    {
+     "w": "abril",
+     "ini": 1.16,
+     "fin": 1.4,
+     "p": 0.953
+    },
+    {
+     "w": "muere",
+     "ini": 1.4,
+     "fin": 1.64,
+     "p": 0.964
+    },
+    {
+     "w": "su",
+     "ini": 1.64,
+     "fin": 1.78,
+     "p": 0.988
+    },
+    {
+     "w": "sobrino,",
+     "ini": 1.78,
+     "fin": 2.24,
+     "p": 0.986
+    },
+    {
+     "w": "Eric.",
+     "ini": 2.72,
+     "fin": 2.92,
+     "p": 0.584
+    },
+    {
+     "w": "En",
+     "ini": 3.62,
+     "fin": 3.86,
+     "p": 0.936
+    },
+    {
+     "w": "Pascua",
+     "ini": 3.86,
+     "fin": 4.22,
+     "p": 0.658
+    },
+    {
+     "w": "necesita",
+     "ini": 4.22,
+     "fin": 4.56,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 4.56,
+     "fin": 4.86,
+     "p": 0.984
+    },
+    {
+     "w": "nuevo",
+     "ini": 4.86,
+     "fin": 5.02,
+     "p": 0.998
+    },
+    {
+     "w": "patrón",
+     "ini": 5.02,
+     "fin": 5.5,
+     "p": 0.976
+    },
+    {
+     "w": "para",
+     "ini": 5.5,
+     "fin": 5.64,
+     "p": 0.99
+    },
+    {
+     "w": "el",
+     "ini": 5.64,
+     "fin": 5.76,
+     "p": 0.996
+    },
+    {
+     "w": "barco.",
+     "ini": 5.76,
+     "fin": 6.12,
+     "p": 0.995
+    },
+    {
+     "w": "Nombra",
+     "ini": 6.72,
+     "fin": 7.2,
+     "p": 0.846
+    },
+    {
+     "w": "a",
+     "ini": 7.2,
+     "fin": 7.32,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 7.32,
+     "fin": 7.46,
+     "p": 0.997
+    },
+    {
+     "w": "hombre",
+     "ini": 7.46,
+     "fin": 7.68,
+     "p": 0.991
+    },
+    {
+     "w": "que",
+     "ini": 7.68,
+     "fin": 7.84,
+     "p": 0.986
+    },
+    {
+     "w": "también",
+     "ini": 7.84,
+     "fin": 8.14,
+     "p": 0.988
+    },
+    {
+     "w": "está",
+     "ini": 8.14,
+     "fin": 8.4,
+     "p": 0.986
+    },
+    {
+     "w": "enfermo.",
+     "ini": 8.4,
+     "fin": 8.8,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "M07c",
+     "texto": "El uno de abril muere su sobrino, Erik.",
+     "ini": 0.0,
+     "fin": 2.24
+    },
+    {
+     "id": "M07d",
+     "texto": "En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo.",
+     "ini": 3.62,
+     "fin": 8.8
+    }
+   ],
+   "final_db": -32.5,
+   "pico_db": -11.8
+  },
+  {
+   "id": "m11_2",
+   "texto": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo. Dos días más tarde, todavía lo oyen aullar.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.741,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 110,
+     "expr_st": 2.81,
+     "dur_s": 12.64,
+     "vocales_s": 3.88,
+     "atasco": false,
+     "total": 2.65,
+     "transcripcion": "Llevan un perro. A los cuatro días, un oso se acerca al barco.  El perro salta detrás de él y se pierde en el hielo.  Dos días más tarde, todavía lo oyen a huyar."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.741,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.7,
+     "dur_s": 13.12,
+     "vocales_s": 3.73,
+     "atasco": false,
+     "total": 2.634,
+     "transcripcion": "Llevan un perro. A los cuatro días, un oso se acerca al barco.  El perro salta detrás de él y se pierde en el hielo.  Dos días más tarde, todavía lo oyen a huyar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.38,
+     "dur_s": 11.36,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo dos días más tarde. Todavía lo oyen aullar."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.741,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 2.77,
+     "dur_s": 11.28,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.643,
+     "transcripcion": "Llevan un perro. A los cuatro días un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo.  Dos días más tarde, todavía lo oyen a huyar."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.741,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 2.59,
+     "dur_s": 13.04,
+     "vocales_s": 3.76,
+     "atasco": false,
+     "total": 2.618,
+     "transcripcion": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo.  Dos días más tarde, todavía lo oyen a huyar."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.741,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.11,
+     "dur_s": 12.24,
+     "vocales_s": 4.0,
+     "atasco": false,
+     "total": 2.694,
+     "transcripcion": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo.  Dos días más tarde, todavía lo oyen a huyar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Llevan",
+     "ini": 0.0,
+     "fin": 0.96,
+     "p": 0.903
+    },
+    {
+     "w": "un",
+     "ini": 0.96,
+     "fin": 1.1,
+     "p": 0.998
+    },
+    {
+     "w": "perro.",
+     "ini": 1.1,
+     "fin": 1.44,
+     "p": 0.996
+    },
+    {
+     "w": "A",
+     "ini": 2.14,
+     "fin": 2.28,
+     "p": 0.991
+    },
+    {
+     "w": "los",
+     "ini": 2.28,
+     "fin": 2.42,
+     "p": 0.999
+    },
+    {
+     "w": "cuatro",
+     "ini": 2.42,
+     "fin": 2.66,
+     "p": 0.918
+    },
+    {
+     "w": "días,",
+     "ini": 2.66,
+     "fin": 3.02,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 3.42,
+     "fin": 3.56,
+     "p": 0.997
+    },
+    {
+     "w": "oso",
+     "ini": 3.56,
+     "fin": 3.8,
+     "p": 0.875
+    },
+    {
+     "w": "se",
+     "ini": 3.8,
+     "fin": 4.0,
+     "p": 0.999
+    },
+    {
+     "w": "acerca",
+     "ini": 4.0,
+     "fin": 4.26,
+     "p": 0.974
+    },
+    {
+     "w": "al",
+     "ini": 4.26,
+     "fin": 4.46,
+     "p": 0.937
+    },
+    {
+     "w": "barco.",
+     "ini": 4.46,
+     "fin": 4.82,
+     "p": 0.994
+    },
+    {
+     "w": "El",
+     "ini": 5.56,
+     "fin": 5.68,
+     "p": 0.989
+    },
+    {
+     "w": "perro",
+     "ini": 5.68,
+     "fin": 6.0,
+     "p": 0.999
+    },
+    {
+     "w": "salta",
+     "ini": 6.0,
+     "fin": 6.38,
+     "p": 0.95
+    },
+    {
+     "w": "detrás",
+     "ini": 6.38,
+     "fin": 6.78,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 6.78,
+     "fin": 6.9,
+     "p": 0.996
+    },
+    {
+     "w": "él",
+     "ini": 6.9,
+     "fin": 7.1,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 7.1,
+     "fin": 7.54,
+     "p": 0.754
+    },
+    {
+     "w": "se",
+     "ini": 7.54,
+     "fin": 7.64,
+     "p": 0.998
+    },
+    {
+     "w": "pierde",
+     "ini": 7.64,
+     "fin": 8.0,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 8.0,
+     "fin": 8.1,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 8.1,
+     "fin": 8.2,
+     "p": 0.999
+    },
+    {
+     "w": "hielo",
+     "ini": 8.2,
+     "fin": 8.64,
+     "p": 0.994
+    },
+    {
+     "w": "dos",
+     "ini": 8.64,
+     "fin": 8.9,
+     "p": 0.671
+    },
+    {
+     "w": "días",
+     "ini": 8.9,
+     "fin": 9.14,
+     "p": 0.998
+    },
+    {
+     "w": "más",
+     "ini": 9.14,
+     "fin": 9.36,
+     "p": 0.99
+    },
+    {
+     "w": "tarde.",
+     "ini": 9.36,
+     "fin": 9.66,
+     "p": 0.999
+    },
+    {
+     "w": "Todavía",
+     "ini": 10.04,
+     "fin": 10.42,
+     "p": 0.986
+    },
+    {
+     "w": "lo",
+     "ini": 10.42,
+     "fin": 10.62,
+     "p": 0.983
+    },
+    {
+     "w": "oyen",
+     "ini": 10.62,
+     "fin": 10.9,
+     "p": 0.646
+    },
+    {
+     "w": "aullar.",
+     "ini": 10.9,
+     "fin": 11.22,
+     "p": 0.553
+    }
+   ],
+   "frases": [
+    {
+     "id": "M11c",
+     "texto": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo.",
+     "ini": 0.0,
+     "fin": 8.64
+    },
+    {
+     "id": "M11d",
+     "texto": "Dos días más tarde, todavía lo oyen aullar.",
+     "ini": 8.64,
+     "fin": 11.22
+    }
+   ],
+   "final_db": -42.9,
+   "pico_db": -11.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 25.8,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.973,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.497,
+ "media_f0_hz": 97.667
+}

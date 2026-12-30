@@ -1,0 +1,965 @@
+{
+ "guion": "munk1_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m02_2",
+   "texto": "En septiembre entran en una bahía enorme. Un temporal los separa. Munk enciende un fuego en tierra para que el otro barco lo encuentre. Dos días después aparece. Pero la salida, no. Y ya está nevando.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.944,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.16,
+     "dur_s": 14.08,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "En septiembre entran en una bahía enorme. Un temporal lo separa. Munch enciende un fuego en  tierra para que el otro barco lo encuentre. Dos días después aparece. Pero la salida,  no. Y ya está nevando."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.689,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 3.44,
+     "dur_s": 14.64,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.694,
+     "transcripcion": "En septiembre entran en una bahía enorme. Un temporal lo separa. Munch enciende un fuego en tierra para que el otro barco lo encuentre.  Dos días después aparece. Pero la salida, no. Y ya están evando."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.689,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 3.17,
+     "dur_s": 15.04,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.653,
+     "transcripcion": "En septiembre entran en una bahía enorme. Un temporal lo separa. Múnke enciende un fuego en tierra para que el otro barco lo encuentre.  Dos días después aparece, pero la salida, no. Y ya están evando."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 3.33,
+     "dur_s": 14.16,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "En septiembre entran en una bahía enorme. Un temporal lo separa. Munk enciende un fuego en tierra para que el otro barco lo encuentre.  Dos días después aparece. Pero la salida, no. Y ya está nevando."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.944,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.96,
+     "dur_s": 14.64,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.879,
+     "transcripcion": "En septiembre entran en una bahía enorme. Un temporal lo separa. Munch enciende un fuego en tierra para que el otro barco lo encuentre.  Dos días después aparece. Pero la salida, no. Y ya está nevando."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.944,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.39,
+     "dur_s": 12.96,
+     "vocales_s": 5.09,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "En septiembre entran en una bahía enorme. Un temporal lo separa.  Múnke enciende un fuego en tierra para que el otro barco lo encuentre.  Dos días después aparece, pero la salida no. Y ya está nevando."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.891
+    },
+    {
+     "w": "septiembre",
+     "ini": 0.78,
+     "fin": 1.28,
+     "p": 0.989
+    },
+    {
+     "w": "entran",
+     "ini": 1.28,
+     "fin": 1.76,
+     "p": 0.966
+    },
+    {
+     "w": "en",
+     "ini": 1.76,
+     "fin": 1.9,
+     "p": 0.995
+    },
+    {
+     "w": "una",
+     "ini": 1.9,
+     "fin": 2.06,
+     "p": 0.994
+    },
+    {
+     "w": "bahía",
+     "ini": 2.06,
+     "fin": 2.4,
+     "p": 0.859
+    },
+    {
+     "w": "enorme.",
+     "ini": 2.4,
+     "fin": 2.7,
+     "p": 0.999
+    },
+    {
+     "w": "Un",
+     "ini": 3.58,
+     "fin": 3.72,
+     "p": 0.991
+    },
+    {
+     "w": "temporal",
+     "ini": 3.72,
+     "fin": 4.08,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 4.08,
+     "fin": 4.3,
+     "p": 0.966
+    },
+    {
+     "w": "separa.",
+     "ini": 4.3,
+     "fin": 4.78,
+     "p": 0.989
+    },
+    {
+     "w": "Munk",
+     "ini": 5.44,
+     "fin": 5.76,
+     "p": 0.466
+    },
+    {
+     "w": "enciende",
+     "ini": 5.76,
+     "fin": 6.26,
+     "p": 0.983
+    },
+    {
+     "w": "un",
+     "ini": 6.26,
+     "fin": 6.36,
+     "p": 0.994
+    },
+    {
+     "w": "fuego",
+     "ini": 6.36,
+     "fin": 6.56,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 6.56,
+     "fin": 6.76,
+     "p": 0.992
+    },
+    {
+     "w": "tierra",
+     "ini": 6.76,
+     "fin": 7.02,
+     "p": 0.995
+    },
+    {
+     "w": "para",
+     "ini": 7.02,
+     "fin": 7.24,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 7.24,
+     "fin": 7.4,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 7.4,
+     "fin": 7.5,
+     "p": 0.995
+    },
+    {
+     "w": "otro",
+     "ini": 7.5,
+     "fin": 7.66,
+     "p": 0.998
+    },
+    {
+     "w": "barco",
+     "ini": 7.66,
+     "fin": 8.02,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 8.02,
+     "fin": 8.12,
+     "p": 0.997
+    },
+    {
+     "w": "encuentre.",
+     "ini": 8.12,
+     "fin": 8.6,
+     "p": 0.97
+    },
+    {
+     "w": "Dos",
+     "ini": 9.36,
+     "fin": 9.5,
+     "p": 0.963
+    },
+    {
+     "w": "días",
+     "ini": 9.5,
+     "fin": 9.78,
+     "p": 0.998
+    },
+    {
+     "w": "después",
+     "ini": 9.78,
+     "fin": 10.06,
+     "p": 0.998
+    },
+    {
+     "w": "aparece.",
+     "ini": 10.06,
+     "fin": 10.48,
+     "p": 0.981
+    },
+    {
+     "w": "Pero",
+     "ini": 11.2,
+     "fin": 11.42,
+     "p": 0.975
+    },
+    {
+     "w": "la",
+     "ini": 11.42,
+     "fin": 11.56,
+     "p": 0.992
+    },
+    {
+     "w": "salida,",
+     "ini": 11.56,
+     "fin": 11.96,
+     "p": 0.996
+    },
+    {
+     "w": "no.",
+     "ini": 12.26,
+     "fin": 12.48,
+     "p": 0.976
+    },
+    {
+     "w": "Y",
+     "ini": 13.02,
+     "fin": 13.16,
+     "p": 0.961
+    },
+    {
+     "w": "ya",
+     "ini": 13.16,
+     "fin": 13.32,
+     "p": 0.996
+    },
+    {
+     "w": "está",
+     "ini": 13.32,
+     "fin": 13.48,
+     "p": 0.875
+    },
+    {
+     "w": "nevando.",
+     "ini": 13.48,
+     "fin": 13.84,
+     "p": 0.882
+    }
+   ],
+   "frases": [
+    {
+     "id": "M02c",
+     "texto": "En septiembre entran en una bahía enorme. Un temporal los separa. Munk enciende un fuego en tierra para que el otro barco lo encuentre.",
+     "ini": 0.0,
+     "fin": 8.6
+    },
+    {
+     "id": "M02d",
+     "texto": "Dos días después aparece. Pero la salida, no. Y ya está nevando.",
+     "ini": 9.36,
+     "fin": 13.84
+    }
+   ],
+   "final_db": -83.5,
+   "pico_db": -11.5
+  },
+  {
+   "id": "m06_1",
+   "texto": "En marzo muere el cirujano. Munk abre su caja. Está llena de frascos, y todos los nombres están en latín. Entonces cuenta algo peor. El cirujano tampoco los entendía. Cuando buscaba un remedio, se lo tenía que leer el cura.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.67,
+     "dur_s": 16.8,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.866,
+     "transcripcion": "En marzo muere el cirujano. Mung abre su caja. Está llena de frascos y todos los nombres están en latín.  Entonces cuenta algo peor. El cirujano tampoco los entendía. Cuando buscaba un remedio, se lo tenía que leer el cura."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 16.08,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "En marzo muere el cirujano, Munch abre su caja, está llena de frascos y todos los nombres están en latín.  Entonces cuenta algo peor, el cirujano tampoco los entendía, cuando buscaba un remedio se lo tenía que leer el cura."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.995,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 3.59,
+     "dur_s": 15.92,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 3.031,
+     "transcripcion": "En marzo muere el cirujano.  Munk abre su caja, está llena de frascos y todos los nombres están en latín.  Entonces cuenta algo peor.  El cirujano tampoco los entendía.  Cuando buscaba un remedio, se lo tenía que leer el cura."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 101,
+     "expr_st": 3.47,
+     "dur_s": 14.8,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.988,
+     "transcripcion": "En marzo muere el cirujano, Mung abre su caja, está llena de frascos y todos los nombres están en latín.  Entonces cuenta algo peor. El cirujano tampoco los entendía. Cuando buscaba un remedio, se lo tenía que leer el cura."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.95,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 3.16,
+     "dur_s": 15.76,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "En marzo, muere el cirujano.  Moon cabre su caja, está llena de frascos y todos los nombres están en latín.  Entonces cuenta algo peor.  El cirujano tampoco los entendía, cuando buscaba un remedio, se lo tenía que leer el cura."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 106,
+     "expr_st": 3.62,
+     "dur_s": 16.48,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 3.033,
+     "transcripcion": "En marzo muere el cirujano. Munk abre su caja. Está llena de frascos y todos los  nombres están en latín. Entonces cuenta algo peor. El cirujano tampoco los entendía.  Cuando buscaba un remedio, se lo tenía que leer el cura."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 1.1,
+     "p": 0.775
+    },
+    {
+     "w": "marzo",
+     "ini": 1.1,
+     "fin": 1.42,
+     "p": 0.969
+    },
+    {
+     "w": "muere",
+     "ini": 1.42,
+     "fin": 1.66,
+     "p": 0.924
+    },
+    {
+     "w": "el",
+     "ini": 1.66,
+     "fin": 1.78,
+     "p": 0.989
+    },
+    {
+     "w": "cirujano.",
+     "ini": 1.78,
+     "fin": 2.26,
+     "p": 0.979
+    },
+    {
+     "w": "Munk",
+     "ini": 3.02,
+     "fin": 3.38,
+     "p": 0.56
+    },
+    {
+     "w": "abre",
+     "ini": 3.38,
+     "fin": 3.72,
+     "p": 0.995
+    },
+    {
+     "w": "su",
+     "ini": 3.72,
+     "fin": 3.9,
+     "p": 0.998
+    },
+    {
+     "w": "caja.",
+     "ini": 3.9,
+     "fin": 4.28,
+     "p": 0.996
+    },
+    {
+     "w": "Está",
+     "ini": 4.84,
+     "fin": 5.02,
+     "p": 0.924
+    },
+    {
+     "w": "llena",
+     "ini": 5.02,
+     "fin": 5.32,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 5.32,
+     "fin": 5.44,
+     "p": 0.999
+    },
+    {
+     "w": "frascos",
+     "ini": 5.44,
+     "fin": 5.96,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 5.96,
+     "fin": 6.46,
+     "p": 0.614
+    },
+    {
+     "w": "todos",
+     "ini": 6.46,
+     "fin": 6.68,
+     "p": 0.996
+    },
+    {
+     "w": "los",
+     "ini": 6.68,
+     "fin": 6.92,
+     "p": 0.999
+    },
+    {
+     "w": "nombres",
+     "ini": 6.92,
+     "fin": 7.22,
+     "p": 0.993
+    },
+    {
+     "w": "están",
+     "ini": 7.22,
+     "fin": 7.54,
+     "p": 0.992
+    },
+    {
+     "w": "en",
+     "ini": 7.54,
+     "fin": 7.66,
+     "p": 0.996
+    },
+    {
+     "w": "latín.",
+     "ini": 7.66,
+     "fin": 8.1,
+     "p": 0.988
+    },
+    {
+     "w": "Entonces",
+     "ini": 8.84,
+     "fin": 9.36,
+     "p": 0.977
+    },
+    {
+     "w": "cuenta",
+     "ini": 9.36,
+     "fin": 9.74,
+     "p": 0.966
+    },
+    {
+     "w": "algo",
+     "ini": 9.74,
+     "fin": 10.04,
+     "p": 0.998
+    },
+    {
+     "w": "peor.",
+     "ini": 10.04,
+     "fin": 10.4,
+     "p": 1.0
+    },
+    {
+     "w": "El",
+     "ini": 11.12,
+     "fin": 11.24,
+     "p": 0.989
+    },
+    {
+     "w": "cirujano",
+     "ini": 11.24,
+     "fin": 11.7,
+     "p": 0.993
+    },
+    {
+     "w": "tampoco",
+     "ini": 11.7,
+     "fin": 12.0,
+     "p": 0.995
+    },
+    {
+     "w": "los",
+     "ini": 12.0,
+     "fin": 12.32,
+     "p": 0.973
+    },
+    {
+     "w": "entendía.",
+     "ini": 12.32,
+     "fin": 12.84,
+     "p": 0.998
+    },
+    {
+     "w": "Cuando",
+     "ini": 13.46,
+     "fin": 13.62,
+     "p": 0.986
+    },
+    {
+     "w": "buscaba",
+     "ini": 13.62,
+     "fin": 14.04,
+     "p": 0.992
+    },
+    {
+     "w": "un",
+     "ini": 14.04,
+     "fin": 14.14,
+     "p": 0.995
+    },
+    {
+     "w": "remedio,",
+     "ini": 14.14,
+     "fin": 14.66,
+     "p": 0.993
+    },
+    {
+     "w": "se",
+     "ini": 15.02,
+     "fin": 15.16,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 15.16,
+     "fin": 15.28,
+     "p": 0.985
+    },
+    {
+     "w": "tenía",
+     "ini": 15.28,
+     "fin": 15.48,
+     "p": 0.987
+    },
+    {
+     "w": "que",
+     "ini": 15.48,
+     "fin": 15.68,
+     "p": 0.998
+    },
+    {
+     "w": "leer",
+     "ini": 15.68,
+     "fin": 15.88,
+     "p": 0.98
+    },
+    {
+     "w": "el",
+     "ini": 15.88,
+     "fin": 16.04,
+     "p": 0.985
+    },
+    {
+     "w": "cura.",
+     "ini": 16.04,
+     "fin": 16.38,
+     "p": 0.96
+    }
+   ],
+   "frases": [
+    {
+     "id": "M06a",
+     "texto": "En marzo muere el cirujano. Munk abre su caja. Está llena de frascos, y todos los nombres están en latín.",
+     "ini": 0.0,
+     "fin": 8.1
+    },
+    {
+     "id": "M06b",
+     "texto": "Entonces cuenta algo peor. El cirujano tampoco los entendía. Cuando buscaba un remedio, se lo tenía que leer el cura.",
+     "ini": 8.84,
+     "fin": 16.38
+    }
+   ],
+   "final_db": -41.1,
+   "pico_db": -11.5
+  },
+  {
+   "id": "m10_3",
+   "texto": "La carne de oso puede llevar un parásito, la triquina. Solo es segura si se cocina bien. Y aquella se hirvió muy poco. La de Munk iba asada.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.964,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.43,
+     "dur_s": 11.36,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "La carne de oso puede llevar un parásito, la triquina, solo es segura si se cocina bien y aquella se hirvió muy poco.  La de Munch iba asada."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.693,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 93,
+     "expr_st": 2.85,
+     "dur_s": 9.76,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.608,
+     "transcripcion": "La carne de oso puede llevar un parásito, la tríquina, solo es segura si se cocina bien y aquella se hirvió muy poco, la de munk y basada."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.729,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 98,
+     "expr_st": 3.84,
+     "dur_s": 10.56,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.793,
+     "transcripcion": "La carne de oso puede llevar un parásito, la triquina, solo es segura si se cocina bien y aquella se hirvió muy poco, la de munk y basada."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.974,
+     "f0_hz": 99,
+     "expr_st": 3.23,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "La carne de oso puede llevar un parásito. La triquina. Sólo es segura si se cocina bien.  Y aquella se hirvió muy poco. La de Munch iba asada."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.693,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 3.57,
+     "dur_s": 9.52,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.715,
+     "transcripcion": "La carne de oso puede llevar un parásito, la triquina, solo es segura si se cocina bien.  Y aquella se hirvió muy poco, la de monk y basada."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.929,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 3.4,
+     "dur_s": 11.04,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.926,
+     "transcripcion": "La carne de oso puede llevar un parásito, la triquina.  Sólo es segura si se cocina bien.  Y aquella se hirvió muy poco.  La de Munch iba asada."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.88,
+     "p": 0.908
+    },
+    {
+     "w": "carne",
+     "ini": 0.88,
+     "fin": 1.14,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 1.14,
+     "fin": 1.32,
+     "p": 0.998
+    },
+    {
+     "w": "oso",
+     "ini": 1.32,
+     "fin": 1.58,
+     "p": 0.906
+    },
+    {
+     "w": "puede",
+     "ini": 1.58,
+     "fin": 1.86,
+     "p": 0.993
+    },
+    {
+     "w": "llevar",
+     "ini": 1.86,
+     "fin": 2.12,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 2.12,
+     "fin": 2.32,
+     "p": 0.996
+    },
+    {
+     "w": "parásito,",
+     "ini": 2.32,
+     "fin": 2.84,
+     "p": 0.881
+    },
+    {
+     "w": "la",
+     "ini": 3.4,
+     "fin": 3.66,
+     "p": 0.922
+    },
+    {
+     "w": "triquina,",
+     "ini": 3.66,
+     "fin": 4.1,
+     "p": 0.808
+    },
+    {
+     "w": "solo",
+     "ini": 4.7,
+     "fin": 5.0,
+     "p": 0.59
+    },
+    {
+     "w": "es",
+     "ini": 5.0,
+     "fin": 5.22,
+     "p": 0.992
+    },
+    {
+     "w": "segura",
+     "ini": 5.22,
+     "fin": 5.56,
+     "p": 0.998
+    },
+    {
+     "w": "si",
+     "ini": 5.56,
+     "fin": 5.74,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 5.74,
+     "fin": 5.88,
+     "p": 0.998
+    },
+    {
+     "w": "cocina",
+     "ini": 5.88,
+     "fin": 6.2,
+     "p": 0.997
+    },
+    {
+     "w": "bien",
+     "ini": 6.2,
+     "fin": 6.42,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 6.42,
+     "fin": 7.28,
+     "p": 0.533
+    },
+    {
+     "w": "aquella",
+     "ini": 7.28,
+     "fin": 7.6,
+     "p": 0.983
+    },
+    {
+     "w": "se",
+     "ini": 7.6,
+     "fin": 7.8,
+     "p": 0.997
+    },
+    {
+     "w": "hirvió",
+     "ini": 7.8,
+     "fin": 8.14,
+     "p": 0.936
+    },
+    {
+     "w": "muy",
+     "ini": 8.14,
+     "fin": 8.32,
+     "p": 0.997
+    },
+    {
+     "w": "poco.",
+     "ini": 8.32,
+     "fin": 8.64,
+     "p": 0.997
+    },
+    {
+     "w": "La",
+     "ini": 9.62,
+     "fin": 9.88,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 9.88,
+     "fin": 10.0,
+     "p": 0.974
+    },
+    {
+     "w": "Munch",
+     "ini": 10.0,
+     "fin": 10.34,
+     "p": 0.383
+    },
+    {
+     "w": "iba",
+     "ini": 10.34,
+     "fin": 10.92,
+     "p": 0.572
+    },
+    {
+     "w": "asada.",
+     "ini": 10.92,
+     "fin": 11.34,
+     "p": 0.942
+    }
+   ],
+   "frases": [
+    {
+     "id": "M10d",
+     "texto": "La carne de oso puede llevar un parásito, la triquina. Solo es segura si se cocina bien. Y aquella se hirvió muy poco. La de Munk iba asada.",
+     "ini": 0.0,
+     "fin": 11.34
+    }
+   ],
+   "final_db": -25.8,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.9,
+  "duracion_s": 41.9,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.979,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.46,
+ "media_f0_hz": 101.333
+}

@@ -1,0 +1,965 @@
+{
+ "guion": "munk1_07.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m03_2",
+   "texto": "Él ordena al cocinero que la hierva solo un poco y la deje una noche en vinagre. Para su cabina manda asar dos o tres trozos. Escribe que sabía bien, y que no les sentó mal.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.917,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.69,
+     "dur_s": 10.56,
+     "vocales_s": 5.59,
+     "atasco": false,
+     "total": 2.81,
+     "transcripcion": "El ordena al cocinero que la hierba solo un poco y la deje una noche en vinagre.  Para su cabina manda azar dos o tres trozos. Escribe que sabía bien y que no les sentó mal."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.892,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 2.8,
+     "dur_s": 11.68,
+     "vocales_s": 5.05,
+     "atasco": false,
+     "total": 2.803,
+     "transcripcion": "El ordena al cocinero que la hierba solo un poco y la deje una noche en vinagre.  Para su cabina manda a azar dos o tres trozos. Escribe que sabía bien y que no les sentó mal."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.944,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 100,
+     "expr_st": 2.89,
+     "dur_s": 12.4,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Él ordena al cocinero que la hierba solo un poco y la deje una noche en vinagre.  Para su cabina manda azar dos o tres trozos. Escribe que sabía bien y que no les sentó mal."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.919,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 11.44,
+     "vocales_s": 5.16,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Él ordena al cocinero que la hierba solo un poco y la deje una noche en vinagre.  Para su cabina, manda a azar dos o tres trozos,  escribe que sabía bien y que no les sentó mal."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.892,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 90,
+     "expr_st": 2.32,
+     "dur_s": 11.12,
+     "vocales_s": 5.31,
+     "atasco": false,
+     "total": 2.731,
+     "transcripcion": "El ordena al cocinero que la hierba solo un poco y la deje una noche en vinagre.  Para su cabina manda a azar dos o tres trozos. Escribe que sabía bien y que no les sentó mal."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.919,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 3.4,
+     "dur_s": 11.04,
+     "vocales_s": 5.34,
+     "atasco": false,
+     "total": 2.915,
+     "transcripcion": "Él ordena al cocinero que la hierba solo un poco y la deje una noche en vinagre.  Para su cabina manda a azar dos o tres trozos.  Escribe que sabía bien y que no les sentó mal."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Él",
+     "ini": 0.0,
+     "fin": 0.2,
+     "p": 0.659
+    },
+    {
+     "w": "ordena",
+     "ini": 0.2,
+     "fin": 0.6,
+     "p": 0.964
+    },
+    {
+     "w": "al",
+     "ini": 0.6,
+     "fin": 0.68,
+     "p": 0.995
+    },
+    {
+     "w": "cocinero",
+     "ini": 0.68,
+     "fin": 1.16,
+     "p": 0.893
+    },
+    {
+     "w": "que",
+     "ini": 1.16,
+     "fin": 1.3,
+     "p": 0.992
+    },
+    {
+     "w": "la",
+     "ini": 1.3,
+     "fin": 1.44,
+     "p": 0.965
+    },
+    {
+     "w": "hierba",
+     "ini": 1.44,
+     "fin": 1.8,
+     "p": 0.706
+    },
+    {
+     "w": "solo",
+     "ini": 1.8,
+     "fin": 2.1,
+     "p": 0.632
+    },
+    {
+     "w": "un",
+     "ini": 2.1,
+     "fin": 2.26,
+     "p": 0.999
+    },
+    {
+     "w": "poco",
+     "ini": 2.26,
+     "fin": 2.54,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 2.54,
+     "fin": 3.04,
+     "p": 0.933
+    },
+    {
+     "w": "la",
+     "ini": 3.04,
+     "fin": 3.16,
+     "p": 0.995
+    },
+    {
+     "w": "deje",
+     "ini": 3.16,
+     "fin": 3.46,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 3.46,
+     "fin": 3.62,
+     "p": 0.992
+    },
+    {
+     "w": "noche",
+     "ini": 3.62,
+     "fin": 3.92,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 3.92,
+     "fin": 4.06,
+     "p": 0.995
+    },
+    {
+     "w": "vinagre.",
+     "ini": 4.06,
+     "fin": 4.52,
+     "p": 0.983
+    },
+    {
+     "w": "Para",
+     "ini": 5.14,
+     "fin": 5.28,
+     "p": 0.984
+    },
+    {
+     "w": "su",
+     "ini": 5.28,
+     "fin": 5.44,
+     "p": 0.995
+    },
+    {
+     "w": "cabina",
+     "ini": 5.44,
+     "fin": 5.82,
+     "p": 0.984
+    },
+    {
+     "w": "manda",
+     "ini": 5.82,
+     "fin": 6.18,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 6.18,
+     "fin": 6.32,
+     "p": 0.771
+    },
+    {
+     "w": "azar",
+     "ini": 6.32,
+     "fin": 6.5,
+     "p": 0.613
+    },
+    {
+     "w": "dos",
+     "ini": 6.5,
+     "fin": 6.72,
+     "p": 0.917
+    },
+    {
+     "w": "o",
+     "ini": 6.72,
+     "fin": 6.88,
+     "p": 0.989
+    },
+    {
+     "w": "tres",
+     "ini": 6.88,
+     "fin": 7.08,
+     "p": 0.997
+    },
+    {
+     "w": "trozos.",
+     "ini": 7.08,
+     "fin": 7.6,
+     "p": 0.989
+    },
+    {
+     "w": "Escribe",
+     "ini": 8.26,
+     "fin": 8.62,
+     "p": 0.966
+    },
+    {
+     "w": "que",
+     "ini": 8.62,
+     "fin": 8.82,
+     "p": 0.989
+    },
+    {
+     "w": "sabía",
+     "ini": 8.82,
+     "fin": 9.14,
+     "p": 0.984
+    },
+    {
+     "w": "bien",
+     "ini": 9.14,
+     "fin": 9.38,
+     "p": 1.0
+    },
+    {
+     "w": "y",
+     "ini": 9.38,
+     "fin": 9.98,
+     "p": 0.803
+    },
+    {
+     "w": "que",
+     "ini": 9.98,
+     "fin": 10.1,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 10.1,
+     "fin": 10.26,
+     "p": 0.994
+    },
+    {
+     "w": "les",
+     "ini": 10.26,
+     "fin": 10.4,
+     "p": 0.676
+    },
+    {
+     "w": "sentó",
+     "ini": 10.4,
+     "fin": 10.72,
+     "p": 0.964
+    },
+    {
+     "w": "mal.",
+     "ini": 10.72,
+     "fin": 10.88,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "M03b",
+     "texto": "Él ordena al cocinero que la hierva solo un poco y la deje una noche en vinagre. Para su cabina manda asar dos o tres trozos.",
+     "ini": 0.0,
+     "fin": 7.6
+    },
+    {
+     "id": "M03c",
+     "texto": "Escribe que sabía bien, y que no les sentó mal.",
+     "ini": 8.26,
+     "fin": 10.88
+    }
+   ],
+   "final_db": -34.4,
+   "pico_db": -12.4
+  },
+  {
+   "id": "m07_1",
+   "texto": "El treinta de marzo, Munk escribe que se siente como un pájaro salvaje y solitario. Ahora cocina él. Da de beber a los enfermos él. Dice que ya no tiene a quién mandar.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.939,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 3.03,
+     "dur_s": 12.72,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "El 30 de marzo, Munch escribe que se siente como un pájaro salvaje y solitario.  Ahora cocina él.  Da de beber a los enfermos él.  Dice que ya no tiene a quién mandar."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.939,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.16,
+     "dur_s": 10.56,
+     "vocales_s": 5.3,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "El 30 de marzo, Munch escribe que se siente como un pájaro salvaje y solitario.  Ahora cocina él.  Da de beber a los enfermos él, dice que ya no tiene a quién mandar."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.909,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 3.01,
+     "dur_s": 11.76,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.852,
+     "transcripcion": "El 30 de marzo, Munch escribe que se siente como un pájaro salvaje y solitario.  Ahora cocina él. Da de beber a los enfermos él. Dice que ya no tiene a quien mandar."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.939,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 3.23,
+     "dur_s": 10.88,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "El 30 de marzo, Munch escribe que se siente como un pájaro salvaje y solitario.  Ahora cocina él.  Da de beber a los enfermos él.  Dice que ya no tiene a quién mandar."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 2.98,
+     "dur_s": 11.52,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.877,
+     "transcripcion": "El 30 de marzo, Munch escribe que se siente como un pájaro salvaje y solitario.  Ahora cocina él, da de beber a los enfermos él, dice que ya no tiene a quién mandar."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.04,
+     "dur_s": 11.52,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.885,
+     "transcripcion": "El 30 de marzo, Munch escribe que se siente como un pájaro salvaje y solitario.  Ahora cocina él.  Da de beber a los enfermos él, dice que ya no tiene a quién mandar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.7,
+     "p": 0.793
+    },
+    {
+     "w": "30",
+     "ini": 0.7,
+     "fin": 1.04,
+     "p": 0.987
+    },
+    {
+     "w": "de",
+     "ini": 1.04,
+     "fin": 1.26,
+     "p": 0.994
+    },
+    {
+     "w": "marzo,",
+     "ini": 1.26,
+     "fin": 1.66,
+     "p": 0.957
+    },
+    {
+     "w": "Munch",
+     "ini": 2.04,
+     "fin": 2.22,
+     "p": 0.563
+    },
+    {
+     "w": "escribe",
+     "ini": 2.22,
+     "fin": 2.6,
+     "p": 0.968
+    },
+    {
+     "w": "que",
+     "ini": 2.6,
+     "fin": 2.76,
+     "p": 0.988
+    },
+    {
+     "w": "se",
+     "ini": 2.76,
+     "fin": 2.88,
+     "p": 0.95
+    },
+    {
+     "w": "siente",
+     "ini": 2.88,
+     "fin": 3.14,
+     "p": 0.996
+    },
+    {
+     "w": "como",
+     "ini": 3.14,
+     "fin": 3.36,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 3.36,
+     "fin": 3.5,
+     "p": 0.989
+    },
+    {
+     "w": "pájaro",
+     "ini": 3.5,
+     "fin": 3.86,
+     "p": 0.983
+    },
+    {
+     "w": "salvaje",
+     "ini": 3.86,
+     "fin": 4.34,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 4.34,
+     "fin": 4.46,
+     "p": 0.994
+    },
+    {
+     "w": "solitario.",
+     "ini": 4.46,
+     "fin": 5.08,
+     "p": 0.993
+    },
+    {
+     "w": "Ahora",
+     "ini": 5.58,
+     "fin": 5.86,
+     "p": 0.842
+    },
+    {
+     "w": "cocina",
+     "ini": 5.86,
+     "fin": 6.34,
+     "p": 0.988
+    },
+    {
+     "w": "él.",
+     "ini": 6.34,
+     "fin": 6.6,
+     "p": 0.965
+    },
+    {
+     "w": "Da",
+     "ini": 7.22,
+     "fin": 7.36,
+     "p": 0.48
+    },
+    {
+     "w": "de",
+     "ini": 7.36,
+     "fin": 7.48,
+     "p": 0.956
+    },
+    {
+     "w": "beber",
+     "ini": 7.48,
+     "fin": 7.68,
+     "p": 0.926
+    },
+    {
+     "w": "a",
+     "ini": 7.68,
+     "fin": 7.82,
+     "p": 0.998
+    },
+    {
+     "w": "los",
+     "ini": 7.82,
+     "fin": 7.98,
+     "p": 1.0
+    },
+    {
+     "w": "enfermos",
+     "ini": 7.98,
+     "fin": 8.46,
+     "p": 0.997
+    },
+    {
+     "w": "él.",
+     "ini": 8.46,
+     "fin": 8.66,
+     "p": 0.972
+    },
+    {
+     "w": "Dice",
+     "ini": 9.18,
+     "fin": 9.42,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 9.42,
+     "fin": 9.54,
+     "p": 0.998
+    },
+    {
+     "w": "ya",
+     "ini": 9.54,
+     "fin": 9.7,
+     "p": 0.986
+    },
+    {
+     "w": "no",
+     "ini": 9.7,
+     "fin": 9.8,
+     "p": 0.997
+    },
+    {
+     "w": "tiene",
+     "ini": 9.8,
+     "fin": 10.02,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 10.02,
+     "fin": 10.18,
+     "p": 0.98
+    },
+    {
+     "w": "quién",
+     "ini": 10.18,
+     "fin": 10.28,
+     "p": 0.752
+    },
+    {
+     "w": "mandar.",
+     "ini": 10.28,
+     "fin": 10.58,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "M07a",
+     "texto": "El treinta de marzo, Munk escribe que se siente como un pájaro salvaje y solitario.",
+     "ini": 0.0,
+     "fin": 5.08
+    },
+    {
+     "id": "M07b",
+     "texto": "Ahora cocina él. Da de beber a los enfermos él. Dice que ya no tiene a quién mandar.",
+     "ini": 5.58,
+     "fin": 10.58
+    }
+   ],
+   "final_db": -61.5,
+   "pico_db": -12.5
+  },
+  {
+   "id": "m11_1",
+   "texto": "El dieciséis de julio, la Lamprea sale al mar. La llevaban dieciséis hombres. Ahora son tres. Al Unicornio, Munk le hace agujeros en el casco, para que el agua lo sujete al fondo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 2.35,
+     "dur_s": 11.76,
+     "vocales_s": 4.93,
+     "atasco": false,
+     "total": 2.752,
+     "transcripcion": "El 16 de julio, la lamprea sale al mar, la llevaban 16 hombres, ahora son tres.  Al unicornio, Munch le hace agujeros en el casco para que el agua lo sujete al fondo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.848,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 2.23,
+     "dur_s": 12.4,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.672,
+     "transcripcion": "El 16 de julio, la lamprea sale al mar, la llevaban 16 hombres, ahora son tres, al unicornio  munkle hacia agujeros en el casco, para que el agua lo sujete al fondo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.43,
+     "dur_s": 12.64,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.764,
+     "transcripcion": "El 16 de julio, la lamprea sale al mar. La llevaban 16 hombres. Ahora son tres. Al unicornio,  Munch le hace agujeros en el casco, para que el agua lo sujete al fondo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.909,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 101,
+     "expr_st": 2.9,
+     "dur_s": 13.04,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.833,
+     "transcripcion": "El 16 de julio, la lamprea sale al mar. La llevaban 16 hombres. Ahora son tres.  Al unicornio, Munch le hace agujeros en el casco para que el agua lo sujete al fondo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.909,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 98,
+     "expr_st": 2.88,
+     "dur_s": 12.16,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.83,
+     "transcripcion": "El 16 de julio, la lamprea sale al mar. La llevaban 16 hombres, ahora son tres.  Al unicornio, Munch le hace agujeros en el casco para que el agua lo sujete al fondo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.909,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 2.6,
+     "dur_s": 13.36,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.79,
+     "transcripcion": "El 16 de julio, la lamprea sale al mar. La llevaban 16 hombres. Ahora son tres.  Al unicornio, Munch le hace agujeros en el casco para que el agua lo sujete al fondo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.875
+    },
+    {
+     "w": "16",
+     "ini": 0.66,
+     "fin": 1.08,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.08,
+     "fin": 1.26,
+     "p": 0.997
+    },
+    {
+     "w": "julio,",
+     "ini": 1.26,
+     "fin": 1.9,
+     "p": 0.927
+    },
+    {
+     "w": "la",
+     "ini": 2.06,
+     "fin": 2.16,
+     "p": 0.963
+    },
+    {
+     "w": "lamprea",
+     "ini": 2.16,
+     "fin": 2.56,
+     "p": 0.709
+    },
+    {
+     "w": "sale",
+     "ini": 2.56,
+     "fin": 2.88,
+     "p": 0.968
+    },
+    {
+     "w": "al",
+     "ini": 2.88,
+     "fin": 3.04,
+     "p": 0.997
+    },
+    {
+     "w": "mar.",
+     "ini": 3.04,
+     "fin": 3.22,
+     "p": 0.996
+    },
+    {
+     "w": "La",
+     "ini": 3.86,
+     "fin": 4.02,
+     "p": 0.948
+    },
+    {
+     "w": "llevaban",
+     "ini": 4.02,
+     "fin": 4.44,
+     "p": 0.997
+    },
+    {
+     "w": "16",
+     "ini": 4.44,
+     "fin": 4.92,
+     "p": 0.974
+    },
+    {
+     "w": "hombres.",
+     "ini": 4.92,
+     "fin": 5.24,
+     "p": 0.993
+    },
+    {
+     "w": "Ahora",
+     "ini": 6.2,
+     "fin": 6.46,
+     "p": 0.958
+    },
+    {
+     "w": "son",
+     "ini": 6.46,
+     "fin": 6.68,
+     "p": 0.955
+    },
+    {
+     "w": "tres.",
+     "ini": 6.68,
+     "fin": 7.0,
+     "p": 0.726
+    },
+    {
+     "w": "Al",
+     "ini": 7.78,
+     "fin": 7.94,
+     "p": 0.975
+    },
+    {
+     "w": "unicornio,",
+     "ini": 7.94,
+     "fin": 8.58,
+     "p": 0.885
+    },
+    {
+     "w": "Munch",
+     "ini": 9.12,
+     "fin": 9.4,
+     "p": 0.673
+    },
+    {
+     "w": "le",
+     "ini": 9.4,
+     "fin": 9.56,
+     "p": 0.937
+    },
+    {
+     "w": "hace",
+     "ini": 9.56,
+     "fin": 9.74,
+     "p": 0.99
+    },
+    {
+     "w": "agujeros",
+     "ini": 9.74,
+     "fin": 10.24,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 10.24,
+     "fin": 10.4,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 10.4,
+     "fin": 10.5,
+     "p": 0.999
+    },
+    {
+     "w": "casco",
+     "ini": 10.5,
+     "fin": 10.9,
+     "p": 0.984
+    },
+    {
+     "w": "para",
+     "ini": 10.9,
+     "fin": 11.48,
+     "p": 0.694
+    },
+    {
+     "w": "que",
+     "ini": 11.48,
+     "fin": 11.64,
+     "p": 0.999
+    },
+    {
+     "w": "el",
+     "ini": 11.64,
+     "fin": 11.78,
+     "p": 0.999
+    },
+    {
+     "w": "agua",
+     "ini": 11.78,
+     "fin": 11.92,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 11.92,
+     "fin": 12.1,
+     "p": 0.981
+    },
+    {
+     "w": "sujete",
+     "ini": 12.1,
+     "fin": 12.54,
+     "p": 0.694
+    },
+    {
+     "w": "al",
+     "ini": 12.54,
+     "fin": 12.62,
+     "p": 0.993
+    },
+    {
+     "w": "fondo.",
+     "ini": 12.62,
+     "fin": 12.86,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "M11a",
+     "texto": "El dieciséis de julio, la Lamprea sale al mar. La llevaban dieciséis hombres. Ahora son tres.",
+     "ini": 0.0,
+     "fin": 7.0
+    },
+    {
+     "id": "M11b",
+     "texto": "Al Unicornio, Munk le hace agujeros en el casco, para que el agua lo sujete al fondo.",
+     "ini": 7.78,
+     "fin": 12.86
+    }
+   ],
+   "final_db": -31.8,
+   "pico_db": -10.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 36.06,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.922,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.177,
+ "media_f0_hz": 99.333
+}

@@ -1,0 +1,863 @@
+{
+ "guion": "munk1_13.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m04_5",
+   "texto": "Munk lamenta no haberlo cogido vivo, para mandarlo a casa con regalos. Un siglo después se escribió qué fue de la gente de aquel lugar. Si quieres llegar hasta ahí, y a los expedientes que vienen, suscríbete a OSCURNA.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.923,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 3.3,
+     "dur_s": 13.84,
+     "vocales_s": 5.2,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "Moon clamenta no haberlo cogido vivo para mandarlo a casa con regalos.  Un siglo después escribió qué fue de la gente de aquel lugar.  Si quieres llegar hasta ahí y a los expedientes que vienen, suscríbete a Oscurna."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.29,
+     "dur_s": 14.32,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.757,
+     "transcripcion": "Moon clamenta no haberlo cogido vivo para mandarlo a casa con regalos.  Un siglo después se escribió que fue de la gente de aquel lugar.  Si quieres llegar hasta ahí y a los expedientes que vienen, suscríbete a Oscurna."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.62,
+     "dur_s": 13.92,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "Moon clamenta no haberlo cogido vivo, para mandarlo a casa con regalos.  Un siglo después escribió qué fue de la gente de aquel lugar.  Si quieres llegar hasta ahí y a los expedientes que vienen, suscríbete a Oscurna."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 92,
+     "expr_st": 2.9,
+     "dur_s": 13.76,
+     "vocales_s": 5.23,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "Moon clamenta no haberlo cogido vivo para mandarlo a casa con regalos.  Un siglo después escribió qué fue de la gente de aquel lugar.  Si quieres llegar hasta ahí y a los expedientes que vienen, suscríbete a Oscurna."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.74,
+     "dur_s": 13.36,
+     "vocales_s": 5.39,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "Moon lamenta no haberlo cogido vivo para mandarlo a casa con regalos. Un siglo  después se escribió qué fue de la gente de aquel lugar. Si quieres llegar hasta  ahí y a los expedientes que vienen suscríbete a Oscurna."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.949,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.26,
+     "dur_s": 13.6,
+     "vocales_s": 5.29,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "Moon clamenta no haberlo cogido vivo para mandarlo a casa con regalos.  Un siglo después se escribió qué fue de la gente de aquel lugar.  Si quieres llegar hasta ahí y a los expedientes que vienen, suscríbete a Oscurna."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Moon",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.53
+    },
+    {
+     "w": "clamenta",
+     "ini": 0.86,
+     "fin": 1.4,
+     "p": 0.737
+    },
+    {
+     "w": "no",
+     "ini": 1.4,
+     "fin": 1.56,
+     "p": 0.971
+    },
+    {
+     "w": "haberlo",
+     "ini": 1.56,
+     "fin": 1.9,
+     "p": 0.992
+    },
+    {
+     "w": "cogido",
+     "ini": 1.9,
+     "fin": 2.24,
+     "p": 0.984
+    },
+    {
+     "w": "vivo",
+     "ini": 2.24,
+     "fin": 2.48,
+     "p": 0.994
+    },
+    {
+     "w": "para",
+     "ini": 2.48,
+     "fin": 3.06,
+     "p": 0.707
+    },
+    {
+     "w": "mandarlo",
+     "ini": 3.06,
+     "fin": 3.52,
+     "p": 0.972
+    },
+    {
+     "w": "a",
+     "ini": 3.52,
+     "fin": 3.62,
+     "p": 0.994
+    },
+    {
+     "w": "casa",
+     "ini": 3.62,
+     "fin": 3.82,
+     "p": 0.997
+    },
+    {
+     "w": "con",
+     "ini": 3.82,
+     "fin": 4.06,
+     "p": 0.997
+    },
+    {
+     "w": "regalos.",
+     "ini": 4.06,
+     "fin": 4.6,
+     "p": 0.995
+    },
+    {
+     "w": "Un",
+     "ini": 5.26,
+     "fin": 5.48,
+     "p": 0.985
+    },
+    {
+     "w": "siglo",
+     "ini": 5.48,
+     "fin": 5.72,
+     "p": 0.991
+    },
+    {
+     "w": "después",
+     "ini": 5.72,
+     "fin": 6.1,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 6.1,
+     "fin": 6.3,
+     "p": 0.872
+    },
+    {
+     "w": "escribió",
+     "ini": 6.3,
+     "fin": 6.72,
+     "p": 0.98
+    },
+    {
+     "w": "qué",
+     "ini": 6.72,
+     "fin": 6.86,
+     "p": 0.659
+    },
+    {
+     "w": "fue",
+     "ini": 6.86,
+     "fin": 7.06,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 7.06,
+     "fin": 7.18,
+     "p": 0.802
+    },
+    {
+     "w": "la",
+     "ini": 7.18,
+     "fin": 7.3,
+     "p": 0.994
+    },
+    {
+     "w": "gente",
+     "ini": 7.3,
+     "fin": 7.58,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 7.58,
+     "fin": 7.76,
+     "p": 0.997
+    },
+    {
+     "w": "aquel",
+     "ini": 7.76,
+     "fin": 7.96,
+     "p": 0.991
+    },
+    {
+     "w": "lugar.",
+     "ini": 7.96,
+     "fin": 8.2,
+     "p": 0.999
+    },
+    {
+     "w": "Si",
+     "ini": 8.98,
+     "fin": 9.12,
+     "p": 0.961
+    },
+    {
+     "w": "quieres",
+     "ini": 9.12,
+     "fin": 9.36,
+     "p": 0.996
+    },
+    {
+     "w": "llegar",
+     "ini": 9.36,
+     "fin": 9.62,
+     "p": 0.998
+    },
+    {
+     "w": "hasta",
+     "ini": 9.62,
+     "fin": 9.88,
+     "p": 0.997
+    },
+    {
+     "w": "ahí",
+     "ini": 9.88,
+     "fin": 10.16,
+     "p": 0.963
+    },
+    {
+     "w": "y",
+     "ini": 10.16,
+     "fin": 10.76,
+     "p": 0.758
+    },
+    {
+     "w": "a",
+     "ini": 10.76,
+     "fin": 10.82,
+     "p": 0.977
+    },
+    {
+     "w": "los",
+     "ini": 10.82,
+     "fin": 10.94,
+     "p": 0.998
+    },
+    {
+     "w": "expedientes",
+     "ini": 10.94,
+     "fin": 11.48,
+     "p": 0.948
+    },
+    {
+     "w": "que",
+     "ini": 11.48,
+     "fin": 11.66,
+     "p": 0.998
+    },
+    {
+     "w": "vienen,",
+     "ini": 11.66,
+     "fin": 11.94,
+     "p": 0.994
+    },
+    {
+     "w": "suscríbete",
+     "ini": 12.38,
+     "fin": 12.86,
+     "p": 0.977
+    },
+    {
+     "w": "a",
+     "ini": 12.86,
+     "fin": 12.98,
+     "p": 0.991
+    },
+    {
+     "w": "Oscurna.",
+     "ini": 12.98,
+     "fin": 13.46,
+     "p": 0.904
+    }
+   ],
+   "frases": [
+    {
+     "id": "M04h",
+     "texto": "Munk lamenta no haberlo cogido vivo, para mandarlo a casa con regalos. Un siglo después se escribió qué fue de la gente de aquel lugar. Si quieres llegar hasta ahí, y a los expedientes que vienen, suscríbete a OSCURNA.",
+     "ini": 1.4,
+     "fin": 13.46
+    }
+   ],
+   "final_db": -37.3,
+   "pico_db": -11.1
+  },
+  {
+   "id": "m08_3",
+   "texto": "El cuatro de junio, Munk hace la cuenta. Los dos de la orilla, el hombre que cosía las velas, y él. Y escribe la carta.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.88,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 3.18,
+     "dur_s": 8.72,
+     "vocales_s": 4.24,
+     "atasco": false,
+     "total": 2.843,
+     "transcripcion": "El 4 de junio, Moong hace la cuenta. Los dos de la orilla, el hombre que cocía las velas y él, y escribe la carta."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.88,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 107,
+     "expr_st": 3.59,
+     "dur_s": 8.64,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "El 4 de junio, Mung hace la cuenta.  Los dos de la orilla, el hombre que cocia las velas, y él, y escribe la carta."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.84,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 104,
+     "expr_st": 3.08,
+     "dur_s": 9.2,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "El 4 de junio, nunca se la cuenta. Los dos de la orilla, el hombre que cocía las velas, y él, y escribe la carta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.96,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 101,
+     "expr_st": 2.51,
+     "dur_s": 9.28,
+     "vocales_s": 3.99,
+     "atasco": false,
+     "total": 2.822,
+     "transcripcion": "El 4 de junio, Munk hace la cuenta. Los dos de la orilla, el hombre que cosía las velas, y él, y escribe la carta."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.96,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 94,
+     "expr_st": 2.46,
+     "dur_s": 8.96,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.817,
+     "transcripcion": "El 4 de junio, Munk hace la cuenta, los dos de la orilla, el hombre que cosía las velas,  y él, y escribe la carta."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.92,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 97,
+     "expr_st": 2.26,
+     "dur_s": 8.8,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "El 4 de junio, Munk hace la cuenta, los dos de la orilla, el hombre que cocia las velas  y él, y escribe la carta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.26,
+     "p": 0.693
+    },
+    {
+     "w": "4",
+     "ini": 0.26,
+     "fin": 0.54,
+     "p": 0.897
+    },
+    {
+     "w": "de",
+     "ini": 0.54,
+     "fin": 0.76,
+     "p": 0.991
+    },
+    {
+     "w": "junio,",
+     "ini": 0.76,
+     "fin": 1.26,
+     "p": 0.863
+    },
+    {
+     "w": "Mung",
+     "ini": 1.62,
+     "fin": 1.86,
+     "p": 0.541
+    },
+    {
+     "w": "hace",
+     "ini": 1.86,
+     "fin": 2.1,
+     "p": 0.802
+    },
+    {
+     "w": "la",
+     "ini": 2.1,
+     "fin": 2.24,
+     "p": 0.996
+    },
+    {
+     "w": "cuenta.",
+     "ini": 2.24,
+     "fin": 2.56,
+     "p": 0.997
+    },
+    {
+     "w": "Los",
+     "ini": 3.52,
+     "fin": 3.78,
+     "p": 0.961
+    },
+    {
+     "w": "dos",
+     "ini": 3.78,
+     "fin": 4.0,
+     "p": 0.917
+    },
+    {
+     "w": "de",
+     "ini": 4.0,
+     "fin": 4.14,
+     "p": 0.98
+    },
+    {
+     "w": "la",
+     "ini": 4.14,
+     "fin": 4.24,
+     "p": 0.985
+    },
+    {
+     "w": "orilla,",
+     "ini": 4.24,
+     "fin": 4.6,
+     "p": 0.987
+    },
+    {
+     "w": "el",
+     "ini": 5.06,
+     "fin": 5.16,
+     "p": 0.968
+    },
+    {
+     "w": "hombre",
+     "ini": 5.16,
+     "fin": 5.38,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 5.38,
+     "fin": 5.56,
+     "p": 0.995
+    },
+    {
+     "w": "cocia",
+     "ini": 5.56,
+     "fin": 5.9,
+     "p": 0.678
+    },
+    {
+     "w": "las",
+     "ini": 5.9,
+     "fin": 6.08,
+     "p": 0.988
+    },
+    {
+     "w": "velas,",
+     "ini": 6.08,
+     "fin": 6.54,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 6.88,
+     "fin": 6.98,
+     "p": 0.842
+    },
+    {
+     "w": "él,",
+     "ini": 6.98,
+     "fin": 7.16,
+     "p": 0.95
+    },
+    {
+     "w": "y",
+     "ini": 7.66,
+     "fin": 7.74,
+     "p": 0.986
+    },
+    {
+     "w": "escribe",
+     "ini": 7.74,
+     "fin": 8.1,
+     "p": 0.937
+    },
+    {
+     "w": "la",
+     "ini": 8.1,
+     "fin": 8.24,
+     "p": 0.998
+    },
+    {
+     "w": "carta.",
+     "ini": 8.24,
+     "fin": 8.48,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "M08e",
+     "texto": "El cuatro de junio, Munk hace la cuenta. Los dos de la orilla, el hombre que cosía las velas, y él.",
+     "ini": 0.0,
+     "fin": 7.16
+    },
+    {
+     "id": "M08f",
+     "texto": "Y escribe la carta.",
+     "ini": 7.66,
+     "fin": 8.48
+    }
+   ],
+   "final_db": -28.6,
+   "pico_db": -12.1
+  },
+  {
+   "id": "m12_3",
+   "texto": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego. Según Jérémie, murieron todos los que estaban allí.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 107,
+     "expr_st": 3.64,
+     "dur_s": 10.32,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego. Según  Jeremy, murieron todos los que estaban allí."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.962,
+     "f0_hz": 94,
+     "expr_st": 2.65,
+     "dur_s": 9.36,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.844,
+     "transcripcion": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego.  Según Yeremí, murieron todos los que estaban allí."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.957,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 101,
+     "expr_st": 2.57,
+     "dur_s": 9.04,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "Entre las cosas de los daneses había pólvora, no sabían qué era. Le acercaron fuego. Según  Jeremy, murieron todos los que estaban allí."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 3.4,
+     "dur_s": 10.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.956,
+     "transcripcion": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego.  Según Jeremy, murieron todos los que estaban allí."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.957,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 105,
+     "expr_st": 3.02,
+     "dur_s": 9.28,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.901,
+     "transcripcion": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego.  Según Yeremí, murieron todos los que estaban allí."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 99,
+     "expr_st": 3.05,
+     "dur_s": 9.76,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego. Según Yeremí, murieron todos los que estaban allí."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Entre",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.864
+    },
+    {
+     "w": "las",
+     "ini": 0.94,
+     "fin": 1.14,
+     "p": 0.995
+    },
+    {
+     "w": "cosas",
+     "ini": 1.14,
+     "fin": 1.4,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 1.4,
+     "fin": 1.58,
+     "p": 0.995
+    },
+    {
+     "w": "los",
+     "ini": 1.58,
+     "fin": 1.72,
+     "p": 0.97
+    },
+    {
+     "w": "daneses",
+     "ini": 1.72,
+     "fin": 2.18,
+     "p": 0.765
+    },
+    {
+     "w": "había",
+     "ini": 2.18,
+     "fin": 2.56,
+     "p": 0.884
+    },
+    {
+     "w": "pólvora.",
+     "ini": 2.56,
+     "fin": 3.08,
+     "p": 0.974
+    },
+    {
+     "w": "No",
+     "ini": 3.9,
+     "fin": 4.0,
+     "p": 0.963
+    },
+    {
+     "w": "sabían",
+     "ini": 4.0,
+     "fin": 4.36,
+     "p": 0.991
+    },
+    {
+     "w": "qué",
+     "ini": 4.36,
+     "fin": 4.58,
+     "p": 0.888
+    },
+    {
+     "w": "era.",
+     "ini": 4.58,
+     "fin": 4.8,
+     "p": 0.999
+    },
+    {
+     "w": "Le",
+     "ini": 5.76,
+     "fin": 5.94,
+     "p": 0.985
+    },
+    {
+     "w": "acercaron",
+     "ini": 5.94,
+     "fin": 6.4,
+     "p": 0.995
+    },
+    {
+     "w": "fuego.",
+     "ini": 6.4,
+     "fin": 6.66,
+     "p": 0.999
+    },
+    {
+     "w": "Según",
+     "ini": 7.4,
+     "fin": 7.8,
+     "p": 0.993
+    },
+    {
+     "w": "Jeremy,",
+     "ini": 7.8,
+     "fin": 8.08,
+     "p": 0.268
+    },
+    {
+     "w": "murieron",
+     "ini": 8.58,
+     "fin": 8.94,
+     "p": 0.998
+    },
+    {
+     "w": "todos",
+     "ini": 8.94,
+     "fin": 9.26,
+     "p": 0.995
+    },
+    {
+     "w": "los",
+     "ini": 9.26,
+     "fin": 9.52,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 9.52,
+     "fin": 9.68,
+     "p": 0.999
+    },
+    {
+     "w": "estaban",
+     "ini": 9.68,
+     "fin": 9.96,
+     "p": 0.997
+    },
+    {
+     "w": "allí.",
+     "ini": 9.96,
+     "fin": 10.2,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "M12e",
+     "texto": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego.",
+     "ini": 0.0,
+     "fin": 6.66
+    },
+    {
+     "id": "M12f",
+     "texto": "Según Jérémie, murieron todos los que estaban allí.",
+     "ini": 7.4,
+     "fin": 10.2
+    }
+   ],
+   "final_db": -73.9,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 33.16,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.929,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.497,
+ "media_f0_hz": 105.0
+}

@@ -1,0 +1,923 @@
+{
+ "guion": "munk1_14.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m05_1",
+   "texto": "Hasta Navidad, casi todos están bien. Cazan, ponen trampas, y Munk reparte vino. Solo han muerto dos hombres. Uno era cirujano. En Nochebuena, la cerveza está helada hasta el fondo del barril. Hay que hervirla para beberla.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.842,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 3.14,
+     "dur_s": 16.96,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.803,
+     "transcripcion": "Hasta Navidad, casi todos están bien, casan, ponen trampas y muncre parte vino.  Sólo han muerto dos hombres. Uno era cirujano.  En noche buena, la cerveza está helada hasta el fondo del barril.  Hay que hervirla para beberla."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.977,
+     "f0_hz": 98,
+     "expr_st": 2.76,
+     "dur_s": 16.4,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "Hasta Navidad. Casi todos están bien. Casan, ponen trampas, y Munch reparte vino.  Solo han muerto dos hombres. Uno era cirujano. En noche buena, la cerveza está helada hasta el fondo del barril.  Hay que hervirla para beberla."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.895,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.4,
+     "dur_s": 16.08,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.745,
+     "transcripcion": "Hasta Navidad, casi todos están bien. Casan, ponen trampas y munk reparte vino.  Sólo han muerto dos hombres. Uno era cirujano. En noche buena, la cerveza está helada hasta el fondo del barril.  Hay que hervirla para beberla."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.919,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.93,
+     "dur_s": 18.08,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "Hasta Navidad, casi todos están bien.  Kazan ponen trampas y Munch reparte vino.  Sólo han muerto dos hombres. Uno era cirujano.  En Nochebuena, la cerveza está helada hasta el fondo del barril.  Hay que hervirla para beberla."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.946,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.02,
+     "dur_s": 17.84,
+     "vocales_s": 4.09,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Hasta Navidad, casi todos están bien.  Casan, ponen trampas y munk reparte vino.  Sólo han muerto dos hombres, uno era cirujano.  En Nochebuena, la cerveza está helada hasta el fondo del barril.  Hay que hervirla para beberla."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.868,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.1,
+     "dur_s": 16.08,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.824,
+     "transcripcion": "Hasta Navidad, casi todos están bien, casan, ponen trampas, y Munch reparte vino.  Sólo han muerto dos hombres, uno era cirujano.  En noche buena, la cerveza está helada hasta el fondo del barril.  Hay que hervirla para beberla."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Hasta",
+     "ini": 0.0,
+     "fin": 0.98,
+     "p": 0.933
+    },
+    {
+     "w": "Navidad,",
+     "ini": 0.98,
+     "fin": 1.48,
+     "p": 0.917
+    },
+    {
+     "w": "casi",
+     "ini": 2.0,
+     "fin": 2.28,
+     "p": 0.971
+    },
+    {
+     "w": "todos",
+     "ini": 2.28,
+     "fin": 2.66,
+     "p": 0.995
+    },
+    {
+     "w": "están",
+     "ini": 2.66,
+     "fin": 2.96,
+     "p": 0.99
+    },
+    {
+     "w": "bien.",
+     "ini": 2.96,
+     "fin": 3.22,
+     "p": 0.995
+    },
+    {
+     "w": "Casan,",
+     "ini": 4.0,
+     "fin": 4.64,
+     "p": 0.773
+    },
+    {
+     "w": "ponen",
+     "ini": 5.16,
+     "fin": 5.44,
+     "p": 0.994
+    },
+    {
+     "w": "trampas",
+     "ini": 5.44,
+     "fin": 5.94,
+     "p": 0.986
+    },
+    {
+     "w": "y",
+     "ini": 5.94,
+     "fin": 6.44,
+     "p": 0.606
+    },
+    {
+     "w": "munk",
+     "ini": 6.44,
+     "fin": 6.72,
+     "p": 0.553
+    },
+    {
+     "w": "reparte",
+     "ini": 6.72,
+     "fin": 7.14,
+     "p": 0.958
+    },
+    {
+     "w": "vino.",
+     "ini": 7.14,
+     "fin": 7.42,
+     "p": 0.897
+    },
+    {
+     "w": "Sólo",
+     "ini": 8.4,
+     "fin": 8.88,
+     "p": 0.762
+    },
+    {
+     "w": "han",
+     "ini": 8.88,
+     "fin": 9.02,
+     "p": 0.999
+    },
+    {
+     "w": "muerto",
+     "ini": 9.02,
+     "fin": 9.3,
+     "p": 0.997
+    },
+    {
+     "w": "dos",
+     "ini": 9.3,
+     "fin": 9.5,
+     "p": 0.98
+    },
+    {
+     "w": "hombres,",
+     "ini": 9.5,
+     "fin": 9.8,
+     "p": 0.998
+    },
+    {
+     "w": "uno",
+     "ini": 10.6,
+     "fin": 10.76,
+     "p": 0.969
+    },
+    {
+     "w": "era",
+     "ini": 10.76,
+     "fin": 10.94,
+     "p": 0.987
+    },
+    {
+     "w": "cirujano.",
+     "ini": 10.94,
+     "fin": 11.48,
+     "p": 0.985
+    },
+    {
+     "w": "En",
+     "ini": 12.28,
+     "fin": 12.38,
+     "p": 0.988
+    },
+    {
+     "w": "Nochebuena,",
+     "ini": 12.38,
+     "fin": 12.94,
+     "p": 0.843
+    },
+    {
+     "w": "la",
+     "ini": 13.52,
+     "fin": 13.58,
+     "p": 0.989
+    },
+    {
+     "w": "cerveza",
+     "ini": 13.58,
+     "fin": 14.02,
+     "p": 0.992
+    },
+    {
+     "w": "está",
+     "ini": 14.02,
+     "fin": 14.22,
+     "p": 0.942
+    },
+    {
+     "w": "helada",
+     "ini": 14.22,
+     "fin": 14.56,
+     "p": 0.998
+    },
+    {
+     "w": "hasta",
+     "ini": 14.56,
+     "fin": 14.8,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 14.8,
+     "fin": 14.92,
+     "p": 0.997
+    },
+    {
+     "w": "fondo",
+     "ini": 14.92,
+     "fin": 15.12,
+     "p": 0.972
+    },
+    {
+     "w": "del",
+     "ini": 15.12,
+     "fin": 15.34,
+     "p": 0.996
+    },
+    {
+     "w": "barril.",
+     "ini": 15.34,
+     "fin": 15.72,
+     "p": 0.972
+    },
+    {
+     "w": "Hay",
+     "ini": 16.4,
+     "fin": 16.52,
+     "p": 0.959
+    },
+    {
+     "w": "que",
+     "ini": 16.52,
+     "fin": 16.66,
+     "p": 0.997
+    },
+    {
+     "w": "hervirla",
+     "ini": 16.66,
+     "fin": 17.02,
+     "p": 0.988
+    },
+    {
+     "w": "para",
+     "ini": 17.02,
+     "fin": 17.16,
+     "p": 0.996
+    },
+    {
+     "w": "beberla.",
+     "ini": 17.16,
+     "fin": 17.6,
+     "p": 0.99
+    }
+   ],
+   "frases": [
+    {
+     "id": "M05a",
+     "texto": "Hasta Navidad, casi todos están bien. Cazan, ponen trampas, y Munk reparte vino. Solo han muerto dos hombres. Uno era cirujano.",
+     "ini": 0.0,
+     "fin": 11.48
+    },
+    {
+     "id": "M05b",
+     "texto": "En Nochebuena, la cerveza está helada hasta el fondo del barril. Hay que hervirla para beberla.",
+     "ini": 12.28,
+     "fin": 17.6
+    }
+   ],
+   "final_db": -80.4,
+   "pico_db": -11.8
+  },
+  {
+   "id": "m09_1",
+   "texto": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera, y sale a rastras a la cubierta.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.923,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 97,
+     "expr_st": 3.3,
+     "dur_s": 10.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera y sale arrastras a la cubierta."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 100,
+     "expr_st": 3.83,
+     "dur_s": 10.32,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 3.063,
+     "transcripcion": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera y sale a rastras a la cubierta."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.987,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 94,
+     "expr_st": 3.72,
+     "dur_s": 10.48,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 3.039,
+     "transcripcion": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir  dentro que fuera y sale a rastras a la cubierta."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.923,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 94,
+     "expr_st": 3.15,
+     "dur_s": 10.0,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera y sale arrastras a la cubierta."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.46,
+     "dur_s": 10.32,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 3.008,
+     "transcripcion": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo.  Piensa que da igual morir dentro que fuera y sale a rastras a la cubierta."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 92,
+     "expr_st": 3.61,
+     "dur_s": 9.28,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 3.03,
+     "transcripcion": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir dentro  que fuera y sale a rastras a la cubierta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Pasan",
+     "ini": 0.52,
+     "fin": 1.04,
+     "p": 0.917
+    },
+    {
+     "w": "cuatro",
+     "ini": 1.04,
+     "fin": 1.22,
+     "p": 0.876
+    },
+    {
+     "w": "días.",
+     "ini": 1.22,
+     "fin": 1.6,
+     "p": 0.997
+    },
+    {
+     "w": "Sigue",
+     "ini": 2.3,
+     "fin": 2.62,
+     "p": 0.93
+    },
+    {
+     "w": "vivo.",
+     "ini": 2.62,
+     "fin": 2.88,
+     "p": 0.999
+    },
+    {
+     "w": "Ya",
+     "ini": 3.58,
+     "fin": 3.78,
+     "p": 0.978
+    },
+    {
+     "w": "no",
+     "ini": 3.78,
+     "fin": 3.92,
+     "p": 0.99
+    },
+    {
+     "w": "soporta",
+     "ini": 3.92,
+     "fin": 4.4,
+     "p": 0.987
+    },
+    {
+     "w": "estar",
+     "ini": 4.4,
+     "fin": 4.66,
+     "p": 0.971
+    },
+    {
+     "w": "ahí",
+     "ini": 4.66,
+     "fin": 4.9,
+     "p": 0.979
+    },
+    {
+     "w": "abajo.",
+     "ini": 4.9,
+     "fin": 5.2,
+     "p": 0.996
+    },
+    {
+     "w": "Piensa",
+     "ini": 5.96,
+     "fin": 6.42,
+     "p": 0.935
+    },
+    {
+     "w": "que",
+     "ini": 6.42,
+     "fin": 6.58,
+     "p": 0.981
+    },
+    {
+     "w": "da",
+     "ini": 6.58,
+     "fin": 6.68,
+     "p": 0.996
+    },
+    {
+     "w": "igual",
+     "ini": 6.68,
+     "fin": 6.86,
+     "p": 1.0
+    },
+    {
+     "w": "morir",
+     "ini": 6.86,
+     "fin": 7.24,
+     "p": 0.996
+    },
+    {
+     "w": "dentro",
+     "ini": 7.24,
+     "fin": 7.42,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 7.42,
+     "fin": 7.68,
+     "p": 0.984
+    },
+    {
+     "w": "fuera",
+     "ini": 7.68,
+     "fin": 7.96,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 7.96,
+     "fin": 8.54,
+     "p": 0.655
+    },
+    {
+     "w": "sale",
+     "ini": 8.54,
+     "fin": 8.78,
+     "p": 0.966
+    },
+    {
+     "w": "a",
+     "ini": 8.78,
+     "fin": 8.94,
+     "p": 0.691
+    },
+    {
+     "w": "rastras",
+     "ini": 8.94,
+     "fin": 9.32,
+     "p": 0.964
+    },
+    {
+     "w": "a",
+     "ini": 9.32,
+     "fin": 9.42,
+     "p": 0.99
+    },
+    {
+     "w": "la",
+     "ini": 9.42,
+     "fin": 9.5,
+     "p": 0.999
+    },
+    {
+     "w": "cubierta.",
+     "ini": 9.5,
+     "fin": 9.96,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "M09a",
+     "texto": "Pasan cuatro días. Sigue vivo.",
+     "ini": 0.52,
+     "fin": 2.88
+    },
+    {
+     "id": "M09b",
+     "texto": "Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera, y sale a rastras a la cubierta.",
+     "ini": 3.58,
+     "fin": 9.96
+    }
+   ],
+   "final_db": -85.5,
+   "pico_db": -11.4
+  },
+  {
+   "id": "m12_4",
+   "texto": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba el dueño del perro. Pero Jérémie anotó cómo llamaban al río: Manoteousibi. El río de los extraños.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.882,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.63,
+     "dur_s": 14.0,
+     "vocales_s": 4.57,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "Es un relato de segunda mano, escrito un siglo después.  No sabemos si entre ellos estaba el dueño del perro.  Pero Yeremía notó cómo llamaban al río, Manoteu Sibi, el río de los extraños."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.04,
+     "dur_s": 13.28,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.885,
+     "transcripcion": "Es un relato de segunda mano, escrito un siglo después.  No sabemos si entre ellos estaba el dueño del perro.  Pero Jeremía anotó cómo llamaban al río.  Manoteucibi, el río de los extraños."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 94,
+     "expr_st": 3.7,
+     "dur_s": 14.72,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.984,
+     "transcripcion": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba  el dueño del perro. Pero Jeremía anotó cómo llamaban al río, Manoteucibi, el río  de los extraños."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.882,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 3.15,
+     "dur_s": 12.88,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.846,
+     "transcripcion": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba  el dueño del perro, pero Jeremía notó cómo llamaban al río, Manoteo Sibi, el río de los extraños."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.882,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 3.18,
+     "dur_s": 14.16,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba el dueño del perro, pero Yeremía notó cómo llamaban al río, Manoteo Sibi, el río de los extraños."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.939,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 95,
+     "expr_st": 2.92,
+     "dur_s": 13.84,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.868,
+     "transcripcion": "Es un relato de segunda mano, escrito un siglo después.  No sabemos si entre ellos estaba el dueño del perro.  Pero Yeremía anotó cómo llamaban al río.  Manoteucibi, el río de los extraños."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 1.06,
+     "p": 0.753
+    },
+    {
+     "w": "un",
+     "ini": 1.06,
+     "fin": 1.2,
+     "p": 0.996
+    },
+    {
+     "w": "relato",
+     "ini": 1.2,
+     "fin": 1.56,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 1.56,
+     "fin": 1.72,
+     "p": 0.989
+    },
+    {
+     "w": "segunda",
+     "ini": 1.72,
+     "fin": 1.98,
+     "p": 0.94
+    },
+    {
+     "w": "mano,",
+     "ini": 1.98,
+     "fin": 2.42,
+     "p": 0.996
+    },
+    {
+     "w": "escrito",
+     "ini": 2.86,
+     "fin": 3.18,
+     "p": 0.966
+    },
+    {
+     "w": "un",
+     "ini": 3.18,
+     "fin": 3.44,
+     "p": 0.996
+    },
+    {
+     "w": "siglo",
+     "ini": 3.44,
+     "fin": 3.66,
+     "p": 0.989
+    },
+    {
+     "w": "después.",
+     "ini": 3.66,
+     "fin": 4.02,
+     "p": 0.996
+    },
+    {
+     "w": "No",
+     "ini": 4.82,
+     "fin": 5.12,
+     "p": 0.982
+    },
+    {
+     "w": "sabemos",
+     "ini": 5.12,
+     "fin": 5.44,
+     "p": 0.999
+    },
+    {
+     "w": "si",
+     "ini": 5.44,
+     "fin": 5.68,
+     "p": 0.995
+    },
+    {
+     "w": "entre",
+     "ini": 5.68,
+     "fin": 5.88,
+     "p": 0.981
+    },
+    {
+     "w": "ellos",
+     "ini": 5.88,
+     "fin": 6.16,
+     "p": 0.998
+    },
+    {
+     "w": "estaba",
+     "ini": 6.16,
+     "fin": 6.52,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 6.52,
+     "fin": 6.66,
+     "p": 0.997
+    },
+    {
+     "w": "dueño",
+     "ini": 6.66,
+     "fin": 6.96,
+     "p": 0.993
+    },
+    {
+     "w": "del",
+     "ini": 6.96,
+     "fin": 7.12,
+     "p": 0.992
+    },
+    {
+     "w": "perro.",
+     "ini": 7.12,
+     "fin": 7.68,
+     "p": 0.991
+    },
+    {
+     "w": "Pero",
+     "ini": 8.4,
+     "fin": 8.72,
+     "p": 0.983
+    },
+    {
+     "w": "Jeremía",
+     "ini": 8.72,
+     "fin": 9.22,
+     "p": 0.626
+    },
+    {
+     "w": "anotó",
+     "ini": 9.22,
+     "fin": 9.56,
+     "p": 0.831
+    },
+    {
+     "w": "cómo",
+     "ini": 9.56,
+     "fin": 9.82,
+     "p": 0.778
+    },
+    {
+     "w": "llamaban",
+     "ini": 9.82,
+     "fin": 10.28,
+     "p": 0.995
+    },
+    {
+     "w": "al",
+     "ini": 10.28,
+     "fin": 10.42,
+     "p": 0.982
+    },
+    {
+     "w": "río,",
+     "ini": 10.42,
+     "fin": 10.7,
+     "p": 0.96
+    },
+    {
+     "w": "Manoteucibi,",
+     "ini": 11.32,
+     "fin": 12.06,
+     "p": 0.489
+    },
+    {
+     "w": "el",
+     "ini": 13.14,
+     "fin": 13.3,
+     "p": 0.68
+    },
+    {
+     "w": "río",
+     "ini": 13.3,
+     "fin": 13.56,
+     "p": 0.876
+    },
+    {
+     "w": "de",
+     "ini": 13.56,
+     "fin": 13.66,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 13.66,
+     "fin": 13.78,
+     "p": 0.976
+    },
+    {
+     "w": "extraños.",
+     "ini": 13.78,
+     "fin": 14.32,
+     "p": 0.979
+    }
+   ],
+   "frases": [
+    {
+     "id": "M12g",
+     "texto": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba el dueño del perro.",
+     "ini": 0.0,
+     "fin": 7.68
+    },
+    {
+     "id": "M12h",
+     "texto": "Pero Jérémie anotó cómo llamaban al río: Manoteousibi. El río de los extraños.",
+     "ini": 8.4,
+     "fin": 14.32
+    }
+   ],
+   "final_db": -80.3,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 42.21,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.962,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 3.517,
+ "media_f0_hz": 97.333
+}

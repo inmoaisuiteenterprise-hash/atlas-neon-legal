@@ -1,0 +1,935 @@
+{
+ "guion": "munk1_09.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "m04_1",
+   "texto": "En octubre, Munk sube por el río en un bote. No ve a nadie. Pero en una piedra hay un dibujo hecho con carbón. Le parece la mitad de un demonio. A ese lugar lo llama el cabo del Diablo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.87,
+     "dur_s": 13.52,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.892,
+     "transcripcion": "En octubre, Munch sube por el río en un bote. No ve a nadie. Pero en una piedra hay un dibujo hecho con carbón.  Le parece la mitad de un demonio. A ese lugar lo llama el Cabo del Diablo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.95,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.16,
+     "dur_s": 12.72,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "En octubre, Munk sube por el río en un bote. No vea nadie, pero en una piedra hay un dibujo hecho con carbón.  Le parece la mitad de un demonio. A ese lugar lo llama el Cabo del Diablo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 3.28,
+     "dur_s": 13.04,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "En octubre, Monk sube por el río en un bote. No ve a nadie, pero en una piedra hay un dibujo hecho con carbón.  Le parece la mitad de un demonio. A ese lugar lo llama el Cabo del Diablo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.35,
+     "dur_s": 14.24,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.964,
+     "transcripcion": "En octubre, Munch sube por el río en un bote. No ve a nadie.  Pero en una piedra hay un dibujo hecho con carbón. Le parece la mitad de un demonio.  A ese lugar lo llama el Cabo del Diablo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 12.16,
+     "vocales_s": 5.1,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "En octubre, Munk sube por el río en un bote.  No ve a nadie, pero en una piedra hay un dibujo hecho con carbón.  Le parece la mitad de un demonio.  A ese lugar lo llama el Cabo del Diablo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.925,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 92,
+     "expr_st": 2.71,
+     "dur_s": 12.8,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 2.821,
+     "transcripcion": "En octubre, Munch sube por el río en un bote.  No vea nadie.  Pero en una piedra hay un dibujo hecho con carbón.  Le parece la mitad de un demonio.  A ese lugar lo llama el Cabo del Diablo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.7,
+     "p": 0.937
+    },
+    {
+     "w": "octubre,",
+     "ini": 0.7,
+     "fin": 1.18,
+     "p": 0.992
+    },
+    {
+     "w": "Munch",
+     "ini": 1.7,
+     "fin": 1.98,
+     "p": 0.468
+    },
+    {
+     "w": "sube",
+     "ini": 1.98,
+     "fin": 2.32,
+     "p": 0.988
+    },
+    {
+     "w": "por",
+     "ini": 2.32,
+     "fin": 2.5,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 2.5,
+     "fin": 2.62,
+     "p": 0.997
+    },
+    {
+     "w": "río",
+     "ini": 2.62,
+     "fin": 2.86,
+     "p": 0.967
+    },
+    {
+     "w": "en",
+     "ini": 2.86,
+     "fin": 2.96,
+     "p": 0.981
+    },
+    {
+     "w": "un",
+     "ini": 2.96,
+     "fin": 3.08,
+     "p": 0.999
+    },
+    {
+     "w": "bote.",
+     "ini": 3.08,
+     "fin": 3.36,
+     "p": 0.99
+    },
+    {
+     "w": "No",
+     "ini": 4.24,
+     "fin": 4.44,
+     "p": 0.965
+    },
+    {
+     "w": "ve",
+     "ini": 4.44,
+     "fin": 4.58,
+     "p": 0.986
+    },
+    {
+     "w": "a",
+     "ini": 4.58,
+     "fin": 4.68,
+     "p": 0.561
+    },
+    {
+     "w": "nadie.",
+     "ini": 4.68,
+     "fin": 4.96,
+     "p": 0.999
+    },
+    {
+     "w": "Pero",
+     "ini": 5.9,
+     "fin": 6.14,
+     "p": 0.981
+    },
+    {
+     "w": "en",
+     "ini": 6.14,
+     "fin": 6.28,
+     "p": 0.98
+    },
+    {
+     "w": "una",
+     "ini": 6.28,
+     "fin": 6.4,
+     "p": 0.999
+    },
+    {
+     "w": "piedra",
+     "ini": 6.4,
+     "fin": 6.86,
+     "p": 0.999
+    },
+    {
+     "w": "hay",
+     "ini": 6.86,
+     "fin": 7.1,
+     "p": 0.88
+    },
+    {
+     "w": "un",
+     "ini": 7.1,
+     "fin": 7.22,
+     "p": 0.997
+    },
+    {
+     "w": "dibujo",
+     "ini": 7.22,
+     "fin": 7.64,
+     "p": 0.993
+    },
+    {
+     "w": "hecho",
+     "ini": 7.64,
+     "fin": 7.84,
+     "p": 0.997
+    },
+    {
+     "w": "con",
+     "ini": 7.84,
+     "fin": 8.02,
+     "p": 0.998
+    },
+    {
+     "w": "carbón.",
+     "ini": 8.02,
+     "fin": 8.5,
+     "p": 0.987
+    },
+    {
+     "w": "Le",
+     "ini": 9.38,
+     "fin": 9.62,
+     "p": 0.95
+    },
+    {
+     "w": "parece",
+     "ini": 9.62,
+     "fin": 9.94,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 9.94,
+     "fin": 10.1,
+     "p": 0.987
+    },
+    {
+     "w": "mitad",
+     "ini": 10.1,
+     "fin": 10.3,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 10.3,
+     "fin": 10.54,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 10.54,
+     "fin": 10.66,
+     "p": 0.998
+    },
+    {
+     "w": "demonio.",
+     "ini": 10.66,
+     "fin": 11.12,
+     "p": 0.992
+    },
+    {
+     "w": "A",
+     "ini": 11.98,
+     "fin": 12.22,
+     "p": 0.987
+    },
+    {
+     "w": "ese",
+     "ini": 12.22,
+     "fin": 12.38,
+     "p": 0.995
+    },
+    {
+     "w": "lugar",
+     "ini": 12.38,
+     "fin": 12.64,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 12.64,
+     "fin": 12.84,
+     "p": 0.989
+    },
+    {
+     "w": "llama",
+     "ini": 12.84,
+     "fin": 13.08,
+     "p": 0.989
+    },
+    {
+     "w": "el",
+     "ini": 13.08,
+     "fin": 13.26,
+     "p": 0.795
+    },
+    {
+     "w": "Cabo",
+     "ini": 13.26,
+     "fin": 13.52,
+     "p": 0.799
+    },
+    {
+     "w": "del",
+     "ini": 13.52,
+     "fin": 13.66,
+     "p": 0.966
+    },
+    {
+     "w": "Diablo.",
+     "ini": 13.66,
+     "fin": 13.96,
+     "p": 0.92
+    }
+   ],
+   "frases": [
+    {
+     "id": "M04a",
+     "texto": "En octubre, Munk sube por el río en un bote. No ve a nadie. Pero en una piedra hay un dibujo hecho con carbón.",
+     "ini": 0.0,
+     "fin": 8.5
+    },
+    {
+     "id": "M04b",
+     "texto": "Le parece la mitad de un demonio. A ese lugar lo llama el cabo del Diablo.",
+     "ini": 9.38,
+     "fin": 13.96
+    }
+   ],
+   "final_db": -73.9,
+   "pico_db": -12.1
+  },
+  {
+   "id": "m07_3",
+   "texto": "En mayo quedan once. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.895,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 95,
+     "expr_st": 1.88,
+     "dur_s": 6.72,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.664,
+     "transcripcion": "En mayo queda 11. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.895,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 100,
+     "expr_st": 3.35,
+     "dur_s": 7.04,
+     "vocales_s": 3.84,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "En mayo queda anunce. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 103,
+     "expr_st": 2.82,
+     "dur_s": 6.48,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.858,
+     "transcripcion": "En mayo quedan 11. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.895,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 3.08,
+     "dur_s": 6.72,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "En mayo queda 11. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.895,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 93,
+     "expr_st": 2.76,
+     "dur_s": 6.48,
+     "vocales_s": 4.17,
+     "atasco": false,
+     "total": 2.796,
+     "transcripcion": "En mayo queda 11. Ya no pueden cargar con los muertos, los llevan en el trineo de la leña."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.895,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 94,
+     "expr_st": 2.46,
+     "dur_s": 7.28,
+     "vocales_s": 3.71,
+     "atasco": false,
+     "total": 2.751,
+     "transcripcion": "En mayo queda anunce. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.73
+    },
+    {
+     "w": "mayo",
+     "ini": 0.68,
+     "fin": 0.92,
+     "p": 0.936
+    },
+    {
+     "w": "queda",
+     "ini": 0.92,
+     "fin": 1.18,
+     "p": 0.765
+    },
+    {
+     "w": "anunce.",
+     "ini": 1.18,
+     "fin": 1.66,
+     "p": 0.625
+    },
+    {
+     "w": "Ya",
+     "ini": 2.32,
+     "fin": 2.54,
+     "p": 0.966
+    },
+    {
+     "w": "no",
+     "ini": 2.54,
+     "fin": 2.68,
+     "p": 0.998
+    },
+    {
+     "w": "pueden",
+     "ini": 2.68,
+     "fin": 2.94,
+     "p": 0.914
+    },
+    {
+     "w": "cargar",
+     "ini": 2.94,
+     "fin": 3.38,
+     "p": 0.982
+    },
+    {
+     "w": "con",
+     "ini": 3.38,
+     "fin": 3.5,
+     "p": 0.991
+    },
+    {
+     "w": "los",
+     "ini": 3.5,
+     "fin": 3.64,
+     "p": 0.998
+    },
+    {
+     "w": "muertos.",
+     "ini": 3.64,
+     "fin": 4.06,
+     "p": 0.993
+    },
+    {
+     "w": "Los",
+     "ini": 5.02,
+     "fin": 5.18,
+     "p": 0.954
+    },
+    {
+     "w": "llevan",
+     "ini": 5.18,
+     "fin": 5.46,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 5.46,
+     "fin": 5.58,
+     "p": 0.992
+    },
+    {
+     "w": "el",
+     "ini": 5.58,
+     "fin": 5.7,
+     "p": 0.992
+    },
+    {
+     "w": "trineo",
+     "ini": 5.7,
+     "fin": 6.18,
+     "p": 0.946
+    },
+    {
+     "w": "de",
+     "ini": 6.18,
+     "fin": 6.26,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 6.26,
+     "fin": 6.38,
+     "p": 0.84
+    },
+    {
+     "w": "leña.",
+     "ini": 6.38,
+     "fin": 6.7,
+     "p": 0.911
+    }
+   ],
+   "frases": [
+    {
+     "id": "M07e",
+     "texto": "En mayo quedan once. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña.",
+     "ini": 0.0,
+     "fin": 6.7
+    }
+   ],
+   "final_db": -76.5,
+   "pico_db": -11.9
+  },
+  {
+   "id": "m11_3",
+   "texto": "El hielo rompe el timón. En mar abierto entra agua, y no pueden dejar la bomba. En septiembre se cruzan con otra nave. El viento no la deja ayudarlos. El veintiuno entran en un fiordo de Noruega. No sale nadie.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 99,
+     "expr_st": 2.74,
+     "dur_s": 14.08,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "El hielo rompe el timón. En mar abierto entra agua y no pueden dejar la bomba.  En septiembre se cruzan con otra nave. El viento no la deja ayudarlos.  El 21 entran en un fiordo de Noruega. No sale nadie."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 103,
+     "expr_st": 3.42,
+     "dur_s": 15.52,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.977,
+     "transcripcion": "El hielo rompe el timón. En mar abierto entra agua y no pueden dejar la bomba.  En septiembre se cruzan con otra nave. El viento no la deja ayudarlos.  El 21 entran en un fiordo de Noruega. No sale nadie."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.83,
+     "dur_s": 15.04,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.889,
+     "transcripcion": "El hielo rompe el timón. En mar abierto entra agua. Y no pueden dejar la bomba.  En septiembre se cruzan con otra nave. El viento no la deja ayudarlos.  El 21 entran en un fiordo de Noruega. No sale nadie."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 2.92,
+     "dur_s": 13.36,
+     "vocales_s": 5.01,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "El hielo rompe el timón. En mar abierto entra agua y no pueden dejar la bomba.  En septiembre se cruzan con otra nave. El viento no la deja ayudarlos.  El 21 entran en un fiordo de Noruega. No sale nadie."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.975,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 107,
+     "expr_st": 3.53,
+     "dur_s": 14.48,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.992,
+     "transcripcion": "El hielo rompe el timón. En mar abierto entra agua y no pueden dejar la bomba.  En septiembre se cruzan con otra nave. El viento no la deja ayudarlos.  El 21 entran en un fiordo de Noruega. No sale nadie."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 99,
+     "expr_st": 2.36,
+     "dur_s": 15.36,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.819,
+     "transcripcion": "El hielo rompe el timón. En mar abierto entra agua y no pueden dejar la bomba. En  septiembre se cruzan con otra nave. El viento no la deja ayudarlos. El 21  entran en un fiordo de Noruega. No sale nadie."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.62,
+     "p": 0.887
+    },
+    {
+     "w": "hielo",
+     "ini": 0.62,
+     "fin": 0.92,
+     "p": 0.991
+    },
+    {
+     "w": "rompe",
+     "ini": 0.92,
+     "fin": 1.26,
+     "p": 0.993
+    },
+    {
+     "w": "el",
+     "ini": 1.26,
+     "fin": 1.38,
+     "p": 0.983
+    },
+    {
+     "w": "timón.",
+     "ini": 1.38,
+     "fin": 1.8,
+     "p": 0.865
+    },
+    {
+     "w": "En",
+     "ini": 2.48,
+     "fin": 2.8,
+     "p": 0.961
+    },
+    {
+     "w": "mar",
+     "ini": 2.8,
+     "fin": 2.98,
+     "p": 0.9
+    },
+    {
+     "w": "abierto",
+     "ini": 2.98,
+     "fin": 3.32,
+     "p": 0.997
+    },
+    {
+     "w": "entra",
+     "ini": 3.32,
+     "fin": 3.56,
+     "p": 0.993
+    },
+    {
+     "w": "agua",
+     "ini": 3.56,
+     "fin": 3.88,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 3.88,
+     "fin": 4.56,
+     "p": 0.503
+    },
+    {
+     "w": "no",
+     "ini": 4.56,
+     "fin": 4.68,
+     "p": 0.998
+    },
+    {
+     "w": "pueden",
+     "ini": 4.68,
+     "fin": 4.98,
+     "p": 0.987
+    },
+    {
+     "w": "dejar",
+     "ini": 4.98,
+     "fin": 5.24,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 5.24,
+     "fin": 5.44,
+     "p": 0.991
+    },
+    {
+     "w": "bomba.",
+     "ini": 5.44,
+     "fin": 5.82,
+     "p": 0.996
+    },
+    {
+     "w": "En",
+     "ini": 6.4,
+     "fin": 6.64,
+     "p": 0.992
+    },
+    {
+     "w": "septiembre",
+     "ini": 6.64,
+     "fin": 7.14,
+     "p": 0.991
+    },
+    {
+     "w": "se",
+     "ini": 7.14,
+     "fin": 7.3,
+     "p": 0.968
+    },
+    {
+     "w": "cruzan",
+     "ini": 7.3,
+     "fin": 7.64,
+     "p": 0.998
+    },
+    {
+     "w": "con",
+     "ini": 7.64,
+     "fin": 7.82,
+     "p": 0.998
+    },
+    {
+     "w": "otra",
+     "ini": 7.82,
+     "fin": 8.06,
+     "p": 0.997
+    },
+    {
+     "w": "nave.",
+     "ini": 8.06,
+     "fin": 8.28,
+     "p": 0.991
+    },
+    {
+     "w": "El",
+     "ini": 8.98,
+     "fin": 9.1,
+     "p": 0.989
+    },
+    {
+     "w": "viento",
+     "ini": 9.1,
+     "fin": 9.38,
+     "p": 0.993
+    },
+    {
+     "w": "no",
+     "ini": 9.38,
+     "fin": 9.58,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 9.58,
+     "fin": 9.7,
+     "p": 0.99
+    },
+    {
+     "w": "deja",
+     "ini": 9.7,
+     "fin": 9.9,
+     "p": 0.994
+    },
+    {
+     "w": "ayudarlos.",
+     "ini": 9.9,
+     "fin": 10.44,
+     "p": 0.99
+    },
+    {
+     "w": "El",
+     "ini": 11.1,
+     "fin": 11.28,
+     "p": 0.977
+    },
+    {
+     "w": "21",
+     "ini": 11.28,
+     "fin": 11.62,
+     "p": 0.962
+    },
+    {
+     "w": "entran",
+     "ini": 11.62,
+     "fin": 12.06,
+     "p": 0.927
+    },
+    {
+     "w": "en",
+     "ini": 12.06,
+     "fin": 12.2,
+     "p": 0.995
+    },
+    {
+     "w": "un",
+     "ini": 12.2,
+     "fin": 12.34,
+     "p": 0.991
+    },
+    {
+     "w": "fiordo",
+     "ini": 12.34,
+     "fin": 12.7,
+     "p": 0.818
+    },
+    {
+     "w": "de",
+     "ini": 12.7,
+     "fin": 12.8,
+     "p": 0.998
+    },
+    {
+     "w": "Noruega.",
+     "ini": 12.8,
+     "fin": 13.24,
+     "p": 0.947
+    },
+    {
+     "w": "No",
+     "ini": 13.72,
+     "fin": 13.84,
+     "p": 0.977
+    },
+    {
+     "w": "sale",
+     "ini": 13.84,
+     "fin": 14.06,
+     "p": 0.989
+    },
+    {
+     "w": "nadie.",
+     "ini": 14.06,
+     "fin": 14.34,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "M11e",
+     "texto": "El hielo rompe el timón. En mar abierto entra agua, y no pueden dejar la bomba. En septiembre se cruzan con otra nave. El viento no la deja ayudarlos.",
+     "ini": 0.0,
+     "fin": 10.44
+    },
+    {
+     "id": "M11f",
+     "texto": "El veintiuno entran en un fiordo de Noruega. No sale nadie.",
+     "ini": 11.1,
+     "fin": 14.34
+    }
+   ],
+   "final_db": -30.4,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.4,
+  "duracion_s": 36.62,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.948,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.41,
+ "media_f0_hz": 101.667
+}
