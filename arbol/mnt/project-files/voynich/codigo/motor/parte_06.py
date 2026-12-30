@@ -29,9 +29,10 @@ def _(t,D):
 @plano('V05g')
 def _(t,D):
     a=tw('V05g','sus famosas'); b=tw('V05g','también estaban'); r=np.random.default_rng(2)
+    fu=lambda o,t:np.clip((S(b-.3,D-.1,t)*1.3-lee_ruido(o.x,o.y,260.,8)*.9-.12*np.abs(o.y-.7))*7,0,1) # la traducción se borra entera, también las manchas grandes
     def gl(o): n=lee_ruido(o.x,o.y,60.,8); return (np.exp(-((n-(S(b-.4,D+1.2,t)*1.1-.05))/.05)**2)*.0)[...,None]*np.array((1,.2,.05),f32)
     return cortes(t,[(0,lambda t:pagina(IA+'CO_10.jpg',t,a+.3,[(0,.42,.61,.44,-.30,.12,.02),(1,.41,.575,.26,-.26,-.06,0)],[(0,.32,.52,.20),(1,.33,.54,.14,.8)],1.1,ap=.8)),
-     (a,lambda t:pagina(IA+'OE_342.jpg',t-a,D-a,[(0,.36,.80,.62,-.56,-.20,.04),(1,.50,.70,.80,-.40,.12,-.01)],[(0,.36,.76,.18,.85),(1,.52,.66,.26,.8)],1.0,queda=lambda o:1-np.clip((S(b-.3,D+.2,t)*1.3-lee_ruido(o.x,o.y,260.,8)*.9-.12*np.abs(o.y-.7))*7,0,1)*.96,ap=.8))],.6)
+     (a,lambda t:pagina(IA+'OE_342.jpg',t-a,D-a,[(0,.36,.80,.62,-.56,-.20,.04),(1,.50,.70,.80,-.40,.12,-.01)],[(0,.36,.76,.18,.85),(1,.52,.66,.26,.8)],1.0,queda=lambda o:1-fu(o,t)*.96,capas=lambda o:[(fu(o,t)*.97,(.66,.56,.42))],ap=.8))],.6)
 @plano('V05h')
 def _(t,D):
     k=S(1.,D-.6,t); return pagina(IA+'CO_10.jpg',t,D,[(0,.41,.585,.34,-.28,.08,.01),(1,.408,.560,.20,-.24,-.05,0)],[(0,.34,.55,.18,1.),(1,.36,.60,.12,.75)],1.1,som=lambda o:np.exp(-(((o.x-.405)/.075)**2+((o.y-.549)/.022)**2)**2)*.97*k,ap=.6)

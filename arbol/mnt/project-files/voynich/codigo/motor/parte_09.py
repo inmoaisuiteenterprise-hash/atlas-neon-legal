@@ -18,8 +18,8 @@ def _(t,D):
 LT=['aqua','calida','flores','lune','balnea','sanat','matrix','herba','dolor','nocte','unda','capita']
 @plano('V08d')
 def _(t,D):
-    a=tw('V08d','Los especialistas'); b=tw('V08d','No tenía'); r=np.random.default_rng(3); P_=[(.18+.235*(i%3)+.015*r.normal(),.34+.088*(i//3)+.006*r.normal()) for i in range(12)]; V=[S(1.2+.22*i,1.6+.22*i,t)*(1-S(b-.4+.10*((i*7)%12),b+.3+.10*((i*7)%12),t)) for i in range(12)]
-    def cp(o): return [(frase(o,LT[i],x-.0,y+.12*(1-S(0,1,1-0))+.05*S(b-.4,D,t)*(i%3),.052,'uncial-antiqua')*V[i]*.95,(.72,.04,.015)) for i,(x,y) in enumerate(P_) if V[i]>.01]
+    a=tw('V08d','Los especialistas'); b=tw('V08d','No tenía'); r=np.random.default_rng(3); P_=[(.235+.205*(i%3)+.006*r.normal(),.375+.078*(i//3)+.006*r.normal()) for i in range(12)]; V=[S(1.2+.22*i,1.6+.22*i,t)*(1-S(b-.4+.10*((i*7)%12),b+.3+.10*((i*7)%12),t)) for i in range(12)]
+    def cp(o): return [(frase(o,LT[i],x-.0,y+.12*(1-S(0,1,1-0))+.05*S(b-.4,D,t)*(i%3),.047,'uncial-antiqua')*V[i]*.95,(.72,.04,.015)) for i,(x,y) in enumerate(P_) if V[i]>.01]
     return pagina('141',t,D,[(0,.48,.95,.78,-.50,-.16,.03),(.45,.52,.52,.72,-.42,.04,0),(1,.52,.50,.84,-.36,.12,-.01)],[(0,.42,.90,.26,1.),(.45,.50,.50,.26,1.),(1,.52,.48,.30,.8)],1.1,capas=cp,som=lambda o:.66*S(.8,1.8,t)*(1-S(b+.6,D,t)*.6)*(1-np.clip(sum(foco_(o,x+.05,y+.03,.075,.8)*v for (x,y),v in zip(P_,V)),0,1)),ap=.7)
 @plano('V08e')
 def _(t,D):

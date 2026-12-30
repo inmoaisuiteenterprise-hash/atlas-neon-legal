@@ -15,8 +15,9 @@ def _(t,D):
     return pagina(TX+'latin.png',t,D,[(0,.44,.32,.98,-.42,-.16,.03),(a/D,.43,.30,.86,-.38,.02,0),(c/D,.45,.34,.92,-.34,.10,-.01),(1,.47,.37,1.02,-.30,.02,0)],[(0,.30,.28,.24,1.),(a/D,.40,.25,.22,1.),(c/D,.45,.35,.24,.85),(min(.99,(c+1.)/D),.50,.38,.40,1.15),(1,.50,.38,.42,1.)],1.05,capas=cp,ap=.7)
 @plano('M04c')
 def _(t,D):
-    E=[tw('M04c',x) for x in('En latín','En italiano','en francés','en alemán','en hebreo','Palabras sueltas')]; W_=['nada','mater','casa','fiore','nuit','fleur','haus','stern','mare','tempus','sol','libro']; C=json.load(open(TX+'pal_194.json')); r=np.random.default_rng(5); ix=[c for c in C if .31<c[0]<.60 and .36<c[1]<.63 and c[2]-c[0]>.035]; ix=[ix[i] for i in r.permutation(len(ix))]; ix=(ix*(30//len(ix)+1))[:30]
-    TT=[E[min(i//2,5)]+.45*(i%2) if i<10 else E[5]+.16*(i-10) for i in range(30)]; V=[S(z,z+.25,t)*(1-S(z+.9,z+1.7,t)) for z in TT]
+    E=[tw('M04c',x) for x in('En latín','En italiano','en francés','en alemán','en hebreo','Palabras sueltas')]; W_=['nada','mater','casa','fiore','nuit','fleur','haus','stern','mare','tempus','sol','libro']; C=json.load(open(TX+'pal_194.json')); r=np.random.default_rng(5); ix=[c for c in C if .31<c[0]<.60 and .36<c[1]<.63 and c[2]-c[0]>.035]; G=[(x,y) for y in(.385,.440,.495,.550,.605) for x in(.33,.50)]; G=[G[i] for i in(0,5,8,3,6,1,4,9,2,7)] # diez sitios fijos: ninguna palabra pisa a otra
+    ix=[(x,y,x+.10,y+.026) for x,y in G]*3
+    TT=[E[min(i//2,5)]+.45*(i%2) if i<10 else E[5]+.19*(i-10) for i in range(30)]; V=[S(z,z+.25,t)*(1-S(z+.8,z+1.5,t)) for z in TT]
     WW=['aqua','nox','acqua','luce','eau','nuit','haus','nacht','mayim','lev']+['mar','stern','casa','porta','fleur','sol','livre','erde','voce','ombra','terra','jour','vita','baum','clau','nit','voda','rosa','via','cor']
     def cp(o): return [(frase(o,WW[i],c[0],c[1]-.030,.052,'uncial-antiqua')*v,(.95,.10,.03)) for i,(c,v) in enumerate(zip(ix,V)) if v>.01]
     def qu(o):

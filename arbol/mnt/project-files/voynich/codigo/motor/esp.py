@@ -37,7 +37,9 @@ def vuelo(t,hojas,ojo,mir,vela_=(0,0,-2.),fz=1.,fo=1.6,rol=0.,foc=None,ap=1.,nie
         n=12; u,v=np.meshgrid((np.arange(n)+.5)/n-.5,(np.arange(n)+.5)/n-.5); Q=np.stack([u*asp,v,u*0],-1)*q['h']@R.T+np.array(q['p'],float); D=ve-Q; r2=(D**2).sum(-1); nn=R[:,2]; l=np.abs((D*nn).sum(-1))/np.sqrt(r2); l=(.25+.75*l)/(1+r2/(alc*alc))*1.6; T2=cv2.getPerspectiveTransform(np.array([[0,0],[n,0],[n,n],[0,n]],f32),d); l=cv2.warpPerspective(l.astype(f32),T2,(x1-x0,y1-y0),flags=1,borderMode=cv2.BORDER_REPLICATE)
         c=g[...,:3]**LIN*(l[...,None]*np.array(col,f32)*fz*q.get('b',1.)*np.array(q.get('t',(1,1,1)),f32)+np.array((.35,.55,1.),f32)*frio); al=g[...,3]*q.get('a',1.); f=math.exp(-niebla*max(z-1,0)); c=c*f; c=c*al[...,None]
         if co>.8: c=B(c,co*.5); al=B(al,co*.5)
-        sx0,sy0,sx1,sy1=max(x0,0),max(y0,0),min(x1,W),min(y1,H); c=c[sy0-y0:sy1-y0,sx0-x0:sx1-x0]; al=al[sy0-y0:sy1-y0,sx0-x0:sx1-x0,None]; im[sy0:sy1,sx0:sx1]=im[sy0:sy1,sx0:sx1]*(1-al)+c
+        sx0,sy0,sx1,sy1=max(x0,0),max(y0,0),min(x1,W),min(y1,H)
+        if sx1<=sx0 or sy1<=sy0: continue
+        c=c[sy0-y0:sy1-y0,sx0-x0:sx1-x0]; al=al[sy0-y0:sy1-y0,sx0-x0:sx1-x0,None]; im[sy0:sy1,sx0:sx1]=im[sy0:sy1,sx0:sx1]*(1-al)+c
     if pol: im=im+motas(t+s*5,46,6+s,(.5,.45),.7,.10*pol)
     return im if crudo else revela(im,exp,1.,.10)
 # ---------- signos sueltos
