@@ -1,0 +1,39 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 931000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s03a",
+   "texto": "Aquella noche, en la cabaña solo había cuatro. Los otros seis esperaban en otro refugio, a veinte kilómetros, a que el mar se congelara. Llegan el 2 de junio, negros de humo, y es entonces cuando se enteran de que no hay barco. La cabaña tampoco era suya. La había construido el capitán Scott.",
+   "voz": "Aquella noche, en la cabaña solo había cuatro. Los otros seis esperaban en otro refugio, a veinte kilómetros, a que el mar se congelara. Llegan el dos de junio, negros de humo, y es entonces cuando se enteran de que no hay barco. La cabaña tampoco era suya. La había construido el capitán Escót.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03a",
+     "texto": "Aquella noche, en la cabaña solo había cuatro. Los otros seis esperaban en otro refugio, a veinte kilómetros, a que el mar se congelara."
+    },
+    {
+     "id": "E03b",
+     "texto": "Llegan el 2 de junio, negros de humo, y es entonces cuando se enteran de que no hay barco."
+    },
+    {
+     "id": "ZE03c",
+     "texto": "La cabaña tampoco era suya. La había construido el capitán Scott."
+    }
+   ]
+  }
+ ]
+}

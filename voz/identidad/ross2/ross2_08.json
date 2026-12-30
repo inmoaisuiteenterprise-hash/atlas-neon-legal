@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 934000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s08f",
+   "texto": "Ponen a salvo a Hayward y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda. El 18 de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros.",
+   "voz": "Ponen a salvo a Jéiguard y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda. El dieciocho de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08f",
+     "texto": "Ponen a salvo a Hayward y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda."
+    },
+    {
+     "id": "ZE08g",
+     "texto": "El 18 de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros."
+    }
+   ]
+  }
+ ]
+}

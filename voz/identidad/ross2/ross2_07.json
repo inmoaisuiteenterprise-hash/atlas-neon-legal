@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 933500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s08c",
+   "texto": "La madrugada del 9 de marzo, a treinta y cuatro grados bajo cero, Spencer-Smith dice que se encuentra raro. Un poco después, Richards avisa a los demás. Ya no respira.",
+   "voz": "La madrugada del nueve de marzo, a treinta y cuatro grados bajo cero, Spénser Smiz dice que se encuentra raro. Un poco después, Ríchards avisa a los demás. Ya no respira.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08c",
+     "texto": "La madrugada del 9 de marzo, a treinta y cuatro grados bajo cero, Spencer-Smith dice que se encuentra raro."
+    },
+    {
+     "id": "ZE08d",
+     "texto": "Un poco después, Richards avisa a los demás. Ya no respira."
+    }
+   ]
+  }
+ ]
+}

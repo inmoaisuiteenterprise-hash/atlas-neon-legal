@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 936500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s12a",
+   "texto": "Nadie encontró a Mackintosh ni a Hayward. El diario del capitán se perdió con él. Dick Richards fue el último en morir, en 1986, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil.",
+   "voz": "Nadie encontró a Mákintosh ni a Jéiguard. El diario del capitán se perdió con él. Dik Ríchards fue el último en morir, en mil novecientos ochenta y seis, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12a",
+     "texto": "Nadie encontró a Mackintosh ni a Hayward. El diario del capitán se perdió con él."
+    },
+    {
+     "id": "ZE12b",
+     "texto": "Dick Richards fue el último en morir, en 1986, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil."
+    }
+   ]
+  }
+ ]
+}

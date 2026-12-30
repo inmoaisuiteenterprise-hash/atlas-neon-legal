@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 931500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s05b",
+   "texto": "Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta. Se marchan. Le dicen que tardarán una semana.",
+   "voz": "Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta. Se marchan. Le dicen que tardarán una semana.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05b",
+     "texto": "Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta."
+    },
+    {
+     "id": "ZE05c",
+     "texto": "Se marchan. Le dicen que tardarán una semana."
+    }
+   ]
+  }
+ ]
+}

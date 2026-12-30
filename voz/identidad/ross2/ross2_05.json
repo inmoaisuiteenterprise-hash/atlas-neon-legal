@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 932500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s07f",
+   "texto": "El 26 de febrero, de madrugada, Richards ve algo en la nieve. Es el depósito. Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan.",
+   "voz": "El veintiséis de febrero, de madrugada, Ríchards ve algo en la nieve. Es el depósito. Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Yóis, no lo cuentan.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07f",
+     "texto": "El 26 de febrero, de madrugada, Richards ve algo en la nieve. Es el depósito."
+    },
+    {
+     "id": "ZE07g",
+     "texto": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 930000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s01c",
+   "texto": "Tampoco está el hielo que lo rodeaba. En la orilla quedan los cables, sueltos. Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses.",
+   "voz": "Tampoco está el hielo que lo rodeaba. En la orilla quedan los cables, sueltos. Es mayo de mil novecientos quince. En la Antártida ha empezado una noche que dura cuatro meses.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E01c",
+     "texto": "Tampoco está el hielo que lo rodeaba. En la orilla quedan los cables, sueltos."
+    },
+    {
+     "id": "ZE01d",
+     "texto": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 935500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s09d",
+   "texto": "Sale hacia la una con Victor Hayward. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora. Desde una colina, los otros tres los ven hacerse pequeños.",
+   "voz": "Sale hacia la una con Víctor Jéiguard. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora. Desde una colina, los otros tres los ven hacerse pequeños.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09d",
+     "texto": "Sale hacia la una con Victor Hayward. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora."
+    },
+    {
+     "id": "ZE09e",
+     "texto": "Desde una colina, los otros tres los ven hacerse pequeños."
+    }
+   ]
+  }
+ ]
+}

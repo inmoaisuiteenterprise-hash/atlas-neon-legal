@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 933000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s07i",
+   "texto": "Mackintosh asoma detrás. Les da las gracias por salvarles la vida. Spencer-Smith lleva cuarenta días tumbado en un trineo. Nunca se queja.",
+   "voz": "Mákintosh asoma detrás. Les da las gracias por salvarles la vida. Spénser Smiz lleva cuarenta días tumbado en un trineo. Nunca se queja.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07i",
+     "texto": "Mackintosh asoma detrás. Les da las gracias por salvarles la vida."
+    },
+    {
+     "id": "ZE08a",
+     "texto": "Spencer-Smith lleva cuarenta días tumbado en un trineo. Nunca se queja."
+    }
+   ]
+  }
+ ]
+}

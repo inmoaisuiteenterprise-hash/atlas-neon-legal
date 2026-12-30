@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 10,
+ "semilla": 932000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "s07d",
+   "texto": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca.",
+   "voz": "Los perros empiezan a rendirse. Todos menos uno. Óscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07d",
+     "texto": "Los perros empiezan a rendirse. Todos menos uno."
+    },
+    {
+     "id": "ZE07e",
+     "texto": "Oscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca."
+    }
+   ]
+  }
+ ]
+}
