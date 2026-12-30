@@ -1,0 +1,361 @@
+{
+ "guion": "munk2_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r12_1",
+   "texto": "Pero queda una parte que no está en el diario. En 1720 se publica el relato de Nicolas Jérémie, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.912,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 93,
+     "expr_st": 2.4,
+     "dur_s": 12.24,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.76,
+     "transcripcion": "Pero queda una parte que no está en el diario.  En 1720 se publica el relato de Nicolay Eremí, un francés que había vivido años en aquella  bahía.  Cuenta que ocurrió el verano siguiente."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.941,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 3.04,
+     "dur_s": 13.04,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Pero queda una parte que no está en el diario.  En 1720 se publica el relato de Nicolay Jeremí, un francés que había vivido años en aquella bahía.  Cuenta qué ocurrió el verano siguiente."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.941,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.44,
+     "dur_s": 12.88,
+     "vocales_s": 4.81,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "Pero queda una parte que no está en el diario.  En 1720 se publica el relato de Nicola Jeremie,  un francés que había vivido años en aquella bahía.  Cuenta qué ocurrió el verano siguiente."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.971,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 3.64,
+     "dur_s": 13.04,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 3.005,
+     "transcripcion": "Pero queda una parte que no está en el diario. En 1720 se publica el relato de Nicolas Jeremie,  un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.941,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 3.16,
+     "dur_s": 12.72,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Pero queda una parte que no está en el diario.  En 1720 se publica el relato de Nicolá Jeremí,  un francés que había vivido años en aquella bahía.  Cuenta qué ocurrió el verano siguiente."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.941,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 2.7,
+     "dur_s": 12.24,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.835,
+     "transcripcion": "Pero queda una parte que no está en el diario.  En 1720 se publica el relato de Nicolá Jeremí,  un francés que había vivido años en aquella bahía.  Cuenta qué ocurrió el verano siguiente."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.971,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 3.14,
+     "dur_s": 12.72,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.93,
+     "transcripcion": "Pero queda una parte que no está en el diario.  En 1720 se publica el relato de Nicolas Jeremie,  un francés que había vivido años en aquella bahía.  Cuenta qué ocurrió el verano siguiente."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.941,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.77,
+     "dur_s": 12.96,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "Pero queda una parte que no está en el diario. En 1720 se publica el relato de Nicolay Jeremí,  un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.832
+    },
+    {
+     "w": "queda",
+     "ini": 0.78,
+     "fin": 1.04,
+     "p": 0.925
+    },
+    {
+     "w": "una",
+     "ini": 1.04,
+     "fin": 1.26,
+     "p": 0.997
+    },
+    {
+     "w": "parte",
+     "ini": 1.26,
+     "fin": 1.56,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 1.56,
+     "fin": 1.72,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 1.72,
+     "fin": 1.92,
+     "p": 0.997
+    },
+    {
+     "w": "está",
+     "ini": 1.92,
+     "fin": 2.16,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 2.16,
+     "fin": 2.3,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 2.3,
+     "fin": 2.4,
+     "p": 0.996
+    },
+    {
+     "w": "diario.",
+     "ini": 2.4,
+     "fin": 2.74,
+     "p": 0.995
+    },
+    {
+     "w": "En",
+     "ini": 3.5,
+     "fin": 3.72,
+     "p": 0.986
+    },
+    {
+     "w": "1720",
+     "ini": 3.72,
+     "fin": 4.74,
+     "p": 0.955
+    },
+    {
+     "w": "se",
+     "ini": 4.74,
+     "fin": 5.3,
+     "p": 0.823
+    },
+    {
+     "w": "publica",
+     "ini": 5.3,
+     "fin": 5.7,
+     "p": 0.984
+    },
+    {
+     "w": "el",
+     "ini": 5.7,
+     "fin": 5.78,
+     "p": 0.998
+    },
+    {
+     "w": "relato",
+     "ini": 5.78,
+     "fin": 6.14,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 6.14,
+     "fin": 6.28,
+     "p": 0.993
+    },
+    {
+     "w": "Nicolas",
+     "ini": 6.28,
+     "fin": 6.58,
+     "p": 0.268
+    },
+    {
+     "w": "Jeremie,",
+     "ini": 6.58,
+     "fin": 7.1,
+     "p": 0.725
+    },
+    {
+     "w": "un",
+     "ini": 7.5,
+     "fin": 7.76,
+     "p": 0.996
+    },
+    {
+     "w": "francés",
+     "ini": 7.76,
+     "fin": 8.26,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 8.26,
+     "fin": 8.36,
+     "p": 0.996
+    },
+    {
+     "w": "había",
+     "ini": 8.36,
+     "fin": 8.56,
+     "p": 0.997
+    },
+    {
+     "w": "vivido",
+     "ini": 8.56,
+     "fin": 8.98,
+     "p": 0.994
+    },
+    {
+     "w": "años",
+     "ini": 8.98,
+     "fin": 9.2,
+     "p": 0.984
+    },
+    {
+     "w": "en",
+     "ini": 9.2,
+     "fin": 9.42,
+     "p": 0.998
+    },
+    {
+     "w": "aquella",
+     "ini": 9.42,
+     "fin": 9.7,
+     "p": 0.992
+    },
+    {
+     "w": "bahía.",
+     "ini": 9.7,
+     "fin": 10.08,
+     "p": 0.866
+    },
+    {
+     "w": "Cuenta",
+     "ini": 11.1,
+     "fin": 11.54,
+     "p": 0.965
+    },
+    {
+     "w": "qué",
+     "ini": 11.54,
+     "fin": 11.72,
+     "p": 0.8
+    },
+    {
+     "w": "ocurrió",
+     "ini": 11.72,
+     "fin": 12.12,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 12.12,
+     "fin": 12.22,
+     "p": 0.997
+    },
+    {
+     "w": "verano",
+     "ini": 12.22,
+     "fin": 12.5,
+     "p": 0.999
+    },
+    {
+     "w": "siguiente.",
+     "ini": 12.5,
+     "fin": 12.72,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "M12a",
+     "texto": "Pero queda una parte que no está en el diario.",
+     "ini": 0.0,
+     "fin": 2.74
+    },
+    {
+     "id": "M12b",
+     "texto": "En 1720 se publica el relato de Nicolas Jérémie, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente.",
+     "ini": 3.5,
+     "fin": 12.72
+    }
+   ],
+   "final_db": -27.7,
+   "pico_db": -11.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.2,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 13.49,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.971,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.64,
+ "media_f0_hz": 96.0
+}

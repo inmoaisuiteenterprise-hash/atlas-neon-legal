@@ -1,0 +1,355 @@
+{
+ "guion": "munk2_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r05_2",
+   "texto": "Al día siguiente, el cura dice misa. Los que no tienen monedas le regalan pieles de zorro, para que se forre un abrigo. Munk añade una línea: no vivió lo suficiente para ponérselo.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 3.46,
+     "dur_s": 11.84,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 3.009,
+     "transcripcion": "Al día siguiente, el cura dice Misa.  Los que no tienen monedas le regalan pieles de zorro, para que se forre un abrigo.  Munk añade una línea. No vivió lo suficiente para ponérselo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.74,
+     "dur_s": 12.88,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.84,
+     "transcripcion": "Al día siguiente, el cura dice Misa.  Los que no tienen monedas le regalan pieles de zorro para que se forre un abrigo.  Moon cañade una línea.  No vivió lo suficiente para ponérselo."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.18,
+     "dur_s": 12.72,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "Al día siguiente, el cura dice Misa, los que no tienen monedas le regalan pieles de zorro para que se forre un abrigo.  Munk añade una línea, no vivió lo suficiente para ponérselo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 92,
+     "expr_st": 2.68,
+     "dur_s": 11.92,
+     "vocales_s": 5.12,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "Al día siguiente, el cura dice Misa. Los que no tienen monedas le regalan pieles de zorro, para que se forre un abrigo.  Munk añade una línea. No vivió lo suficiente para ponérselo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.939,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.73,
+     "dur_s": 11.84,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.839,
+     "transcripcion": "Al día siguiente, el cura dice Misa.  Los que no tienen monedas le regalan pieles de zorro para que se forre un abrigo.  Mún cañade una línea, no vivió lo suficiente para ponérselo."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.61,
+     "dur_s": 12.48,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Al día siguiente, el cura dice Misa.  Los que no tienen monedas le regalan pieles de zorro para que se forre un abrigo.  Munk añade una línea. No vivió lo suficiente para ponérselo."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 3.15,
+     "dur_s": 12.4,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "Al día siguiente, el cura dice Misa.  Los que no tienen monedas le regalan pieles de zorro para que se forre un abrigo.  Munk añade una línea. No vivió lo suficiente para ponérselo."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.38,
+     "dur_s": 11.44,
+     "vocales_s": 5.33,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "Al día siguiente, el cura dice Misa.  Los que no tienen monedas le regalan pieles de zorro para que se forre un abrigo.  Munk añade una línea.  No vivió lo suficiente para ponérselo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Al",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.723
+    },
+    {
+     "w": "día",
+     "ini": 0.84,
+     "fin": 0.98,
+     "p": 0.997
+    },
+    {
+     "w": "siguiente,",
+     "ini": 0.98,
+     "fin": 1.38,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 1.86,
+     "fin": 1.94,
+     "p": 0.814
+    },
+    {
+     "w": "cura",
+     "ini": 1.94,
+     "fin": 2.32,
+     "p": 0.897
+    },
+    {
+     "w": "dice",
+     "ini": 2.32,
+     "fin": 2.52,
+     "p": 0.991
+    },
+    {
+     "w": "Misa.",
+     "ini": 2.52,
+     "fin": 2.92,
+     "p": 0.831
+    },
+    {
+     "w": "Los",
+     "ini": 3.48,
+     "fin": 3.58,
+     "p": 0.834
+    },
+    {
+     "w": "que",
+     "ini": 3.58,
+     "fin": 3.72,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 3.72,
+     "fin": 3.84,
+     "p": 0.999
+    },
+    {
+     "w": "tienen",
+     "ini": 3.84,
+     "fin": 4.08,
+     "p": 0.994
+    },
+    {
+     "w": "monedas",
+     "ini": 4.08,
+     "fin": 4.54,
+     "p": 0.997
+    },
+    {
+     "w": "le",
+     "ini": 4.54,
+     "fin": 4.68,
+     "p": 0.758
+    },
+    {
+     "w": "regalan",
+     "ini": 4.68,
+     "fin": 5.02,
+     "p": 0.984
+    },
+    {
+     "w": "pieles",
+     "ini": 5.02,
+     "fin": 5.38,
+     "p": 0.952
+    },
+    {
+     "w": "de",
+     "ini": 5.38,
+     "fin": 5.46,
+     "p": 0.997
+    },
+    {
+     "w": "zorro,",
+     "ini": 5.46,
+     "fin": 5.88,
+     "p": 0.973
+    },
+    {
+     "w": "para",
+     "ini": 6.06,
+     "fin": 6.3,
+     "p": 0.991
+    },
+    {
+     "w": "que",
+     "ini": 6.3,
+     "fin": 6.44,
+     "p": 0.999
+    },
+    {
+     "w": "se",
+     "ini": 6.44,
+     "fin": 6.56,
+     "p": 0.998
+    },
+    {
+     "w": "forre",
+     "ini": 6.56,
+     "fin": 6.86,
+     "p": 0.858
+    },
+    {
+     "w": "un",
+     "ini": 6.86,
+     "fin": 6.98,
+     "p": 0.978
+    },
+    {
+     "w": "abrigo.",
+     "ini": 6.98,
+     "fin": 7.38,
+     "p": 0.995
+    },
+    {
+     "w": "Munk",
+     "ini": 7.9,
+     "fin": 8.22,
+     "p": 0.668
+    },
+    {
+     "w": "añade",
+     "ini": 8.22,
+     "fin": 8.62,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 8.62,
+     "fin": 8.78,
+     "p": 0.987
+    },
+    {
+     "w": "línea.",
+     "ini": 8.78,
+     "fin": 9.08,
+     "p": 0.99
+    },
+    {
+     "w": "No",
+     "ini": 9.64,
+     "fin": 9.84,
+     "p": 0.972
+    },
+    {
+     "w": "vivió",
+     "ini": 9.84,
+     "fin": 10.18,
+     "p": 0.989
+    },
+    {
+     "w": "lo",
+     "ini": 10.18,
+     "fin": 10.28,
+     "p": 0.999
+    },
+    {
+     "w": "suficiente",
+     "ini": 10.28,
+     "fin": 10.68,
+     "p": 0.984
+    },
+    {
+     "w": "para",
+     "ini": 10.68,
+     "fin": 10.98,
+     "p": 0.999
+    },
+    {
+     "w": "ponérselo.",
+     "ini": 10.98,
+     "fin": 11.58,
+     "p": 0.882
+    }
+   ],
+   "frases": [
+    {
+     "id": "M05c",
+     "texto": "Al día siguiente, el cura dice misa. Los que no tienen monedas le regalan pieles de zorro, para que se forre un abrigo.",
+     "ini": 0.0,
+     "fin": 7.38
+    },
+    {
+     "id": "M05d",
+     "texto": "Munk añade una línea: no vivió lo suficiente para ponérselo.",
+     "ini": 7.9,
+     "fin": 11.58
+    }
+   ],
+   "final_db": -90.1,
+   "pico_db": -11.5
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": 0.2,
+  "duracion_s": 11.7,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.46,
+ "media_f0_hz": 95.0
+}

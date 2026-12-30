@@ -1,0 +1,319 @@
+{
+ "guion": "munk2_03.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r09_1",
+   "texto": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos. Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 94,
+     "expr_st": 3.12,
+     "dur_s": 10.56,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos.  Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 3.76,
+     "dur_s": 10.64,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 3.053,
+     "transcripcion": "Eran ellos, lo habían visto moverse, también ellos seguían vivos.  Lo bajan del barco, los tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.61,
+     "dur_s": 10.64,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 3.031,
+     "transcripcion": "Eran ellos, lo habían visto moverse, también ellos seguían vivos, lo bajan del barco, los tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 97,
+     "expr_st": 2.81,
+     "dur_s": 10.08,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos.  Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.06,
+     "dur_s": 10.96,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 2.95,
+     "transcripcion": "Eran ellos, lo habían visto moverse. También ellos seguían vivos, lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 96,
+     "expr_st": 3.84,
+     "dur_s": 10.56,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 3.065,
+     "transcripcion": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos.  Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 3.57,
+     "dur_s": 11.6,
+     "vocales_s": 3.97,
+     "atasco": false,
+     "total": 3.026,
+     "transcripcion": "Eran ellos, lo habían visto moverse, también ellos seguían vivos, lo bajan del barco. Los  tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 96,
+     "expr_st": 2.55,
+     "dur_s": 10.64,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "eran ellos lo habían visto moverse también ellos seguían vivos lo bajan del  barco los tres se quedan a vivir bajo un arbusto junto a un fuego"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Eran",
+     "ini": 0.0,
+     "fin": 0.72,
+     "p": 0.747
+    },
+    {
+     "w": "ellos.",
+     "ini": 0.72,
+     "fin": 0.92,
+     "p": 0.998
+    },
+    {
+     "w": "Lo",
+     "ini": 1.64,
+     "fin": 1.86,
+     "p": 0.94
+    },
+    {
+     "w": "habían",
+     "ini": 1.86,
+     "fin": 2.06,
+     "p": 0.993
+    },
+    {
+     "w": "visto",
+     "ini": 2.06,
+     "fin": 2.38,
+     "p": 0.999
+    },
+    {
+     "w": "moverse.",
+     "ini": 2.38,
+     "fin": 2.82,
+     "p": 0.988
+    },
+    {
+     "w": "También",
+     "ini": 3.5,
+     "fin": 3.92,
+     "p": 0.987
+    },
+    {
+     "w": "ellos",
+     "ini": 3.92,
+     "fin": 4.2,
+     "p": 0.996
+    },
+    {
+     "w": "seguían",
+     "ini": 4.2,
+     "fin": 4.62,
+     "p": 0.992
+    },
+    {
+     "w": "vivos.",
+     "ini": 4.62,
+     "fin": 5.02,
+     "p": 0.997
+    },
+    {
+     "w": "Lo",
+     "ini": 5.68,
+     "fin": 5.82,
+     "p": 0.927
+    },
+    {
+     "w": "bajan",
+     "ini": 5.82,
+     "fin": 6.12,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 6.12,
+     "fin": 6.26,
+     "p": 0.993
+    },
+    {
+     "w": "barco.",
+     "ini": 6.26,
+     "fin": 6.62,
+     "p": 0.996
+    },
+    {
+     "w": "Los",
+     "ini": 7.22,
+     "fin": 7.36,
+     "p": 0.993
+    },
+    {
+     "w": "tres",
+     "ini": 7.36,
+     "fin": 7.62,
+     "p": 0.872
+    },
+    {
+     "w": "se",
+     "ini": 7.62,
+     "fin": 7.82,
+     "p": 0.99
+    },
+    {
+     "w": "quedan",
+     "ini": 7.82,
+     "fin": 8.1,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 8.1,
+     "fin": 8.16,
+     "p": 0.998
+    },
+    {
+     "w": "vivir",
+     "ini": 8.16,
+     "fin": 8.32,
+     "p": 0.997
+    },
+    {
+     "w": "bajo",
+     "ini": 8.32,
+     "fin": 8.64,
+     "p": 0.994
+    },
+    {
+     "w": "un",
+     "ini": 8.64,
+     "fin": 8.86,
+     "p": 0.997
+    },
+    {
+     "w": "arbusto,",
+     "ini": 8.86,
+     "fin": 9.32,
+     "p": 0.978
+    },
+    {
+     "w": "junto",
+     "ini": 9.6,
+     "fin": 9.86,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 9.86,
+     "fin": 10.04,
+     "p": 0.998
+    },
+    {
+     "w": "un",
+     "ini": 10.04,
+     "fin": 10.14,
+     "p": 0.998
+    },
+    {
+     "w": "fuego.",
+     "ini": 10.14,
+     "fin": 10.36,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "M09e",
+     "texto": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos.",
+     "ini": 0.0,
+     "fin": 5.02
+    },
+    {
+     "id": "M09f",
+     "texto": "Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego.",
+     "ini": 5.68,
+     "fin": 10.36
+    }
+   ],
+   "final_db": -37.8,
+   "pico_db": -11.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 10.87,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.993,
+ "media_expr_st": 3.84,
+ "media_f0_hz": 96.0
+}

@@ -1,0 +1,373 @@
+{
+ "guion": "munk2_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r05_3",
+   "texto": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.69,
+     "dur_s": 13.36,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 3.043,
+     "transcripcion": "Es un reflejo en los cristales de hielo, pero están enfermos, están lejos, y encima de  ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir  a por agua y leña."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.42,
+     "dur_s": 13.28,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.974,
+     "transcripcion": "Es un reflejo en los cristales de hielo, pero están enfermos, están lejos, y encima de ellos hay dos soles.  A mediados de febrero han muerto veinte. Sólo siete pueden salir a por agua y leña."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.31,
+     "dur_s": 13.76,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.985,
+     "transcripcion": "Es un reflejo en los cristales de hielo, pero están enfermos, están lejos, y encima de  ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir  a por agua y leña."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 3.31,
+     "dur_s": 12.56,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.987,
+     "transcripcion": "Es un reflejo en los cristales de hielo.  Pero están enfermos, están lejos y encima de ellos hay dos soles.  A mediados de febrero han muerto veinte.  Solo siete pueden salir a por agua y leña."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.944,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.33,
+     "dur_s": 11.84,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.932,
+     "transcripcion": "Es un reflejo en los cristales de hielo, pero están enfermos, están lejos y encima de ellos hay dos soles, a mediados de febrero han muerto 20, solo 7 pueden salir a por agua y leña."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.61,
+     "dur_s": 12.32,
+     "vocales_s": 5.11,
+     "atasco": false,
+     "total": 3.032,
+     "transcripcion": "Es un reflejo en los cristales de hielo, pero están enfermos, están lejos, y encima  de ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir  a por agua y leña."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.972,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 3.84,
+     "dur_s": 12.88,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 3.038,
+     "transcripcion": "Es un reflejo en los cristales de hielo, pero están enfermos, están lejos y encima de ellos hay dos soles.  A mediados de febrero han muerto veinte. Sólo siete pueden salir a por agua y leña."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.944,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.51,
+     "dur_s": 13.28,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "Es un reflejo en los cristales de hielo, pero están enfermos, están lejos y encima de ellos hay dos soles.  A mediados de febrero han muerto 20. Solo 7 pueden salir a por agua y leña."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.84,
+     "p": 0.818
+    },
+    {
+     "w": "un",
+     "ini": 0.84,
+     "fin": 0.96,
+     "p": 0.996
+    },
+    {
+     "w": "reflejo",
+     "ini": 0.96,
+     "fin": 1.38,
+     "p": 0.999
+    },
+    {
+     "w": "en",
+     "ini": 1.38,
+     "fin": 1.48,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 1.48,
+     "fin": 1.58,
+     "p": 0.998
+    },
+    {
+     "w": "cristales",
+     "ini": 1.58,
+     "fin": 2.02,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 2.02,
+     "fin": 2.18,
+     "p": 0.996
+    },
+    {
+     "w": "hielo,",
+     "ini": 2.18,
+     "fin": 2.66,
+     "p": 0.996
+    },
+    {
+     "w": "pero",
+     "ini": 3.24,
+     "fin": 3.54,
+     "p": 0.982
+    },
+    {
+     "w": "están",
+     "ini": 3.54,
+     "fin": 3.74,
+     "p": 0.984
+    },
+    {
+     "w": "enfermos,",
+     "ini": 3.74,
+     "fin": 4.3,
+     "p": 0.998
+    },
+    {
+     "w": "están",
+     "ini": 4.76,
+     "fin": 4.9,
+     "p": 0.985
+    },
+    {
+     "w": "lejos,",
+     "ini": 4.9,
+     "fin": 5.34,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 5.76,
+     "fin": 5.98,
+     "p": 0.993
+    },
+    {
+     "w": "encima",
+     "ini": 5.98,
+     "fin": 6.3,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 6.3,
+     "fin": 6.48,
+     "p": 0.999
+    },
+    {
+     "w": "ellos",
+     "ini": 6.48,
+     "fin": 6.72,
+     "p": 0.998
+    },
+    {
+     "w": "hay",
+     "ini": 6.72,
+     "fin": 6.98,
+     "p": 0.987
+    },
+    {
+     "w": "dos",
+     "ini": 6.98,
+     "fin": 7.14,
+     "p": 0.923
+    },
+    {
+     "w": "soles.",
+     "ini": 7.14,
+     "fin": 7.52,
+     "p": 0.848
+    },
+    {
+     "w": "A",
+     "ini": 8.2,
+     "fin": 8.38,
+     "p": 0.978
+    },
+    {
+     "w": "mediados",
+     "ini": 8.38,
+     "fin": 8.78,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 8.78,
+     "fin": 8.92,
+     "p": 0.999
+    },
+    {
+     "w": "febrero",
+     "ini": 8.92,
+     "fin": 9.32,
+     "p": 0.996
+    },
+    {
+     "w": "han",
+     "ini": 9.32,
+     "fin": 9.54,
+     "p": 0.968
+    },
+    {
+     "w": "muerto",
+     "ini": 9.54,
+     "fin": 9.84,
+     "p": 0.992
+    },
+    {
+     "w": "veinte.",
+     "ini": 9.84,
+     "fin": 10.24,
+     "p": 0.711
+    },
+    {
+     "w": "Solo",
+     "ini": 11.1,
+     "fin": 11.28,
+     "p": 0.581
+    },
+    {
+     "w": "siete",
+     "ini": 11.28,
+     "fin": 11.6,
+     "p": 0.988
+    },
+    {
+     "w": "pueden",
+     "ini": 11.6,
+     "fin": 11.9,
+     "p": 0.984
+    },
+    {
+     "w": "salir",
+     "ini": 11.9,
+     "fin": 12.24,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 12.24,
+     "fin": 12.38,
+     "p": 0.96
+    },
+    {
+     "w": "por",
+     "ini": 12.38,
+     "fin": 12.62,
+     "p": 0.93
+    },
+    {
+     "w": "agua",
+     "ini": 12.62,
+     "fin": 12.78,
+     "p": 0.992
+    },
+    {
+     "w": "y",
+     "ini": 12.78,
+     "fin": 12.92,
+     "p": 0.89
+    },
+    {
+     "w": "leña.",
+     "ini": 12.92,
+     "fin": 13.2,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "M05j",
+     "texto": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles.",
+     "ini": 0.0,
+     "fin": 7.52
+    },
+    {
+     "id": "M05k",
+     "texto": "A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña.",
+     "ini": 8.2,
+     "fin": 13.2
+    }
+   ],
+   "final_db": -53.7,
+   "pico_db": -12.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 13.37,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.69,
+ "media_f0_hz": 99.0
+}
