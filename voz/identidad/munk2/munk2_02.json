@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 98000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r05_3",
+   "texto": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña.",
+   "voz": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M05j",
+     "texto": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles."
+    },
+    {
+     "id": "M05k",
+     "texto": "A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña."
+    }
+   ]
+  }
+ ]
+}

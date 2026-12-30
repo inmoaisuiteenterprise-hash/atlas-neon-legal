@@ -1,0 +1,35 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 8,
+ "semilla": 99500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r12_1",
+   "texto": "Pero queda una parte que no está en el diario. En 1720 se publica el relato de Nicolas Jérémie, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente.",
+   "voz": "Pero queda una parte que no está en el diario. En mil setecientos veinte se publica el relato de Nicolá Yeremí, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M12a",
+     "texto": "Pero queda una parte que no está en el diario."
+    },
+    {
+     "id": "M12b",
+     "texto": "En 1720 se publica el relato de Nicolas Jérémie, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente."
+    }
+   ]
+  }
+ ]
+}
