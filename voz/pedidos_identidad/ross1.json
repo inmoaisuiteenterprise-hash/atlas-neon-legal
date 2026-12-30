@@ -1,0 +1,24 @@
+{
+ "trabajo": "ross1",
+ "guiones": [
+  "ross1_00",
+  "ross1_01",
+  "ross1_02",
+  "ross1_03",
+  "ross1_04",
+  "ross1_05",
+  "ross1_06",
+  "ross1_07",
+  "ross1_08",
+  "ross1_09",
+  "ross1_10",
+  "ross1_11",
+  "ross1_12",
+  "ross1_13",
+  "ross1_14",
+  "ross1_15"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

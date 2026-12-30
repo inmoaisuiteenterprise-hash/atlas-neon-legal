@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 618000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r03_1",
+   "texto": "Aquella noche, en la cabaña solo había cuatro. Los otros seis esperaban en otro refugio, a veinte kilómetros, a que el mar se congelara.",
+   "voz": "Aquella noche, en la cabaña solo había cuatro. Los otros seis esperaban en otro refugio, a veinte kilómetros, a que el mar se congelara.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03a",
+     "texto": "Aquella noche, en la cabaña solo había cuatro. Los otros seis esperaban en otro refugio, a veinte kilómetros, a que el mar se congelara."
+    }
+   ]
+  },
+  {
+   "id": "r06_1",
+   "texto": "Spencer-Smith sigue vivo dentro de la tienda. Ha pasado una semana solo. Ya no puede caminar. Lo tumban en el trineo. Pocos días después, el capitán Mackintosh también empieza a cojear.",
+   "voz": "Spénser Smiz sigue vivo dentro de la tienda. Ha pasado una semana solo. Ya no puede caminar. Lo tumban en el trineo. Pocos días después, el capitán Mákintosh también empieza a cojear.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E06a",
+     "texto": "Spencer-Smith sigue vivo dentro de la tienda. Ha pasado una semana solo. Ya no puede caminar."
+    },
+    {
+     "id": "E06b",
+     "texto": "Lo tumban en el trineo. Pocos días después, el capitán Mackintosh también empieza a cojear."
+    }
+   ]
+  },
+  {
+   "id": "r09_4",
+   "texto": "Desde una colina, los otros tres los ven hacerse pequeños. A las tres, el viento lo borra todo. Tardan dos días en poder salir. Encuentran las huellas.",
+   "voz": "Desde una colina, los otros tres los ven hacerse pequeños. A las tres, el viento lo borra todo. Tardan dos días en poder salir. Encuentran las huellas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09e",
+     "texto": "Desde una colina, los otros tres los ven hacerse pequeños."
+    },
+    {
+     "id": "E09f",
+     "texto": "A las tres, el viento lo borra todo."
+    },
+    {
+     "id": "E09g",
+     "texto": "Tardan dos días en poder salir. Encuentran las huellas."
+    }
+   ]
+  }
+ ]
+}

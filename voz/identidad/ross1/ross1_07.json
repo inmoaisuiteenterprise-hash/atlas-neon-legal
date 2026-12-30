@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 618500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r03_2",
+   "texto": "Llegan el 2 de junio, cubiertos de hollín, y es entonces cuando se enteran de que no hay barco. La cabaña tampoco era suya. La había construido el capitán Scott.",
+   "voz": "Llegan el dos de junio, cubiertos de hollín, y es entonces cuando se enteran de que no hay barco. La cabaña tampoco era suya. La había construido el capitán Escót.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03b",
+     "texto": "Llegan el 2 de junio, cubiertos de hollín, y es entonces cuando se enteran de que no hay barco."
+    },
+    {
+     "id": "E03c",
+     "texto": "La cabaña tampoco era suya. La había construido el capitán Scott."
+    }
+   ]
+  },
+  {
+   "id": "r06_2",
+   "texto": "Y el 18 de febrero, a unos veinte kilómetros del siguiente depósito, llega la tormenta. Durante cinco días no pueden salir de las tiendas. Se acaba el combustible. Casi se acaba la comida.",
+   "voz": "Y el dieciocho de febrero, a unos veinte kilómetros del siguiente depósito, llega la tormenta. Durante cinco días no pueden salir de las tiendas. Se acaba el combustible. Casi se acaba la comida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E06c",
+     "texto": "Y el 18 de febrero, a unos veinte kilómetros del siguiente depósito, llega la tormenta."
+    },
+    {
+     "id": "E06d",
+     "texto": "Durante cinco días no pueden salir de las tiendas. Se acaba el combustible. Casi se acaba la comida."
+    }
+   ]
+  },
+  {
+   "id": "r09_5",
+   "texto": "No están hundidas. Están en relieve, como si alguien hubiera caminado por debajo del hielo. Las siguen. Un kilómetro. Dos. Tres. Y se acaban.",
+   "voz": "No están hundidas. Están en relieve, como si alguien hubiera caminado por debajo del hielo. Las siguen. Un kilómetro. Dos. Tres. Y se acaban.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09h",
+     "texto": "No están hundidas. Están en relieve, como si alguien hubiera caminado por debajo del hielo."
+    },
+    {
+     "id": "E09i",
+     "texto": "Las siguen. Un kilómetro. Dos. Tres."
+    },
+    {
+     "id": "E09j",
+     "texto": "Y se acaban."
+    }
+   ]
+  }
+ ]
+}

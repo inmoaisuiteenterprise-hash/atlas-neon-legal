@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 615500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r01_2",
+   "texto": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses. En tierra quedan diez hombres. El barco se ha llevado casi todo lo demás: la ropa, el equipo y buena parte de la comida.",
+   "voz": "Es mayo de mil novecientos quince. En la Antártida ha empezado una noche que dura cuatro meses. En tierra quedan diez hombres. El barco se ha llevado casi todo lo demás: la ropa, el equipo y buena parte de la comida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E01d",
+     "texto": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses."
+    },
+    {
+     "id": "E01e",
+     "texto": "En tierra quedan diez hombres. El barco se ha llevado casi todo lo demás: la ropa, el equipo y buena parte de la comida."
+    }
+   ]
+  },
+  {
+   "id": "r05_1",
+   "texto": "El 22 de enero, Arnold Spencer-Smith no puede dar un paso más. Es el sacerdote y el fotógrafo del grupo. Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta.",
+   "voz": "El veintidós de enero, Árnold Spénser Smiz no puede dar un paso más. Es el sacerdote y el fotógrafo del grupo. Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05a",
+     "texto": "El 22 de enero, Arnold Spencer-Smith no puede dar un paso más. Es el sacerdote y el fotógrafo del grupo."
+    },
+    {
+     "id": "E05b",
+     "texto": "Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta."
+    }
+   ]
+  },
+  {
+   "id": "r08_3",
+   "texto": "Dejan a Hayward a salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda.",
+   "voz": "Dejan a Jéiguard a salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08f",
+     "texto": "Dejan a Hayward a salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda."
+    }
+   ]
+  },
+  {
+   "id": "r12_3",
+   "texto": "La cabaña sigue en pie. Los tres nombres siguen en la pared. Y en algún lugar, bajo el hielo, sigue la comida. No consta que nadie la recogiera. De todo aquel plan, solo una parte salió como estaba previsto.",
+   "voz": "La cabaña sigue en pie. Los tres nombres siguen en la pared. Y en algún lugar, bajo el hielo, sigue la comida. No consta que nadie la recogiera. De todo aquel plan, solo una parte salió como estaba previsto.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12d",
+     "texto": "La cabaña sigue en pie. Los tres nombres siguen en la pared."
+    },
+    {
+     "id": "E12e",
+     "texto": "Y en algún lugar, bajo el hielo, sigue la comida. No consta que nadie la recogiera."
+    },
+    {
+     "id": "E12f",
+     "texto": "De todo aquel plan, solo una parte salió como estaba previsto."
+    }
+   ]
+  }
+ ]
+}

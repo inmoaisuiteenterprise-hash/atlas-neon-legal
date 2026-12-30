@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 620000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r03_5",
+   "texto": "En otra cabaña abandonada encuentran un aviso sobre la estufa. Pide a quien pase por allí que deje los platos limpios. El capitán, Aeneas Mackintosh, les dice la verdad. Puede que pasen allí dos años.",
+   "voz": "En otra cabaña abandonada encuentran un aviso sobre la estufa. Pide a quien pase por allí que deje los platos limpios. El capitán, Enéas Mákintosh, les dice la verdad. Puede que pasen allí dos años.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03h",
+     "texto": "En otra cabaña abandonada encuentran un aviso sobre la estufa. Pide a quien pase por allí que deje los platos limpios."
+    },
+    {
+     "id": "E03i",
+     "texto": "El capitán, Aeneas Mackintosh, les dice la verdad. Puede que pasen allí dos años."
+    }
+   ]
+  },
+  {
+   "id": "r07_1",
+   "texto": "Al día siguiente ven un claro y salen. Mackintosh aguanta una hora. Después se cae. Entonces se separan. Wild se queda con los dos enfermos. Joyce, Richards y Hayward van a por la comida.",
+   "voz": "Al día siguiente ven un claro y salen. Mákintosh aguanta una hora. Después se cae. Entonces se separan. Uáild se queda con los dos enfermos. Yóis, Ríchards y Jéiguard van a por la comida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07a",
+     "texto": "Al día siguiente ven un claro y salen. Mackintosh aguanta una hora. Después se cae."
+    },
+    {
+     "id": "E07b",
+     "texto": "Entonces se separan. Wild se queda con los dos enfermos. Joyce, Richards y Hayward van a por la comida."
+    }
+   ]
+  },
+  {
+   "id": "r10_3",
+   "texto": "Un mes más tarde, Richards coge un lápiz y escribe en la pared, junto a una litera. Pérdidas hasta la fecha. Hayward. Mack. Smith. Debajo queda sitio.",
+   "voz": "Un mes más tarde, Ríchards coge un lápiz y escribe en la pared, junto a una litera. Pérdidas hasta la fecha. Jéiguard. Mak. Smiz. Debajo queda sitio.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10g",
+     "texto": "Un mes más tarde, Richards coge un lápiz y escribe en la pared, junto a una litera."
+    },
+    {
+     "id": "E10h",
+     "texto": "Pérdidas hasta la fecha. Hayward. Mack. Smith."
+    },
+    {
+     "id": "E10i",
+     "texto": "Debajo queda sitio."
+    }
+   ]
+  }
+ ]
+}

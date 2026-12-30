@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 617500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r02_3",
+   "texto": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre. Eso es lo que ellos creen.",
+   "voz": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shákelton llegará a un lugar vacío y morirá de hambre. Eso es lo que ellos creen.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E02e",
+     "texto": "Ponerla ahí es el trabajo de estos diez hombres."
+    },
+    {
+     "id": "E02f",
+     "texto": "Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre. Eso es lo que ellos creen."
+    }
+   ]
+  },
+  {
+   "id": "r05_5",
+   "texto": "No llegó a dar ni un paso de aquel camino. Y ellos no tienen forma de saberlo. Han puesto la mesa para alguien que no va a llegar. Ahora tienen que volver. Y son casi seiscientos kilómetros.",
+   "voz": "No llegó a dar ni un paso de aquel camino. Y ellos no tienen forma de saberlo. Han puesto la mesa para alguien que no va a llegar. Ahora tienen que volver. Y son casi seiscientos kilómetros.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05j",
+     "texto": "No llegó a dar ni un paso de aquel camino. Y ellos no tienen forma de saberlo."
+    },
+    {
+     "id": "E05k",
+     "texto": "Han puesto la mesa para alguien que no va a llegar. Ahora tienen que volver. Y son casi seiscientos kilómetros."
+    }
+   ]
+  },
+  {
+   "id": "r09_3",
+   "texto": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven. Sale hacia la una con Victor Hayward. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora.",
+   "voz": "El ocho de mayo dice que se va. Yóis le advierte de que el hielo es demasiado joven. Sale hacia la una con Víctor Jéiguard. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09c",
+     "texto": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven."
+    },
+    {
+     "id": "E09d",
+     "texto": "Sale hacia la una con Victor Hayward. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora."
+    }
+   ]
+  }
+ ]
+}

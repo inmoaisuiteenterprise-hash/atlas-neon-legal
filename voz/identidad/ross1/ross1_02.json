@@ -1,0 +1,87 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 616000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r01_3",
+   "texto": "Tardarán seiscientos catorce días en salir de allí. Y no saldrán todos. Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.",
+   "voz": "Tardarán seiscientos catorce días en salir de allí. Y no saldrán todos. Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E01f",
+     "texto": "Tardarán seiscientos catorce días en salir de allí. Y no saldrán todos."
+    },
+    {
+     "id": "E01g",
+     "texto": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos."
+    }
+   ]
+  },
+  {
+   "id": "r05_2",
+   "texto": "Se marchan. Le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan a una montaña. Se llama monte Hope. Monte Esperanza. A sus pies hay dos trineos de pie, enterrados casi hasta arriba. También son de Scott.",
+   "voz": "Se marchan. Le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan a una montaña. Se llama monte Jóup. Monte Esperanza. A sus pies hay dos trineos de pie, enterrados casi hasta arriba. También son de Escót.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05c",
+     "texto": "Se marchan. Le dicen que tardarán una semana."
+    },
+    {
+     "id": "E05d",
+     "texto": "Cuatro días después, los otros cinco llegan a una montaña. Se llama monte Hope. Monte Esperanza."
+    },
+    {
+     "id": "E05e",
+     "texto": "A sus pies hay dos trineos de pie, enterrados casi hasta arriba. También son de Scott."
+    }
+   ]
+  },
+  {
+   "id": "r08_4",
+   "texto": "El 18 de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros. Miran al mar. El barco no ha vuelto.",
+   "voz": "El dieciocho de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros. Miran al mar. El barco no ha vuelto.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08g",
+     "texto": "El 18 de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros."
+    },
+    {
+     "id": "E08h",
+     "texto": "Miran al mar. El barco no ha vuelto."
+    }
+   ]
+  },
+  {
+   "id": "r12_4",
+   "texto": "La suya. En el otro extremo del mundo, el hielo guardó otra cosa durante treinta y tres años: las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo.",
+   "voz": "La suya. En el otro extremo del mundo, el hielo guardó otra cosa durante treinta y tres años: las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12g",
+     "texto": "La suya."
+    },
+    {
+     "id": "E12h",
+     "texto": "En el otro extremo del mundo, el hielo guardó otra cosa durante treinta y tres años: las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo."
+    }
+   ]
+  }
+ ]
+}

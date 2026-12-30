@@ -1,0 +1,91 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 615000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r01_1",
+   "texto": "A las once de la noche, el barco sigue ahí. A las tres de la madrugada, ya no está. Tampoco está el hielo que lo rodeaba. En la orilla quedan los cables, sueltos.",
+   "voz": "A las once de la noche, el barco sigue ahí. A las tres de la madrugada, ya no está. Tampoco está el hielo que lo rodeaba. En la orilla quedan los cables, sueltos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E01a",
+     "texto": "A las once de la noche, el barco sigue ahí."
+    },
+    {
+     "id": "E01b",
+     "texto": "A las tres de la madrugada, ya no está."
+    },
+    {
+     "id": "E01c",
+     "texto": "Tampoco está el hielo que lo rodeaba. En la orilla quedan los cables, sueltos."
+    }
+   ]
+  },
+  {
+   "id": "r04_5",
+   "texto": "En enero se estropea un hornillo. Sin él no se puede derretir nieve para beber, y tres hombres tienen que darse la vuelta. Quedan seis. Y cuatro perros: Con, Towser, Gunner y Oscar.",
+   "voz": "En enero se estropea un hornillo. Sin él no se puede derretir nieve para beber, y tres hombres tienen que darse la vuelta. Quedan seis. Y cuatro perros: Con, Táuser, Gáner y Óscar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04j",
+     "texto": "En enero se estropea un hornillo. Sin él no se puede derretir nieve para beber, y tres hombres tienen que darse la vuelta."
+    },
+    {
+     "id": "E04k",
+     "texto": "Quedan seis. Y cuatro perros: Con, Towser, Gunner y Oscar."
+    }
+   ]
+  },
+  {
+   "id": "r08_2",
+   "texto": "La madrugada del 9 de marzo, a treinta y cuatro grados bajo cero, Spencer-Smith dice que se encuentra raro. Un poco después, Richards avisa a los demás. Ya no respira. Estaban a dos días de la cabaña.",
+   "voz": "La madrugada del nueve de marzo, a treinta y cuatro grados bajo cero, Spénser Smiz dice que se encuentra raro. Un poco después, Ríchards avisa a los demás. Ya no respira. Estaban a dos días de la cabaña.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08c",
+     "texto": "La madrugada del 9 de marzo, a treinta y cuatro grados bajo cero, Spencer-Smith dice que se encuentra raro."
+    },
+    {
+     "id": "E08d",
+     "texto": "Un poco después, Richards avisa a los demás. Ya no respira."
+    },
+    {
+     "id": "E08e",
+     "texto": "Estaban a dos días de la cabaña."
+    }
+   ]
+  },
+  {
+   "id": "r12_2",
+   "texto": "Dick Richards fue el último en morir, en 1986, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil. Porque enseñó todo lo que una persona es capaz de aguantar.",
+   "voz": "Dik Ríchards fue el último en morir, en mil novecientos ochenta y seis, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil. Porque enseñó todo lo que una persona es capaz de aguantar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12b",
+     "texto": "Dick Richards fue el último en morir, en 1986, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "id": "E12c",
+     "texto": "Porque enseñó todo lo que una persona es capaz de aguantar."
+    }
+   ]
+  }
+ ]
+}

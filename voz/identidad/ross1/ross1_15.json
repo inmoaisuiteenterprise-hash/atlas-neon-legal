@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 622500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r04_4",
+   "texto": "Para poder regresar, levantan montones de nieve. Encima ponen un trapo negro, cortado de un pantalón viejo. Es lo único que se distingue. Si tú tampoco quieres perder el rastro, suscríbete a OSCURNA. Dejamos uno en cada historia.",
+   "voz": "Para poder regresar, levantan montones de nieve. Encima ponen un trapo negro, cortado de un pantalón viejo. Es lo único que se distingue. Si tú tampoco quieres perder el rastro, suscríbete a Oscurna. Dejamos uno en cada historia.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04h",
+     "texto": "Para poder regresar, levantan montones de nieve. Encima ponen un trapo negro, cortado de un pantalón viejo. Es lo único que se distingue."
+    },
+    {
+     "id": "E04i",
+     "texto": "Si tú tampoco quieres perder el rastro, suscríbete a OSCURNA. Dejamos uno en cada historia."
+    }
+   ]
+  },
+  {
+   "id": "r08_1",
+   "texto": "Spencer-Smith lleva cuarenta días tumbado en un trineo. Nunca se queja. Al final son tantos los que no pueden andar que hay que elegir. Mackintosh pide quedarse él, solo, en una tienda.",
+   "voz": "Spénser Smiz lleva cuarenta días tumbado en un trineo. Nunca se queja. Al final son tantos los que no pueden andar que hay que elegir. Mákintosh pide quedarse él, solo, en una tienda.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E08a",
+     "texto": "Spencer-Smith lleva cuarenta días tumbado en un trineo. Nunca se queja."
+    },
+    {
+     "id": "E08b",
+     "texto": "Al final son tantos los que no pueden andar que hay que elegir. Mackintosh pide quedarse él, solo, en una tienda."
+    }
+   ]
+  },
+  {
+   "id": "r12_1",
+   "texto": "Nadie encontró a Mackintosh ni a Hayward. El diario del capitán se perdió con él.",
+   "voz": "Nadie encontró a Mákintosh ni a Jéiguard. El diario del capitán se perdió con él.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E12a",
+     "texto": "Nadie encontró a Mackintosh ni a Hayward. El diario del capitán se perdió con él."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 617000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r02_2",
+   "texto": "El problema es la comida. Nadie puede arrastrar la necesaria para un viaje tan largo. Así que solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo, a lo largo del camino.",
+   "voz": "El problema es la comida. Nadie puede arrastrar la necesaria para un viaje tan largo. Así que solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo, a lo largo del camino.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E02c",
+     "texto": "El problema es la comida. Nadie puede arrastrar la necesaria para un viaje tan largo."
+    },
+    {
+     "id": "E02d",
+     "texto": "Así que solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo, a lo largo del camino."
+    }
+   ]
+  },
+  {
+   "id": "r05_4",
+   "texto": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente. Lleva dos meses en el fondo del mar.",
+   "voz": "Porque Shákelton no viene. El hielo atrapó su barco un año antes, al otro lado del continente. Lleva dos meses en el fondo del mar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05i",
+     "texto": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente. Lleva dos meses en el fondo del mar."
+    }
+   ]
+  },
+  {
+   "id": "r09_2",
+   "texto": "Mackintosh conoce ese hielo. Siete años antes se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua.",
+   "voz": "Mákintosh conoce ese hielo. Siete años antes se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09b",
+     "texto": "Mackintosh conoce ese hielo. Siete años antes se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua."
+    }
+   ]
+  }
+ ]
+}

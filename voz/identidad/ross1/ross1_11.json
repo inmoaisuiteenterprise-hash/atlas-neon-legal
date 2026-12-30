@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 620500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r03_6",
+   "texto": "Y aun así, tienen que salir a poner la comida.",
+   "voz": "Y aun así, tienen que salir a poner la comida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03j",
+     "texto": "Y aun así, tienen que salir a poner la comida."
+    }
+   ]
+  },
+  {
+   "id": "r07_2",
+   "texto": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen. Los perros empiezan a rendirse. Todos menos uno.",
+   "voz": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen. Los perros empiezan a rendirse. Todos menos uno.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07c",
+     "texto": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen."
+    },
+    {
+     "id": "E07d",
+     "texto": "Los perros empiezan a rendirse. Todos menos uno."
+    }
+   ]
+  },
+  {
+   "id": "r11_1",
+   "texto": "Pasa el invierno. Pasa la Navidad. No saben si alguien los está buscando. El 10 de enero de 1917, Richards mira hacia el agua. Hay un barco. Y lo conocen. Es el Aurora. El mismo que había desaparecido.",
+   "voz": "Pasa el invierno. Pasa la Navidad. No saben si alguien los está buscando. El diez de enero de mil novecientos diecisiete, Ríchards mira hacia el agua. Hay un barco. Y lo conocen. Es el Aurora. El mismo que había desaparecido.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E11a",
+     "texto": "Pasa el invierno. Pasa la Navidad. No saben si alguien los está buscando."
+    },
+    {
+     "id": "E11b",
+     "texto": "El 10 de enero de 1917, Richards mira hacia el agua. Hay un barco."
+    },
+    {
+     "id": "E11c",
+     "texto": "Y lo conocen. Es el Aurora. El mismo que había desaparecido."
+    }
+   ]
+  }
+ ]
+}

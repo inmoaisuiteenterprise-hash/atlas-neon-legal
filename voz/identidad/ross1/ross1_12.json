@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 621000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r04_1",
+   "texto": "Reúnen lo que quedó en tierra y vacían las despensas de las expediciones anteriores. Hay comida suficiente para Shackleton. El 9 de octubre salen nueve. Cada uno arrastra unos cien kilos.",
+   "voz": "Reúnen lo que quedó en tierra y vacían las despensas de las expediciones anteriores. Hay comida suficiente para Shákelton. El nueve de octubre salen nueve. Cada uno arrastra unos cien kilos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04a",
+     "texto": "Reúnen lo que quedó en tierra y vacían las despensas de las expediciones anteriores. Hay comida suficiente para Shackleton."
+    },
+    {
+     "id": "E04b",
+     "texto": "El 9 de octubre salen nueve. Cada uno arrastra unos cien kilos."
+    }
+   ]
+  },
+  {
+   "id": "r07_3",
+   "texto": "Oscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca. El 26 de febrero, de madrugada, Richards ve algo en la nieve. Es el depósito.",
+   "voz": "Óscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca. El veintiséis de febrero, de madrugada, Ríchards ve algo en la nieve. Es el depósito.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07e",
+     "texto": "Oscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "id": "E07f",
+     "texto": "El 26 de febrero, de madrugada, Richards ve algo en la nieve. Es el depósito."
+    }
+   ]
+  },
+  {
+   "id": "r11_2",
+   "texto": "El hielo lo había arrastrado durante nueve meses. Le partió el timón, pero no lo hundió. Llegó a Nueva Zelanda, lo arreglaron y volvió.",
+   "voz": "El hielo lo había arrastrado durante nueve meses. Le partió el timón, pero no lo hundió. Llegó a Nueva Zelanda, lo arreglaron y volvió.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E11d",
+     "texto": "El hielo lo había arrastrado durante nueve meses. Le partió el timón, pero no lo hundió. Llegó a Nueva Zelanda, lo arreglaron y volvió."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 622000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r04_3",
+   "texto": "Es para el capitán Scott. Un compañero la dejó en marzo de 1912, por si volvía. Scott estaba más al sur, y todavía vivía. No llegó a leerla. Los hombres siguen. Hacia el sur.",
+   "voz": "Es para el capitán Escót. Un compañero la dejó en marzo de mil novecientos doce, por si volvía. Escót estaba más al sur, y todavía vivía. No llegó a leerla. Los hombres siguen. Hacia el sur.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04e",
+     "texto": "Es para el capitán Scott. Un compañero la dejó en marzo de 1912, por si volvía."
+    },
+    {
+     "id": "E04f",
+     "texto": "Scott estaba más al sur, y todavía vivía. No llegó a leerla."
+    },
+    {
+     "id": "E04g",
+     "texto": "Los hombres siguen. Hacia el sur."
+    }
+   ]
+  },
+  {
+   "id": "r07_5",
+   "texto": "Mackintosh asoma detrás. Les da las gracias por salvarles la vida.",
+   "voz": "Mákintosh asoma detrás. Les da las gracias por salvarles la vida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07i",
+     "texto": "Mackintosh asoma detrás. Les da las gracias por salvarles la vida."
+    }
+   ]
+  },
+  {
+   "id": "r11_4",
+   "texto": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida. Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete.",
+   "voz": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida. Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E11h",
+     "texto": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida. Ahora le cuentan cuántos quedan de los suyos en este lado."
+    },
+    {
+     "id": "E11i",
+     "texto": "Quedan siete."
+    }
+   ]
+  }
+ ]
+}

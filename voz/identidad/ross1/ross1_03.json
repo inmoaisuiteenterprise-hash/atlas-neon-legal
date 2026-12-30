@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 616500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r02_1",
+   "texto": "Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo. Quiere ser el primero en cruzar la Antártida a pie, de un mar al otro.",
+   "voz": "Ese alguien es Érnest Shákelton, uno de los exploradores más famosos de su tiempo. Quiere ser el primero en cruzar la Antártida a pie, de un mar al otro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E02a",
+     "texto": "Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "id": "E02b",
+     "texto": "Quiere ser el primero en cruzar la Antártida a pie, de un mar al otro."
+    }
+   ]
+  },
+  {
+   "id": "r05_3",
+   "texto": "Allí dejan el último depósito, con una bandera grande. El camino de Shackleton está completo. Lo han conseguido. Y no ha servido para nada.",
+   "voz": "Allí dejan el último depósito, con una bandera grande. El camino de Shákelton está completo. Lo han conseguido. Y no ha servido para nada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E05f",
+     "texto": "Allí dejan el último depósito, con una bandera grande. El camino de Shackleton está completo."
+    },
+    {
+     "id": "E05g",
+     "texto": "Lo han conseguido."
+    },
+    {
+     "id": "E05h",
+     "texto": "Y no ha servido para nada."
+    }
+   ]
+  },
+  {
+   "id": "r09_1",
+   "texto": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas y comida. Son veinte kilómetros de mar congelado.",
+   "voz": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas y comida. Son veinte kilómetros de mar congelado.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E09a",
+     "texto": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas y comida. Son veinte kilómetros de mar congelado."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 621500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r04_2",
+   "texto": "Van y vienen durante semanas, siempre por el mismo desierto blanco. Allí no hay nada que mirar. Un día ven un trineo volcado en la nieve. Junto a él hay una nota.",
+   "voz": "Van y vienen durante semanas, siempre por el mismo desierto blanco. Allí no hay nada que mirar. Un día ven un trineo volcado en la nieve. Junto a él hay una nota.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E04c",
+     "texto": "Van y vienen durante semanas, siempre por el mismo desierto blanco. Allí no hay nada que mirar."
+    },
+    {
+     "id": "E04d",
+     "texto": "Un día ven un trineo volcado en la nieve. Junto a él hay una nota."
+    }
+   ]
+  },
+  {
+   "id": "r07_4",
+   "texto": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan. Tardan tres días en volver con la comida. Wild sale de la tienda a recibirlos. Dentro ya no queda comida.",
+   "voz": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Yóis, no lo cuentan. Tardan tres días en volver con la comida. Uáild sale de la tienda a recibirlos. Dentro ya no queda comida.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E07g",
+     "texto": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan."
+    },
+    {
+     "id": "E07h",
+     "texto": "Tardan tres días en volver con la comida. Wild sale de la tienda a recibirlos. Dentro ya no queda comida."
+    }
+   ]
+  },
+  {
+   "id": "r11_3",
+   "texto": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno. Es Shackleton. El hombre al que habían esperado por el sur aparece por el norte. En barco. Viene a rescatarlos.",
+   "voz": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Yóis reconoce a uno. Es Shákelton. El hombre al que habían esperado por el sur aparece por el norte. En barco. Viene a rescatarlos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E11e",
+     "texto": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno."
+    },
+    {
+     "id": "E11f",
+     "texto": "Es Shackleton."
+    },
+    {
+     "id": "E11g",
+     "texto": "El hombre al que habían esperado por el sur aparece por el norte. En barco. Viene a rescatarlos."
+    }
+   ]
+  }
+ ]
+}

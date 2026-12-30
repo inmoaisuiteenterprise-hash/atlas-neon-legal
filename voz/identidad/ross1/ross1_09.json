@@ -1,0 +1,79 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 619500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r03_4",
+   "texto": "Los diez necesitan ropa. Así que se ponen la que dejaron aquellos hombres. Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona. De los sacos de dormir sacan las botas.",
+   "voz": "Los diez necesitan ropa. Así que se ponen la que dejaron aquellos hombres. Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona. De los sacos de dormir sacan las botas.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03f",
+     "texto": "Los diez necesitan ropa. Así que se ponen la que dejaron aquellos hombres."
+    },
+    {
+     "id": "E03g",
+     "texto": "Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona. De los sacos de dormir sacan las botas."
+    }
+   ]
+  },
+  {
+   "id": "r06_4",
+   "texto": "De la otra tienda no llega ningún ruido. Hasta que alguien, ahí dentro, se pone a cantar. Es Ernest Wild. Todavía están vivos.",
+   "voz": "De la otra tienda no llega ningún ruido. Hasta que alguien, ahí dentro, se pone a cantar. Es Érnest Uáild. Todavía están vivos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E06g",
+     "texto": "De la otra tienda no llega ningún ruido."
+    },
+    {
+     "id": "E06h",
+     "texto": "Hasta que alguien, ahí dentro, se pone a cantar."
+    },
+    {
+     "id": "E06i",
+     "texto": "Es Ernest Wild. Todavía están vivos."
+    }
+   ]
+  },
+  {
+   "id": "r10_2",
+   "texto": "El 15 de julio salen con la luna llena. Y entonces, la luna empieza a apagarse. Es un eclipse. Casi todo el trayecto lo hacen a oscuras. Llegan a la cabaña. Dentro hay cuatro hombres. Tendría que haber seis.",
+   "voz": "El quince de julio salen con la luna llena. Y entonces, la luna empieza a apagarse. Es un eclipse. Casi todo el trayecto lo hacen a oscuras. Llegan a la cabaña. Dentro hay cuatro hombres. Tendría que haber seis.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10c",
+     "texto": "El 15 de julio salen con la luna llena. Y entonces, la luna empieza a apagarse."
+    },
+    {
+     "id": "E10d",
+     "texto": "Es un eclipse. Casi todo el trayecto lo hacen a oscuras."
+    },
+    {
+     "id": "E10e",
+     "texto": "Llegan a la cabaña. Dentro hay cuatro hombres."
+    },
+    {
+     "id": "E10f",
+     "texto": "Tendría que haber seis."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 619000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "r03_3",
+   "texto": "Scott había salido de allí hacia el Polo Sur. Murió en el camino de vuelta, en una tienda, a dieciocho kilómetros de la comida. De eso hacía tres años. Sus cosas seguían allí.",
+   "voz": "Escót había salido de allí hacia el Polo Sur. Murió en el camino de vuelta, en una tienda, a dieciocho kilómetros de la comida. De eso hacía tres años. Sus cosas seguían allí.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E03d",
+     "texto": "Scott había salido de allí hacia el Polo Sur. Murió en el camino de vuelta, en una tienda, a dieciocho kilómetros de la comida."
+    },
+    {
+     "id": "E03e",
+     "texto": "De eso hacía tres años. Sus cosas seguían allí."
+    }
+   ]
+  },
+  {
+   "id": "r06_3",
+   "texto": "Es la historia de Scott, punto por punto. La tienda. La tormenta. La comida, a unos kilómetros. Y lo saben. Ernest Joyce lo escribe en su diario: si no salen ya, compartirán la suerte del capitán Scott.",
+   "voz": "Es la historia de Escót, punto por punto. La tienda. La tormenta. La comida, a unos kilómetros. Y lo saben. Érnest Yóis lo escribe en su diario: si no salen ya, compartirán la suerte del capitán Escót.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E06e",
+     "texto": "Es la historia de Scott, punto por punto. La tienda. La tormenta. La comida, a unos kilómetros."
+    },
+    {
+     "id": "E06f",
+     "texto": "Y lo saben. Ernest Joyce lo escribe en su diario: si no salen ya, compartirán la suerte del capitán Scott."
+    }
+   ]
+  },
+  {
+   "id": "r10_1",
+   "texto": "Queda una esperanza. Que cruzaran antes de que se rompiera, y estén al otro lado, calientes, esperándolos. Para comprobarlo tienen que esperar a que el mar se cierre. Dos meses.",
+   "voz": "Queda una esperanza. Que cruzaran antes de que se rompiera, y estén al otro lado, calientes, esperándolos. Para comprobarlo tienen que esperar a que el mar se cierre. Dos meses.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "E10a",
+     "texto": "Queda una esperanza. Que cruzaran antes de que se rompiera, y estén al otro lado, calientes, esperándolos."
+    },
+    {
+     "id": "E10b",
+     "texto": "Para comprobarlo tienen que esperar a que el mar se cierre. Dos meses."
+    }
+   ]
+  }
+ ]
+}
