@@ -1,0 +1,65 @@
+# Fotos antiguas de Wikimedia Commons con prueba de licencia. archivo_ross/pedido.json: {"rama","ancho","busquedas":[],"categorias":[],"archivos":[],"max":40,"peliculas":[]}
+# Una petición cada vez, con espera, respetando Retry-After. Solo PD, CC0, CC BY y CC BY-SA.
+name: "Archivo · fotos polares"
+on:
+  push:
+    branches: [main]
+    paths: ["archivo_ross/pedido.json"]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          mkdir -p /tmp/o/img && cd /tmp/o && python3 - <<'PY'
+          import json,os,re,time,urllib.request,urllib.parse,urllib.error,io,subprocess
+          from PIL import Image,ImageDraw
+          Image.MAX_IMAGE_PIXELS=None
+          Q=json.load(open(os.environ["GITHUB_WORKSPACE"]+"/archivo_ross/pedido.json")); UA={"User-Agent":"DocumentaryImageResearch/1.0 (python-urllib)"}
+          def get(u):
+              for k in range(6):
+                  try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=120).read()
+                  except urllib.error.HTTPError as e:
+                      if e.code not in (429,503): raise
+                      time.sleep(max(int(e.headers.get("Retry-After") or 0),20*(k+1)))
+              raise RuntimeError("sin respuesta")
+          def api(**p): time.sleep(1.5); return json.loads(get("https://commons.wikimedia.org/w/api.php?"+urllib.parse.urlencode(dict(p,format="json",action="query"))))
+          C=[]
+          for c in Q.get("categorias",[]):
+              r=api(list="categorymembers",cmtitle="Category:"+c,cmlimit=500,cmtype="file|subcat"); L=r.get("query",{}).get("categorymembers",[]); print(c,len(L),[m["title"] for m in L if m["ns"]==14],flush=True); C+=[(m["title"],"cat:"+c) for m in L if m["ns"]==6][:Q.get("max_cat",120)]
+          for q in Q.get("busquedas",[]):
+              r=api(list="search",srsearch=q,srnamespace=6,srlimit=Q.get("max",40)); L=r.get("query",{}).get("search",[]); print(q,len(L),flush=True); C+=[(m["title"],"bus:"+q) for m in L]
+          C+=[(t,"archivo") for t in Q.get("archivos",[])]
+          v=set(); C=[c for c in C if re.search(r"\.(jpe?g|png|tiff?|webm|ogv)$",c[0],re.I) and not (c[0] in v or v.add(c[0]))]; print(len(C),"candidatos",flush=True)
+          OK=re.compile(r"^(public domain|pd\b.*|cc0.*|no restrictions|cc[- ]by(-sa)?([- ]?\d(\.\d)?)?.*)$",re.I); MAL=re.compile(r"-nc|-nd|\bnc\b|\bnd\b",re.I); T=[]
+          for i in range(0,len(C),40):
+              lo=C[i:i+40]; og=dict(lo); r=api(titles="|".join(t for t,_ in lo),prop="imageinfo",iiprop="url|size|extmetadata",iiurlwidth=Q.get("ancho",900))
+              for p in r.get("query",{}).get("pages",{}).values():
+                  ii=(p.get("imageinfo") or [None])[0]
+                  if not ii: continue
+                  em=ii.get("extmetadata",{}); g=lambda k:re.sub(r"<[^>]+>","",(em.get(k) or {}).get("value","")).strip()
+                  d=dict(titulo=p["title"],origen=og.get(p["title"]),licencia=g("LicenseShortName"),licencia_url=g("LicenseUrl"),autor=g("Artist")[:200],credito=g("Credit")[:300],fecha=g("DateTimeOriginal")[:60],desc=g("ImageDescription")[:500],cats=g("Categories")[:400],pagina=ii.get("descriptionurl"),url=ii.get("url"),w=ii.get("width"),h=ii.get("height"))
+                  T.append(d); d["ok"]=bool(OK.match(d["licencia"]) and not MAL.search(d["licencia"]))
+                  if not d["ok"] or (d["w"] or 0)<Q.get("min",700): continue
+                  n="p%03d"%sum("archivo" in x for x in T)
+                  try:
+                      if Q.get("original") and ii["size"]<60e6 and not re.search(r"\.tiff?$",ii["url"],re.I): b=get(ii["url"])
+                      else: b=get(ii.get("thumburl") or ii["url"])
+                      if re.search(r"\.(webm|ogv)$",ii["url"],re.I) and Q.get("original"): d["archivo"]=n+os.path.splitext(ii["url"])[1]; open("img/"+d["archivo"],"wb").write(b)
+                      else: Image.open(io.BytesIO(b)).convert("RGB").save("img/"+n+".jpg",quality=93); d["archivo"]=n+".jpg"
+                  except Exception as e: d["fallo"]=str(e)[:90]
+                  time.sleep(.6)
+          json.dump(T,open("lista.json","w"),ensure_ascii=False,indent=1); K=[d for d in T if d.get("archivo","").endswith("jpg")]; S=300
+          for s in range(0,len(K),42):
+              H=Image.new("RGB",(S*7,(S-50)*6)); dr=ImageDraw.Draw(H)
+              for j,d in enumerate(K[s:s+42]): im=Image.open("img/"+d["archivo"]); im.thumbnail((S-4,S-74)); x,y=j%7*S,j//7*(S-50); H.paste(im,(x,y)); dr.text((x+3,y+S-68),f'{d["archivo"][:4]} {d["w"]} {d["licencia"][:14]}',fill="yellow")
+              H.save(f"hoja_{s//42:02d}.jpg",quality=85)
+          for q in Q.get("peliculas",[]):
+              try: r=json.loads(get("https://archive.org/advancedsearch.php?"+urllib.parse.urlencode({"q":q,"fl[]":"identifier,title,licenseurl,year,creator","rows":25,"output":"json"}))); open("peliculas.txt","a").write(q+"\n"+"\n".join(json.dumps(x) for x in r["response"]["docs"])+"\n")
+              except Exception as e: print(q,e)
+          PY
+          git init -q -b "$(python3 -c "import json;print(json.load(open('$GITHUB_WORKSPACE/archivo_ross/pedido.json'))['rama'])")" && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "fotos" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" HEAD
