@@ -1,0 +1,353 @@
+{
+ "guion": "ross2_12.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s11h",
+   "texto": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida. Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 100,
+     "expr_st": 3.19,
+     "dur_s": 9.52,
+     "vocales_s": 5.15,
+     "atasco": false,
+     "total": 2.969,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado.  Quedan siete."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 2.77,
+     "dur_s": 10.56,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.905,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 107,
+     "expr_st": 2.8,
+     "dur_s": 10.64,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 99,
+     "expr_st": 3.16,
+     "dur_s": 11.04,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.962,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado.  Quedan siete."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.89,
+     "dur_s": 9.84,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.8,
+     "dur_s": 10.48,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.911,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado.  Quedan siete."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 2.59,
+     "dur_s": 9.92,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.4,
+     "dur_s": 10.64,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.851,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado.  Quedan siete."
+    },
+    {
+     "toma": 8,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 104,
+     "expr_st": 2.37,
+     "dur_s": 10.0,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.846,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado. Quedan siete."
+    },
+    {
+     "toma": 9,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 102,
+     "expr_st": 2.62,
+     "dur_s": 9.92,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida.  Ahora le cuentan cuántos quedan de los suyos en este lado.  Quedan siete."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Había",
+     "ini": 0.0,
+     "fin": 0.78,
+     "p": 0.818
+    },
+    {
+     "w": "perdido",
+     "ini": 0.78,
+     "fin": 1.18,
+     "p": 0.996
+    },
+    {
+     "w": "su",
+     "ini": 1.18,
+     "fin": 1.32,
+     "p": 0.993
+    },
+    {
+     "w": "barco,",
+     "ini": 1.32,
+     "fin": 1.72,
+     "p": 0.995
+    },
+    {
+     "w": "pero",
+     "ini": 2.18,
+     "fin": 2.34,
+     "p": 0.992
+    },
+    {
+     "w": "consiguió",
+     "ini": 2.34,
+     "fin": 2.9,
+     "p": 0.962
+    },
+    {
+     "w": "sacar",
+     "ini": 2.9,
+     "fin": 3.08,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 3.08,
+     "fin": 3.3,
+     "p": 0.998
+    },
+    {
+     "w": "allí",
+     "ini": 3.3,
+     "fin": 3.5,
+     "p": 0.951
+    },
+    {
+     "w": "a",
+     "ini": 3.5,
+     "fin": 3.6,
+     "p": 0.982
+    },
+    {
+     "w": "toda",
+     "ini": 3.6,
+     "fin": 3.8,
+     "p": 0.992
+    },
+    {
+     "w": "su",
+     "ini": 3.8,
+     "fin": 3.98,
+     "p": 0.998
+    },
+    {
+     "w": "gente",
+     "ini": 3.98,
+     "fin": 4.26,
+     "p": 0.993
+    },
+    {
+     "w": "con",
+     "ini": 4.26,
+     "fin": 4.46,
+     "p": 0.99
+    },
+    {
+     "w": "vida.",
+     "ini": 4.46,
+     "fin": 4.7,
+     "p": 0.997
+    },
+    {
+     "w": "Ahora",
+     "ini": 5.32,
+     "fin": 5.5,
+     "p": 0.964
+    },
+    {
+     "w": "le",
+     "ini": 5.5,
+     "fin": 5.7,
+     "p": 0.982
+    },
+    {
+     "w": "cuentan",
+     "ini": 5.7,
+     "fin": 6.06,
+     "p": 0.995
+    },
+    {
+     "w": "cuántos",
+     "ini": 6.06,
+     "fin": 6.48,
+     "p": 0.87
+    },
+    {
+     "w": "quedan",
+     "ini": 6.48,
+     "fin": 6.78,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 6.78,
+     "fin": 6.86,
+     "p": 0.996
+    },
+    {
+     "w": "los",
+     "ini": 6.86,
+     "fin": 6.98,
+     "p": 0.99
+    },
+    {
+     "w": "suyos",
+     "ini": 6.98,
+     "fin": 7.38,
+     "p": 0.99
+    },
+    {
+     "w": "en",
+     "ini": 7.38,
+     "fin": 7.48,
+     "p": 0.989
+    },
+    {
+     "w": "este",
+     "ini": 7.48,
+     "fin": 7.64,
+     "p": 0.986
+    },
+    {
+     "w": "lado.",
+     "ini": 7.64,
+     "fin": 7.92,
+     "p": 0.983
+    },
+    {
+     "w": "Quedan",
+     "ini": 8.82,
+     "fin": 9.18,
+     "p": 0.873
+    },
+    {
+     "w": "siete.",
+     "ini": 9.18,
+     "fin": 9.36,
+     "p": 0.638
+    }
+   ],
+   "frases": [
+    {
+     "id": "E11h",
+     "texto": "Había perdido su barco, pero consiguió sacar de allí a toda su gente con vida. Ahora le cuentan cuántos quedan de los suyos en este lado.",
+     "ini": 0.0,
+     "fin": 7.92
+    },
+    {
+     "id": "ZE11i",
+     "texto": "Quedan siete.",
+     "ini": 8.82,
+     "fin": 9.36
+    }
+   ],
+   "final_db": -30.0,
+   "pico_db": -11.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.6,
+  "ganancia_global_db": 0.0,
+  "duracion_s": 9.94,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.985,
+ "media_expr_st": 3.19,
+ "media_f0_hz": 100.0
+}

@@ -1,0 +1,347 @@
+{
+ "guion": "ross2_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s07d",
+   "texto": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca.",
+   "elegida": 6,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.963,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 99,
+     "expr_st": 3.06,
+     "dur_s": 10.96,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.913,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no los soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 95,
+     "expr_st": 2.36,
+     "dur_s": 11.68,
+     "vocales_s": 4.28,
+     "atasco": false,
+     "total": 2.806,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno, Oscar tenía fama de vago. Los demás no los soportaban, aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 104,
+     "expr_st": 3.17,
+     "dur_s": 11.12,
+     "vocales_s": 4.5,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no lo soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.963,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 3.24,
+     "dur_s": 10.96,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.94,
+     "transcripcion": "Los perros empiezan a rendirse, todos menos uno.  Oscar tenía fama de vago, los demás no los soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 98,
+     "expr_st": 2.91,
+     "dur_s": 11.04,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.89,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no los soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.926,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 102,
+     "expr_st": 3.42,
+     "dur_s": 12.08,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.928,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno.  Óscar tenía fama de vago. Los demás no los soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 3.19,
+     "dur_s": 11.28,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.968,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no lo soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.95,
+     "dur_s": 12.16,
+     "vocales_s": 4.11,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no los soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 8,
+     "acierto": 0.963,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 100,
+     "expr_st": 2.61,
+     "dur_s": 11.2,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno. Oscar tenía fama de vago. Los demás no los soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    },
+    {
+     "toma": 9,
+     "acierto": 0.926,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 95,
+     "expr_st": 3.15,
+     "dur_s": 11.52,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.888,
+     "transcripcion": "Los perros empiezan a rendirse. Todos menos uno.  Óscar tenía fama de vago. Los demás no los soportaban.  Aquel día bajó la cabeza y tiró como nunca."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.746
+    },
+    {
+     "w": "perros",
+     "ini": 0.66,
+     "fin": 1.0,
+     "p": 0.99
+    },
+    {
+     "w": "empiezan",
+     "ini": 1.0,
+     "fin": 1.52,
+     "p": 0.939
+    },
+    {
+     "w": "a",
+     "ini": 1.52,
+     "fin": 1.62,
+     "p": 0.999
+    },
+    {
+     "w": "rendirse.",
+     "ini": 1.62,
+     "fin": 2.06,
+     "p": 0.994
+    },
+    {
+     "w": "Todos",
+     "ini": 3.02,
+     "fin": 3.26,
+     "p": 0.957
+    },
+    {
+     "w": "menos",
+     "ini": 3.26,
+     "fin": 3.56,
+     "p": 0.875
+    },
+    {
+     "w": "uno.",
+     "ini": 3.56,
+     "fin": 3.86,
+     "p": 0.986
+    },
+    {
+     "w": "Oscar",
+     "ini": 4.48,
+     "fin": 4.84,
+     "p": 0.45
+    },
+    {
+     "w": "tenía",
+     "ini": 4.84,
+     "fin": 5.24,
+     "p": 0.973
+    },
+    {
+     "w": "fama",
+     "ini": 5.24,
+     "fin": 5.62,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 5.62,
+     "fin": 5.7,
+     "p": 0.993
+    },
+    {
+     "w": "vago.",
+     "ini": 5.7,
+     "fin": 5.92,
+     "p": 0.949
+    },
+    {
+     "w": "Los",
+     "ini": 6.7,
+     "fin": 6.88,
+     "p": 0.98
+    },
+    {
+     "w": "demás",
+     "ini": 6.88,
+     "fin": 7.12,
+     "p": 0.991
+    },
+    {
+     "w": "no",
+     "ini": 7.12,
+     "fin": 7.36,
+     "p": 0.995
+    },
+    {
+     "w": "lo",
+     "ini": 7.36,
+     "fin": 7.46,
+     "p": 0.364
+    },
+    {
+     "w": "soportaban.",
+     "ini": 7.46,
+     "fin": 8.06,
+     "p": 0.995
+    },
+    {
+     "w": "Aquel",
+     "ini": 8.78,
+     "fin": 9.14,
+     "p": 0.968
+    },
+    {
+     "w": "día",
+     "ini": 9.14,
+     "fin": 9.3,
+     "p": 0.999
+    },
+    {
+     "w": "bajó",
+     "ini": 9.3,
+     "fin": 9.62,
+     "p": 0.944
+    },
+    {
+     "w": "la",
+     "ini": 9.62,
+     "fin": 9.72,
+     "p": 0.997
+    },
+    {
+     "w": "cabeza",
+     "ini": 9.72,
+     "fin": 10.08,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 10.08,
+     "fin": 10.4,
+     "p": 0.957
+    },
+    {
+     "w": "tiró",
+     "ini": 10.4,
+     "fin": 10.68,
+     "p": 0.992
+    },
+    {
+     "w": "como",
+     "ini": 10.68,
+     "fin": 10.82,
+     "p": 0.997
+    },
+    {
+     "w": "nunca.",
+     "ini": 10.82,
+     "fin": 11.1,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E07d",
+     "texto": "Los perros empiezan a rendirse. Todos menos uno.",
+     "ini": 0.0,
+     "fin": 3.86
+    },
+    {
+     "id": "ZE07e",
+     "texto": "Oscar tenía fama de vago. Los demás no lo soportaban. Aquel día bajó la cabeza y tiró como nunca.",
+     "ini": 4.48,
+     "fin": 11.1
+    }
+   ],
+   "final_db": -27.1,
+   "pico_db": -12.4
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": 1.0,
+  "duracion_s": 11.49,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.989,
+ "media_expr_st": 3.19,
+ "media_f0_hz": 100.0
+}

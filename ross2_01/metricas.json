@@ -1,0 +1,347 @@
+{
+ "guion": "ross2_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s01g",
+   "texto": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos. Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 101,
+     "expr_st": 2.77,
+     "dur_s": 10.56,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.  Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 3.2,
+     "dur_s": 10.8,
+     "vocales_s": 4.44,
+     "atasco": false,
+     "total": 2.967,
+     "transcripcion": "Y hay algo peor que estar solos, alguien, muy lejos, depende de ellos, ese alguien es  Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.57,
+     "dur_s": 11.04,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.  Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 106,
+     "expr_st": 3.21,
+     "dur_s": 11.6,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.  Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 2.29,
+     "dur_s": 11.2,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.831,
+     "transcripcion": "Y hay algo peor que estar solos, alguien, muy lejos, depende de ellos.  Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 107,
+     "expr_st": 2.75,
+     "dur_s": 11.12,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "y hay algo peor que estar solos alguien muy lejos depende de ellos ese alguien es  Ernest Shackleton uno de los exploradores más famosos de su tiempo"
+    },
+    {
+     "toma": 6,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 100,
+     "expr_st": 2.72,
+     "dur_s": 11.04,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.897,
+     "transcripcion": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.  Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 7,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 106,
+     "expr_st": 2.89,
+     "dur_s": 10.24,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos. Ese alguien es  Ernest Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 8,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 102,
+     "expr_st": 2.69,
+     "dur_s": 9.76,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "Y hay algo peor que estar solos, alguien muy lejos depende de ellos, ese alguien es Ernest  Shackleton, uno de los exploradores más famosos de su tiempo."
+    },
+    {
+     "toma": 9,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 106,
+     "expr_st": 2.58,
+     "dur_s": 10.72,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Y hay algo peor que estar solos. Alguien muy lejos depende de ellos. Ese alguien es Ernest  Shackleton, uno de los exploradores más famosos de su tiempo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.9,
+     "p": 0.437
+    },
+    {
+     "w": "hay",
+     "ini": 0.9,
+     "fin": 1.06,
+     "p": 0.98
+    },
+    {
+     "w": "algo",
+     "ini": 1.06,
+     "fin": 1.3,
+     "p": 0.999
+    },
+    {
+     "w": "peor",
+     "ini": 1.3,
+     "fin": 1.64,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 1.64,
+     "fin": 1.78,
+     "p": 0.992
+    },
+    {
+     "w": "estar",
+     "ini": 1.78,
+     "fin": 2.0,
+     "p": 0.98
+    },
+    {
+     "w": "solos.",
+     "ini": 2.0,
+     "fin": 2.5,
+     "p": 0.999
+    },
+    {
+     "w": "Alguien,",
+     "ini": 3.22,
+     "fin": 3.62,
+     "p": 0.981
+    },
+    {
+     "w": "muy",
+     "ini": 3.98,
+     "fin": 4.08,
+     "p": 0.994
+    },
+    {
+     "w": "lejos,",
+     "ini": 4.08,
+     "fin": 4.46,
+     "p": 0.998
+    },
+    {
+     "w": "depende",
+     "ini": 4.92,
+     "fin": 5.2,
+     "p": 0.983
+    },
+    {
+     "w": "de",
+     "ini": 5.2,
+     "fin": 5.42,
+     "p": 0.999
+    },
+    {
+     "w": "ellos.",
+     "ini": 5.42,
+     "fin": 5.68,
+     "p": 0.998
+    },
+    {
+     "w": "Ese",
+     "ini": 6.4,
+     "fin": 6.72,
+     "p": 0.907
+    },
+    {
+     "w": "alguien",
+     "ini": 6.72,
+     "fin": 6.98,
+     "p": 0.95
+    },
+    {
+     "w": "es",
+     "ini": 6.98,
+     "fin": 7.26,
+     "p": 0.996
+    },
+    {
+     "w": "Ernest",
+     "ini": 7.26,
+     "fin": 7.8,
+     "p": 0.96
+    },
+    {
+     "w": "Shackleton,",
+     "ini": 7.8,
+     "fin": 8.26,
+     "p": 0.874
+    },
+    {
+     "w": "uno",
+     "ini": 8.8,
+     "fin": 8.98,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 8.98,
+     "fin": 9.12,
+     "p": 0.999
+    },
+    {
+     "w": "los",
+     "ini": 9.12,
+     "fin": 9.22,
+     "p": 0.998
+    },
+    {
+     "w": "exploradores",
+     "ini": 9.22,
+     "fin": 9.9,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 9.9,
+     "fin": 10.16,
+     "p": 0.956
+    },
+    {
+     "w": "famosos",
+     "ini": 10.16,
+     "fin": 10.62,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 10.62,
+     "fin": 10.78,
+     "p": 0.999
+    },
+    {
+     "w": "su",
+     "ini": 10.78,
+     "fin": 10.9,
+     "p": 0.999
+    },
+    {
+     "w": "tiempo.",
+     "ini": 10.9,
+     "fin": 11.2,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E01g",
+     "texto": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.",
+     "ini": 0.0,
+     "fin": 5.68
+    },
+    {
+     "id": "ZE02a",
+     "texto": "Ese alguien es Ernest Shackleton, uno de los exploradores más famosos de su tiempo.",
+     "ini": 6.4,
+     "fin": 11.2
+    }
+   ],
+   "final_db": -68.9,
+   "pico_db": -11.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 11.55,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.994,
+ "media_expr_st": 3.21,
+ "media_f0_hz": 106.0
+}

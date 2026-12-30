@@ -1,0 +1,497 @@
+{
+ "guion": "ross2_10.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s09a",
+   "texto": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas y comida. Son veinte kilómetros de mar congelado. Mackintosh conoce ese hielo. Siete años antes se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua.",
+   "elegida": 8,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.942,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 17.76,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 2.846,
+     "transcripcion": "El refugio es una caja negra de humo y grasa.  Los demás están en la otra cabaña, con camas y comida.  Son 20 kilómetros de mar congelado.  McIntosh conoce ese hielo.  Siete años antes se rompió a su alrededor.  Saltó a tierra y un cuarto de hora después allí sólo había agua."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.942,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.48,
+     "dur_s": 20.16,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.803,
+     "transcripcion": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña con camas y comida.  Son 20 kilómetros de mar congelado. McIntosh conoce ese hielo. Siete años antes se rompió a su  alrededor. Saltó a tierra y un cuarto de hora después allí sólo había agua."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.962,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 2.75,
+     "dur_s": 18.48,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "El refugio es una caja negra de humo y grasa.  Los demás están en la otra cabaña, con camas y comida.  Son 20 kilómetros de mar congelado.  Macintosh conoce ese hielo.  Siete años antes se rompió a su alrededor.  Saltó a tierra y un cuarto de hora después allí solo había agua."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 19.68,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas  y comida. Son 20 kilómetros de mar congelado. Macintosh conoce ese hielo. Siete años antes  se rompió a su alrededor. Saltó a tierra y un cuarto de hora después allí solo había agua."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 2.53,
+     "dur_s": 19.76,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.83,
+     "transcripcion": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas  y comida. Son 20 kilómetros de mar congelado. Macintosh conoce ese hielo. Siete años antes  se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.942,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.81,
+     "dur_s": 17.84,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas y comida.  Son 20 kilómetros de mar congelado. Macintosh conoce ese hielo. Siete años antes se rompió a su  alrededor. Saltó a tierra y un cuarto de hora después allí sólo había agua."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 2.82,
+     "dur_s": 18.56,
+     "vocales_s": 5.17,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "El refugio es una caja negra de humo y grasa, los demás están en la otra cabaña, con  camas y comida. Son 20 kilómetros de mar congelado. Macintosh conoce ese hielo.  Siete años antes se rompió a su alrededor, saltó a tierra y un cuarto de hora después  allí solo había agua."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.8,
+     "dur_s": 20.0,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas  y comida. Son 20 kilómetros de mar congelado. Macintosh conoce ese hielo. Siete años antes  se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después, allí solo  había agua."
+    },
+    {
+     "toma": 8,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 96,
+     "expr_st": 3.07,
+     "dur_s": 18.48,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con  camas y comida. Son 20 kilómetros de mar congelado. Macintosh conoce ese hielo.  Siete años antes se rompió a su alrededor. Saltó a tierra y un cuarto de hora después  allí solo había agua."
+    },
+    {
+     "toma": 9,
+     "acierto": 0.962,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.78,
+     "dur_s": 19.36,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.869,
+     "transcripcion": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con  camas y comida. Son 20 kilómetros de mar congelado. Macintosh conoce ese hielo.  Siete años antes se rompió a su alrededor. Saltó a tierra y un cuarto de hora después  allí solo había agua."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.918
+    },
+    {
+     "w": "refugio",
+     "ini": 0.66,
+     "fin": 1.1,
+     "p": 0.985
+    },
+    {
+     "w": "es",
+     "ini": 1.1,
+     "fin": 1.24,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 1.24,
+     "fin": 1.4,
+     "p": 0.998
+    },
+    {
+     "w": "caja",
+     "ini": 1.4,
+     "fin": 1.66,
+     "p": 0.989
+    },
+    {
+     "w": "negra",
+     "ini": 1.66,
+     "fin": 2.0,
+     "p": 0.995
+    },
+    {
+     "w": "de",
+     "ini": 2.0,
+     "fin": 2.1,
+     "p": 0.998
+    },
+    {
+     "w": "humo",
+     "ini": 2.1,
+     "fin": 2.36,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 2.36,
+     "fin": 2.42,
+     "p": 0.998
+    },
+    {
+     "w": "grasa.",
+     "ini": 2.42,
+     "fin": 2.72,
+     "p": 0.988
+    },
+    {
+     "w": "Los",
+     "ini": 3.46,
+     "fin": 3.56,
+     "p": 0.981
+    },
+    {
+     "w": "demás",
+     "ini": 3.56,
+     "fin": 3.82,
+     "p": 0.994
+    },
+    {
+     "w": "están",
+     "ini": 3.82,
+     "fin": 4.14,
+     "p": 0.994
+    },
+    {
+     "w": "en",
+     "ini": 4.14,
+     "fin": 4.3,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 4.3,
+     "fin": 4.4,
+     "p": 0.997
+    },
+    {
+     "w": "otra",
+     "ini": 4.4,
+     "fin": 4.58,
+     "p": 0.988
+    },
+    {
+     "w": "cabaña,",
+     "ini": 4.58,
+     "fin": 5.1,
+     "p": 0.992
+    },
+    {
+     "w": "con",
+     "ini": 5.46,
+     "fin": 5.62,
+     "p": 0.999
+    },
+    {
+     "w": "camas",
+     "ini": 5.62,
+     "fin": 5.98,
+     "p": 0.943
+    },
+    {
+     "w": "y",
+     "ini": 5.98,
+     "fin": 6.08,
+     "p": 0.999
+    },
+    {
+     "w": "comida.",
+     "ini": 6.08,
+     "fin": 6.36,
+     "p": 0.999
+    },
+    {
+     "w": "Son",
+     "ini": 7.18,
+     "fin": 7.4,
+     "p": 0.986
+    },
+    {
+     "w": "20",
+     "ini": 7.4,
+     "fin": 7.72,
+     "p": 0.925
+    },
+    {
+     "w": "kilómetros",
+     "ini": 7.72,
+     "fin": 8.24,
+     "p": 0.939
+    },
+    {
+     "w": "de",
+     "ini": 8.24,
+     "fin": 8.4,
+     "p": 0.997
+    },
+    {
+     "w": "mar",
+     "ini": 8.4,
+     "fin": 8.54,
+     "p": 0.997
+    },
+    {
+     "w": "congelado.",
+     "ini": 8.54,
+     "fin": 9.1,
+     "p": 0.998
+    },
+    {
+     "w": "Macintosh",
+     "ini": 9.68,
+     "fin": 10.2,
+     "p": 0.765
+    },
+    {
+     "w": "conoce",
+     "ini": 10.2,
+     "fin": 10.72,
+     "p": 0.997
+    },
+    {
+     "w": "ese",
+     "ini": 10.72,
+     "fin": 10.9,
+     "p": 0.993
+    },
+    {
+     "w": "hielo.",
+     "ini": 10.9,
+     "fin": 11.3,
+     "p": 0.996
+    },
+    {
+     "w": "Siete",
+     "ini": 11.92,
+     "fin": 12.12,
+     "p": 0.792
+    },
+    {
+     "w": "años",
+     "ini": 12.12,
+     "fin": 12.38,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 12.38,
+     "fin": 12.68,
+     "p": 0.996
+    },
+    {
+     "w": "se",
+     "ini": 12.68,
+     "fin": 12.9,
+     "p": 0.977
+    },
+    {
+     "w": "rompió",
+     "ini": 12.9,
+     "fin": 13.22,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 13.22,
+     "fin": 13.3,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 13.3,
+     "fin": 13.4,
+     "p": 0.999
+    },
+    {
+     "w": "alrededor.",
+     "ini": 13.4,
+     "fin": 13.68,
+     "p": 0.997
+    },
+    {
+     "w": "Saltó",
+     "ini": 14.56,
+     "fin": 14.86,
+     "p": 0.667
+    },
+    {
+     "w": "a",
+     "ini": 14.86,
+     "fin": 14.98,
+     "p": 0.994
+    },
+    {
+     "w": "tierra",
+     "ini": 14.98,
+     "fin": 15.22,
+     "p": 0.974
+    },
+    {
+     "w": "y",
+     "ini": 15.22,
+     "fin": 15.84,
+     "p": 0.476
+    },
+    {
+     "w": "un",
+     "ini": 15.84,
+     "fin": 15.96,
+     "p": 0.98
+    },
+    {
+     "w": "cuarto",
+     "ini": 15.96,
+     "fin": 16.2,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 16.2,
+     "fin": 16.4,
+     "p": 0.996
+    },
+    {
+     "w": "hora",
+     "ini": 16.4,
+     "fin": 16.56,
+     "p": 0.993
+    },
+    {
+     "w": "después",
+     "ini": 16.56,
+     "fin": 16.84,
+     "p": 0.993
+    },
+    {
+     "w": "allí",
+     "ini": 16.84,
+     "fin": 17.3,
+     "p": 0.837
+    },
+    {
+     "w": "solo",
+     "ini": 17.3,
+     "fin": 17.62,
+     "p": 0.462
+    },
+    {
+     "w": "había",
+     "ini": 17.62,
+     "fin": 17.9,
+     "p": 0.995
+    },
+    {
+     "w": "agua.",
+     "ini": 17.9,
+     "fin": 18.16,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E09a",
+     "texto": "El refugio es una caja negra de humo y grasa. Los demás están en la otra cabaña, con camas y comida. Son veinte kilómetros de mar congelado.",
+     "ini": 0.0,
+     "fin": 9.1
+    },
+    {
+     "id": "ZE09b",
+     "texto": "Mackintosh conoce ese hielo. Siete años antes se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua.",
+     "ini": 10.2,
+     "fin": 18.16
+    }
+   ],
+   "final_db": -80.0,
+   "pico_db": -11.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 18.69,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.962,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.07,
+ "media_f0_hz": 96.0
+}

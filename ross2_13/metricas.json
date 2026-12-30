@@ -1,0 +1,437 @@
+{
+ "guion": "ross2_13.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "s12a",
+   "texto": "Nadie encontró a Mackintosh ni a Hayward. El diario del capitán se perdió con él. Dick Richards fue el último en morir, en 1986, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil.",
+   "elegida": 7,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 96,
+     "expr_st": 3.07,
+     "dur_s": 15.28,
+     "vocales_s": 4.38,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "Nadie encontró a McIntosh ni a Jaguard.  El diario del capitán se perdió con él.  Dick Richards fue el último en morir, en 1986, con más de 90 años.  Decía que aquel viaje no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 16.64,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "Nadie encontró a Macintosh ni a Jaguart, el diario del capitán se perdió con él.  Dick Richards fue el último en morir, en 1986, con más de 90 años.  Decía que aquel viaje no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.907,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 95,
+     "expr_st": 2.68,
+     "dur_s": 16.16,
+     "vocales_s": 4.15,
+     "atasco": false,
+     "total": 2.798,
+     "transcripcion": "Nadie encontró a McIntosh ni a G-Ward, el diario del capitán se perdió con él.  Dick Richards fue el último en morir, en 1986, con más de 90 años. Decía que aquel viaje no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.929,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.972,
+     "f0_hz": 95,
+     "expr_st": 2.42,
+     "dur_s": 15.76,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "Nadie encontró a McIntosh ni a Jaguard. El diario del capitán se perdió con él.  Dick Richards fue el último en morir, en 1986, con más de 90 años. Decía que aquel viaje  no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.907,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 99,
+     "expr_st": 3.16,
+     "dur_s": 15.84,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Nadie encontró a McIntosh ni a J-Guard. El diario del capitán se perdió con él.  Dick Richards fue el último en morir, en 1986, con más de 90 años. Decía que  aquel viaje no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.884,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 99,
+     "expr_st": 2.69,
+     "dur_s": 16.48,
+     "vocales_s": 4.07,
+     "atasco": false,
+     "total": 2.776,
+     "transcripcion": "Nadie encontró a McIntosh ni a J-Ward. El diario del capitán se perdió con él.  Dick Rickards fue el último en morir, en 1986, con más de 90 años. Decía que aquel viaje  no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 6,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.974,
+     "f0_hz": 94,
+     "expr_st": 2.61,
+     "dur_s": 16.72,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.81,
+     "transcripcion": "Nadie encontró a Macintosh ni a Jaguard. El diario del capitán se perdió con él.  Dick Richards fue el último en morir en 1986, con más de 90 años. Decía que aquel viaje no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 7,
+     "acierto": 0.929,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 110,
+     "expr_st": 3.54,
+     "dur_s": 15.76,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.947,
+     "transcripcion": "Nadie encontró a Macintosh ni a Jaguard. El diario del capitán se perdió con él.  Dick Richards fue el último en morir en 1986, con más de 90 años. Decía que aquel viaje no había  hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 8,
+     "acierto": 0.929,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.974,
+     "f0_hz": 98,
+     "expr_st": 2.56,
+     "dur_s": 16.32,
+     "vocales_s": 4.11,
+     "atasco": false,
+     "total": 2.802,
+     "transcripcion": "Nadie encontró a Macintosh ni a Jaguard. El diario del capitán se perdió con él.  Dick Richards fue el último en morir, en 1986, con más de 90 años. Decía que aquel viaje  no había hecho falta, pero que no fue inútil."
+    },
+    {
+     "toma": 9,
+     "acierto": 0.929,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 96,
+     "expr_st": 2.56,
+     "dur_s": 15.6,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.801,
+     "transcripcion": "Nadie encontró a McIntosh ni a Jayward. El diario del capitán se perdió con él.  Dick Richards fue el último en morir en 1986, con más de 90 años. Decía que aquel viaje no había  hecho falta, pero que no fue inútil."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Nadie",
+     "ini": 0.0,
+     "fin": 0.76,
+     "p": 0.978
+    },
+    {
+     "w": "encontró",
+     "ini": 0.76,
+     "fin": 1.22,
+     "p": 0.991
+    },
+    {
+     "w": "a",
+     "ini": 1.22,
+     "fin": 1.32,
+     "p": 0.996
+    },
+    {
+     "w": "Macintosh",
+     "ini": 1.32,
+     "fin": 1.88,
+     "p": 0.726
+    },
+    {
+     "w": "ni",
+     "ini": 1.88,
+     "fin": 2.1,
+     "p": 0.687
+    },
+    {
+     "w": "a",
+     "ini": 2.1,
+     "fin": 2.16,
+     "p": 0.987
+    },
+    {
+     "w": "Jaguard.",
+     "ini": 2.16,
+     "fin": 2.64,
+     "p": 0.498
+    },
+    {
+     "w": "El",
+     "ini": 3.22,
+     "fin": 3.54,
+     "p": 0.989
+    },
+    {
+     "w": "diario",
+     "ini": 3.54,
+     "fin": 3.82,
+     "p": 0.968
+    },
+    {
+     "w": "del",
+     "ini": 3.82,
+     "fin": 4.0,
+     "p": 0.991
+    },
+    {
+     "w": "capitán",
+     "ini": 4.0,
+     "fin": 4.44,
+     "p": 0.917
+    },
+    {
+     "w": "se",
+     "ini": 4.44,
+     "fin": 4.58,
+     "p": 0.997
+    },
+    {
+     "w": "perdió",
+     "ini": 4.58,
+     "fin": 4.88,
+     "p": 0.992
+    },
+    {
+     "w": "con",
+     "ini": 4.88,
+     "fin": 5.06,
+     "p": 0.998
+    },
+    {
+     "w": "él.",
+     "ini": 5.06,
+     "fin": 5.2,
+     "p": 0.98
+    },
+    {
+     "w": "Dick",
+     "ini": 5.9,
+     "fin": 6.06,
+     "p": 0.984
+    },
+    {
+     "w": "Richards",
+     "ini": 6.06,
+     "fin": 6.4,
+     "p": 0.872
+    },
+    {
+     "w": "fue",
+     "ini": 6.4,
+     "fin": 6.76,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 6.76,
+     "fin": 6.88,
+     "p": 0.992
+    },
+    {
+     "w": "último",
+     "ini": 6.88,
+     "fin": 7.12,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 7.12,
+     "fin": 7.26,
+     "p": 0.959
+    },
+    {
+     "w": "morir",
+     "ini": 7.26,
+     "fin": 7.64,
+     "p": 0.994
+    },
+    {
+     "w": "en",
+     "ini": 7.64,
+     "fin": 8.14,
+     "p": 0.665
+    },
+    {
+     "w": "1986,",
+     "ini": 8.14,
+     "fin": 9.4,
+     "p": 0.99
+    },
+    {
+     "w": "con",
+     "ini": 10.06,
+     "fin": 10.32,
+     "p": 0.996
+    },
+    {
+     "w": "más",
+     "ini": 10.32,
+     "fin": 10.5,
+     "p": 0.997
+    },
+    {
+     "w": "de",
+     "ini": 10.5,
+     "fin": 10.62,
+     "p": 0.998
+    },
+    {
+     "w": "90",
+     "ini": 10.62,
+     "fin": 10.94,
+     "p": 0.972
+    },
+    {
+     "w": "años.",
+     "ini": 10.94,
+     "fin": 11.32,
+     "p": 0.999
+    },
+    {
+     "w": "Decía",
+     "ini": 12.28,
+     "fin": 12.76,
+     "p": 0.984
+    },
+    {
+     "w": "que",
+     "ini": 12.76,
+     "fin": 12.9,
+     "p": 0.998
+    },
+    {
+     "w": "aquel",
+     "ini": 12.9,
+     "fin": 13.14,
+     "p": 0.981
+    },
+    {
+     "w": "viaje",
+     "ini": 13.14,
+     "fin": 13.34,
+     "p": 0.988
+    },
+    {
+     "w": "no",
+     "ini": 13.34,
+     "fin": 13.62,
+     "p": 0.982
+    },
+    {
+     "w": "había",
+     "ini": 13.62,
+     "fin": 13.82,
+     "p": 0.996
+    },
+    {
+     "w": "hecho",
+     "ini": 13.82,
+     "fin": 14.04,
+     "p": 0.995
+    },
+    {
+     "w": "falta,",
+     "ini": 14.04,
+     "fin": 14.36,
+     "p": 0.999
+    },
+    {
+     "w": "pero",
+     "ini": 14.72,
+     "fin": 14.78,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 14.78,
+     "fin": 14.94,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 14.94,
+     "fin": 15.06,
+     "p": 0.994
+    },
+    {
+     "w": "fue",
+     "ini": 15.06,
+     "fin": 15.24,
+     "p": 0.987
+    },
+    {
+     "w": "inútil.",
+     "ini": 15.24,
+     "fin": 15.6,
+     "p": 0.981
+    }
+   ],
+   "frases": [
+    {
+     "id": "E12a",
+     "texto": "Nadie encontró a Mackintosh ni a Hayward. El diario del capitán se perdió con él.",
+     "ini": 0.0,
+     "fin": 5.2
+    },
+    {
+     "id": "ZE12b",
+     "texto": "Dick Richards fue el último en morir, en 1986, con más de noventa años. Decía que aquel viaje no había hecho falta, pero que no fue inútil.",
+     "ini": 5.9,
+     "fin": 15.6
+    }
+   ],
+   "final_db": -53.7,
+   "pico_db": -10.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -18.8,
+  "ganancia_global_db": -0.7,
+  "duracion_s": 16.3,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.929,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.975,
+ "media_expr_st": 3.54,
+ "media_f0_hz": 110.0
+}
