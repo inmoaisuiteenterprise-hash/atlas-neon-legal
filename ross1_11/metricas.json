@@ -1,0 +1,773 @@
+{
+ "guion": "ross1_11.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r03_6",
+   "texto": "Y aun así, tienen que salir a poner la comida.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.9,
+     "parecido_ref": 0.987,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.45,
+     "dur_s": 2.88,
+     "vocales_s": 5.56,
+     "atasco": false,
+     "total": 2.749,
+     "transcripcion": "y aún así, tienen que salir a poner la comida."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.9,
+     "parecido_ref": 0.986,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 99,
+     "expr_st": 2.72,
+     "dur_s": 3.04,
+     "vocales_s": 5.26,
+     "atasco": false,
+     "total": 2.788,
+     "transcripcion": "Y aún así, tienen que salir a poner la comida."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 97,
+     "expr_st": 3.24,
+     "dur_s": 3.76,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.87,
+     "transcripcion": "Y aún así, tienen que salir a poner la comida."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.9,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.86,
+     "dur_s": 3.36,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.814,
+     "transcripcion": "Y aún así, tienen que salir a poner la comida."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.9,
+     "parecido_ref": 0.988,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 3.12,
+     "dur_s": 3.12,
+     "vocales_s": 5.13,
+     "atasco": false,
+     "total": 2.849,
+     "transcripcion": "Y aún así, tienen que salir a poner la comida."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.989,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 3.08,
+     "dur_s": 3.92,
+     "vocales_s": 4.08,
+     "atasco": false,
+     "total": 2.946,
+     "transcripcion": "Y, aun así, tienen que salir a poner la comida."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y,",
+     "ini": 0.48,
+     "fin": 0.92,
+     "p": 0.481
+    },
+    {
+     "w": "aun",
+     "ini": 0.94,
+     "fin": 1.0,
+     "p": 0.536
+    },
+    {
+     "w": "así,",
+     "ini": 1.0,
+     "fin": 1.34,
+     "p": 0.98
+    },
+    {
+     "w": "tienen",
+     "ini": 2.0,
+     "fin": 2.22,
+     "p": 0.987
+    },
+    {
+     "w": "que",
+     "ini": 2.22,
+     "fin": 2.38,
+     "p": 0.999
+    },
+    {
+     "w": "salir",
+     "ini": 2.38,
+     "fin": 2.62,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 2.62,
+     "fin": 2.76,
+     "p": 0.997
+    },
+    {
+     "w": "poner",
+     "ini": 2.76,
+     "fin": 2.96,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 2.96,
+     "fin": 3.16,
+     "p": 0.982
+    },
+    {
+     "w": "comida.",
+     "ini": 3.16,
+     "fin": 3.46,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E03j",
+     "texto": "Y aun así, tienen que salir a poner la comida.",
+     "ini": 0.48,
+     "fin": 3.46
+    }
+   ],
+   "final_db": -72.1,
+   "pico_db": -12.1
+  },
+  {
+   "id": "r07_2",
+   "texto": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen. Los perros empiezan a rendirse. Todos menos uno.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.7,
+     "dur_s": 7.92,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen. Los perros  empiezan a rendirse. Todos menos uno."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 92,
+     "expr_st": 2.64,
+     "dur_s": 8.4,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen, los perros  empiezan a rendirse, todos menos uno."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.24,
+     "dur_s": 8.64,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.825,
+     "transcripcion": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen.  Los perros empiezan a rendirse, todos menos uno."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 97,
+     "expr_st": 2.55,
+     "dur_s": 7.92,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen.  Los perros empiezan a rendirse, todos menos uno."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 3.16,
+     "dur_s": 8.08,
+     "vocales_s": 4.7,
+     "atasco": false,
+     "total": 2.961,
+     "transcripcion": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen.  Los perros empiezan a rendirse, todos menos uno."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.7,
+     "dur_s": 7.84,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen, los perros  empiezan a rendirse, todos menos uno."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Tres",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.749
+    },
+    {
+     "w": "hombres",
+     "ini": 0.56,
+     "fin": 0.78,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 0.78,
+     "fin": 1.0,
+     "p": 0.985
+    },
+    {
+     "w": "apenas",
+     "ini": 1.0,
+     "fin": 1.26,
+     "p": 0.988
+    },
+    {
+     "w": "se",
+     "ini": 1.26,
+     "fin": 1.48,
+     "p": 0.995
+    },
+    {
+     "w": "tienen",
+     "ini": 1.48,
+     "fin": 1.72,
+     "p": 0.991
+    },
+    {
+     "w": "en",
+     "ini": 1.72,
+     "fin": 1.88,
+     "p": 0.987
+    },
+    {
+     "w": "pie",
+     "ini": 1.88,
+     "fin": 2.1,
+     "p": 0.983
+    },
+    {
+     "w": "y",
+     "ini": 2.1,
+     "fin": 2.64,
+     "p": 0.669
+    },
+    {
+     "w": "cuatro",
+     "ini": 2.64,
+     "fin": 2.88,
+     "p": 0.989
+    },
+    {
+     "w": "perros",
+     "ini": 2.88,
+     "fin": 3.32,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 3.32,
+     "fin": 3.46,
+     "p": 0.992
+    },
+    {
+     "w": "ya",
+     "ini": 3.46,
+     "fin": 3.6,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 3.6,
+     "fin": 3.72,
+     "p": 0.999
+    },
+    {
+     "w": "comen.",
+     "ini": 3.72,
+     "fin": 3.96,
+     "p": 0.964
+    },
+    {
+     "w": "Los",
+     "ini": 4.86,
+     "fin": 5.16,
+     "p": 0.985
+    },
+    {
+     "w": "perros",
+     "ini": 5.16,
+     "fin": 5.52,
+     "p": 0.997
+    },
+    {
+     "w": "empiezan",
+     "ini": 5.52,
+     "fin": 5.98,
+     "p": 0.947
+    },
+    {
+     "w": "a",
+     "ini": 5.98,
+     "fin": 6.08,
+     "p": 0.999
+    },
+    {
+     "w": "rendirse,",
+     "ini": 6.08,
+     "fin": 6.52,
+     "p": 0.995
+    },
+    {
+     "w": "todos",
+     "ini": 7.16,
+     "fin": 7.36,
+     "p": 0.952
+    },
+    {
+     "w": "menos",
+     "ini": 7.36,
+     "fin": 7.66,
+     "p": 0.955
+    },
+    {
+     "w": "uno.",
+     "ini": 7.66,
+     "fin": 7.98,
+     "p": 0.954
+    }
+   ],
+   "frases": [
+    {
+     "id": "E07c",
+     "texto": "Tres hombres que apenas se tienen en pie y cuatro perros que ya no comen.",
+     "ini": 0.0,
+     "fin": 3.96
+    },
+    {
+     "id": "E07d",
+     "texto": "Los perros empiezan a rendirse. Todos menos uno.",
+     "ini": 4.86,
+     "fin": 7.98
+    }
+   ],
+   "final_db": -30.1,
+   "pico_db": -13.9
+  },
+  {
+   "id": "r11_1",
+   "texto": "Pasa el invierno. Pasa la Navidad. No saben si alguien los está buscando. El 10 de enero de 1917, Richards mira hacia el agua. Hay un barco. Y lo conocen. Es el Aurora. El mismo que había desaparecido.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 101,
+     "expr_st": 2.7,
+     "dur_s": 16.16,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "Pasa el invierno, pasa la navidad, no saben si alguien los está buscando.  El 10 de enero de 1917, Rickards mira hacia el agua.  Hay un barco, y lo conocen, es el aurora, el mismo que había desaparecido."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 104,
+     "expr_st": 3.32,
+     "dur_s": 16.08,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.96,
+     "transcripcion": "Pasa el invierno. Pasa la navidad. No saben si alguien los está buscando. El 10 de  enero de 1917, Rickards mira hacia el agua. Hay un barco. Y lo conocen. Es el aurora,  el mismo que había desaparecido."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.82,
+     "dur_s": 16.24,
+     "vocales_s": 4.0,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "pasa el invierno, pasa la navidad, no saben si alguien los está buscando, el 10 de  enero de 1917, Rickards mira hacia el agua, hay un barco, y lo conocen, es el aurora,  el mismo que había desaparecido."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.06,
+     "dur_s": 17.92,
+     "vocales_s": 3.63,
+     "atasco": false,
+     "total": 2.922,
+     "transcripcion": "pasa el invierno pasa la navidad no saben si alguien los está buscando el 10 de  enero de 1917 ricards mira hacia el agua hay un barco y lo conocen es el aurora  el mismo que había desaparecido"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 3.19,
+     "dur_s": 16.64,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Pasa el invierno. Pasa la navidad. No saben si alguien los está buscando. El 10 de enero de 1917,  Rickards mira hacia el agua. Hay un barco. Y lo conocen. Es el aurora. El mismo que había desaparecido."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 3.03,
+     "dur_s": 16.4,
+     "vocales_s": 3.96,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "pasa el invierno pasa la navidad no saben si alguien los está buscando el 10 de  enero de 1917 rickards mira hacia el agua hay un barco y lo conocen es el aurora  el mismo que había desaparecido"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Pasa",
+     "ini": 0.0,
+     "fin": 0.54,
+     "p": 0.633
+    },
+    {
+     "w": "el",
+     "ini": 0.54,
+     "fin": 0.66,
+     "p": 0.993
+    },
+    {
+     "w": "invierno.",
+     "ini": 0.66,
+     "fin": 1.12,
+     "p": 0.985
+    },
+    {
+     "w": "Pasa",
+     "ini": 1.7,
+     "fin": 2.1,
+     "p": 0.912
+    },
+    {
+     "w": "la",
+     "ini": 2.1,
+     "fin": 2.22,
+     "p": 0.971
+    },
+    {
+     "w": "navidad.",
+     "ini": 2.22,
+     "fin": 2.6,
+     "p": 0.657
+    },
+    {
+     "w": "No",
+     "ini": 3.3,
+     "fin": 3.48,
+     "p": 0.939
+    },
+    {
+     "w": "saben",
+     "ini": 3.48,
+     "fin": 3.74,
+     "p": 0.997
+    },
+    {
+     "w": "si",
+     "ini": 3.74,
+     "fin": 3.94,
+     "p": 0.997
+    },
+    {
+     "w": "alguien",
+     "ini": 3.94,
+     "fin": 4.2,
+     "p": 0.997
+    },
+    {
+     "w": "los",
+     "ini": 4.2,
+     "fin": 4.34,
+     "p": 0.974
+    },
+    {
+     "w": "está",
+     "ini": 4.34,
+     "fin": 4.6,
+     "p": 0.993
+    },
+    {
+     "w": "buscando.",
+     "ini": 4.6,
+     "fin": 4.94,
+     "p": 0.997
+    },
+    {
+     "w": "El",
+     "ini": 5.72,
+     "fin": 5.84,
+     "p": 0.984
+    },
+    {
+     "w": "10",
+     "ini": 5.84,
+     "fin": 6.06,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 6.06,
+     "fin": 6.22,
+     "p": 0.996
+    },
+    {
+     "w": "enero",
+     "ini": 6.22,
+     "fin": 6.46,
+     "p": 0.974
+    },
+    {
+     "w": "de",
+     "ini": 6.46,
+     "fin": 6.58,
+     "p": 0.992
+    },
+    {
+     "w": "1917,",
+     "ini": 6.58,
+     "fin": 7.56,
+     "p": 0.993
+    },
+    {
+     "w": "Rickards",
+     "ini": 8.3,
+     "fin": 8.76,
+     "p": 0.746
+    },
+    {
+     "w": "mira",
+     "ini": 8.76,
+     "fin": 9.02,
+     "p": 0.992
+    },
+    {
+     "w": "hacia",
+     "ini": 9.02,
+     "fin": 9.24,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 9.24,
+     "fin": 9.42,
+     "p": 0.999
+    },
+    {
+     "w": "agua.",
+     "ini": 9.42,
+     "fin": 9.62,
+     "p": 0.996
+    },
+    {
+     "w": "Hay",
+     "ini": 10.44,
+     "fin": 10.6,
+     "p": 0.932
+    },
+    {
+     "w": "un",
+     "ini": 10.6,
+     "fin": 10.72,
+     "p": 0.999
+    },
+    {
+     "w": "barco.",
+     "ini": 10.72,
+     "fin": 11.06,
+     "p": 0.994
+    },
+    {
+     "w": "Y",
+     "ini": 11.8,
+     "fin": 11.9,
+     "p": 0.669
+    },
+    {
+     "w": "lo",
+     "ini": 11.9,
+     "fin": 12.0,
+     "p": 0.997
+    },
+    {
+     "w": "conocen.",
+     "ini": 12.0,
+     "fin": 12.5,
+     "p": 0.99
+    },
+    {
+     "w": "Es",
+     "ini": 13.2,
+     "fin": 13.36,
+     "p": 0.949
+    },
+    {
+     "w": "el",
+     "ini": 13.36,
+     "fin": 13.48,
+     "p": 0.937
+    },
+    {
+     "w": "aurora,",
+     "ini": 13.48,
+     "fin": 13.86,
+     "p": 0.925
+    },
+    {
+     "w": "el",
+     "ini": 14.44,
+     "fin": 14.56,
+     "p": 0.979
+    },
+    {
+     "w": "mismo",
+     "ini": 14.56,
+     "fin": 14.84,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 14.84,
+     "fin": 15.02,
+     "p": 0.998
+    },
+    {
+     "w": "había",
+     "ini": 15.02,
+     "fin": 15.24,
+     "p": 0.993
+    },
+    {
+     "w": "desaparecido.",
+     "ini": 15.24,
+     "fin": 15.94,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E11a",
+     "texto": "Pasa el invierno. Pasa la Navidad. No saben si alguien los está buscando.",
+     "ini": 0.0,
+     "fin": 4.94
+    },
+    {
+     "id": "E11b",
+     "texto": "El 10 de enero de 1917, Richards mira hacia el agua. Hay un barco.",
+     "ini": 5.72,
+     "fin": 11.06
+    },
+    {
+     "id": "E11c",
+     "texto": "Y lo conocen. Es el Aurora. El mismo que había desaparecido.",
+     "ini": 11.8,
+     "fin": 15.94
+    }
+   ],
+   "final_db": -31.7,
+   "pico_db": -11.8
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.4,
+  "ganancia_global_db": 0.1,
+  "duracion_s": 28.9,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.991,
+ "media_parecido_ref": 0.991,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.187,
+ "media_f0_hz": 98.333
+}

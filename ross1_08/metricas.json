@@ -1,0 +1,947 @@
+{
+ "guion": "ross1_08.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r03_3",
+   "texto": "Scott había salido de allí hacia el Polo Sur. Murió en el camino de vuelta, en una tienda, a dieciocho kilómetros de la comida. De eso hacía tres años. Sus cosas seguían allí.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 95,
+     "expr_st": 3.11,
+     "dur_s": 13.04,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Scott había salido de allí hacia el polo sur, murió en el camino de vuelta, en una tienda, a 18 kilómetros de la comida.  De eso hacía tres años, sus cosas seguían allí."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 97,
+     "expr_st": 3.28,
+     "dur_s": 12.72,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.951,
+     "transcripcion": "Scott había salido de allí hacia el polo sur, murió en el camino de vuelta, en una  tienda a 18 kilómetros de la comida. De eso, hacía tres años. Sus cosas seguían allí."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.97,
+     "dur_s": 11.84,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.902,
+     "transcripcion": "Scott había salido de allí hacia el Polo Sur, murió en el camino de vuelta, en una tienda,  a 18 kilómetros de la comida.  De eso hacía tres años, sus cosas seguían allí."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 94,
+     "expr_st": 2.34,
+     "dur_s": 11.68,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.809,
+     "transcripcion": "Scott había salido de allí hacia el polo sur, murió en el camino de vuelta, en una tienda, a 18 kilómetros de la comida, de eso hacía tres años, sus cosas seguían allí."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 3.1,
+     "dur_s": 12.56,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Scott había salido de allí hacia el polo sur, murió en el camino de vuelta, en una tienda, a 18 kilómetros de la comida.  De eso hacía tres años, sus cosas seguían allí."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.71,
+     "dur_s": 12.72,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.864,
+     "transcripcion": "Scott había salido de allí hacia el polo sur, murió en el camino de vuelta,  en una tienda a 18 kilómetros de la comida. De eso hacía tres años. Sus cosas seguían allí."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Scott",
+     "ini": 0.0,
+     "fin": 1.1,
+     "p": 0.4
+    },
+    {
+     "w": "había",
+     "ini": 1.1,
+     "fin": 1.4,
+     "p": 0.9
+    },
+    {
+     "w": "salido",
+     "ini": 1.4,
+     "fin": 1.82,
+     "p": 0.994
+    },
+    {
+     "w": "de",
+     "ini": 1.82,
+     "fin": 1.98,
+     "p": 0.999
+    },
+    {
+     "w": "allí",
+     "ini": 1.98,
+     "fin": 2.2,
+     "p": 0.998
+    },
+    {
+     "w": "hacia",
+     "ini": 2.2,
+     "fin": 2.44,
+     "p": 0.978
+    },
+    {
+     "w": "el",
+     "ini": 2.44,
+     "fin": 2.62,
+     "p": 0.966
+    },
+    {
+     "w": "polo",
+     "ini": 2.62,
+     "fin": 2.9,
+     "p": 0.79
+    },
+    {
+     "w": "sur,",
+     "ini": 2.9,
+     "fin": 3.08,
+     "p": 0.925
+    },
+    {
+     "w": "murió",
+     "ini": 3.68,
+     "fin": 4.22,
+     "p": 0.993
+    },
+    {
+     "w": "en",
+     "ini": 4.22,
+     "fin": 4.34,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 4.34,
+     "fin": 4.46,
+     "p": 0.996
+    },
+    {
+     "w": "camino",
+     "ini": 4.46,
+     "fin": 4.7,
+     "p": 0.979
+    },
+    {
+     "w": "de",
+     "ini": 4.7,
+     "fin": 4.88,
+     "p": 0.998
+    },
+    {
+     "w": "vuelta,",
+     "ini": 4.88,
+     "fin": 5.2,
+     "p": 0.994
+    },
+    {
+     "w": "en",
+     "ini": 5.76,
+     "fin": 5.86,
+     "p": 0.996
+    },
+    {
+     "w": "una",
+     "ini": 5.86,
+     "fin": 6.02,
+     "p": 0.998
+    },
+    {
+     "w": "tienda",
+     "ini": 6.02,
+     "fin": 6.42,
+     "p": 0.997
+    },
+    {
+     "w": "a",
+     "ini": 6.42,
+     "fin": 6.96,
+     "p": 0.471
+    },
+    {
+     "w": "18",
+     "ini": 6.96,
+     "fin": 7.26,
+     "p": 0.961
+    },
+    {
+     "w": "kilómetros",
+     "ini": 7.26,
+     "fin": 7.94,
+     "p": 0.914
+    },
+    {
+     "w": "de",
+     "ini": 7.94,
+     "fin": 8.08,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 8.08,
+     "fin": 8.16,
+     "p": 0.996
+    },
+    {
+     "w": "comida.",
+     "ini": 8.16,
+     "fin": 8.48,
+     "p": 0.993
+    },
+    {
+     "w": "De",
+     "ini": 9.32,
+     "fin": 9.54,
+     "p": 0.988
+    },
+    {
+     "w": "eso,",
+     "ini": 9.54,
+     "fin": 9.82,
+     "p": 0.995
+    },
+    {
+     "w": "hacía",
+     "ini": 9.92,
+     "fin": 10.24,
+     "p": 0.764
+    },
+    {
+     "w": "tres",
+     "ini": 10.24,
+     "fin": 10.48,
+     "p": 0.77
+    },
+    {
+     "w": "años.",
+     "ini": 10.48,
+     "fin": 10.76,
+     "p": 1.0
+    },
+    {
+     "w": "Sus",
+     "ini": 11.52,
+     "fin": 11.62,
+     "p": 0.986
+    },
+    {
+     "w": "cosas",
+     "ini": 11.62,
+     "fin": 11.98,
+     "p": 0.997
+    },
+    {
+     "w": "seguían",
+     "ini": 11.98,
+     "fin": 12.44,
+     "p": 0.906
+    },
+    {
+     "w": "allí.",
+     "ini": 12.44,
+     "fin": 12.64,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E03d",
+     "texto": "Scott había salido de allí hacia el Polo Sur. Murió en el camino de vuelta, en una tienda, a dieciocho kilómetros de la comida.",
+     "ini": 0.0,
+     "fin": 8.48
+    },
+    {
+     "id": "E03e",
+     "texto": "De eso hacía tres años. Sus cosas seguían allí.",
+     "ini": 9.32,
+     "fin": 12.64
+    }
+   ],
+   "final_db": -24.6,
+   "pico_db": -11.9
+  },
+  {
+   "id": "r06_3",
+   "texto": "Es la historia de Scott, punto por punto. La tienda. La tormenta. La comida, a unos kilómetros. Y lo saben. Ernest Joyce lo escribe en su diario: si no salen ya, compartirán la suerte del capitán Scott.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 2.86,
+     "dur_s": 14.48,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "Es la historia de Scott, punto por punto, la tienda, la tormenta, la comida a unos kilómetros,  y lo saben, Ernest Joyce lo escribe en su diario.  Si no salen ya, compartirán la suerte del capitán Scott."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.35,
+     "dur_s": 15.2,
+     "vocales_s": 4.14,
+     "atasco": false,
+     "total": 2.842,
+     "transcripcion": "Es la historia de Scott punto por punto, la tienda, la tormenta, la comida a unos kilómetros.  Y lo saben, Ernest Joyce lo escribe en su diario.  Si no salen ya, compartirán la suerte del capitán Scott."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 2.41,
+     "dur_s": 15.68,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.851,
+     "transcripcion": "Es la historia de Scott, punto por punto, la tienda, la tormenta, la comida a unos kilómetros  y lo saben.  Ernest Joyce lo escribe en su diario.  Si no salen ya, compartirán la suerte del capitán Scott."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.78,
+     "dur_s": 15.68,
+     "vocales_s": 4.02,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "Es la historia de Scott, punto por punto. La tienda, la tormenta, la comida, a unos kilómetros.  Y lo saben, Ernest Joyce lo escribe en su diario. Si no salen ya, compartirán la suerte  del capitán Scott."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.959,
+     "f0_hz": 98,
+     "expr_st": 2.94,
+     "dur_s": 16.16,
+     "vocales_s": 3.9,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "Es la historia de Scott, punto por punto, la tienda, la tormenta, la comida a unos kilómetros, y lo saben.  Ernest Joyce lo escribe en su diario. Si no salen ya, compartirán la suerte del capitán Scott."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 2.27,
+     "dur_s": 15.6,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.828,
+     "transcripcion": "Es la historia de Scott, punto por punto. La tienda, la tormenta, la comida, a unos kilómetros.  Y lo saben, Ernest Joyce lo escribe en su diario. Si no salen ya, compartirán la suerte  del capitán Scott."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.92,
+     "p": 0.68
+    },
+    {
+     "w": "la",
+     "ini": 0.92,
+     "fin": 1.04,
+     "p": 0.993
+    },
+    {
+     "w": "historia",
+     "ini": 1.04,
+     "fin": 1.36,
+     "p": 0.991
+    },
+    {
+     "w": "de",
+     "ini": 1.36,
+     "fin": 1.54,
+     "p": 0.987
+    },
+    {
+     "w": "Scott,",
+     "ini": 1.54,
+     "fin": 1.82,
+     "p": 0.92
+    },
+    {
+     "w": "punto",
+     "ini": 2.36,
+     "fin": 2.56,
+     "p": 0.991
+    },
+    {
+     "w": "por",
+     "ini": 2.56,
+     "fin": 2.78,
+     "p": 0.99
+    },
+    {
+     "w": "punto,",
+     "ini": 2.78,
+     "fin": 3.16,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 3.74,
+     "fin": 3.84,
+     "p": 0.955
+    },
+    {
+     "w": "tienda,",
+     "ini": 3.84,
+     "fin": 4.2,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 4.84,
+     "fin": 4.92,
+     "p": 0.997
+    },
+    {
+     "w": "tormenta,",
+     "ini": 4.92,
+     "fin": 5.52,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 6.08,
+     "fin": 6.18,
+     "p": 0.992
+    },
+    {
+     "w": "comida",
+     "ini": 6.18,
+     "fin": 6.52,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 6.52,
+     "fin": 7.2,
+     "p": 0.68
+    },
+    {
+     "w": "unos",
+     "ini": 7.2,
+     "fin": 7.38,
+     "p": 0.999
+    },
+    {
+     "w": "kilómetros,",
+     "ini": 7.38,
+     "fin": 8.1,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 8.5,
+     "fin": 8.7,
+     "p": 0.968
+    },
+    {
+     "w": "lo",
+     "ini": 8.7,
+     "fin": 8.8,
+     "p": 0.99
+    },
+    {
+     "w": "saben.",
+     "ini": 8.8,
+     "fin": 9.1,
+     "p": 0.999
+    },
+    {
+     "w": "Ernest",
+     "ini": 9.92,
+     "fin": 10.42,
+     "p": 0.959
+    },
+    {
+     "w": "Joyce",
+     "ini": 10.42,
+     "fin": 10.64,
+     "p": 0.873
+    },
+    {
+     "w": "lo",
+     "ini": 10.64,
+     "fin": 10.84,
+     "p": 0.992
+    },
+    {
+     "w": "escribe",
+     "ini": 10.84,
+     "fin": 11.12,
+     "p": 0.944
+    },
+    {
+     "w": "en",
+     "ini": 11.12,
+     "fin": 11.26,
+     "p": 0.997
+    },
+    {
+     "w": "su",
+     "ini": 11.26,
+     "fin": 11.36,
+     "p": 0.999
+    },
+    {
+     "w": "diario.",
+     "ini": 11.36,
+     "fin": 11.72,
+     "p": 0.997
+    },
+    {
+     "w": "Si",
+     "ini": 12.64,
+     "fin": 12.82,
+     "p": 0.979
+    },
+    {
+     "w": "no",
+     "ini": 12.82,
+     "fin": 12.96,
+     "p": 0.998
+    },
+    {
+     "w": "salen",
+     "ini": 12.96,
+     "fin": 13.3,
+     "p": 0.988
+    },
+    {
+     "w": "ya,",
+     "ini": 13.3,
+     "fin": 13.48,
+     "p": 0.986
+    },
+    {
+     "w": "compartirán",
+     "ini": 13.94,
+     "fin": 14.6,
+     "p": 0.972
+    },
+    {
+     "w": "la",
+     "ini": 14.6,
+     "fin": 14.7,
+     "p": 0.989
+    },
+    {
+     "w": "suerte",
+     "ini": 14.7,
+     "fin": 15.04,
+     "p": 0.996
+    },
+    {
+     "w": "del",
+     "ini": 15.04,
+     "fin": 15.18,
+     "p": 0.989
+    },
+    {
+     "w": "capitán",
+     "ini": 15.18,
+     "fin": 15.54,
+     "p": 0.661
+    },
+    {
+     "w": "Scott.",
+     "ini": 15.54,
+     "fin": 15.84,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "E06e",
+     "texto": "Es la historia de Scott, punto por punto. La tienda. La tormenta. La comida, a unos kilómetros.",
+     "ini": 0.0,
+     "fin": 8.1
+    },
+    {
+     "id": "E06f",
+     "texto": "Y lo saben. Ernest Joyce lo escribe en su diario: si no salen ya, compartirán la suerte del capitán Scott.",
+     "ini": 8.5,
+     "fin": 15.84
+    }
+   ],
+   "final_db": -75.3,
+   "pico_db": -12.0
+  },
+  {
+   "id": "r10_1",
+   "texto": "Queda una esperanza. Que cruzaran antes de que se rompiera, y estén al otro lado, calientes, esperándolos. Para comprobarlo tienen que esperar a que el mar se cierre. Dos meses.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 94,
+     "expr_st": 3.2,
+     "dur_s": 11.28,
+     "vocales_s": 5.14,
+     "atasco": false,
+     "total": 2.97,
+     "transcripcion": "Queda una esperanza, que cruzaran antes de que se rompiera y estén al otro lado  calientes, esperándolos. Para comprobarlo tienen que esperar a que el mar se cierre, dos meses."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 105,
+     "expr_st": 3.03,
+     "dur_s": 13.52,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.944,
+     "transcripcion": "Queda una esperanza. Que cruzaran antes de que se rompiera y estén al otro lado. Calientes, esperándolos.  Para comprobarlo tienen que esperar a que el mar se cierre. Dos meses."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.967,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 102,
+     "expr_st": 2.69,
+     "dur_s": 11.6,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "Queda una esperanza, que cruzarán antes de que se rompiera y estén al otro lado, calientes, esperándolos,  para comprobarlo tienen que esperar a que el mar se cierre, dos meses."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.43,
+     "dur_s": 12.8,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "Queda una esperanza, que cruzaran antes de que se rompiera y estén al otro lado, calientes,  esperándolos.  Para comprobarlo tienen que esperar a que el mar se cierre.  Dos meses."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 102,
+     "expr_st": 2.55,
+     "dur_s": 11.6,
+     "vocales_s": 5.0,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Queda una esperanza. Que cruzaran antes de que se rompiera y estén al otro lado. Calientes, esperándolos.  Para comprobarlo tienen que esperar a que el mar se cierre. Dos meses."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 2.87,
+     "dur_s": 11.84,
+     "vocales_s": 4.9,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "Queda una esperanza, que cruzaran antes de que se rompiera y estén al otro lado, calientes, esperándolos.  Para comprobarlo tienen que esperar a que el mar se cierre, dos meses."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Queda",
+     "ini": 0.0,
+     "fin": 1.06,
+     "p": 0.822
+    },
+    {
+     "w": "una",
+     "ini": 1.06,
+     "fin": 1.28,
+     "p": 0.995
+    },
+    {
+     "w": "esperanza,",
+     "ini": 1.28,
+     "fin": 1.84,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 2.32,
+     "fin": 2.48,
+     "p": 0.958
+    },
+    {
+     "w": "cruzaran",
+     "ini": 2.48,
+     "fin": 2.9,
+     "p": 0.815
+    },
+    {
+     "w": "antes",
+     "ini": 2.9,
+     "fin": 3.22,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 3.22,
+     "fin": 3.34,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 3.34,
+     "fin": 3.44,
+     "p": 0.998
+    },
+    {
+     "w": "se",
+     "ini": 3.44,
+     "fin": 3.56,
+     "p": 0.998
+    },
+    {
+     "w": "rompiera",
+     "ini": 3.56,
+     "fin": 3.98,
+     "p": 0.99
+    },
+    {
+     "w": "y",
+     "ini": 3.98,
+     "fin": 4.48,
+     "p": 0.799
+    },
+    {
+     "w": "estén",
+     "ini": 4.48,
+     "fin": 4.76,
+     "p": 0.994
+    },
+    {
+     "w": "al",
+     "ini": 4.76,
+     "fin": 4.86,
+     "p": 0.988
+    },
+    {
+     "w": "otro",
+     "ini": 4.86,
+     "fin": 5.02,
+     "p": 0.999
+    },
+    {
+     "w": "lado",
+     "ini": 5.02,
+     "fin": 5.24,
+     "p": 0.993
+    },
+    {
+     "w": "calientes,",
+     "ini": 5.24,
+     "fin": 5.82,
+     "p": 0.96
+    },
+    {
+     "w": "esperándolos.",
+     "ini": 6.12,
+     "fin": 6.86,
+     "p": 0.975
+    },
+    {
+     "w": "Para",
+     "ini": 7.24,
+     "fin": 7.46,
+     "p": 0.983
+    },
+    {
+     "w": "comprobarlo",
+     "ini": 7.46,
+     "fin": 8.08,
+     "p": 0.991
+    },
+    {
+     "w": "tienen",
+     "ini": 8.08,
+     "fin": 8.36,
+     "p": 0.432
+    },
+    {
+     "w": "que",
+     "ini": 8.36,
+     "fin": 8.54,
+     "p": 0.999
+    },
+    {
+     "w": "esperar",
+     "ini": 8.54,
+     "fin": 8.8,
+     "p": 0.979
+    },
+    {
+     "w": "a",
+     "ini": 8.8,
+     "fin": 8.96,
+     "p": 0.721
+    },
+    {
+     "w": "que",
+     "ini": 8.96,
+     "fin": 9.06,
+     "p": 0.99
+    },
+    {
+     "w": "el",
+     "ini": 9.06,
+     "fin": 9.18,
+     "p": 0.997
+    },
+    {
+     "w": "mar",
+     "ini": 9.18,
+     "fin": 9.3,
+     "p": 0.989
+    },
+    {
+     "w": "se",
+     "ini": 9.3,
+     "fin": 9.44,
+     "p": 0.996
+    },
+    {
+     "w": "cierre,",
+     "ini": 9.44,
+     "fin": 9.82,
+     "p": 0.993
+    },
+    {
+     "w": "dos",
+     "ini": 10.3,
+     "fin": 10.56,
+     "p": 0.843
+    },
+    {
+     "w": "meses.",
+     "ini": 10.56,
+     "fin": 10.84,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E10a",
+     "texto": "Queda una esperanza. Que cruzaran antes de que se rompiera, y estén al otro lado, calientes, esperándolos.",
+     "ini": 0.0,
+     "fin": 6.86
+    },
+    {
+     "id": "E10b",
+     "texto": "Para comprobarlo tienen que esperar a que el mar se cierre. Dos meses.",
+     "ini": 7.24,
+     "fin": 10.84
+    }
+   ],
+   "final_db": -96.3,
+   "pico_db": -13.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.4,
+  "ganancia_global_db": 0.9,
+  "duracion_s": 40.1,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.99,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.976,
+ "media_expr_st": 3.14,
+ "media_f0_hz": 96.333
+}

@@ -1,0 +1,1164 @@
+{
+ "guion": "ross1_02.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r01_3",
+   "texto": "Tardarán seiscientos catorce días en salir de allí. Y no saldrán todos. Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.975,
+     "f0_hz": 96,
+     "expr_st": 2.49,
+     "dur_s": 10.48,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.784,
+     "transcripcion": "Tardarán 614 días en salir de allí y no saldrán todos y hay algo peor que  estar solos. Alguien muy lejos depende de ellos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 98,
+     "expr_st": 2.34,
+     "dur_s": 10.08,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.761,
+     "transcripcion": "tardarán 614 días en salir de allí y no saldrán todos y hay algo peor que  estar solos alguien muy lejos depende de ellos"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 100,
+     "expr_st": 2.47,
+     "dur_s": 10.72,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.78,
+     "transcripcion": "tardarán 614 días en salir de allí y no saldrán todos y hay algo peor que  estar solos. Alguien muy lejos depende de ellos."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 103,
+     "expr_st": 2.99,
+     "dur_s": 9.92,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.857,
+     "transcripcion": "tardarán 614 días en salir de allí y no saldrán todos y hay algo peor que  estar solos. Alguien muy lejos depende de ellos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.92,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 102,
+     "expr_st": 3.16,
+     "dur_s": 10.72,
+     "vocales_s": 4.01,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "tardarán 614 días en salir de allí y no saldrán todos y hay algo peor que  estar solos alguien muy lejos depende de ellos"
+    },
+    {
+     "toma": 5,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 103,
+     "expr_st": 2.63,
+     "dur_s": 10.4,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.805,
+     "transcripcion": "tardarán 614 días en salir de allí y no saldrán todos y hay algo peor que  estar solos alguien muy lejos depende de ellos"
+    }
+   ],
+   "palabras": [
+    {
+     "w": "tardarán",
+     "ini": 0.0,
+     "fin": 1.06,
+     "p": 0.694
+    },
+    {
+     "w": "614",
+     "ini": 1.06,
+     "fin": 1.78,
+     "p": 0.924
+    },
+    {
+     "w": "días",
+     "ini": 1.78,
+     "fin": 2.36,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 2.36,
+     "fin": 2.56,
+     "p": 0.986
+    },
+    {
+     "w": "salir",
+     "ini": 2.56,
+     "fin": 2.78,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 2.78,
+     "fin": 2.98,
+     "p": 0.999
+    },
+    {
+     "w": "allí",
+     "ini": 2.98,
+     "fin": 3.2,
+     "p": 0.986
+    },
+    {
+     "w": "y",
+     "ini": 3.2,
+     "fin": 4.08,
+     "p": 0.91
+    },
+    {
+     "w": "no",
+     "ini": 4.08,
+     "fin": 4.22,
+     "p": 0.991
+    },
+    {
+     "w": "saldrán",
+     "ini": 4.22,
+     "fin": 4.62,
+     "p": 0.987
+    },
+    {
+     "w": "todos",
+     "ini": 4.62,
+     "fin": 4.92,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 4.92,
+     "fin": 5.8,
+     "p": 0.903
+    },
+    {
+     "w": "hay",
+     "ini": 5.8,
+     "fin": 5.96,
+     "p": 0.946
+    },
+    {
+     "w": "algo",
+     "ini": 5.96,
+     "fin": 6.18,
+     "p": 1.0
+    },
+    {
+     "w": "peor",
+     "ini": 6.18,
+     "fin": 6.5,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 6.5,
+     "fin": 6.62,
+     "p": 0.997
+    },
+    {
+     "w": "estar",
+     "ini": 6.62,
+     "fin": 6.82,
+     "p": 0.987
+    },
+    {
+     "w": "solos",
+     "ini": 6.82,
+     "fin": 7.44,
+     "p": 0.999
+    },
+    {
+     "w": "alguien",
+     "ini": 7.44,
+     "fin": 8.22,
+     "p": 0.589
+    },
+    {
+     "w": "muy",
+     "ini": 8.22,
+     "fin": 8.84,
+     "p": 0.983
+    },
+    {
+     "w": "lejos",
+     "ini": 8.84,
+     "fin": 9.28,
+     "p": 0.997
+    },
+    {
+     "w": "depende",
+     "ini": 9.28,
+     "fin": 9.94,
+     "p": 0.966
+    },
+    {
+     "w": "de",
+     "ini": 9.94,
+     "fin": 10.26,
+     "p": 1.0
+    },
+    {
+     "w": "ellos",
+     "ini": 10.26,
+     "fin": 10.48,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E01f",
+     "texto": "Tardarán seiscientos catorce días en salir de allí. Y no saldrán todos.",
+     "ini": 0.0,
+     "fin": 4.92
+    },
+    {
+     "id": "E01g",
+     "texto": "Y hay algo peor que estar solos. Alguien, muy lejos, depende de ellos.",
+     "ini": 4.92,
+     "fin": 10.48
+    }
+   ],
+   "final_db": -42.6,
+   "pico_db": -12.3
+  },
+  {
+   "id": "r05_2",
+   "texto": "Se marchan. Le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan a una montaña. Se llama monte Hope. Monte Esperanza. A sus pies hay dos trineos de pie, enterrados casi hasta arriba. También son de Scott.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.976,
+     "f0_hz": 101,
+     "expr_st": 2.89,
+     "dur_s": 17.44,
+     "vocales_s": 4.07,
+     "atasco": false,
+     "total": 2.899,
+     "transcripcion": "Se marchan. Le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan  a una montaña. Se llama Monte Jub, Monte Esperanza. A sus pies hay dos trineos de pie, enterrados  casi hasta arriba. También son de Scott."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 97,
+     "expr_st": 2.73,
+     "dur_s": 17.6,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.875,
+     "transcripcion": "Se marchan. Le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan a una montaña.  Se llama Monte Job, Monte Esperanza. A sus pies hay dos trineos de pie, enterrados casi hasta arriba. También son de Scott."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 99,
+     "expr_st": 2.79,
+     "dur_s": 17.6,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "Se marchan. Le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan a una  montaña. Se llama Monte Jupe, Monte Esperanza. A sus pies hay dos trineos de pie, enterrados  casi hasta arriba. También son de Scott."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 96,
+     "expr_st": 2.95,
+     "dur_s": 15.92,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.909,
+     "transcripcion": "Se marchan, le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan  a una montaña, se llama Monte Job. Monte Esperanza, a sus pies hay dos trineos de pie, enterrados  casi hasta arriba, también son de Scott."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.975,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.964,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 18.16,
+     "vocales_s": 3.91,
+     "atasco": false,
+     "total": 2.91,
+     "transcripcion": "Se marchan, le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan a una montaña.  Se llama Monte Job, Monte Esperanza. A sus pies hay dos trineos de pie, enterrados casi hasta arriba.  También son de Scott."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.975,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 101,
+     "expr_st": 3.0,
+     "dur_s": 16.64,
+     "vocales_s": 4.27,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "Se marchan. Le dicen que tardarán una semana. Cuatro días después, los otros cinco llegan  a una montaña. Se llama Monte Job, Monte Esperanza. A sus pies hay dos trineos de pie, enterrados  casi hasta arriba. También son de Scott."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.816
+    },
+    {
+     "w": "marchan.",
+     "ini": 0.68,
+     "fin": 1.1,
+     "p": 0.995
+    },
+    {
+     "w": "Le",
+     "ini": 1.72,
+     "fin": 2.06,
+     "p": 0.957
+    },
+    {
+     "w": "dicen",
+     "ini": 2.06,
+     "fin": 2.28,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 2.28,
+     "fin": 2.42,
+     "p": 0.996
+    },
+    {
+     "w": "tardarán",
+     "ini": 2.42,
+     "fin": 2.88,
+     "p": 0.926
+    },
+    {
+     "w": "una",
+     "ini": 2.88,
+     "fin": 3.04,
+     "p": 0.986
+    },
+    {
+     "w": "semana.",
+     "ini": 3.04,
+     "fin": 3.36,
+     "p": 0.999
+    },
+    {
+     "w": "Cuatro",
+     "ini": 4.12,
+     "fin": 4.5,
+     "p": 0.981
+    },
+    {
+     "w": "días",
+     "ini": 4.5,
+     "fin": 4.72,
+     "p": 0.997
+    },
+    {
+     "w": "después,",
+     "ini": 4.72,
+     "fin": 5.12,
+     "p": 0.995
+    },
+    {
+     "w": "los",
+     "ini": 5.78,
+     "fin": 5.88,
+     "p": 0.995
+    },
+    {
+     "w": "otros",
+     "ini": 5.88,
+     "fin": 6.12,
+     "p": 0.979
+    },
+    {
+     "w": "cinco",
+     "ini": 6.12,
+     "fin": 6.46,
+     "p": 0.984
+    },
+    {
+     "w": "llegan",
+     "ini": 6.46,
+     "fin": 6.86,
+     "p": 0.993
+    },
+    {
+     "w": "a",
+     "ini": 6.86,
+     "fin": 6.96,
+     "p": 0.997
+    },
+    {
+     "w": "una",
+     "ini": 6.96,
+     "fin": 7.1,
+     "p": 0.998
+    },
+    {
+     "w": "montaña.",
+     "ini": 7.1,
+     "fin": 7.74,
+     "p": 0.999
+    },
+    {
+     "w": "Se",
+     "ini": 8.16,
+     "fin": 8.4,
+     "p": 0.996
+    },
+    {
+     "w": "llama",
+     "ini": 8.4,
+     "fin": 8.64,
+     "p": 0.972
+    },
+    {
+     "w": "Monte",
+     "ini": 8.64,
+     "fin": 8.96,
+     "p": 0.407
+    },
+    {
+     "w": "Job,",
+     "ini": 8.96,
+     "fin": 9.26,
+     "p": 0.648
+    },
+    {
+     "w": "Monte",
+     "ini": 9.76,
+     "fin": 10.06,
+     "p": 0.886
+    },
+    {
+     "w": "Esperanza.",
+     "ini": 10.06,
+     "fin": 10.62,
+     "p": 0.996
+    },
+    {
+     "w": "A",
+     "ini": 11.2,
+     "fin": 11.3,
+     "p": 0.997
+    },
+    {
+     "w": "sus",
+     "ini": 11.3,
+     "fin": 11.44,
+     "p": 0.996
+    },
+    {
+     "w": "pies",
+     "ini": 11.44,
+     "fin": 11.66,
+     "p": 0.966
+    },
+    {
+     "w": "hay",
+     "ini": 11.66,
+     "fin": 11.86,
+     "p": 0.984
+    },
+    {
+     "w": "dos",
+     "ini": 11.86,
+     "fin": 12.1,
+     "p": 0.99
+    },
+    {
+     "w": "trineos",
+     "ini": 12.1,
+     "fin": 12.5,
+     "p": 0.983
+    },
+    {
+     "w": "de",
+     "ini": 12.5,
+     "fin": 12.62,
+     "p": 0.998
+    },
+    {
+     "w": "pie,",
+     "ini": 12.62,
+     "fin": 12.86,
+     "p": 0.974
+    },
+    {
+     "w": "enterrados",
+     "ini": 13.28,
+     "fin": 13.84,
+     "p": 0.989
+    },
+    {
+     "w": "casi",
+     "ini": 13.84,
+     "fin": 14.16,
+     "p": 0.995
+    },
+    {
+     "w": "hasta",
+     "ini": 14.16,
+     "fin": 14.46,
+     "p": 1.0
+    },
+    {
+     "w": "arriba.",
+     "ini": 14.46,
+     "fin": 14.74,
+     "p": 0.997
+    },
+    {
+     "w": "También",
+     "ini": 15.28,
+     "fin": 15.58,
+     "p": 0.982
+    },
+    {
+     "w": "son",
+     "ini": 15.58,
+     "fin": 15.84,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 15.84,
+     "fin": 16.0,
+     "p": 0.928
+    },
+    {
+     "w": "Scott.",
+     "ini": 16.0,
+     "fin": 16.22,
+     "p": 0.9
+    }
+   ],
+   "frases": [
+    {
+     "id": "E05c",
+     "texto": "Se marchan. Le dicen que tardarán una semana.",
+     "ini": 0.0,
+     "fin": 3.36
+    },
+    {
+     "id": "E05d",
+     "texto": "Cuatro días después, los otros cinco llegan a una montaña. Se llama monte Hope. Monte Esperanza.",
+     "ini": 4.12,
+     "fin": 10.62
+    },
+    {
+     "id": "E05e",
+     "texto": "A sus pies hay dos trineos de pie, enterrados casi hasta arriba. También son de Scott.",
+     "ini": 11.2,
+     "fin": 16.22
+    }
+   ],
+   "final_db": -57.0,
+   "pico_db": -11.8
+  },
+  {
+   "id": "r08_4",
+   "texto": "El 18 de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros. Miran al mar. El barco no ha vuelto.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.724,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.48,
+     "dur_s": 10.64,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.588,
+     "transcripcion": "El 18 de marzo están los cinco acubierto, llevan 160 días fuera y más de 2.500 km.  Miran al mar, el barco no ha vuelto."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.759,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.91,
+     "dur_s": 10.64,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.685,
+     "transcripcion": "El 18 de marzo están los cinco acubierto, llevan 160 días fuera y más de 2.500 kilómetros.  Miran al mar, el barco no ha vuelto."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.759,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.77,
+     "dur_s": 10.64,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.665,
+     "transcripcion": "El 18 de marzo están los cinco acubierto.  Llevan 160 días fuera y más de 2.500 kilómetros.  Miran al mar.  El barco no ha vuelto."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.759,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 103,
+     "expr_st": 2.9,
+     "dur_s": 10.72,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.683,
+     "transcripcion": "El 18 de marzo están los cinco acubierto, llevan 160 días fuera y más de 2.500 kilómetros.  Miran al mar, el barco no ha vuelto."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.759,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 100,
+     "expr_st": 2.92,
+     "dur_s": 11.68,
+     "vocales_s": 3.94,
+     "atasco": false,
+     "total": 2.686,
+     "transcripcion": "El 18 de marzo están los cinco acubierto.  Llevan 160 días fuera y más de 2500 kilómetros.  Miran al mar. El barco no ha vuelto."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.759,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.973,
+     "f0_hz": 100,
+     "expr_st": 2.63,
+     "dur_s": 10.72,
+     "vocales_s": 4.29,
+     "atasco": false,
+     "total": 2.645,
+     "transcripcion": "El 18 de marzo están los cinco acubierto, llevan 160 días fuera y más de 2.500 kilómetros.  Miran al mar, el barco no ha vuelto."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.865
+    },
+    {
+     "w": "18",
+     "ini": 0.94,
+     "fin": 1.3,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 1.3,
+     "fin": 1.5,
+     "p": 0.997
+    },
+    {
+     "w": "marzo",
+     "ini": 1.5,
+     "fin": 1.82,
+     "p": 0.973
+    },
+    {
+     "w": "están",
+     "ini": 1.82,
+     "fin": 2.04,
+     "p": 0.952
+    },
+    {
+     "w": "los",
+     "ini": 2.04,
+     "fin": 2.22,
+     "p": 0.994
+    },
+    {
+     "w": "cinco",
+     "ini": 2.22,
+     "fin": 2.52,
+     "p": 0.807
+    },
+    {
+     "w": "acubierto.",
+     "ini": 2.52,
+     "fin": 3.08,
+     "p": 0.85
+    },
+    {
+     "w": "Llevan",
+     "ini": 3.94,
+     "fin": 4.44,
+     "p": 0.92
+    },
+    {
+     "w": "160",
+     "ini": 4.44,
+     "fin": 4.96,
+     "p": 0.982
+    },
+    {
+     "w": "días",
+     "ini": 4.96,
+     "fin": 5.48,
+     "p": 0.999
+    },
+    {
+     "w": "fuera",
+     "ini": 5.48,
+     "fin": 5.8,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 5.8,
+     "fin": 6.44,
+     "p": 0.874
+    },
+    {
+     "w": "más",
+     "ini": 6.44,
+     "fin": 6.62,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 6.62,
+     "fin": 6.76,
+     "p": 0.998
+    },
+    {
+     "w": "2500",
+     "ini": 6.76,
+     "fin": 7.24,
+     "p": 0.446
+    },
+    {
+     "w": "kilómetros.",
+     "ini": 7.24,
+     "fin": 8.14,
+     "p": 0.923
+    },
+    {
+     "w": "Miran",
+     "ini": 8.88,
+     "fin": 9.44,
+     "p": 0.922
+    },
+    {
+     "w": "al",
+     "ini": 9.44,
+     "fin": 9.58,
+     "p": 0.981
+    },
+    {
+     "w": "mar.",
+     "ini": 9.58,
+     "fin": 9.74,
+     "p": 0.995
+    },
+    {
+     "w": "El",
+     "ini": 10.6,
+     "fin": 10.74,
+     "p": 0.971
+    },
+    {
+     "w": "barco",
+     "ini": 10.74,
+     "fin": 11.04,
+     "p": 0.992
+    },
+    {
+     "w": "no",
+     "ini": 11.04,
+     "fin": 11.2,
+     "p": 0.997
+    },
+    {
+     "w": "ha",
+     "ini": 11.2,
+     "fin": 11.28,
+     "p": 0.998
+    },
+    {
+     "w": "vuelto.",
+     "ini": 11.28,
+     "fin": 11.6,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E08g",
+     "texto": "El 18 de marzo están los cinco a cubierto. Llevan ciento sesenta días fuera y más de dos mil quinientos kilómetros.",
+     "ini": 0.0,
+     "fin": 8.14
+    },
+    {
+     "id": "E08h",
+     "texto": "Miran al mar. El barco no ha vuelto.",
+     "ini": 8.88,
+     "fin": 11.6
+    }
+   ],
+   "final_db": -30.3,
+   "pico_db": -12.1
+  },
+  {
+   "id": "r12_4",
+   "texto": "La suya. En el otro extremo del mundo, el hielo guardó otra cosa durante treinta y tres años: las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.52,
+     "dur_s": 11.28,
+     "vocales_s": 4.61,
+     "atasco": false,
+     "total": 2.769,
+     "transcripcion": "La suya. En el otro extremo del mundo, el hielo guardó otra cosa durante 33 años.  Las fotos de tres hombres que tampoco volvieron, están en nuestro archivo."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.3,
+     "dur_s": 10.56,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.735,
+     "transcripcion": "La suya. En el otro extremo del mundo. El hielo guardó otra cosa durante 33 años. Las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.979,
+     "f0_hz": 96,
+     "expr_st": 3.08,
+     "dur_s": 11.36,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.854,
+     "transcripcion": "La suya. En el otro extremo del mundo, el hielo guardó otra cosa durante 33 años.  Las fotos de tres hombres que tampoco volvieron, están en nuestro archivo."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.79,
+     "dur_s": 11.12,
+     "vocales_s": 4.68,
+     "atasco": false,
+     "total": 2.81,
+     "transcripcion": "La suya. En el otro extremo del mundo, el hielo guardó otra cosa durante 33 años.  Las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.9,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 2.74,
+     "dur_s": 11.92,
+     "vocales_s": 4.36,
+     "atasco": false,
+     "total": 2.801,
+     "transcripcion": "La suya. En el otro extremo del mundo, el hielo guardó otra cosa durante 33 años.  Las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.9,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 101,
+     "expr_st": 3.5,
+     "dur_s": 10.96,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.916,
+     "transcripcion": "La suya. En el otro extremo del mundo. El hielo guardó otra cosa durante 33 años.  Las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.62,
+     "p": 0.732
+    },
+    {
+     "w": "suya.",
+     "ini": 0.62,
+     "fin": 1.0,
+     "p": 0.941
+    },
+    {
+     "w": "En",
+     "ini": 1.6,
+     "fin": 1.82,
+     "p": 0.988
+    },
+    {
+     "w": "el",
+     "ini": 1.82,
+     "fin": 1.94,
+     "p": 0.997
+    },
+    {
+     "w": "otro",
+     "ini": 1.94,
+     "fin": 2.1,
+     "p": 0.994
+    },
+    {
+     "w": "extremo",
+     "ini": 2.1,
+     "fin": 2.58,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 2.58,
+     "fin": 2.7,
+     "p": 0.996
+    },
+    {
+     "w": "mundo.",
+     "ini": 2.7,
+     "fin": 2.96,
+     "p": 0.982
+    },
+    {
+     "w": "El",
+     "ini": 3.7,
+     "fin": 3.8,
+     "p": 0.972
+    },
+    {
+     "w": "hielo",
+     "ini": 3.8,
+     "fin": 4.1,
+     "p": 0.994
+    },
+    {
+     "w": "guardó",
+     "ini": 4.1,
+     "fin": 4.46,
+     "p": 0.97
+    },
+    {
+     "w": "otra",
+     "ini": 4.46,
+     "fin": 4.66,
+     "p": 0.993
+    },
+    {
+     "w": "cosa",
+     "ini": 4.66,
+     "fin": 4.94,
+     "p": 0.999
+    },
+    {
+     "w": "durante",
+     "ini": 4.94,
+     "fin": 5.24,
+     "p": 0.99
+    },
+    {
+     "w": "33",
+     "ini": 5.24,
+     "fin": 5.86,
+     "p": 0.969
+    },
+    {
+     "w": "años.",
+     "ini": 5.86,
+     "fin": 6.22,
+     "p": 0.995
+    },
+    {
+     "w": "Las",
+     "ini": 7.02,
+     "fin": 7.14,
+     "p": 0.985
+    },
+    {
+     "w": "fotos",
+     "ini": 7.14,
+     "fin": 7.38,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 7.38,
+     "fin": 7.6,
+     "p": 0.999
+    },
+    {
+     "w": "tres",
+     "ini": 7.6,
+     "fin": 7.76,
+     "p": 0.9
+    },
+    {
+     "w": "hombres",
+     "ini": 7.76,
+     "fin": 8.0,
+     "p": 0.997
+    },
+    {
+     "w": "que",
+     "ini": 8.0,
+     "fin": 8.24,
+     "p": 0.99
+    },
+    {
+     "w": "tampoco",
+     "ini": 8.24,
+     "fin": 8.54,
+     "p": 0.994
+    },
+    {
+     "w": "volvieron.",
+     "ini": 8.54,
+     "fin": 9.1,
+     "p": 0.996
+    },
+    {
+     "w": "Están",
+     "ini": 9.74,
+     "fin": 10.12,
+     "p": 0.958
+    },
+    {
+     "w": "en",
+     "ini": 10.12,
+     "fin": 10.22,
+     "p": 0.997
+    },
+    {
+     "w": "nuestro",
+     "ini": 10.22,
+     "fin": 10.4,
+     "p": 0.997
+    },
+    {
+     "w": "archivo.",
+     "ini": 10.4,
+     "fin": 10.84,
+     "p": 0.981
+    }
+   ],
+   "frases": [
+    {
+     "id": "E12g",
+     "texto": "La suya.",
+     "ini": 0.0,
+     "fin": 1.0
+    },
+    {
+     "id": "E12h",
+     "texto": "En el otro extremo del mundo, el hielo guardó otra cosa durante treinta y tres años: las fotos de tres hombres que tampoco volvieron. Están en nuestro archivo.",
+     "ini": 1.6,
+     "fin": 10.84
+    }
+   ],
+   "final_db": -41.0,
+   "pico_db": -12.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.7,
+  "ganancia_global_db": -0.3,
+  "duracion_s": 50.55,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.888,
+ "media_parecido_ref": 0.994,
+ "media_prob_idioma": 0.986,
+ "media_expr_st": 3.145,
+ "media_f0_hz": 101.0
+}

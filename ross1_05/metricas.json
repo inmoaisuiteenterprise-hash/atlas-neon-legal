@@ -1,0 +1,959 @@
+{
+ "guion": "ross1_05.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r02_3",
+   "texto": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre. Eso es lo que ellos creen.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.01,
+     "dur_s": 9.52,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.941,
+     "transcripcion": "Ponerla ahí es el trabajo de estos diez hombres.  Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre.  Eso es lo que ellos creen."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 91,
+     "expr_st": 3.16,
+     "dur_s": 9.52,
+     "vocales_s": 4.83,
+     "atasco": false,
+     "total": 2.963,
+     "transcripcion": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre.  Eso es lo que ellos creen."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 98,
+     "expr_st": 3.41,
+     "dur_s": 9.12,
+     "vocales_s": 5.04,
+     "atasco": false,
+     "total": 3.0,
+     "transcripcion": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre. Eso es lo que ellos creen."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 97,
+     "expr_st": 2.7,
+     "dur_s": 9.28,
+     "vocales_s": 4.96,
+     "atasco": false,
+     "total": 2.894,
+     "transcripcion": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre. Eso es lo que ellos creen."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 94,
+     "expr_st": 3.28,
+     "dur_s": 10.16,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.981,
+     "transcripcion": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre.  Eso es lo que ellos creen."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.98,
+     "dur_s": 10.08,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.935,
+     "transcripcion": "Ponerla ahí es el trabajo de estos diez hombres. Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre.  Eso es lo que ellos creen."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Ponerla",
+     "ini": 0.0,
+     "fin": 0.82,
+     "p": 0.879
+    },
+    {
+     "w": "ahí",
+     "ini": 0.82,
+     "fin": 1.0,
+     "p": 0.96
+    },
+    {
+     "w": "es",
+     "ini": 1.0,
+     "fin": 1.14,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 1.14,
+     "fin": 1.26,
+     "p": 0.999
+    },
+    {
+     "w": "trabajo",
+     "ini": 1.26,
+     "fin": 1.6,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 1.6,
+     "fin": 1.8,
+     "p": 0.999
+    },
+    {
+     "w": "estos",
+     "ini": 1.8,
+     "fin": 2.04,
+     "p": 0.994
+    },
+    {
+     "w": "diez",
+     "ini": 2.04,
+     "fin": 2.26,
+     "p": 0.522
+    },
+    {
+     "w": "hombres.",
+     "ini": 2.26,
+     "fin": 2.62,
+     "p": 0.997
+    },
+    {
+     "w": "Si",
+     "ini": 3.2,
+     "fin": 3.46,
+     "p": 0.988
+    },
+    {
+     "w": "fallan,",
+     "ini": 3.46,
+     "fin": 3.94,
+     "p": 0.979
+    },
+    {
+     "w": "Shackleton",
+     "ini": 4.26,
+     "fin": 4.74,
+     "p": 0.76
+    },
+    {
+     "w": "llegará",
+     "ini": 4.74,
+     "fin": 5.22,
+     "p": 0.961
+    },
+    {
+     "w": "a",
+     "ini": 5.22,
+     "fin": 5.34,
+     "p": 0.99
+    },
+    {
+     "w": "un",
+     "ini": 5.34,
+     "fin": 5.46,
+     "p": 0.999
+    },
+    {
+     "w": "lugar",
+     "ini": 5.46,
+     "fin": 5.68,
+     "p": 0.999
+    },
+    {
+     "w": "vacío",
+     "ini": 5.68,
+     "fin": 6.22,
+     "p": 0.988
+    },
+    {
+     "w": "y",
+     "ini": 6.22,
+     "fin": 6.46,
+     "p": 0.967
+    },
+    {
+     "w": "morirá",
+     "ini": 6.46,
+     "fin": 6.82,
+     "p": 0.981
+    },
+    {
+     "w": "de",
+     "ini": 6.82,
+     "fin": 6.92,
+     "p": 0.999
+    },
+    {
+     "w": "hambre.",
+     "ini": 6.92,
+     "fin": 7.2,
+     "p": 0.981
+    },
+    {
+     "w": "Eso",
+     "ini": 7.78,
+     "fin": 8.1,
+     "p": 0.964
+    },
+    {
+     "w": "es",
+     "ini": 8.1,
+     "fin": 8.26,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 8.26,
+     "fin": 8.38,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 8.38,
+     "fin": 8.5,
+     "p": 0.999
+    },
+    {
+     "w": "ellos",
+     "ini": 8.5,
+     "fin": 8.72,
+     "p": 0.999
+    },
+    {
+     "w": "creen.",
+     "ini": 8.72,
+     "fin": 9.1,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E02e",
+     "texto": "Ponerla ahí es el trabajo de estos diez hombres.",
+     "ini": 0.0,
+     "fin": 2.62
+    },
+    {
+     "id": "E02f",
+     "texto": "Si fallan, Shackleton llegará a un lugar vacío y morirá de hambre. Eso es lo que ellos creen.",
+     "ini": 3.2,
+     "fin": 9.1
+    }
+   ],
+   "final_db": -28.3,
+   "pico_db": -12.3
+  },
+  {
+   "id": "r05_5",
+   "texto": "No llegó a dar ni un paso de aquel camino. Y ellos no tienen forma de saberlo. Han puesto la mesa para alguien que no va a llegar. Ahora tienen que volver. Y son casi seiscientos kilómetros.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.973,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.12,
+     "dur_s": 12.48,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.931,
+     "transcripcion": "No llegó a dar ni un paso de aquel camino, y ellos no tienen forma de saberlo.  Han puesto la mesa para alguien que no va a llegar.  Ahora tienen que volver, y son casi 600 kilómetros."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 92,
+     "expr_st": 2.43,
+     "dur_s": 12.72,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.829,
+     "transcripcion": "no llegó a dar ni un paso de aquel camino y ellos no tienen forma de saberlo  han puesto la mesa para alguien que no va a llegar ahora tienen que volver y  son casi 600 kilómetros"
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 98,
+     "expr_st": 2.93,
+     "dur_s": 12.96,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.903,
+     "transcripcion": "no llegó a dar ni un paso de aquel camino y ellos no tienen forma de saberlo han puesto  la mesa para alguien que no va a llegar ahora tienen que volver y son casi 600 kilómetros"
+    },
+    {
+     "toma": 3,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 2.62,
+     "dur_s": 13.6,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "no llegó a dar ni un paso de aquel camino y ellos no tienen forma de saberlo han puesto  la mesa para alguien que no va a llegar ahora tienen que volver y son casi 600 kilómetros"
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.94,
+     "dur_s": 12.64,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "No llegó a dar ni un paso de aquel camino. Y ellos no tienen forma de saberlo, han puesto  la mesa para alguien que no va a llegar. Ahora tienen que volver. Y son casi 600 kilómetros."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 2.95,
+     "dur_s": 12.48,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "No llegó a dar ni un paso de aquel camino. Y ellos no tienen forma de saberlo.  Han puesto la mesa para alguien que no va a llegar.  Ahora tienen que volver. Y son casi 600 kilómetros."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.594
+    },
+    {
+     "w": "llegó",
+     "ini": 0.74,
+     "fin": 0.94,
+     "p": 0.959
+    },
+    {
+     "w": "a",
+     "ini": 0.94,
+     "fin": 1.14,
+     "p": 0.998
+    },
+    {
+     "w": "dar",
+     "ini": 1.14,
+     "fin": 1.36,
+     "p": 0.997
+    },
+    {
+     "w": "ni",
+     "ini": 1.36,
+     "fin": 1.54,
+     "p": 0.981
+    },
+    {
+     "w": "un",
+     "ini": 1.54,
+     "fin": 1.66,
+     "p": 0.997
+    },
+    {
+     "w": "paso",
+     "ini": 1.66,
+     "fin": 1.94,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.94,
+     "fin": 2.1,
+     "p": 0.998
+    },
+    {
+     "w": "aquel",
+     "ini": 2.1,
+     "fin": 2.32,
+     "p": 0.992
+    },
+    {
+     "w": "camino,",
+     "ini": 2.32,
+     "fin": 2.66,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 3.18,
+     "fin": 3.5,
+     "p": 0.974
+    },
+    {
+     "w": "ellos",
+     "ini": 3.5,
+     "fin": 3.7,
+     "p": 0.997
+    },
+    {
+     "w": "no",
+     "ini": 3.7,
+     "fin": 3.92,
+     "p": 0.999
+    },
+    {
+     "w": "tienen",
+     "ini": 3.92,
+     "fin": 4.18,
+     "p": 0.99
+    },
+    {
+     "w": "forma",
+     "ini": 4.18,
+     "fin": 4.48,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 4.48,
+     "fin": 4.68,
+     "p": 0.999
+    },
+    {
+     "w": "saberlo.",
+     "ini": 4.68,
+     "fin": 5.16,
+     "p": 0.996
+    },
+    {
+     "w": "Han",
+     "ini": 5.9,
+     "fin": 6.02,
+     "p": 0.937
+    },
+    {
+     "w": "puesto",
+     "ini": 6.02,
+     "fin": 6.2,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 6.2,
+     "fin": 6.44,
+     "p": 0.998
+    },
+    {
+     "w": "mesa",
+     "ini": 6.44,
+     "fin": 6.66,
+     "p": 0.999
+    },
+    {
+     "w": "para",
+     "ini": 6.66,
+     "fin": 6.88,
+     "p": 0.999
+    },
+    {
+     "w": "alguien",
+     "ini": 6.88,
+     "fin": 7.12,
+     "p": 0.995
+    },
+    {
+     "w": "que",
+     "ini": 7.12,
+     "fin": 7.34,
+     "p": 0.995
+    },
+    {
+     "w": "no",
+     "ini": 7.34,
+     "fin": 7.52,
+     "p": 0.983
+    },
+    {
+     "w": "va",
+     "ini": 7.52,
+     "fin": 7.66,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 7.66,
+     "fin": 7.74,
+     "p": 0.987
+    },
+    {
+     "w": "llegar.",
+     "ini": 7.74,
+     "fin": 7.96,
+     "p": 0.998
+    },
+    {
+     "w": "Ahora",
+     "ini": 8.96,
+     "fin": 9.18,
+     "p": 0.976
+    },
+    {
+     "w": "tienen",
+     "ini": 9.18,
+     "fin": 9.46,
+     "p": 0.993
+    },
+    {
+     "w": "que",
+     "ini": 9.46,
+     "fin": 9.62,
+     "p": 0.999
+    },
+    {
+     "w": "volver,",
+     "ini": 9.62,
+     "fin": 9.88,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 10.54,
+     "fin": 10.72,
+     "p": 0.995
+    },
+    {
+     "w": "son",
+     "ini": 10.72,
+     "fin": 10.84,
+     "p": 0.996
+    },
+    {
+     "w": "casi",
+     "ini": 10.84,
+     "fin": 11.12,
+     "p": 0.999
+    },
+    {
+     "w": "600",
+     "ini": 11.12,
+     "fin": 11.6,
+     "p": 0.939
+    },
+    {
+     "w": "kilómetros.",
+     "ini": 11.6,
+     "fin": 12.26,
+     "p": 0.945
+    }
+   ],
+   "frases": [
+    {
+     "id": "E05j",
+     "texto": "No llegó a dar ni un paso de aquel camino. Y ellos no tienen forma de saberlo.",
+     "ini": 0.0,
+     "fin": 5.16
+    },
+    {
+     "id": "E05k",
+     "texto": "Han puesto la mesa para alguien que no va a llegar. Ahora tienen que volver. Y son casi seiscientos kilómetros.",
+     "ini": 5.9,
+     "fin": 12.26
+    }
+   ],
+   "final_db": -34.0,
+   "pico_db": -11.1
+  },
+  {
+   "id": "r09_3",
+   "texto": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven. Sale hacia la una con Victor Hayward. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 3.46,
+     "dur_s": 12.96,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven. Sale hacia la  una con Victor Jaguard. No llevan sacos de dormir. Prometen dar la vuelta hacia el tiempo empeora."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.947,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 3.14,
+     "dur_s": 11.84,
+     "vocales_s": 5.07,
+     "atasco": false,
+     "total": 2.906,
+     "transcripcion": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven. Sale hacia la una con Victor Jaguard. No llevan sacos de dormir. Prometen dar la vuelta hacia el tiempo empeora."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 98,
+     "expr_st": 3.14,
+     "dur_s": 12.56,
+     "vocales_s": 4.78,
+     "atasco": false,
+     "total": 2.907,
+     "transcripcion": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven. Sale hacia la  una con Victor Jaguard. No llevan sacos de dormir. Prometen dar la vuelta hacia el tiempo empeora."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 101,
+     "expr_st": 3.41,
+     "dur_s": 13.44,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.972,
+     "transcripcion": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven. Sale hacia  la una con Victor Jayward. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.947,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 96,
+     "expr_st": 2.96,
+     "dur_s": 13.92,
+     "vocales_s": 4.31,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven.  Sale hacia la una con Victor Jayward. No llevan sacos de dormir.  Prometen dar la vuelta hacia el tiempo empeora."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.947,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 94,
+     "expr_st": 3.12,
+     "dur_s": 13.84,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.904,
+     "transcripcion": "El 8 de mayo dice que se va.  Joyce le advierte de que el hielo es demasiado joven.  Sale hacia la una con Victor Jayward.  No llevan sacos de dormir.  Prometen dar la vuelta hacia el tiempo empeora."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.46,
+     "fin": 0.9,
+     "p": 0.771
+    },
+    {
+     "w": "8",
+     "ini": 0.9,
+     "fin": 1.1,
+     "p": 0.843
+    },
+    {
+     "w": "de",
+     "ini": 1.1,
+     "fin": 1.26,
+     "p": 0.995
+    },
+    {
+     "w": "mayo",
+     "ini": 1.26,
+     "fin": 1.48,
+     "p": 0.719
+    },
+    {
+     "w": "dice",
+     "ini": 1.48,
+     "fin": 1.76,
+     "p": 0.953
+    },
+    {
+     "w": "que",
+     "ini": 1.76,
+     "fin": 1.94,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 1.94,
+     "fin": 2.08,
+     "p": 0.997
+    },
+    {
+     "w": "va.",
+     "ini": 2.08,
+     "fin": 2.28,
+     "p": 0.996
+    },
+    {
+     "w": "Joyce",
+     "ini": 3.0,
+     "fin": 3.38,
+     "p": 0.94
+    },
+    {
+     "w": "le",
+     "ini": 3.38,
+     "fin": 3.6,
+     "p": 0.993
+    },
+    {
+     "w": "advierte",
+     "ini": 3.6,
+     "fin": 3.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.9,
+     "fin": 4.1,
+     "p": 0.977
+    },
+    {
+     "w": "que",
+     "ini": 4.1,
+     "fin": 4.24,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 4.24,
+     "fin": 4.38,
+     "p": 0.864
+    },
+    {
+     "w": "hielo",
+     "ini": 4.38,
+     "fin": 4.68,
+     "p": 0.994
+    },
+    {
+     "w": "es",
+     "ini": 4.68,
+     "fin": 4.78,
+     "p": 0.995
+    },
+    {
+     "w": "demasiado",
+     "ini": 4.78,
+     "fin": 5.1,
+     "p": 0.995
+    },
+    {
+     "w": "joven.",
+     "ini": 5.1,
+     "fin": 5.62,
+     "p": 0.996
+    },
+    {
+     "w": "Sale",
+     "ini": 6.28,
+     "fin": 6.58,
+     "p": 0.688
+    },
+    {
+     "w": "hacia",
+     "ini": 6.58,
+     "fin": 6.78,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 6.78,
+     "fin": 6.96,
+     "p": 0.99
+    },
+    {
+     "w": "una",
+     "ini": 6.96,
+     "fin": 7.16,
+     "p": 0.818
+    },
+    {
+     "w": "con",
+     "ini": 7.16,
+     "fin": 7.38,
+     "p": 0.993
+    },
+    {
+     "w": "Victor",
+     "ini": 7.38,
+     "fin": 7.66,
+     "p": 0.712
+    },
+    {
+     "w": "Jayward.",
+     "ini": 7.66,
+     "fin": 8.2,
+     "p": 0.452
+    },
+    {
+     "w": "No",
+     "ini": 8.86,
+     "fin": 9.14,
+     "p": 0.871
+    },
+    {
+     "w": "llevan",
+     "ini": 9.14,
+     "fin": 9.42,
+     "p": 0.991
+    },
+    {
+     "w": "sacos",
+     "ini": 9.42,
+     "fin": 9.82,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 9.82,
+     "fin": 9.9,
+     "p": 0.999
+    },
+    {
+     "w": "dormir.",
+     "ini": 9.9,
+     "fin": 10.12,
+     "p": 0.999
+    },
+    {
+     "w": "Prometen",
+     "ini": 11.3,
+     "fin": 11.74,
+     "p": 0.874
+    },
+    {
+     "w": "dar",
+     "ini": 11.74,
+     "fin": 11.94,
+     "p": 0.985
+    },
+    {
+     "w": "la",
+     "ini": 11.94,
+     "fin": 12.08,
+     "p": 0.961
+    },
+    {
+     "w": "vuelta",
+     "ini": 12.08,
+     "fin": 12.32,
+     "p": 0.997
+    },
+    {
+     "w": "si",
+     "ini": 12.32,
+     "fin": 12.54,
+     "p": 0.562
+    },
+    {
+     "w": "el",
+     "ini": 12.54,
+     "fin": 12.66,
+     "p": 0.998
+    },
+    {
+     "w": "tiempo",
+     "ini": 12.66,
+     "fin": 12.9,
+     "p": 0.999
+    },
+    {
+     "w": "empeora.",
+     "ini": 12.9,
+     "fin": 13.32,
+     "p": 0.994
+    }
+   ],
+   "frases": [
+    {
+     "id": "E09c",
+     "texto": "El 8 de mayo dice que se va. Joyce le advierte de que el hielo es demasiado joven.",
+     "ini": 0.46,
+     "fin": 5.62
+    },
+    {
+     "id": "E09d",
+     "texto": "Sale hacia la una con Victor Hayward. No llevan sacos de dormir. Prometen dar la vuelta si el tiempo empeora.",
+     "ini": 6.28,
+     "fin": 13.32
+    }
+   ],
+   "final_db": -27.7,
+   "pico_db": -10.9
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.3,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 35.82,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.982,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.995,
+ "media_expr_st": 3.313,
+ "media_f0_hz": 99.0
+}

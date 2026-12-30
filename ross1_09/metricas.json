@@ -1,0 +1,953 @@
+{
+ "guion": "ross1_09.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r03_4",
+   "texto": "Los diez necesitan ropa. Así que se ponen la que dejaron aquellos hombres. Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona. De los sacos de dormir sacan las botas.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.972,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 96,
+     "expr_st": 3.08,
+     "dur_s": 14.16,
+     "vocales_s": 4.52,
+     "atasco": false,
+     "total": 2.924,
+     "transcripcion": "Los 10 necesitan ropa. Así que se ponen la que dejaron aquellos hombres. Cuando no  alcanza, cortan una tienda de campaña y se hacen pantalones con la lona. De los  sacos de dormir sacan las botas."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.983,
+     "f0_hz": 98,
+     "expr_st": 2.73,
+     "dur_s": 12.72,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.871,
+     "transcripcion": "Los 10 necesitan ropa, así que se ponen la que dejaron aquellos hombres.  Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona.  De los sacos de dormir sacan las botas."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.972,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 2.65,
+     "dur_s": 12.64,
+     "vocales_s": 5.06,
+     "atasco": false,
+     "total": 2.861,
+     "transcripcion": "Los 10 necesitan ropa, así que se ponen la que dejaron aquellos hombres.  Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona.  De los sacos de dormir sacan las botas."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 99,
+     "expr_st": 2.67,
+     "dur_s": 12.72,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.862,
+     "transcripcion": "Los 10 necesitan ropa, así que se ponen la que dejaron aquellos hombres.  Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona.  De los sacos de dormir sacan las botas."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.972,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.982,
+     "f0_hz": 102,
+     "expr_st": 3.03,
+     "dur_s": 12.72,
+     "vocales_s": 5.03,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "Los 10 necesitan ropa, así que se ponen la que dejaron aquellos hombres, cuando no  alcanza, cortan una tienda de campaña y se hacen pantalones con la lona. De los sacos  de dormir sacan las botas."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.972,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 91,
+     "expr_st": 2.57,
+     "dur_s": 12.88,
+     "vocales_s": 4.97,
+     "atasco": false,
+     "total": 2.848,
+     "transcripcion": "Los 10 necesitan ropa, así que se ponen la que dejaron aquellos hombres.  Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona.  De los sacos de dormir sacan las botas."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Los",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.831
+    },
+    {
+     "w": "10",
+     "ini": 0.86,
+     "fin": 1.08,
+     "p": 0.566
+    },
+    {
+     "w": "necesitan",
+     "ini": 1.08,
+     "fin": 1.66,
+     "p": 0.984
+    },
+    {
+     "w": "ropa.",
+     "ini": 1.66,
+     "fin": 2.06,
+     "p": 0.993
+    },
+    {
+     "w": "Así",
+     "ini": 2.82,
+     "fin": 3.16,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 3.16,
+     "fin": 3.32,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 3.32,
+     "fin": 3.44,
+     "p": 0.97
+    },
+    {
+     "w": "ponen",
+     "ini": 3.44,
+     "fin": 3.76,
+     "p": 0.994
+    },
+    {
+     "w": "la",
+     "ini": 3.76,
+     "fin": 3.9,
+     "p": 0.826
+    },
+    {
+     "w": "que",
+     "ini": 3.9,
+     "fin": 4.0,
+     "p": 0.997
+    },
+    {
+     "w": "dejaron",
+     "ini": 4.0,
+     "fin": 4.38,
+     "p": 0.996
+    },
+    {
+     "w": "aquellos",
+     "ini": 4.38,
+     "fin": 4.62,
+     "p": 0.9
+    },
+    {
+     "w": "hombres.",
+     "ini": 4.62,
+     "fin": 5.04,
+     "p": 0.998
+    },
+    {
+     "w": "Cuando",
+     "ini": 5.9,
+     "fin": 6.06,
+     "p": 0.961
+    },
+    {
+     "w": "no",
+     "ini": 6.06,
+     "fin": 6.32,
+     "p": 0.998
+    },
+    {
+     "w": "alcanza,",
+     "ini": 6.32,
+     "fin": 6.76,
+     "p": 0.936
+    },
+    {
+     "w": "cortan",
+     "ini": 7.38,
+     "fin": 7.9,
+     "p": 0.976
+    },
+    {
+     "w": "una",
+     "ini": 7.9,
+     "fin": 8.04,
+     "p": 0.998
+    },
+    {
+     "w": "tienda",
+     "ini": 8.04,
+     "fin": 8.36,
+     "p": 0.999
+    },
+    {
+     "w": "de",
+     "ini": 8.36,
+     "fin": 8.52,
+     "p": 0.999
+    },
+    {
+     "w": "campaña",
+     "ini": 8.52,
+     "fin": 9.12,
+     "p": 0.996
+    },
+    {
+     "w": "y",
+     "ini": 9.12,
+     "fin": 9.6,
+     "p": 0.851
+    },
+    {
+     "w": "se",
+     "ini": 9.6,
+     "fin": 9.72,
+     "p": 0.998
+    },
+    {
+     "w": "hacen",
+     "ini": 9.72,
+     "fin": 9.92,
+     "p": 0.998
+    },
+    {
+     "w": "pantalones",
+     "ini": 9.92,
+     "fin": 10.5,
+     "p": 0.988
+    },
+    {
+     "w": "con",
+     "ini": 10.5,
+     "fin": 10.72,
+     "p": 0.998
+    },
+    {
+     "w": "la",
+     "ini": 10.72,
+     "fin": 10.82,
+     "p": 0.989
+    },
+    {
+     "w": "lona.",
+     "ini": 10.82,
+     "fin": 11.14,
+     "p": 0.954
+    },
+    {
+     "w": "De",
+     "ini": 11.76,
+     "fin": 12.0,
+     "p": 0.986
+    },
+    {
+     "w": "los",
+     "ini": 12.0,
+     "fin": 12.12,
+     "p": 0.994
+    },
+    {
+     "w": "sacos",
+     "ini": 12.12,
+     "fin": 12.46,
+     "p": 0.975
+    },
+    {
+     "w": "de",
+     "ini": 12.46,
+     "fin": 12.56,
+     "p": 0.997
+    },
+    {
+     "w": "dormir",
+     "ini": 12.56,
+     "fin": 12.8,
+     "p": 0.998
+    },
+    {
+     "w": "sacan",
+     "ini": 12.8,
+     "fin": 13.24,
+     "p": 0.936
+    },
+    {
+     "w": "las",
+     "ini": 13.24,
+     "fin": 13.36,
+     "p": 0.996
+    },
+    {
+     "w": "botas.",
+     "ini": 13.36,
+     "fin": 13.72,
+     "p": 0.991
+    }
+   ],
+   "frases": [
+    {
+     "id": "E03f",
+     "texto": "Los diez necesitan ropa. Así que se ponen la que dejaron aquellos hombres.",
+     "ini": 0.0,
+     "fin": 5.04
+    },
+    {
+     "id": "E03g",
+     "texto": "Cuando no alcanza, cortan una tienda de campaña y se hacen pantalones con la lona. De los sacos de dormir sacan las botas.",
+     "ini": 5.9,
+     "fin": 13.72
+    }
+   ],
+   "final_db": -76.1,
+   "pico_db": -13.1
+  },
+  {
+   "id": "r06_4",
+   "texto": "De la otra tienda no llega ningún ruido. Hasta que alguien, ahí dentro, se pone a cantar. Es Ernest Wild. Todavía están vivos.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 2.42,
+     "dur_s": 9.44,
+     "vocales_s": 4.13,
+     "atasco": false,
+     "total": 2.81,
+     "transcripcion": "De la otra tienda no llega ningún ruido. Hasta que alguien, ahí dentro, se pone a cantar.  Es Ernest Wilde. Todavía están vivos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.957,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 99,
+     "expr_st": 1.92,
+     "dur_s": 10.08,
+     "vocales_s": 3.87,
+     "atasco": false,
+     "total": 2.735,
+     "transcripcion": "De la otra tienda no llega ningún ruido. Hasta que alguien, ahí dentro, se pone a cantar.  Es Ernest Wilde. Todavía están vivos."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 101,
+     "expr_st": 2.21,
+     "dur_s": 9.28,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 2.822,
+     "transcripcion": "De la otra tienda no llega ningún ruido, hasta que alguien, ahí dentro, se pone a cantar.  Es Ernest Wild. Todavía están vivos."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 1.62,
+     "dur_s": 9.52,
+     "vocales_s": 4.1,
+     "atasco": false,
+     "total": 2.735,
+     "transcripcion": "De la otra tienda no llega ningún ruido, hasta que alguien ahí dentro se pone a cantar.  Es Ernest Wild, todavía están vivos."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 98,
+     "expr_st": 2.62,
+     "dur_s": 9.92,
+     "vocales_s": 3.93,
+     "atasco": false,
+     "total": 2.88,
+     "transcripcion": "De la otra tienda no llega ningún ruido.  Hasta que alguien, ahí dentro, se pone a cantar.  Es Ernest Wild, todavía están vivos."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.957,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 99,
+     "expr_st": 2.1,
+     "dur_s": 9.68,
+     "vocales_s": 4.03,
+     "atasco": false,
+     "total": 2.76,
+     "transcripcion": "De la otra tienda no llega ningún ruido, hasta que alguien, ahí dentro, se pone a  cantar. Es Ernest Wilde. Todavía están vivos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "De",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.862
+    },
+    {
+     "w": "la",
+     "ini": 0.8,
+     "fin": 0.92,
+     "p": 0.997
+    },
+    {
+     "w": "otra",
+     "ini": 0.92,
+     "fin": 1.1,
+     "p": 0.972
+    },
+    {
+     "w": "tienda",
+     "ini": 1.1,
+     "fin": 1.5,
+     "p": 0.998
+    },
+    {
+     "w": "no",
+     "ini": 1.5,
+     "fin": 1.68,
+     "p": 0.986
+    },
+    {
+     "w": "llega",
+     "ini": 1.68,
+     "fin": 1.9,
+     "p": 0.995
+    },
+    {
+     "w": "ningún",
+     "ini": 1.9,
+     "fin": 2.22,
+     "p": 0.996
+    },
+    {
+     "w": "ruido.",
+     "ini": 2.22,
+     "fin": 2.72,
+     "p": 0.989
+    },
+    {
+     "w": "Hasta",
+     "ini": 3.2,
+     "fin": 3.52,
+     "p": 0.982
+    },
+    {
+     "w": "que",
+     "ini": 3.52,
+     "fin": 3.72,
+     "p": 0.999
+    },
+    {
+     "w": "alguien,",
+     "ini": 3.72,
+     "fin": 4.0,
+     "p": 0.997
+    },
+    {
+     "w": "ahí",
+     "ini": 4.34,
+     "fin": 4.56,
+     "p": 0.939
+    },
+    {
+     "w": "dentro,",
+     "ini": 4.56,
+     "fin": 4.86,
+     "p": 0.966
+    },
+    {
+     "w": "se",
+     "ini": 5.36,
+     "fin": 5.46,
+     "p": 0.998
+    },
+    {
+     "w": "pone",
+     "ini": 5.46,
+     "fin": 5.68,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 5.68,
+     "fin": 5.8,
+     "p": 0.999
+    },
+    {
+     "w": "cantar.",
+     "ini": 5.8,
+     "fin": 6.24,
+     "p": 0.998
+    },
+    {
+     "w": "Es",
+     "ini": 6.84,
+     "fin": 7.02,
+     "p": 0.94
+    },
+    {
+     "w": "Ernest",
+     "ini": 7.02,
+     "fin": 7.52,
+     "p": 0.977
+    },
+    {
+     "w": "Wild,",
+     "ini": 7.52,
+     "fin": 7.78,
+     "p": 0.972
+    },
+    {
+     "w": "todavía",
+     "ini": 8.34,
+     "fin": 8.8,
+     "p": 0.632
+    },
+    {
+     "w": "están",
+     "ini": 8.8,
+     "fin": 9.12,
+     "p": 0.874
+    },
+    {
+     "w": "vivos.",
+     "ini": 9.12,
+     "fin": 9.62,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "E06g",
+     "texto": "De la otra tienda no llega ningún ruido.",
+     "ini": 0.0,
+     "fin": 2.72
+    },
+    {
+     "id": "E06h",
+     "texto": "Hasta que alguien, ahí dentro, se pone a cantar.",
+     "ini": 3.2,
+     "fin": 6.24
+    },
+    {
+     "id": "E06i",
+     "texto": "Es Ernest Wild. Todavía están vivos.",
+     "ini": 6.84,
+     "fin": 9.62
+    }
+   ],
+   "final_db": -79.2,
+   "pico_db": -12.3
+  },
+  {
+   "id": "r10_2",
+   "texto": "El 15 de julio salen con la luna llena. Y entonces, la luna empieza a apagarse. Es un eclipse. Casi todo el trayecto lo hacen a oscuras. Llegan a la cabaña. Dentro hay cuatro hombres. Tendría que haber seis.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 99,
+     "expr_st": 3.11,
+     "dur_s": 14.56,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.954,
+     "transcripcion": "El 15 de julio salen con la luna llena. Y entonces, la luna empieza a apagarse. Es un eclipse.  Casi todo el trayecto lo hacen a oscuras. Llegan a la cabaña. Dentro hay cuatro hombres. Tendría que haber seis."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 97,
+     "expr_st": 2.44,
+     "dur_s": 15.6,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "El 15 de julio salen con la luna llena, y entonces la luna empieza a apagarse.  Es un eclipse, casi todo el trayecto lo hacen a oscuras, llegan a la cabaña.  Dentro hay cuatro hombres, tendría que haber seis."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 100,
+     "expr_st": 3.53,
+     "dur_s": 14.96,
+     "vocales_s": 4.41,
+     "atasco": false,
+     "total": 3.017,
+     "transcripcion": "El 15 de julio salen con la luna llena y entonces la luna empieza a apagarse.  Es un eclipse, casi todo el trayecto lo hacen a oscuras.  Llegan a la cabaña, dentro hay cuatro hombres, tendría que haber seis."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.97,
+     "dur_s": 15.28,
+     "vocales_s": 4.32,
+     "atasco": false,
+     "total": 2.936,
+     "transcripcion": "El 15 de julio salen con la luna llena y entonces la luna empieza a apagarse. Es un  eclipse. Casi todo el trayecto lo hacen a oscuras. Llegan a la cabaña. Dentro hay  cuatro hombres. Tendría que haber seis."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 96,
+     "expr_st": 2.76,
+     "dur_s": 15.2,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.903,
+     "transcripcion": "El 15 de julio salen con la luna llena y entonces la luna empieza a apagarse. Es un eclipse, casi todo el trayecto lo hacen a oscuras, llegan a la cabaña. Dentro hay cuatro hombres, tendría que haber seis."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.18,
+     "dur_s": 14.24,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.967,
+     "transcripcion": "El 15 de julio salen con la luna llena y entonces la luna empieza a apagarse.  Es un eclipse. Casi todo el trayecto lo hacen a oscuras.  Llegan a la cabaña. Dentro hay cuatro hombres.  Tendría que haber seis."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.7,
+     "p": 0.843
+    },
+    {
+     "w": "15",
+     "ini": 0.7,
+     "fin": 1.0,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 1.0,
+     "fin": 1.18,
+     "p": 0.997
+    },
+    {
+     "w": "julio",
+     "ini": 1.18,
+     "fin": 1.54,
+     "p": 0.916
+    },
+    {
+     "w": "salen",
+     "ini": 1.54,
+     "fin": 1.84,
+     "p": 0.972
+    },
+    {
+     "w": "con",
+     "ini": 1.84,
+     "fin": 1.98,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 1.98,
+     "fin": 2.14,
+     "p": 0.991
+    },
+    {
+     "w": "luna",
+     "ini": 2.14,
+     "fin": 2.36,
+     "p": 0.792
+    },
+    {
+     "w": "llena",
+     "ini": 2.36,
+     "fin": 2.72,
+     "p": 0.976
+    },
+    {
+     "w": "y",
+     "ini": 2.72,
+     "fin": 3.62,
+     "p": 0.363
+    },
+    {
+     "w": "entonces",
+     "ini": 3.62,
+     "fin": 3.96,
+     "p": 0.951
+    },
+    {
+     "w": "la",
+     "ini": 3.96,
+     "fin": 4.62,
+     "p": 0.849
+    },
+    {
+     "w": "luna",
+     "ini": 4.62,
+     "fin": 4.84,
+     "p": 0.995
+    },
+    {
+     "w": "empieza",
+     "ini": 4.84,
+     "fin": 5.12,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 5.12,
+     "fin": 5.38,
+     "p": 0.985
+    },
+    {
+     "w": "apagarse.",
+     "ini": 5.38,
+     "fin": 5.86,
+     "p": 0.89
+    },
+    {
+     "w": "Es",
+     "ini": 6.48,
+     "fin": 6.72,
+     "p": 0.952
+    },
+    {
+     "w": "un",
+     "ini": 6.72,
+     "fin": 6.86,
+     "p": 0.997
+    },
+    {
+     "w": "eclipse,",
+     "ini": 6.86,
+     "fin": 7.12,
+     "p": 0.917
+    },
+    {
+     "w": "casi",
+     "ini": 7.78,
+     "fin": 8.02,
+     "p": 0.994
+    },
+    {
+     "w": "todo",
+     "ini": 8.02,
+     "fin": 8.3,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 8.3,
+     "fin": 8.44,
+     "p": 0.998
+    },
+    {
+     "w": "trayecto",
+     "ini": 8.44,
+     "fin": 8.9,
+     "p": 0.983
+    },
+    {
+     "w": "lo",
+     "ini": 8.9,
+     "fin": 9.0,
+     "p": 0.999
+    },
+    {
+     "w": "hacen",
+     "ini": 9.0,
+     "fin": 9.22,
+     "p": 0.942
+    },
+    {
+     "w": "a",
+     "ini": 9.22,
+     "fin": 9.34,
+     "p": 0.967
+    },
+    {
+     "w": "oscuras.",
+     "ini": 9.34,
+     "fin": 9.7,
+     "p": 0.974
+    },
+    {
+     "w": "Llegan",
+     "ini": 10.3,
+     "fin": 10.72,
+     "p": 0.958
+    },
+    {
+     "w": "a",
+     "ini": 10.72,
+     "fin": 10.82,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 10.82,
+     "fin": 10.92,
+     "p": 0.987
+    },
+    {
+     "w": "cabaña,",
+     "ini": 10.92,
+     "fin": 11.32,
+     "p": 0.984
+    },
+    {
+     "w": "dentro",
+     "ini": 11.96,
+     "fin": 12.2,
+     "p": 0.988
+    },
+    {
+     "w": "hay",
+     "ini": 12.2,
+     "fin": 12.44,
+     "p": 0.994
+    },
+    {
+     "w": "cuatro",
+     "ini": 12.44,
+     "fin": 12.7,
+     "p": 0.931
+    },
+    {
+     "w": "hombres,",
+     "ini": 12.7,
+     "fin": 13.06,
+     "p": 0.997
+    },
+    {
+     "w": "tendría",
+     "ini": 13.78,
+     "fin": 14.24,
+     "p": 0.993
+    },
+    {
+     "w": "que",
+     "ini": 14.24,
+     "fin": 14.36,
+     "p": 0.999
+    },
+    {
+     "w": "haber",
+     "ini": 14.36,
+     "fin": 14.5,
+     "p": 0.995
+    },
+    {
+     "w": "seis.",
+     "ini": 14.5,
+     "fin": 14.74,
+     "p": 0.973
+    }
+   ],
+   "frases": [
+    {
+     "id": "E10c",
+     "texto": "El 15 de julio salen con la luna llena. Y entonces, la luna empieza a apagarse.",
+     "ini": 0.0,
+     "fin": 5.86
+    },
+    {
+     "id": "E10d",
+     "texto": "Es un eclipse. Casi todo el trayecto lo hacen a oscuras.",
+     "ini": 6.48,
+     "fin": 9.7
+    },
+    {
+     "id": "E10e",
+     "texto": "Llegan a la cabaña. Dentro hay cuatro hombres.",
+     "ini": 10.3,
+     "fin": 13.06
+    },
+    {
+     "id": "E10f",
+     "texto": "Tendría que haber seis.",
+     "ini": 13.78,
+     "fin": 14.74
+    }
+   ],
+   "final_db": -31.3,
+   "pico_db": -12.6
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -20.1,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 39.57,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.991,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.99,
+ "media_expr_st": 3.077,
+ "media_f0_hz": 98.0
+}

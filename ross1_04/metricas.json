@@ -1,0 +1,851 @@
+{
+ "guion": "ross1_04.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r02_2",
+   "texto": "El problema es la comida. Nadie puede arrastrar la necesaria para un viaje tan largo. Así que solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo, a lo largo del camino.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 93,
+     "expr_st": 3.38,
+     "dur_s": 12.8,
+     "vocales_s": 5.55,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "El problema es la comida. Nadie puede arrastrarla necesaria para un viaje tan largo, así que solo llevará la mitad.  La otra mitad tiene que estar esperándolo enterrada en el hielo a lo largo del camino."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.946,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 93,
+     "expr_st": 2.48,
+     "dur_s": 13.68,
+     "vocales_s": 5.19,
+     "atasco": false,
+     "total": 2.808,
+     "transcripcion": "El problema es la comida. Nadie puede arrastrarla necesaria para un viaje tan largo. Así que  solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo,  a lo largo del camino."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.946,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.92,
+     "dur_s": 13.12,
+     "vocales_s": 5.41,
+     "atasco": false,
+     "total": 3.022,
+     "transcripcion": "El problema es la comida. Nadie puede arrastrarla necesaria para un viaje tan largo, así que  solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo,  a lo largo del camino."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 101,
+     "expr_st": 3.11,
+     "dur_s": 13.52,
+     "vocales_s": 5.25,
+     "atasco": false,
+     "total": 2.9,
+     "transcripcion": "El problema es la comida. Nadie puede arrastrarla necesaria para un viaje tan largo, así que  solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo,  a lo largo del camino."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.946,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.978,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 13.2,
+     "vocales_s": 5.38,
+     "atasco": false,
+     "total": 2.878,
+     "transcripcion": "El problema es la comida. Nadie puede arrastrarla necesaria para un viaje tan largo, así que solo llevará la mitad.  La otra mitad tiene que estar esperándolo, enterrada en el hielo, a lo largo del camino."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.946,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 95,
+     "expr_st": 2.83,
+     "dur_s": 13.44,
+     "vocales_s": 5.28,
+     "atasco": false,
+     "total": 2.86,
+     "transcripcion": "El problema es la comida. Nadie puede arrastrarla necesaria para un viaje tan largo, así que  solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo,  a lo largo del camino."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.834
+    },
+    {
+     "w": "problema",
+     "ini": 0.74,
+     "fin": 1.08,
+     "p": 0.996
+    },
+    {
+     "w": "es",
+     "ini": 1.08,
+     "fin": 1.32,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 1.32,
+     "fin": 1.42,
+     "p": 0.998
+    },
+    {
+     "w": "comida.",
+     "ini": 1.42,
+     "fin": 1.72,
+     "p": 0.998
+    },
+    {
+     "w": "Nadie",
+     "ini": 2.54,
+     "fin": 2.9,
+     "p": 0.987
+    },
+    {
+     "w": "puede",
+     "ini": 2.9,
+     "fin": 3.06,
+     "p": 0.998
+    },
+    {
+     "w": "arrastrarla",
+     "ini": 3.06,
+     "fin": 3.72,
+     "p": 0.837
+    },
+    {
+     "w": "necesaria",
+     "ini": 3.72,
+     "fin": 4.26,
+     "p": 0.991
+    },
+    {
+     "w": "para",
+     "ini": 4.26,
+     "fin": 4.46,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 4.46,
+     "fin": 4.6,
+     "p": 0.999
+    },
+    {
+     "w": "viaje",
+     "ini": 4.6,
+     "fin": 4.82,
+     "p": 0.996
+    },
+    {
+     "w": "tan",
+     "ini": 4.82,
+     "fin": 5.04,
+     "p": 0.999
+    },
+    {
+     "w": "largo,",
+     "ini": 5.04,
+     "fin": 5.32,
+     "p": 0.999
+    },
+    {
+     "w": "así",
+     "ini": 5.92,
+     "fin": 6.22,
+     "p": 0.975
+    },
+    {
+     "w": "que",
+     "ini": 6.22,
+     "fin": 6.4,
+     "p": 0.999
+    },
+    {
+     "w": "solo",
+     "ini": 6.4,
+     "fin": 6.6,
+     "p": 0.528
+    },
+    {
+     "w": "llevará",
+     "ini": 6.6,
+     "fin": 6.98,
+     "p": 0.983
+    },
+    {
+     "w": "la",
+     "ini": 6.98,
+     "fin": 7.06,
+     "p": 0.972
+    },
+    {
+     "w": "mitad.",
+     "ini": 7.06,
+     "fin": 7.26,
+     "p": 0.998
+    },
+    {
+     "w": "La",
+     "ini": 8.1,
+     "fin": 8.32,
+     "p": 0.989
+    },
+    {
+     "w": "otra",
+     "ini": 8.32,
+     "fin": 8.52,
+     "p": 0.997
+    },
+    {
+     "w": "mitad",
+     "ini": 8.52,
+     "fin": 8.78,
+     "p": 0.999
+    },
+    {
+     "w": "tiene",
+     "ini": 8.78,
+     "fin": 9.16,
+     "p": 0.994
+    },
+    {
+     "w": "que",
+     "ini": 9.16,
+     "fin": 9.3,
+     "p": 0.998
+    },
+    {
+     "w": "estar",
+     "ini": 9.3,
+     "fin": 9.48,
+     "p": 0.996
+    },
+    {
+     "w": "esperándolo,",
+     "ini": 9.48,
+     "fin": 10.14,
+     "p": 0.957
+    },
+    {
+     "w": "enterrada",
+     "ini": 10.54,
+     "fin": 11.0,
+     "p": 0.995
+    },
+    {
+     "w": "en",
+     "ini": 11.0,
+     "fin": 11.12,
+     "p": 0.998
+    },
+    {
+     "w": "el",
+     "ini": 11.12,
+     "fin": 11.24,
+     "p": 0.999
+    },
+    {
+     "w": "hielo,",
+     "ini": 11.24,
+     "fin": 11.82,
+     "p": 0.995
+    },
+    {
+     "w": "a",
+     "ini": 12.02,
+     "fin": 12.08,
+     "p": 0.996
+    },
+    {
+     "w": "lo",
+     "ini": 12.08,
+     "fin": 12.18,
+     "p": 0.999
+    },
+    {
+     "w": "largo",
+     "ini": 12.18,
+     "fin": 12.44,
+     "p": 1.0
+    },
+    {
+     "w": "del",
+     "ini": 12.44,
+     "fin": 12.64,
+     "p": 0.992
+    },
+    {
+     "w": "camino.",
+     "ini": 12.64,
+     "fin": 12.84,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "E02c",
+     "texto": "El problema es la comida. Nadie puede arrastrar la necesaria para un viaje tan largo.",
+     "ini": 0.0,
+     "fin": 5.32
+    },
+    {
+     "id": "E02d",
+     "texto": "Así que solo llevará la mitad. La otra mitad tiene que estar esperándolo, enterrada en el hielo, a lo largo del camino.",
+     "ini": 5.92,
+     "fin": 12.84
+    }
+   ],
+   "final_db": -35.7,
+   "pico_db": -12.4
+  },
+  {
+   "id": "r05_4",
+   "texto": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente. Lleva dos meses en el fondo del mar.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.93,
+     "dur_s": 9.2,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.929,
+     "transcripcion": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente. Lleva dos meses en el fondo del mar."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 95,
+     "expr_st": 2.31,
+     "dur_s": 10.0,
+     "vocales_s": 4.3,
+     "atasco": false,
+     "total": 2.834,
+     "transcripcion": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente.  Lleva dos meses en el fondo del mar."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.97,
+     "f0_hz": 98,
+     "expr_st": 3.47,
+     "dur_s": 8.88,
+     "vocales_s": 4.84,
+     "atasco": false,
+     "total": 3.009,
+     "transcripcion": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente.  Lleva dos meses en el fondo del mar."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.977,
+     "f0_hz": 94,
+     "expr_st": 2.71,
+     "dur_s": 9.2,
+     "vocales_s": 4.67,
+     "atasco": false,
+     "total": 2.895,
+     "transcripcion": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente.  Lleva dos meses en el fondo del mar."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.43,
+     "dur_s": 8.24,
+     "vocales_s": 5.22,
+     "atasco": false,
+     "total": 3.005,
+     "transcripcion": "Porque Shackleton no viene. El hielo atrapó su barco un año antes. Al otro lado del continente. Lleva dos meses en el fondo del mar."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 97,
+     "expr_st": 2.96,
+     "dur_s": 9.04,
+     "vocales_s": 4.76,
+     "atasco": false,
+     "total": 2.933,
+     "transcripcion": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente. Lleva dos meses en el fondo del mar."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Porque",
+     "ini": 0.0,
+     "fin": 0.8,
+     "p": 0.656
+    },
+    {
+     "w": "Shackleton",
+     "ini": 0.8,
+     "fin": 1.22,
+     "p": 0.784
+    },
+    {
+     "w": "no",
+     "ini": 1.22,
+     "fin": 1.46,
+     "p": 0.995
+    },
+    {
+     "w": "viene.",
+     "ini": 1.46,
+     "fin": 1.72,
+     "p": 0.998
+    },
+    {
+     "w": "El",
+     "ini": 2.62,
+     "fin": 2.76,
+     "p": 0.968
+    },
+    {
+     "w": "hielo",
+     "ini": 2.76,
+     "fin": 3.04,
+     "p": 0.994
+    },
+    {
+     "w": "atrapó",
+     "ini": 3.04,
+     "fin": 3.42,
+     "p": 0.963
+    },
+    {
+     "w": "su",
+     "ini": 3.42,
+     "fin": 3.52,
+     "p": 0.989
+    },
+    {
+     "w": "barco",
+     "ini": 3.52,
+     "fin": 3.84,
+     "p": 0.996
+    },
+    {
+     "w": "un",
+     "ini": 3.84,
+     "fin": 4.0,
+     "p": 0.965
+    },
+    {
+     "w": "año",
+     "ini": 4.0,
+     "fin": 4.16,
+     "p": 0.996
+    },
+    {
+     "w": "antes,",
+     "ini": 4.16,
+     "fin": 4.52,
+     "p": 0.996
+    },
+    {
+     "w": "al",
+     "ini": 4.96,
+     "fin": 5.06,
+     "p": 0.994
+    },
+    {
+     "w": "otro",
+     "ini": 5.06,
+     "fin": 5.24,
+     "p": 0.999
+    },
+    {
+     "w": "lado",
+     "ini": 5.24,
+     "fin": 5.48,
+     "p": 0.998
+    },
+    {
+     "w": "del",
+     "ini": 5.48,
+     "fin": 5.68,
+     "p": 0.995
+    },
+    {
+     "w": "continente.",
+     "ini": 5.68,
+     "fin": 6.3,
+     "p": 0.991
+    },
+    {
+     "w": "Lleva",
+     "ini": 6.94,
+     "fin": 7.36,
+     "p": 0.983
+    },
+    {
+     "w": "dos",
+     "ini": 7.36,
+     "fin": 7.58,
+     "p": 0.915
+    },
+    {
+     "w": "meses",
+     "ini": 7.58,
+     "fin": 7.88,
+     "p": 0.998
+    },
+    {
+     "w": "en",
+     "ini": 7.88,
+     "fin": 8.1,
+     "p": 0.995
+    },
+    {
+     "w": "el",
+     "ini": 8.1,
+     "fin": 8.2,
+     "p": 0.998
+    },
+    {
+     "w": "fondo",
+     "ini": 8.2,
+     "fin": 8.42,
+     "p": 0.832
+    },
+    {
+     "w": "del",
+     "ini": 8.42,
+     "fin": 8.62,
+     "p": 0.998
+    },
+    {
+     "w": "mar.",
+     "ini": 8.62,
+     "fin": 8.78,
+     "p": 0.988
+    }
+   ],
+   "frases": [
+    {
+     "id": "E05i",
+     "texto": "Porque Shackleton no viene. El hielo atrapó su barco un año antes, al otro lado del continente. Lleva dos meses en el fondo del mar.",
+     "ini": 0.0,
+     "fin": 8.78
+    }
+   ],
+   "final_db": -28.0,
+   "pico_db": -12.7
+  },
+  {
+   "id": "r09_2",
+   "texto": "Mackintosh conoce ese hielo. Siete años antes se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.96,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 94,
+     "expr_st": 3.13,
+     "dur_s": 9.76,
+     "vocales_s": 4.82,
+     "atasco": false,
+     "total": 2.919,
+     "transcripcion": "Macintosh conoce ese hielo.  Siete años antes se rompió a su alrededor,  saltó a tierra y un cuarto de hora después,  allí solo había agua."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 96,
+     "expr_st": 2.53,
+     "dur_s": 9.36,
+     "vocales_s": 5.02,
+     "atasco": false,
+     "total": 2.789,
+     "transcripcion": "Macintosh conoce ese hielo, siete años antes se rompió a su alrededor,  saltó a tierra y un cuarto de hora después allí sólo había agua."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 2.37,
+     "dur_s": 9.92,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.765,
+     "transcripcion": "Macintosh conoce ese hielo. Siete años antes se rompió a su alrededor.  Saltó a tierra, y un cuarto de hora después allí sólo había agua."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.92,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.8,
+     "dur_s": 10.32,
+     "vocales_s": 4.55,
+     "atasco": false,
+     "total": 2.83,
+     "transcripcion": "Macintosh conoce ese hielo. Siete años antes se rompió a su alrededor,  saltó a tierra y un cuarto de hora después allí sólo había agua."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.92,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 96,
+     "expr_st": 2.98,
+     "dur_s": 9.52,
+     "vocales_s": 4.94,
+     "atasco": false,
+     "total": 2.855,
+     "transcripcion": "Macintosh conoce ese hielo. Siete años antes se rompió a su alrededor,  saltó a tierra y un cuarto de hora después allí sólo había agua."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.92,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 98,
+     "expr_st": 3.16,
+     "dur_s": 9.44,
+     "vocales_s": 4.98,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Macintosh conoce ese hielo, siete años antes se rompió a su alrededor,  saltó a tierra y un cuarto de hora después allí sólo había agua."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Macintosh",
+     "ini": 0.0,
+     "fin": 0.68,
+     "p": 0.799
+    },
+    {
+     "w": "conoce",
+     "ini": 0.68,
+     "fin": 1.22,
+     "p": 0.995
+    },
+    {
+     "w": "ese",
+     "ini": 1.22,
+     "fin": 1.42,
+     "p": 0.981
+    },
+    {
+     "w": "hielo.",
+     "ini": 1.42,
+     "fin": 1.94,
+     "p": 0.996
+    },
+    {
+     "w": "Siete",
+     "ini": 2.64,
+     "fin": 2.88,
+     "p": 0.805
+    },
+    {
+     "w": "años",
+     "ini": 2.88,
+     "fin": 3.18,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 3.18,
+     "fin": 3.54,
+     "p": 0.995
+    },
+    {
+     "w": "se",
+     "ini": 3.54,
+     "fin": 3.76,
+     "p": 0.986
+    },
+    {
+     "w": "rompió",
+     "ini": 3.76,
+     "fin": 4.12,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 4.12,
+     "fin": 4.2,
+     "p": 0.998
+    },
+    {
+     "w": "su",
+     "ini": 4.2,
+     "fin": 4.28,
+     "p": 0.999
+    },
+    {
+     "w": "alrededor,",
+     "ini": 4.28,
+     "fin": 4.64,
+     "p": 0.996
+    },
+    {
+     "w": "saltó",
+     "ini": 5.34,
+     "fin": 5.84,
+     "p": 0.859
+    },
+    {
+     "w": "a",
+     "ini": 5.84,
+     "fin": 5.94,
+     "p": 0.998
+    },
+    {
+     "w": "tierra",
+     "ini": 5.94,
+     "fin": 6.22,
+     "p": 0.971
+    },
+    {
+     "w": "y",
+     "ini": 6.22,
+     "fin": 6.86,
+     "p": 0.539
+    },
+    {
+     "w": "un",
+     "ini": 6.86,
+     "fin": 7.0,
+     "p": 0.98
+    },
+    {
+     "w": "cuarto",
+     "ini": 7.0,
+     "fin": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.3,
+     "fin": 7.5,
+     "p": 0.997
+    },
+    {
+     "w": "hora",
+     "ini": 7.5,
+     "fin": 7.66,
+     "p": 0.992
+    },
+    {
+     "w": "después,",
+     "ini": 7.66,
+     "fin": 8.0,
+     "p": 0.988
+    },
+    {
+     "w": "allí",
+     "ini": 8.34,
+     "fin": 8.58,
+     "p": 0.994
+    },
+    {
+     "w": "solo",
+     "ini": 8.58,
+     "fin": 8.84,
+     "p": 0.499
+    },
+    {
+     "w": "había",
+     "ini": 8.84,
+     "fin": 9.14,
+     "p": 0.993
+    },
+    {
+     "w": "agua.",
+     "ini": 9.14,
+     "fin": 9.5,
+     "p": 0.999
+    }
+   ],
+   "frases": [
+    {
+     "id": "E09b",
+     "texto": "Mackintosh conoce ese hielo. Siete años antes se rompió a su alrededor. Saltó a tierra, y un cuarto de hora después allí solo había agua.",
+     "ini": 0.68,
+     "fin": 9.5
+    }
+   ],
+   "final_db": -73.2,
+   "pico_db": -13.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.9,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 32.66,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.969,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.984,
+ "media_expr_st": 3.507,
+ "media_f0_hz": 96.667
+}

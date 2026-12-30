@@ -1,0 +1,1266 @@
+{
+ "guion": "ross1_01.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r01_2",
+   "texto": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses. En tierra quedan diez hombres. El barco se ha llevado casi todo lo demás: la ropa, el equipo y buena parte de la comida.",
+   "elegida": 2,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.9,
+     "dur_s": 13.36,
+     "vocales_s": 4.87,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses.  En tierra quedan diez hombres. El barco se ha llevado casi todo lo demás. La ropa, el equipo y buena parte de la comida."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.86,
+     "dur_s": 15.28,
+     "vocales_s": 4.25,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses. En tierra quedan diez hombres.  El barco se ha llevado casi todo lo demás. La ropa, el equipo y buena parte de la comida."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 103,
+     "expr_st": 3.03,
+     "dur_s": 14.08,
+     "vocales_s": 4.62,
+     "atasco": false,
+     "total": 2.942,
+     "transcripcion": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses.  En tierra quedan diez hombres. El barco se ha llevado casi todo lo demás. La ropa, el equipo y buena parte de la comida."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 95,
+     "expr_st": 2.23,
+     "dur_s": 14.16,
+     "vocales_s": 4.59,
+     "atasco": false,
+     "total": 2.824,
+     "transcripcion": "Es mayo de 1915.  En la Antártida ha empezado una noche que dura cuatro meses.  En tierra quedan diez hombres.  El barco se ha llevado casi todo lo demás.  La ropa, el equipo y buena parte de la comida."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 93,
+     "expr_st": 2.63,
+     "dur_s": 13.28,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.881,
+     "transcripcion": "Es mayo de 1915, en la Antártida ha empezado una noche que dura cuatro meses, en tierra  quedan diez hombres, el barco se ha llevado casi todo lo demás, la ropa, el equipo y  buena parte de la comida."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 103,
+     "expr_st": 2.65,
+     "dur_s": 14.4,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.886,
+     "transcripcion": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses. En tierra quedan  diez hombres. El barco se ha llevado casi todo lo demás. La ropa, el equipo y buena parte de la comida."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.737
+    },
+    {
+     "w": "mayo",
+     "ini": 0.66,
+     "fin": 0.92,
+     "p": 0.903
+    },
+    {
+     "w": "de",
+     "ini": 0.92,
+     "fin": 1.08,
+     "p": 0.993
+    },
+    {
+     "w": "1915.",
+     "ini": 1.08,
+     "fin": 2.12,
+     "p": 0.985
+    },
+    {
+     "w": "En",
+     "ini": 2.9,
+     "fin": 3.12,
+     "p": 0.989
+    },
+    {
+     "w": "la",
+     "ini": 3.12,
+     "fin": 3.22,
+     "p": 0.845
+    },
+    {
+     "w": "Antártida",
+     "ini": 3.22,
+     "fin": 3.68,
+     "p": 0.952
+    },
+    {
+     "w": "ha",
+     "ini": 3.68,
+     "fin": 3.84,
+     "p": 0.994
+    },
+    {
+     "w": "empezado",
+     "ini": 3.84,
+     "fin": 4.3,
+     "p": 0.998
+    },
+    {
+     "w": "una",
+     "ini": 4.3,
+     "fin": 4.46,
+     "p": 0.997
+    },
+    {
+     "w": "noche",
+     "ini": 4.46,
+     "fin": 4.72,
+     "p": 0.999
+    },
+    {
+     "w": "que",
+     "ini": 4.72,
+     "fin": 4.92,
+     "p": 0.998
+    },
+    {
+     "w": "dura",
+     "ini": 4.92,
+     "fin": 5.14,
+     "p": 0.996
+    },
+    {
+     "w": "cuatro",
+     "ini": 5.14,
+     "fin": 5.4,
+     "p": 0.927
+    },
+    {
+     "w": "meses.",
+     "ini": 5.4,
+     "fin": 5.78,
+     "p": 0.999
+    },
+    {
+     "w": "En",
+     "ini": 6.58,
+     "fin": 6.7,
+     "p": 0.991
+    },
+    {
+     "w": "tierra",
+     "ini": 6.7,
+     "fin": 6.98,
+     "p": 0.844
+    },
+    {
+     "w": "quedan",
+     "ini": 6.98,
+     "fin": 7.38,
+     "p": 0.995
+    },
+    {
+     "w": "diez",
+     "ini": 7.38,
+     "fin": 7.56,
+     "p": 0.565
+    },
+    {
+     "w": "hombres.",
+     "ini": 7.56,
+     "fin": 7.88,
+     "p": 0.998
+    },
+    {
+     "w": "El",
+     "ini": 8.64,
+     "fin": 8.78,
+     "p": 0.992
+    },
+    {
+     "w": "barco",
+     "ini": 8.78,
+     "fin": 9.08,
+     "p": 0.997
+    },
+    {
+     "w": "se",
+     "ini": 9.08,
+     "fin": 9.24,
+     "p": 0.996
+    },
+    {
+     "w": "ha",
+     "ini": 9.24,
+     "fin": 9.3,
+     "p": 0.998
+    },
+    {
+     "w": "llevado",
+     "ini": 9.3,
+     "fin": 9.64,
+     "p": 0.998
+    },
+    {
+     "w": "casi",
+     "ini": 9.64,
+     "fin": 9.88,
+     "p": 0.997
+    },
+    {
+     "w": "todo",
+     "ini": 9.88,
+     "fin": 10.18,
+     "p": 0.998
+    },
+    {
+     "w": "lo",
+     "ini": 10.18,
+     "fin": 10.38,
+     "p": 0.998
+    },
+    {
+     "w": "demás.",
+     "ini": 10.38,
+     "fin": 10.62,
+     "p": 0.997
+    },
+    {
+     "w": "La",
+     "ini": 11.24,
+     "fin": 11.36,
+     "p": 0.967
+    },
+    {
+     "w": "ropa,",
+     "ini": 11.36,
+     "fin": 11.74,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 12.02,
+     "fin": 12.12,
+     "p": 0.999
+    },
+    {
+     "w": "equipo",
+     "ini": 12.12,
+     "fin": 12.46,
+     "p": 0.999
+    },
+    {
+     "w": "y",
+     "ini": 12.46,
+     "fin": 12.76,
+     "p": 0.919
+    },
+    {
+     "w": "buena",
+     "ini": 12.76,
+     "fin": 12.98,
+     "p": 0.997
+    },
+    {
+     "w": "parte",
+     "ini": 12.98,
+     "fin": 13.26,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 13.26,
+     "fin": 13.44,
+     "p": 1.0
+    },
+    {
+     "w": "la",
+     "ini": 13.44,
+     "fin": 13.54,
+     "p": 0.998
+    },
+    {
+     "w": "comida.",
+     "ini": 13.54,
+     "fin": 13.76,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E01d",
+     "texto": "Es mayo de 1915. En la Antártida ha empezado una noche que dura cuatro meses.",
+     "ini": 0.0,
+     "fin": 5.78
+    },
+    {
+     "id": "E01e",
+     "texto": "En tierra quedan diez hombres. El barco se ha llevado casi todo lo demás: la ropa, el equipo y buena parte de la comida.",
+     "ini": 6.58,
+     "fin": 13.76
+    }
+   ],
+   "final_db": -52.9,
+   "pico_db": -12.7
+  },
+  {
+   "id": "r05_1",
+   "texto": "El 22 de enero, Arnold Spencer-Smith no puede dar un paso más. Es el sacerdote y el fotógrafo del grupo. Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta.",
+   "elegida": 4,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 102,
+     "expr_st": 2.82,
+     "dur_s": 12.56,
+     "vocales_s": 4.54,
+     "atasco": false,
+     "total": 2.912,
+     "transcripcion": "El 22 de enero Arnold Spencer Smith no puede dar un paso más.  Es el sacerdote y el fotógrafo del grupo.  Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 100,
+     "expr_st": 2.8,
+     "dur_s": 12.4,
+     "vocales_s": 4.6,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "El 22 de enero Arnold Spencer Smith no puede dar un paso más.  Es el sacerdote y el fotógrafo del grupo.  Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 99,
+     "expr_st": 3.18,
+     "dur_s": 12.88,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.966,
+     "transcripcion": "El 22 de enero Arnold Spencer Smith no puede dar un paso más, es el sacerdote y el fotógrafo  del grupo. Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 105,
+     "expr_st": 3.12,
+     "dur_s": 11.68,
+     "vocales_s": 4.88,
+     "atasco": false,
+     "total": 2.955,
+     "transcripcion": "El 22 de enero, Arnold Spencer Smith, no puede dar un paso más, es el sacerdote y el  fotógrafo del grupo. Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 101,
+     "expr_st": 3.32,
+     "dur_s": 12.64,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.986,
+     "transcripcion": "El 22 de enero Arnold Spencer Smith no puede dar un paso más.  Es el sacerdote y el fotógrafo del grupo.  Les pide que lo dejen allí en una tienda y que lo recojan a la vuelta."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 107,
+     "expr_st": 2.86,
+     "dur_s": 13.04,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 2.917,
+     "transcripcion": "El 22 de enero Arnold Spencer Smith no puede dar un paso más. Es el sacerdote y el fotógrafo del grupo.  Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0.0,
+     "fin": 0.66,
+     "p": 0.88
+    },
+    {
+     "w": "22",
+     "ini": 0.66,
+     "fin": 1.08,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 1.08,
+     "fin": 1.3,
+     "p": 0.997
+    },
+    {
+     "w": "enero",
+     "ini": 1.3,
+     "fin": 1.68,
+     "p": 0.966
+    },
+    {
+     "w": "Arnold",
+     "ini": 1.68,
+     "fin": 2.12,
+     "p": 0.723
+    },
+    {
+     "w": "Spencer",
+     "ini": 2.12,
+     "fin": 2.6,
+     "p": 0.952
+    },
+    {
+     "w": "Smith",
+     "ini": 2.6,
+     "fin": 2.96,
+     "p": 0.833
+    },
+    {
+     "w": "no",
+     "ini": 2.96,
+     "fin": 3.54,
+     "p": 0.959
+    },
+    {
+     "w": "puede",
+     "ini": 3.54,
+     "fin": 3.76,
+     "p": 0.998
+    },
+    {
+     "w": "dar",
+     "ini": 3.76,
+     "fin": 3.98,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 3.98,
+     "fin": 4.12,
+     "p": 0.997
+    },
+    {
+     "w": "paso",
+     "ini": 4.12,
+     "fin": 4.34,
+     "p": 0.996
+    },
+    {
+     "w": "más.",
+     "ini": 4.34,
+     "fin": 4.62,
+     "p": 0.972
+    },
+    {
+     "w": "Es",
+     "ini": 5.32,
+     "fin": 5.58,
+     "p": 0.978
+    },
+    {
+     "w": "el",
+     "ini": 5.58,
+     "fin": 5.7,
+     "p": 0.998
+    },
+    {
+     "w": "sacerdote",
+     "ini": 5.7,
+     "fin": 6.28,
+     "p": 0.997
+    },
+    {
+     "w": "y",
+     "ini": 6.28,
+     "fin": 6.54,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 6.54,
+     "fin": 6.66,
+     "p": 0.999
+    },
+    {
+     "w": "fotógrafo",
+     "ini": 6.66,
+     "fin": 7.24,
+     "p": 0.991
+    },
+    {
+     "w": "del",
+     "ini": 7.24,
+     "fin": 7.32,
+     "p": 0.997
+    },
+    {
+     "w": "grupo.",
+     "ini": 7.32,
+     "fin": 7.6,
+     "p": 0.995
+    },
+    {
+     "w": "Les",
+     "ini": 8.24,
+     "fin": 8.42,
+     "p": 0.935
+    },
+    {
+     "w": "pide",
+     "ini": 8.42,
+     "fin": 8.72,
+     "p": 0.996
+    },
+    {
+     "w": "que",
+     "ini": 8.72,
+     "fin": 8.84,
+     "p": 0.999
+    },
+    {
+     "w": "lo",
+     "ini": 8.84,
+     "fin": 8.98,
+     "p": 0.998
+    },
+    {
+     "w": "dejen",
+     "ini": 8.98,
+     "fin": 9.28,
+     "p": 0.99
+    },
+    {
+     "w": "allí",
+     "ini": 9.28,
+     "fin": 9.58,
+     "p": 0.978
+    },
+    {
+     "w": "en",
+     "ini": 9.58,
+     "fin": 10.06,
+     "p": 0.622
+    },
+    {
+     "w": "una",
+     "ini": 10.06,
+     "fin": 10.22,
+     "p": 0.998
+    },
+    {
+     "w": "tienda",
+     "ini": 10.22,
+     "fin": 10.62,
+     "p": 0.998
+    },
+    {
+     "w": "y",
+     "ini": 10.62,
+     "fin": 11.16,
+     "p": 0.911
+    },
+    {
+     "w": "que",
+     "ini": 11.16,
+     "fin": 11.26,
+     "p": 0.997
+    },
+    {
+     "w": "lo",
+     "ini": 11.26,
+     "fin": 11.4,
+     "p": 0.996
+    },
+    {
+     "w": "recojan",
+     "ini": 11.4,
+     "fin": 11.86,
+     "p": 0.838
+    },
+    {
+     "w": "a",
+     "ini": 11.86,
+     "fin": 11.94,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 11.94,
+     "fin": 12.0,
+     "p": 0.999
+    },
+    {
+     "w": "vuelta.",
+     "ini": 12.0,
+     "fin": 12.26,
+     "p": 0.989
+    }
+   ],
+   "frases": [
+    {
+     "id": "E05a",
+     "texto": "El 22 de enero, Arnold Spencer-Smith no puede dar un paso más. Es el sacerdote y el fotógrafo del grupo.",
+     "ini": 0.0,
+     "fin": 7.6
+    },
+    {
+     "id": "E05b",
+     "texto": "Les pide que lo dejen allí, en una tienda, y que lo recojan a la vuelta.",
+     "ini": 8.24,
+     "fin": 12.26
+    }
+   ],
+   "final_db": -85.2,
+   "pico_db": -11.4
+  },
+  {
+   "id": "r08_3",
+   "texto": "Dejan a Hayward a salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.905,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 94,
+     "expr_st": 2.55,
+     "dur_s": 7.04,
+     "vocales_s": 4.4,
+     "atasco": false,
+     "total": 2.773,
+     "transcripcion": "Dejan a J-Ward a salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.9,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.997,
+     "f0_hz": 100,
+     "expr_st": 2.92,
+     "dur_s": 6.88,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.823,
+     "transcripcion": "Dejan a Jay guarda salvo y vuelven a por el capitán, lo encuentran vivo, de pie, fuera de la tienda."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.9,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 107,
+     "expr_st": 3.05,
+     "dur_s": 7.36,
+     "vocales_s": 4.21,
+     "atasco": false,
+     "total": 2.843,
+     "transcripcion": "Dejan a Jay guarda salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.9,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 100,
+     "expr_st": 3.06,
+     "dur_s": 7.52,
+     "vocales_s": 4.12,
+     "atasco": false,
+     "total": 2.845,
+     "transcripcion": "Dejan a Jay guarda salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.905,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 101,
+     "expr_st": 2.97,
+     "dur_s": 7.12,
+     "vocales_s": 4.35,
+     "atasco": false,
+     "total": 2.836,
+     "transcripcion": "Dejan a J-Guard a salvo y vuelven a por el capitán, lo encuentran vivo, de pie, fuera de la tienda."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.9,
+     "parecido_ref": 0.99,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 2.61,
+     "dur_s": 7.68,
+     "vocales_s": 4.04,
+     "atasco": false,
+     "total": 2.776,
+     "transcripcion": "Dejan a J-Guarda salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Dejan",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.911
+    },
+    {
+     "w": "a",
+     "ini": 0.94,
+     "fin": 1.06,
+     "p": 0.978
+    },
+    {
+     "w": "Jay",
+     "ini": 1.06,
+     "fin": 1.22,
+     "p": 0.544
+    },
+    {
+     "w": "guarda",
+     "ini": 1.22,
+     "fin": 1.6,
+     "p": 0.895
+    },
+    {
+     "w": "salvo",
+     "ini": 1.6,
+     "fin": 2.04,
+     "p": 0.994
+    },
+    {
+     "w": "y",
+     "ini": 2.04,
+     "fin": 2.4,
+     "p": 0.864
+    },
+    {
+     "w": "vuelven",
+     "ini": 2.4,
+     "fin": 2.76,
+     "p": 0.955
+    },
+    {
+     "w": "a",
+     "ini": 2.76,
+     "fin": 2.86,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 2.86,
+     "fin": 3.0,
+     "p": 0.981
+    },
+    {
+     "w": "el",
+     "ini": 3.0,
+     "fin": 3.1,
+     "p": 0.998
+    },
+    {
+     "w": "capitán.",
+     "ini": 3.1,
+     "fin": 3.56,
+     "p": 0.906
+    },
+    {
+     "w": "Lo",
+     "ini": 4.46,
+     "fin": 4.54,
+     "p": 0.932
+    },
+    {
+     "w": "encuentran",
+     "ini": 4.54,
+     "fin": 4.98,
+     "p": 0.998
+    },
+    {
+     "w": "vivo,",
+     "ini": 4.98,
+     "fin": 5.24,
+     "p": 0.985
+    },
+    {
+     "w": "de",
+     "ini": 5.84,
+     "fin": 5.92,
+     "p": 0.99
+    },
+    {
+     "w": "pie,",
+     "ini": 5.92,
+     "fin": 6.18,
+     "p": 0.992
+    },
+    {
+     "w": "fuera",
+     "ini": 6.52,
+     "fin": 6.8,
+     "p": 0.993
+    },
+    {
+     "w": "de",
+     "ini": 6.8,
+     "fin": 7.02,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 7.02,
+     "fin": 7.12,
+     "p": 0.999
+    },
+    {
+     "w": "tienda.",
+     "ini": 7.12,
+     "fin": 7.4,
+     "p": 0.997
+    }
+   ],
+   "frases": [
+    {
+     "id": "E08f",
+     "texto": "Dejan a Hayward a salvo y vuelven a por el capitán. Lo encuentran vivo, de pie, fuera de la tienda.",
+     "ini": 0.0,
+     "fin": 7.4
+    }
+   ],
+   "final_db": -27.1,
+   "pico_db": -12.4
+  },
+  {
+   "id": "r12_3",
+   "texto": "La cabaña sigue en pie. Los tres nombres siguen en la pared. Y en algún lugar, bajo el hielo, sigue la comida. No consta que nadie la recogiera. De todo aquel plan, solo una parte salió como estaba previsto.",
+   "elegida": 0,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.974,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 107,
+     "expr_st": 3.76,
+     "dur_s": 15.28,
+     "vocales_s": 4.45,
+     "atasco": false,
+     "total": 3.025,
+     "transcripcion": "La cabaña sigue en pie, los tres nombres siguen en la pared, y en algún lugar, bajo el hielo, sigue la comida.  No consta que nadie la recogiera, de todo aquel plan, sólo una parte salió como estaba previsto."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 96,
+     "expr_st": 2.81,
+     "dur_s": 13.84,
+     "vocales_s": 4.91,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "La cabaña sigue en pie. Los tres nombres siguen en la pared, y en algún lugar, bajo el hielo, sigue la comida.  No consta que nadie la recogiera. De todo aquel plan, sólo una parte salió como estaba previsto."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.974,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 104,
+     "expr_st": 3.13,
+     "dur_s": 13.92,
+     "vocales_s": 4.89,
+     "atasco": false,
+     "total": 2.933,
+     "transcripcion": "La cabaña sigue en pie. Los tres nombres siguen en la pared y en algún lugar, bajo el hielo, sigue la comida.  No consta que nadie la recogiera. De todo aquel plan, sólo una parte salió como estaba previsto."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 101,
+     "expr_st": 2.81,
+     "dur_s": 14.4,
+     "vocales_s": 4.72,
+     "atasco": false,
+     "total": 2.883,
+     "transcripcion": "La cabaña sigue en pie. Los tres nombres siguen en la pared, y en algún lugar, bajo el hielo, sigue la comida.  No consta que nadie la recogiera. De todo aquel plan, sólo una parte salió como estaba previsto."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.974,
+     "parecido_ref": 0.991,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 100,
+     "expr_st": 2.92,
+     "dur_s": 14.64,
+     "vocales_s": 4.64,
+     "atasco": false,
+     "total": 2.898,
+     "transcripcion": "La cabaña sigue en pie. Los tres nombres siguen en la pared y en algún lugar, bajo el hielo, sigue la comida.  No consta que nadie la recogiera. De todo aquel plan, sólo una parte salió como estaba previsto."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.974,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 97,
+     "expr_st": 3.05,
+     "dur_s": 14.32,
+     "vocales_s": 4.75,
+     "atasco": false,
+     "total": 2.92,
+     "transcripcion": "La cabaña sigue en pie. Los tres nombres siguen en la pared, y en algún lugar, bajo el hielo, sigue la comida.  No consta que nadie la recogiera. De todo aquel plan, sólo una parte salió como estaba previsto."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 0.0,
+     "fin": 0.86,
+     "p": 0.894
+    },
+    {
+     "w": "cabaña",
+     "ini": 0.86,
+     "fin": 1.28,
+     "p": 0.966
+    },
+    {
+     "w": "sigue",
+     "ini": 1.28,
+     "fin": 1.54,
+     "p": 0.993
+    },
+    {
+     "w": "en",
+     "ini": 1.54,
+     "fin": 1.68,
+     "p": 0.99
+    },
+    {
+     "w": "pie,",
+     "ini": 1.68,
+     "fin": 1.86,
+     "p": 0.986
+    },
+    {
+     "w": "los",
+     "ini": 2.7,
+     "fin": 2.84,
+     "p": 0.979
+    },
+    {
+     "w": "tres",
+     "ini": 2.84,
+     "fin": 3.1,
+     "p": 0.945
+    },
+    {
+     "w": "nombres",
+     "ini": 3.1,
+     "fin": 3.46,
+     "p": 0.789
+    },
+    {
+     "w": "siguen",
+     "ini": 3.46,
+     "fin": 3.84,
+     "p": 0.997
+    },
+    {
+     "w": "en",
+     "ini": 3.84,
+     "fin": 3.94,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 3.94,
+     "fin": 4.06,
+     "p": 0.998
+    },
+    {
+     "w": "pared,",
+     "ini": 4.06,
+     "fin": 4.38,
+     "p": 0.995
+    },
+    {
+     "w": "y",
+     "ini": 5.06,
+     "fin": 5.36,
+     "p": 0.987
+    },
+    {
+     "w": "en",
+     "ini": 5.36,
+     "fin": 5.46,
+     "p": 0.956
+    },
+    {
+     "w": "algún",
+     "ini": 5.46,
+     "fin": 5.68,
+     "p": 0.996
+    },
+    {
+     "w": "lugar,",
+     "ini": 5.68,
+     "fin": 6.02,
+     "p": 0.999
+    },
+    {
+     "w": "bajo",
+     "ini": 6.5,
+     "fin": 6.68,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 6.68,
+     "fin": 6.84,
+     "p": 0.999
+    },
+    {
+     "w": "hielo,",
+     "ini": 6.84,
+     "fin": 7.24,
+     "p": 0.998
+    },
+    {
+     "w": "sigue",
+     "ini": 7.64,
+     "fin": 7.78,
+     "p": 0.988
+    },
+    {
+     "w": "la",
+     "ini": 7.78,
+     "fin": 7.94,
+     "p": 0.995
+    },
+    {
+     "w": "comida.",
+     "ini": 7.94,
+     "fin": 8.28,
+     "p": 0.997
+    },
+    {
+     "w": "No",
+     "ini": 9.26,
+     "fin": 9.5,
+     "p": 0.986
+    },
+    {
+     "w": "consta",
+     "ini": 9.5,
+     "fin": 9.92,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 9.92,
+     "fin": 10.02,
+     "p": 0.999
+    },
+    {
+     "w": "nadie",
+     "ini": 10.02,
+     "fin": 10.22,
+     "p": 1.0
+    },
+    {
+     "w": "la",
+     "ini": 10.22,
+     "fin": 10.38,
+     "p": 0.996
+    },
+    {
+     "w": "recogiera,",
+     "ini": 10.38,
+     "fin": 10.88,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 11.58,
+     "fin": 11.72,
+     "p": 0.987
+    },
+    {
+     "w": "todo",
+     "ini": 11.72,
+     "fin": 11.9,
+     "p": 0.998
+    },
+    {
+     "w": "aquel",
+     "ini": 11.9,
+     "fin": 12.18,
+     "p": 0.991
+    },
+    {
+     "w": "plan,",
+     "ini": 12.18,
+     "fin": 12.44,
+     "p": 0.996
+    },
+    {
+     "w": "sólo",
+     "ini": 12.9,
+     "fin": 13.08,
+     "p": 0.427
+    },
+    {
+     "w": "una",
+     "ini": 13.08,
+     "fin": 13.32,
+     "p": 0.999
+    },
+    {
+     "w": "parte",
+     "ini": 13.32,
+     "fin": 13.6,
+     "p": 0.999
+    },
+    {
+     "w": "salió",
+     "ini": 13.6,
+     "fin": 14.0,
+     "p": 0.994
+    },
+    {
+     "w": "como",
+     "ini": 14.0,
+     "fin": 14.22,
+     "p": 0.986
+    },
+    {
+     "w": "estaba",
+     "ini": 14.22,
+     "fin": 14.5,
+     "p": 0.998
+    },
+    {
+     "w": "previsto.",
+     "ini": 14.5,
+     "fin": 14.98,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "E12d",
+     "texto": "La cabaña sigue en pie. Los tres nombres siguen en la pared.",
+     "ini": 0.0,
+     "fin": 4.38
+    },
+    {
+     "id": "E12e",
+     "texto": "Y en algún lugar, bajo el hielo, sigue la comida. No consta que nadie la recogiera.",
+     "ini": 5.06,
+     "fin": 10.88
+    },
+    {
+     "id": "E12f",
+     "texto": "De todo aquel plan, solo una parte salió como estaba previsto.",
+     "ini": 11.58,
+     "fin": 14.98
+    }
+   ],
+   "final_db": -63.0,
+   "pico_db": -11.3
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -0.6,
+  "duracion_s": 50.38,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.968,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.991,
+ "media_expr_st": 3.292,
+ "media_f0_hz": 102.75
+}

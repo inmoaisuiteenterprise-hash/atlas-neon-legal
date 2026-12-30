@@ -1,0 +1,875 @@
+{
+ "guion": "ross1_07.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r03_2",
+   "texto": "Llegan el 2 de junio, cubiertos de hollín, y es entonces cuando se enteran de que no hay barco. La cabaña tampoco era suya. La había construido el capitán Scott.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.967,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 94,
+     "expr_st": 2.78,
+     "dur_s": 11.28,
+     "vocales_s": 4.43,
+     "atasco": false,
+     "total": 2.874,
+     "transcripcion": "Llegan el 2 de junio, cubiertos de ojín, y es entonces cuando se enteran de que no hay barco.  La cabaña tampoco era suya. La había construido el Capitán Scott."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.967,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 94,
+     "expr_st": 2.84,
+     "dur_s": 11.44,
+     "vocales_s": 4.37,
+     "atasco": false,
+     "total": 2.882,
+     "transcripcion": "Llegan el 2 de junio, cubiertos de ojín, y es entonces cuando se enteran de que no hay barco.  La cabaña tampoco era suya. La había construido el Capitán Scott."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.967,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 101,
+     "expr_st": 2.8,
+     "dur_s": 11.52,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.876,
+     "transcripcion": "Llegan el 2 de junio, cubiertos de ojín, y es entonces cuando se enteran de que no hay barco.  La cabaña tampoco era suya. La había construido el Capitán Scott."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.967,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.989,
+     "f0_hz": 98,
+     "expr_st": 3.12,
+     "dur_s": 11.2,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.923,
+     "transcripcion": "Llegan el 2 de junio, cubiertos de Eugene, y es entonces cuando se enteran de que no hay barco.  La cabaña tampoco era suya. La había construido el capitán Scott."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.967,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.82,
+     "dur_s": 12.32,
+     "vocales_s": 4.06,
+     "atasco": false,
+     "total": 2.879,
+     "transcripcion": "Llegan el 2 de junio, cubiertos de ojín, y es entonces cuando se enteran de que no hay barco.  La cabaña tampoco era suya. La había construido el capitán Scott."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.967,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 2.86,
+     "dur_s": 10.72,
+     "vocales_s": 4.66,
+     "atasco": false,
+     "total": 2.885,
+     "transcripcion": "Llegan el 2 de junio, cubiertos de Ojin, y es entonces cuando se enteran de que no hay barco.  La cabaña tampoco era suya, la había construido el Capitán Scott."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Llegan",
+     "ini": 0.0,
+     "fin": 1.0,
+     "p": 0.898
+    },
+    {
+     "w": "el",
+     "ini": 1.0,
+     "fin": 1.16,
+     "p": 0.987
+    },
+    {
+     "w": "2",
+     "ini": 1.16,
+     "fin": 1.32,
+     "p": 0.936
+    },
+    {
+     "w": "de",
+     "ini": 1.32,
+     "fin": 1.46,
+     "p": 0.994
+    },
+    {
+     "w": "junio,",
+     "ini": 1.46,
+     "fin": 1.9,
+     "p": 0.933
+    },
+    {
+     "w": "cubiertos",
+     "ini": 2.2,
+     "fin": 2.74,
+     "p": 0.986
+    },
+    {
+     "w": "de",
+     "ini": 2.74,
+     "fin": 2.84,
+     "p": 0.996
+    },
+    {
+     "w": "Eugene,",
+     "ini": 2.84,
+     "fin": 3.0,
+     "p": 0.17
+    },
+    {
+     "w": "y",
+     "ini": 3.58,
+     "fin": 3.62,
+     "p": 0.964
+    },
+    {
+     "w": "es",
+     "ini": 3.62,
+     "fin": 3.74,
+     "p": 0.994
+    },
+    {
+     "w": "entonces",
+     "ini": 3.74,
+     "fin": 4.06,
+     "p": 0.993
+    },
+    {
+     "w": "cuando",
+     "ini": 4.06,
+     "fin": 4.38,
+     "p": 0.985
+    },
+    {
+     "w": "se",
+     "ini": 4.38,
+     "fin": 4.64,
+     "p": 0.995
+    },
+    {
+     "w": "enteran",
+     "ini": 4.64,
+     "fin": 5.04,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 5.04,
+     "fin": 5.18,
+     "p": 0.974
+    },
+    {
+     "w": "que",
+     "ini": 5.18,
+     "fin": 5.28,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 5.28,
+     "fin": 5.46,
+     "p": 0.994
+    },
+    {
+     "w": "hay",
+     "ini": 5.46,
+     "fin": 5.58,
+     "p": 0.998
+    },
+    {
+     "w": "barco.",
+     "ini": 5.58,
+     "fin": 5.94,
+     "p": 0.997
+    },
+    {
+     "w": "La",
+     "ini": 6.56,
+     "fin": 6.8,
+     "p": 0.96
+    },
+    {
+     "w": "cabaña",
+     "ini": 6.8,
+     "fin": 7.18,
+     "p": 0.936
+    },
+    {
+     "w": "tampoco",
+     "ini": 7.18,
+     "fin": 7.44,
+     "p": 0.989
+    },
+    {
+     "w": "era",
+     "ini": 7.44,
+     "fin": 7.74,
+     "p": 0.995
+    },
+    {
+     "w": "suya.",
+     "ini": 7.74,
+     "fin": 8.16,
+     "p": 0.994
+    },
+    {
+     "w": "La",
+     "ini": 9.02,
+     "fin": 9.2,
+     "p": 0.939
+    },
+    {
+     "w": "había",
+     "ini": 9.2,
+     "fin": 9.38,
+     "p": 0.985
+    },
+    {
+     "w": "construido",
+     "ini": 9.38,
+     "fin": 10.0,
+     "p": 0.984
+    },
+    {
+     "w": "el",
+     "ini": 10.0,
+     "fin": 10.14,
+     "p": 0.994
+    },
+    {
+     "w": "capitán",
+     "ini": 10.14,
+     "fin": 10.52,
+     "p": 0.814
+    },
+    {
+     "w": "Scott.",
+     "ini": 10.52,
+     "fin": 10.78,
+     "p": 0.948
+    }
+   ],
+   "frases": [
+    {
+     "id": "E03b",
+     "texto": "Llegan el 2 de junio, cubiertos de hollín, y es entonces cuando se enteran de que no hay barco.",
+     "ini": 0.0,
+     "fin": 5.94
+    },
+    {
+     "id": "E03c",
+     "texto": "La cabaña tampoco era suya. La había construido el capitán Scott.",
+     "ini": 6.56,
+     "fin": 10.78
+    }
+   ],
+   "final_db": -76.8,
+   "pico_db": -12.9
+  },
+  {
+   "id": "r06_2",
+   "texto": "Y el 18 de febrero, a unos veinte kilómetros del siguiente depósito, llega la tormenta. Durante cinco días no pueden salir de las tiendas. Se acaba el combustible. Casi se acaba la comida.",
+   "elegida": 5,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 100,
+     "expr_st": 2.43,
+     "dur_s": 11.84,
+     "vocales_s": 5.32,
+     "atasco": false,
+     "total": 2.824,
+     "transcripcion": "Y el 18 de febrero, a unos 20 kilómetros del siguiente depósito, llega la tormenta.  Durante cinco días no pueden salir de las tiendas.  Se acaba el combustible, casi se acaba la comida."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.939,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 98,
+     "expr_st": 3.03,
+     "dur_s": 13.2,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.884,
+     "transcripcion": "Y el 18 de febrero, a unos 20 kilómetros del siguiente depósito, llega la tormenta.  Durante 5 días no pueden salir de las tiendas, se acaba el combustible, casi se acaba la comida."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.939,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 95,
+     "expr_st": 2.93,
+     "dur_s": 12.8,
+     "vocales_s": 4.92,
+     "atasco": false,
+     "total": 2.867,
+     "transcripcion": "Y el 18 de febrero, a unos 20 kilómetros del siguiente depósito, llega la tormenta.  Durante 5 días no pueden salir de las tiendas.  Se acaba el combustible.  Casi se acaba la comida."
+    },
+    {
+     "toma": 3,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 2.85,
+     "dur_s": 12.96,
+     "vocales_s": 4.86,
+     "atasco": false,
+     "total": 2.887,
+     "transcripcion": "Y el 18 de febrero, a unos 20 kilómetros del siguiente depósito, llega la tormenta.  Durante cinco días no pueden salir de las tiendas.  Se acaba el combustible, casi se acaba la comida."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.97,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 96,
+     "expr_st": 3.1,
+     "dur_s": 12.72,
+     "vocales_s": 4.95,
+     "atasco": false,
+     "total": 2.925,
+     "transcripcion": "Y el 18 de febrero, a unos 20 kilómetros del siguiente depósito, llega la tormenta.  Durante cinco días no pueden salir de las tiendas.  Se acaba el combustible, casi se acaba la comida."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.97,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 3.31,
+     "dur_s": 13.44,
+     "vocales_s": 4.69,
+     "atasco": false,
+     "total": 2.957,
+     "transcripcion": "Y el 18 de febrero, a unos 20 kilómetros del siguiente depósito, llega la tormenta.  Durante cinco días no pueden salir de las tiendas.  Se acaba el combustible, casi se acaba la comida."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 0.0,
+     "fin": 0.74,
+     "p": 0.672
+    },
+    {
+     "w": "el",
+     "ini": 0.74,
+     "fin": 0.84,
+     "p": 0.992
+    },
+    {
+     "w": "18",
+     "ini": 0.84,
+     "fin": 1.24,
+     "p": 0.988
+    },
+    {
+     "w": "de",
+     "ini": 1.24,
+     "fin": 1.44,
+     "p": 0.996
+    },
+    {
+     "w": "febrero,",
+     "ini": 1.44,
+     "fin": 1.92,
+     "p": 0.983
+    },
+    {
+     "w": "a",
+     "ini": 2.3,
+     "fin": 2.52,
+     "p": 0.989
+    },
+    {
+     "w": "unos",
+     "ini": 2.52,
+     "fin": 2.68,
+     "p": 0.998
+    },
+    {
+     "w": "20",
+     "ini": 2.68,
+     "fin": 3.0,
+     "p": 0.957
+    },
+    {
+     "w": "kilómetros",
+     "ini": 3.0,
+     "fin": 3.58,
+     "p": 0.924
+    },
+    {
+     "w": "del",
+     "ini": 3.58,
+     "fin": 3.78,
+     "p": 0.984
+    },
+    {
+     "w": "siguiente",
+     "ini": 3.78,
+     "fin": 4.06,
+     "p": 0.995
+    },
+    {
+     "w": "depósito,",
+     "ini": 4.06,
+     "fin": 4.74,
+     "p": 0.981
+    },
+    {
+     "w": "llega",
+     "ini": 5.18,
+     "fin": 5.48,
+     "p": 0.993
+    },
+    {
+     "w": "la",
+     "ini": 5.48,
+     "fin": 5.66,
+     "p": 0.933
+    },
+    {
+     "w": "tormenta.",
+     "ini": 5.66,
+     "fin": 6.2,
+     "p": 0.995
+    },
+    {
+     "w": "Durante",
+     "ini": 6.88,
+     "fin": 7.36,
+     "p": 0.992
+    },
+    {
+     "w": "cinco",
+     "ini": 7.36,
+     "fin": 7.66,
+     "p": 0.669
+    },
+    {
+     "w": "días",
+     "ini": 7.66,
+     "fin": 7.98,
+     "p": 0.999
+    },
+    {
+     "w": "no",
+     "ini": 7.98,
+     "fin": 8.22,
+     "p": 0.963
+    },
+    {
+     "w": "pueden",
+     "ini": 8.22,
+     "fin": 8.5,
+     "p": 0.996
+    },
+    {
+     "w": "salir",
+     "ini": 8.5,
+     "fin": 8.76,
+     "p": 0.998
+    },
+    {
+     "w": "de",
+     "ini": 8.76,
+     "fin": 8.94,
+     "p": 0.998
+    },
+    {
+     "w": "las",
+     "ini": 8.94,
+     "fin": 9.08,
+     "p": 0.998
+    },
+    {
+     "w": "tiendas.",
+     "ini": 9.08,
+     "fin": 9.54,
+     "p": 0.998
+    },
+    {
+     "w": "Se",
+     "ini": 10.16,
+     "fin": 10.4,
+     "p": 0.976
+    },
+    {
+     "w": "acaba",
+     "ini": 10.4,
+     "fin": 10.66,
+     "p": 0.994
+    },
+    {
+     "w": "el",
+     "ini": 10.66,
+     "fin": 10.82,
+     "p": 0.999
+    },
+    {
+     "w": "combustible,",
+     "ini": 10.82,
+     "fin": 11.38,
+     "p": 0.999
+    },
+    {
+     "w": "casi",
+     "ini": 11.86,
+     "fin": 12.18,
+     "p": 0.993
+    },
+    {
+     "w": "se",
+     "ini": 12.18,
+     "fin": 12.36,
+     "p": 1.0
+    },
+    {
+     "w": "acaba",
+     "ini": 12.36,
+     "fin": 12.6,
+     "p": 0.995
+    },
+    {
+     "w": "la",
+     "ini": 12.6,
+     "fin": 12.74,
+     "p": 0.993
+    },
+    {
+     "w": "comida.",
+     "ini": 12.74,
+     "fin": 12.98,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E06c",
+     "texto": "Y el 18 de febrero, a unos veinte kilómetros del siguiente depósito, llega la tormenta.",
+     "ini": 0.0,
+     "fin": 6.2
+    },
+    {
+     "id": "E06d",
+     "texto": "Durante cinco días no pueden salir de las tiendas. Se acaba el combustible. Casi se acaba la comida.",
+     "ini": 6.88,
+     "fin": 12.98
+    }
+   ],
+   "final_db": -77.9,
+   "pico_db": -12.1
+  },
+  {
+   "id": "r09_5",
+   "texto": "No están hundidas. Están en relieve, como si alguien hubiera caminado por debajo del hielo. Las siguen. Un kilómetro. Dos. Tres. Y se acaban.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 98,
+     "expr_st": 2.96,
+     "dur_s": 10.88,
+     "vocales_s": 4.23,
+     "atasco": false,
+     "total": 2.893,
+     "transcripcion": "No están hundidas, están en relieve, como si alguien hubiera caminado por debajo del hielo.  La siguen, un kilómetro, dos, tres, y se acaban."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 98,
+     "expr_st": 2.79,
+     "dur_s": 10.96,
+     "vocales_s": 4.2,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "No están hundidas, están en relieve, como si alguien hubiera caminado por debajo del hielo.  Las siguen, un kilómetro, dos, tres y se acaban."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 100,
+     "expr_st": 3.33,
+     "dur_s": 11.2,
+     "vocales_s": 4.11,
+     "atasco": false,
+     "total": 2.948,
+     "transcripcion": "No están hundidas, están en relieve, como si alguien hubiera caminado por debajo del  hielo. La siguen, un kilómetro, dos, tres, y se acaban."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 97,
+     "expr_st": 3.22,
+     "dur_s": 10.08,
+     "vocales_s": 4.56,
+     "atasco": false,
+     "total": 2.973,
+     "transcripcion": "No están hundidas, están en relieve, como si alguien hubiera caminado por debajo del  hielo. Las siguen, un kilómetro, dos, tres, y se acaban."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.958,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.996,
+     "f0_hz": 100,
+     "expr_st": 3.19,
+     "dur_s": 10.4,
+     "vocales_s": 4.42,
+     "atasco": false,
+     "total": 2.927,
+     "transcripcion": "No están hundidas, están en relieve, como si alguien hubiera caminado por debajo del  hielo.  La siguen, un kilómetro, dos, tres, y se acaban."
+    },
+    {
+     "toma": 5,
+     "acierto": 0.958,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.995,
+     "f0_hz": 103,
+     "expr_st": 2.67,
+     "dur_s": 10.8,
+     "vocales_s": 4.26,
+     "atasco": false,
+     "total": 2.847,
+     "transcripcion": "No están hundidas, están en relieve, como si alguien hubiera caminado por debajo del  hielo.  La siguen, un kilómetro, dos, tres, y se acaban."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fin": 0.56,
+     "p": 0.681
+    },
+    {
+     "w": "están",
+     "ini": 0.56,
+     "fin": 0.8,
+     "p": 0.978
+    },
+    {
+     "w": "hundidas,",
+     "ini": 0.8,
+     "fin": 1.28,
+     "p": 0.996
+    },
+    {
+     "w": "están",
+     "ini": 1.8,
+     "fin": 1.98,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 1.98,
+     "fin": 2.14,
+     "p": 0.999
+    },
+    {
+     "w": "relieve,",
+     "ini": 2.14,
+     "fin": 2.46,
+     "p": 0.907
+    },
+    {
+     "w": "como",
+     "ini": 2.88,
+     "fin": 3.04,
+     "p": 0.995
+    },
+    {
+     "w": "si",
+     "ini": 3.04,
+     "fin": 3.2,
+     "p": 0.997
+    },
+    {
+     "w": "alguien",
+     "ini": 3.2,
+     "fin": 3.42,
+     "p": 0.995
+    },
+    {
+     "w": "hubiera",
+     "ini": 3.42,
+     "fin": 3.72,
+     "p": 0.995
+    },
+    {
+     "w": "caminado",
+     "ini": 3.72,
+     "fin": 4.22,
+     "p": 0.994
+    },
+    {
+     "w": "por",
+     "ini": 4.22,
+     "fin": 4.42,
+     "p": 0.998
+    },
+    {
+     "w": "debajo",
+     "ini": 4.42,
+     "fin": 4.76,
+     "p": 0.997
+    },
+    {
+     "w": "del",
+     "ini": 4.76,
+     "fin": 4.94,
+     "p": 0.987
+    },
+    {
+     "w": "hielo.",
+     "ini": 4.94,
+     "fin": 5.56,
+     "p": 0.995
+    },
+    {
+     "w": "Las",
+     "ini": 5.76,
+     "fin": 5.88,
+     "p": 0.534
+    },
+    {
+     "w": "siguen,",
+     "ini": 5.88,
+     "fin": 6.28,
+     "p": 0.989
+    },
+    {
+     "w": "un",
+     "ini": 6.66,
+     "fin": 6.82,
+     "p": 0.518
+    },
+    {
+     "w": "kilómetro,",
+     "ini": 6.82,
+     "fin": 7.36,
+     "p": 0.956
+    },
+    {
+     "w": "dos,",
+     "ini": 7.8,
+     "fin": 8.04,
+     "p": 0.903
+    },
+    {
+     "w": "tres,",
+     "ini": 8.58,
+     "fin": 8.9,
+     "p": 0.99
+    },
+    {
+     "w": "y",
+     "ini": 9.5,
+     "fin": 9.54,
+     "p": 0.989
+    },
+    {
+     "w": "se",
+     "ini": 9.54,
+     "fin": 9.64,
+     "p": 0.995
+    },
+    {
+     "w": "acaban.",
+     "ini": 9.64,
+     "fin": 10.0,
+     "p": 0.995
+    }
+   ],
+   "frases": [
+    {
+     "id": "E09h",
+     "texto": "No están hundidas. Están en relieve, como si alguien hubiera caminado por debajo del hielo.",
+     "ini": 0.0,
+     "fin": 5.56
+    },
+    {
+     "id": "E09i",
+     "texto": "Las siguen. Un kilómetro. Dos. Tres.",
+     "ini": 5.76,
+     "fin": 8.9
+    },
+    {
+     "id": "E09j",
+     "texto": "Y se acaban.",
+     "ini": 9.5,
+     "fin": 10.0
+    }
+   ],
+   "final_db": -32.1,
+   "pico_db": -12.7
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.8,
+  "ganancia_global_db": -0.2,
+  "duracion_s": 35.12,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 0.979,
+ "media_parecido_ref": 0.993,
+ "media_prob_idioma": 0.992,
+ "media_expr_st": 3.217,
+ "media_f0_hz": 97.333
+}

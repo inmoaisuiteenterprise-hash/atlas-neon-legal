@@ -1,0 +1,995 @@
+{
+ "guion": "ross1_13.json",
+ "idioma": "Spanish",
+ "modo": "clon",
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "xvec": false,
+ "bloques": [
+  {
+   "id": "r04_2",
+   "texto": "Van y vienen durante semanas, siempre por el mismo desierto blanco. Allí no hay nada que mirar. Un día ven un trineo volcado en la nieve. Junto a él hay una nota.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 94,
+     "expr_st": 2.56,
+     "dur_s": 10.72,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.873,
+     "transcripcion": "Van y vienen durante semanas, siempre por el mismo desierto blanco. Allí no hay nada que mirar.  Un día ven un trineo volcado en la nieve. Junto a él hay una nota."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.42,
+     "dur_s": 11.6,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 3.001,
+     "transcripcion": "Van y vienen durante semanas, siempre por el mismo desierto blanco, allí no hay nada  que mirar, un día ven un trineo volcado en la nieve, junto a él hay una nota."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.981,
+     "f0_hz": 98,
+     "expr_st": 2.48,
+     "dur_s": 10.72,
+     "vocales_s": 4.85,
+     "atasco": false,
+     "total": 2.862,
+     "transcripcion": "Van y vienen durante semanas, siempre por el mismo desierto blanco.  Allí no hay nada que mirar.  Un día ven un trineo volcado en la nieve.  Junto a él hay una nota."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.993,
+     "f0_hz": 97,
+     "expr_st": 2.69,
+     "dur_s": 11.52,
+     "vocales_s": 4.51,
+     "atasco": false,
+     "total": 2.892,
+     "transcripcion": "Van y vienen durante semanas, siempre por el mismo desierto blanco.  Allí no hay nada que mirar.  Un día ven un trineo volcado en la nieve.  Junto a él hay una nota."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 101,
+     "expr_st": 3.12,
+     "dur_s": 11.36,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.958,
+     "transcripcion": "Van y vienen durante semanas, siempre por el mismo desierto blanco.  Allí no hay nada que mirar.  Un día ven un trineo volcado en la nieve.  Junto a él hay una nota."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.994,
+     "f0_hz": 95,
+     "expr_st": 3.39,
+     "dur_s": 12.0,
+     "vocales_s": 4.33,
+     "atasco": false,
+     "total": 2.999,
+     "transcripcion": "Van y vienen durante semanas, siempre por el mismo desierto blanco.  Allí no hay nada que mirar.  Un día ven un trineo volcado en la nieve.  Junto a él hay una nota."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Van",
+     "ini": 0.62,
+     "fin": 1.1,
+     "p": 0.749
+    },
+    {
+     "w": "y",
+     "ini": 1.1,
+     "fin": 1.2,
+     "p": 0.995
+    },
+    {
+     "w": "vienen",
+     "ini": 1.2,
+     "fin": 1.42,
+     "p": 0.995
+    },
+    {
+     "w": "durante",
+     "ini": 1.42,
+     "fin": 1.7,
+     "p": 0.99
+    },
+    {
+     "w": "semanas,",
+     "ini": 1.7,
+     "fin": 2.26,
+     "p": 0.998
+    },
+    {
+     "w": "siempre",
+     "ini": 2.88,
+     "fin": 3.32,
+     "p": 0.898
+    },
+    {
+     "w": "por",
+     "ini": 3.32,
+     "fin": 3.56,
+     "p": 0.997
+    },
+    {
+     "w": "el",
+     "ini": 3.56,
+     "fin": 3.66,
+     "p": 1.0
+    },
+    {
+     "w": "mismo",
+     "ini": 3.66,
+     "fin": 3.9,
+     "p": 0.997
+    },
+    {
+     "w": "desierto",
+     "ini": 3.9,
+     "fin": 4.36,
+     "p": 0.985
+    },
+    {
+     "w": "blanco,",
+     "ini": 4.36,
+     "fin": 4.78,
+     "p": 0.997
+    },
+    {
+     "w": "allí",
+     "ini": 5.34,
+     "fin": 5.54,
+     "p": 0.8
+    },
+    {
+     "w": "no",
+     "ini": 5.54,
+     "fin": 5.74,
+     "p": 0.996
+    },
+    {
+     "w": "hay",
+     "ini": 5.74,
+     "fin": 5.86,
+     "p": 0.999
+    },
+    {
+     "w": "nada",
+     "ini": 5.86,
+     "fin": 6.08,
+     "p": 0.998
+    },
+    {
+     "w": "que",
+     "ini": 6.08,
+     "fin": 6.26,
+     "p": 0.996
+    },
+    {
+     "w": "mirar,",
+     "ini": 6.26,
+     "fin": 6.66,
+     "p": 0.999
+    },
+    {
+     "w": "un",
+     "ini": 7.22,
+     "fin": 7.42,
+     "p": 0.97
+    },
+    {
+     "w": "día",
+     "ini": 7.42,
+     "fin": 7.62,
+     "p": 0.996
+    },
+    {
+     "w": "ven",
+     "ini": 7.62,
+     "fin": 7.8,
+     "p": 0.989
+    },
+    {
+     "w": "un",
+     "ini": 7.8,
+     "fin": 7.94,
+     "p": 0.998
+    },
+    {
+     "w": "trineo",
+     "ini": 7.94,
+     "fin": 8.36,
+     "p": 0.973
+    },
+    {
+     "w": "volcado",
+     "ini": 8.36,
+     "fin": 8.78,
+     "p": 0.985
+    },
+    {
+     "w": "en",
+     "ini": 8.78,
+     "fin": 8.9,
+     "p": 0.996
+    },
+    {
+     "w": "la",
+     "ini": 8.9,
+     "fin": 9.0,
+     "p": 0.999
+    },
+    {
+     "w": "nieve,",
+     "ini": 9.0,
+     "fin": 9.3,
+     "p": 0.995
+    },
+    {
+     "w": "junto",
+     "ini": 9.88,
+     "fin": 10.08,
+     "p": 0.994
+    },
+    {
+     "w": "a",
+     "ini": 10.08,
+     "fin": 10.28,
+     "p": 0.996
+    },
+    {
+     "w": "él",
+     "ini": 10.28,
+     "fin": 10.44,
+     "p": 0.975
+    },
+    {
+     "w": "hay",
+     "ini": 10.44,
+     "fin": 10.74,
+     "p": 0.981
+    },
+    {
+     "w": "una",
+     "ini": 10.74,
+     "fin": 10.88,
+     "p": 0.997
+    },
+    {
+     "w": "nota.",
+     "ini": 10.88,
+     "fin": 11.12,
+     "p": 0.996
+    }
+   ],
+   "frases": [
+    {
+     "id": "E04c",
+     "texto": "Van y vienen durante semanas, siempre por el mismo desierto blanco. Allí no hay nada que mirar.",
+     "ini": 0.62,
+     "fin": 6.66
+    },
+    {
+     "id": "E04d",
+     "texto": "Un día ven un trineo volcado en la nieve. Junto a él hay una nota.",
+     "ini": 7.22,
+     "fin": 11.12
+    }
+   ],
+   "final_db": -89.7,
+   "pico_db": -10.9
+  },
+  {
+   "id": "r07_4",
+   "texto": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan. Tardan tres días en volver con la comida. Wild sale de la tienda a recibirlos. Dentro ya no queda comida.",
+   "elegida": 1,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 99,
+     "expr_st": 3.01,
+     "dur_s": 14.56,
+     "vocales_s": 4.53,
+     "atasco": false,
+     "total": 2.94,
+     "transcripcion": "Habían acampado a poco más de un kilómetro.  Con otro día de tormenta, escribe Joyce, no lo cuentan.  Tardan tres días en volver con la comida.  Wild sale de la tienda a recibirlos.  Dentro ya no queda comida."
+    },
+    {
+     "toma": 1,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.98,
+     "f0_hz": 103,
+     "expr_st": 3.39,
+     "dur_s": 14.8,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.998,
+     "transcripcion": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta,  escribe Joyce, no lo cuentan. Tardan tres días en volver con la comida. Wild sale de la  tienda a recibirlos. Dentro ya no queda comida."
+    },
+    {
+     "toma": 2,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.991,
+     "f0_hz": 99,
+     "expr_st": 3.38,
+     "dur_s": 14.24,
+     "vocales_s": 4.63,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce,  no lo cuentan. Tardan tres días en volver con la comida. Wild sale de la tienda a recibirlos.  Dentro ya no queda comida."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 3.38,
+     "dur_s": 15.04,
+     "vocales_s": 4.39,
+     "atasco": false,
+     "total": 2.995,
+     "transcripcion": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan.  Tardan tres días en volver con la comida. Wild sale de la tienda a recibirlos. Dentro ya no queda comida."
+    },
+    {
+     "toma": 4,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.987,
+     "f0_hz": 99,
+     "expr_st": 3.29,
+     "dur_s": 15.2,
+     "vocales_s": 4.34,
+     "atasco": false,
+     "total": 2.983,
+     "transcripcion": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta,  escribe Joyce, no lo cuentan, tardan tres días en volver con la comida.  Wild sale de la tienda a recibirlos. Dentro ya no queda comida."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.986,
+     "f0_hz": 98,
+     "expr_st": 2.78,
+     "dur_s": 13.76,
+     "vocales_s": 4.8,
+     "atasco": false,
+     "total": 2.908,
+     "transcripcion": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan.  Tardan tres días en volver con la comida. Wild sale de la tienda a recibirlos. Dentro ya no queda comida."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Habían",
+     "ini": 0.0,
+     "fin": 0.94,
+     "p": 0.762
+    },
+    {
+     "w": "acampado",
+     "ini": 0.94,
+     "fin": 1.44,
+     "p": 0.996
+    },
+    {
+     "w": "a",
+     "ini": 1.44,
+     "fin": 1.54,
+     "p": 0.997
+    },
+    {
+     "w": "poco",
+     "ini": 1.54,
+     "fin": 1.68,
+     "p": 0.999
+    },
+    {
+     "w": "más",
+     "ini": 1.68,
+     "fin": 1.94,
+     "p": 0.996
+    },
+    {
+     "w": "de",
+     "ini": 1.94,
+     "fin": 2.12,
+     "p": 0.997
+    },
+    {
+     "w": "un",
+     "ini": 2.12,
+     "fin": 2.22,
+     "p": 0.85
+    },
+    {
+     "w": "kilómetro.",
+     "ini": 2.22,
+     "fin": 2.76,
+     "p": 0.965
+    },
+    {
+     "w": "Con",
+     "ini": 3.56,
+     "fin": 3.92,
+     "p": 0.831
+    },
+    {
+     "w": "otro",
+     "ini": 3.92,
+     "fin": 4.12,
+     "p": 0.999
+    },
+    {
+     "w": "día",
+     "ini": 4.12,
+     "fin": 4.34,
+     "p": 0.992
+    },
+    {
+     "w": "de",
+     "ini": 4.34,
+     "fin": 4.48,
+     "p": 0.999
+    },
+    {
+     "w": "tormenta,",
+     "ini": 4.48,
+     "fin": 5.08,
+     "p": 0.994
+    },
+    {
+     "w": "escribe",
+     "ini": 5.4,
+     "fin": 5.68,
+     "p": 0.945
+    },
+    {
+     "w": "Joyce,",
+     "ini": 5.68,
+     "fin": 5.98,
+     "p": 0.839
+    },
+    {
+     "w": "no",
+     "ini": 6.48,
+     "fin": 6.58,
+     "p": 0.92
+    },
+    {
+     "w": "lo",
+     "ini": 6.58,
+     "fin": 6.68,
+     "p": 0.998
+    },
+    {
+     "w": "cuentan.",
+     "ini": 6.68,
+     "fin": 7.12,
+     "p": 0.997
+    },
+    {
+     "w": "Tardan",
+     "ini": 7.86,
+     "fin": 8.22,
+     "p": 0.918
+    },
+    {
+     "w": "tres",
+     "ini": 8.22,
+     "fin": 8.42,
+     "p": 0.874
+    },
+    {
+     "w": "días",
+     "ini": 8.42,
+     "fin": 8.72,
+     "p": 0.996
+    },
+    {
+     "w": "en",
+     "ini": 8.72,
+     "fin": 8.92,
+     "p": 0.72
+    },
+    {
+     "w": "volver",
+     "ini": 8.92,
+     "fin": 9.12,
+     "p": 0.993
+    },
+    {
+     "w": "con",
+     "ini": 9.12,
+     "fin": 9.34,
+     "p": 0.999
+    },
+    {
+     "w": "la",
+     "ini": 9.34,
+     "fin": 9.46,
+     "p": 0.998
+    },
+    {
+     "w": "comida.",
+     "ini": 9.46,
+     "fin": 9.7,
+     "p": 0.997
+    },
+    {
+     "w": "Wild",
+     "ini": 10.8,
+     "fin": 11.02,
+     "p": 0.929
+    },
+    {
+     "w": "sale",
+     "ini": 11.02,
+     "fin": 11.36,
+     "p": 0.887
+    },
+    {
+     "w": "de",
+     "ini": 11.36,
+     "fin": 11.54,
+     "p": 0.997
+    },
+    {
+     "w": "la",
+     "ini": 11.54,
+     "fin": 11.64,
+     "p": 0.999
+    },
+    {
+     "w": "tienda",
+     "ini": 11.64,
+     "fin": 11.94,
+     "p": 0.998
+    },
+    {
+     "w": "a",
+     "ini": 11.94,
+     "fin": 12.04,
+     "p": 0.971
+    },
+    {
+     "w": "recibirlos.",
+     "ini": 12.04,
+     "fin": 12.56,
+     "p": 0.73
+    },
+    {
+     "w": "Dentro",
+     "ini": 13.3,
+     "fin": 13.62,
+     "p": 0.996
+    },
+    {
+     "w": "ya",
+     "ini": 13.62,
+     "fin": 13.76,
+     "p": 0.994
+    },
+    {
+     "w": "no",
+     "ini": 13.76,
+     "fin": 13.86,
+     "p": 0.999
+    },
+    {
+     "w": "queda",
+     "ini": 13.86,
+     "fin": 14.04,
+     "p": 0.998
+    },
+    {
+     "w": "comida.",
+     "ini": 14.04,
+     "fin": 14.34,
+     "p": 0.998
+    }
+   ],
+   "frases": [
+    {
+     "id": "E07g",
+     "texto": "Habían acampado a poco más de un kilómetro. Con otro día de tormenta, escribe Joyce, no lo cuentan.",
+     "ini": 0.0,
+     "fin": 7.12
+    },
+    {
+     "id": "E07h",
+     "texto": "Tardan tres días en volver con la comida. Wild sale de la tienda a recibirlos. Dentro ya no queda comida.",
+     "ini": 7.86,
+     "fin": 14.34
+    }
+   ],
+   "final_db": -78.3,
+   "pico_db": -11.5
+  },
+  {
+   "id": "r11_3",
+   "texto": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno. Es Shackleton. El hombre al que habían esperado por el sur aparece por el norte. En barco. Viene a rescatarlos.",
+   "elegida": 3,
+   "tomas": [
+    {
+     "toma": 0,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.988,
+     "f0_hz": 98,
+     "expr_st": 2.34,
+     "dur_s": 13.92,
+     "vocales_s": 4.74,
+     "atasco": false,
+     "total": 2.841,
+     "transcripcion": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno, es Shackleton, el hombre al que habían esperado por el sur aparece por el norte. En barco, viene a rescatarlos."
+    },
+    {
+     "toma": 1,
+     "acierto": 0.973,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.99,
+     "f0_hz": 97,
+     "expr_st": 3.02,
+     "dur_s": 13.84,
+     "vocales_s": 4.77,
+     "atasco": false,
+     "total": 2.914,
+     "transcripcion": "Seis de ellos echan andar hacia él. Del barco también sale gente. Joyce reconoce a uno, es Shackleton, el hombre al que habían esperado por el sur aparece por el norte. En barco, viene a rescatarlos."
+    },
+    {
+     "toma": 2,
+     "acierto": 0.973,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.985,
+     "f0_hz": 99,
+     "expr_st": 3.43,
+     "dur_s": 14.8,
+     "vocales_s": 4.46,
+     "atasco": false,
+     "total": 2.977,
+     "transcripcion": "6 de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno. Es  Shackleton. El hombre al que habían esperado por el sur aparece por el norte. En barco. Viene a rescatarlos."
+    },
+    {
+     "toma": 3,
+     "acierto": 1.0,
+     "parecido_ref": 0.992,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 99,
+     "expr_st": 3.42,
+     "dur_s": 14.72,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 3.0,
+     "transcripcion": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno. Es Shackleton, el hombre al que habían esperado por el sur aparece por el norte. En barco, viene a rescatarlos."
+    },
+    {
+     "toma": 4,
+     "acierto": 0.973,
+     "parecido_ref": 0.994,
+     "idioma_oido": "es",
+     "prob_idioma": 0.992,
+     "f0_hz": 96,
+     "expr_st": 2.62,
+     "dur_s": 14.4,
+     "vocales_s": 4.58,
+     "atasco": false,
+     "total": 2.856,
+     "transcripcion": "6 de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno. Es  Shackleton, el hombre al que habían esperado por el sur aparece por el norte. En barco,  viene a rescatarlos."
+    },
+    {
+     "toma": 5,
+     "acierto": 1.0,
+     "parecido_ref": 0.993,
+     "idioma_oido": "es",
+     "prob_idioma": 0.984,
+     "f0_hz": 101,
+     "expr_st": 2.88,
+     "dur_s": 14.72,
+     "vocales_s": 4.48,
+     "atasco": false,
+     "total": 2.921,
+     "transcripcion": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno. Es Shackleton, el hombre al que habían esperado por el sur aparece por el norte. En barco. Viene a rescatarlos."
+    }
+   ],
+   "palabras": [
+    {
+     "w": "Seis",
+     "ini": 0.56,
+     "fin": 1.04,
+     "p": 0.71
+    },
+    {
+     "w": "de",
+     "ini": 1.04,
+     "fin": 1.16,
+     "p": 0.983
+    },
+    {
+     "w": "ellos",
+     "ini": 1.16,
+     "fin": 1.4,
+     "p": 0.998
+    },
+    {
+     "w": "echan",
+     "ini": 1.4,
+     "fin": 1.72,
+     "p": 0.851
+    },
+    {
+     "w": "a",
+     "ini": 1.72,
+     "fin": 1.84,
+     "p": 0.859
+    },
+    {
+     "w": "andar",
+     "ini": 1.84,
+     "fin": 2.06,
+     "p": 0.989
+    },
+    {
+     "w": "hacia",
+     "ini": 2.06,
+     "fin": 2.32,
+     "p": 0.992
+    },
+    {
+     "w": "él.",
+     "ini": 2.32,
+     "fin": 2.58,
+     "p": 0.776
+    },
+    {
+     "w": "Del",
+     "ini": 3.3,
+     "fin": 3.52,
+     "p": 0.972
+    },
+    {
+     "w": "barco",
+     "ini": 3.52,
+     "fin": 3.88,
+     "p": 0.991
+    },
+    {
+     "w": "también",
+     "ini": 3.88,
+     "fin": 4.2,
+     "p": 0.986
+    },
+    {
+     "w": "sale",
+     "ini": 4.2,
+     "fin": 4.44,
+     "p": 0.994
+    },
+    {
+     "w": "gente.",
+     "ini": 4.44,
+     "fin": 4.82,
+     "p": 0.868
+    },
+    {
+     "w": "Joyce",
+     "ini": 5.62,
+     "fin": 5.84,
+     "p": 0.981
+    },
+    {
+     "w": "reconoce",
+     "ini": 5.84,
+     "fin": 6.5,
+     "p": 0.992
+    },
+    {
+     "w": "a",
+     "ini": 6.5,
+     "fin": 6.6,
+     "p": 0.989
+    },
+    {
+     "w": "uno.",
+     "ini": 6.6,
+     "fin": 6.82,
+     "p": 0.828
+    },
+    {
+     "w": "Es",
+     "ini": 7.44,
+     "fin": 7.62,
+     "p": 0.977
+    },
+    {
+     "w": "Shackleton,",
+     "ini": 7.62,
+     "fin": 8.06,
+     "p": 0.851
+    },
+    {
+     "w": "el",
+     "ini": 8.86,
+     "fin": 9.02,
+     "p": 0.983
+    },
+    {
+     "w": "hombre",
+     "ini": 9.02,
+     "fin": 9.24,
+     "p": 0.997
+    },
+    {
+     "w": "al",
+     "ini": 9.24,
+     "fin": 9.36,
+     "p": 0.921
+    },
+    {
+     "w": "que",
+     "ini": 9.36,
+     "fin": 9.48,
+     "p": 0.997
+    },
+    {
+     "w": "habían",
+     "ini": 9.48,
+     "fin": 9.7,
+     "p": 0.993
+    },
+    {
+     "w": "esperado",
+     "ini": 9.7,
+     "fin": 10.2,
+     "p": 0.994
+    },
+    {
+     "w": "por",
+     "ini": 10.2,
+     "fin": 10.36,
+     "p": 0.991
+    },
+    {
+     "w": "el",
+     "ini": 10.36,
+     "fin": 10.46,
+     "p": 0.992
+    },
+    {
+     "w": "sur",
+     "ini": 10.46,
+     "fin": 10.66,
+     "p": 0.956
+    },
+    {
+     "w": "aparece",
+     "ini": 10.66,
+     "fin": 10.92,
+     "p": 0.932
+    },
+    {
+     "w": "por",
+     "ini": 10.92,
+     "fin": 11.22,
+     "p": 0.996
+    },
+    {
+     "w": "el",
+     "ini": 11.22,
+     "fin": 11.32,
+     "p": 0.995
+    },
+    {
+     "w": "norte.",
+     "ini": 11.32,
+     "fin": 11.56,
+     "p": 0.986
+    },
+    {
+     "w": "En",
+     "ini": 12.42,
+     "fin": 12.56,
+     "p": 0.942
+    },
+    {
+     "w": "barco,",
+     "ini": 12.56,
+     "fin": 12.96,
+     "p": 0.999
+    },
+    {
+     "w": "viene",
+     "ini": 13.48,
+     "fin": 13.88,
+     "p": 0.964
+    },
+    {
+     "w": "a",
+     "ini": 13.88,
+     "fin": 14.0,
+     "p": 0.996
+    },
+    {
+     "w": "rescatarlos.",
+     "ini": 14.0,
+     "fin": 14.52,
+     "p": 0.945
+    }
+   ],
+   "frases": [
+    {
+     "id": "E11e",
+     "texto": "Seis de ellos echan a andar hacia él. Del barco también sale gente. Joyce reconoce a uno.",
+     "ini": 0.56,
+     "fin": 6.82
+    },
+    {
+     "id": "E11f",
+     "texto": "Es Shackleton.",
+     "ini": 7.44,
+     "fin": 8.06
+    },
+    {
+     "id": "E11g",
+     "texto": "El hombre al que habían esperado por el sur aparece por el norte. En barco. Viene a rescatarlos.",
+     "ini": 8.86,
+     "fin": 14.52
+    }
+   ],
+   "final_db": -32.7,
+   "pico_db": -12.2
+  }
+ ],
+ "montaje": {
+  "lufs_antes": -19.5,
+  "ganancia_global_db": -0.1,
+  "duracion_s": 40.86,
+  "formato": "WAV PCM 24 bit 48 kHz mono (motor nativo 24 kHz)"
+ },
+ "media_acierto": 1.0,
+ "media_parecido_ref": 0.992,
+ "media_prob_idioma": 0.988,
+ "media_expr_st": 3.41,
+ "media_f0_hz": 99.333
+}
