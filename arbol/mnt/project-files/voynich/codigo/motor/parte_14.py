@@ -1,6 +1,7 @@
 """El expediente nº 07: se abre con la voz ya hablando (V01h) y se cierra, se sella y se guarda (V11f)"""
 from esp import *; import glob
 from pl import capa
+import velita; velita.BASE.pop('fin',None) # nuestra carpeta no lleva lámpara de llama
 M3='/tmp/m/m3/'; aces=lambda x,e=1.45,g=2.1:capa._aces(np.clip(x*e,0,None),g).astype(f32)
 for n_ in('fin','fins','caj','cajz'):
     if not os.path.exists(M3+n_+'_mecha.json') and os.path.exists(M3): json.dump([],open(M3+n_+'_mecha.json','w'))
@@ -8,13 +9,19 @@ for n_ in('fin','fins','caj','cajz'):
 def _pose(k): # una posición de la tapa, revelada
     if k==0: return cv2.resize(sum(np.load(M3+f'exp00_{l}.npy').astype(f32) for l in('lam','frio')),(1920,1080),interpolation=cv2.INTER_AREA)
     return np.load(M3+'exp%02d_lam.npy'%k).astype(f32)
+@functools.lru_cache(2)
+def _flujo(a): # cuánto se mueve cada punto entre dos posiciones, para no ver doble
+    g=[cv2.resize((np.clip(aces(_pose(k),1.6),0,1)*255).astype(np.uint8),(960,540),interpolation=cv2.INTER_AREA)[...,1] for k in(a,a+1)]; d=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); d.setFinestScale(1)
+    return [cv2.resize(cv2.GaussianBlur(d.calc(u,v,None),(0,0),2),(1920,1080))*2 for u,v in((g[0],g[1]),(g[1],g[0]))]
+def _entre(a,g):
+    F,G=_flujo(a); h,w=1080,1920; yy,xx=np.mgrid[0:h,0:w].astype(f32); R=lambda I,f,k:cv2.remap(I,xx-f[...,0]*k,yy-f[...,1]*k,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE); return R(_pose(a),F,g)*(1-g)+R(_pose(a+1),G,1-g)*g
 def expe(t,D,K,p,luz=1.,exp=1.35): # p: posición de la tapa 0..22 con decimales: la mezcla de dos posiciones hace de estela
-    a=int(min(21,max(0,math.floor(p)))); g=min(1.,max(0.,p-a)); im=_pose(a)*(1-g)+_pose(a+1)*g if g>.01 else _pose(a); im=aces(im*luz,exp); cx,cy,z,px,py,pz,rol=(ruta(K,suave(t/D,.12))+[0]*7)[:7]
-    o=capa.mesa3('exp%02d'%(0 if p<.5 else 22 if p>21.5 else int(round(p))),None,cx=cx+.001*math.sin(t*.6),cy=cy+.001*math.sin(t*.45),z=z,px=px,py=py,pz=pz,rol=rol+.002*math.sin(t*.4),img=im); q=o.im
+    a=int(min(21,max(0,math.floor(p)))); g=min(1.,max(0.,p-a)); im=_entre(a,g) if .01<g<.99 else _pose(a+(g>=.99)); im=aces(im*luz,exp); cx,cy,z,px,py,pz,rol=(ruta(K,suave(t/D,.12))+[0]*7)[:7]
+    o=capa.mesa3('exp%02d'%(max(1,min(22,int(round(p))))),None,cx=cx+.001*math.sin(t*.6),cy=cy+.001*math.sin(t*.45),z=z,px=px,py=py,pz=pz,rol=rol+.002*math.sin(t*.4),img=im); q=o.im
     q=1-(1-q)*(1-np.clip(motas(t*3,36,4,(.45,.4),.6,.05),0,1)); return q*voy._vi[...,None]
 @plano('V01h')
 def _(t,D):
-    b=tw('V01h','La respuesta'); a=.75; p=22*S(a,a+1.55,t); lu=.32+.68*S(0,.8,t)
+    b=tw('V01h','La respuesta'); a=1.; u=(t-a)/.6; p=0. if u<=0 else 3*u**4.5 if u<1 else float(min(22,3+round((t-a-.6)*30))); lu=.32+.68*S(0,.8,t)
     return expe(t,D,[(0,.50,.52,1.16,0,0,0,-.006),(.30,.50,.50,1.05,0,0,0,0),(min(.8,b/D),.52,.50,1.28,.01,.004,0,.002),(1,.55,.52,2.05,.02,.006,0,.010)],p,lu*(1-.55*S(b+.3,D+.2,t)))
 # ---------- cierre
 def _caj():

@@ -1,0 +1,165 @@
+{
+"nombre": "fin1",
+"trabajos": [
+{
+"id": "p00",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V11f V03g V06c V01e V10e V01c",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p01",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M03b V04g V01h V06h V11d V03f",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p02",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M11n M13a V02b V11e V05m V01a",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p03",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M11e V08h V05b M01a V04f V05h M11c",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p04",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M02a V10d V07e M04d V01j V01i V09a",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p05",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M04c V11b V05g V03c V05j V03d",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p06",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M12a M11p V06i M11h M11d V06g",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p07",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V02j V02i V06a V05a V01f V10i V10a",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p08",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V08e V11c M04a V07d M11i V05f V01g",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p09",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V08g M11j V02a V01b M11l V10c",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p10",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V06e V11a V02g V06d V05k V03b V01d",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p11",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M04b M11m V09d V05c M13c V08a",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p12",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M11k V10g V08b V07f M11o M03a V07c",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p13",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V09e V09b V03e V07b V10h V08i",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p14",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M08a V02e V06f V03a V04b V01k",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p15",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V09f V10b V02f V08f V06b M01b V04d",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p16",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M07a M11f V02h V07h V05d M13b V02d",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p17",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V10f V09c V04c V02c V07g V06j",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p18",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh M11g M11b V05i V04e V08c V05e",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+},
+{
+"id": "p19",
+"bpy": "no",
+"cmd": "bash /mnt/project-files/voynich/codigo/motor/obra.sh V07a M11q V08d V04a V05l M11a",
+"saca": [
+"/tmp/m/pz/*.mp4"
+]
+}
+]
+}

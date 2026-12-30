@@ -8,7 +8,7 @@ for i,(_,l) in enumerate(guion.B,1):
 def linea(T):
     L=[]
     for i,q in enumerate(T):
-        ant=T[i-1]['fin'] if i else 0; hueco=q['ini']-ant; a=0 if i==0 else int(round((q['ini']-min(.35,hueco*.45))*30)); L.append(dict(id=ID[q['texto']],a=a,voz=q['ini'],fin=q['fin'],txt=q['texto']))
+        ant=T[i-1]['fin'] if i else 0; hueco=q['ini']-ant; a=0 if i==0 else int(round((q['ini']-(hueco-.25 if ID[q['texto']]=='V01h' else min(.35,hueco*.45)))*30)); L.append(dict(id=ID[q['texto']],a=a,voz=q['ini'],fin=q['fin'],txt=q['texto']))
     FIN=int((T[-1]['fin']+19.5)*30)
     for i,l in enumerate(L): l['z']=L[i+1]['a'] if i+1<len(L) else FIN; l['cola']=10 if i+1<len(L) else 0
     return L

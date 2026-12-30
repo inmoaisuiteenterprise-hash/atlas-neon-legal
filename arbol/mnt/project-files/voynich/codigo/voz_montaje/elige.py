@@ -7,8 +7,8 @@ N=lambda s:re.sub(r'[^\wáéíóúñü ]','',' '.join(NU.get(w.strip('.,;:?¿'),
 def f(p):
     x=limpia(lee(p)); n=int(.05*SR); e=[20*np.log10(np.sqrt((x[i:i+n]**2).mean())+1e-9) for i in range(0,len(x)-n,n)]; o='/tmp/v/corte/'+os.path.basename(p); sf.write(o,x,SR); return os.path.basename(p)[:-4],uno(o)[1],e[-1]-max(e),len(x)/SR
 if __name__=='__main__':
-    os.makedirs('/tmp/v/corte',exist_ok=True); Q={r[0]:r[1:] for r in Pool(os.cpu_count()).map(f,sorted(glob.glob('/tmp/v/cc/*/tomas/*.wav')),chunksize=2)}; R={}
-    for m in sorted(glob.glob('/tmp/v/cc/*/metricas.json')):
+    os.makedirs('/tmp/v/corte',exist_ok=True); GG='/tmp/v/cc/'+(sys.argv[1] if len(sys.argv)>1 else '*'); Q={r[0]:r[1:] for r in Pool(os.cpu_count()).map(f,sorted(glob.glob(GG+'/tomas/*.wav')),chunksize=2)}; R={}
+    for m in sorted(glob.glob(GG+'/metricas.json')):
         for b in json.load(open(m))['bloques']:
             if f"{b['id']}_t0" not in Q: continue
             A=N(b['texto']); ac={t['toma']:difflib.SequenceMatcher(None,A,N(t['transcripcion']),autojunk=False).ratio() for t in b['tomas']}; md=np.median([Q[f"{b['id']}_t{t['toma']}"][2] for t in b['tomas']]); mac=max(ac.values()); L=[]
@@ -17,4 +17,5 @@ if __name__=='__main__':
                 p=1.5*len(g)+.06*sev+1.6*max(0,z+45)/35+14*(mac-ac[t['toma']])+(3 if t['atasco'] else 0)+6*max(0,abs(d/md-1)-.06); L.append(dict(t=t['toma'],p=round(p,2),g=g,z=round(z),d=round(d,2),ac=round(ac[t['toma']],3),tr=t['transcripcion']))
             L.sort(key=lambda l:l['p']); R[b['id']]=dict(texto=b['texto'],L=L,frases=b['frases'],eleg=b['elegida']); B=N(L[0]['tr'])
             print(b['id'],' '.join(f"t{l['t']}:{l['p']}/{l['d']}s" for l in L[:3]),[(' '.join(A[a:c]),' '.join(B[u:v])) for o,a,c,u,v in difflib.SequenceMatcher(None,A,B,autojunk=False).get_opcodes() if o!='equal'])
+    if len(sys.argv)>1 and os.path.exists('/tmp/v/eleccion.json'): R={**json.load(open('/tmp/v/eleccion.json')),**R} # solo mide la tanda pedida
     json.dump(R,open('/tmp/v/eleccion.json','w'),ensure_ascii=False,indent=1)
