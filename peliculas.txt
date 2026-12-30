@@ -1,0 +1,17 @@
+title:(great white silence)
+{"creator": "Rouquette, Louis Fre\u0301de\u0301rick, 1884-1926", "identifier": "greatwhitesilenc0000rouq", "title": "The great white silence", "year": 1930}
+{"creator": "Herbert G. Ponting", "identifier": "the-great-white-silence-1924-tmdb84880", "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/", "title": "The Great White Silence", "year": 1924}
+{"creator": ["Henry R. Bowers", "Herbert G. Ponting", "Edgar Evans", "Robert Falcon Scott"], "identifier": "silent-the-great-white-silence", "title": "The Great White Silence", "year": 1924}
+{"creator": "Herbert G. Ponting", "identifier": "the-great-white-silence-1922-by-herbert-g.-ponting", "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/", "title": "The Great White Silence (1922)", "year": 1922}
+{"creator": "Edward Boensnes", "identifier": "WhiteSilence", "title": "The Great White Silence (silent)"}
+{"creator": "Louis-Fr\u00e9d\u00e9ric Rouquette", "identifier": "greatwhitesilenc0000loui", "title": "The Great White Silence", "year": 1930}
+{"identifier": "the-great-white-silence-1924", "title": "The Great White Silence (1924) 1080p"}
+{"creator": "Herbert Ponting", "identifier": "the-great-white-silence-1922", "licenseurl": "https://creativecommons.org/licenses/by-nc/4.0/", "title": "The Great White Silence (1924)", "year": 1924}
+{"creator": "Sergio Corbucci", "identifier": "sequence-1-1_202210", "title": "The Great Silence in Black and White"}
+{"identifier": "the-great-white-silence-1924-colorized-movie-720p-hd", "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/", "title": "The Great White Silence (restored, colorized) (1924, documentary, imdb score: 8)"}
+Ponting AND antarctic AND mediatype:movies
+{"creator": "Herbert Ponting", "identifier": "the-great-white-silence-1922", "licenseurl": "https://creativecommons.org/licenses/by-nc/4.0/", "title": "The Great White Silence (1924)", "year": 1924}
+{"creator": "British Broadcasting Corporation", "identifier": "scottslastjourney", "title": "Scott's Last Journey", "year": 1964}
+{"creator": "Herbert G. Ponting", "identifier": "the-great-white-silence-1924-tmdb84880", "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/", "title": "The Great White Silence", "year": 1924}
+Shackleton AND mediatype:movies AND year:[1900 TO 1935]
+{"creator": ["Ernest Shackleton", "J. Stenhouse", "Frank Worsley", "Frank Hurley", "L. Hussey"], "identifier": "silent-endurance", "title": "Endurance", "year": 1920}
