@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 98000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m05_1",
+   "texto": "Hasta Navidad, casi todos están bien. Cazan, ponen trampas, y Munk reparte vino. Solo han muerto dos hombres. Uno era cirujano. En Nochebuena, la cerveza está helada hasta el fondo del barril. Hay que hervirla para beberla.",
+   "voz": "Hasta Navidad, casi todos están bien. Cazan, ponen trampas, y Munk reparte vino. Solo han muerto dos hombres. Uno era cirujano. En Nochebuena, la cerveza está helada hasta el fondo del barril. Hay que hervirla para beberla.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M05a",
+     "texto": "Hasta Navidad, casi todos están bien. Cazan, ponen trampas, y Munk reparte vino. Solo han muerto dos hombres. Uno era cirujano."
+    },
+    {
+     "id": "M05b",
+     "texto": "En Nochebuena, la cerveza está helada hasta el fondo del barril. Hay que hervirla para beberla."
+    }
+   ]
+  },
+  {
+   "id": "m09_1",
+   "texto": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera, y sale a rastras a la cubierta.",
+   "voz": "Pasan cuatro días. Sigue vivo. Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera, y sale a rastras a la cubierta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M09a",
+     "texto": "Pasan cuatro días. Sigue vivo."
+    },
+    {
+     "id": "M09b",
+     "texto": "Ya no soporta estar ahí abajo. Piensa que da igual morir dentro que fuera, y sale a rastras a la cubierta."
+    }
+   ]
+  },
+  {
+   "id": "m12_4",
+   "texto": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba el dueño del perro. Pero Jérémie anotó cómo llamaban al río: Manoteousibi. El río de los extraños.",
+   "voz": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba el dueño del perro. Pero Yeremí anotó cómo llamaban al río: Manoteusibi. El río de los extraños.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M12g",
+     "texto": "Es un relato de segunda mano, escrito un siglo después. No sabemos si entre ellos estaba el dueño del perro."
+    },
+    {
+     "id": "M12h",
+     "texto": "Pero Jérémie anotó cómo llamaban al río: Manoteousibi. El río de los extraños."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 92500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m02_1",
+   "texto": "Trece meses antes, dos barcos salen de Copenhague: el Unicornio, con cuarenta y ocho hombres, y la Lamprea, con dieciséis. El rey de Dinamarca busca un camino a China por el norte. En los mapas, esa parte está casi vacía.",
+   "voz": "Trece meses antes, dos barcos salen de Copenhague: el Unicornio, con cuarenta y ocho hombres, y la Lamprea, con dieciséis. El rey de Dinamarca busca un camino a China por el norte. En los mapas, esa parte está casi vacía.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M02a",
+     "texto": "Trece meses antes, dos barcos salen de Copenhague: el Unicornio, con cuarenta y ocho hombres, y la Lamprea, con dieciséis."
+    },
+    {
+     "id": "M02b",
+     "texto": "El rey de Dinamarca busca un camino a China por el norte. En los mapas, esa parte está casi vacía."
+    }
+   ]
+  },
+  {
+   "id": "m05_6",
+   "texto": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña.",
+   "voz": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles. A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M05j",
+     "texto": "Es un reflejo en los cristales de hielo. Pero están enfermos, están lejos, y encima de ellos hay dos soles."
+    },
+    {
+     "id": "M05k",
+     "texto": "A mediados de febrero han muerto veinte. Solo siete pueden salir a por agua y leña."
+    }
+   ]
+  },
+  {
+   "id": "m10_2",
+   "texto": "Pero en 1973, el investigador Delbert Young se detuvo en otra línea. La del oso.",
+   "voz": "Pero en mil novecientos setenta y tres, el investigador Délbert Yang se detuvo en otra línea. La del oso.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M10c",
+     "texto": "Pero en 1973, el investigador Delbert Young se detuvo en otra línea. La del oso."
+    }
+   ]
+  }
+ ]
+}

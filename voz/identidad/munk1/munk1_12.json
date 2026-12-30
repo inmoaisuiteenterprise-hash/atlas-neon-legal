@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 97000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m04_4",
+   "texto": "Ese perro era de alguien.",
+   "voz": "Ese perro era de alguien.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M04g",
+     "texto": "Ese perro era de alguien."
+    }
+   ]
+  },
+  {
+   "id": "m08_2",
+   "texto": "Entre el barco y la orilla hay unos veinticinco metros. Pronto, nadie tiene fuerzas para cruzarlos. El cielo se llena de gansos. Hay comida por todas partes, y nadie puede levantar un arma.",
+   "voz": "Entre el barco y la orilla hay unos veinticinco metros. Pronto, nadie tiene fuerzas para cruzarlos. El cielo se llena de gansos. Hay comida por todas partes, y nadie puede levantar un arma.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M08c",
+     "texto": "Entre el barco y la orilla hay unos veinticinco metros. Pronto, nadie tiene fuerzas para cruzarlos."
+    },
+    {
+     "id": "M08d",
+     "texto": "El cielo se llena de gansos. Hay comida por todas partes, y nadie puede levantar un arma."
+    }
+   ]
+  },
+  {
+   "id": "m12_2",
+   "texto": "La gente de la zona llegó al lugar. Encontró muertos por todas partes. Hombres como no habían visto nunca. Salieron corriendo. Luego la curiosidad pudo más, y volvieron.",
+   "voz": "La gente de la zona llegó al lugar. Encontró muertos por todas partes. Hombres como no habían visto nunca. Salieron corriendo. Luego la curiosidad pudo más, y volvieron.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M12c",
+     "texto": "La gente de la zona llegó al lugar. Encontró muertos por todas partes. Hombres como no habían visto nunca."
+    },
+    {
+     "id": "M12d",
+     "texto": "Salieron corriendo. Luego la curiosidad pudo más, y volvieron."
+    }
+   ]
+  }
+ ]
+}

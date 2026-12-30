@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 97500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m04_5",
+   "texto": "Munk lamenta no haberlo cogido vivo, para mandarlo a casa con regalos. Un siglo después se escribió qué fue de la gente de aquel lugar. Si quieres llegar hasta ahí, y a los expedientes que vienen, suscríbete a OSCURNA.",
+   "voz": "Munk lamenta no haberlo cogido vivo, para mandarlo a casa con regalos. Un siglo después se escribió qué fue de la gente de aquel lugar. Si quieres llegar hasta ahí, y a los expedientes que vienen, suscríbete a Oscurna.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M04h",
+     "texto": "Munk lamenta no haberlo cogido vivo, para mandarlo a casa con regalos. Un siglo después se escribió qué fue de la gente de aquel lugar. Si quieres llegar hasta ahí, y a los expedientes que vienen, suscríbete a OSCURNA."
+    }
+   ]
+  },
+  {
+   "id": "m08_3",
+   "texto": "El cuatro de junio, Munk hace la cuenta. Los dos de la orilla, el hombre que cosía las velas, y él. Y escribe la carta.",
+   "voz": "El cuatro de junio, Munk hace la cuenta. Los dos de la orilla, el hombre que cosía las velas, y él. Y escribe la carta.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M08e",
+     "texto": "El cuatro de junio, Munk hace la cuenta. Los dos de la orilla, el hombre que cosía las velas, y él."
+    },
+    {
+     "id": "M08f",
+     "texto": "Y escribe la carta."
+    }
+   ]
+  },
+  {
+   "id": "m12_3",
+   "texto": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego. Según Jérémie, murieron todos los que estaban allí.",
+   "voz": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego. Según Yeremí, murieron todos los que estaban allí.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M12e",
+     "texto": "Entre las cosas de los daneses había pólvora. No sabían qué era. Le acercaron fuego."
+    },
+    {
+     "id": "M12f",
+     "texto": "Según Jérémie, murieron todos los que estaban allí."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 96000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m04_2",
+   "texto": "Y hay más señales. Montones de astillas cortadas con hierro. Piedras puestas en cuadrado. Huesos de una comida. Allí vive gente, al menos en verano. Munk sale a buscarla con diecinueve hombres. La nieve los obliga a volver.",
+   "voz": "Y hay más señales. Montones de astillas cortadas con hierro. Piedras puestas en cuadrado. Huesos de una comida. Allí vive gente, al menos en verano. Munk sale a buscarla con diecinueve hombres. La nieve los obliga a volver.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M04c",
+     "texto": "Y hay más señales. Montones de astillas cortadas con hierro. Piedras puestas en cuadrado. Huesos de una comida."
+    },
+    {
+     "id": "M04d",
+     "texto": "Allí vive gente, al menos en verano. Munk sale a buscarla con diecinueve hombres. La nieve los obliga a volver."
+    }
+   ]
+  },
+  {
+   "id": "m07_4",
+   "texto": "Uno de los marineros había cavado muchas de las tumbas. Cuando le toca a él, escribe Munk, no queda nadie que cave la suya.",
+   "voz": "Uno de los marineros había cavado muchas de las tumbas. Cuando le toca a él, escribe Munk, no queda nadie que cave la suya.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M07f",
+     "texto": "Uno de los marineros había cavado muchas de las tumbas. Cuando le toca a él, escribe Munk, no queda nadie que cave la suya."
+    }
+   ]
+  },
+  {
+   "id": "m11_4",
+   "texto": "Tarde, aparece un campesino. Munk tiene que apuntarle con un arma para que los ayude a amarrar. Después, escribe, los tres lloraron de alegría.",
+   "voz": "Tarde, aparece un campesino. Munk tiene que apuntarle con un arma para que los ayude a amarrar. Después, escribe, los tres lloraron de alegría.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M11g",
+     "texto": "Tarde, aparece un campesino. Munk tiene que apuntarle con un arma para que los ayude a amarrar."
+    },
+    {
+     "id": "M11h",
+     "texto": "Después, escribe, los tres lloraron de alegría."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 94500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m03_2",
+   "texto": "Él ordena al cocinero que la hierva solo un poco y la deje una noche en vinagre. Para su cabina manda asar dos o tres trozos. Escribe que sabía bien, y que no les sentó mal.",
+   "voz": "Él ordena al cocinero que la hierva solo un poco y la deje una noche en vinagre. Para su cabina manda asar dos o tres trozos. Escribe que sabía bien, y que no les sentó mal.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M03b",
+     "texto": "Él ordena al cocinero que la hierva solo un poco y la deje una noche en vinagre. Para su cabina manda asar dos o tres trozos."
+    },
+    {
+     "id": "M03c",
+     "texto": "Escribe que sabía bien, y que no les sentó mal."
+    }
+   ]
+  },
+  {
+   "id": "m07_1",
+   "texto": "El treinta de marzo, Munk escribe que se siente como un pájaro salvaje y solitario. Ahora cocina él. Da de beber a los enfermos él. Dice que ya no tiene a quién mandar.",
+   "voz": "El treinta de marzo, Munk escribe que se siente como un pájaro salvaje y solitario. Ahora cocina él. Da de beber a los enfermos él. Dice que ya no tiene a quién mandar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M07a",
+     "texto": "El treinta de marzo, Munk escribe que se siente como un pájaro salvaje y solitario."
+    },
+    {
+     "id": "M07b",
+     "texto": "Ahora cocina él. Da de beber a los enfermos él. Dice que ya no tiene a quién mandar."
+    }
+   ]
+  },
+  {
+   "id": "m11_1",
+   "texto": "El dieciséis de julio, la Lamprea sale al mar. La llevaban dieciséis hombres. Ahora son tres. Al Unicornio, Munk le hace agujeros en el casco, para que el agua lo sujete al fondo.",
+   "voz": "El dieciséis de julio, la Lamprea sale al mar. La llevaban dieciséis hombres. Ahora son tres. Al Unicornio, Munk le hace agujeros en el casco, para que el agua lo sujete al fondo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M11a",
+     "texto": "El dieciséis de julio, la Lamprea sale al mar. La llevaban dieciséis hombres. Ahora son tres."
+    },
+    {
+     "id": "M11b",
+     "texto": "Al Unicornio, Munk le hace agujeros en el casco, para que el agua lo sujete al fondo."
+    }
+   ]
+  }
+ ]
+}

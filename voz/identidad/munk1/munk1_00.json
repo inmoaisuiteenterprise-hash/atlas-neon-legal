@@ -1,0 +1,83 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 91000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m01_1",
+   "texto": "El cuatro de junio de 1620, un hombre escribe una carta para quien encuentre su cuerpo. Está tumbado en un barco parado en la bahía de Hudson. Lleva cuatro días sin comer nada. Habían llegado sesenta y cuatro. Quedan cuatro.",
+   "voz": "El cuatro de junio de mil seiscientos veinte, un hombre escribe una carta para quien encuentre su cuerpo. Está tumbado en un barco parado en la bahía de Jadson. Lleva cuatro días sin comer nada. Habían llegado sesenta y cuatro. Quedan cuatro.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M01a",
+     "texto": "El cuatro de junio de 1620, un hombre escribe una carta para quien encuentre su cuerpo."
+    },
+    {
+     "id": "M01b",
+     "texto": "Está tumbado en un barco parado en la bahía de Hudson. Lleva cuatro días sin comer nada."
+    },
+    {
+     "id": "M01c",
+     "texto": "Habían llegado sesenta y cuatro. Quedan cuatro."
+    }
+   ]
+  },
+  {
+   "id": "m05_3",
+   "texto": "En enero enferman a la vez el cura y el único cirujano que queda. Ese mismo día muere el cocinero. Munk escribe que la enfermedad es muy extraña.",
+   "voz": "En enero enferman a la vez el cura y el único cirujano que queda. Ese mismo día muere el cocinero. Munk escribe que la enfermedad es muy extraña.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M05e",
+     "texto": "En enero enferman a la vez el cura y el único cirujano que queda. Ese mismo día muere el cocinero."
+    },
+    {
+     "id": "M05f",
+     "texto": "Munk escribe que la enfermedad es muy extraña."
+    }
+   ]
+  },
+  {
+   "id": "m09_3",
+   "texto": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos. Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego.",
+   "voz": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos. Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M09e",
+     "texto": "Eran ellos. Lo habían visto moverse. También ellos seguían vivos."
+    },
+    {
+     "id": "M09f",
+     "texto": "Lo bajan del barco. Los tres se quedan a vivir bajo un arbusto, junto a un fuego."
+    }
+   ]
+  },
+  {
+   "id": "m12_6",
+   "texto": "Hay otra isla donde dos tripulaciones naufragaron el mismo año sin saber una de la otra. Ese expediente ya está abierto.",
+   "voz": "Hay otra isla donde dos tripulaciones naufragaron el mismo año sin saber una de la otra. Ese expediente ya está abierto.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M12j",
+     "texto": "Hay otra isla donde dos tripulaciones naufragaron el mismo año sin saber una de la otra. Ese expediente ya está abierto."
+    }
+   ]
+  }
+ ]
+}

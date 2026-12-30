@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 93000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m02_2",
+   "texto": "En septiembre entran en una bahía enorme. Un temporal los separa. Munk enciende un fuego en tierra para que el otro barco lo encuentre. Dos días después aparece. Pero la salida, no. Y ya está nevando.",
+   "voz": "En septiembre entran en una bahía enorme. Un temporal los separa. Munk enciende un fuego en tierra para que el otro barco lo encuentre. Dos días después aparece. Pero la salida, no. Y ya está nevando.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M02c",
+     "texto": "En septiembre entran en una bahía enorme. Un temporal los separa. Munk enciende un fuego en tierra para que el otro barco lo encuentre."
+    },
+    {
+     "id": "M02d",
+     "texto": "Dos días después aparece. Pero la salida, no. Y ya está nevando."
+    }
+   ]
+  },
+  {
+   "id": "m06_1",
+   "texto": "En marzo muere el cirujano. Munk abre su caja. Está llena de frascos, y todos los nombres están en latín. Entonces cuenta algo peor. El cirujano tampoco los entendía. Cuando buscaba un remedio, se lo tenía que leer el cura.",
+   "voz": "En marzo muere el cirujano. Munk abre su caja. Está llena de frascos, y todos los nombres están en latín. Entonces cuenta algo peor. El cirujano tampoco los entendía. Cuando buscaba un remedio, se lo tenía que leer el cura.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M06a",
+     "texto": "En marzo muere el cirujano. Munk abre su caja. Está llena de frascos, y todos los nombres están en latín."
+    },
+    {
+     "id": "M06b",
+     "texto": "Entonces cuenta algo peor. El cirujano tampoco los entendía. Cuando buscaba un remedio, se lo tenía que leer el cura."
+    }
+   ]
+  },
+  {
+   "id": "m10_3",
+   "texto": "La carne de oso puede llevar un parásito, la triquina. Solo es segura si se cocina bien. Y aquella se hirvió muy poco. La de Munk iba asada.",
+   "voz": "La carne de oso puede llevar un parásito, la triquina. Solo es segura si se cocina bien. Y aquella se hirvió muy poco. La de Munk iba asada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M10d",
+     "texto": "La carne de oso puede llevar un parásito, la triquina. Solo es segura si se cocina bien. Y aquella se hirvió muy poco. La de Munk iba asada."
+    }
+   ]
+  }
+ ]
+}

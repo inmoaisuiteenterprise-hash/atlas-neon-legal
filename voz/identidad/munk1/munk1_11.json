@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 96500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m04_3",
+   "texto": "Una noche, el hombre de guardia ve algo negro que se acerca por el hielo. Dispara. Cree que es un zorro. Por la mañana ven que es un perro. Tiene el pelo del hocico gastado, de llevar una cuerda atada.",
+   "voz": "Una noche, el hombre de guardia ve algo negro que se acerca por el hielo. Dispara. Cree que es un zorro. Por la mañana ven que es un perro. Tiene el pelo del hocico gastado, de llevar una cuerda atada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M04e",
+     "texto": "Una noche, el hombre de guardia ve algo negro que se acerca por el hielo. Dispara. Cree que es un zorro."
+    },
+    {
+     "id": "M04f",
+     "texto": "Por la mañana ven que es un perro. Tiene el pelo del hocico gastado, de llevar una cuerda atada."
+    }
+   ]
+  },
+  {
+   "id": "m08_1",
+   "texto": "El veintiuno de mayo sale el sol. Munk y otros tres logran bajar a tierra y encender un fuego. Al anochecer, él y uno más vuelven al barco. Los otros dos se quedan.",
+   "voz": "El veintiuno de mayo sale el sol. Munk y otros tres logran bajar a tierra y encender un fuego. Al anochecer, él y uno más vuelven al barco. Los otros dos se quedan.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M08a",
+     "texto": "El veintiuno de mayo sale el sol. Munk y otros tres logran bajar a tierra y encender un fuego."
+    },
+    {
+     "id": "M08b",
+     "texto": "Al anochecer, él y uno más vuelven al barco. Los otros dos se quedan."
+    }
+   ]
+  },
+  {
+   "id": "m12_1",
+   "texto": "Pero queda una parte que no está en el diario. En 1720 se publica el relato de Nicolas Jérémie, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente.",
+   "voz": "Pero queda una parte que no está en el diario. En mil setecientos veinte se publica el relato de Nicolá Yeremí, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M12a",
+     "texto": "Pero queda una parte que no está en el diario."
+    },
+    {
+     "id": "M12b",
+     "texto": "En 1720 se publica el relato de Nicolas Jérémie, un francés que había vivido años en aquella bahía. Cuenta qué ocurrió el verano siguiente."
+    }
+   ]
+  }
+ ]
+}

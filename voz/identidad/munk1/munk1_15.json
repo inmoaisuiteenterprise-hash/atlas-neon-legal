@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 98500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m05_2",
+   "texto": "Al día siguiente, el cura dice misa. Los que no tienen monedas le regalan pieles de zorro, para que se forre un abrigo. Munk añade una línea: no vivió lo suficiente para ponérselo.",
+   "voz": "Al día siguiente, el cura dice misa. Los que no tienen monedas le regalan pieles de zorro, para que se forre un abrigo. Munk añade una línea: no vivió lo suficiente para ponérselo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M05c",
+     "texto": "Al día siguiente, el cura dice misa. Los que no tienen monedas le regalan pieles de zorro, para que se forre un abrigo."
+    },
+    {
+     "id": "M05d",
+     "texto": "Munk añade una línea: no vivió lo suficiente para ponérselo."
+    }
+   ]
+  },
+  {
+   "id": "m09_2",
+   "texto": "Pasa la noche al aire libre, tapado con la ropa de sus hombres. A los dos de la orilla los da por muertos desde hace tiempo. Y por la mañana, dos figuras salen al hielo y caminan hacia él.",
+   "voz": "Pasa la noche al aire libre, tapado con la ropa de sus hombres. A los dos de la orilla los da por muertos desde hace tiempo. Y por la mañana, dos figuras salen al hielo y caminan hacia él.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M09c",
+     "texto": "Pasa la noche al aire libre, tapado con la ropa de sus hombres. A los dos de la orilla los da por muertos desde hace tiempo."
+    },
+    {
+     "id": "M09d",
+     "texto": "Y por la mañana, dos figuras salen al hielo y caminan hacia él."
+    }
+   ]
+  },
+  {
+   "id": "m12_5",
+   "texto": "En otoño, unos hombres habían buscado a sus vecinos en la nieve. Los vecinos llegaron en verano. Y ya no quedaba nadie que pudiera saludarlos.",
+   "voz": "En otoño, unos hombres habían buscado a sus vecinos en la nieve. Los vecinos llegaron en verano. Y ya no quedaba nadie que pudiera saludarlos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M12i",
+     "texto": "En otoño, unos hombres habían buscado a sus vecinos en la nieve. Los vecinos llegaron en verano. Y ya no quedaba nadie que pudiera saludarlos."
+    }
+   ]
+  }
+ ]
+}

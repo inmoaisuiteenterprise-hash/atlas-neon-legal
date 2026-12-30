@@ -1,0 +1,71 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 91500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m01_2",
+   "texto": "Pide que lo entierren. Pide que su diario llegue al rey. Y termina así: buenas noches a todo el mundo. Pero Jens Munk no murió esa noche.",
+   "voz": "Pide que lo entierren. Pide que su diario llegue al rey. Y termina así: buenas noches a todo el mundo. Pero Yens Munk no murió esa noche.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M01d",
+     "texto": "Pide que lo entierren. Pide que su diario llegue al rey. Y termina así: buenas noches a todo el mundo."
+    },
+    {
+     "id": "M01e",
+     "texto": "Pero Jens Munk no murió esa noche."
+    }
+   ]
+  },
+  {
+   "id": "m05_4",
+   "texto": "Pronto hay trece en cama. Va a ver al cirujano, que también se muere, y le pregunta si queda algún remedio. El cirujano responde que ya los ha usado todos. Que si Dios no ayuda, él no puede hacer más.",
+   "voz": "Pronto hay trece en cama. Va a ver al cirujano, que también se muere, y le pregunta si queda algún remedio. El cirujano responde que ya los ha usado todos. Que si Dios no ayuda, él no puede hacer más.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M05g",
+     "texto": "Pronto hay trece en cama. Va a ver al cirujano, que también se muere, y le pregunta si queda algún remedio."
+    },
+    {
+     "id": "M05h",
+     "texto": "El cirujano responde que ya los ha usado todos. Que si Dios no ayuda, él no puede hacer más."
+    }
+   ]
+  },
+  {
+   "id": "m09_4",
+   "texto": "Empiezan a arrastrarse buscando cualquier cosa verde que salga del suelo. La arrancan y chupan la raíz. Y empiezan a curarse. En el barco, el hombre de las velas ya no despierta. Quedan tres.",
+   "voz": "Empiezan a arrastrarse buscando cualquier cosa verde que salga del suelo. La arrancan y chupan la raíz. Y empiezan a curarse. En el barco, el hombre de las velas ya no despierta. Quedan tres.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M09g",
+     "texto": "Empiezan a arrastrarse buscando cualquier cosa verde que salga del suelo. La arrancan y chupan la raíz."
+    },
+    {
+     "id": "M09h",
+     "texto": "Y empiezan a curarse."
+    },
+    {
+     "id": "M09i",
+     "texto": "En el barco, el hombre de las velas ya no despierta. Quedan tres."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "trabajo": "munk1",
+ "guiones": [
+  "munk1_00",
+  "munk1_01",
+  "munk1_02",
+  "munk1_03",
+  "munk1_04",
+  "munk1_05",
+  "munk1_06",
+  "munk1_07",
+  "munk1_08",
+  "munk1_09",
+  "munk1_10",
+  "munk1_11",
+  "munk1_12",
+  "munk1_13",
+  "munk1_14",
+  "munk1_15"
+ ],
+ "comparar": {
+  "ref_a_es_eq": "voz/refs/ref_identidad_a_es_eq.wav"
+ }
+}

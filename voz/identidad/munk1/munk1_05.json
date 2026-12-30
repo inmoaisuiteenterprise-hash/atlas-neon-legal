@@ -1,0 +1,67 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 93500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m02_3",
+   "texto": "Meten los barcos en la boca de un río, donde hoy está Churchill, en Canadá. Y dejan que el hielo se cierre. Munk se había preparado para un invierno como los de Noruega. Aquel no lo era.",
+   "voz": "Meten los barcos en la boca de un río, donde hoy está Chérchil, en Canadá. Y dejan que el hielo se cierre. Munk se había preparado para un invierno como los de Noruega. Aquel no lo era.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M02e",
+     "texto": "Meten los barcos en la boca de un río, donde hoy está Churchill, en Canadá. Y dejan que el hielo se cierre."
+    },
+    {
+     "id": "M02f",
+     "texto": "Munk se había preparado para un invierno como los de Noruega. Aquel no lo era."
+    }
+   ]
+  },
+  {
+   "id": "m06_2",
+   "texto": "Y el cura llevaba un mes muerto. Pero en esos mismos días, Munk baja a tierra. Donde se ha ido la nieve, quedan bayas del otoño. Siguen frescas. Las recoge y las reparte. A los enfermos les sientan bien.",
+   "voz": "Y el cura llevaba un mes muerto. Pero en esos mismos días, Munk baja a tierra. Donde se ha ido la nieve, quedan bayas del otoño. Siguen frescas. Las recoge y las reparte. A los enfermos les sientan bien.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M06c",
+     "texto": "Y el cura llevaba un mes muerto."
+    },
+    {
+     "id": "M06d",
+     "texto": "Pero en esos mismos días, Munk baja a tierra. Donde se ha ido la nieve, quedan bayas del otoño. Siguen frescas."
+    },
+    {
+     "id": "M06e",
+     "texto": "Las recoge y las reparte. A los enfermos les sientan bien."
+    }
+   ]
+  },
+  {
+   "id": "m10_4",
+   "texto": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas. Y la gran oleada de enfermos llegó casi cuatro meses después.",
+   "voz": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas. Y la gran oleada de enfermos llegó casi cuatro meses después.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M10e",
+     "texto": "Hay algo que no encaja. La triquina suele dar la cara en días o semanas. Y la gran oleada de enfermos llegó casi cuatro meses después."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 95000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m03_3",
+   "texto": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos.",
+   "voz": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M03d",
+     "texto": "Más de tres siglos después, alguien volvería a leer esa línea con otros ojos."
+    }
+   ]
+  },
+  {
+   "id": "m07_2",
+   "texto": "El uno de abril muere su sobrino, Erik. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo.",
+   "voz": "El uno de abril muere su sobrino, Érik. En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M07c",
+     "texto": "El uno de abril muere su sobrino, Erik."
+    },
+    {
+     "id": "M07d",
+     "texto": "En Pascua necesita un nuevo patrón para el barco. Nombra a un hombre que también está enfermo."
+    }
+   ]
+  },
+  {
+   "id": "m11_2",
+   "texto": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo. Dos días más tarde, todavía lo oyen aullar.",
+   "voz": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo. Dos días más tarde, todavía lo oyen aullar.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M11c",
+     "texto": "Llevan un perro. A los cuatro días, un oso se acerca al barco. El perro salta detrás de él y se pierde en el hielo."
+    },
+    {
+     "id": "M11d",
+     "texto": "Dos días más tarde, todavía lo oyen aullar."
+    }
+   ]
+  }
+ ]
+}

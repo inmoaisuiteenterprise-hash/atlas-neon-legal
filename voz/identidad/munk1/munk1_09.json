@@ -1,0 +1,63 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 95500,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m04_1",
+   "texto": "En octubre, Munk sube por el río en un bote. No ve a nadie. Pero en una piedra hay un dibujo hecho con carbón. Le parece la mitad de un demonio. A ese lugar lo llama el cabo del Diablo.",
+   "voz": "En octubre, Munk sube por el río en un bote. No ve a nadie. Pero en una piedra hay un dibujo hecho con carbón. Le parece la mitad de un demonio. A ese lugar lo llama el cabo del Diablo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M04a",
+     "texto": "En octubre, Munk sube por el río en un bote. No ve a nadie. Pero en una piedra hay un dibujo hecho con carbón."
+    },
+    {
+     "id": "M04b",
+     "texto": "Le parece la mitad de un demonio. A ese lugar lo llama el cabo del Diablo."
+    }
+   ]
+  },
+  {
+   "id": "m07_3",
+   "texto": "En mayo quedan once. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña.",
+   "voz": "En mayo quedan once. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M07e",
+     "texto": "En mayo quedan once. Ya no pueden cargar con los muertos. Los llevan en el trineo de la leña."
+    }
+   ]
+  },
+  {
+   "id": "m11_3",
+   "texto": "El hielo rompe el timón. En mar abierto entra agua, y no pueden dejar la bomba. En septiembre se cruzan con otra nave. El viento no la deja ayudarlos. El veintiuno entran en un fiordo de Noruega. No sale nadie.",
+   "voz": "El hielo rompe el timón. En mar abierto entra agua, y no pueden dejar la bomba. En septiembre se cruzan con otra nave. El viento no la deja ayudarlos. El veintiuno entran en un fiordo de Noruega. No sale nadie.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M11e",
+     "texto": "El hielo rompe el timón. En mar abierto entra agua, y no pueden dejar la bomba. En septiembre se cruzan con otra nave. El viento no la deja ayudarlos."
+    },
+    {
+     "id": "M11f",
+     "texto": "El veintiuno entran en un fiordo de Noruega. No sale nadie."
+    }
+   ]
+  }
+ ]
+}

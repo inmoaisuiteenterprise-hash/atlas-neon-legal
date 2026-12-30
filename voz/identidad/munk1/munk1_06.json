@@ -1,0 +1,59 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 94000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m03_1",
+   "texto": "Al poco de llegar, un oso blanco baja a la orilla. Munk lo mata, y la tripulación pide la carne.",
+   "voz": "Al poco de llegar, un oso blanco baja a la orilla. Munk lo mata, y la tripulación pide la carne.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M03a",
+     "texto": "Al poco de llegar, un oso blanco baja a la orilla. Munk lo mata, y la tripulación pide la carne."
+    }
+   ]
+  },
+  {
+   "id": "m06_3",
+   "texto": "Hoy sabemos que las bayas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese nombre. Unos días después vuelve la helada.",
+   "voz": "Hoy sabemos que las bayas y las plantas frescas tienen vitamina C. En mil seiscientos veinte, nadie conocía ese nombre. Unos días después vuelve la helada.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M06f",
+     "texto": "Hoy sabemos que las bayas y las plantas frescas tienen vitamina C. En 1620, nadie conocía ese nombre."
+    },
+    {
+     "id": "M06g",
+     "texto": "Unos días después vuelve la helada."
+    }
+   ]
+  },
+  {
+   "id": "m10_5",
+   "texto": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor. Pero ese invierno, dentro del barco, nadie supo pararlo.",
+   "voz": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor. Pero ese invierno, dentro del barco, nadie supo pararlo.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M10f",
+     "texto": "Nadie ha demostrado lo del oso. El escorbuto lo explica mejor. Pero ese invierno, dentro del barco, nadie supo pararlo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "modo": "clon",
+ "idioma": "Spanish",
+ "xvec": false,
+ "ref": "refs/ref_identidad_a_es_eq.wav",
+ "ref_text": "Durante años, distintas personas intentaron reconstruir lo sucedido. Algunas encontraron respuestas. Otras descubrieron nuevas contradicciones.",
+ "tomas": 6,
+ "semilla": 92000,
+ "gen": {
+  "temperature": 0.9,
+  "subtalker_temperature": 0.9
+ },
+ "peso_expr": 0.15,
+ "expr_tope": 5.0,
+ "sim_min": 0.97,
+ "tiempos": true,
+ "bloques": [
+  {
+   "id": "m01_3",
+   "texto": "Unos días después logró salir a cubierta. Y por la mañana, desde la orilla, alguien lo vio.",
+   "voz": "Unos días después logró salir a cubierta. Y por la mañana, desde la orilla, alguien lo vio.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M01f",
+     "texto": "Unos días después logró salir a cubierta. Y por la mañana, desde la orilla, alguien lo vio."
+    }
+   ]
+  },
+  {
+   "id": "m05_5",
+   "texto": "El cura da un último sermón, sentado en la cama. Y a la mañana siguiente, en el cielo hay dos soles.",
+   "voz": "El cura da un último sermón, sentado en la cama. Y a la mañana siguiente, en el cielo hay dos soles.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M05i",
+     "texto": "El cura da un último sermón, sentado en la cama. Y a la mañana siguiente, en el cielo hay dos soles."
+    }
+   ]
+  },
+  {
+   "id": "m10_1",
+   "texto": "Entonces, ¿qué los mataba? La respuesta más aceptada es el escorbuto: demasiados meses sin plantas ni carne fresca. Munk usa esa palabra al hablar de las bocas de los enfermos. Y los tres mejoraron al comer brotes y raíces.",
+   "voz": "Entonces, ¿qué los mataba? La respuesta más aceptada es el escorbuto: demasiados meses sin plantas ni carne fresca. Munk usa esa palabra al hablar de las bocas de los enfermos. Y los tres mejoraron al comer brotes y raíces.",
+   "pausa": 0.8,
+   "frases": [
+    {
+     "id": "M10a",
+     "texto": "Entonces, ¿qué los mataba? La respuesta más aceptada es el escorbuto: demasiados meses sin plantas ni carne fresca."
+    },
+    {
+     "id": "M10b",
+     "texto": "Munk usa esa palabra al hablar de las bocas de los enfermos. Y los tres mejoraron al comer brotes y raíces."
+    }
+   ]
+  }
+ ]
+}
