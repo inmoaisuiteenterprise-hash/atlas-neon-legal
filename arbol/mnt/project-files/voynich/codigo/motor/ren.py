@@ -24,5 +24,11 @@ if __name__=='__main__':
     if v==['todo']: import planos; v=[i for i in TL if i in planos.P]
     if fz: [os.remove(f) for i in v for f in glob.glob(O+i+'_*.mp4')]
     L=[(i,a,min(n,a+PAR),(TL[i]['z']-TL[i]['a'])/30) for i in v for n in [TL[i]['z']-TL[i]['a']+TL[i]['cola']] for a in range(0,n,PAR)]
-    with mp.get_context('spawn').Pool(j,maxtasksperchild=12) as p: list(p.imap_unordered(hace,L))
+    from concurrent.futures import ProcessPoolExecutor as PP
+    for v_ in (j,2,1): # si el sistema mata un proceso por memoria, se sigue con menos a la vez
+        L=[x for x in L if not os.path.exists(f'{O}{x[0]}_{x[1]:05d}.mp4')]
+        if not L: break
+        try:
+            with PP(v_,mp_context=mp.get_context('spawn'),max_tasks_per_child=12) as p: list(p.map(hace,L))
+        except Exception as e: print('REINTENTO',v_,repr(e)[:80],flush=True)
     print('FIN',flush=True)
